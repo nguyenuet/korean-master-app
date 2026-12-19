@@ -1,0 +1,532 @@
+{
+ "vocab": [
+  {
+   "ko": "여행",
+   "vi": "du lịch, chuyến đi",
+   "roman": "yeohaeng",
+   "note": "여행을 가다 = đi du lịch; 여행하다 = du lịch.",
+   "example": "이번 여름에 여행을 갈 거예요.",
+   "exampleVi": "Mùa hè này tôi sẽ đi du lịch."
+  },
+  {
+   "ko": "호텔",
+   "vi": "khách sạn",
+   "roman": "hotel",
+   "example": "호텔이 바다 옆에 있어요.",
+   "exampleVi": "Khách sạn ở cạnh biển."
+  },
+  {
+   "ko": "표",
+   "vi": "vé",
+   "roman": "pyo",
+   "note": "비행기 표 = vé máy bay; 기차표 = vé tàu.",
+   "example": "부산 기차표를 두 장 샀어요.",
+   "exampleVi": "Tôi đã mua hai vé tàu đi Busan."
+  },
+  {
+   "ko": "여권",
+   "vi": "hộ chiếu",
+   "roman": "yeogwon",
+   "note": "[여꿘]",
+   "example": "공항에서는 여권이 있어야 해요.",
+   "exampleVi": "Ở sân bay phải có hộ chiếu."
+  },
+  {
+   "ko": "짐",
+   "vi": "hành lý",
+   "roman": "jim",
+   "note": "짐을 싸다 = xếp hành lý, gói ghém đồ.",
+   "example": "어제 저녁에 짐을 쌌어요.",
+   "exampleVi": "Tối hôm qua tôi đã xếp hành lý."
+  },
+  {
+   "ko": "바다",
+   "vi": "biển",
+   "roman": "bada",
+   "example": "저는 산도 좋아하고 바다도 좋아해요.",
+   "exampleVi": "Tôi thích cả núi lẫn biển."
+  },
+  {
+   "ko": "경치",
+   "vi": "phong cảnh",
+   "roman": "gyeongchi",
+   "note": "Hanja 景致 = cảnh trí.",
+   "example": "여기는 경치가 정말 아름다워요.",
+   "exampleVi": "Phong cảnh ở đây thật đẹp."
+  },
+  {
+   "ko": "박물관",
+   "vi": "bảo tàng",
+   "roman": "bangmulgwan",
+   "note": "[방물관] – ㄱ trước ㅁ đọc thành ㅇ. Hanja 博物館 = bác vật quán.",
+   "example": "박물관에서 사진을 찍지 마세요.",
+   "exampleVi": "Đừng chụp ảnh trong bảo tàng."
+  },
+  {
+   "ko": "한복",
+   "vi": "hanbok (trang phục truyền thống Hàn Quốc)",
+   "roman": "hanbok",
+   "example": "한복을 입고 사진을 찍었어요.",
+   "exampleVi": "Tôi đã mặc hanbok và chụp ảnh."
+  },
+  {
+   "ko": "계획",
+   "vi": "kế hoạch",
+   "roman": "gyehoek",
+   "note": "Hanja 計劃 = kế hoạch.",
+   "example": "여행 계획이 있어요?",
+   "exampleVi": "Bạn có kế hoạch du lịch không?"
+  },
+  {
+   "ko": "예약하다",
+   "vi": "đặt trước (phòng, vé, bàn)",
+   "roman": "yeyakada",
+   "note": "[예야카다]",
+   "example": "호텔을 예약했어요?",
+   "exampleVi": "Bạn đã đặt khách sạn chưa?"
+  },
+  {
+   "ko": "출발하다",
+   "vi": "xuất phát, khởi hành",
+   "roman": "chulbalhada",
+   "note": "Hanja 出發 = xuất phát.",
+   "example": "기차는 아홉 시에 출발해요.",
+   "exampleVi": "Tàu khởi hành lúc chín giờ."
+  },
+  {
+   "ko": "도착하다",
+   "vi": "đến nơi",
+   "roman": "dochakada",
+   "note": "[도차카다]. Nơi đến đi với 에: 공항에 도착하다.",
+   "example": "비행기가 공항에 도착했어요.",
+   "exampleVi": "Máy bay đã đến sân bay."
+  },
+  {
+   "ko": "구경하다",
+   "vi": "tham quan, ngắm",
+   "roman": "gugyeonghada",
+   "example": "시장을 구경하고 싶어요.",
+   "exampleVi": "Tôi muốn đi xem chợ."
+  },
+  {
+   "ko": "돌아오다",
+   "vi": "trở về, quay lại",
+   "roman": "doraoda",
+   "note": "[도라오다]",
+   "example": "일요일 저녁에 집에 돌아왔어요.",
+   "exampleVi": "Tối Chủ nhật tôi đã về đến nhà."
+  },
+  {
+   "ko": "유명하다",
+   "vi": "nổi tiếng",
+   "roman": "yumyeonghada",
+   "note": "Hanja 有名 = hữu danh.",
+   "example": "이 박물관은 아주 유명해요.",
+   "exampleVi": "Bảo tàng này rất nổi tiếng."
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "V-아/어 보다",
+   "meaning": "Thử ...; đã từng ...",
+   "explanation": "V-아/어 보다 có nghĩa là làm thử một việc để biết nó thế nào. Ở dạng -아/어 보세요, nó là lời khuyên hay gợi ý nhẹ nhàng: “Hãy thử ... xem”. Ở quá khứ -아/어 봤어요, nó nói về trải nghiệm đã từng có: 제주도에 가 봤어요? (Bạn đã từng đến Jeju chưa?). Cấu trúc này chỉ đi với động từ. Riêng động từ 보다 không ghép với chính nó: nói 봤어요, không nói 봐 봤어요 khi kể trải nghiệm.",
+   "rules": [
+    {
+     "condition": "Nguyên âm cuối là ㅏ, ㅗ",
+     "form": "-아 보다",
+     "sample": "가다 → 가 보다, 타다 → 타 보다, 오다 → 와 보다"
+    },
+    {
+     "condition": "Các nguyên âm khác",
+     "form": "-어 보다",
+     "sample": "먹다 → 먹어 보다, 입다 → 입어 보다"
+    },
+    {
+     "condition": "하다",
+     "form": "해 보다",
+     "sample": "여행하다 → 여행해 보다"
+    },
+    {
+     "condition": "Bất quy tắc ㄷ",
+     "form": "ㄷ → ㄹ + 어 보다",
+     "sample": "듣다 → 들어 보다, 걷다 → 걸어 보다"
+    }
+   ],
+   "mistakes": [
+    "❌ 한복을 입고 봤어요. → ✅ 한복을 입어 봤어요. (Nối bằng -아/어, không dùng -고.)",
+    "❌ 부산에 가 봐요? → ✅ 부산에 가 봤어요? (Hỏi trải nghiệm thì 보다 phải ở quá khứ.)"
+   ],
+   "examples": [
+    {
+     "ko": "한복을 입어 봤어요?",
+     "vi": "Bạn đã mặc thử hanbok bao giờ chưa?"
+    },
+    {
+     "ko": "이 음식을 먹어 보세요.",
+     "vi": "Hãy ăn thử món này xem."
+    },
+    {
+     "ko": "저는 제주도에 가 보고 싶어요.",
+     "vi": "Tôi muốn đến Jeju thử một lần."
+    }
+   ]
+  },
+  {
+   "pattern": "V-(으)려고 하다",
+   "meaning": "Định ..., đang tính ...",
+   "explanation": "V-(으)려고 하다 nói về ý định, dự định làm việc gì. So với -(으)ㄹ 거예요 (sẽ làm, khá chắc chắn), cấu trúc này nhấn vào ý định trong lòng, có thể còn thay đổi. Khác với -(으)ㄹ게요 (hứa với người nghe), -(으)려고 하다 dùng được cho mọi ngôi và cả trong câu hỏi. Quá khứ -(으)려고 했어요 nghĩa là “đã định ...”, thường là việc rốt cuộc không làm. Không dùng với mệnh lệnh.",
+   "rules": [
+    {
+     "condition": "Thân động từ không có patchim hoặc có patchim ㄹ",
+     "form": "V-려고 하다",
+     "sample": "가다 → 가려고 하다, 만들다 → 만들려고 하다"
+    },
+    {
+     "condition": "Thân động từ có patchim khác",
+     "form": "V-으려고 하다",
+     "sample": "먹다 → 먹으려고 하다, 찍다 → 찍으려고 하다"
+    },
+    {
+     "condition": "Bất quy tắc ㄷ",
+     "form": "ㄷ → ㄹ + 으려고 하다",
+     "sample": "걷다 → 걸으려고 하다, 듣다 → 들으려고 하다"
+    }
+   ],
+   "mistakes": [
+    "❌ 호텔을 예약하러 해요. → ✅ 호텔을 예약하려고 해요. (-(으)러 chỉ đi với 가다, 오다: 예약하러 가요.)",
+    "❌ 사진을 찍려고 해요. → ✅ 사진을 찍으려고 해요. (Có patchim thì thêm 으.)"
+   ],
+   "examples": [
+    {
+     "ko": "다음 달에 한국에 가려고 해요.",
+     "vi": "Tháng sau tôi định đi Hàn Quốc."
+    },
+    {
+     "ko": "점심에 비빔밥을 먹으려고 해요.",
+     "vi": "Bữa trưa tôi định ăn cơm trộn."
+    },
+    {
+     "ko": "어제 전화하려고 했지만 시간이 없었어요.",
+     "vi": "Hôm qua tôi định gọi điện nhưng không có thời gian."
+    }
+   ]
+  },
+  {
+   "pattern": "V-(으)ㄴ 후에",
+   "meaning": "Sau khi ...",
+   "explanation": "V-(으)ㄴ 후에 cho biết việc ở vế sau xảy ra sau khi việc ở vế trước đã xong. Dù cả câu nói về quá khứ, hiện tại hay tương lai, trước 후에 vẫn là -(으)ㄴ; thì chỉ thể hiện ở cuối câu. Với danh từ, đặt 후에 ngay sau danh từ: 수업 후에 (sau giờ học). So với -고, cấu trúc này nói rõ hơn thứ tự trước sau.",
+   "rules": [
+    {
+     "condition": "Thân động từ không có patchim",
+     "form": "V-ㄴ 후에",
+     "sample": "보다 → 본 후에, 도착하다 → 도착한 후에"
+    },
+    {
+     "condition": "Thân động từ có patchim",
+     "form": "V-은 후에",
+     "sample": "먹다 → 먹은 후에, 찍다 → 찍은 후에"
+    },
+    {
+     "condition": "Patchim ㄹ; bất quy tắc ㄷ",
+     "form": "bỏ ㄹ + ㄴ; ㄷ → ㄹ + 은",
+     "sample": "만들다 → 만든 후에, 듣다 → 들은 후에"
+    },
+    {
+     "condition": "Danh từ",
+     "form": "N 후에",
+     "sample": "수업 후에, 여행 후에"
+    }
+   ],
+   "mistakes": [
+    "❌ 밥을 먹었은 후에 → ✅ 밥을 먹은 후에 (Không thêm 았/었 trước -(으)ㄴ 후에.)",
+    "❌ 호텔에 도착하는 후에 → ✅ 호텔에 도착한 후에 (Việc đã xong nên dùng -(으)ㄴ, không dùng -는.)"
+   ],
+   "examples": [
+    {
+     "ko": "호텔에 도착한 후에 전화할게요.",
+     "vi": "Sau khi đến khách sạn tôi sẽ gọi điện."
+    },
+    {
+     "ko": "저녁을 먹은 후에 바다를 구경했어요.",
+     "vi": "Sau khi ăn tối, chúng tôi đã ngắm biển."
+    },
+    {
+     "ko": "수업 후에 뭐 해요?",
+     "vi": "Sau giờ học bạn làm gì?"
+    }
+   ]
+  },
+  {
+   "pattern": "V-(으)ㅂ시다",
+   "meaning": "Chúng ta hãy ... (rủ, đề nghị)",
+   "explanation": "Dùng để đề nghị người nghe cùng làm một việc, nghĩa là “chúng ta hãy ...”. So với -(으)ㄹ까요? (hỏi ý người nghe), -(으)ㅂ시다 đưa ra đề nghị dứt khoát hơn. Hay dùng với bạn bè, đồng nghiệp ngang hàng hoặc khi nói với một nhóm. Không dùng với người lớn tuổi hay cấp trên vì nghe thiếu lễ phép; khi đó nên hỏi bằng câu khác. Chỉ đi với động từ.",
+   "rules": [
+    {
+     "condition": "Động từ không có patchim",
+     "form": "V + ㅂ시다",
+     "sample": "가다 → 갑시다, 여행하다 → 여행합시다"
+    },
+    {
+     "condition": "Động từ có patchim",
+     "form": "V + 읍시다",
+     "sample": "먹다 → 먹읍시다, 찍다 → 찍읍시다"
+    },
+    {
+     "condition": "Động từ có patchim ㄹ (lược bỏ ㄹ)",
+     "form": "V (bỏ ㄹ) + ㅂ시다",
+     "sample": "만들다 → 만듭시다"
+    }
+   ],
+   "mistakes": [
+    "❌ 먹습시다 → ✅ 먹읍시다 (có patchim dùng -읍시다).",
+    "❌ 선생님, 같이 갑시다 → ✅ 선생님, 같이 가세요 (không dùng -(으)ㅂ시다 với người trên)."
+   ],
+   "examples": [
+    {
+     "ko": "우리 같이 여행을 갑시다.",
+     "vi": "Chúng ta cùng đi du lịch đi."
+    },
+    {
+     "ko": "여기에서 사진을 찍읍시다.",
+     "vi": "Chúng ta chụp ảnh ở đây đi."
+    },
+    {
+     "ko": "내일 일찍 만납시다.",
+     "vi": "Ngày mai chúng ta gặp nhau sớm nhé."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Kế hoạch đi Jeju",
+  "context": "Nam sắp được nghỉ và đang lên kế hoạch du lịch. Anh hỏi kinh nghiệm của Mina.",
+  "speakers": {
+   "A": {
+    "name": "Mina",
+    "nameKo": "미나",
+    "gender": "female"
+   },
+   "B": {
+    "name": "Nam",
+    "nameKo": "남",
+    "gender": "male"
+   }
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "ko": "남 씨, 여름에 여행 계획이 있어요?",
+    "vi": "Nam ơi, mùa hè bạn có kế hoạch du lịch không?"
+   },
+   {
+    "speaker": "B",
+    "ko": "네, 제주도에 가려고 해요. 미나 씨는 제주도에 가 봤어요?",
+    "vi": "Có, mình định đi Jeju. Mina đã từng đến Jeju chưa?"
+   },
+   {
+    "speaker": "A",
+    "ko": "네, 작년에 가 봤어요. 바다가 아름답고 경치가 정말 좋아요.",
+    "vi": "Rồi, năm ngoái mình đã đi. Biển đẹp và phong cảnh tuyệt lắm."
+   },
+   {
+    "speaker": "B",
+    "ko": "제주도에서 뭐 했어요?",
+    "vi": "Ở Jeju bạn đã làm gì?"
+   },
+   {
+    "speaker": "A",
+    "ko": "박물관을 구경한 후에 바다에서 수영했어요. 남 씨도 가 보세요.",
+    "vi": "Sau khi tham quan bảo tàng, mình đã bơi ở biển. Nam cũng đi thử xem."
+   },
+   {
+    "speaker": "B",
+    "ko": "네, 저도 바다에서 사진을 찍으려고 해요.",
+    "vi": "Ừ, mình cũng định chụp ảnh ở biển."
+   },
+   {
+    "speaker": "A",
+    "ko": "비행기 표는 샀어요?",
+    "vi": "Bạn mua vé máy bay chưa?"
+   },
+   {
+    "speaker": "B",
+    "ko": "아니요, 호텔을 예약한 후에 사려고 해요. 다음에는 같이 여행을 갑시다!",
+    "vi": "Chưa, mình định mua sau khi đặt khách sạn. Lần sau chúng mình cùng đi du lịch nhé!"
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "s1u19-e1",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng của 입다.",
+   "sentence": "저는 작년에 한복을 ___ 봤어요.",
+   "sentenceVi": "Năm ngoái tôi đã mặc thử hanbok.",
+   "options": [
+    "입어",
+    "입을",
+    "입아"
+   ],
+   "answer": 0,
+   "explanation": "“Đã thử / đã từng” = V-아/어 봤어요. Nguyên âm của 입 là ㅣ nên dùng 어: 입어 봤어요."
+  },
+  {
+   "id": "s1u19-e2",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng của 찍다.",
+   "sentence": "바다에서 사진을 ___ 해요.",
+   "sentenceVi": "Tôi định chụp ảnh ở biển.",
+   "options": [
+    "찍으려고",
+    "찍려고",
+    "찍으러"
+   ],
+   "answer": 0,
+   "explanation": "“Định” = V-(으)려고 하다. 찍 có patchim nên thêm 으: 찍으려고 해요. -(으)러 chỉ đi với 가다, 오다."
+  },
+  {
+   "id": "s1u19-e3",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng của 먹다.",
+   "sentence": "점심을 ___ 후에 박물관에 갔어요.",
+   "sentenceVi": "Sau khi ăn trưa, tôi đã đến bảo tàng.",
+   "options": [
+    "먹은",
+    "먹는",
+    "먹었은"
+   ],
+   "answer": 0,
+   "explanation": "“Sau khi” = V-(으)ㄴ 후에. 먹다 có patchim nên dùng 은: 먹은 후에; không thêm 았/었."
+  },
+  {
+   "id": "s1u19-e4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.",
+   "pairs": [
+    {
+     "ko": "호텔을 예약하다",
+     "vi": "đặt khách sạn"
+    },
+    {
+     "ko": "짐을 싸다",
+     "vi": "xếp hành lý"
+    },
+    {
+     "ko": "공항에 도착하다",
+     "vi": "đến sân bay"
+    },
+    {
+     "ko": "시장을 구경하다",
+     "vi": "tham quan chợ"
+    },
+    {
+     "ko": "집에 돌아오다",
+     "vi": "trở về nhà"
+    }
+   ],
+   "explanation": "예약하다 = đặt trước, 짐을 싸다 = xếp hành lý, 도착하다 = đến nơi, 구경하다 = tham quan, 돌아오다 = trở về."
+  },
+  {
+   "id": "s1u19-e5",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
+   "passage": "저는 다음 주에 부산에 가려고 해요. 부산은 바다가 유명해요. 호텔은 예약했지만 기차표는 안 샀어요. 오늘 수업 후에 표를 살 거예요.",
+   "passageVi": "Tuần sau tôi định đi Busan. Busan nổi tiếng về biển. Tôi đã đặt khách sạn nhưng chưa mua vé tàu. Hôm nay sau khi tan học tôi sẽ mua vé.",
+   "question": "Hôm nay người này sẽ làm gì?",
+   "options": [
+    "Mua vé tàu",
+    "Đặt khách sạn",
+    "Đi Busan",
+    "Đi bơi ở biển"
+   ],
+   "answer": 0,
+   "explanation": "“오늘 수업 후에 표를 살 거예요” = hôm nay sau giờ học sẽ mua vé. Khách sạn đã đặt rồi, còn đi Busan là tuần sau."
+  },
+  {
+   "id": "s1u19-e6",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc nhật ký du lịch và trả lời câu hỏi.",
+   "passage": "어제 친구하고 서울을 구경했어요. 우리는 한복을 입어 봤어요. 한복을 입고 사진을 찍은 후에 박물관에 갔어요. 저녁에는 맛있는 비빔밥을 먹었어요.",
+   "passageVi": "Hôm qua tôi tham quan Seoul cùng bạn. Chúng tôi mặc thử hanbok. Sau khi mặc hanbok chụp ảnh, chúng tôi đến bảo tàng. Buổi tối chúng tôi ăn món cơm trộn ngon.",
+   "question": "Họ làm gì ngay sau khi chụp ảnh?",
+   "options": [
+    "Đến bảo tàng",
+    "Ăn cơm trộn",
+    "Mặc thử hanbok",
+    "Trở về khách sạn"
+   ],
+   "answer": 0,
+   "explanation": "“사진을 찍은 후에 박물관에 갔어요” = sau khi chụp ảnh thì đến bảo tàng. Cơm trộn là buổi tối, còn mặc hanbok là trước đó."
+  },
+  {
+   "id": "s1u19-e7",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và chọn nghĩa đúng.",
+   "audio": "다음 달에 한국에 가려고 해요.",
+   "voice": "male",
+   "options": [
+    "Tháng sau tôi định đi Hàn Quốc.",
+    "Tháng trước tôi đã đi Hàn Quốc.",
+    "Tuần sau tôi định đi Hàn Quốc."
+   ],
+   "answer": 0,
+   "explanation": "다음 달 = tháng sau; 가려고 해요 = định đi."
+  },
+  {
+   "id": "s1u19-e8",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
+   "audio": "제주도에 가 봤어요?",
+   "voice": "female",
+   "options": [
+    "네, 작년에 갔어요.",
+    "네, 비행기 표예요.",
+    "한복이 예뻐요."
+   ],
+   "answer": 0,
+   "explanation": "가 봤어요? hỏi “đã từng đến chưa?”. Câu đáp phù hợp: “Rồi, năm ngoái tôi đã đi”."
+  },
+  {
+   "id": "s1u19-e9",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "우리 호텔에 도착한 후에 전화합시다.",
+   "voice": "female",
+   "words": [
+    "우리",
+    "호텔에",
+    "도착한",
+    "후에",
+    "전화합시다."
+   ],
+   "translation": "Chúng ta hãy gọi điện sau khi đến khách sạn.",
+   "explanation": "V-(으)ㄴ 후에 = sau khi làm gì; -(으)ㅂ시다 = chúng ta hãy ...: 전화하다 → 전화합시다."
+  },
+  {
+   "id": "s1u19-e10",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "이 음식을 한번 먹어 보세요.",
+   "voice": "male",
+   "words": [
+    "이",
+    "음식을",
+    "한번",
+    "먹어",
+    "보세요."
+   ],
+   "translation": "Hãy ăn thử món này một lần xem.",
+   "explanation": "V-아/어 보세요 = hãy thử ... xem. 한번 (một lần, thử) đứng trước động từ."
+  }
+ ]
+}

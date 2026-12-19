@@ -1,0 +1,114 @@
+{
+ "vocab": [
+  {"ko": "청혼하다", "vi": "cầu hôn", "roman": "cheonghonhada", "note": "Hanja 請婚 = thỉnh hôn. 프러포즈하다 cũng hay dùng.", "example": "남자 친구가 바닷가에서 청혼했어요.", "exampleVi": "Bạn trai đã cầu hôn tôi ở bờ biển."},
+  {"ko": "상견례", "vi": "buổi gặp mặt hai gia đình trước khi cưới", "roman": "sanggyeonnye", "note": "[상견녜]. Tương tự lễ chạm ngõ ở Việt Nam.", "example": "다음 주에 양쪽 부모님이 만나는 상견례를 해요.", "exampleVi": "Tuần sau có buổi gặp mặt cha mẹ hai bên."},
+  {"ko": "예식장", "vi": "nhà hàng, trung tâm tổ chức lễ cưới", "roman": "yesikjang", "note": "[예식짱]", "example": "봄에는 예식장을 예약하기가 어려워요.", "exampleVi": "Mùa xuân khó đặt được nơi tổ chức cưới."},
+  {"ko": "청첩장", "vi": "thiệp cưới", "roman": "cheongcheopjang", "note": "[청첩짱]", "example": "친구에게 청첩장을 받았어요.", "exampleVi": "Tôi nhận được thiệp cưới của bạn."},
+  {"ko": "신랑", "vi": "chú rể", "roman": "sillang", "note": "[실랑]. Hanja 新郞 = tân lang.", "example": "신랑이 긴장해서 땀을 흘렸어요.", "exampleVi": "Chú rể hồi hộp đến toát mồ hôi."},
+  {"ko": "신부", "vi": "cô dâu", "roman": "sinbu", "note": "Hanja 新婦 = tân phụ.", "example": "하얀 드레스를 입은 신부가 정말 예뻤어요.", "exampleVi": "Cô dâu mặc váy trắng thật đẹp."},
+  {"ko": "하객", "vi": "khách dự cưới", "roman": "hagaek", "note": "Hanja 賀客 = hạ khách (khách đến chúc mừng).", "example": "결혼식에 하객이 많이 왔어요.", "exampleVi": "Có rất nhiều khách đến dự đám cưới."},
+  {"ko": "축의금", "vi": "tiền mừng cưới", "roman": "chuguigeum", "note": "[추긔금], thường nghe [추기금].", "example": "축의금은 봉투에 넣어서 내요.", "exampleVi": "Tiền mừng cưới thì bỏ vào phong bì rồi đưa."},
+  {"ko": "주례", "vi": "việc chủ trì hôn lễ; người chủ hôn", "roman": "jurye", "example": "대학교 때 교수님이 주례를 해 주셨어요.", "exampleVi": "Giáo sư thời đại học đã chủ trì hôn lễ cho chúng tôi."},
+  {"ko": "혼수", "vi": "đồ đạc sắm sửa khi cưới", "roman": "honsu", "note": "Thường là đồ nội thất, đồ điện gia dụng cho nhà mới.", "example": "혼수로 냉장고와 침대를 샀어요.", "exampleVi": "Chúng tôi mua tủ lạnh và giường làm đồ cưới."},
+  {"ko": "신혼여행", "vi": "tuần trăng mật", "roman": "sinhonnyeohaeng", "note": "[신혼녀행] – thêm âm ㄴ.", "example": "신혼여행은 다낭으로 가려고 해요.", "exampleVi": "Chúng tôi định đi trăng mật ở Đà Nẵng."},
+  {"ko": "신혼부부", "vi": "vợ chồng mới cưới", "roman": "sinhonbubu", "note": "Hanja 新婚夫婦 = tân hôn phu phụ.", "example": "옆집에 신혼부부가 이사 왔어요.", "exampleVi": "Vợ chồng mới cưới chuyển đến nhà bên cạnh."},
+  {"ko": "배우자", "vi": "bạn đời, vợ hoặc chồng", "roman": "baeuja", "example": "배우자를 고를 때 성격이 가장 중요해요.", "exampleVi": "Khi chọn bạn đời, tính cách là quan trọng nhất."},
+  {"ko": "연애결혼", "vi": "hôn nhân do yêu đương tự tìm hiểu", "roman": "yeonaegyeolhon", "note": "[여내결혼]", "example": "요즘은 대부분 연애결혼을 해요.", "exampleVi": "Bây giờ đa phần là yêu rồi cưới."},
+  {"ko": "중매", "vi": "mai mối", "roman": "jungmae", "note": "Hanja 仲媒 = trọng môi. 중매결혼: cưới qua mai mối.", "example": "우리 부모님은 중매로 만나셨어요.", "exampleVi": "Bố mẹ tôi gặp nhau qua mai mối."},
+  {"ko": "인연", "vi": "duyên, nhân duyên", "roman": "inyeon", "note": "[이년]. Hanja 因緣 = nhân duyên.", "example": "우리가 만난 것도 인연이에요.", "exampleVi": "Chúng ta gặp nhau cũng là cái duyên."},
+  {"ko": "미혼", "vi": "chưa kết hôn", "roman": "mihon", "note": "Hanja 未婚 = vị hôn. Trái nghĩa: 기혼.", "example": "제 친구들은 아직 다 미혼이에요.", "exampleVi": "Bạn bè tôi vẫn đều chưa kết hôn."},
+  {"ko": "생략하다", "vi": "lược bỏ, bỏ qua", "roman": "saengnyakada", "note": "[생냐카다]. Hanja 省略 = tỉnh lược.", "example": "요즘은 주례를 생략하는 결혼식도 많아요.", "exampleVi": "Dạo này nhiều đám cưới bỏ phần chủ hôn."}
+ ],
+ "grammar": [
+  {
+   "pattern": "V/A-다면서요?",
+   "meaning": "Nghe nói là ... phải không?",
+   "explanation": "Dùng để hỏi lại, xác nhận với người nghe một điều mình đã nghe được từ người khác hay ở đâu đó. Thường là chuyện liên quan đến người nghe hoặc người nghe biết rõ. Cách chia giống câu gián tiếp -다고 하다. So với -다고 들었어요 chỉ kể lại điều đã nghe, -다면서요? mong người nghe xác nhận. Với bạn bè, người dưới thì nói -다면서?. Với điều chính mắt mình thấy thì không dùng.",
+   "rules": [
+    {"condition": "Động từ hiện tại", "form": "V + -ㄴ다면서요? / -는다면서요?", "sample": "결혼하다 → 결혼한다면서요?, 먹다 → 먹는다면서요?"},
+    {"condition": "Tính từ, 있다/없다", "form": "A + -다면서요?", "sample": "바쁘다 → 바쁘다면서요?, 있다 → 있다면서요?"},
+    {"condition": "Quá khứ", "form": "V/A + -았/었다면서요?", "sample": "청혼하다 → 청혼했다면서요?"},
+    {"condition": "Danh từ", "form": "N + (이)라면서요?", "sample": "신랑 → 신랑이라면서요?, 부부 → 부부라면서요?"}
+   ],
+   "mistakes": [
+    "Dùng -다면서요 với động từ hiện tại mà thiếu ㄴ/는: ❌ 다음 달에 결혼하다면서요? → ✅ 다음 달에 결혼한다면서요?",
+    "Dùng với danh từ như tính từ: ❌ 동생이 의사다면서요? → ✅ 동생이 의사라면서요?",
+    "Dùng cho điều tự mình thấy: nhìn thấy tuyết rơi thì không nói ❌ 눈이 온다면서요? mà nói ✅ 눈이 오네요."
+   ],
+   "examples": [
+    {"ko": "수진 씨, 다음 달에 결혼한다면서요? 축하해요!", "vi": "Sujin, nghe nói tháng sau cô kết hôn phải không? Chúc mừng nhé!"},
+    {"ko": "신랑이 요리사라면서요?", "vi": "Nghe nói chú rể là đầu bếp phải không?"},
+    {"ko": "그 예식장은 음식이 맛있다면서요?", "vi": "Nghe nói nhà hàng cưới đó đồ ăn ngon phải không?"}
+   ]
+  },
+  {
+   "pattern": "V-는 셈이다, A-(으)ㄴ 셈이다",
+   "meaning": "Coi như là ..., gần như là ...",
+   "explanation": "Diễn tả rằng xét tổng thể thì tình huống gần như giống với điều được nói, dù không chính xác hoàn toàn. Thường kèm theo căn cứ ở vế trước: con số, phần lớn, so sánh. Vì vậy nếu sự việc đúng y nguyên thì không dùng. Việc đã hoàn thành dùng V-(으)ㄴ 셈이다: 다 끝난 셈이다 = coi như xong.",
+   "rules": [
+    {"condition": "Động từ (hiện tại)", "form": "V + -는 셈이다", "sample": "매일 만나다 → 매일 만나는 셈이다"},
+    {"condition": "Động từ (đã xong)", "form": "V + -(으)ㄴ 셈이다", "sample": "끝나다 → 끝난 셈이다, 먹다 → 먹은 셈이다"},
+    {"condition": "Tính từ", "form": "A + -(으)ㄴ 셈이다", "sample": "싸다 → 싼 셈이다"},
+    {"condition": "Danh từ", "form": "N + 인 셈이다", "sample": "가족 → 가족인 셈이다"}
+   ],
+   "mistakes": [
+    "Dùng cho sự thật hiển nhiên: ❌ 저는 베트남 사람인 셈이에요 (khi đúng là người Việt) → ✅ 저는 베트남 사람이에요.",
+    "Dùng -는 cho việc đã xong: ❌ 준비가 거의 다 끝나는 셈이에요 → ✅ 준비가 거의 다 끝난 셈이에요."
+   ],
+   "examples": [
+    {"ko": "예식장도 예약하고 청첩장도 만들었으니까 준비는 다 한 셈이에요.", "vi": "Đặt nhà hàng rồi, thiệp cũng làm rồi nên coi như đã chuẩn bị xong."},
+    {"ko": "일주일에 여섯 번 만나니까 매일 만나는 셈이에요.", "vi": "Một tuần gặp sáu lần nên coi như ngày nào cũng gặp."},
+    {"ko": "20년 동안 같이 살았으니까 가족인 셈이에요.", "vi": "Sống cùng nhau 20 năm nên coi như là người nhà."}
+   ]
+  },
+  {
+   "pattern": "V/A-기는요",
+   "meaning": "... gì đâu; làm gì có chuyện ...",
+   "explanation": "Dùng trong hội thoại để phủ nhận nhẹ nhàng lời đối phương vừa nói, thường lặp lại chính từ đó. Rất hay dùng để khiêm tốn khi được khen: 잘하기는요. Sau đó thường nói thêm một câu giải thích. Khi nói nhanh rút thành -긴요. Không chia quá khứ trước -기는요. Với bạn bè dùng -기는. Không dùng để trả lời người trên khi cần nghiêm túc, vì nghe hơi suồng sã.",
+   "rules": [
+    {"condition": "Động từ, tính từ", "form": "V/A + -기는요", "sample": "잘하다 → 잘하기는요, 예쁘다 → 예쁘기는요"},
+    {"condition": "Danh từ", "form": "N + 은요 / 는요", "sample": "부자 → 부자는요, 미인 → 미인은요"}
+   ],
+   "mistakes": [
+    "Chia quá khứ: ❌ 잘했기는요 → ✅ 잘하기는요. Kể cả khi nói về việc đã qua.",
+    "Dùng để đồng ý: A: 많이 바빠요? – B: ❌ 바쁘기는요. 정말 바빠요. → ✅ 네, 정말 바빠요. -기는요 là phủ nhận, nên câu sau không thể khẳng định lại."
+   ],
+   "examples": [
+    {"ko": "가: 한국말을 정말 잘하시네요. 나: 잘하기는요. 아직 멀었어요.", "vi": "A: Anh nói tiếng Hàn giỏi thật. B: Giỏi gì đâu ạ. Tôi còn kém lắm."},
+    {"ko": "가: 결혼 준비가 힘들지요? 나: 힘들기는요. 재미있어요.", "vi": "A: Chuẩn bị cưới mệt lắm nhỉ? B: Mệt gì đâu. Vui mà."},
+    {"ko": "가: 일찍 왔네요. 나: 일찍 오기는요. 저도 방금 왔어요.", "vi": "A: Bạn đến sớm nhỉ. B: Sớm gì đâu. Tôi cũng vừa mới đến."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Nghe nói bạn sắp cưới?",
+  "context": "Trang gặp lại Hyunwoo, đồng nghiệp cũ. Cô vừa nghe tin anh sắp kết hôn.",
+  "speakers": {
+   "A": {"name": "Trang", "nameKo": "짱", "gender": "female"},
+   "B": {"name": "Hyunwoo", "nameKo": "현우", "gender": "male"}
+  },
+  "lines": [
+   {"speaker": "A", "ko": "현우 씨, 다음 달에 결혼한다면서요? 축하해요!", "vi": "Anh Hyunwoo, nghe nói tháng sau anh kết hôn phải không? Chúc mừng anh!"},
+   {"speaker": "B", "ko": "고마워요. 안 그래도 청첩장을 주려던 참이었어요. 여기 있어요.", "vi": "Cảm ơn cô. Tôi cũng đang định đưa thiệp cưới đây. Thiệp đây ạ."},
+   {"speaker": "A", "ko": "와, 예쁘네요. 신부는 어떻게 만났어요? 중매로 만났어요?", "vi": "Oa, đẹp quá. Anh gặp cô dâu thế nào? Qua mai mối à?"},
+   {"speaker": "B", "ko": "중매는요. 대학교 때 친구였는데 10년 만에 우연히 다시 만났어요.", "vi": "Mai mối gì đâu. Hồi đại học là bạn, 10 năm sau tình cờ gặp lại."},
+   {"speaker": "A", "ko": "정말 인연이네요. 결혼 준비하느라고 힘들지요?", "vi": "Đúng là có duyên. Chuẩn bị cưới chắc mệt lắm nhỉ?"},
+   {"speaker": "B", "ko": "힘들기는요. 예식장도 예약했고 혼수도 샀으니까 이제 다 끝난 셈이에요.", "vi": "Mệt gì đâu. Nhà hàng đặt rồi, đồ cưới cũng mua rồi nên giờ coi như xong."},
+   {"speaker": "A", "ko": "신혼여행은 베트남으로 간다면서요?", "vi": "Nghe nói hai người đi trăng mật ở Việt Nam phải không?"},
+   {"speaker": "B", "ko": "네, 푸꾸옥에 가기로 했어요. 짱 씨가 좋은 식당 좀 알려 주세요.", "vi": "Vâng, chúng tôi quyết định đi Phú Quốc. Trang giới thiệu cho tôi quán ăn ngon nhé."},
+   {"speaker": "A", "ko": "그럼요. 결혼식에도 꼭 갈게요.", "vi": "Tất nhiên rồi. Tôi nhất định sẽ đến dự đám cưới."}
+  ]
+ },
+ "exercises": [
+  {"id": "s4u5-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để xác nhận điều đã nghe được.", "sentence": "흐엉 씨, 이번 주말에 ___? 정말 축하해요!", "sentenceVi": "Hương, nghe nói cuối tuần này cô kết hôn phải không? Chúc mừng cô nhé!", "options": ["결혼하다면서요", "결혼한다면서요", "결혼이라면서요", "결혼하기는요"], "answer": 1, "explanation": "결혼하다 là động từ không có patchim ở thì hiện tại → -ㄴ다면서요: 결혼한다면서요? -기는요 dùng để phủ nhận."},
+  {"id": "s4u5-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "하객 백 명 중에서 아흔다섯 명이 왔으니까 다 ___.", "sentenceVi": "Trong 100 khách có 95 người đến nên coi như đã đến đủ.", "options": ["온 셈이에요", "온 척했어요", "오려던 참이에요", "오는 중이에요"], "answer": 0, "explanation": "95/100 người → “coi như đã đến đủ” = V-(으)ㄴ 셈이다. 척하다 = giả vờ, -(으)려던 참이다 = vừa định, -는 중이다 = đang."},
+  {"id": "s4u5-e3", "type": "fill", "skill": "reading", "prompt": "Chọn lời đáp khiêm tốn phù hợp.", "sentence": "가: 요리를 정말 잘하시네요. 나: ___. 그냥 조금 할 줄 알아요.", "sentenceVi": "A: Anh nấu ăn giỏi thật đấy. B: Giỏi gì đâu ạ. Tôi chỉ biết nấu chút ít thôi.", "options": ["잘했기는요", "잘하거든요", "잘하기는요", "잘하려고요"], "answer": 2, "explanation": "Phủ nhận nhẹ lời khen → V-기는요: 잘하기는요. Không chia quá khứ trước -기는요. 잘하거든요 nghĩa là “vì tôi giỏi mà”, ngược ý khiêm tốn."},
+  {"id": "s4u5-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "신랑", "vi": "chú rể"}, {"ko": "신부", "vi": "cô dâu"}, {"ko": "하객", "vi": "khách dự cưới"}, {"ko": "청첩장", "vi": "thiệp cưới"}, {"ko": "축의금", "vi": "tiền mừng cưới"}], "explanation": "신랑 (tân lang), 신부 (tân phụ), 하객 (hạ khách), 청첩장 (thiệp cưới), 축의금 (tiền mừng)."},
+  {"id": "s4u5-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "지난주에 친구의 결혼식에 갔다. 보통 결혼식에는 하객이 이삼백 명쯤 오는데 이번에는 서른 명밖에 없었다. 신랑과 신부가 가까운 사람만 초대했기 때문이다. 주례도 생략하고 신랑과 신부가 직접 쓴 편지를 읽었다. 두 사람은 축의금도 받지 않았다. 작지만 마음이 따뜻해지는 결혼식이었다.", "passageVi": "Tuần trước tôi đi dự đám cưới của bạn. Đám cưới bình thường có khoảng hai, ba trăm khách, nhưng lần này chỉ có ba mươi người. Vì cô dâu chú rể chỉ mời những người thân thiết. Họ cũng bỏ phần chủ hôn, cô dâu chú rể đọc lá thư tự tay viết. Hai người cũng không nhận tiền mừng. Đó là một đám cưới nhỏ nhưng ấm lòng.", "question": "Điều nào đúng về đám cưới này?", "options": ["Có khoảng ba trăm khách đến dự", "Giáo sư của chú rể làm chủ hôn", "Cô dâu chú rể đọc thư do chính mình viết", "Khách mời tặng rất nhiều tiền mừng"], "answer": 2, "explanation": "“신랑과 신부가 직접 쓴 편지를 읽었다”. Khách chỉ có 30 người, bỏ phần chủ hôn và không nhận tiền mừng."},
+  {"id": "s4u5-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn hội thoại và trả lời câu hỏi.", "passage": "가: 민호 씨, 한국에서 산 지 오래된 외국인 친구가 있다면서요? 나: 네, 마이 씨요. 한국에 온 지 15년이 됐어요. 가: 그럼 한국 사람인 셈이네요. 나: 맞아요. 김치도 직접 만들고 한국 사람과 결혼했어요. 가: 남편도 민호 씨 친구예요? 나: 네, 제가 두 사람을 소개해 줬거든요. 그러니까 제가 중매를 한 셈이에요.", "passageVi": "A: Minho, nghe nói anh có người bạn nước ngoài sống ở Hàn Quốc lâu rồi phải không? B: Vâng, chị Mai. Chị ấy sang Hàn được 15 năm rồi. A: Vậy thì coi như người Hàn rồi nhỉ. B: Đúng vậy. Chị ấy tự làm kimchi và kết hôn với người Hàn. A: Chồng chị ấy cũng là bạn anh à? B: Vâng, chính tôi giới thiệu hai người mà. Nên coi như tôi đã làm mai.", "question": "Mai và chồng quen nhau như thế nào?", "options": ["Cùng học một trường đại học", "Do Minho giới thiệu", "Gặp tình cờ khi đi du lịch", "Qua một công ty mai mối"], "answer": 1, "explanation": "“제가 두 사람을 소개해 줬거든요” → Minho giới thiệu, nên anh nói “coi như tôi làm mai” (중매를 한 셈이에요)."},
+  {"id": "s4u5-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "신랑이 의사라면서요?", "voice": "female", "options": ["네, 큰 병원에서 일해요.", "네, 예식장이 병원 근처예요.", "아니요, 의사가 청혼했어요.", "의사는요. 저는 병원에 갔어요."], "answer": 0, "explanation": "“Nghe nói chú rể là bác sĩ phải không?” → “Vâng, anh ấy làm ở bệnh viện lớn.” Các câu còn lại không trả lời về nghề của chú rể."},
+  {"id": "s4u5-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe lời cô dâu nói và chọn ý đúng.", "audio": "바쁘기는요. 결혼 준비는 벌써 다 했어요.", "voice": "female", "options": ["Cô ấy rất bận vì chuẩn bị cưới.", "Cô ấy chưa bắt đầu chuẩn bị.", "Cô ấy đã chuẩn bị xong nên không bận.", "Cô ấy nhờ người khác chuẩn bị."], "answer": 2, "explanation": "바쁘기는요 = bận gì đâu (phủ nhận); 결혼 준비는 벌써 다 했어요 = đã chuẩn bị cưới xong hết rồi."},
+  {"id": "s4u5-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "집도 구했으니까 결혼 준비는 끝난 셈이에요.", "voice": "male", "words": ["집도", "구했으니까", "결혼", "준비는", "끝난", "셈이에요."], "translation": "Nhà cũng tìm được rồi nên việc chuẩn bị cưới coi như đã xong.", "explanation": "끝난 셈이에요 = coi như đã xong."},
+  {"id": "s4u5-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "어제 남자 친구가 꽃을 주면서 청혼했다면서요?", "voice": "female", "words": ["어제", "남자", "친구가", "꽃을", "주면서", "청혼했다면서요?"], "translation": "Nghe nói hôm qua bạn trai vừa tặng hoa vừa cầu hôn cô phải không?", "explanation": "Quá khứ: 청혼하다 → 청혼했다면서요? dùng để xác nhận điều nghe được."}
+ ]
+}

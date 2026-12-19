@@ -1,0 +1,89 @@
+{
+ "vocab": [
+  {"ko": "계좌", "vi": "tài khoản (ngân hàng)", "roman": "gyejwa", "note": "Cũng đọc [게좌]. 계좌를 만들다: mở tài khoản.", "example": "은행에서 새 계좌를 만들었어요.", "exampleVi": "Tôi đã mở tài khoản mới ở ngân hàng."},
+  {"ko": "신분증", "vi": "giấy tờ tùy thân", "roman": "sinbunjeung", "note": "[신분쯩]. Hán Việt: thân phận chứng.", "example": "신분증을 보여 주시겠어요?", "exampleVi": "Anh chị cho xem giấy tờ tùy thân được không ạ?"},
+  {"ko": "비밀번호", "vi": "mật khẩu, mã PIN", "roman": "bimilbeonho", "note": "Hán Việt: bí mật phiên hiệu.", "example": "비밀번호 네 자리를 눌러 주세요.", "exampleVi": "Xin bấm bốn số mật khẩu."},
+  {"ko": "창구", "vi": "quầy giao dịch", "roman": "changgu", "example": "3번 창구로 가세요.", "exampleVi": "Mời anh chị đến quầy số 3."},
+  {"ko": "번호표", "vi": "phiếu số thứ tự", "roman": "beonhopyo", "example": "번호표를 뽑고 기다려 주세요.", "exampleVi": "Xin lấy phiếu số rồi chờ ạ."},
+  {"ko": "입금하다", "vi": "nộp tiền vào tài khoản", "roman": "ipgeumhada", "note": "[입끔하다]. Hán Việt: nhập kim.", "example": "월급이 오늘 입금됐어요.", "exampleVi": "Hôm nay lương đã vào tài khoản."},
+  {"ko": "출금하다", "vi": "rút tiền", "roman": "chulgeumhada", "note": "Hán Việt: xuất kim. Khẩu ngữ: 돈을 찾다.", "example": "통장에서 십만 원을 출금했어요.", "exampleVi": "Tôi đã rút một trăm nghìn won từ tài khoản."},
+  {"ko": "이체하다", "vi": "chuyển khoản", "roman": "ichehada", "example": "휴대폰으로 방값을 이체했어요.", "exampleVi": "Tôi đã chuyển khoản tiền phòng bằng điện thoại."},
+  {"ko": "송금", "vi": "chuyển tiền (gửi tiền đi)", "roman": "songgeum", "note": "Hán Việt: tống kim. 해외 송금: chuyển tiền ra nước ngoài.", "example": "베트남으로 송금을 하러 왔어요.", "exampleVi": "Tôi đến để chuyển tiền về Việt Nam."},
+  {"ko": "수수료", "vi": "phí dịch vụ", "roman": "susuryo", "note": "Hán Việt: thủ số liệu.", "example": "다른 은행에서 돈을 찾으면 수수료가 있어요.", "exampleVi": "Rút tiền ở ngân hàng khác thì mất phí."},
+  {"ko": "환율", "vi": "tỷ giá hối đoái", "roman": "hwanyul", "note": "[화뉼].", "example": "오늘 환율이 어떻게 돼요?", "exampleVi": "Tỷ giá hôm nay thế nào ạ?"},
+  {"ko": "이자", "vi": "tiền lãi", "roman": "ija", "example": "이 은행은 이자를 많이 줘요.", "exampleVi": "Ngân hàng này trả lãi cao."},
+  {"ko": "저축하다", "vi": "tiết kiệm (để dành tiền)", "roman": "jeochukada", "note": "[저추카다]. Hán Việt: trữ súc.", "example": "매달 월급의 반을 저축해요.", "exampleVi": "Mỗi tháng tôi để dành nửa tiền lương."},
+  {"ko": "절약하다", "vi": "tiết kiệm (dùng ít đi)", "roman": "jeoryakada", "note": "[저랴카다]. Hán Việt: tiết ước.", "example": "돈을 절약하려고 걸어 다녀요.", "exampleVi": "Tôi đi bộ để tiết kiệm tiền."},
+  {"ko": "대출", "vi": "khoản vay, sự cho vay", "roman": "daechul", "note": "대출을 받다: vay tiền.", "example": "집을 사려고 대출을 받았어요.", "exampleVi": "Tôi vay tiền để mua nhà."},
+  {"ko": "체크 카드", "vi": "thẻ ghi nợ", "roman": "chekeu kadeu", "note": "Tiền trừ thẳng vào tài khoản, khác với 신용 카드 (thẻ tín dụng).", "example": "편의점에서 체크 카드를 썼어요.", "exampleVi": "Tôi đã dùng thẻ ghi nợ ở cửa hàng tiện lợi."},
+  {"ko": "현금", "vi": "tiền mặt", "roman": "hyeongeum", "note": "Hán Việt: hiện kim.", "example": "현금을 찾을 때는 기계를 이용해요.", "exampleVi": "Khi rút tiền mặt, tôi dùng máy."},
+  {"ko": "작성하다", "vi": "điền, viết (đơn, giấy tờ)", "roman": "jakseonghada", "note": "[작썽하다]. Hán Việt: tác thành.", "example": "이 신청서를 작성해 주세요.", "exampleVi": "Xin điền vào đơn này."}
+ ],
+ "grammar": [
+  {"pattern": "V-기 쉽다/어렵다", "meaning": "dễ … / khó …", "explanation": "Nói rằng một việc dễ làm hoặc khó làm. Ngoài ra -기 쉽다 còn nghĩa là “dễ xảy ra”, thường là điều không mong muốn: 잊어버리기 쉽다 (dễ quên). Có thể thêm trợ từ 가 hoặc 는: 쓰기가 쉽다. Cấu trúc cùng kiểu với -기 편하다/힘들다 đã học. Nói “dễ, khó với ai” thì dùng N에게/한테 hoặc N이/가.", "rules": [
+   {"condition": "Thân động từ có hay không có patchim", "form": "V + 기(가) 쉽다 / 어렵다", "sample": "쓰다 → 쓰기 쉽다, 찾다 → 찾기 어렵다"},
+   {"condition": "Bổ nghĩa cho danh từ", "form": "V + 기 쉬운 / 어려운 N", "sample": "만들기 쉬운 음식, 읽기 어려운 책"},
+   {"condition": "Trong câu chia -아/어요", "form": "쉽다 → 쉬워요, 어렵다 → 어려워요", "sample": "외우기 쉬워요, 이해하기 어려워요"}
+  ], "mistakes": [
+   "❌ 이 책은 읽은 쉬워요. → ✅ 이 책은 읽기 쉬워요. (động từ phải chuyển sang dạng -기)",
+   "❌ 비밀번호를 외우기 쉽어요. → ✅ 비밀번호를 외우기 쉬워요. (쉽다 bất quy tắc ㅂ)"
+  ], "examples": [
+   {"ko": "비밀번호를 자주 바꾸면 잊어버리기 쉬워요.", "vi": "Đổi mật khẩu thường xuyên thì dễ quên."},
+   {"ko": "은행에서 쓰는 말은 외국인이 이해하기 어려워요.", "vi": "Những từ dùng ở ngân hàng khó hiểu với người nước ngoài."},
+   {"ko": "이 앱은 쓰기 쉬워서 부모님도 잘 사용하세요.", "vi": "Ứng dụng này dễ dùng nên bố mẹ tôi cũng dùng thạo."}
+  ]},
+  {"pattern": "V-는 동안(에)", "meaning": "trong khi …, trong lúc …", "explanation": "Nêu khoảng thời gian mà một hành động diễn ra, và trong khoảng đó có việc khác xảy ra. Hai vế có thể khác chủ ngữ; đây là điểm khác với -(으)면서, vốn chỉ dùng khi một người làm hai việc cùng lúc. Với danh từ chỉ thời gian, dùng N 동안: 한 달 동안, 방학 동안. Chỉ gắn với động từ và 있다/없다. So với -(으)ㄹ 때 (lúc, khi), -는 동안 nhấn vào cả quãng thời gian.", "rules": [
+   {"condition": "Động từ, 있다/없다", "form": "V + 는 동안(에)", "sample": "기다리다 → 기다리는 동안, 먹다 → 먹는 동안"},
+   {"condition": "Thân từ ㄹ", "form": "rụng ㄹ + 는 동안", "sample": "살다 → 사는 동안, 만들다 → 만드는 동안"},
+   {"condition": "Danh từ chỉ thời gian", "form": "N + 동안", "sample": "일주일 → 일주일 동안"}
+  ], "mistakes": [
+   "❌ 제가 샤워하면서 동생이 요리했어요. → ✅ 제가 샤워하는 동안 동생이 요리했어요. (khác chủ ngữ không dùng -(으)면서)",
+   "❌ 한국에서 살는 동안 → ✅ 한국에서 사는 동안 (ㄹ rụng trước ㄴ)"
+  ], "examples": [
+   {"ko": "기다리시는 동안 이 신청서를 작성해 주세요.", "vi": "Trong lúc chờ, xin anh chị điền vào đơn này."},
+   {"ko": "친구가 돈을 찾는 동안 저는 밖에서 기다렸어요.", "vi": "Trong lúc bạn rút tiền, tôi đợi ở ngoài."},
+   {"ko": "한국에서 사는 동안 돈을 많이 저축했어요.", "vi": "Trong thời gian sống ở Hàn Quốc, tôi đã để dành được nhiều tiền."}
+  ]},
+  {"pattern": "V-(으)려면", "meaning": "muốn … thì, nếu định … thì", "explanation": "Rút gọn của -(으)려고 하면: nêu mục đích ở vế trước, điều cần làm ở vế sau. Vế sau thường là -아/어야 하다, -(으)면 되다, -(으)세요, 필요하다. Khác với -(으)면 (điều kiện chung), -(으)려면 luôn chứa ý định “muốn làm”. Không dùng vế sau ở quá khứ kể việc đã xảy ra.", "rules": [
+   {"condition": "Không có patchim", "form": "V + 려면", "sample": "보내다 → 보내려면, 가다 → 가려면"},
+   {"condition": "Có patchim", "form": "V + 으려면", "sample": "찾다 → 찾으려면, 받다 → 받으려면"},
+   {"condition": "Thân từ ㄹ", "form": "V + 려면", "sample": "만들다 → 만들려면, 열다 → 열려면"},
+   {"condition": "Bất quy tắc ㄷ", "form": "ㄷ → ㄹ + 으려면", "sample": "듣다 → 들으려면"}
+  ], "mistakes": [
+   "❌ 계좌를 만들으려면 → ✅ 계좌를 만들려면 (thân từ ㄹ không thêm 으)",
+   "❌ 은행에 가려면 문이 닫혀 있었어요. → ✅ 은행에 가려면 네 시 전에 가세요. (vế sau nêu điều cần làm, không kể việc đã qua)"
+  ], "examples": [
+   {"ko": "계좌를 만들려면 신분증이 필요해요.", "vi": "Muốn mở tài khoản thì cần giấy tờ tùy thân."},
+   {"ko": "돈을 찾으려면 이 버튼을 누르세요.", "vi": "Muốn rút tiền thì bấm nút này."},
+   {"ko": "베트남으로 송금하려면 어떻게 해야 돼요?", "vi": "Muốn chuyển tiền về Việt Nam thì phải làm thế nào ạ?"}
+  ]}
+ ],
+ "dialogue": {
+  "title": "Mở tài khoản ngân hàng",
+  "context": "Lan mới sang Hàn Quốc, hôm nay đến ngân hàng mở tài khoản. Một nhân viên nam tiếp cô ở quầy.",
+  "speakers": {"A": {"name": "Lan", "nameKo": "란", "gender": "female"}, "B": {"name": "Nhân viên", "nameKo": "은행원", "gender": "male"}},
+  "lines": [
+   {"speaker": "B", "ko": "어서 오세요. 무엇을 도와드릴까요?", "vi": "Xin chào quý khách. Tôi giúp gì được ạ?"},
+   {"speaker": "A", "ko": "계좌를 만들고 싶은데요. 계좌를 만들려면 뭐가 필요한가요?", "vi": "Tôi muốn mở tài khoản. Muốn mở tài khoản thì cần những gì ạ?"},
+   {"speaker": "B", "ko": "신분증만 있으면 됩니다. 이 신청서를 작성해 주시겠어요?", "vi": "Chỉ cần giấy tờ tùy thân thôi ạ. Chị điền vào đơn này giúp tôi nhé?"},
+   {"speaker": "A", "ko": "네. 그런데 한국어가 아직 서툴러서 좀 이해하기 어려워요.", "vi": "Vâng. Nhưng tiếng Hàn của tôi còn kém nên hơi khó hiểu."},
+   {"speaker": "B", "ko": "괜찮습니다. 여기에 이름과 주소를 쓰시면 됩니다. 작성하시는 동안 저는 체크 카드를 준비하겠습니다.", "vi": "Không sao ạ. Chị viết tên và địa chỉ vào đây là được. Trong lúc chị điền, tôi sẽ chuẩn bị thẻ ghi nợ."},
+   {"speaker": "A", "ko": "다 썼어요. 비밀번호는 어떻게 만들어요?", "vi": "Tôi viết xong rồi. Mật khẩu thì đặt thế nào ạ?"},
+   {"speaker": "B", "ko": "여기에 숫자 네 개를 눌러 주세요. 생일은 다른 사람이 알기 쉬우니까 쓰지 마세요.", "vi": "Chị bấm bốn chữ số vào đây. Ngày sinh thì người khác dễ biết, nên chị đừng dùng nhé."},
+   {"speaker": "A", "ko": "네, 알겠습니다. 휴대폰으로 이체하려면 어떻게 해야 돼요?", "vi": "Vâng, tôi hiểu rồi. Muốn chuyển khoản bằng điện thoại thì phải làm thế nào ạ?"},
+   {"speaker": "B", "ko": "저희 은행 앱을 쓰시면 됩니다. 쓰기 쉽고 수수료도 없습니다.", "vi": "Chị dùng ứng dụng của ngân hàng chúng tôi là được. Dễ dùng và không mất phí."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u6-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "체크 카드를 ___ 먼저 계좌를 만들어야 해요.", "sentenceVi": "Muốn nhận thẻ ghi nợ thì trước tiên phải mở tài khoản.", "options": ["받으려면", "받려면", "받아서", "받다가"], "answer": 0, "explanation": "“Muốn … thì phải …” là -(으)려면. 받다 có patchim → 받으려면."},
+  {"id": "s3u6-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "제가 신청서를 ___ 친구가 번호표를 뽑았어요.", "sentenceVi": "Trong lúc tôi điền đơn, bạn tôi đã lấy phiếu số.", "options": ["쓰는 동안", "쓰면서", "쓰려고", "쓰려면"], "answer": 0, "explanation": "Hai vế khác chủ ngữ (제가 / 친구가) và diễn ra cùng khoảng thời gian → 쓰는 동안. -(으)면서 chỉ dùng khi cùng chủ ngữ."},
+  {"id": "s3u6-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "카드가 있으면 돈을 많이 ___ 쉬워요.", "sentenceVi": "Có thẻ thì dễ tiêu nhiều tiền.", "options": ["쓰기", "쓰는", "쓰고", "써서"], "answer": 0, "explanation": "“Dễ …” là V-기 쉽다 → 쓰기 쉬워요."},
+  {"id": "s3u6-e4", "type": "match", "skill": "reading", "prompt": "Nối từ ngân hàng với nghĩa tiếng Việt.", "pairs": [{"ko": "환율", "vi": "tỷ giá"}, {"ko": "이자", "vi": "tiền lãi"}, {"ko": "수수료", "vi": "phí dịch vụ"}, {"ko": "대출", "vi": "khoản vay"}, {"ko": "현금", "vi": "tiền mặt"}], "explanation": "환율 là tỷ giá, 이자 là tiền lãi, 수수료 là phí dịch vụ, 대출 là khoản vay, 현금 là tiền mặt."},
+  {"id": "s3u6-e5", "type": "reading", "skill": "reading", "prompt": "Đọc hướng dẫn và chọn ý đúng.", "passage": "저희 은행을 찾아 주셔서 감사합니다. 은행에 오시면 먼저 번호표를 뽑아 주세요. 기다리시는 동안 신청서를 작성하시면 더 빨리 끝낼 수 있습니다. 해외로 송금하려면 신분증을 가지고 5번 창구로 가시면 됩니다. 현금을 찾으시는 분은 창구에 가실 필요가 없습니다. 기계를 이용하세요.", "passageVi": "Cảm ơn quý khách đã đến với ngân hàng chúng tôi. Khi đến ngân hàng, trước tiên xin lấy phiếu số. Trong lúc chờ, nếu điền đơn thì có thể xong việc nhanh hơn. Muốn chuyển tiền ra nước ngoài, quý khách mang giấy tờ tùy thân đến quầy số 5. Quý khách rút tiền mặt không cần đến quầy. Xin hãy dùng máy.", "question": "Người muốn gửi tiền về Việt Nam phải làm gì?", "options": ["Mang giấy tờ tùy thân đến quầy số 5", "Dùng máy rút tiền", "Gọi điện cho ngân hàng", "Mở thẻ tín dụng"], "answer": 0, "explanation": "해외로 송금하려면 신분증을 가지고 5번 창구로 가시면 됩니다 → mang giấy tờ tùy thân đến quầy số 5. Máy dành cho người rút tiền mặt."},
+  {"id": "s3u6-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và trả lời câu hỏi.", "passage": "저는 한국에 온 지 1년이 됐습니다. 처음에는 신용 카드를 써서 돈이 얼마나 나가는지 알기 어려웠습니다. 그래서 지금은 체크 카드만 씁니다. 체크 카드는 통장에 있는 돈만 쓸 수 있어서 절약하기 쉽습니다. 한국에서 사는 동안 천만 원을 저축할 생각입니다. 돈을 많이 저축하려면 매일 쓴 돈을 적는 게 좋습니다.", "passageVi": "Tôi đến Hàn Quốc được một năm rồi. Lúc đầu tôi dùng thẻ tín dụng nên khó biết mình tiêu hết bao nhiêu. Vì vậy bây giờ tôi chỉ dùng thẻ ghi nợ. Thẻ ghi nợ chỉ dùng được số tiền có trong tài khoản nên dễ tiết kiệm. Trong thời gian sống ở Hàn Quốc, tôi định để dành mười triệu won. Muốn để dành được nhiều tiền thì nên ghi lại số tiền đã tiêu mỗi ngày.", "question": "Vì sao bây giờ người viết chỉ dùng thẻ ghi nợ?", "options": ["Vì dễ tiết kiệm hơn", "Vì không mở được thẻ tín dụng", "Vì được trả lãi cao", "Vì muốn vay tiền"], "answer": 0, "explanation": "체크 카드는 통장에 있는 돈만 쓸 수 있어서 절약하기 쉽습니다 → dùng thẻ ghi nợ vì dễ tiết kiệm."},
+  {"id": "s3u6-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn ý đúng.", "audio": "이 비밀번호는 다른 사람이 알기 쉬워요. 다른 번호로 바꾸세요.", "voice": "male", "options": ["Nên đổi mật khẩu khác", "Nên viết mật khẩu ra giấy", "Mật khẩu này rất an toàn", "Mật khẩu này khó nhớ"], "answer": 0, "explanation": "다른 사람이 알기 쉬워요 = người khác dễ biết, vì vậy được khuyên 다른 번호로 바꾸세요 (đổi số khác)."},
+  {"id": "s3u6-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "돈을 바꾸려면 어디로 가야 돼요?", "voice": "female", "options": ["2번 창구로 가시면 돼요.", "돈을 벌써 바꿨어요.", "오늘 환율이 좋아요.", "한 시간 동안 기다렸어요."], "answer": 0, "explanation": "Câu hỏi là “Muốn đổi tiền thì phải đi đâu ạ?” → chỉ chỗ: 2번 창구로 가시면 돼요."},
+  {"id": "s3u6-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "기다리는 동안 커피를 한 잔 마셨어요.", "voice": "female", "words": ["기다리는", "동안", "커피를", "한", "잔", "마셨어요."], "translation": "Trong lúc chờ tôi đã uống một cốc cà phê.", "explanation": "V-는 동안 đứng đầu câu nêu khoảng thời gian. 한 잔 đứng sau danh từ 커피를."},
+  {"id": "s3u6-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "해외로 송금하려면 신분증을 꼭 가져오세요.", "voice": "male", "words": ["해외로", "송금하려면", "신분증을", "꼭", "가져오세요."], "translation": "Muốn chuyển tiền ra nước ngoài, nhớ mang theo giấy tờ tùy thân.", "explanation": "송금하려면 nêu mục đích, vế sau 신분증을 꼭 가져오세요 nêu việc cần làm."}
+ ]
+}

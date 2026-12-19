@@ -1,6 +1,6 @@
 # 🇰🇷 Korean Master – Ứng dụng luyện tiếng Hàn cho người Việt
 
-Ứng dụng web học tiếng Hàn theo lộ trình 4 cấp độ, mỗi cấp 20 bài. Hiện có nội dung đầy đủ cho Sơ cấp 1, bài 1–5; các bài còn lại là khung lộ trình.
+Ứng dụng web học tiếng Hàn theo lộ trình 4 cấp độ, mỗi cấp 20 bài. Đủ nội dung cả 80 bài. Thứ tự chủ đề và ngữ pháp theo *Tiếng Hàn tổng hợp dành cho người Việt Nam*, bổ sung từ *서울대 한국어* và *세종한국어*; câu ví dụ, hội thoại và bài tập tự biên soạn. Mỗi bài là một file trong `src/data/units/`, kiểm tra bằng `node scripts/check-units.mjs`.
 
 ## ✨ Tính năng chính
 - **Lộ trình 4 cấp độ** (Sơ cấp 1–2, Trung cấp 3–4), mỗi bài học gồm 4 tab:

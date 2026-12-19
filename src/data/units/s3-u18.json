@@ -1,0 +1,113 @@
+{
+ "vocab": [
+  {"ko": "전통", "vi": "truyền thống", "roman": "jeontong", "note": "전통 = truyền thống (từ Hán Hàn). 전통 음식, 전통 음악, 전통문화.", "example": "한국의 전통 음악을 들어 봤어요?", "exampleVi": "Bạn đã nghe nhạc truyền thống Hàn Quốc bao giờ chưa?"},
+  {"ko": "조상", "vi": "tổ tiên", "roman": "josang", "example": "이 집은 조상들이 살던 집이에요.", "exampleVi": "Đây là ngôi nhà tổ tiên từng sống."},
+  {"ko": "한옥", "vi": "nhà truyền thống Hàn Quốc", "roman": "hanok", "note": "[하녹]", "example": "한옥에서 하룻밤 자 봤어요.", "exampleVi": "Tôi đã thử ngủ một đêm ở nhà truyền thống Hàn Quốc."},
+  {"ko": "온돌", "vi": "hệ thống sưởi sàn ondol", "roman": "ondol", "note": "Hơi nóng làm ấm sàn nhà từ bên dưới.", "example": "온돌 덕분에 겨울에도 바닥이 따뜻해요.", "exampleVi": "Nhờ hệ thống sưởi sàn mà mùa đông sàn nhà vẫn ấm."},
+  {"ko": "마당", "vi": "sân nhà", "roman": "madang", "example": "아이들이 마당에서 놀고 있어요.", "exampleVi": "Bọn trẻ đang chơi ngoài sân."},
+  {"ko": "궁궐", "vi": "cung điện", "roman": "gunggwol", "note": "경복궁, 창덕궁 ở Seoul là các cung điện thời Joseon.", "example": "주말에 궁궐을 구경했어요.", "exampleVi": "Cuối tuần tôi đã đi tham quan cung điện."},
+  {"ko": "민속촌", "vi": "làng văn hóa dân gian", "roman": "minsokchon", "note": "민속 = dân tục, phong tục dân gian; 촌 = thôn, làng (từ Hán Hàn).", "example": "민속촌에 가면 옛날 집을 볼 수 있어요.", "exampleVi": "Đến làng văn hóa dân gian thì có thể xem nhà thời xưa."},
+  {"ko": "탈춤", "vi": "múa mặt nạ", "roman": "talchum", "note": "탈 = mặt nạ, 춤 = điệu múa.", "example": "탈춤 공연이 아주 재미있었어요.", "exampleVi": "Buổi biểu diễn múa mặt nạ rất thú vị."},
+  {"ko": "판소리", "vi": "hát kể chuyện truyền thống pansori", "roman": "pansori", "note": "Một người hát kể chuyện, một người đánh trống đệm.", "example": "판소리를 들으면서 눈물이 났어요.", "exampleVi": "Nghe pansori mà tôi rơi nước mắt."},
+  {"ko": "사물놀이", "vi": "hòa tấu bốn nhạc cụ gõ truyền thống", "roman": "samullori", "note": "[사물로리]. 사물 = bốn nhạc cụ: 꽹과리, 징, 장구, 북.", "example": "축제에서 사물놀이 공연을 봤어요.", "exampleVi": "Tôi đã xem biểu diễn nhạc gõ truyền thống ở lễ hội."},
+  {"ko": "부채", "vi": "cái quạt tay", "roman": "buchae", "note": "부채춤 = múa quạt.", "example": "친구에게 전통 부채를 선물했어요.", "exampleVi": "Tôi đã tặng bạn chiếc quạt truyền thống."},
+  {"ko": "도자기", "vi": "đồ gốm sứ", "roman": "dojagi", "example": "직접 만든 도자기에 이름을 썼어요.", "exampleVi": "Tôi đã viết tên lên món đồ gốm tự tay làm."},
+  {"ko": "축제", "vi": "lễ hội", "roman": "chukje", "note": "[축쩨]", "example": "가을에는 여러 도시에서 축제를 해요.", "exampleVi": "Vào mùa thu nhiều thành phố tổ chức lễ hội."},
+  {"ko": "볼거리", "vi": "thứ đáng xem, cảnh để xem", "roman": "bolgeori", "note": "[볼꺼리]. Tương tự: 먹을거리 (đồ ăn).", "example": "그 도시에는 볼거리가 많아요.", "exampleVi": "Thành phố đó có nhiều thứ đáng xem."},
+  {"ko": "관람하다", "vi": "xem (biểu diễn, triển lãm), tham quan", "roman": "gwallamhada", "note": "[괄람하다]. Trang trọng hơn 보다, 구경하다.", "example": "박물관은 무료로 관람할 수 있습니다.", "exampleVi": "Có thể tham quan bảo tàng miễn phí."},
+  {"ko": "체험하다", "vi": "trải nghiệm", "roman": "cheheomhada", "note": "체험 = thể nghiệm (từ Hán Hàn).", "example": "외국인들이 김치 만들기를 체험했어요.", "exampleVi": "Các bạn nước ngoài đã trải nghiệm làm kimchi."},
+  {"ko": "입히다", "vi": "mặc (quần áo) cho ai", "roman": "ipida", "note": "[이피다]. Sai khiến của 입다 (mặc).", "example": "명절에 아이에게 한복을 입혔어요.", "exampleVi": "Ngày lễ tôi mặc hanbok cho con."},
+  {"ko": "신기하다", "vi": "lạ và thú vị, kỳ diệu", "roman": "singihada", "example": "처음 보는 전통 놀이가 신기했어요.", "exampleVi": "Trò chơi truyền thống lần đầu thấy thật lạ và thú vị."}
+ ],
+ "grammar": [
+  {
+   "pattern": "Sai khiến: V + 이/히/리/기/우, V + 게 하다",
+   "meaning": "Làm cho ..., cho (ai) ..., bắt/để (ai) ...",
+   "explanation": "Câu sai khiến nói rằng chủ ngữ làm cho người hay vật khác thực hiện hành động hoặc rơi vào trạng thái nào đó. Cách thứ nhất là thêm 이/히/리/기/우 vào một số động từ nhất định, phải học thuộc từng từ; thường là chủ ngữ trực tiếp ra tay: 아이에게 옷을 입히다 (mặc áo cho con). Cách thứ hai là V + 게 하다, dùng được với hầu hết động từ, nghĩa là bảo, bắt, cho phép người đó tự làm: 아이에게 옷을 입게 하다 (bảo con tự mặc áo). Người bị sai khiến đi với 에게/한테, hoặc 을/를 nếu động từ gốc không có tân ngữ: 아기를 재우다. Một số từ như 보이다 có dạng sai khiến giống bị động, phải dựa vào 을/를 hay 이/가 để phân biệt.",
+   "rules": [
+    {"condition": "Nhóm 이 / 히", "form": "V + 이다 / 히다", "sample": "먹다 → 먹이다, 끓다 → 끓이다 / 입다 → 입히다, 앉다 → 앉히다"},
+    {"condition": "Nhóm 리 / 기", "form": "V + 리다 / 기다", "sample": "알다 → 알리다, 울다 → 울리다 / 신다 → 신기다, 웃다 → 웃기다"},
+    {"condition": "Nhóm 우", "form": "V + 우다", "sample": "자다 → 재우다, 깨다 → 깨우다, 타다 → 태우다"},
+    {"condition": "Mọi động từ", "form": "V + 게 하다", "sample": "쉬다 → 쉬게 하다, 공부하다 → 공부하게 하다"}
+   ],
+   "mistakes": [
+    "❌ 엄마가 아기를 잤어요. → ✅ 엄마가 아기를 재웠어요. (Ru cho con ngủ là 재우다, không phải 자다.)",
+    "❌ 엄마가 아이를 방을 청소하게 했어요. → ✅ 엄마가 아이에게 방을 청소하게 했어요. (Đã có tân ngữ 방을 thì người bị sai khiến nên dùng 에게.)",
+    "❌ 동생이 저를 웃었어요. → ✅ 동생이 저를 웃겼어요. (Làm cho ai cười là 웃기다.)"
+   ],
+   "examples": [
+    {"ko": "어머니가 아기에게 우유를 먹였어요.", "vi": "Mẹ cho em bé uống sữa."},
+    {"ko": "아침 여섯 시에 저를 깨워 주세요.", "vi": "Hãy đánh thức tôi lúc sáu giờ sáng."},
+    {"ko": "선생님은 학생들에게 한국어로 말하게 하셨어요.", "vi": "Cô giáo yêu cầu học sinh nói bằng tiếng Hàn."}
+   ]
+  },
+  {
+   "pattern": "N만 하다",
+   "meaning": "Bằng cỡ N, to/nhỏ ngang N",
+   "explanation": "So sánh độ lớn hoặc mức độ của một thứ với một thứ khác quen thuộc, nghĩa là hai thứ ngang nhau. Khi bổ nghĩa cho danh từ thì dùng N만 한: 주먹만 한 사과 (quả táo to bằng nắm tay). 만 viết liền với danh từ, còn 하다 viết cách. Khác với N처럼 (giống như, nói về kiểu dáng, tính chất), N보다 (so hơn kém) và V-(으)ㄹ 만하다 (đáng để làm). Cũng đừng nhầm với 만 nghĩa là “chỉ”.",
+   "rules": [
+    {"condition": "Cuối câu", "form": "N만 하다", "sample": "주먹만 해요, 방만 해요"},
+    {"condition": "Bổ nghĩa cho danh từ", "form": "N만 한 N", "sample": "손바닥만 한 책, 집채만 한 바위"},
+    {"condition": "Phủ định: không bằng", "form": "N만 못하다", "sample": "건강이 예전만 못해요. (Sức khỏe không bằng trước.)"}
+   ],
+   "mistakes": [
+    "❌ 수박이 농구공만 커요. → ✅ 수박이 농구공만 해요. (Bản thân 하다 đã mang nghĩa “cỡ bằng”, không thêm 크다.)",
+    "❌ 주먹만 하는 사과 → ✅ 주먹만 한 사과. (Định ngữ là 한.)",
+    "❌ 방이 운동장 만 해요. → ✅ 방이 운동장만 해요. (만 viết liền với danh từ.)"
+   ],
+   "examples": [
+    {"ko": "이 부채는 손바닥만 해요.", "vi": "Cái quạt này chỉ bằng bàn tay."},
+    {"ko": "농구공만 한 수박을 샀어요.", "vi": "Tôi đã mua quả dưa hấu to bằng quả bóng rổ."},
+    {"ko": "동생 키가 벌써 저만 해요.", "vi": "Em tôi đã cao bằng tôi rồi."}
+   ]
+  },
+  {
+   "pattern": "N(으)로 유명하다",
+   "meaning": "Nổi tiếng về / nhờ N",
+   "explanation": "Chủ ngữ là nơi chốn, người hay vật nổi tiếng; N trước (으)로 là lý do làm cho nó nổi tiếng. Khi bổ nghĩa cho danh từ thì dùng N(으)로 유명한 N: 도자기로 유명한 도시. Nếu chính N nổi tiếng thì chỉ cần N이/가 유명하다: 전주는 비빔밥이 유명해요 cũng đúng, nghĩa là ở Jeonju thì món bibimbap nổi tiếng.",
+   "rules": [
+    {"condition": "Danh từ không có patchim hoặc có patchim ㄹ", "form": "N로 유명하다", "sample": "도자기 → 도자기로, 쌀 → 쌀로"},
+    {"condition": "Danh từ có patchim khác", "form": "N으로 유명하다", "sample": "비빔밥 → 비빔밥으로, 탈춤 → 탈춤으로"},
+    {"condition": "Bổ nghĩa cho danh từ", "form": "N(으)로 유명한 N", "sample": "바다로 유명한 도시"}
+   ],
+   "mistakes": [
+    "❌ 전주는 비빔밥에 유명해요. → ✅ 전주는 비빔밥으로 유명해요. (Lý do nổi tiếng dùng (으)로.)",
+    "❌ 이천은 쌀으로 유명해요. → ✅ 이천은 쌀로 유명해요. (Patchim ㄹ đi với 로.)",
+    "❌ 도자기로 유명하는 도시 → ✅ 도자기로 유명한 도시. (유명하다 là tính từ nên định ngữ là 유명한.)"
+   ],
+   "examples": [
+    {"ko": "안동은 탈춤으로 유명해요.", "vi": "Andong nổi tiếng về múa mặt nạ."},
+    {"ko": "이천은 쌀과 도자기로 유명해요.", "vi": "Icheon nổi tiếng về gạo và gốm sứ."},
+    {"ko": "하롱베이는 아름다운 경치로 유명한 곳이에요.", "vi": "Vịnh Hạ Long là nơi nổi tiếng về cảnh đẹp."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Một ngày ở làng dân gian",
+  "context": "Eun-ji dẫn Khải đi tham quan Làng dân gian Hàn Quốc ở Yongin.",
+  "speakers": {"A": {"name": "Eun-ji", "nameKo": "은지", "gender": "female"}, "B": {"name": "Khải", "nameKo": "카이", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "카이 씨, 여기가 한국민속촌이에요. 조상들이 살던 집을 볼 수 있어요.", "vi": "Khải này, đây là Làng dân gian Hàn Quốc. Ở đây có thể xem những ngôi nhà mà tổ tiên từng sống."},
+   {"speaker": "B", "ko": "와, 볼거리가 정말 많네요. 저 아이 좀 보세요. 한복이 참 귀여워요.", "vi": "Ồ, nhiều thứ đáng xem thật. Nhìn em bé kia kìa. Bộ hanbok dễ thương quá."},
+   {"speaker": "A", "ko": "엄마가 한복을 예쁘게 입혔네요.", "vi": "Mẹ em ấy mặc hanbok cho con đẹp thật."},
+   {"speaker": "B", "ko": "마당에 있는 저 도자기는 뭐예요? 크기가 어린아이만 해요.", "vi": "Món đồ gốm ngoài sân kia là gì vậy? Nó to bằng cả một đứa trẻ."},
+   {"speaker": "A", "ko": "김치나 간장을 넣던 항아리예요. 옛날에는 집집마다 있었어요.", "vi": "Đó là cái chum để đựng kimchi hoặc nước tương. Ngày xưa nhà nào cũng có."},
+   {"speaker": "B", "ko": "신기하네요. 여기에서 도자기도 만들어 볼 수 있어요?", "vi": "Thú vị thật. Ở đây có được làm thử đồ gốm không?"},
+   {"speaker": "A", "ko": "네, 하지만 도자기로 유명한 곳은 이천이에요. 다음에 같이 체험하러 가요.", "vi": "Có, nhưng nơi nổi tiếng về gốm sứ là Icheon. Lần sau chúng mình cùng đi trải nghiệm nhé."},
+   {"speaker": "B", "ko": "좋아요. 그런데 탈춤 공연은 몇 시에 시작해요? 선생님이 수업 시간에 탈춤을 배우게 하셔서 꼭 보고 싶었어요.", "vi": "Được đấy. Mà buổi biểu diễn múa mặt nạ mấy giờ bắt đầu? Thầy cho học múa mặt nạ trong giờ học nên tôi rất muốn xem."},
+   {"speaker": "A", "ko": "두 시에 시작해요. 공연을 보고 나서 비빔밥을 먹을까요?", "vi": "Hai giờ bắt đầu. Xem biểu diễn xong mình ăn bibimbap nhé?"}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u18-e1", "type": "fill", "skill": "reading", "prompt": "Chọn động từ đúng để điền vào chỗ trống.", "sentence": "축제 날 어머니가 아이에게 한복을 ___.", "sentenceVi": "Vào ngày lễ hội, người mẹ đã mặc hanbok cho con.", "options": ["입었어요", "입혔어요", "입어 봤어요", "입으려고 했어요"], "answer": 1, "explanation": "Mặc cho người khác (아이에게) → dạng sai khiến 입히다: 입혔어요. 입었어요 là tự mình mặc."},
+  {"id": "s3u18-e2", "type": "fill", "skill": "reading", "prompt": "Chọn phần còn thiếu để hoàn thành câu.", "sentence": "시장에서 주먹___ 사과를 팔고 있었어요.", "sentenceVi": "Ở chợ người ta bán những quả táo to bằng nắm tay.", "options": ["보다", "으로", "만 하는", "만 한"], "answer": 3, "explanation": "So sánh ngang cỡ và bổ nghĩa cho danh từ: N만 한 N → 주먹만 한 사과."},
+  {"id": "s3u18-e3", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "안동은 탈춤___ 유명한 도시예요.", "sentenceVi": "Andong là thành phố nổi tiếng về múa mặt nạ.", "options": ["으로", "로", "에게", "을"], "answer": 0, "explanation": "Lý do nổi tiếng: N(으)로 유명하다. 탈춤 có patchim ㅁ → 탈춤으로."},
+  {"id": "s3u18-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "탈춤", "vi": "múa mặt nạ"}, {"ko": "도자기", "vi": "đồ gốm sứ"}, {"ko": "부채", "vi": "cái quạt tay"}, {"ko": "궁궐", "vi": "cung điện"}, {"ko": "조상", "vi": "tổ tiên"}], "explanation": "탈 (mặt nạ) + 춤 (điệu múa) → 탈춤. 조상 là tổ tiên, 궁궐 là nơi vua ở."},
+  {"id": "s3u18-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "한옥은 한국의 전통 집입니다. 한옥에는 온돌이 있어서 겨울에도 바닥이 따뜻합니다. 여름에는 바람이 잘 들어와서 시원합니다. 전주는 한옥 마을로 유명합니다. 이 마을에는 한복을 빌려주는 가게가 많아서 한복을 입고 사진을 찍을 수 있습니다. 한옥에서 하룻밤 자는 체험도 할 수 있습니다.", "passageVi": "Hanok là nhà truyền thống của Hàn Quốc. Hanok có hệ thống sưởi sàn nên mùa đông sàn nhà vẫn ấm. Mùa hè gió vào nhiều nên mát. Jeonju nổi tiếng về làng hanok. Trong làng có nhiều cửa hàng cho thuê hanbok nên có thể mặc hanbok chụp ảnh. Cũng có thể trải nghiệm ngủ một đêm trong nhà hanok.", "question": "Nội dung nào đúng với đoạn văn?", "options": ["Hanok chỉ ấm vào mùa hè", "Không được ngủ lại trong hanok", "Jeonju nổi tiếng về làng hanok", "Phải tự mang hanbok đến làng"], "answer": 2, "explanation": "“전주는 한옥 마을로 유명합니다.” Trong làng có chỗ cho thuê hanbok và được ngủ lại trong hanok."},
+  {"id": "s3u18-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "지난 토요일에 우리 반은 이천 도자기 축제에 갔어요. 선생님은 우리에게 도자기를 직접 만들게 하셨어요. 저는 손바닥만 한 작은 컵을 만들었어요. 생각보다 어려웠지만 정말 신기했어요. 오후에는 사물놀이 공연도 관람했어요. 컵은 한 달 후에 집으로 보내 준다고 해요.", "passageVi": "Thứ Bảy tuần trước, lớp tôi đến lễ hội gốm sứ Icheon. Cô giáo cho chúng tôi tự tay làm đồ gốm. Tôi đã làm một chiếc cốc nhỏ bằng bàn tay. Khó hơn tôi nghĩ nhưng thật sự thú vị. Buổi chiều chúng tôi còn xem biểu diễn nhạc gõ truyền thống. Nghe nói một tháng sau họ sẽ gửi cốc về nhà.", "question": "Người viết đã làm gì ở lễ hội?", "options": ["Làm một chiếc cốc nhỏ", "Mua một chiếc cốc to", "Biểu diễn nhạc gõ", "Mang chiếc cốc về nhà ngay"], "answer": 0, "explanation": "“손바닥만 한 작은 컵을 만들었어요” → làm chiếc cốc nhỏ bằng bàn tay. Nhạc gõ thì chỉ xem, còn cốc một tháng sau mới nhận."},
+  {"id": "s3u18-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nội dung đúng.", "audio": "아버지가 저를 매일 아침 여섯 시에 깨워 주세요.", "voice": "female", "options": ["Tôi đánh thức bố mỗi sáng", "Bố thức dậy lúc bảy giờ", "Bố đưa tôi đi học mỗi sáng", "Bố đánh thức tôi mỗi sáng"], "answer": 3, "explanation": "깨우다 (đánh thức) là sai khiến của 깨다. Chủ ngữ là 아버지가, người được đánh thức là 저를."},
+  {"id": "s3u18-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết vật được nói đến to bằng cái gì.", "audio": "어제 농구공만 한 수박을 샀어요.", "voice": "male", "options": ["Bằng nắm tay", "Bằng quả bóng rổ", "Bằng cái đầu", "Bằng đứa trẻ"], "answer": 1, "explanation": "농구공만 한 수박 = quả dưa hấu to bằng quả bóng rổ."},
+  {"id": "s3u18-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "이 도시는 전통 축제로 유명한 곳이에요.", "voice": "female", "words": ["이", "도시는", "전통", "축제로", "유명한", "곳이에요."], "translation": "Thành phố này là nơi nổi tiếng về lễ hội truyền thống.", "explanation": "N(으)로 유명한 + N: 축제로 유명한 곳."},
+  {"id": "s3u18-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "선생님이 학생들에게 책을 읽게 하셨어요.", "voice": "male", "words": ["선생님이", "학생들에게", "책을", "읽게", "하셨어요."], "translation": "Thầy giáo yêu cầu học sinh đọc sách.", "explanation": "Người sai khiến 이/가 + người làm 에게 + tân ngữ 을/를 + V게 하다."}
+ ]
+}

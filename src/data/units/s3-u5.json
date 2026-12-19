@@ -1,0 +1,88 @@
+{
+ "vocab": [
+  {"ko": "재료", "vi": "nguyên liệu", "roman": "jaeryo", "note": "Hán Việt: tài liệu, nhưng nghĩa ở đây là nguyên liệu.", "example": "먼저 요리 재료를 준비하세요.", "exampleVi": "Trước tiên hãy chuẩn bị nguyên liệu nấu ăn."},
+  {"ko": "썰다", "vi": "thái, xắt", "roman": "sseolda", "note": "Thân từ ㄹ: 써는, 썹니다.", "example": "당근을 작게 썰었어요.", "exampleVi": "Tôi đã thái nhỏ cà rốt."},
+  {"ko": "볶다", "vi": "xào, rang", "roman": "bokda", "note": "[복따]; 볶아요 [보까요].", "example": "김치볶음밥을 만들려고 김치를 볶았어요.", "exampleVi": "Tôi xào kim chi để làm cơm rang kim chi."},
+  {"ko": "끓이다", "vi": "đun sôi, nấu (canh, mì)", "roman": "kkeurida", "note": "[끄리다] – ㅎ không đọc.", "example": "라면을 끓여서 동생과 같이 먹었어요.", "exampleVi": "Tôi nấu mì rồi ăn cùng em."},
+  {"ko": "굽다", "vi": "nướng", "roman": "gupda", "note": "[굽따]. Bất quy tắc ㅂ: 구워요.", "example": "마당에서 고기를 구워 먹었어요.", "exampleVi": "Chúng tôi nướng thịt ăn ở ngoài sân."},
+  {"ko": "튀기다", "vi": "chiên ngập dầu, rán giòn", "roman": "twigida", "example": "닭고기를 기름에 튀겼어요.", "exampleVi": "Tôi đã chiên gà trong dầu."},
+  {"ko": "찌다", "vi": "hấp", "roman": "jjida", "example": "만두를 10분쯤 찌세요.", "exampleVi": "Hãy hấp bánh há cảo khoảng 10 phút."},
+  {"ko": "섞다", "vi": "trộn", "roman": "seokda", "note": "[석따]; 섞어요 [서꺼요].", "example": "간장과 설탕을 잘 섞으세요.", "exampleVi": "Hãy trộn đều xì dầu và đường."},
+  {"ko": "양념", "vi": "gia vị, nước xốt ướp", "roman": "yangnyeom", "example": "고기에 양념을 넣고 한 시간 기다리세요.", "exampleVi": "Cho gia vị vào thịt rồi đợi một tiếng."},
+  {"ko": "간장", "vi": "xì dầu, nước tương", "roman": "ganjang", "example": "불고기는 간장으로 양념해요.", "exampleVi": "Bulgogi được ướp bằng xì dầu."},
+  {"ko": "참기름", "vi": "dầu mè", "roman": "chamgireum", "example": "마지막에 참기름을 조금 넣어요.", "exampleVi": "Cuối cùng cho thêm một ít dầu mè."},
+  {"ko": "소금", "vi": "muối", "roman": "sogeum", "example": "국이 싱거우면 소금을 넣으세요.", "exampleVi": "Nếu canh nhạt thì cho thêm muối."},
+  {"ko": "마늘", "vi": "tỏi", "roman": "maneul", "example": "한국 음식에는 마늘이 많이 들어가요.", "exampleVi": "Món Hàn cho nhiều tỏi."},
+  {"ko": "냄비", "vi": "nồi", "roman": "naembi", "example": "냄비에 물을 넣고 끓이세요.", "exampleVi": "Cho nước vào nồi rồi đun sôi."},
+  {"ko": "프라이팬", "vi": "chảo", "roman": "peuraipaen", "example": "프라이팬에 기름을 조금 넣으세요.", "exampleVi": "Hãy cho một ít dầu vào chảo."},
+  {"ko": "타다", "vi": "cháy, khét", "roman": "tada", "note": "Cùng cách viết với 타다 (đi, lên xe).", "example": "생선이 타서 이상한 냄새가 나요.", "exampleVi": "Cá bị cháy nên có mùi lạ."},
+  {"ko": "익다", "vi": "chín", "roman": "ikda", "note": "[익따]; 익었어요 [이거써요].", "example": "고기가 다 익었으니까 드세요.", "exampleVi": "Thịt chín rồi, mời anh chị ăn."},
+  {"ko": "싱겁다", "vi": "nhạt", "roman": "singgeopda", "note": "[싱겁따]. Bất quy tắc ㅂ: 싱거워요. Trái nghĩa: 짜다.", "example": "찌개가 좀 싱거워요.", "exampleVi": "Món canh hầm hơi nhạt."}
+ ],
+ "grammar": [
+  {"pattern": "V-고 나서", "meaning": "sau khi (làm xong) …", "explanation": "Nhấn mạnh rằng hành động trước đã hoàn tất rồi hành động sau mới diễn ra. Nghĩa gần với -(으)ㄴ 후에 và -(으)ㄴ 다음에. So với -고 đơn thuần, -고 나서 nói rõ ý “xong hẳn”. Chỉ đi với động từ. Trước 고 không chia thì; thì thể hiện ở cuối câu. Động từ di chuyển mà hành động sau xảy ra tại nơi vừa đến thì dùng -아/어서: 시장에 가서 샀어요.", "rules": [
+   {"condition": "Thân động từ có hay không có patchim", "form": "V + 고 나서", "sample": "먹다 → 먹고 나서, 끝내다 → 끝내고 나서"},
+   {"condition": "Động từ ㄹ, ㅂ, ㄷ", "form": "giữ nguyên thân từ + 고 나서", "sample": "썰다 → 썰고 나서, 굽다 → 굽고 나서, 듣다 → 듣고 나서"},
+   {"condition": "Câu quá khứ", "form": "V + 고 나서 … 았/었어요", "sample": "먹고 나서 이를 닦았어요"}
+  ], "mistakes": [
+   "❌ 밥을 먹었고 나서 커피를 마셨어요. → ✅ 밥을 먹고 나서 커피를 마셨어요. (không chia quá khứ trước 고)",
+   "❌ 바쁘고 나서 쉬었어요. → ✅ 일을 끝내고 나서 쉬었어요. (chỉ dùng với động từ)"
+  ], "examples": [
+   {"ko": "채소를 씻고 나서 작게 썰어 주세요.", "vi": "Rửa rau xong thì hãy thái nhỏ."},
+   {"ko": "고기를 볶고 나서 간장을 넣었어요.", "vi": "Xào thịt xong tôi cho xì dầu vào."},
+   {"ko": "밥을 먹고 나서 같이 설거지해요.", "vi": "Ăn cơm xong mình cùng rửa bát nhé."}
+  ]},
+  {"pattern": "V-다가", "meaning": "đang … thì …", "explanation": "Diễn tả một hành động đang diễn ra thì dừng lại hoặc chuyển sang hành động khác, cũng dùng khi đang làm thì một việc bất ngờ xảy ra. Hai vế thường có cùng chủ ngữ. Trong lời nói có thể rút thành -다. Khác với -(으)면서 (hai việc song song), -다가 cho thấy việc trước bị ngắt quãng. Nếu hành động trước đã xong rồi mới đổi sang việc khác, dùng -았/었다가: 불을 켰다가 껐어요.", "rules": [
+   {"condition": "Đang làm thì chuyển việc", "form": "V + 다가", "sample": "먹다 → 먹다가, 만들다 → 만들다가"},
+   {"condition": "Dạng rút gọn trong lời nói", "form": "V + 다", "sample": "요리하다 전화를 받았어요"},
+   {"condition": "Việc trước đã xong rồi đổi ngược lại", "form": "V + 았/었다가", "sample": "넣다 → 넣었다가, 가다 → 갔다가"}
+  ], "mistakes": [
+   "❌ 요리하고 있는데다가 손을 다쳤어요. → ✅ 요리하다가 손을 다쳤어요. (gắn 다가 thẳng vào thân động từ)",
+   "❌ 저는 자다가 동생이 나갔어요. → ✅ 제가 잘 때 동생이 나갔어요. (hai chủ ngữ khác nhau thì không dùng -다가 như vậy)"
+  ], "examples": [
+   {"ko": "마늘을 썰다가 손을 다쳤어요.", "vi": "Đang thái tỏi thì tôi bị đứt tay."},
+   {"ko": "요리를 하다가 전화를 받았어요.", "vi": "Đang nấu ăn thì tôi nghe điện thoại."},
+   {"ko": "책을 읽다가 잠이 들었어요.", "vi": "Đang đọc sách thì tôi ngủ thiếp đi."}
+  ]},
+  {"pattern": "N(으)로 (nguyên liệu, công cụ)", "meaning": "bằng …, từ …", "explanation": "(으)로 gắn sau danh từ chỉ nguyên liệu hoặc công cụ để nói làm “bằng gì”. Đây là cùng một trợ từ với (으)로 chỉ hướng và phương tiện đã học. Với nguyên liệu thường đi với 만들다, với công cụ đi với 썰다, 먹다, 쓰다, 자르다. Danh từ kết thúc bằng ㄹ dùng 로 chứ không dùng 으로.", "rules": [
+   {"condition": "Danh từ không có patchim", "form": "N + 로", "sample": "감자 → 감자로, 배추 → 배추로"},
+   {"condition": "Danh từ có patchim ㄹ", "form": "N + 로", "sample": "쌀 → 쌀로, 칼 → 칼로"},
+   {"condition": "Danh từ có patchim khác", "form": "N + 으로", "sample": "젓가락 → 젓가락으로, 콩 → 콩으로"}
+  ], "mistakes": [
+   "❌ 떡은 쌀으로 만들어요. → ✅ 떡은 쌀로 만들어요. (patchim ㄹ dùng 로)",
+   "❌ 숟가락에 밥을 먹어요. → ✅ 숟가락으로 밥을 먹어요. (công cụ dùng (으)로)"
+  ], "examples": [
+   {"ko": "떡은 쌀로 만들어요.", "vi": "Bánh tteok làm từ gạo."},
+   {"ko": "이 칼로 고기를 썰면 돼요.", "vi": "Bạn dùng con dao này thái thịt là được."},
+   {"ko": "두부는 콩으로 만든 음식이에요.", "vi": "Đậu phụ là món làm từ đậu nành."}
+  ]}
+ ],
+ "dialogue": {
+  "title": "Cùng nấu bulgogi",
+  "context": "Sơn đến nhà bạn là So-yeon để học nấu bulgogi. Hai người đang ở trong bếp.",
+  "speakers": {"A": {"name": "So-yeon", "nameKo": "소연", "gender": "female"}, "B": {"name": "Sơn", "nameKo": "선", "gender": "male"}},
+  "lines": [
+   {"speaker": "B", "ko": "소연 씨, 불고기 양념은 뭐로 만들어요?", "vi": "So-yeon ơi, nước ướp bulgogi làm bằng gì?"},
+   {"speaker": "A", "ko": "간장하고 설탕, 마늘, 참기름으로 만들어요. 생각보다 쉬워요.", "vi": "Làm từ xì dầu, đường, tỏi và dầu mè. Dễ hơn bạn nghĩ đấy."},
+   {"speaker": "B", "ko": "그럼 저는 뭘 도와줄까요?", "vi": "Vậy tôi giúp gì được nào?"},
+   {"speaker": "A", "ko": "이 칼로 양파를 좀 썰어 주세요. 양파를 썰고 나서 당근도 썰어 주세요.", "vi": "Bạn dùng con dao này thái hành tây giúp tôi nhé. Thái hành tây xong thì thái cả cà rốt nữa."},
+   {"speaker": "B", "ko": "네. 사실 어제도 혼자 요리를 하다가 손을 조금 다쳤어요.", "vi": "Ừ. Thật ra hôm qua tôi cũng tự nấu ăn rồi bị đứt tay một chút."},
+   {"speaker": "A", "ko": "그래요? 그럼 조심하세요. 양파는 크게 썰어도 돼요.", "vi": "Thế à? Vậy cẩn thận nhé. Hành tây thái to cũng được."},
+   {"speaker": "B", "ko": "다 썰었어요. 이제 고기를 볶으면 되나요?", "vi": "Tôi thái xong hết rồi. Giờ xào thịt được chưa?"},
+   {"speaker": "A", "ko": "네, 고기가 다 익고 나서 채소를 넣으세요. 불이 세면 타니까 약한 불로 하세요.", "vi": "Ừ, thịt chín hẳn rồi hãy cho rau vào. Lửa to sẽ cháy nên bạn để lửa nhỏ nhé."},
+   {"speaker": "B", "ko": "와, 냄새가 정말 좋네요. 빨리 먹고 싶어요.", "vi": "Ôi, thơm quá. Tôi muốn ăn ngay."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u5-e1", "type": "fill", "skill": "reading", "prompt": "Chọn trợ từ đúng để điền vào chỗ trống.", "sentence": "이 과자는 쌀___ 만들었어요.", "sentenceVi": "Loại bánh này làm từ gạo.", "options": ["로", "으로", "에서", "에게"], "answer": 0, "explanation": "Nguyên liệu dùng (으)로. 쌀 có patchim ㄹ nên chọn 로: 쌀로."},
+  {"id": "s3u5-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "영화를 ___ 재미없어서 집에 왔어요.", "sentenceVi": "Đang xem phim thì thấy chán nên tôi bỏ về nhà.", "options": ["보다가", "보려고", "보러"], "answer": 0, "explanation": "Đang xem thì dừng lại giữa chừng và chuyển sang việc khác → 보다가."},
+  {"id": "s3u5-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "손을 깨끗하게 ___ 나서 요리를 시작했어요.", "sentenceVi": "Rửa tay sạch xong tôi mới bắt đầu nấu ăn.", "options": ["씻고", "씻었고", "씻어서", "씻은"], "answer": 0, "explanation": "“Sau khi làm xong” là V-고 나서. Trước 고 không chia quá khứ → 씻고 나서."},
+  {"id": "s3u5-e4", "type": "match", "skill": "reading", "prompt": "Nối động từ nấu ăn với nghĩa tiếng Việt.", "pairs": [{"ko": "볶다", "vi": "xào"}, {"ko": "굽다", "vi": "nướng"}, {"ko": "찌다", "vi": "hấp"}, {"ko": "튀기다", "vi": "chiên ngập dầu"}, {"ko": "썰다", "vi": "thái"}], "explanation": "볶다 là xào, 굽다 là nướng (구워요), 찌다 là hấp, 튀기다 là chiên ngập dầu, 썰다 là thái."},
+  {"id": "s3u5-e5", "type": "reading", "skill": "reading", "prompt": "Đọc công thức nấu ăn và trả lời câu hỏi.", "passage": "김치볶음밥은 제가 자주 만드는 음식입니다. 먼저 김치와 양파를 작게 썹니다. 프라이팬에 기름을 넣고 김치와 양파를 5분쯤 볶습니다. 김치를 볶고 나서 밥을 넣고 잘 섞습니다. 싱거우면 소금 대신에 간장을 조금 넣으세요. 마지막에 참기름을 넣으면 더 맛있습니다.", "passageVi": "Cơm rang kim chi là món tôi hay làm. Trước tiên thái nhỏ kim chi và hành tây. Cho dầu vào chảo rồi xào kim chi và hành tây khoảng 5 phút. Xào kim chi xong thì cho cơm vào và trộn đều. Nếu nhạt thì cho một ít xì dầu thay cho muối. Cuối cùng cho dầu mè vào thì sẽ ngon hơn.", "question": "Khi nào thì cho cơm vào?", "options": ["Sau khi xào xong kim chi", "Trước khi thái hành tây", "Sau khi cho dầu mè", "Cùng lúc với kim chi"], "answer": 0, "explanation": "김치를 볶고 나서 밥을 넣고 → xào kim chi xong mới cho cơm. Dầu mè cho vào cuối cùng."},
+  {"id": "s3u5-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và chọn ý đúng.", "passage": "어제 처음으로 생선을 구웠습니다. 생선을 굽다가 친구의 전화를 받았습니다. 친구와 오래 이야기했는데 부엌에서 이상한 냄새가 났습니다. 빨리 가 봤지만 생선이 다 타서 먹을 수 없었습니다. 그래서 저녁에는 생선 대신에 라면을 끓여 먹었습니다. 다음에는 요리를 다 하고 나서 전화를 해야 할 것 같습니다.", "passageVi": "Hôm qua lần đầu tiên tôi nướng cá. Đang nướng cá thì tôi nghe điện thoại của bạn. Tôi nói chuyện với bạn khá lâu thì trong bếp có mùi lạ. Tôi vội chạy vào xem nhưng cá đã cháy hết, không ăn được. Vì vậy bữa tối tôi nấu mì ăn thay cho cá. Lần sau chắc tôi phải nấu xong xuôi rồi mới gọi điện.", "question": "Vì sao cá bị cháy?", "options": ["Vì người viết mải nói chuyện điện thoại", "Vì người viết ngủ quên", "Vì người viết đi ra ngoài mua mì", "Vì người viết cho quá nhiều dầu"], "answer": 0, "explanation": "생선을 굽다가 친구의 전화를 받았습니다. 친구와 오래 이야기했는데… → cá cháy vì mải nói chuyện điện thoại."},
+  {"id": "s3u5-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn việc phải làm trước tiên.", "audio": "고기에 양념을 넣고 나서 한 시간 기다리세요. 그리고 프라이팬에 볶으세요.", "voice": "female", "options": ["Cho gia vị vào thịt", "Xào thịt", "Đợi một tiếng", "Rửa chảo"], "answer": 0, "explanation": "양념을 넣고 나서 = sau khi cho gia vị. Thứ tự: ướp gia vị → đợi một tiếng → xào."},
+  {"id": "s3u5-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "손을 왜 다쳤어요?", "voice": "male", "options": ["당근을 썰다가 다쳤어요.", "당근으로 만들었어요.", "당근을 썰고 싶어요.", "당근이 아직 안 익었어요."], "answer": 0, "explanation": "Câu hỏi là “Sao bạn bị thương ở tay?”. Câu trả lời: 당근을 썰다가 다쳤어요 (đang thái cà rốt thì bị đứt tay)."},
+  {"id": "s3u5-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "물을 끓이고 나서 라면을 넣으세요.", "voice": "female", "words": ["물을", "끓이고", "나서", "라면을", "넣으세요."], "translation": "Đun sôi nước xong thì cho mì vào.", "explanation": "Việc xảy ra trước đi với -고 나서: 물을 끓이고 나서, sau đó mới đến 라면을 넣으세요."},
+  {"id": "s3u5-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "요리를 하다가 소금이 없어서 시장에 갔어요.", "voice": "male", "words": ["요리를", "하다가", "소금이", "없어서", "시장에", "갔어요."], "translation": "Đang nấu ăn thì hết muối nên tôi đi chợ.", "explanation": "하다가: đang nấu thì dừng lại. 소금이 없어서 nêu lý do, 시장에 갔어요 là việc chuyển sang làm."}
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "vocab": [
+  {"ko": "도시", "vi": "thành phố, đô thị", "roman": "dosi", "note": "都市 = đô thị.", "example": "저는 큰 도시에서 살고 싶어요.", "exampleVi": "Tôi muốn sống ở thành phố lớn."},
+  {"ko": "시골", "vi": "nông thôn, miền quê", "roman": "sigol", "example": "할머니는 시골에서 사세요.", "exampleVi": "Bà tôi sống ở quê."},
+  {"ko": "수도", "vi": "thủ đô", "roman": "sudo", "note": "首都 = thủ đô.", "example": "베트남의 수도는 하노이예요.", "exampleVi": "Thủ đô của Việt Nam là Hà Nội."},
+  {"ko": "인구", "vi": "dân số", "roman": "ingu", "note": "人口 = nhân khẩu. Nói 인구가 많다 / 적다.", "example": "호찌민시는 인구가 많아요.", "exampleVi": "Thành phố Hồ Chí Minh có dân số đông."},
+  {"ko": "건물", "vi": "tòa nhà", "roman": "geonmul", "note": "建物 = kiến vật.", "example": "회사 근처에 높은 건물이 많아요.", "exampleVi": "Gần công ty có nhiều tòa nhà cao."},
+  {"ko": "공기", "vi": "không khí", "roman": "gonggi", "note": "空氣 = không khí.", "example": "산은 공기가 좋아요.", "exampleVi": "Không khí trên núi trong lành."},
+  {"ko": "맑다", "vi": "trong lành, quang đãng", "roman": "makda", "note": "[막따]. Trước nguyên âm: 맑아요 [말가요].", "example": "오늘은 하늘이 맑아요.", "exampleVi": "Hôm nay trời trong xanh."},
+  {"ko": "복잡하다", "vi": "đông đúc, phức tạp", "roman": "bokjapada", "note": "[복짜파다]. 複雜 = phức tạp.", "example": "출근 시간에는 지하철이 복잡해요.", "exampleVi": "Giờ đi làm tàu điện ngầm rất đông."},
+  {"ko": "편리하다", "vi": "tiện lợi", "roman": "pyeollihada", "note": "[펼리하다] – ㄴ + ㄹ thành ㄹㄹ. 便利 = tiện lợi.", "example": "서울은 교통이 편리해요.", "exampleVi": "Giao thông ở Seoul tiện lợi."},
+  {"ko": "발전하다", "vi": "phát triển", "roman": "baljeonhada", "note": "[발쩐하다]. 發展 = phát triển.", "example": "이 도시는 빨리 발전했어요.", "exampleVi": "Thành phố này phát triển nhanh."},
+  {"ko": "변하다", "vi": "thay đổi", "roman": "byeonhada", "note": "變 = biến.", "example": "우리 동네가 많이 변했어요.", "exampleVi": "Khu tôi sống đã thay đổi nhiều."},
+  {"ko": "짓다", "vi": "xây; nấu (cơm); đặt (tên)", "roman": "jitda", "note": "[짇따]. Bất quy tắc ㅅ: 지어요, 지었어요.", "example": "여기에 새 학교를 지을 거예요.", "exampleVi": "Người ta sẽ xây trường mới ở đây."},
+  {"ko": "낫다", "vi": "tốt hơn; khỏi (bệnh)", "roman": "natda", "note": "[낟따]. Bất quy tắc ㅅ: 나아요, 나았어요. Khác với 낮다 (thấp).", "example": "버스보다 지하철이 나아요.", "exampleVi": "Tàu điện ngầm tốt hơn xe buýt."},
+  {"ko": "다리", "vi": "cây cầu", "roman": "dari", "note": "다리 còn có nghĩa là “chân”.", "example": "한강에는 다리가 많아요.", "exampleVi": "Trên sông Hàn có nhiều cầu."},
+  {"ko": "야경", "vi": "cảnh đêm", "roman": "yagyeong", "note": "夜景 = dạ cảnh.", "example": "서울은 야경이 아름다워요.", "exampleVi": "Seoul có cảnh đêm rất đẹp."},
+  {"ko": "동네", "vi": "khu phố, xóm", "roman": "dongne", "example": "우리 동네에는 큰 공원이 있어요.", "exampleVi": "Khu tôi sống có một công viên lớn."}
+ ],
+ "grammar": [
+  {
+   "pattern": "A-아/어지다",
+   "meaning": "Trở nên..., ... dần lên",
+   "explanation": "Gắn vào tính từ để diễn tả sự thay đổi trạng thái theo thời gian. Sau khi gắn, cả cụm trở thành động từ nên chia như động từ: 좋아져요, 좋아지고 있어요, 좋아졌어요. Nếu muốn nói kết quả đã thay đổi, dùng quá khứ -아/어졌어요. Thường đi với 점점 (dần dần), 많이, hoặc với so sánh N보다. 없다 cũng có dạng này: 없어지다 (biến mất, không còn). Khác với A-아/어하다 (biểu lộ cảm xúc của người khác), mẫu này chỉ nói về sự biến đổi.",
+   "rules": [
+    {"condition": "Nguyên âm cuối là ㅏ, ㅗ", "form": "A + 아지다", "sample": "좋다 → 좋아지다, 많다 → 많아지다"},
+    {"condition": "Nguyên âm cuối là âm khác", "form": "A + 어지다", "sample": "길다 → 길어지다, 적다 → 적어지다"},
+    {"condition": "Tính từ 하다", "form": "A + 해지다", "sample": "편리하다 → 편리해지다, 조용하다 → 조용해지다"},
+    {"condition": "Bất quy tắc ㅂ, rụng ㅡ", "form": "ㅂ → 워지다, ㅡ → ㅏ/ㅓ지다", "sample": "춥다 → 추워지다, 예쁘다 → 예뻐지다"}
+   ],
+   "mistakes": [
+    "❌ 요즘 날씨가 덥어졌어요. → ✅ 요즘 날씨가 더워졌어요. (덥다 bất quy tắc ㅂ.)",
+    "❌ 작년보다 교통이 편리하졌어요. → ✅ 작년보다 교통이 편리해졌어요. (하다 → 해지다.)",
+    "❌ 한국어를 공부해졌어요. → ✅ 한국어가 재미있어졌어요. (Chỉ gắn vào tính từ, không gắn vào động từ 공부하다.)"
+   ],
+   "examples": [
+    {"ko": "날씨가 점점 추워지고 있어요.", "vi": "Thời tiết đang lạnh dần lên."},
+    {"ko": "지하철이 생겨서 교통이 편리해졌어요.", "vi": "Có tàu điện ngầm nên giao thông trở nên tiện lợi."},
+    {"ko": "약을 먹고 건강이 좋아졌어요.", "vi": "Tôi uống thuốc và sức khỏe đã tốt lên."}
+   ]
+  },
+  {
+   "pattern": "N 중에서 제일/가장",
+   "meaning": "... nhất trong số N",
+   "explanation": "Đây là cách so sánh nhất. N 중에서 nêu phạm vi (trong số...), còn 제일 hoặc 가장 đứng ngay trước tính từ, trạng từ hoặc động từ như 좋아하다. 제일 thường dùng khi nói, 가장 dùng được cả khi nói và viết; nghĩa như nhau. Nếu phạm vi là một nơi chốn hay tập thể thì dùng 에서: 한국에서, 우리 반에서. 중에서 có thể rút gọn thành 중에. So sánh hai đối tượng thì dùng N보다, không dùng 제일.",
+   "rules": [
+    {"condition": "Phạm vi là một nhóm sự vật, người", "form": "N 중에서 제일/가장 + A", "sample": "도시 중에서 제일 커요, 과일 중에서 가장 좋아해요"},
+    {"condition": "Phạm vi là nơi chốn, tập thể", "form": "N에서 제일/가장 + A", "sample": "한국에서 가장 높아요, 우리 반에서 제일 커요"},
+    {"condition": "Chọn giữa vài đối tượng được kể tên", "form": "N하고 N 중에서", "sample": "산하고 바다 중에서 어디가 더 좋아요?"}
+   ],
+   "mistakes": [
+    "❌ 베트남 음식 중에서 쌀국수를 좋아해 제일요. → ✅ 베트남 음식 중에서 쌀국수를 제일 좋아해요. (제일 đứng trước từ nó bổ nghĩa.)",
+    "❌ 서울이 부산보다 제일 커요. → ✅ 서울이 부산보다 더 커요. (So sánh hai nơi thì dùng 보다 더.)"
+   ],
+   "examples": [
+    {"ko": "베트남 음식 중에서 쌀국수를 제일 좋아해요.", "vi": "Trong các món ăn Việt Nam, tôi thích phở nhất."},
+    {"ko": "제가 가 본 도시 중에서 다낭이 가장 아름다웠어요.", "vi": "Trong những thành phố tôi từng đến, Đà Nẵng đẹp nhất."},
+    {"ko": "롯데월드타워는 한국에서 제일 높은 건물이에요.", "vi": "Lotte World Tower là tòa nhà cao nhất Hàn Quốc."}
+   ]
+  },
+  {
+   "pattern": "Bất quy tắc ㅅ",
+   "meaning": "ㅅ rụng trước nguyên âm (짓다 → 지어요)",
+   "explanation": "Một số động từ, tính từ có patchim ㅅ sẽ mất ㅅ khi gắn với đuôi bắt đầu bằng nguyên âm: 짓다 → 지어요, 낫다 → 나아요. Vì ㅅ vốn có ở đó nên hai nguyên âm không rút gọn: nói 나아요, không nói 나요. Trước phụ âm, ㅅ giữ nguyên: 짓고, 낫지만. Nhóm này gồm 짓다 (xây), 낫다 (khỏi, tốt hơn), 붓다 (rót, sưng), 잇다 (nối). Các động từ 웃다, 씻다, 벗다 lại chia bình thường, vẫn giữ ㅅ: 웃어요, 씻어요, 벗어요.",
+   "rules": [
+    {"condition": "Trước nguyên âm 아/어", "form": "ㅅ rụng + 아요/어요", "sample": "짓다 → 지어요, 낫다 → 나아요, 붓다 → 부어요"},
+    {"condition": "Trước 으", "form": "ㅅ rụng, giữ 으", "sample": "짓다 → 지은, 지을 거예요; 낫다 → 나으면"},
+    {"condition": "Trước phụ âm", "form": "ㅅ giữ nguyên", "sample": "짓다 → 짓고, 짓는; 낫다 → 낫지만"},
+    {"condition": "Động từ theo quy tắc", "form": "ㅅ luôn giữ", "sample": "웃다 → 웃어요, 씻다 → 씻어요, 벗다 → 벗어요"}
+   ],
+   "mistakes": [
+    "❌ 감기가 다 났어요. → ✅ 감기가 다 나았어요. (Không rút gọn 나 + 았.)",
+    "❌ 이 집은 작년에 짓었어요. → ✅ 이 집은 작년에 지었어요. (Trước 었 thì ㅅ rụng.)",
+    "❌ 아이가 우어요. (nói về 웃다) → ✅ 아이가 웃어요. (웃다 chia theo quy tắc.)"
+   ],
+   "examples": [
+    {"ko": "강 옆에 새 건물을 짓고 있어요.", "vi": "Người ta đang xây tòa nhà mới bên sông."},
+    {"ko": "이 다리는 십 년 전에 지은 다리예요.", "vi": "Cây cầu này là cầu xây mười năm trước."},
+    {"ko": "감기가 다 나으면 같이 놀러 가요.", "vi": "Khi nào khỏi hẳn cảm thì cùng đi chơi nhé."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Thành phố tôi yêu thích",
+  "context": "Trên đường đi dạo bên sông Hàn, Linh và Hyunwoo nói chuyện về Seoul và Hà Nội.",
+  "speakers": {"A": {"name": "Linh", "nameKo": "린", "gender": "female"}, "B": {"name": "Hyunwoo", "nameKo": "현우", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "현우 씨, 한강 야경이 정말 아름답네요.", "vi": "Anh Hyunwoo, cảnh đêm sông Hàn đẹp thật."},
+   {"speaker": "B", "ko": "그렇지요? 저는 서울에서 한강을 제일 좋아해요.", "vi": "Đúng không? Ở Seoul tôi thích sông Hàn nhất."},
+   {"speaker": "A", "ko": "저기 있는 높은 건물은 새로 지었어요?", "vi": "Tòa nhà cao đằng kia mới xây à?"},
+   {"speaker": "B", "ko": "네, 작년에 지은 건물이에요. 이 동네가 많이 변했어요.", "vi": "Vâng, đó là tòa nhà xây năm ngoái. Khu này thay đổi nhiều rồi."},
+   {"speaker": "A", "ko": "하노이도 많이 발전했어요. 지하철이 생겨서 교통이 편리해졌어요.", "vi": "Hà Nội cũng phát triển nhiều. Có tàu điện nên giao thông tiện hơn rồi."},
+   {"speaker": "B", "ko": "그래요? 베트남 도시 중에서 어디가 인구가 가장 많아요?", "vi": "Thế à? Trong các thành phố của Việt Nam, nơi nào đông dân nhất?"},
+   {"speaker": "A", "ko": "호찌민시가 제일 많아요. 그런데 저는 공기가 맑은 다낭이 더 좋아요.", "vi": "Thành phố Hồ Chí Minh đông nhất. Nhưng tôi thích Đà Nẵng hơn vì không khí trong lành."},
+   {"speaker": "B", "ko": "다낭에 꼭 가 보고 싶어졌어요. 다음에 안내해 주세요.", "vi": "Tôi bắt đầu muốn đến Đà Nẵng rồi đấy. Lần sau dẫn tôi đi nhé."}
+  ]
+ },
+ "exercises": [
+  {"id": "s2u13-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "겨울이 와서 날씨가 점점 ___ 있어요.", "sentenceVi": "Mùa đông đến nên thời tiết đang lạnh dần lên.", "options": ["추워지고", "춥어지고", "추워하고", "춥고"], "answer": 0, "explanation": "Trạng thái thay đổi dần: 춥다 → 추워지다, đang diễn ra → 추워지고 있어요. 추워하다 là “(ai đó) tỏ ra lạnh”, không dùng cho thời tiết."},
+  {"id": "s2u13-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "약을 먹어서 감기가 다 ___.", "sentenceVi": "Tôi uống thuốc nên đã khỏi hẳn cảm.", "options": ["낫았어요", "났어요", "나았어요", "나왔어요"], "answer": 2, "explanation": "낫다 bất quy tắc ㅅ: ㅅ rụng trước nguyên âm và không rút gọn → 나았어요. 났어요 là của 나다, 나왔어요 là của 나오다."},
+  {"id": "s2u13-e3", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng để điền vào chỗ trống.", "sentence": "한국 음식 중에서 불고기를 ___ 좋아해요.", "sentenceVi": "Trong các món Hàn Quốc, tôi thích bulgogi nhất.", "options": ["제일", "보다", "마다", "점점"], "answer": 0, "explanation": "N 중에서 nêu phạm vi, 제일 (nhất) đứng trước 좋아하다. 점점 là “dần dần”, không hợp với nghĩa so sánh nhất."},
+  {"id": "s2u13-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "수도", "vi": "thủ đô"}, {"ko": "인구", "vi": "dân số"}, {"ko": "공기", "vi": "không khí"}, {"ko": "시골", "vi": "nông thôn"}, {"ko": "야경", "vi": "cảnh đêm"}], "explanation": "수도 (thủ đô), 인구 (dân số), 공기 (không khí), 시골 (nông thôn), 야경 (cảnh đêm)."},
+  {"id": "s2u13-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "우리 동네는 옛날에 아주 조용했어요. 삼 년 전에 근처에 큰 회사 건물을 지었어요. 그 후에 사람이 많아지고 식당도 많아졌어요. 지금은 편리하지만 길이 복잡해요.", "passageVi": "Khu tôi sống ngày xưa rất yên tĩnh. Ba năm trước người ta xây tòa nhà của một công ty lớn ở gần đó. Sau đó người đông lên và hàng quán cũng nhiều lên. Bây giờ thì tiện lợi nhưng đường sá đông đúc.", "question": "Câu nào đúng với khu phố này?", "options": ["Trước đây rất đông đúc.", "Bây giờ có nhiều nhà hàng hơn trước.", "Bây giờ yên tĩnh hơn trước.", "Sinh hoạt vẫn bất tiện."], "answer": 1, "explanation": "“식당도 많아졌어요” = nhà hàng cũng nhiều lên. Trước đây yên tĩnh (조용했어요), bây giờ tiện lợi nhưng đông."},
+  {"id": "s2u13-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 서울, 부산, 제주도에 가 봤어요. 서울은 교통이 편리하지만 너무 복잡했어요. 부산은 바다가 있어서 시원했어요. 제주도는 공기가 맑고 경치도 좋았어요. 세 곳 중에서 제주도가 제일 좋았어요.", "passageVi": "Tôi đã đến Seoul, Busan và đảo Jeju. Seoul giao thông tiện lợi nhưng quá đông đúc. Busan có biển nên mát mẻ. Jeju không khí trong lành, phong cảnh cũng đẹp. Trong ba nơi, tôi thích Jeju nhất.", "question": "Người viết nói gì về nơi mình thích nhất?", "options": ["Giao thông tiện lợi", "Có nhiều tòa nhà cao", "Không khí trong lành", "Đông đúc, nhộn nhịp"], "answer": 2, "explanation": "Nơi thích nhất là Jeju (제주도가 제일 좋았어요), được tả là 공기가 맑고 경치도 좋았어요."},
+  {"id": "s2u13-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "지하철이 생겨서 교통이 편리해졌어요.", "voice": "female", "options": ["Có tàu điện ngầm nhưng giao thông vẫn bất tiện.", "Có tàu điện ngầm nên giao thông đã tiện lợi hơn.", "Người ta sắp xây tàu điện ngầm vì giao thông bất tiện."], "answer": 1, "explanation": "생겨서 = vì có (mới xuất hiện); 편리해졌어요 = đã trở nên tiện lợi."},
+  {"id": "s2u13-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "이 건물은 언제 지었어요?", "voice": "male", "options": ["십 년 전에 지었어요.", "한국에서 제일 높아요.", "건물 뒤에 있어요."], "answer": 0, "explanation": "언제 지었어요? = Xây khi nào? Trả lời bằng thời gian: 십 년 전에 지었어요 (xây mười năm trước)."},
+  {"id": "s2u13-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "한국에서 가장 큰 도시는 서울이에요.", "voice": "male", "words": ["한국에서", "가장", "큰", "도시는", "서울이에요."], "translation": "Thành phố lớn nhất Hàn Quốc là Seoul.", "explanation": "가장 đứng ngay trước tính từ: 가장 큰 도시 = thành phố lớn nhất."},
+  {"id": "s2u13-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "강 옆에 높은 건물을 짓고 있어요.", "voice": "female", "words": ["강", "옆에", "높은", "건물을", "짓고", "있어요."], "translation": "Người ta đang xây tòa nhà cao bên cạnh sông.", "explanation": "Trước phụ âm ㄱ, ㅅ của 짓다 giữ nguyên: 짓고 있어요."}
+ ]
+}

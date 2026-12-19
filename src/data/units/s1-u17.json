@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {"ko":"병원","vi":"bệnh viện, phòng khám","roman":"byeongwon","note":"Hanja 病院 = bệnh viện.","example":"어제 병원에 갔어요.","exampleVi":"Hôm qua tôi đã đến bệnh viện."},
+  {"ko":"약","vi":"thuốc","roman":"yak","note":"“Uống thuốc” là 약을 먹다 (kính ngữ: 약을 드시다), không dùng 마시다 cho thuốc viên.","example":"밥을 먹고 약을 먹었어요.","exampleVi":"Tôi ăn cơm rồi uống thuốc."},
+  {"ko":"감기","vi":"cảm, cảm cúm","roman":"gamgi","note":"감기에 걸리다 = bị cảm.","example":"날씨가 추워서 감기에 걸렸어요.","exampleVi":"Vì trời lạnh nên tôi bị cảm."},
+  {"ko":"열","vi":"sốt; nhiệt","roman":"yeol","note":"열이 나다 = bị sốt. Hanja 熱 = nhiệt.","example":"아이가 열이 나요.","exampleVi":"Đứa bé bị sốt."},
+  {"ko":"기침","vi":"ho, cơn ho","roman":"gichim","note":"기침을 하다 = ho.","example":"동생이 기침을 해요.","exampleVi":"Em tôi bị ho."},
+  {"ko":"머리","vi":"đầu; tóc","roman":"meori","example":"오늘 아침부터 머리가 아파요.","exampleVi":"Tôi đau đầu từ sáng nay."},
+  {"ko":"배","vi":"bụng","roman":"bae","example":"빵을 많이 먹어서 배가 아파요.","exampleVi":"Vì ăn nhiều bánh mì nên tôi đau bụng."},
+  {"ko":"목","vi":"cổ, cổ họng","roman":"mok","example":"노래를 많이 해서 목이 아파요.","exampleVi":"Vì hát nhiều nên tôi đau họng."},
+  {"ko":"다리","vi":"chân (cả chân)","roman":"dari","example":"많이 걸어서 다리가 아파요.","exampleVi":"Vì đi bộ nhiều nên tôi đau chân."},
+  {"ko":"손","vi":"bàn tay","roman":"son","note":"손을 씻다 = rửa tay.","example":"집에 오면 손을 씻으세요.","exampleVi":"Về đến nhà thì hãy rửa tay."},
+  {"ko":"담배","vi":"thuốc lá","roman":"dambae","note":"담배를 피우다 = hút thuốc.","example":"아버지는 담배를 안 피우세요.","exampleVi":"Bố tôi không hút thuốc."},
+  {"ko":"술","vi":"rượu, đồ uống có cồn","roman":"sul","example":"저는 술을 못 마셔요.","exampleVi":"Tôi không uống được rượu."},
+  {"ko":"아프다","vi":"đau, ốm","roman":"apeuda","note":"Lược bỏ ㅡ: 아파요.","example":"눈이 아파서 책을 못 읽어요.","exampleVi":"Vì đau mắt nên tôi không đọc sách được."},
+  {"ko":"바쁘다","vi":"bận, bận rộn","roman":"bappeuda","note":"Lược bỏ ㅡ: 바빠요.","example":"요즘 회사 일이 바빠요.","exampleVi":"Dạo này việc công ty bận."},
+  {"ko":"나쁘다","vi":"xấu, tồi, có hại","roman":"nappeuda","note":"Lược bỏ ㅡ: 나빠요.","example":"담배는 몸에 나빠요.","exampleVi":"Thuốc lá có hại cho cơ thể."},
+  {"ko":"푹","vi":"(nghỉ, ngủ) thật kỹ, thật say","roman":"puk","note":"Hay đi với 쉬다 (nghỉ), 자다 (ngủ).","example":"오늘은 집에서 푹 쉬세요.","exampleVi":"Hôm nay hãy nghỉ ngơi thật kỹ ở nhà."}
+ ],
+ "grammar": [
+  {"pattern":"V-지 마세요","meaning":"Xin đừng ..., đừng ...","explanation":"V-지 마세요 dùng để yêu cầu hoặc khuyên người nghe không làm một việc. Đây là dạng phủ định của -(으)세요: 가세요 (hãy đi) ↔ 가지 마세요 (đừng đi). Cấu trúc này chỉ đi với động từ và gắn thẳng -지 vào thân từ, có patchim hay không đều như nhau. Đừng nhầm với 안 + V: 안 가요 chỉ kể là “không đi”, không phải lời yêu cầu.","rules":[
+    {"condition":"Mọi động từ (có hoặc không có patchim)","form":"V-지 마세요","sample":"가다 → 가지 마세요, 먹다 → 먹지 마세요, 운동하다 → 운동하지 마세요"},
+    {"condition":"Động từ bất quy tắc ㄷ","form":"giữ nguyên ㄷ","sample":"듣다 → 듣지 마세요, 걷다 → 걷지 마세요"}],
+   "mistakes":["❌ 술을 안 마시세요. → ✅ 술을 마시지 마세요. (Muốn bảo người khác đừng làm thì dùng -지 마세요.)","❌ 담배를 피워지 마세요. → ✅ 담배를 피우지 마세요. (-지 gắn thẳng vào thân từ 피우-.)"],
+   "examples":[{"ko":"여기에서 사진을 찍지 마세요.","vi":"Xin đừng chụp ảnh ở đây."},{"ko":"커피를 많이 마시지 마세요.","vi":"Đừng uống nhiều cà phê."},{"ko":"수업에 늦지 마세요.","vi":"Đừng đến lớp muộn."}]},
+  {"pattern":"Lược bỏ ㅡ","meaning":"Bỏ ㅡ ở cuối thân từ khi gặp -아/어","explanation":"Khi thân từ kết thúc bằng nguyên âm ㅡ (아프다, 바쁘다, 나쁘다, 쓰다, 크다...), ㅡ biến mất trước các đuôi bắt đầu bằng -아/어 như -아/어요, -았/었어요, -아/어서, -아/어야 하다. Chọn 아 hay 어 là nhìn vào nguyên âm đứng ngay trước ㅡ: ㅏ, ㅗ thì dùng 아, còn lại dùng 어. Nếu thân từ chỉ có một âm tiết thì luôn dùng 어. Trước phụ âm hoặc trước -(으)면, -(으)세요, ㅡ vẫn còn: 아프고, 아프면, 아프세요. Riêng nhiều từ kết thúc bằng 르 như 모르다 chia khác (몰라요), sẽ học sau.","rules":[
+    {"condition":"Nguyên âm trước ㅡ là ㅏ, ㅗ","form":"bỏ ㅡ + 아","sample":"아프다 → 아파요, 바쁘다 → 바빠서, 나쁘다 → 나빴어요"},
+    {"condition":"Nguyên âm trước ㅡ là nguyên âm khác","form":"bỏ ㅡ + 어","sample":"예쁘다 (đẹp) → 예뻐요"},
+    {"condition":"Thân từ một âm tiết","form":"bỏ ㅡ + 어","sample":"쓰다 (viết) → 써요, 크다 (to) → 커요"},
+    {"condition":"Trước phụ âm, trước -(으)면, -(으)세요","form":"giữ ㅡ","sample":"아프다 → 아프고, 아프면, 아프세요"}],
+   "mistakes":["❌ 머리가 아프어요. → ✅ 머리가 아파요. (Phải bỏ ㅡ.)","❌ 어제 바뻤어요. → ✅ 어제 바빴어요. (Trước ㅡ là ㅏ nên dùng 아.)","❌ 배가 아파면 병원에 가세요. → ✅ 배가 아프면 병원에 가세요. (Trước -(으)면 vẫn giữ ㅡ.)"],
+   "examples":[{"ko":"배가 아파서 병원에 갔어요.","vi":"Vì đau bụng nên tôi đã đến bệnh viện."},{"ko":"지난주에 아주 바빴어요.","vi":"Tuần trước tôi rất bận."},{"ko":"친구에게 이메일을 썼어요.","vi":"Tôi đã viết email cho bạn."}]},
+  {"pattern":"V/A-(으)면","meaning":"Nếu ..., khi ... thì ...","explanation":"-(으)면 nối hai vế: vế trước nêu điều kiện, vế sau là kết quả hoặc việc sẽ làm. Dùng được với cả động từ và tính từ. Khác với -아/어서, vế sau của -(으)면 có thể là lời yêu cầu, rủ rê hay dự định: -(으)세요, -(으)ㄹ까요?, -(으)ㄹ 거예요. Vế sau thường không ở quá khứ khi nói về một điều kiện cụ thể.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ","form":"-면","sample":"아프다 → 아프면, 가다 → 가면, 만들다 → 만들면"},
+    {"condition":"Thân từ có patchim khác","form":"-으면","sample":"먹다 → 먹으면, 많다 → 많으면, 없다 → 없으면"},
+    {"condition":"Bất quy tắc ㅂ","form":"ㅂ → 우 + 면","sample":"춥다 → 추우면, 덥다 → 더우면"},
+    {"condition":"Bất quy tắc ㄷ","form":"ㄷ → ㄹ + 으면","sample":"듣다 → 들으면, 걷다 → 걸으면"}],
+   "mistakes":["❌ 만들으면 → ✅ 만들면 (Patchim ㄹ dùng -면, không thêm 으.)","❌ 피곤해서 쉬세요. → ✅ 피곤하면 쉬세요. (Vế sau là lời khuyên thì không dùng -아/어서.)"],
+   "examples":[{"ko":"피곤하면 집에서 쉬세요.","vi":"Nếu mệt thì hãy nghỉ ở nhà."},{"ko":"시간이 있으면 같이 영화를 볼까요?","vi":"Nếu có thời gian thì cùng xem phim nhé?"},{"ko":"날씨가 추우면 감기에 걸려요.","vi":"Nếu trời lạnh thì hay bị cảm."}]}
+ ],
+ "dialogue": {"title":"Ở phòng khám","context":"Nam bị sốt và đau đầu từ hôm qua nên đến phòng khám gặp bác sĩ Kim.",
+  "speakers":{"A":{"name":"Bác sĩ Kim","nameKo":"김 선생님","gender":"female"},"B":{"name":"Nam","nameKo":"남","gender":"male"}},
+  "lines":[
+   {"speaker":"A","ko":"안녕하세요? 어디가 아프세요?","vi":"Chào anh. Anh đau ở đâu?"},
+   {"speaker":"B","ko":"어제부터 머리가 아프고 열이 나요.","vi":"Từ hôm qua tôi đau đầu và sốt."},
+   {"speaker":"A","ko":"기침도 하세요?","vi":"Anh có ho không?"},
+   {"speaker":"B","ko":"네, 그리고 목도 아파요. 요즘 바빠서 못 쉬었어요.","vi":"Có, và tôi cũng đau họng. Dạo này bận nên tôi không nghỉ ngơi được."},
+   {"speaker":"A","ko":"감기예요. 이 약을 드시고 집에서 푹 쉬세요.","vi":"Anh bị cảm rồi. Anh uống thuốc này và nghỉ ngơi thật kỹ ở nhà nhé."},
+   {"speaker":"B","ko":"저는 저녁에 운동을 해요. 오늘도 할 수 있어요?","vi":"Buổi tối tôi hay tập thể dục. Hôm nay tôi tập được không ạ?"},
+   {"speaker":"A","ko":"아니요, 운동하지 마세요. 그리고 내일도 열이 나면 다시 오세요.","vi":"Không, anh đừng tập. Và nếu ngày mai vẫn còn sốt thì anh hãy đến lại."},
+   {"speaker":"B","ko":"네, 감사합니다, 선생님.","vi":"Vâng, cảm ơn bác sĩ."}]},
+ "exercises": [
+  {"id":"s1u17-e1","type":"fill","skill":"reading","prompt":"Chọn dạng đúng để điền vào chỗ trống.","sentence":"여기에서 담배를 ___.","sentenceVi":"Xin đừng hút thuốc ở đây.","options":["피우지 마세요","피워지 마세요","피우세요"],"answer":0,"explanation":"“Đừng ...” = V-지 마세요, gắn thẳng vào thân từ: 피우다 → 피우지 마세요."},
+  {"id":"s1u17-e2","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của 바쁘다.","sentence":"어제는 일이 많아서 아주 ___.","sentenceVi":"Hôm qua nhiều việc nên tôi rất bận.","options":["바빴어요","바쁘었어요","바뻤어요"],"answer":0,"explanation":"Bỏ ㅡ; nguyên âm trước đó là ㅏ nên thêm 았: 바쁘다 → 바빴어요."},
+  {"id":"s1u17-e3","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của 아프다.","sentence":"머리가 ___ 이 약을 드세요.","sentenceVi":"Nếu đau đầu thì hãy uống thuốc này.","options":["아프면","아파면","아프으면"],"answer":0,"explanation":"아프 không có patchim nên thêm -면, và trước -(으)면 vẫn giữ ㅡ: 아프면."},
+  {"id":"s1u17-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"열이 나다","vi":"bị sốt"},{"ko":"기침을 하다","vi":"ho"},{"ko":"감기에 걸리다","vi":"bị cảm"},{"ko":"배가 아프다","vi":"đau bụng"},{"ko":"푹 쉬다","vi":"nghỉ ngơi thật kỹ"}],"explanation":"열이 나다 = bị sốt, 기침을 하다 = ho, 감기에 걸리다 = bị cảm, 배가 아프다 = đau bụng, 푹 쉬다 = nghỉ thật kỹ."},
+  {"id":"s1u17-e5","type":"reading","skill":"reading","prompt":"Đọc tin nhắn và trả lời câu hỏi.","passage":"선생님, 안녕하세요? 저는 란이에요. 어제부터 목이 아프고 열이 나요. 그래서 오늘 학교에 못 가요. 지금 병원에 갈 거예요.","passageVi":"Em chào cô ạ. Em là Lan. Từ hôm qua em đau họng và sốt. Vì vậy hôm nay em không đến trường được. Bây giờ em sẽ đi bệnh viện.","question":"Vì sao Lan nhắn tin cho cô giáo?","options":["Để báo hôm nay nghỉ học vì ốm","Để hỏi bài tập","Để hỏi đường đến bệnh viện","Để mời cô đi ăn"],"answer":0,"explanation":"Lan đau họng, sốt nên “오늘 학교에 못 가요” = hôm nay không đến trường được."},
+  {"id":"s1u17-e6","type":"reading","skill":"reading","prompt":"Đọc lời dặn của bác sĩ và trả lời câu hỏi.","passage":"감기에 걸리면 푹 쉬어야 해요. 물을 많이 마시고 약을 드세요. 술을 마시지 마세요. 집에 오면 손을 씻으세요.","passageVi":"Nếu bị cảm thì phải nghỉ ngơi thật kỹ. Hãy uống nhiều nước và uống thuốc. Đừng uống rượu. Về đến nhà thì hãy rửa tay.","question":"Khi bị cảm, KHÔNG nên làm gì?","options":["Uống rượu","Uống nhiều nước","Nghỉ ngơi","Rửa tay"],"answer":0,"explanation":"“술을 마시지 마세요” = đừng uống rượu. Các việc khác đều là việc nên làm."},
+  {"id":"s1u17-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn nghĩa đúng.","audio":"커피를 많이 마시지 마세요.","voice":"female","options":["Đừng uống nhiều cà phê.","Hãy uống nhiều cà phê.","Tôi không uống nhiều cà phê."],"answer":0,"explanation":"마시지 마세요 = đừng uống. “Hãy uống” là 마시세요; “tôi không uống” là 안 마셔요."},
+  {"id":"s1u17-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi của bác sĩ và chọn câu trả lời phù hợp.","audio":"어디가 아프세요?","voice":"female","options":["배가 아파요.","병원에 있어요.","요즘 바빠요."],"answer":0,"explanation":"어디가 아프세요? = Anh/chị đau ở đâu? Trả lời bằng bộ phận bị đau: 배가 아파요."},
+  {"id":"s1u17-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"피곤하면 집에서 푹 쉬세요.","voice":"male","words":["피곤하면","집에서","푹","쉬세요."],"translation":"Nếu mệt thì hãy nghỉ ngơi thật kỹ ở nhà.","explanation":"Điều kiện (피곤하면) đứng đầu; 푹 đứng ngay trước 쉬다."},
+  {"id":"s1u17-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"머리가 아파서 약을 먹었어요.","voice":"female","words":["머리가","아파서","약을","먹었어요."],"translation":"Vì đau đầu nên tôi đã uống thuốc.","explanation":"아프다 + 아서 → 아파서 (bỏ ㅡ). “Uống thuốc” là 약을 먹다."}
+ ]
+}

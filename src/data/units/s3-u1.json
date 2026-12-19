@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {"ko": "신입생", "vi": "sinh viên mới, tân sinh viên", "roman": "sinipsaeng", "note": "[시닙쌩]. Hán Việt: tân nhập sinh.", "example": "신입생들이 학교를 구경하고 있어요.", "exampleVi": "Các tân sinh viên đang tham quan trường."},
+  {"ko": "선배", "vi": "đàn anh, đàn chị (khóa trên)", "roman": "seonbae", "note": "Hán Việt: tiên bối, nghĩa như “tiền bối”. Gọi lịch sự: 선배님.", "example": "모르는 것이 있으면 선배에게 물어봐요.", "exampleVi": "Có gì không biết thì tôi hỏi đàn anh."},
+  {"ko": "후배", "vi": "đàn em (khóa dưới)", "roman": "hubae", "note": "Hán Việt: hậu bối.", "example": "후배에게 밥을 사 줬어요.", "exampleVi": "Tôi đã mời đàn em ăn cơm."},
+  {"ko": "동아리", "vi": "câu lạc bộ (trong trường)", "roman": "dongari", "example": "저는 사진 동아리에서 활동해요.", "exampleVi": "Tôi sinh hoạt ở câu lạc bộ nhiếp ảnh."},
+  {"ko": "가입하다", "vi": "gia nhập, đăng ký làm thành viên", "roman": "gaipada", "note": "[가이파다]. Đi với 에: 동아리에 가입하다.", "example": "이번 학기에 동아리에 가입했어요.", "exampleVi": "Học kỳ này tôi đã gia nhập câu lạc bộ."},
+  {"ko": "전공", "vi": "chuyên ngành", "roman": "jeongong", "note": "Động từ: 전공하다 (học chuyên ngành).", "example": "제 전공은 경영학이에요.", "exampleVi": "Chuyên ngành của tôi là quản trị kinh doanh."},
+  {"ko": "수강 신청", "vi": "đăng ký môn học", "roman": "sugang sincheong", "example": "수강 신청은 인터넷으로 해야 돼요.", "exampleVi": "Việc đăng ký môn học phải làm qua mạng."},
+  {"ko": "학기", "vi": "học kỳ", "roman": "hakgi", "note": "[학끼].", "example": "한국에서는 새 학기가 3월에 시작해요.", "exampleVi": "Ở Hàn Quốc, học kỳ mới bắt đầu vào tháng 3."},
+  {"ko": "학점", "vi": "tín chỉ; điểm học phần", "roman": "hakjeom", "note": "[학쩜].", "example": "열심히 공부해서 좋은 학점을 받았어요.", "exampleVi": "Tôi học chăm nên được điểm tốt."},
+  {"ko": "등록금", "vi": "học phí", "roman": "deungnokgeum", "note": "[등녹끔] – ㄹ đọc thành ㄴ sau ㅇ.", "example": "등록금이 비싸서 아르바이트를 해요.", "exampleVi": "Vì học phí đắt nên tôi đi làm thêm."},
+  {"ko": "장학금", "vi": "học bổng", "roman": "janghakgeum", "note": "[장학끔]. 장학금을 받다: nhận học bổng.", "example": "지난 학기에 장학금을 받았어요.", "exampleVi": "Học kỳ trước tôi đã nhận học bổng."},
+  {"ko": "기숙사", "vi": "ký túc xá", "roman": "gisuksa", "note": "[기숙싸].", "example": "저는 학교 기숙사에서 살아요.", "exampleVi": "Tôi sống ở ký túc xá của trường."},
+  {"ko": "강의", "vi": "bài giảng, giờ giảng", "roman": "gangui", "note": "Hán Việt: giảng nghĩa. 강의를 듣다: nghe giảng.", "example": "김 교수님의 강의는 아주 재미있어요.", "exampleVi": "Giờ giảng của giáo sư Kim rất thú vị."},
+  {"ko": "과제", "vi": "bài tập lớn, bài được giao", "roman": "gwaje", "note": "Hán Việt: khóa đề.", "example": "과제가 많아서 잠을 못 잤어요.", "exampleVi": "Nhiều bài tập quá nên tôi không ngủ được."},
+  {"ko": "제출하다", "vi": "nộp (bài, hồ sơ)", "roman": "jechulhada", "note": "Hán Việt: đề xuất.", "example": "신청서는 금요일까지 제출하세요.", "exampleVi": "Hãy nộp đơn đăng ký trước hết thứ Sáu."},
+  {"ko": "교환 학생", "vi": "sinh viên trao đổi", "roman": "gyohwan haksaeng", "example": "언니는 교환 학생으로 한국에 왔어요.", "exampleVi": "Chị tôi đến Hàn Quốc với tư cách sinh viên trao đổi."},
+  {"ko": "적응하다", "vi": "thích nghi", "roman": "jeogeunghada", "note": "[저긍하다]. Hán Việt: thích ứng. Đi với 에.", "example": "이제 한국 생활에 적응했어요.", "exampleVi": "Giờ tôi đã thích nghi với cuộc sống ở Hàn Quốc."},
+  {"ko": "졸업하다", "vi": "tốt nghiệp", "roman": "joreopada", "note": "[조러파다]. Đi với 을/를: 대학교를 졸업하다.", "example": "저는 내년에 대학교를 졸업해요.", "exampleVi": "Sang năm tôi tốt nghiệp đại học."}
+ ],
+ "grammar": [
+  {"pattern": "N밖에", "meaning": "chỉ … (ngoài ra không còn gì)", "explanation": "밖에 gắn sau danh từ để nói rằng ngoài thứ đó ra không còn gì khác, thường kèm cảm giác là ít. Vị ngữ đi sau bắt buộc ở dạng phủ định: 없다, 안, 못, 모르다, -지 않다. Trợ từ 만 cũng nghĩa là “chỉ” nhưng dùng được với cả câu khẳng định: 하나만 있어요 = 하나밖에 없어요. Không dùng 밖에 trong câu mệnh lệnh hay rủ rê, khi đó dùng 만.", "rules": [
+   {"condition": "Danh từ có hay không có patchim", "form": "N + 밖에 + phủ định", "sample": "한 명 → 한 명밖에 없어요, 커피 → 커피밖에 안 마셔요"},
+   {"condition": "Từ chỉ lượng", "form": "조금/하나/số lượng + 밖에", "sample": "조금밖에 못 잤어요, 만 원밖에 없어요"},
+   {"condition": "Thay cho trợ từ 이/가, 을/를", "form": "N을/를 → N밖에", "sample": "물을 마셨어요 → 물밖에 안 마셨어요"}
+  ], "mistakes": [
+   "❌ 교실에 학생이 두 명밖에 있어요. → ✅ 교실에 학생이 두 명밖에 없어요. (sau 밖에 phải là phủ định)",
+   "❌ 물을밖에 안 마셨어요. → ✅ 물밖에 안 마셨어요. (bỏ 을/를 trước 밖에)",
+   "❌ 하나밖에 사세요. → ✅ 하나만 사세요. (câu mệnh lệnh dùng 만)"
+  ], "examples": [
+   {"ko": "시험이 이틀밖에 안 남았어요.", "vi": "Chỉ còn hai ngày nữa là thi."},
+   {"ko": "어제 세 시간밖에 못 잤어요.", "vi": "Hôm qua tôi chỉ ngủ được ba tiếng."},
+   {"ko": "우리 반에 베트남 사람은 저밖에 없어요.", "vi": "Lớp tôi chỉ có mình tôi là người Việt Nam."}
+  ]},
+  {"pattern": "N(이)라고 하다", "meaning": "gọi là …, tên là …", "explanation": "Dùng để giới thiệu tên mình một cách lịch sự hoặc nói một người, một vật được gọi là gì. Khi gặp lần đầu, 저는 뚜언이라고 합니다 nghe trang trọng và khiêm tốn hơn 저는 뚜언이에요. Muốn hỏi tên gọi của một vật, dùng câu 이것을 한국어로 뭐라고 해요? Chỉ dùng cấu trúc này khi nêu tên gọi; còn nghề nghiệp, quốc tịch của mình thì vẫn nói bằng 이에요/예요.", "rules": [
+   {"condition": "Danh từ có patchim", "form": "N + 이라고 하다", "sample": "김민준 → 김민준이라고 합니다"},
+   {"condition": "Danh từ không có patchim", "form": "N + 라고 하다", "sample": "한지수 → 한지수라고 합니다"},
+   {"condition": "Hỏi tên gọi", "form": "뭐라고 하다", "sample": "이 음식을 뭐라고 해요?"}
+  ], "mistakes": [
+   "❌ 저는 뚜언라고 합니다. → ✅ 저는 뚜언이라고 합니다. (뚜언 có patchim)",
+   "❌ 이것을 한국어로 뭐 해요? → ✅ 이것을 한국어로 뭐라고 해요? (hỏi tên gọi dùng 뭐라고)"
+  ], "examples": [
+   {"ko": "처음 뵙겠습니다. 저는 이수진이라고 합니다.", "vi": "Rất vui được gặp anh chị. Tôi tên là Lee Su-jin."},
+   {"ko": "학교에서 먼저 공부한 사람을 선배라고 해요.", "vi": "Người học trước mình ở trường được gọi là “seonbae”."},
+   {"ko": "학생들이 사는 곳을 기숙사라고 해요.", "vi": "Nơi sinh viên ở gọi là ký túc xá."}
+  ]},
+  {"pattern": "V-게 되다", "meaning": "trở nên, rồi thì (do hoàn cảnh)", "explanation": "Diễn tả một thay đổi hoặc kết quả xảy ra do hoàn cảnh, không phải do người nói tự quyết định. Thường gặp ở dạng 게 됐어요 để kể rằng tình hình bây giờ đã khác trước. Cũng dùng để báo một việc đã được sắp đặt một cách khiêm tốn: 장학금을 받게 됐어요. Khác với -기로 하다 (tự mình quyết định), -게 되다 nhấn vào hoàn cảnh đưa đẩy. Với tính từ, để nói “trở nên” hãy dùng -아/어지다: 예뻐졌어요.", "rules": [
+   {"condition": "Thân động từ có hay không có patchim", "form": "V + 게 되다", "sample": "먹다 → 먹게 되다, 가다 → 가게 되다"},
+   {"condition": "Động từ ㄹ hoặc ㄷ", "form": "giữ nguyên thân từ + 게 되다", "sample": "살다 → 살게 되다, 듣다 → 듣게 되다"},
+   {"condition": "Kể thay đổi đã xảy ra", "form": "V + 게 됐어요 / 게 되었습니다", "sample": "알다 → 알게 됐어요"}
+  ], "mistakes": [
+   "❌ 날씨가 춥게 됐어요. → ✅ 날씨가 추워졌어요. (tính từ chỉ sự thay đổi dùng -아/어지다)",
+   "❌ 한국에서 살은게 됐어요. → ✅ 한국에서 살게 됐어요. (gắn 게 thẳng vào thân động từ)"
+  ], "examples": [
+   {"ko": "한국 친구를 사귀면서 한국 문화를 좋아하게 됐어요.", "vi": "Kết bạn với người Hàn rồi tôi dần thích văn hóa Hàn Quốc."},
+   {"ko": "다음 달부터 서울에서 일하게 됐어요.", "vi": "Từ tháng sau tôi sẽ làm việc ở Seoul."},
+   {"ko": "처음에는 어려웠는데 이제 혼자 할 수 있게 됐어요.", "vi": "Lúc đầu thì khó, nhưng giờ tôi đã tự làm được."}
+  ]},
+  {"pattern": "V-(으)ㄹ 생각이다", "meaning": "định, có ý định …", "explanation": "Diễn tả kế hoạch hoặc ý định mà người nói đã nghĩ tới. Nghĩa gần với -(으)려고 하다, nhưng nghe như một dự định đã cân nhắc. Hỏi người khác thì dùng -(으)ㄹ 생각이에요? hoặc lịch sự hơn là -(으)ㄹ 생각이세요? Muốn nói không định làm, dùng -(으)ㄹ 생각이 없다. Chỉ gắn với động từ, không gắn với tính từ.", "rules": [
+   {"condition": "Thân động từ không có patchim", "form": "V + ㄹ 생각이다", "sample": "가다 → 갈 생각이다, 배우다 → 배울 생각이다"},
+   {"condition": "Thân động từ có patchim", "form": "V + 을 생각이다", "sample": "찾다 → 찾을 생각이다, 먹다 → 먹을 생각이다"},
+   {"condition": "Thân từ kết thúc bằng ㄹ", "form": "V + 생각이다", "sample": "살다 → 살 생각이다, 만들다 → 만들 생각이다"},
+   {"condition": "Bất quy tắc ㄷ", "form": "ㄷ → ㄹ + 을 생각이다", "sample": "듣다 → 들을 생각이다"}
+  ], "mistakes": [
+   "❌ 방학에 여행하는 생각이에요. → ✅ 방학에 여행할 생각이에요. (dự định dùng -(으)ㄹ)",
+   "❌ 한국에서 살을 생각이에요. → ✅ 한국에서 살 생각이에요. (thân từ ㄹ không thêm 을)"
+  ], "examples": [
+   {"ko": "방학 동안 아르바이트를 할 생각이에요.", "vi": "Trong kỳ nghỉ tôi định đi làm thêm."},
+   {"ko": "다음 학기에는 김 교수님 강의를 들을 생각이에요.", "vi": "Học kỳ sau tôi định học lớp của giáo sư Kim."},
+   {"ko": "아직 졸업할 생각이 없어요.", "vi": "Tôi chưa định tốt nghiệp."}
+  ]}
+ ],
+ "dialogue": {
+  "title": "Tân sinh viên và đàn chị",
+  "context": "Đầu học kỳ, Tuấn là sinh viên mới, gặp đàn chị Ji-su ở bàn giới thiệu câu lạc bộ trong sân trường.",
+  "speakers": {"A": {"name": "Ji-su", "nameKo": "지수", "gender": "female"}, "B": {"name": "Tuấn", "nameKo": "뚜언", "gender": "male"}},
+  "lines": [
+   {"speaker": "B", "ko": "안녕하세요? 저는 신입생 뚜언이라고 합니다.", "vi": "Em chào chị. Em là Tuấn, sinh viên mới ạ."},
+   {"speaker": "A", "ko": "반가워요. 저는 3학년 한지수예요. 학교생활은 어때요?", "vi": "Rất vui được gặp em. Chị là Han Ji-su, năm ba. Đời sống ở trường thế nào?"},
+   {"speaker": "B", "ko": "재미있어요. 그런데 아직 아는 사람이 두 명밖에 없어요.", "vi": "Vui ạ. Nhưng em mới chỉ quen có hai người."},
+   {"speaker": "A", "ko": "그럼 동아리에 가입해 보는 게 어때요? 저도 동아리에서 좋은 친구들을 많이 알게 됐어요.", "vi": "Vậy em thử vào câu lạc bộ xem sao? Chị cũng nhờ sinh hoạt câu lạc bộ mà quen được nhiều bạn tốt."},
+   {"speaker": "B", "ko": "선배님은 무슨 동아리에서 활동하세요?", "vi": "Chị sinh hoạt ở câu lạc bộ nào ạ?"},
+   {"speaker": "A", "ko": "사진 동아리요. 처음에는 사진을 잘 몰랐는데 지금은 아주 좋아하게 됐어요.", "vi": "Câu lạc bộ nhiếp ảnh. Lúc đầu chị không rành về ảnh, nhưng giờ thì rất thích."},
+   {"speaker": "B", "ko": "저도 사진에 관심이 많아요. 이번 주에 가입할 생각이에요.", "vi": "Em cũng rất quan tâm đến nhiếp ảnh. Em định đăng ký trong tuần này."},
+   {"speaker": "A", "ko": "좋아요. 신청 기간이 이틀밖에 안 남았으니까 빨리 신청하세요.", "vi": "Tốt quá. Chỉ còn hai ngày nữa là hết hạn nên em đăng ký sớm nhé."},
+   {"speaker": "B", "ko": "네, 오늘 수업이 끝난 후에 바로 신청할게요. 고맙습니다.", "vi": "Vâng, hôm nay tan học em sẽ đăng ký ngay. Em cảm ơn chị."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u1-e1", "type": "fill", "skill": "reading", "prompt": "Chọn trợ từ đúng để điền vào chỗ trống.", "sentence": "이번 학기에는 수업이 두 개___ 없어요.", "sentenceVi": "Học kỳ này tôi chỉ có hai môn học.", "options": ["밖에", "까지", "부터", "에게"], "answer": 0, "explanation": "Vị ngữ là 없어요 mà nghĩa là “chỉ có” nên dùng 밖에: 두 개밖에 없어요."},
+  {"id": "s3u1-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "처음에는 김치를 못 먹었는데 한국에서 살면서 잘 ___.", "sentenceVi": "Lúc đầu tôi không ăn được kim chi, nhưng sống ở Hàn Quốc rồi dần dần tôi ăn được.", "options": ["먹게 됐어요", "먹을 생각이에요", "먹기로 했어요", "먹으려고 해요"], "answer": 0, "explanation": "Câu nói về thay đổi do hoàn cảnh sống nên dùng -게 되다. Ba dạng còn lại nói về ý định, quyết định của bản thân."},
+  {"id": "s3u1-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng của động từ 듣다.", "sentence": "다음 학기에 한국 문화 강의를 ___ 생각이에요.", "sentenceVi": "Học kỳ sau tôi định học môn văn hóa Hàn Quốc.", "options": ["들을", "듣을", "듣는", "들는"], "answer": 0, "explanation": "Ý định dùng -(으)ㄹ 생각이다. 듣다 bất quy tắc ㄷ: ㄷ → ㄹ trước nguyên âm → 들을 생각이에요."},
+  {"id": "s3u1-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "등록금", "vi": "học phí"}, {"ko": "장학금", "vi": "học bổng"}, {"ko": "기숙사", "vi": "ký túc xá"}, {"ko": "과제", "vi": "bài tập được giao"}, {"ko": "전공", "vi": "chuyên ngành"}], "explanation": "등록금 (học phí) và 장학금 (học bổng) đều có 금 nghĩa là tiền. 기숙사 là ký túc xá, 과제 là bài tập được giao, 전공 là chuyên ngành."},
+  {"id": "s3u1-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn giới thiệu và trả lời câu hỏi.", "passage": "저는 베트남에서 온 교환 학생 란이라고 합니다. 한국에 온 지 한 달밖에 안 됐습니다. 처음에는 한국 친구가 없어서 기숙사에만 있었습니다. 그런데 같은 방 친구가 요리 동아리를 소개해 줘서 저도 가입하게 됐습니다. 지금은 주말마다 동아리 친구들과 한국 음식을 만듭니다. 다음 학기에는 한국어 강의도 들을 생각입니다.", "passageVi": "Tôi là Lan, sinh viên trao đổi đến từ Việt Nam. Tôi đến Hàn Quốc mới được một tháng. Lúc đầu tôi không có bạn người Hàn nên chỉ ở trong ký túc xá. Nhưng bạn cùng phòng giới thiệu cho tôi câu lạc bộ nấu ăn nên tôi cũng tham gia. Bây giờ cuối tuần nào tôi cũng nấu món Hàn với các bạn trong câu lạc bộ. Học kỳ sau tôi định học cả môn tiếng Hàn.", "question": "Vì sao Lan vào câu lạc bộ nấu ăn?", "options": ["Vì bạn cùng phòng giới thiệu", "Vì giáo sư yêu cầu tham gia", "Vì muốn nhận học bổng", "Vì ký túc xá không có bếp"], "answer": 0, "explanation": "같은 방 친구가 요리 동아리를 소개해 줘서 저도 가입하게 됐습니다 → Lan tham gia vì bạn cùng phòng giới thiệu."},
+  {"id": "s3u1-e6", "type": "reading", "skill": "reading", "prompt": "Đọc thông báo và chọn ý đúng.", "passage": "장학금 안내입니다. 이번 학기에 장학금을 받고 싶은 학생은 신청서를 제출해 주십시오. 신청서는 11월 10일까지 학생 사무실로 가지고 오시면 됩니다. 인터넷으로는 신청할 수 없습니다. 신입생은 아직 학점이 없기 때문에 다음 학기부터 신청할 수 있습니다.", "passageVi": "Đây là thông báo về học bổng. Sinh viên muốn nhận học bổng học kỳ này hãy nộp đơn. Đơn chỉ cần mang đến văn phòng sinh viên, hạn đến hết ngày 10 tháng 11. Không thể đăng ký qua mạng. Sinh viên mới chưa có điểm nên có thể đăng ký từ học kỳ sau.", "question": "Nội dung nào đúng với thông báo?", "options": ["Phải nộp đơn tại văn phòng sinh viên", "Có thể đăng ký qua mạng", "Sinh viên mới được đăng ký ngay học kỳ này", "Nộp đơn từ ngày 10 tháng 11"], "answer": 0, "explanation": "신청서는 11월 10일까지 학생 사무실로 가지고 오시면 됩니다 → nộp tại văn phòng, hạn cuối là 10/11. Thông báo ghi rõ không nhận qua mạng và sinh viên mới phải chờ học kỳ sau."},
+  {"id": "s3u1-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe lời giới thiệu và chọn ý đúng.", "audio": "안녕하세요? 저는 박서준이라고 합니다. 경영학을 전공하고 있습니다. 내년에 졸업할 생각입니다.", "voice": "male", "options": ["Anh ấy định sang năm tốt nghiệp", "Anh ấy là sinh viên mới", "Anh ấy định đổi chuyên ngành", "Anh ấy đã tốt nghiệp năm ngoái"], "answer": 0, "explanation": "내년에 졸업할 생각입니다 = sang năm định tốt nghiệp. Anh ấy tên Park Seo-jun, đang học quản trị kinh doanh."},
+  {"id": "s3u1-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "이것을 한국어로 뭐라고 해요?", "voice": "female", "options": ["지우개라고 해요.", "지우개를 샀어요.", "지우개가 없어요.", "지우개밖에 없어요."], "answer": 0, "explanation": "Câu hỏi là “Cái này tiếng Hàn gọi là gì?”. Trả lời tên gọi bằng N(이)라고 해요: 지우개라고 해요 (gọi là cục tẩy)."},
+  {"id": "s3u1-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "과제를 제출할 시간이 하루밖에 안 남았어요.", "voice": "female", "words": ["과제를", "제출할", "시간이", "하루밖에", "안", "남았어요."], "translation": "Chỉ còn một ngày để nộp bài tập.", "explanation": "하루밖에 안 남았어요: 밖에 đi với phủ định 안 남았어요, nghĩa là “chỉ còn một ngày”."},
+  {"id": "s3u1-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "선배를 만나서 사진 동아리에 가입하게 됐어요.", "voice": "male", "words": ["선배를", "만나서", "사진", "동아리에", "가입하게", "됐어요."], "translation": "Gặp đàn anh rồi tôi đã tham gia câu lạc bộ nhiếp ảnh.", "explanation": "Mệnh đề lý do 선배를 만나서 đứng trước, kết quả 가입하게 됐어요 đứng cuối. 가입하다 đi với 에."}
+ ]
+}

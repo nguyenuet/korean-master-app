@@ -1,0 +1,109 @@
+{
+ "vocab": [
+  {"ko":"방","vi":"phòng","roman":"bang","note":"Gốc Hán: 房 (phòng).","example":"제 방에 책상이 있어요.","exampleVi":"Trong phòng tôi có bàn học."},
+  {"ko":"거실","vi":"phòng khách","roman":"geosil","example":"거실에서 영화를 봐요.","exampleVi":"Tôi xem phim ở phòng khách."},
+  {"ko":"부엌","vi":"nhà bếp","roman":"bueok","note":"[부억]. 부엌에 [부어케] – nối âm ㅋ.","example":"어제 부엌을 청소했어요.","exampleVi":"Hôm qua tôi đã dọn bếp."},
+  {"ko":"문","vi":"cửa","roman":"mun","note":"Gốc Hán: 門 (môn).","example":"문 앞에 가방이 있어요.","exampleVi":"Trước cửa có cái cặp."},
+  {"ko":"창문","vi":"cửa sổ","roman":"changmun","example":"창문 옆에 의자가 있어요.","exampleVi":"Cạnh cửa sổ có cái ghế."},
+  {"ko":"닫다","vi":"đóng","roman":"datda","note":"[닫따]. Dạng 아요: 닫아요 [다다요]. Trái nghĩa: 열다 (mở).","example":"창문을 닫으세요.","exampleVi":"Hãy đóng cửa sổ lại."},
+  {"ko":"침대","vi":"giường","roman":"chimdae","example":"침대가 책상 옆에 있어요.","exampleVi":"Giường ở cạnh bàn."},
+  {"ko":"소파","vi":"ghế sofa","roman":"sopa","example":"소파에 앉으세요.","exampleVi":"Mời ngồi xuống ghế sofa."},
+  {"ko":"냉장고","vi":"tủ lạnh","roman":"naengjanggo","note":"냉 = lạnh (冷), như trong 냉면.","example":"냉장고 안에 우유가 있어요.","exampleVi":"Trong tủ lạnh có sữa."},
+  {"ko":"아파트","vi":"căn hộ chung cư, chung cư","roman":"apateu","example":"우리 집은 아파트예요.","exampleVi":"Nhà tôi là căn hộ chung cư."},
+  {"ko":"층","vi":"tầng","roman":"cheung","note":"Đi với số Hán Hàn: 일 층, 이 층, 삼 층.","example":"우리 집은 오 층에 있어요.","exampleVi":"Nhà tôi ở tầng 5."},
+  {"ko":"오른쪽","vi":"bên phải","roman":"oreunjjok","example":"화장실은 오른쪽에 있어요.","exampleVi":"Nhà vệ sinh ở bên phải."},
+  {"ko":"왼쪽","vi":"bên trái","roman":"oenjjok","example":"왼쪽으로 가세요.","exampleVi":"Hãy đi sang bên trái."},
+  {"ko":"넓다","vi":"rộng","roman":"neolda","note":"[널따]. Dạng 어요: 넓어요 [널버요]. Trái nghĩa: 좁다.","example":"거실이 넓어요.","exampleVi":"Phòng khách rộng."},
+  {"ko":"깨끗하다","vi":"sạch sẽ","roman":"kkaekkeutada","note":"[깨끄타다] – ㅅ (đọc ㄷ) + ㅎ bật hơi thành ㅌ.","example":"방이 깨끗해요.","exampleVi":"Phòng sạch sẽ."},
+  {"ko":"이사하다","vi":"chuyển nhà","roman":"isahada","example":"지난주에 이사했어요.","exampleVi":"Tuần trước tôi đã chuyển nhà."}
+ ],
+ "grammar": [
+  {
+   "pattern":"N(으)로 (hướng)",
+   "meaning":"Về phía, sang, tới ... (hướng di chuyển)",
+   "explanation":"(으)로 gắn sau danh từ chỉ nơi chốn hoặc phương hướng, cho biết hướng di chuyển. Nó hay đi với 가다, 오다, 나가다 (đi ra), 들어가다 (đi vào) và các từ 왼쪽, 오른쪽, 위, 앞, 여기. So với 에: 에 nhấn mạnh điểm đến (학교에 가요: đến trường), còn (으)로 nhấn mạnh hướng đi (오른쪽으로 가요: đi sang phải). Với 왼쪽, 오른쪽 khi chỉ đường, người Hàn dùng (으)로. Danh từ có patchim ㄹ dùng 로, không thêm 으.",
+   "rules":[
+    {"condition":"Danh từ có patchim (trừ ㄹ)","form":"N + 으로","sample":"왼쪽 → 왼쪽으로, 앞 → 앞으로"},
+    {"condition":"Danh từ không có patchim","form":"N + 로","sample":"여기 → 여기로, 학교 → 학교로"},
+    {"condition":"Danh từ có patchim ㄹ","form":"N + 로","sample":"거실 → 거실로, 교실 (lớp học) → 교실로"}
+   ],
+   "mistakes":[
+    "Thêm 으 sau patchim ㄹ: ❌ 거실으로 → ✅ 거실로.",
+    "Thiếu 으 sau patchim khác: ❌ 오른쪽로 → ✅ 오른쪽으로.",
+    "Dùng (으)로 cho nơi ở yên một chỗ: ❌ 방으로 있어요 → ✅ 방에 있어요."
+   ],
+   "examples":[
+    {"ko":"오른쪽으로 가세요.","vi":"Hãy đi sang bên phải."},
+    {"ko":"이 층으로 오세요.","vi":"Mời lên tầng 2."},
+    {"ko":"친구들이 거실로 갔어요.","vi":"Các bạn đã đi ra phòng khách."}
+   ]
+  },
+  {
+   "pattern":"V-(으)러 가다/오다",
+   "meaning":"Đi/đến (đâu) để làm gì",
+   "explanation":"-(으)러 gắn vào thân động từ để nêu mục đích của việc di chuyển. Động từ đứng sau phải là động từ di chuyển như 가다, 오다, 다니다 (đi lại đều đặn). Nơi đến đi với 에 và có thể đứng trước hoặc sau cụm mục đích: 도서관에 공부하러 가요 = 공부하러 도서관에 가요. Thì chia ở 가다/오다, không chia ở động từ trước -(으)러. Không dùng -(으)러 với các động từ di chuyển ở vế trước như 가다, 오다.",
+   "rules":[
+    {"condition":"Thân động từ không có patchim","form":"V + 러 가다/오다","sample":"사다 → 사러 가요, 공부하다 → 공부하러 왔어요"},
+    {"condition":"Thân động từ có patchim","form":"V + 으러 가다/오다","sample":"먹다 → 먹으러 가요, 찍다 → 찍으러 갔어요"},
+    {"condition":"Thân động từ có patchim ㄹ","form":"V (giữ ㄹ) + 러 가다/오다","sample":"놀다 → 놀러 오세요"}
+   ],
+   "mistakes":[
+    "Dùng với động từ không phải di chuyển: ❌ 빵을 사러 시장에서 만나요 → ✅ 빵을 사러 시장에 가요.",
+    "Chia quá khứ trước -(으)러: ❌ 먹었으러 갔어요 → ✅ 먹으러 갔어요.",
+    "Thêm 으 sau ㄹ: ❌ 놀으러 오세요 → ✅ 놀러 오세요."
+   ],
+   "examples":[
+    {"ko":"우유를 사러 편의점에 가요.","vi":"Tôi đến cửa hàng tiện lợi để mua sữa."},
+    {"ko":"주말에 우리 집에 놀러 오세요.","vi":"Cuối tuần mời bạn đến nhà tôi chơi."},
+    {"ko":"점심을 먹으러 갈까요?","vi":"Mình đi ăn trưa nhé?"}
+   ]
+  },
+  {
+   "pattern":"V-(으)ㄹ게요",
+   "meaning":"Tôi sẽ ... (hứa, quyết định vì người nghe)",
+   "explanation":"-(으)ㄹ게요 dùng khi người nói hứa hoặc nói quyết định của mình cho người nghe biết, thường là để đáp lại lời của người kia: 제가 할게요 (Để tôi làm). Chủ ngữ luôn là “tôi” hoặc “chúng tôi”, không dùng cho người nghe hay người thứ ba, và không dùng trong câu hỏi. Khi muốn nói “tôi” với ý “để tôi, chính tôi”, dùng 제가 (저 + 가). Phát âm là [ㄹ께요], nhưng luôn viết 게요. So với -(으)ㄹ까요? (hỏi ý cùng làm), -(으)ㄹ게요 là mình đã quyết định làm.",
+   "rules":[
+    {"condition":"Thân động từ không có patchim","form":"V + ㄹ게요","sample":"가다 → 갈게요, 사다 → 살게요"},
+    {"condition":"Thân động từ có patchim","form":"V + 을게요","sample":"닫다 → 닫을게요, 먹다 → 먹을게요"},
+    {"condition":"Thân động từ có patchim ㄹ","form":"V (giữ ㄹ) + 게요","sample":"열다 (mở) → 열게요, 만들다 → 만들게요"}
+   ],
+   "mistakes":[
+    "Viết theo phát âm: ❌ 갈께요 → ✅ 갈게요.",
+    "Dùng cho người khác: ❌ 민수 씨가 할게요 → ✅ 제가 할게요.",
+    "Dùng làm câu hỏi: ❌ 같이 갈게요? → ✅ 같이 갈까요?"
+   ],
+   "examples":[
+    {"ko":"제가 부엌을 청소할게요.","vi":"Để tôi dọn bếp cho."},
+    {"ko":"내일 다시 올게요.","vi":"Ngày mai tôi sẽ lại đến."},
+    {"ko":"제가 창문을 닫을게요.","vi":"Để tôi đóng cửa sổ."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title":"Đến chơi nhà mới",
+  "context":"Mai vừa chuyển đến căn hộ mới. Dongmin đến chơi nhà cô.",
+  "speakers":{"A":{"name":"Mai","nameKo":"마이","gender":"female"},"B":{"name":"Dongmin","nameKo":"동민","gender":"male"}},
+  "lines":[
+   {"speaker":"A","ko":"동민 씨, 안녕하세요? 여기로 오세요. 여기가 거실이에요.","vi":"Chào anh Dongmin. Mời anh vào đây. Đây là phòng khách ạ."},
+   {"speaker":"B","ko":"와, 아파트가 넓고 깨끗해요. 언제 이사했어요?","vi":"Ồ, căn hộ rộng và sạch quá. Em chuyển đến khi nào vậy?"},
+   {"speaker":"A","ko":"지난주에 이사했어요. 여기 소파에 앉으세요.","vi":"Em chuyển tuần trước ạ. Anh ngồi sofa này đi."},
+   {"speaker":"B","ko":"감사합니다. 화장실은 어디에 있어요?","vi":"Cảm ơn em. Nhà vệ sinh ở đâu vậy?"},
+   {"speaker":"A","ko":"왼쪽으로 가세요. 부엌 옆에 있어요. 우리 커피를 마실까요? 아, 냉장고에 우유가 없어요.","vi":"Anh đi sang bên trái nhé. Nó ở cạnh bếp ạ. Mình uống cà phê nhé? Ôi, tủ lạnh hết sữa rồi."},
+   {"speaker":"B","ko":"제가 우유를 사러 갈게요. 편의점이 어디에 있어요?","vi":"Để anh đi mua sữa cho. Cửa hàng tiện lợi ở đâu?"},
+   {"speaker":"A","ko":"일 층에 있어요. 문 앞에서 오른쪽으로 가세요.","vi":"Ở tầng 1 ạ. Trước cửa, anh rẽ sang bên phải nhé."},
+   {"speaker":"B","ko":"네, 빵도 살게요.","vi":"Ừ, anh sẽ mua cả bánh mì nữa."}
+  ]
+ },
+ "exercises": [
+  {"id":"s1u11-e1","type":"fill","skill":"reading","prompt":"Chọn tiểu từ chỉ hướng đúng.","sentence":"화장실은 저기예요. 오른쪽___ 가세요.","sentenceVi":"Nhà vệ sinh ở đằng kia. Hãy đi sang bên phải.","options":["로","으로","에서"],"answer":1,"explanation":"오른쪽 có patchim ㄱ nên dùng 으로 → 오른쪽으로 가세요. 에서 chỉ nơi diễn ra hành động, không chỉ hướng."},
+  {"id":"s1u11-e2","type":"fill","skill":"reading","prompt":"Chọn dạng đúng để nói mục đích.","sentence":"친구하고 점심을 ___ 식당에 가요.","sentenceVi":"Tôi đến nhà hàng với bạn để ăn trưa.","options":["먹으러","먹러","먹었으러","먹어러"],"answer":0,"explanation":"“Đi để làm gì” = V-(으)러 가다. 먹다 có patchim → 먹으러 가요."},
+  {"id":"s1u11-e3","type":"fill","skill":"reading","prompt":"Chọn dạng đúng để nói “để tôi làm”.","sentence":"가: 창문을 닫으세요. 나: 네, 제가 ___.","sentenceVi":"A: Hãy đóng cửa sổ lại. B: Vâng, để tôi đóng.","options":["닫게요","닫으세요","닫을게요","닫았어요"],"answer":2,"explanation":"Người nói nhận làm việc ngay thì dùng -(으)ㄹ게요. 닫다 có patchim → 닫을게요."},
+  {"id":"s1u11-e4","type":"match","skill":"reading","prompt":"Nối từ về nhà cửa với nghĩa tiếng Việt.","pairs":[{"ko":"부엌","vi":"nhà bếp"},{"ko":"거실","vi":"phòng khách"},{"ko":"창문","vi":"cửa sổ"},{"ko":"침대","vi":"giường"},{"ko":"냉장고","vi":"tủ lạnh"}],"explanation":"부엌 = nhà bếp, 거실 = phòng khách, 창문 = cửa sổ, 침대 = giường, 냉장고 = tủ lạnh."},
+  {"id":"s1u11-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"저는 지난주에 이사했어요. 우리 집은 아파트 삼 층에 있어요. 거실은 넓지만 제 방은 좁아요. 제 방에는 침대하고 책상이 있어요. 주말에 친구들이 우리 집에 놀러 왔어요.","passageVi":"Tuần trước tôi đã chuyển nhà. Nhà tôi ở tầng 3 chung cư. Phòng khách rộng nhưng phòng tôi chật. Trong phòng tôi có giường và bàn. Cuối tuần các bạn đã đến nhà tôi chơi.","question":"Phòng của người viết thế nào?","options":["Chật","Rộng","Có tủ lạnh","Ở tầng 5"],"answer":0,"explanation":"“거실은 넓지만 제 방은 좁아요.” → Phòng khách rộng nhưng phòng người viết chật."},
+  {"id":"s1u11-e6","type":"reading","skill":"reading","prompt":"Đọc tin nhắn và trả lời câu hỏi.","passage":"동민 씨, 오늘 저녁에 우리 집에 밥을 먹으러 오세요. 저는 지금 고기를 사러 시장에 가요. 오늘 불고기를 요리할게요. 우리 아파트는 학교 옆에 있어요. 일곱 시까지 오세요.","passageVi":"Anh Dongmin, tối nay anh đến nhà em ăn cơm nhé. Bây giờ em đi chợ mua thịt. Hôm nay em sẽ nấu bulgogi. Chung cư của em ở cạnh trường. Anh đến trước 7 giờ nhé.","question":"Bây giờ người viết đi chợ để làm gì?","options":["Ăn tối","Mua thịt","Gặp Dongmin","Mua tủ lạnh"],"answer":1,"explanation":"“저는 지금 고기를 사러 시장에 가요.” → Đi chợ để mua thịt."},
+  {"id":"s1u11-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn câu đúng: Nhà của người nói ở đâu?","audio":"우리 집은 아파트 사 층이에요. 왼쪽으로 오세요.","voice":"female","options":["Tầng 4, bên trái","Tầng 4, bên phải","Tầng 3, bên trái","Tầng 10, bên phải"],"answer":0,"explanation":"사 층 = tầng 4, 왼쪽으로 = về phía bên trái."},
+  {"id":"s1u11-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi và chọn câu trả lời phù hợp.","audio":"편의점에 뭐 사러 가요?","voice":"male","options":["일 층에 있어요.","네, 편의점이에요.","왼쪽으로 가세요.","물을 사러 가요."],"answer":3,"explanation":"뭐 사러 가요? hỏi đi mua gì, nên trả lời 물을 사러 가요 (Tôi đi mua nước)."},
+  {"id":"s1u11-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 책을 읽으러 도서관에 가요","voice":"male","words":["저는","책을","읽으러","도서관에","가요"],"translation":"Tôi đến thư viện để đọc sách.","explanation":"책을 읽으러 là mục đích, 도서관에 가요 là việc di chuyển. 읽다 có patchim → 읽으러."},
+  {"id":"s1u11-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"제가 거실하고 부엌을 청소할게요","voice":"female","words":["제가","거실하고","부엌을","청소할게요"],"translation":"Để tôi dọn phòng khách và bếp cho.","explanation":"제가 ... -(으)ㄹ게요 = để tôi ...; 청소하다 → 청소할게요."}
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {"ko":"옷","vi":"quần áo","roman":"ot","note":"Đọc là [옫]; 옷을 [오슬], 옷이 [오시].","example":"주말에 옷을 사러 갈 거예요.","exampleVi":"Cuối tuần tôi sẽ đi mua quần áo."},
+  {"ko":"바지","vi":"quần","roman":"baji","example":"이 바지는 좀 커요.","exampleVi":"Chiếc quần này hơi rộng."},
+  {"ko":"치마","vi":"chân váy, váy","roman":"chima","example":"언니는 치마를 자주 입어요.","exampleVi":"Chị tôi hay mặc váy."},
+  {"ko":"티셔츠","vi":"áo phông, áo thun","roman":"tisyeocheu","example":"하얀색 티셔츠를 샀어요.","exampleVi":"Tôi đã mua áo phông màu trắng."},
+  {"ko":"구두","vi":"giày da, giày tây","roman":"gudu","example":"회사에 구두를 신고 가요.","exampleVi":"Tôi đi giày da đến công ty."},
+  {"ko":"운동화","vi":"giày thể thao","roman":"undonghwa","note":"화 (靴) = giày; 운동 = vận động, thể thao.","example":"공원에 가면 운동화를 신으세요.","exampleVi":"Nếu ra công viên thì hãy đi giày thể thao."},
+  {"ko":"모자","vi":"mũ, nón","roman":"moja","example":"날씨가 더워서 모자를 썼어요.","exampleVi":"Vì trời nóng nên tôi đã đội mũ."},
+  {"ko":"안경","vi":"kính (mắt)","roman":"angyeong","note":"안경을 쓰다 = đeo kính.","example":"아버지께서 안경을 쓰세요.","exampleVi":"Bố tôi đeo kính."},
+  {"ko":"입다","vi":"mặc (áo, quần, váy)","roman":"ipda","note":"[입따]; 입어요 [이버요].","example":"오늘은 긴 바지를 입었어요.","exampleVi":"Hôm nay tôi đã mặc quần dài."},
+  {"ko":"신다","vi":"đi, mang (giày, tất)","roman":"sinda","note":"[신따]; 신어요 [시너요].","example":"저는 운동화를 자주 신어요.","exampleVi":"Tôi hay đi giày thể thao."},
+  {"ko":"쓰다","vi":"đội (mũ), đeo (kính)","roman":"sseuda","note":"Lược bỏ ㅡ: 써요. Cùng dạng với từ nghĩa là “viết”.","example":"란 씨는 모자를 안 써요.","exampleVi":"Lan không đội mũ."},
+  {"ko":"길다","vi":"dài","roman":"gilda","note":"Lược bỏ ㄹ: 긴 치마, 깁니다.","example":"이 치마는 아주 길어요.","exampleVi":"Chiếc váy này rất dài."},
+  {"ko":"짧다","vi":"ngắn","roman":"jjalda","note":"[짤따]; 짧아요 [짤바요], 짧은 [짤븐].","example":"동생은 머리가 짧아요.","exampleVi":"Em tôi tóc ngắn."},
+  {"ko":"예쁘다","vi":"đẹp, xinh","roman":"yeppeuda","note":"Lược bỏ ㅡ: 예뻐요.","example":"이 구두가 정말 예뻐요.","exampleVi":"Đôi giày này thật đẹp."},
+  {"ko":"편하다","vi":"thoải mái, tiện","roman":"pyeonhada","example":"운동화는 편해서 좋아요.","exampleVi":"Giày thể thao thoải mái nên tôi thích."},
+  {"ko":"어울리다","vi":"hợp, hợp với","roman":"eoullida","note":"N에게/한테 어울리다 = hợp với ai.","example":"그 모자가 민 씨한테 잘 어울려요.","exampleVi":"Chiếc mũ đó rất hợp với Minh."}
+ ],
+ "grammar": [
+  {"pattern":"A-(으)ㄴ N","meaning":"Tính từ bổ nghĩa cho danh từ (N + A trong tiếng Việt)","explanation":"Muốn dùng tính từ để miêu tả một danh từ, gắn -(으)ㄴ vào thân tính từ rồi đặt trước danh từ. Trật tự ngược với tiếng Việt: 예쁜 옷 là “quần áo đẹp”. Từ có 있다/없다 như 맛있다, 재미있다 dùng -는 chứ không dùng -(으)ㄴ. So sánh: 치마가 예뻐요 (váy thì đẹp - thành câu) và 예쁜 치마 (chiếc váy đẹp - cụm danh từ).","rules":[
+    {"condition":"Thân tính từ không có patchim","form":"A-ㄴ N","sample":"예쁘다 → 예쁜 옷, 편하다 → 편한 바지, 크다 → 큰 가방"},
+    {"condition":"Thân tính từ có patchim","form":"A-은 N","sample":"짧다 → 짧은 치마, 작다 → 작은 모자"},
+    {"condition":"Patchim ㄹ, bất quy tắc ㅂ","form":"bỏ ㄹ + ㄴ; ㅂ → 우 + ㄴ","sample":"길다 → 긴 바지, 춥다 → 추운 날씨"},
+    {"condition":"Từ có 있다/없다","form":"-있는/-없는 N","sample":"맛있다 → 맛있는 음식, 재미있다 → 재미있는 책"}],
+   "mistakes":["❌ 예뻐요 옷을 샀어요. → ✅ 예쁜 옷을 샀어요. (Trước danh từ không dùng đuôi -아/어요.)","❌ 재미있은 영화 → ✅ 재미있는 영화 (Từ có 있다/없다 dùng -는.)","❌ 길은 치마 → ✅ 긴 치마 (길다 bỏ ㄹ rồi thêm ㄴ.)"],
+   "examples":[{"ko":"편한 운동화를 사고 싶어요.","vi":"Tôi muốn mua giày thể thao thoải mái."},{"ko":"저는 짧은 바지를 안 입어요.","vi":"Tôi không mặc quần ngắn."},{"ko":"어제 맛있는 음식을 먹었어요.","vi":"Hôm qua tôi đã ăn món ngon."}]},
+  {"pattern":"V-고 있다","meaning":"Đang ...; đang mặc / đi / đội ...","explanation":"V-고 있다 diễn tả hành động đang diễn ra ở thời điểm nói, giống “đang” trong tiếng Việt. Với các động từ mặc, đi, đội (입다, 신다, 쓰다), cấu trúc này thường chỉ trạng thái đang có trên người: 치마를 입고 있어요 = cô ấy đang mặc váy. Chỉ dùng với động từ, không dùng với tính từ. Nếu chủ ngữ là bề trên, dùng -고 계시다: 할머니께서 주무시고 계세요. Quá khứ là -고 있었어요 (lúc đó đang ...).","rules":[
+    {"condition":"Mọi động từ","form":"V-고 있다","sample":"보다 → 보고 있다, 듣다 → 듣고 있다, 만들다 → 만들고 있다"},
+    {"condition":"Trang phục trên người","form":"입고 / 신고 / 쓰고 있다","sample":"바지를 입고 있다, 구두를 신고 있다, 안경을 쓰고 있다"},
+    {"condition":"Chủ ngữ là bề trên","form":"V-고 계시다","sample":"읽다 → 읽고 계세요"}],
+   "mistakes":["❌ 모자를 입고 있어요. → ✅ 모자를 쓰고 있어요. (Mũ, kính dùng 쓰다; giày dùng 신다; quần áo dùng 입다.)","❌ 옷이 예쁘고 있어요. → ✅ 옷이 예뻐요. (Tính từ không đi với -고 있다.)"],
+   "examples":[{"ko":"지금 친구를 기다리고 있어요.","vi":"Bây giờ tôi đang đợi bạn."},{"ko":"란 씨는 긴 치마를 입고 있어요.","vi":"Lan đang mặc váy dài."},{"ko":"아버지께서 책을 읽고 계세요.","vi":"Bố đang đọc sách."}]},
+  {"pattern":"Lược bỏ ㄹ","meaning":"Patchim ㄹ biến mất trước ㄴ, ㅂ, ㅅ","explanation":"Thân từ kết thúc bằng ㄹ như 길다 (dài), 만들다 (làm), 살다 (sống), 알다 (biết) mất ㄹ khi đuôi theo sau bắt đầu bằng ㄴ, ㅂ, ㅅ. Với các đuôi có -(으)-, những từ này không thêm 으 dù có patchim: 만들면, 살 거예요. Trước nguyên âm (-아/어요) và trước -고, -지만, -지 thì ㄹ giữ nguyên. Quy tắc này áp dụng cho tất cả động từ, tính từ có patchim ㄹ, không có ngoại lệ.","rules":[
+    {"condition":"Trước ㄴ","form":"bỏ ㄹ","sample":"길다 → 긴 바지, 만들다 → 만드는 것"},
+    {"condition":"Trước ㅅ, ㅂ","form":"bỏ ㄹ","sample":"살다 → 사세요, 삽니다; 만들다 → 만드세요, 만듭니다"},
+    {"condition":"Trước -아/어, -고, -지, -지만, -(으)면","form":"giữ ㄹ, không thêm 으","sample":"살다 → 살아요, 살고, 살면"}],
+   "mistakes":["❌ 어디에 살으세요? → ✅ 어디에 사세요? (Bỏ ㄹ trước ㅅ và không thêm 으.)","❌ 저는 하노이에 살습니다. → ✅ 저는 하노이에 삽니다. (ㄹ rơi, rồi thêm ㅂ니다.)","❌ 케이크를 만드어요. → ✅ 케이크를 만들어요. (Trước nguyên âm, ㄹ giữ nguyên.)"],
+   "examples":[{"ko":"선생님은 어디에 사세요?","vi":"Thầy sống ở đâu ạ?"},{"ko":"저는 호찌민에 삽니다.","vi":"Tôi sống ở Thành phố Hồ Chí Minh."},{"ko":"긴 바지가 편해요.","vi":"Quần dài thoải mái."}]}
+ ],
+ "dialogue": {"title":"Cô ấy đang mặc gì?","context":"Ở sân trường, Sujin gặp Minh đang tìm Hương giữa đám đông.",
+  "speakers":{"A":{"name":"Sujin","nameKo":"수진","gender":"female"},"B":{"name":"Minh","nameKo":"민","gender":"male"}},
+  "lines":[
+   {"speaker":"A","ko":"민 씨, 지금 뭐 하고 있어요?","vi":"Minh ơi, bạn đang làm gì thế?"},
+   {"speaker":"B","ko":"흐엉 씨를 찾고 있어요. 흐엉 씨는 오늘 긴 치마를 입고 있어요.","vi":"Mình đang tìm Hương. Hôm nay Hương mặc váy dài."},
+   {"speaker":"A","ko":"아, 저기 있어요! 작은 모자도 쓰고 있어요.","vi":"A, ở đằng kia! Bạn ấy còn đội một chiếc mũ nhỏ nữa."},
+   {"speaker":"B","ko":"네, 맞아요. 저 치마는 흐엉 씨가 만들었어요.","vi":"Đúng rồi. Chiếc váy kia là Hương tự may đấy."},
+   {"speaker":"A","ko":"정말요? 예쁜 치마예요. 흐엉 씨한테 잘 어울려요.","vi":"Thật à? Váy đẹp quá. Rất hợp với Hương."},
+   {"speaker":"B","ko":"제 티셔츠도 흐엉 씨가 만들어 줬어요. 아주 편해요.","vi":"Áo phông của mình cũng là Hương may cho đấy. Thoải mái lắm."},
+   {"speaker":"A","ko":"저도 옷 만드는 것을 배우고 싶어요. 흐엉 씨는 어디에 사세요?","vi":"Mình cũng muốn học may quần áo. Hương sống ở đâu thế?"},
+   {"speaker":"B","ko":"학교 옆에 살아요. 제가 소개해 줄게요.","vi":"Bạn ấy sống cạnh trường. Mình sẽ giới thiệu cho."}]},
+ "exercises": [
+  {"id":"s1u18-e1","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của 예쁘다.","sentence":"저는 ___ 구두를 샀어요.","sentenceVi":"Tôi đã mua đôi giày đẹp.","options":["예쁜","예뻐요","예쁘은"],"answer":0,"explanation":"Tính từ đứng trước danh từ: 예쁘 không có patchim nên thêm ㄴ → 예쁜 구두."},
+  {"id":"s1u18-e2","type":"fill","skill":"reading","prompt":"Chọn động từ đúng với danh từ trong câu.","sentence":"민수 씨는 안경을 ___ 있어요.","sentenceVi":"Minsu đang đeo kính.","options":["쓰고","입고","신고"],"answer":0,"explanation":"Kính và mũ dùng 쓰다: 안경을 쓰고 있어요. 입다 dùng cho quần áo, 신다 dùng cho giày."},
+  {"id":"s1u18-e3","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của 살다.","sentence":"선생님, 어디에 ___?","sentenceVi":"Thầy ơi, thầy sống ở đâu ạ?","options":["사세요","살으세요","살세요"],"answer":0,"explanation":"Patchim ㄹ rơi trước ㅅ và không thêm 으: 살다 → 사세요."},
+  {"id":"s1u18-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"긴 바지","vi":"quần dài"},{"ko":"짧은 치마","vi":"váy ngắn"},{"ko":"작은 모자","vi":"mũ nhỏ"},{"ko":"편한 운동화","vi":"giày thể thao thoải mái"},{"ko":"예쁜 티셔츠","vi":"áo phông đẹp"}],"explanation":"Tính từ dạng -(으)ㄴ đứng trước danh từ: 길다 → 긴, 짧다 → 짧은, 작다 → 작은, 편하다 → 편한, 예쁘다 → 예쁜."},
+  {"id":"s1u18-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn tả ảnh và trả lời câu hỏi.","passage":"이것은 우리 가족 사진이에요. 어머니는 긴 치마를 입고 계세요. 아버지는 안경을 쓰고 계세요. 동생은 짧은 바지를 입고 있어요. 저는 큰 모자를 쓰고 있어요.","passageVi":"Đây là ảnh gia đình tôi. Mẹ đang mặc váy dài. Bố đang đeo kính. Em tôi đang mặc quần ngắn. Tôi đang đội chiếc mũ to.","question":"Ai đang đội mũ?","options":["Người viết","Mẹ","Bố","Em của người viết"],"answer":0,"explanation":"“저는 큰 모자를 쓰고 있어요” = tôi đang đội mũ to, tức là người viết. Bố thì đeo kính."},
+  {"id":"s1u18-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"제 친구 흐엉 씨는 하노이에 살아요. 흐엉 씨는 옷을 잘 만들어요. 지난주에는 저에게 티셔츠를 만들어 줬어요. 티셔츠가 예쁘고 편해서 자주 입어요.","passageVi":"Bạn tôi, Hương, sống ở Hà Nội. Hương may quần áo giỏi. Tuần trước bạn ấy may cho tôi một chiếc áo phông. Áo đẹp và thoải mái nên tôi hay mặc.","question":"Vì sao người viết hay mặc chiếc áo phông đó?","options":["Vì áo đẹp và thoải mái","Vì áo rẻ","Vì áo dài","Vì trời nóng"],"answer":0,"explanation":"“티셔츠가 예쁘고 편해서 자주 입어요” = áo đẹp và thoải mái nên hay mặc."},
+  {"id":"s1u18-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn nghĩa đúng.","audio":"동생은 긴 치마를 입고 있어요.","voice":"female","options":["Em tôi đang mặc váy dài.","Em tôi đang mặc váy ngắn.","Em tôi đang mua váy dài."],"answer":0,"explanation":"긴 치마 = váy dài (길다 → 긴); 입고 있어요 = đang mặc."},
+  {"id":"s1u18-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi và chọn câu trả lời phù hợp.","audio":"지금 뭐 하고 있어요?","voice":"male","options":["음악을 듣고 있어요.","학교 옆에 살아요.","이 옷이 예뻐요."],"answer":0,"explanation":"뭐 하고 있어요? = Bạn đang làm gì? Trả lời bằng hành động đang diễn ra: 음악을 듣고 있어요."},
+  {"id":"s1u18-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 편한 운동화를 사고 싶어요.","voice":"male","words":["저는","편한","운동화를","사고","싶어요."],"translation":"Tôi muốn mua giày thể thao thoải mái.","explanation":"편한 (thoải mái) đứng trước danh từ 운동화; 사고 싶어요 = muốn mua."},
+  {"id":"s1u18-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 지금 하노이에 삽니다.","voice":"female","words":["저는","지금","하노이에","삽니다."],"translation":"Hiện giờ tôi sống ở Hà Nội.","explanation":"살다 bỏ ㄹ trước ㅂ: 살 + ㅂ니다 → 삽니다. Nơi sống đi với 에."}
+ ]
+}

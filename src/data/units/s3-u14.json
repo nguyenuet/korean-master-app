@@ -1,0 +1,113 @@
+{
+ "vocab": [
+  {"ko": "작품", "vi": "tác phẩm", "roman": "jakpum", "note": "작품 = tác phẩm (từ Hán Hàn), dùng cho phim, tranh, tiểu thuyết.", "example": "이 작품은 실제 이야기로 만들었어요.", "exampleVi": "Tác phẩm này được làm từ câu chuyện có thật."},
+  {"ko": "결말", "vi": "kết cục, đoạn kết", "roman": "gyeolmal", "note": "행복한 결말 = kết thúc có hậu, 슬픈 결말 = kết buồn.", "example": "두 사람이 헤어지는 결말이라서 너무 슬펐어요.", "exampleVi": "Vì kết cục là hai người chia tay nên buồn quá."},
+  {"ko": "시청자", "vi": "khán giả xem truyền hình", "roman": "sicheongja", "note": "Khán giả xem phim rạp, xem biểu diễn thì gọi là 관객.", "example": "시청자들이 드라마 게시판에 의견을 썼어요.", "exampleVi": "Khán giả đã viết ý kiến lên diễn đàn của bộ phim."},
+  {"ko": "대사", "vi": "lời thoại", "roman": "daesa", "example": "그 배우는 대사를 아주 빨리 외워요.", "exampleVi": "Diễn viên đó thuộc lời thoại rất nhanh."},
+  {"ko": "대본", "vi": "kịch bản", "roman": "daebon", "example": "배우들이 대본을 읽으면서 연습해요.", "exampleVi": "Các diễn viên vừa đọc kịch bản vừa tập."},
+  {"ko": "역할", "vi": "vai, vai trò", "roman": "yeokhal", "note": "[여칼]. N 역할을 하다/맡다 = đóng vai, đảm nhận vai.", "example": "그 배우는 의사 역할을 했어요.", "exampleVi": "Diễn viên đó đóng vai bác sĩ."},
+  {"ko": "연기하다", "vi": "diễn xuất", "roman": "yeongihada", "note": "연기 = diễn xuất. Từ đồng âm 연기 còn có nghĩa “khói” và “hoãn lại”.", "example": "신인 배우인데 정말 잘 연기해요.", "exampleVi": "Tuy là diễn viên mới nhưng diễn rất hay."},
+  {"ko": "출연하다", "vi": "tham gia (phim, chương trình)", "roman": "churyeonhada", "note": "[추련하다]. N에 출연하다.", "example": "제가 좋아하는 가수가 드라마에 출연해요.", "exampleVi": "Ca sĩ tôi thích tham gia đóng phim truyền hình."},
+  {"ko": "배경", "vi": "bối cảnh, phông nền", "roman": "baegyeong", "note": "배경 = bối cảnh (từ Hán Hàn). 배경 음악 = nhạc nền.", "example": "이 영화의 배경은 조선 시대예요.", "exampleVi": "Bối cảnh của bộ phim này là thời Joseon."},
+  {"ko": "반전", "vi": "cú lật, bước ngoặt bất ngờ", "roman": "banjeon", "example": "마지막에 반전이 있어서 깜짝 놀랐어요.", "exampleVi": "Cuối phim có cú lật nên tôi giật cả mình."},
+  {"ko": "예고편", "vi": "đoạn giới thiệu phim (trailer)", "roman": "yegopyeon", "example": "예고편을 보니까 영화가 보고 싶어졌어요.", "exampleVi": "Xem trailer xong tôi thấy muốn xem phim."},
+  {"ko": "사극", "vi": "phim cổ trang, phim lịch sử", "roman": "sageuk", "example": "사극에는 옛날 말이 많이 나와서 어려워요.", "exampleVi": "Phim cổ trang có nhiều từ ngữ ngày xưa nên khó."},
+  {"ko": "방송하다", "vi": "phát sóng", "roman": "bangsonghada", "note": "방송국 = đài truyền hình, đài phát thanh.", "example": "그 드라마는 토요일 밤에 방송해요.", "exampleVi": "Bộ phim truyền hình đó phát sóng vào tối thứ Bảy."},
+  {"ko": "시청률", "vi": "tỉ lệ người xem (rating)", "roman": "sicheongnyul", "note": "[시청뉼]", "example": "요즘 이 드라마의 시청률이 아주 높아요.", "exampleVi": "Dạo này rating của bộ phim này rất cao."},
+  {"ko": "인기를 끌다", "vi": "thu hút, được yêu thích", "roman": "ingireul kkeulda", "note": "인기 đọc là [인끼].", "example": "한국 드라마가 베트남에서 인기를 끌고 있어요.", "exampleVi": "Phim truyền hình Hàn Quốc đang được yêu thích ở Việt Nam."},
+  {"ko": "흥미롭다", "vi": "thú vị, gây hứng thú", "roman": "heungmiropda", "note": "[흥미롭따]. Bất quy tắc ㅂ: 흥미로워요.", "example": "두 주인공의 관계가 아주 흥미로워요.", "exampleVi": "Mối quan hệ của hai nhân vật chính rất thú vị."},
+  {"ko": "악역", "vi": "vai phản diện", "roman": "agyeok", "note": "[아격]", "example": "그 배우는 이번에 악역을 맡았어요.", "exampleVi": "Lần này diễn viên đó nhận vai phản diện."},
+  {"ko": "촬영하다", "vi": "quay phim, chụp hình", "roman": "chwaryeonghada", "note": "[촤령하다]", "example": "이 드라마는 제주도에서 촬영했어요.", "exampleVi": "Bộ phim truyền hình này được quay ở đảo Jeju."}
+ ],
+ "grammar": [
+  {
+   "pattern": "아무리 V/A + 아/어도",
+   "meaning": "Dù ... đến đâu cũng ...",
+   "explanation": "Dùng khi kết quả ở vế sau không thay đổi hoặc trái với điều người ta mong đợi, dù mức độ ở vế trước có lớn thế nào. 아무리 (dù thế nào) đứng trước để nhấn mạnh, có thể bỏ; riêng -아/어도 đã có nghĩa “dù, cho dù”. Với động từ thường có thêm phó từ mức độ như 많이, 열심히: 아무리 많이 먹어도. Đừng nhầm với -(으)면 (nếu): sau -아/어도 là kết quả ngược với dự đoán.",
+   "rules": [
+    {"condition": "Nguyên âm ㅏ, ㅗ", "form": "-아도", "sample": "비싸다 → 비싸도, 많다 → 많아도"},
+    {"condition": "Các nguyên âm khác", "form": "-어도", "sample": "먹다 → 먹어도, 재미있다 → 재미있어도"},
+    {"condition": "하다 / bất quy tắc ㅂ, ㅡ", "form": "해도 / -워도 / bỏ ㅡ", "sample": "피곤하다 → 피곤해도, 어렵다 → 어려워도, 바쁘다 → 바빠도"},
+    {"condition": "Danh từ", "form": "N이라도 / N라도", "sample": "학생이라도, 친구라도"}
+   ],
+   "mistakes": [
+    "❌ 아무리 바쁘면 → ✅ 아무리 바빠도. (Sau 아무리 dùng -아/어도, không dùng -(으)면.)",
+    "❌ 아무리 어렵어도 → ✅ 아무리 어려워도. (어렵다 là bất quy tắc ㅂ.)",
+    "❌ 아무리 피곤해도 일찍 잤어요. → ✅ 아무리 피곤해도 드라마를 꼭 봐요. (Vế sau phải trái với điều dễ đoán từ vế trước.)"
+   ],
+   "examples": [
+    {"ko": "아무리 슬픈 영화를 봐도 안 울어요.", "vi": "Dù xem phim buồn đến đâu tôi cũng không khóc."},
+    {"ko": "아무리 비싸도 그 콘서트 표는 살 거예요.", "vi": "Dù đắt đến đâu tôi cũng sẽ mua vé buổi hòa nhạc đó."},
+    {"ko": "아무리 생각해도 배우 이름이 생각 안 나요.", "vi": "Nghĩ thế nào tôi cũng không nhớ ra tên diễn viên."}
+   ]
+  },
+  {
+   "pattern": "V/A + 거든요",
+   "meaning": "Vì ... mà, là vì ... (giải thích lý do người nghe chưa biết)",
+   "explanation": "Đặt ở cuối câu để nêu lý do, hoàn cảnh mà người nghe chưa biết, thường là sau một câu nói hoặc câu hỏi trước đó. Chỉ dùng trong văn nói, với người thân quen, và không dùng để đặt câu hỏi. Khi nói điều người nghe đã biết thì dùng -잖아요. Vì có sắc thái phân trần nên tránh dùng nhiều với người trên.",
+   "rules": [
+    {"condition": "Động từ, tính từ, hiện tại", "form": "-거든요", "sample": "좋아하다 → 좋아하거든요, 바쁘다 → 바쁘거든요"},
+    {"condition": "Quá khứ", "form": "-았/었거든요", "sample": "보다 → 봤거든요, 늦다 → 늦었거든요"},
+    {"condition": "Tương lai", "form": "-(으)ㄹ 거거든요", "sample": "가다 → 갈 거거든요"},
+    {"condition": "Danh từ", "form": "N이거든요 / N거든요", "sample": "학생이거든요, 배우거든요"}
+   ],
+   "mistakes": [
+    "❌ 왜 늦었거든요? → ✅ 왜 늦었어요? (-거든요 không dùng để hỏi.)",
+    "❌ 재미있거든요 꼭 보세요. → ✅ 재미있으니까 꼭 보세요. (-거든요 đứng cuối câu, không nối hai vế.)",
+    "❌ (cả hai cùng biết) 우리 어제 만났거든요. → ✅ 우리 어제 만났잖아요. (Điều người nghe đã biết thì dùng -잖아요.)"
+   ],
+   "examples": [
+    {"ko": "이 영화는 안 볼래요. 벌써 두 번 봤거든요.", "vi": "Tôi không xem phim này đâu. Vì tôi đã xem hai lần rồi mà."},
+    {"ko": "오늘은 일찍 집에 가야 해요. 좋아하는 드라마를 방송하거든요.", "vi": "Hôm nay tôi phải về nhà sớm. Vì có chiếu phim tôi thích mà."},
+    {"ko": "공포 영화는 싫어요. 제가 겁이 많거든요.", "vi": "Tôi không thích phim kinh dị đâu. Vì tôi nhát lắm."}
+   ]
+  },
+  {
+   "pattern": "V/A + 던데요",
+   "meaning": "(Tôi thấy) ... đấy / ... lắm đấy (kể lại điều đã chứng kiến)",
+   "explanation": "Người nói nhớ lại điều chính mình đã thấy, nghe, trải qua trong quá khứ rồi nói ra cho người nghe biết, thường có chút ngạc nhiên hoặc chờ người nghe phản ứng. Vì kể lại điều quan sát được nên chủ ngữ của động từ thường không phải “tôi”; riêng cảm xúc, cảm giác của mình thì nói được (저는 재미있던데요). Nếu việc đã hoàn tất trước lúc mình chứng kiến thì dùng -았/었던데요. So với -네요 (ngạc nhiên ngay lúc này), -던데요 là nhìn lại. Nếu chỉ nghe người khác kể thì dùng -다고 하다.",
+   "rules": [
+    {"condition": "Động từ, tính từ, 있다/없다", "form": "-던데요", "sample": "잘하다 → 잘하던데요, 재미있다 → 재미있던데요, 춥다 → 춥던데요"},
+    {"condition": "Việc đã hoàn tất trước lúc chứng kiến", "form": "-았/었던데요", "sample": "가다 → 벌써 갔던데요, 끝나다 → 끝났던데요"},
+    {"condition": "Danh từ", "form": "N이던데요 / N던데요", "sample": "학생이던데요, 배우던데요"}
+   ],
+   "mistakes": [
+    "❌ 저는 어제 영화를 보던데요. → ✅ 저는 어제 영화를 봤어요. (Không dùng để kể hành động của chính mình.)",
+    "❌ 재미있는던데요 → ✅ 재미있던데요. (Gắn thẳng -던데요 vào thân từ.)",
+    "❌ (chưa xem, chỉ nghe bạn kể) 그 영화가 재미있던데요. → ✅ 친구가 그 영화가 재미있다고 했어요. (-던데요 chỉ dùng cho điều mình trực tiếp trải qua.)"
+   ],
+   "examples": [
+    {"ko": "어제 극장에 갔는데 사람이 정말 많던데요.", "vi": "Hôm qua tôi đến rạp, thấy đông người lắm đấy."},
+    {"ko": "그 배우는 노래도 잘하던데요.", "vi": "Tôi thấy diễn viên đó hát cũng hay đấy."},
+    {"ko": "제가 도착했을 때 영화가 벌써 시작했던데요.", "vi": "Lúc tôi đến nơi thì phim đã bắt đầu rồi."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Bộ phim đang được yêu thích",
+  "context": "Giờ nghỉ trưa ở công ty, Yu-na và Hùng nói về bộ phim truyền hình mới phát sóng tối qua.",
+  "speakers": {"A": {"name": "Yu-na", "nameKo": "유나", "gender": "female"}, "B": {"name": "Hùng", "nameKo": "훙", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "훙 씨, 어제 시작한 드라마 봤어요?", "vi": "Hùng ơi, anh xem bộ phim bắt đầu chiếu hôm qua chưa?"},
+   {"speaker": "B", "ko": "네, 봤어요. 줄거리도 좋고 배우들도 연기를 잘하던데요.", "vi": "Rồi, tôi xem rồi. Tôi thấy cốt truyện hay mà diễn viên cũng diễn tốt lắm đấy."},
+   {"speaker": "A", "ko": "그래요? 저는 못 봤어요. 어제 늦게까지 일했거든요.", "vi": "Thế à? Tôi không xem được. Vì hôm qua tôi làm việc đến muộn mà."},
+   {"speaker": "B", "ko": "꼭 보세요. 유명한 가수도 의사 역할로 출연해요. 벌써 인기를 끌고 있어요.", "vi": "Chị nhất định phải xem nhé. Có cả ca sĩ nổi tiếng tham gia trong vai bác sĩ. Phim đã được yêu thích lắm rồi."},
+   {"speaker": "A", "ko": "훙 씨는 한국어 자막도 봐요?", "vi": "Anh có xem cả phụ đề tiếng Hàn không?"},
+   {"speaker": "B", "ko": "아니요, 아무리 대사가 어려워도 자막을 안 보려고 해요. 듣기 공부가 되거든요.", "vi": "Không, dù lời thoại khó đến đâu tôi cũng cố không xem phụ đề. Vì như vậy luyện nghe được mà."},
+   {"speaker": "A", "ko": "대단하네요! 저도 오늘 밤에 봐야겠어요. 결말은 말하지 마세요.", "vi": "Giỏi quá! Tối nay tôi cũng phải xem mới được. Anh đừng kể kết cục nhé."},
+   {"speaker": "B", "ko": "걱정하지 마세요. 저도 아직 결말을 모르거든요.", "vi": "Chị đừng lo. Vì tôi cũng đã biết kết cục đâu."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u14-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "아무리 ___ 한국어 자막을 안 봐요.", "sentenceVi": "Dù khó đến đâu tôi cũng không xem phụ đề tiếng Hàn.", "options": ["어려우면", "어려워도", "어려워서", "어렵거나"], "answer": 1, "explanation": "아무리 ... -아/어도 = dù ... đến đâu cũng. 어렵다 bất quy tắc ㅂ → 어려워도."},
+  {"id": "s3u14-e2", "type": "fill", "skill": "reading", "prompt": "Chọn đuôi câu phù hợp để nêu lý do mà người nghe chưa biết.", "sentence": "오늘은 영화 보러 못 가요. 내일 시험이 ___.", "sentenceVi": "Hôm nay tôi không đi xem phim được. Vì ngày mai tôi có bài thi mà.", "options": ["있던데요", "있을까요", "있냐고 해요", "있거든요"], "answer": 3, "explanation": "Câu sau giải thích lý do cho câu trước, người nghe chưa biết → -거든요. -던데요 chỉ dùng cho điều đã chứng kiến trong quá khứ."},
+  {"id": "s3u14-e3", "type": "fill", "skill": "reading", "prompt": "Chọn đuôi câu phù hợp để kể lại điều mình đã chứng kiến.", "sentence": "어제 그 배우를 직접 봤는데 키가 정말 ___.", "sentenceVi": "Hôm qua tôi tận mắt thấy diễn viên đó, anh ấy cao lắm đấy.", "options": ["크던데요", "클까요", "크지 마세요", "크려고 해요"], "answer": 0, "explanation": "Nhớ lại và kể điều mình đã tận mắt thấy hôm qua → -던데요: 크다 → 크던데요."},
+  {"id": "s3u14-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "대본", "vi": "kịch bản"}, {"ko": "대사", "vi": "lời thoại"}, {"ko": "악역", "vi": "vai phản diện"}, {"ko": "결말", "vi": "kết cục"}, {"ko": "예고편", "vi": "đoạn giới thiệu phim"}], "explanation": "대본 là cả kịch bản, 대사 là từng lời diễn viên nói; 악역 = vai phản diện."},
+  {"id": "s3u14-e5", "type": "reading", "skill": "reading", "prompt": "Đọc bài cảm nhận phim và trả lời câu hỏi.", "passage": "지난주에 개봉한 영화를 보고 왔어요. 이 영화의 배경은 작은 시골 학교예요. 처음 30분은 조금 지루했어요. 하지만 뒤로 갈수록 재미있어졌어요. 선생님과 학생들이 헤어지는 장면이 정말 감동적이었어요. 가족과 함께 볼 영화를 찾는 분들께 추천하고 싶어요.", "passageVi": "Tôi vừa đi xem bộ phim công chiếu tuần trước. Bối cảnh phim là một ngôi trường nhỏ ở quê. Ba mươi phút đầu hơi chán. Nhưng càng về sau càng hay. Cảnh thầy và trò chia tay thật sự cảm động. Tôi muốn giới thiệu phim cho những ai đang tìm phim để xem cùng gia đình.", "question": "Người viết nhận xét thế nào về bộ phim?", "options": ["Hay từ đầu đến cuối", "Đoạn đầu hay nhưng đoạn kết chán", "Đoạn đầu hơi chán nhưng càng về sau càng hay", "Không hợp để xem cùng gia đình"], "answer": 2, "explanation": "“처음 30분은 조금 지루했어요. 하지만 뒤로 갈수록 재미있어졌어요.” → đầu phim hơi chán, về sau hay dần."},
+  {"id": "s3u14-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 한국 드라마를 정말 좋아해요. 아무리 바빠도 일주일에 한 번은 꼭 봐요. 처음에는 베트남어 자막을 봤는데 요즘은 자막을 안 봐요. 드라마로 한국어 듣기를 연습하고 있거든요. 마음에 드는 대사가 있으면 공책에 써서 외워요. 이렇게 공부하니까 한국어가 더 재미있어졌어요.", "passageVi": "Tôi rất thích phim truyền hình Hàn Quốc. Dù bận đến đâu tuần nào tôi cũng xem ít nhất một lần. Lúc đầu tôi xem phụ đề tiếng Việt nhưng dạo này tôi không xem phụ đề nữa. Vì tôi đang luyện nghe tiếng Hàn bằng phim mà. Có lời thoại nào ưng ý, tôi chép vào vở rồi học thuộc. Học như thế này nên tiếng Hàn trở nên thú vị hơn.", "question": "Vì sao dạo này người viết không xem phụ đề?", "options": ["Vì phụ đề có nhiều lỗi", "Vì muốn luyện nghe tiếng Hàn", "Vì quá bận", "Vì phim không có phụ đề tiếng Việt"], "answer": 1, "explanation": "Câu ngay sau nêu lý do bằng -거든요: “드라마로 한국어 듣기를 연습하고 있거든요.”"},
+  {"id": "s3u14-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nội dung đúng.", "audio": "어제 그 영화를 봤는데 결말이 아주 슬프던데요.", "voice": "female", "options": ["Người nói chưa xem phim", "Người nói thấy phần kết buồn", "Người nói không hiểu phần kết", "Người nói muốn xem lại phim"], "answer": 1, "explanation": "봤는데 = đã xem rồi; 결말이 아주 슬프던데요 = tôi thấy kết cục rất buồn đấy."},
+  {"id": "s3u14-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp nhất.", "audio": "왜 공포 영화를 안 봐요?", "voice": "male", "options": ["네, 어제 봤던데요.", "저도 그 배우를 좋아해요.", "다음 주에 개봉해요.", "제가 겁이 많거든요."], "answer": 3, "explanation": "Câu hỏi “vì sao” → trả lời bằng lý do với -거든요: “Vì tôi nhát lắm.”"},
+  {"id": "s3u14-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "아무리 바빠도 그 드라마는 꼭 봐요.", "voice": "male", "words": ["아무리", "바빠도", "그", "드라마는", "꼭", "봐요."], "translation": "Dù bận đến đâu tôi cũng nhất định xem bộ phim đó.", "explanation": "아무리 đứng đầu vế trước, đi với -아/어도; 바쁘다 bỏ ㅡ → 바빠도."},
+  {"id": "s3u14-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "그 배우는 노래도 정말 잘하던데요.", "voice": "female", "words": ["그", "배우는", "노래도", "정말", "잘하던데요."], "translation": "Tôi thấy diễn viên đó hát cũng hay lắm đấy.", "explanation": "정말 bổ nghĩa cho 잘하다 nên đứng ngay trước; -던데요 kể lại điều đã chứng kiến."}
+ ]
+}

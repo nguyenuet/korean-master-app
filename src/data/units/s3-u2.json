@@ -1,0 +1,92 @@
+{
+ "vocab": [
+  {"ko": "사이", "vi": "quan hệ (giữa người với người); khoảng giữa", "roman": "sai", "note": "사이가 좋다 / 나쁘다: quan hệ tốt / xấu.", "example": "우리 형제는 사이가 아주 좋아요.", "exampleVi": "Anh em tôi rất hòa thuận."},
+  {"ko": "친하다", "vi": "thân thiết", "roman": "chinhada", "note": "Đi với 와/과, 하고: 민수하고 친해요.", "example": "저는 민수 씨하고 제일 친해요.", "exampleVi": "Tôi thân nhất với Min-su."},
+  {"ko": "사귀다", "vi": "kết bạn; hẹn hò", "roman": "sagwida", "example": "한국에서 친구를 많이 사귀었어요.", "exampleVi": "Tôi đã kết bạn được nhiều ở Hàn Quốc."},
+  {"ko": "첫인상", "vi": "ấn tượng đầu tiên", "roman": "cheodinsang", "note": "[처딘상] – ㅅ đọc thành ㄷ rồi nối âm.", "example": "지수 씨는 첫인상이 참 좋았어요.", "exampleVi": "Ấn tượng đầu tiên về Ji-su rất tốt."},
+  {"ko": "동료", "vi": "đồng nghiệp", "roman": "dongnyo", "note": "[동뇨]. Hán Việt: đồng liêu.", "example": "회사 동료들과 점심을 먹어요.", "exampleVi": "Tôi ăn trưa với các đồng nghiệp."},
+  {"ko": "상사", "vi": "cấp trên", "roman": "sangsa", "example": "우리 상사는 아주 친절하세요.", "exampleVi": "Cấp trên của tôi rất tử tế."},
+  {"ko": "이웃", "vi": "hàng xóm, láng giềng", "roman": "iut", "note": "[이욷]; 이웃이 [이우시].", "example": "새 이웃에게 먼저 인사했어요.", "exampleVi": "Tôi đã chủ động chào người hàng xóm mới."},
+  {"ko": "소개하다", "vi": "giới thiệu", "roman": "sogaehada", "note": "Hán Việt: thiệu giới (giới thiệu).", "example": "제 친구를 소개해 줄게요.", "exampleVi": "Tôi sẽ giới thiệu bạn tôi cho bạn."},
+  {"ko": "연락하다", "vi": "liên lạc", "roman": "yeollakada", "note": "[열라카다]. Hán Việt: liên lạc.", "example": "도착하면 바로 연락하세요.", "exampleVi": "Đến nơi thì liên lạc ngay nhé."},
+  {"ko": "어색하다", "vi": "ngượng ngập, gượng gạo", "roman": "eosaekada", "note": "[어새카다].", "example": "처음 만난 사람하고 이야기하면 좀 어색해요.", "exampleVi": "Nói chuyện với người mới gặp thì hơi ngượng."},
+  {"ko": "다투다", "vi": "cãi nhau", "roman": "datuda", "example": "어제 동생하고 다퉜어요.", "exampleVi": "Hôm qua tôi cãi nhau với em."},
+  {"ko": "오해하다", "vi": "hiểu lầm", "roman": "ohaehada", "note": "Danh từ 오해. 오해를 풀다: xóa bỏ hiểu lầm.", "example": "제 말을 오해하지 마세요.", "exampleVi": "Đừng hiểu lầm lời tôi."},
+  {"ko": "화해하다", "vi": "làm lành, làm hòa", "roman": "hwahaehada", "note": "Hán Việt: hòa giải.", "example": "친구와 다퉜지만 금방 화해했어요.", "exampleVi": "Tôi cãi nhau với bạn nhưng làm lành ngay."},
+  {"ko": "도움", "vi": "sự giúp đỡ", "roman": "doum", "note": "Danh từ của 돕다. 도움을 받다: được giúp đỡ.", "example": "선배에게 도움을 많이 받았어요.", "exampleVi": "Tôi được đàn anh giúp đỡ nhiều."},
+  {"ko": "믿다", "vi": "tin, tin tưởng", "roman": "mitda", "note": "[믿따]; 믿어요 [미더요].", "example": "저는 제 친구를 믿어요.", "exampleVi": "Tôi tin bạn mình."},
+  {"ko": "배려하다", "vi": "quan tâm, nghĩ cho người khác", "roman": "baeryeohada", "example": "민수 씨는 다른 사람을 잘 배려해요.", "exampleVi": "Min-su rất biết nghĩ cho người khác."},
+  {"ko": "마음이 맞다", "vi": "hợp ý, hợp tính nhau", "roman": "maeumi matda", "note": "맞다 [맏따].", "example": "마음이 맞는 친구와 여행을 갔어요.", "exampleVi": "Tôi đi du lịch với người bạn hợp ý."},
+  {"ko": "솔직하게", "vi": "một cách thẳng thắn, thành thật", "roman": "soljikage", "note": "[솔찌카게].", "example": "솔직하게 말해 줘서 고마워요.", "exampleVi": "Cảm ơn bạn đã nói thật."}
+ ],
+ "grammar": [
+  {"pattern": "V-는 길이다", "meaning": "đang trên đường (đi/về …)", "explanation": "Diễn tả rằng lúc nói người ta đang trên đường đi đâu đó. Chỉ kết hợp với động từ di chuyển như 가다, 오다, 나가다, 들어가다, 출근하다, 퇴근하다, 돌아오다. Dạng -는 길에 đứng giữa câu nghĩa là “trên đường (đi/về) thì tiện …”. Khác với -고 있다 dùng được với mọi hành động, -는 길이다 chỉ nói về việc đi lại.", "rules": [
+   {"condition": "Động từ di chuyển, cuối câu", "form": "V + 는 길이다", "sample": "가다 → 가는 길이에요, 퇴근하다 → 퇴근하는 길이에요"},
+   {"condition": "Giữa câu, nêu việc làm trên đường", "form": "V + 는 길에", "sample": "집에 오다 → 집에 오는 길에 빵을 샀어요"},
+   {"condition": "Kể chuyện quá khứ", "form": "V + 는 길이었다", "sample": "오다 → 오는 길이었어요"}
+  ], "mistakes": [
+   "❌ 밥을 먹는 길이에요. → ✅ 밥을 먹고 있어요. (먹다 không phải động từ di chuyển)",
+   "❌ 집에 간 길에 우유를 샀어요. → ✅ 집에 가는 길에 우유를 샀어요. (“trên đường đi/về” dùng -는, kể cả khi kể quá khứ)"
+  ], "examples": [
+   {"ko": "지금 회사에 가는 길이에요.", "vi": "Bây giờ tôi đang trên đường đến công ty."},
+   {"ko": "퇴근하는 길에 우연히 동료를 만났어요.", "vi": "Trên đường tan làm về tôi tình cờ gặp đồng nghiệp."},
+   {"ko": "친구를 만나러 나가는 길이었어요.", "vi": "Lúc đó tôi đang trên đường ra ngoài gặp bạn."}
+  ]},
+  {"pattern": "V-(으)ㄴ 덕분에, N 덕분에", "meaning": "nhờ …, nhờ có …", "explanation": "Nêu nguyên nhân dẫn đến kết quả tốt, kèm ý biết ơn. Với động từ, việc đã xảy ra nên thường dùng -(으)ㄴ 덕분에 hoặc -아/어 준 덕분에. Với danh từ, viết thẳng danh từ + 덕분에. Khác với 때문에 và -아/어서 (nguyên nhân trung tính hoặc xấu), 덕분에 chỉ dùng cho kết quả tốt. Cuối câu có thể nói 덕분이에요. Câu 덕분에 잘 지내요 là lời đáp lịch sự khi được hỏi thăm.", "rules": [
+   {"condition": "Động từ không có patchim", "form": "V + ㄴ 덕분에", "sample": "도와주다 → 도와준 덕분에"},
+   {"condition": "Động từ có patchim", "form": "V + 은 덕분에", "sample": "받다 → 받은 덕분에"},
+   {"condition": "Danh từ", "form": "N + 덕분에", "sample": "친구 → 친구 덕분에, 선생님 → 선생님 덕분에"},
+   {"condition": "Cuối câu", "form": "N / V-(으)ㄴ + 덕분이다", "sample": "여러분 덕분이에요"}
+  ], "mistakes": [
+   "❌ 비 덕분에 소풍을 못 갔어요. → ✅ 비 때문에 소풍을 못 갔어요. (kết quả xấu không dùng 덕분에)",
+   "❌ 친구가 도와줘 덕분에 끝났어요. → ✅ 친구가 도와준 덕분에 끝났어요. (động từ phải ở dạng -(으)ㄴ)"
+  ], "examples": [
+   {"ko": "동료들이 도와준 덕분에 일이 빨리 끝났어요.", "vi": "Nhờ đồng nghiệp giúp đỡ mà công việc xong sớm."},
+   {"ko": "선생님 덕분에 한국어를 잘하게 됐어요.", "vi": "Nhờ thầy cô mà tôi giỏi tiếng Hàn."},
+   {"ko": "열심히 공부한 덕분에 장학금을 받았어요.", "vi": "Nhờ học chăm chỉ mà tôi nhận được học bổng."}
+  ]},
+  {"pattern": "V-나요?, A-(으)ㄴ가요?", "meaning": "… không ạ?, … vậy? (hỏi nhẹ nhàng)", "explanation": "Đuôi câu hỏi mềm mại, lịch sự, hợp khi hỏi người mới quen, hỏi ở nơi công cộng hoặc hỏi qua thư. Nghĩa giống -아요/어요? nhưng bớt trực diện hơn. Động từ và 있다/없다 dùng -나요?; tính từ dùng -(으)ㄴ가요?; danh từ dùng 인가요? Ở quá khứ, cả động từ lẫn tính từ đều dùng -았/었나요? Đây chỉ là đuôi câu hỏi, không dùng để trả lời.", "rules": [
+   {"condition": "Động từ, 있다/없다", "form": "V + 나요?", "sample": "먹다 → 먹나요?, 있다 → 있나요?, 살다 → 사나요?"},
+   {"condition": "Tính từ", "form": "A + (으)ㄴ가요?", "sample": "바쁘다 → 바쁜가요?, 좋다 → 좋은가요?, 멀다 → 먼가요?"},
+   {"condition": "Danh từ", "form": "N + 인가요?", "sample": "동료 → 동료인가요?"},
+   {"condition": "Quá khứ", "form": "V/A + 았/었나요?", "sample": "만나다 → 만났나요?, 바쁘다 → 바빴나요?"}
+  ], "mistakes": [
+   "❌ 어디에서 살나요? → ✅ 어디에서 사나요? (thân từ ㄹ rụng ㄹ trước ㄴ)",
+   "❌ 이 책이 재미있은가요? → ✅ 이 책이 재미있나요? (từ có 있다 dùng -나요)",
+   "❌ 네, 친한가요. → ✅ 네, 친해요. (không dùng đuôi này để trả lời)"
+  ], "examples": [
+   {"ko": "두 분은 언제 처음 만났나요?", "vi": "Hai anh chị gặp nhau lần đầu khi nào ạ?"},
+   {"ko": "새로 온 동료는 친절한가요?", "vi": "Đồng nghiệp mới có tử tế không?"},
+   {"ko": "저분이 새 이웃인가요?", "vi": "Vị kia là hàng xóm mới phải không ạ?"}
+  ]}
+ ],
+ "dialogue": {
+  "title": "Làm quen ở công ty mới",
+  "context": "Hùng vừa vào công ty được một tuần. Sau giờ làm, anh tình cờ gặp đồng nghiệp Su-jin ở trước thang máy.",
+  "speakers": {"A": {"name": "Su-jin", "nameKo": "수진", "gender": "female"}, "B": {"name": "Hùng", "nameKo": "훙", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "훙 씨, 지금 퇴근하는 길이에요?", "vi": "Anh Hùng, anh đang tan làm về à?"},
+   {"speaker": "B", "ko": "네, 집에 가는 길이에요. 수진 씨도 지금 퇴근하세요?", "vi": "Vâng, tôi đang trên đường về nhà. Chị Su-jin cũng về bây giờ à?"},
+   {"speaker": "A", "ko": "네. 회사 생활은 좀 어떤가요? 동료들하고 많이 친해졌나요?", "vi": "Vâng. Công việc ở công ty thế nào rồi? Anh đã thân với các đồng nghiệp hơn chưa?"},
+   {"speaker": "B", "ko": "처음에는 좀 어색했는데, 수진 씨가 모두에게 소개해 준 덕분에 금방 친해졌어요.", "vi": "Lúc đầu hơi ngượng, nhưng nhờ chị Su-jin giới thiệu với mọi người nên tôi thân với họ rất nhanh."},
+   {"speaker": "A", "ko": "다행이네요. 사실 훙 씨는 첫인상이 아주 좋았어요.", "vi": "May quá. Thật ra ấn tượng đầu tiên về anh Hùng rất tốt."},
+   {"speaker": "B", "ko": "고맙습니다. 그런데 우리 팀 상사는 좀 무서운 분인가요?", "vi": "Cảm ơn chị. Nhưng cấp trên của nhóm mình có phải người hơi đáng sợ không ạ?"},
+   {"speaker": "A", "ko": "아니에요. 말은 많지 않지만 다른 사람을 잘 배려하는 분이에요.", "vi": "Không đâu. Anh ấy ít nói nhưng là người rất biết nghĩ cho người khác."},
+   {"speaker": "B", "ko": "그래요? 제가 오해했네요. 내일은 제가 먼저 인사할게요.", "vi": "Thế à? Vậy là tôi hiểu lầm rồi. Ngày mai tôi sẽ chủ động chào hỏi."},
+   {"speaker": "A", "ko": "좋은 생각이에요. 그런데 시간이 있으면 가는 길에 같이 커피 한잔할까요?", "vi": "Ý hay đấy. À, nếu có thời gian thì trên đường về mình cùng uống cốc cà phê nhé?"},
+   {"speaker": "B", "ko": "네, 좋아요. 오늘은 제가 살게요.", "vi": "Vâng, hay quá. Hôm nay để tôi mời."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u2-e1", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng để điền vào chỗ trống.", "sentence": "친구가 도와준 ___ 숙제가 일찍 끝났어요.", "sentenceVi": "Nhờ bạn giúp mà bài tập xong sớm.", "options": ["덕분에", "때문에", "길에"], "answer": 0, "explanation": "Kết quả tốt và có ý biết ơn nên dùng -(으)ㄴ 덕분에. 때문에 không đi với dạng -(으)ㄴ mà phải là 도와줬기 때문에."},
+  {"id": "s3u2-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "가: 지금 어디예요? 나: 친구 집에 ___ 길이에요.", "sentenceVi": "A: Bây giờ bạn đang ở đâu? B: Tôi đang trên đường đến nhà bạn.", "options": ["가는", "간", "갈", "가고"], "answer": 0, "explanation": "“Đang trên đường đi” là -는 길이다, động từ ở dạng -는: 가는 길이에요."},
+  {"id": "s3u2-e3", "type": "fill", "skill": "reading", "prompt": "Chọn đuôi câu hỏi đúng.", "sentence": "새 이웃은 어떤 사람이에요? ___?", "sentenceVi": "Hàng xóm mới là người thế nào? Có tử tế không?", "options": ["친절한가요", "친절한나요", "친절할가요", "친절했는가요"], "answer": 0, "explanation": "친절하다 là tính từ nên dùng -(으)ㄴ가요? → 친절한가요? Đuôi -나요? ở hiện tại dành cho động từ và 있다/없다."},
+  {"id": "s3u2-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "다투다", "vi": "cãi nhau"}, {"ko": "화해하다", "vi": "làm lành"}, {"ko": "오해하다", "vi": "hiểu lầm"}, {"ko": "믿다", "vi": "tin tưởng"}, {"ko": "어색하다", "vi": "ngượng ngập"}], "explanation": "다투다 (cãi nhau) trái với 화해하다 (làm lành). 오해하다 là hiểu lầm, 믿다 là tin tưởng, 어색하다 là ngượng ngập."},
+  {"id": "s3u2-e5", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và trả lời câu hỏi.", "passage": "지난주에 친한 친구 지민이와 다퉜습니다. 제가 문자에 답을 안 해서 지민이가 화가 났습니다. 사실 저는 그날 휴대폰을 집에 놓고 나가서 문자를 못 봤습니다. 어제 집에 오는 길에 지민이를 만나서 솔직하게 이야기했습니다. 지민이는 제 말을 듣고 오해한 것을 많이 미안해했습니다. 우리는 화해하고 같이 저녁을 먹었습니다.", "passageVi": "Tuần trước tôi cãi nhau với Ji-min, bạn thân của tôi. Vì tôi không trả lời tin nhắn nên Ji-min giận. Thật ra hôm đó tôi để quên điện thoại ở nhà nên không đọc được tin nhắn. Hôm qua trên đường về nhà tôi gặp Ji-min và nói thật với bạn ấy. Nghe tôi nói xong, Ji-min rất áy náy vì đã hiểu lầm. Chúng tôi làm lành rồi cùng ăn tối.", "question": "Vì sao “tôi” không trả lời tin nhắn của Ji-min?", "options": ["Vì để quên điện thoại ở nhà", "Vì đang giận Ji-min", "Vì đang ăn tối", "Vì không thích nhắn tin"], "answer": 0, "explanation": "휴대폰을 집에 놓고 나가서 문자를 못 봤습니다 → để quên điện thoại ở nhà nên không đọc được tin nhắn."},
+  {"id": "s3u2-e6", "type": "reading", "skill": "reading", "prompt": "Đọc lá thư và chọn ý đúng.", "passage": "수미 씨, 잘 지내고 있나요? 저는 수미 씨 덕분에 한국 생활을 재미있게 하고 있어요. 처음 이사 왔을 때 아는 사람이 없어서 많이 외로웠어요. 그때 수미 씨가 먼저 인사하고 이웃들을 소개해 줬지요? 그 덕분에 지금은 모두 친하게 지내요. 이번 토요일에 우리 집에서 같이 식사할까요?", "passageVi": "Su-mi à, bạn vẫn khỏe chứ? Nhờ có Su-mi mà tôi đang sống rất vui ở Hàn Quốc. Khi mới chuyển đến, tôi không quen ai nên rất cô đơn. Lúc đó Su-mi đã chủ động chào và giới thiệu hàng xóm cho tôi, đúng không? Nhờ vậy mà giờ mọi người đều thân thiết. Thứ Bảy này mình cùng ăn cơm ở nhà tôi nhé?", "question": "Người viết thư muốn làm gì?", "options": ["Cảm ơn và mời Su-mi đến ăn cơm", "Xin lỗi Su-mi vì đã hiểu lầm", "Nhờ Su-mi giúp chuyển nhà", "Giới thiệu đồng nghiệp cho Su-mi"], "answer": 0, "explanation": "Thư có 수미 씨 덕분에 (lời cảm ơn) và 우리 집에서 같이 식사할까요? (lời mời). Việc chuyển nhà đã qua từ trước."},
+  {"id": "s3u2-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn ý đúng.", "audio": "퇴근하는 길에 시장에서 과일을 샀어요. 새로 온 이웃에게 주고 싶어요.", "voice": "female", "options": ["Cô ấy mua hoa quả trên đường tan làm về", "Cô ấy mua hoa quả trên đường đi làm", "Cô ấy được hàng xóm tặng hoa quả", "Cô ấy đi chợ với hàng xóm"], "answer": 0, "explanation": "퇴근하는 길에 = trên đường tan làm về. Cô ấy muốn tặng hoa quả cho hàng xóm mới, chưa phải được tặng."},
+  {"id": "s3u2-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "두 사람은 어떻게 친해졌나요?", "voice": "male", "options": ["같은 동아리에서 활동하면서 친해졌어요.", "네, 아주 친한 사람이 많아요.", "어제 세 시에 만났어요.", "아니요, 두 사람이 아니에요."], "answer": 0, "explanation": "어떻게 친해졌나요? hỏi “thân nhau bằng cách nào”. Câu trả lời phù hợp nêu quá trình: sinh hoạt cùng câu lạc bộ rồi thân."},
+  {"id": "s3u2-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "선배들이 도와준 덕분에 빨리 적응했어요.", "voice": "male", "words": ["선배들이", "도와준", "덕분에", "빨리", "적응했어요."], "translation": "Nhờ các đàn anh giúp đỡ mà tôi thích nghi nhanh.", "explanation": "-아/어 준 덕분에 nêu lý do tốt, đứng trước kết quả 빨리 적응했어요."},
+  {"id": "s3u2-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "학교에 가는 길에 우연히 친한 친구를 만났어요.", "voice": "female", "words": ["학교에", "가는", "길에", "우연히", "친한", "친구를", "만났어요."], "translation": "Trên đường đến trường tôi tình cờ gặp bạn thân.", "explanation": "-는 길에 nghĩa là “trên đường”. 우연히 (tình cờ) bổ nghĩa cho cả việc gặp gỡ phía sau."}
+ ]
+}

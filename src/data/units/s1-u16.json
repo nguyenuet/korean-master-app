@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {"ko":"버스","vi":"xe buýt","roman":"beoseu","example":"저는 학교에 버스로 가요.","exampleVi":"Tôi đi học bằng xe buýt."},
+  {"ko":"지하철","vi":"tàu điện ngầm","roman":"jihacheol","example":"서울에는 지하철이 있어요.","exampleVi":"Ở Seoul có tàu điện ngầm."},
+  {"ko":"택시","vi":"xe taxi","roman":"taeksi","example":"늦어서 택시를 탔어요.","exampleVi":"Vì muộn nên tôi đã đi taxi."},
+  {"ko":"기차","vi":"tàu hỏa","roman":"gicha","example":"부산에 기차로 갈 거예요.","exampleVi":"Tôi sẽ đi Busan bằng tàu hỏa."},
+  {"ko":"비행기","vi":"máy bay","roman":"bihaenggi","note":"Hanja 飛行機 = phi hành cơ.","example":"비행기 표가 비싸요.","exampleVi":"Vé máy bay đắt."},
+  {"ko":"자전거","vi":"xe đạp","roman":"jajeongeo","example":"주말에 공원에서 자전거를 타요.","exampleVi":"Cuối tuần tôi đạp xe ở công viên."},
+  {"ko":"정류장","vi":"trạm dừng, bến (xe buýt)","roman":"jeongnyujang","note":"[정뉴장] – ㄹ sau ㅇ đọc thành ㄴ.","example":"버스 정류장은 은행 앞에 있어요.","exampleVi":"Trạm xe buýt ở trước ngân hàng."},
+  {"ko":"역","vi":"ga, nhà ga","roman":"yeok","note":"Ghép sau tên ga: 서울역 [서울력].","example":"역 옆에 편의점이 있어요.","exampleVi":"Cạnh ga có cửa hàng tiện lợi."},
+  {"ko":"공항","vi":"sân bay","roman":"gonghang","example":"공항에 친구를 만나러 가요.","exampleVi":"Tôi ra sân bay để gặp bạn."},
+  {"ko":"교통 카드","vi":"thẻ giao thông","roman":"gyotong kadeu","note":"Thẻ trả tiền xe buýt, tàu điện ngầm ở Hàn Quốc. 교통 (交通) = giao thông.","example":"편의점에서 교통 카드를 샀어요.","exampleVi":"Tôi đã mua thẻ giao thông ở cửa hàng tiện lợi."},
+  {"ko":"타다","vi":"lên, đi (xe, tàu, máy bay)","roman":"tada","note":"Thường đi với 을/를: 버스를 타다.","example":"여기에서 버스를 타세요.","exampleVi":"Hãy lên xe buýt ở đây."},
+  {"ko":"내리다","vi":"xuống (xe, tàu)","roman":"naerida","note":"Nơi xuống đi với 에서: 서울역에서 내리다.","example":"저는 다음 역에서 내려요.","exampleVi":"Tôi xuống ở ga tiếp theo."},
+  {"ko":"갈아타다","vi":"chuyển (xe, tàu), đổi tuyến","roman":"garatada","note":"[가라타다]","example":"서울역에서 지하철을 갈아탔어요.","exampleVi":"Tôi đã đổi tàu điện ngầm ở ga Seoul."},
+  {"ko":"걸리다","vi":"mất (thời gian)","roman":"geollida","note":"Thời gian + 걸리다: 한 시간 걸려요.","example":"삼십 분 걸려요.","exampleVi":"Mất ba mươi phút."},
+  {"ko":"막히다","vi":"tắc (đường)","roman":"makida","note":"[마키다] – ㄱ + ㅎ bật hơi thành ㅋ. 길이 막히다 = tắc đường.","example":"아침에는 길이 막혀요.","exampleVi":"Buổi sáng đường bị tắc."},
+  {"ko":"얼마나","vi":"bao lâu, bao nhiêu","roman":"eolmana","note":"Hỏi mức độ, thời gian. Hỏi giá tiền thì dùng “얼마예요?”.","example":"시간이 얼마나 걸려요?","exampleVi":"Mất bao lâu?"}
+ ],
+ "grammar": [
+  {"pattern":"N에서 N까지 (걸리다)","meaning":"Từ (nơi) ... đến (nơi) ... (mất bao lâu)","explanation":"에서 gắn sau điểm xuất phát, 까지 gắn sau điểm đến, dùng để nói quãng đường giữa hai nơi. Mẫu này hay đi với 걸리다 để nói mất bao nhiêu thời gian: N에서 N까지 + thời gian + 걸려요. Hỏi thì dùng 얼마나 걸려요?. Khác với N부터 N까지 đã học: 부터 ... 까지 thường dùng cho khoảng thời gian (từ 9 giờ đến 6 giờ), còn nơi chốn thì dùng 에서 ... 까지. Cả hai tiểu từ không đổi dù danh từ có patchim hay không.","rules":[
+    {"condition":"Điểm xuất phát (nơi chốn)","form":"N에서","sample":"집에서, 서울역에서"},
+    {"condition":"Điểm đến (nơi chốn)","form":"N까지","sample":"학교까지, 공항까지"},
+    {"condition":"Nói thời gian di chuyển","form":"N에서 N까지 + thời gian + 걸리다","sample":"집에서 학교까지 십 분 걸려요."}],
+   "mistakes":["❌ 집에 학교까지 한 시간 걸려요. → ✅ 집에서 학교까지 한 시간 걸려요. (Điểm xuất phát phải dùng 에서.)","❌ 한 시간에 걸려요. → ✅ 한 시간 걸려요. (Khoảng thời gian đứng trước 걸리다 không có 에.)"],
+   "examples":[{"ko":"집에서 회사까지 얼마나 걸려요?","vi":"Từ nhà đến công ty mất bao lâu?"},{"ko":"여기에서 역까지 오 분 걸려요.","vi":"Từ đây đến ga mất năm phút."},{"ko":"서울에서 부산까지 기차를 탔어요.","vi":"Tôi đã đi tàu hỏa từ Seoul đến Busan."}]},
+  {"pattern":"N(으)로 (phương tiện)","meaning":"Bằng (phương tiện)","explanation":"N(으)로 đã học ở bài 11 để chỉ hướng; ở bài này nó chỉ phương tiện đi lại, nghĩa là “bằng”. Câu thường có động từ di chuyển như 가다, 오다. Cùng một ý có thể nói bằng 타다, nhưng khi đó danh từ đi với 을/를: 버스를 타요. Riêng “đi bộ” không dùng (으)로 mà nói 걸어서 가다/오다. Câu hỏi về phương tiện là 어떻게 가요? (Đi bằng gì?).","rules":[
+    {"condition":"Danh từ không có patchim","form":"N로","sample":"버스 → 버스로, 자전거 → 자전거로, 비행기 → 비행기로"},
+    {"condition":"Danh từ có patchim ㄹ","form":"N로","sample":"지하철 → 지하철로"},
+    {"condition":"Danh từ có patchim khác","form":"N으로","sample":"트럭 (xe tải) → 트럭으로"}],
+   "mistakes":["❌ 지하철으로 가요. → ✅ 지하철로 가요. (Patchim ㄹ dùng 로.)","❌ 버스로 타요. → ✅ 버스를 타요. / 버스로 가요. (타다 đi với 을/를; (으)로 đi với 가다, 오다.)","❌ 발로 학교에 가요. → ✅ 걸어서 학교에 가요. (Đi bộ là 걸어서 가다.)"],
+   "examples":[{"ko":"저는 회사에 지하철로 가요.","vi":"Tôi đi làm bằng tàu điện ngầm."},{"ko":"제주도에 비행기로 갔어요.","vi":"Tôi đã đi Jeju bằng máy bay."},{"ko":"집이 가까워서 걸어서 와요.","vi":"Vì nhà gần nên tôi đi bộ đến."}]},
+  {"pattern":"V-아/어야 하다","meaning":"Phải ...","explanation":"V-아/어야 하다 diễn tả việc bắt buộc, cần thiết phải làm. Có thể thay 하다 bằng 되다 mà nghĩa không đổi: 가야 해요 = 가야 돼요. Động từ chính được chia với -아/어야, còn thì của câu thể hiện ở 하다: 가야 했어요 (đã phải đi), 가야 할 거예요 (sẽ phải đi). Khác với -(으)세요 là yêu cầu người nghe, -아/어야 하다 nói về sự cần thiết và dùng được cho mọi ngôi.","rules":[
+    {"condition":"Nguyên âm cuối là ㅏ, ㅗ","form":"-아야 하다","sample":"가다 → 가야 하다, 타다 → 타야 하다, 오다 → 와야 하다"},
+    {"condition":"Các nguyên âm khác","form":"-어야 하다","sample":"내리다 → 내려야 하다, 먹다 → 먹어야 하다, 배우다 → 배워야 하다"},
+    {"condition":"하다","form":"해야 하다","sample":"준비하다 → 준비해야 하다"},
+    {"condition":"Bất quy tắc ㄷ","form":"ㄷ → ㄹ + 어야 하다","sample":"걷다 → 걸어야 하다"}],
+   "mistakes":["❌ 지금 가야 했어요. → ✅ 지금 가야 해요. (Việc phải làm bây giờ thì dùng hiện tại; 했어요 là “đã phải”.)","❌ 버스를 타야요. → ✅ 버스를 타야 해요. (Không được bỏ 하다.)"],
+   "examples":[{"ko":"여기에서 갈아타야 해요.","vi":"Phải đổi tàu ở đây."},{"ko":"아침 여섯 시에 일어나야 해요.","vi":"Tôi phải dậy lúc sáu giờ sáng."},{"ko":"어제는 일이 많아서 일찍 출근해야 했어요.","vi":"Hôm qua nhiều việc nên tôi đã phải đi làm sớm."}]}
+ ],
+ "dialogue": {"title":"Đường ra sân bay","context":"Lan phải ra sân bay đón bạn. Cô hỏi Jihun cách đi.",
+  "speakers":{"A":{"name":"Lan","nameKo":"란","gender":"female"},"B":{"name":"Jihun","nameKo":"지훈","gender":"male"}},
+  "lines":[
+   {"speaker":"A","ko":"지훈 씨, 여기에서 공항까지 어떻게 가요?","vi":"Anh Jihun, từ đây đến sân bay đi thế nào ạ?"},
+   {"speaker":"B","ko":"지하철로 가세요. 서울역에서 갈아타야 해요.","vi":"Em đi bằng tàu điện ngầm nhé. Phải đổi tàu ở ga Seoul."},
+   {"speaker":"A","ko":"시간이 얼마나 걸려요?","vi":"Mất bao lâu ạ?"},
+   {"speaker":"B","ko":"여기에서 공항까지 한 시간 걸려요.","vi":"Từ đây đến sân bay mất một tiếng."},
+   {"speaker":"A","ko":"버스로도 갈 수 있어요?","vi":"Đi bằng xe buýt cũng được chứ ạ?"},
+   {"speaker":"B","ko":"네, 하지만 지금은 길이 막혀서 두 시간 걸려요.","vi":"Được, nhưng bây giờ đang tắc đường nên mất hai tiếng."},
+   {"speaker":"A","ko":"그럼 지하철을 탈게요. 교통 카드를 사야 해요?","vi":"Vậy em sẽ đi tàu điện ngầm. Có phải mua thẻ giao thông không ạ?"},
+   {"speaker":"B","ko":"네, 역 앞 편의점에서 살 수 있어요.","vi":"Có, em mua được ở cửa hàng tiện lợi trước ga."}]},
+ "exercises": [
+  {"id":"s1u16-e1","type":"fill","skill":"reading","prompt":"Chọn tiểu từ đúng để điền vào chỗ trống.","sentence":"집___ 학교까지 이십 분 걸려요.","sentenceVi":"Từ nhà đến trường mất hai mươi phút.","options":["에서","에","으로"],"answer":0,"explanation":"Điểm xuất phát dùng 에서, điểm đến dùng 까지: 집에서 학교까지."},
+  {"id":"s1u16-e2","type":"fill","skill":"reading","prompt":"Chọn tiểu từ đúng để điền vào chỗ trống.","sentence":"저는 회사에 지하철___ 가요.","sentenceVi":"Tôi đi làm bằng tàu điện ngầm.","options":["로","으로","를"],"answer":0,"explanation":"Phương tiện dùng (으)로. 지하철 có patchim ㄹ nên dùng 로, không dùng 으로."},
+  {"id":"s1u16-e3","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của 내리다.","sentence":"공항에 가요? 그럼 다음 역에서 ___ 해요.","sentenceVi":"Bạn đi sân bay à? Vậy thì phải xuống ở ga tiếp theo.","options":["내려야","내리야","내려서"],"answer":0,"explanation":"“Phải” = V-아/어야 하다: 내리 + 어야 → 내려야 해요."},
+  {"id":"s1u16-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"정류장","vi":"trạm xe buýt"},{"ko":"공항","vi":"sân bay"},{"ko":"자전거","vi":"xe đạp"},{"ko":"갈아타다","vi":"chuyển xe, đổi tuyến"},{"ko":"길이 막히다","vi":"tắc đường"}],"explanation":"정류장 [정뉴장] = trạm xe buýt, 공항 = sân bay, 자전거 = xe đạp, 갈아타다 = chuyển xe, 길이 막히다 = tắc đường."},
+  {"id":"s1u16-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"저는 회사에 버스로 가요. 집에서 회사까지 사십 분 걸려요. 하지만 월요일 아침에는 길이 막혀서 한 시간 걸려요. 그래서 월요일에는 일찍 일어나야 해요.","passageVi":"Tôi đi làm bằng xe buýt. Từ nhà đến công ty mất bốn mươi phút. Nhưng sáng thứ Hai đường tắc nên mất một tiếng. Vì vậy thứ Hai tôi phải dậy sớm.","question":"Vì sao thứ Hai người này phải dậy sớm?","options":["Vì đường tắc","Vì phải đi bộ","Vì không có xe buýt","Vì phải đổi tàu điện ngầm"],"answer":0,"explanation":"“월요일 아침에는 길이 막혀서 한 시간 걸려요. 그래서 ... 일찍 일어나야 해요” = đường tắc, đi lâu hơn nên phải dậy sớm."},
+  {"id":"s1u16-e6","type":"reading","skill":"reading","prompt":"Đọc tin nhắn chỉ đường và trả lời câu hỏi.","passage":"란 씨, 우리 집에 지하철로 오세요. 학교 앞에서 지하철을 타고 서울역에서 갈아타야 해요. 그리고 시청역에서 내리세요. 역에서 저에게 전화해 주세요. 제가 갈게요.","passageVi":"Lan ơi, đến nhà mình bằng tàu điện ngầm nhé. Bạn lên tàu ở trước trường và phải đổi tàu ở ga Seoul. Rồi xuống ở ga City Hall. Đến ga thì gọi điện cho mình nhé. Mình sẽ ra ga.","question":"Lan phải xuống tàu ở đâu và làm gì?","options":["Xuống ga City Hall rồi gọi điện","Xuống ga Seoul rồi gọi điện","Xuống ga City Hall rồi đi xe buýt","Xuống trước trường rồi đi bộ"],"answer":0,"explanation":"“시청역에서 내리세요. 역에서 저에게 전화해 주세요” = xuống ga City Hall rồi gọi điện. Ga Seoul chỉ là nơi đổi tàu."},
+  {"id":"s1u16-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn nghĩa đúng.","audio":"서울역에서 갈아타야 해요.","voice":"female","options":["Phải đổi tàu ở ga Seoul.","Phải xuống ở ga Seoul.","Đã đổi tàu ở ga Seoul."],"answer":0,"explanation":"갈아타야 해요 = phải đổi tàu. “Phải xuống” là 내려야 해요; “đã đổi tàu” là 갈아탔어요."},
+  {"id":"s1u16-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi và chọn câu trả lời phù hợp.","audio":"집에서 학교까지 얼마나 걸려요?","voice":"male","options":["삼십 분 걸려요.","삼만 원이에요.","세 시에 가요."],"answer":0,"explanation":"얼마나 걸려요? hỏi mất bao lâu, nên trả lời bằng khoảng thời gian: 삼십 분 걸려요. 삼만 원 là giá tiền, 세 시에 là thời điểm."},
+  {"id":"s1u16-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"여기에서 공항까지 한 시간 걸려요.","voice":"male","words":["여기에서","공항까지","한","시간","걸려요."],"translation":"Từ đây đến sân bay mất một tiếng.","explanation":"N에서 (từ) + N까지 (đến) + thời gian + 걸려요."},
+  {"id":"s1u16-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"늦어서 택시로 가야 해요.","voice":"female","words":["늦어서","택시로","가야","해요."],"translation":"Vì muộn nên tôi phải đi bằng taxi.","explanation":"Lý do (늦어서) + phương tiện (택시로) + 가야 해요 (phải đi)."}
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "vocab": [
+  {"ko": "상사", "vi": "cấp trên", "roman": "sangsa", "note": "Hanja 上司 = thượng ti. Trái nghĩa: 부하 직원 (cấp dưới).", "example": "상사에게 먼저 보고해야 해요.", "exampleVi": "Phải báo cáo với cấp trên trước."},
+  {"ko": "부서", "vi": "phòng ban, bộ phận", "roman": "buseo", "note": "Tên phòng ban thường có 부: 영업부 (phòng kinh doanh).", "example": "저는 다음 달에 다른 부서로 옮겨요.", "exampleVi": "Tháng sau tôi chuyển sang bộ phận khác."},
+  {"ko": "거래처", "vi": "đối tác, khách hàng làm ăn", "roman": "georaecheo", "example": "오후에 거래처 사람을 만나기로 했어요.", "exampleVi": "Buổi chiều tôi có hẹn gặp người bên đối tác."},
+  {"ko": "회식", "vi": "bữa liên hoan của công ty", "roman": "hoesik", "note": "Hanja 會食 = hội thực. Nét văn hóa công sở phổ biến ở Hàn Quốc.", "example": "오늘 저녁에 부서 회식이 있어요.", "exampleVi": "Tối nay bộ phận tôi có bữa liên hoan."},
+  {"ko": "야근", "vi": "làm thêm buổi tối", "roman": "yageun", "note": "Hanja 夜勤 = dạ cần. 야근하다: làm thêm buổi tối.", "example": "이번 주에는 매일 야근을 했어요.", "exampleVi": "Tuần này ngày nào tôi cũng làm thêm buổi tối."},
+  {"ko": "출장", "vi": "chuyến công tác", "roman": "chuljang", "note": "[출짱]. 출장을 가다: đi công tác.", "example": "과장님은 하노이로 출장을 가셨어요.", "exampleVi": "Trưởng phòng đã đi công tác Hà Nội."},
+  {"ko": "보고서", "vi": "bản báo cáo", "roman": "bogoseo", "note": "Hanja 報告書 = báo cáo thư.", "example": "보고서를 금요일까지 내야 해요.", "exampleVi": "Phải nộp báo cáo chậm nhất là thứ Sáu."},
+  {"ko": "결재", "vi": "sự phê duyệt, ký duyệt", "roman": "gyeoljae", "note": "[결째]. Đừng nhầm với 결제 (thanh toán).", "example": "부장님 결재를 받아야 일을 시작할 수 있어요.", "exampleVi": "Phải được trưởng bộ phận duyệt mới bắt đầu việc được."},
+  {"ko": "마감", "vi": "hạn chót, sự kết thúc nhận", "roman": "magam", "note": "마감일: ngày hết hạn.", "example": "마감이 내일이라서 마음이 급해요.", "exampleVi": "Mai là hạn chót nên tôi thấy sốt ruột."},
+  {"ko": "근무하다", "vi": "làm việc (ở một nơi)", "roman": "geunmuhada", "note": "Hanja 勤務 = cần vụ. Trang trọng hơn 일하다.", "example": "언니는 무역 회사에서 근무하고 있어요.", "exampleVi": "Chị tôi đang làm ở công ty thương mại."},
+  {"ko": "맡다", "vi": "đảm nhận, phụ trách", "roman": "matda", "note": "[맏따]; 맡아요 [마타요]", "example": "제가 이번 행사 준비를 맡았어요.", "exampleVi": "Tôi phụ trách việc chuẩn bị sự kiện lần này."},
+  {"ko": "처리하다", "vi": "xử lý, giải quyết", "roman": "cheorihada", "note": "Hanja 處理 = xử lý.", "example": "급한 일부터 처리하세요.", "exampleVi": "Hãy xử lý việc gấp trước."},
+  {"ko": "참석하다", "vi": "tham dự, dự họp", "roman": "chamseokada", "note": "[참서카다]. Đi với 에: 회의에 참석하다.", "example": "오늘 회의에는 모두 참석해야 합니다.", "exampleVi": "Cuộc họp hôm nay mọi người đều phải dự."},
+  {"ko": "승진하다", "vi": "thăng chức", "roman": "seungjinhada", "note": "Hanja 昇進 = thăng tiến.", "example": "선배가 과장으로 승진했어요.", "exampleVi": "Anh đồng nghiệp đi trước đã được thăng chức trưởng phòng."},
+  {"ko": "휴가를 내다", "vi": "xin nghỉ phép", "roman": "hyugareul naeda", "example": "부모님이 오셔서 이틀 휴가를 냈어요.", "exampleVi": "Bố mẹ sang chơi nên tôi xin nghỉ phép hai ngày."},
+  {"ko": "눈치를 보다", "vi": "để ý thái độ người khác, dè chừng", "roman": "nunchireul boda", "note": "Chỉ việc vừa làm vừa xem người khác nghĩ gì.", "example": "퇴근할 때 상사의 눈치를 보는 사람이 많아요.", "exampleVi": "Nhiều người dè chừng cấp trên khi tan làm."},
+  {"ko": "밀리다", "vi": "bị dồn, ùn lại", "roman": "millida", "note": "일이 밀리다: việc dồn lại; 차가 밀리다: xe ùn tắc.", "example": "휴가를 다녀왔더니 일이 많이 밀려 있어요.", "exampleVi": "Đi nghỉ phép về thì việc dồn lại rất nhiều."},
+  {"ko": "퇴사하다", "vi": "nghỉ việc, thôi việc", "roman": "toesahada", "note": "Trái nghĩa: 입사하다 (vào công ty).", "example": "그 직원은 지난달에 퇴사했어요.", "exampleVi": "Nhân viên đó đã nghỉ việc tháng trước."}
+ ],
+ "grammar": [
+  {
+   "pattern": "V/A-더라고(요)",
+   "meaning": "(Tôi thấy) ... đấy; hóa ra ...",
+   "explanation": "Kể lại cho người nghe điều chính mình đã trực tiếp thấy, nghe, trải qua trong quá khứ và lúc đó mới biết. Chỉ dùng trong văn nói. Vì là điều quan sát được nên chủ ngữ thường không phải 나/저; chỉ dùng 나/저 khi nói cảm giác của mình (춥더라고요, 좋더라고요). Nếu sự việc đã hoàn thành khi mình nhìn thấy thì dùng -았/었더라고요. Gần với -던데요 đã học, nhưng -던데요 còn gợi người nghe phản hồi, còn -더라고요 chỉ đơn giản là kể lại. Nếu chỉ nghe người khác nói thì dùng -대요.",
+   "rules": [
+    {"condition": "Động từ, tính từ (đang diễn ra lúc mình thấy)", "form": "V/A + -더라고요", "sample": "일하다 → 일하더라고요, 좋다 → 좋더라고요"},
+    {"condition": "Việc đã xong lúc mình thấy", "form": "V/A + -았/었더라고요", "sample": "퇴근하다 → 퇴근했더라고요"},
+    {"condition": "Danh từ", "form": "N + (이)더라고요", "sample": "회의 → 회의더라고요, 사람 → 사람이더라고요"}
+   ],
+   "mistakes": [
+    "Kể hành động của chính mình: ❌ 저는 어제 야근하더라고요 → ✅ 저는 어제 야근했어요.",
+    "Dùng cho điều nghe người khác nói: ❌ (nghe bạn kể) 그 식당이 맛있더라고요 → ✅ 그 식당이 맛있대요. -더라고요 cần trải nghiệm trực tiếp."
+   ],
+   "examples": [
+    {"ko": "어제 회식에 갔는데 새로 오신 과장님이 노래를 정말 잘하시더라고요.", "vi": "Hôm qua đi liên hoan, tôi thấy trưởng phòng mới đến hát hay lắm."},
+    {"ko": "회의실에 갔더니 아무도 없더라고요.", "vi": "Tôi đến phòng họp thì thấy chẳng có ai cả."},
+    {"ko": "사무실에 돌아오니까 모두 퇴근했더라고요.", "vi": "Quay lại văn phòng thì thấy mọi người đã về hết rồi."}
+   ]
+  },
+  {
+   "pattern": "V/A-(으)ㄹ 텐데",
+   "meaning": "Chắc là ... (nên, vậy mà); có lẽ ... đấy",
+   "explanation": "Nêu phỏng đoán của người nói làm bối cảnh cho vế sau. Vế sau thường là lời khuyên, đề nghị, câu hỏi, lo lắng hoặc điều trái với phỏng đoán. Đứng cuối câu có -(으)ㄹ 텐데요. So với -(으)ㄹ 테니까 đã học: -(으)ㄹ 테니까 đưa phỏng đoán làm lý do chắc chắn cho lời khuyên, và còn có nghĩa ý định “tôi sẽ”; -(으)ㄹ 텐데 nhẹ nhàng hơn, chỉ nêu bối cảnh và có thể nối với ý trái ngược.",
+   "rules": [
+    {"condition": "Động từ/tính từ có patchim", "form": "V/A + -을 텐데", "sample": "많다 → 많을 텐데, 읽다 → 읽을 텐데"},
+    {"condition": "Không có patchim hoặc có patchim ㄹ", "form": "V/A + -ㄹ 텐데", "sample": "바쁘다 → 바쁠 텐데, 힘들다 → 힘들 텐데"},
+    {"condition": "Quá khứ", "form": "V/A + -았/었을 텐데", "sample": "도착하다 → 도착했을 텐데"},
+    {"condition": "Danh từ", "form": "N + 일 텐데", "sample": "휴가 → 휴가일 텐데"}
+   ],
+   "mistakes": [
+    "Viết liền hoặc sai chính tả: ❌ 바쁠텐데, 바쁠 탠데 → ✅ 바쁠 텐데.",
+    "Dùng cho ý định của mình: ❌ 제가 할 텐데 쉬세요 → ✅ 제가 할 테니까 쉬세요. -(으)ㄹ 텐데 chỉ là phỏng đoán."
+   ],
+   "examples": [
+    {"ko": "바쁘실 텐데 도와주셔서 감사합니다.", "vi": "Chắc anh đang bận mà vẫn giúp tôi, cảm ơn anh."},
+    {"ko": "지금쯤 회의가 끝났을 텐데 왜 연락이 없을까요?", "vi": "Giờ này chắc họp xong rồi, sao không thấy liên lạc gì nhỉ?"},
+    {"ko": "야근하면 피곤할 텐데 내일 하세요.", "vi": "Làm thêm buổi tối chắc sẽ mệt đấy, để mai hãy làm."}
+   ]
+  },
+  {
+   "pattern": "V-는 김에",
+   "meaning": "Nhân tiện (lúc) ... thì ...",
+   "explanation": "Diễn tả việc tận dụng cơ hội khi đang làm hay đã làm một việc để làm thêm một việc khác vốn không định trước. Việc ở vế trước là việc chính. Dùng được với mệnh lệnh, rủ rê, ý định: -(으)세요, -(으)ㄹ까요?, -(으)ㄹ게요. Nếu việc trước đã xong hoặc đã bắt đầu rồi thì dùng -(으)ㄴ 김에. Chỉ dùng với động từ. Khác -(으)면서: -(으)면서 là làm hai việc cùng lúc, còn -는 김에 là nhân dịp.",
+   "rules": [
+    {"condition": "Động từ (đang làm, sắp làm)", "form": "V + -는 김에", "sample": "가다 → 가는 김에, 만들다 → 만드는 김에"},
+    {"condition": "Động từ (đã làm)", "form": "V + -(으)ㄴ 김에", "sample": "오다 → 온 김에, 모이다 → 모인 김에"}
+   ],
+   "mistakes": [
+    "Dùng với tính từ: ❌ 시간이 많은 김에 → ✅ 시간이 많으니까. -는 김에 cần một hành động.",
+    "Dùng khi vế trước không phải cơ hội cho vế sau: ❌ 비가 오는 김에 감기에 걸렸어요 → ✅ 비를 맞아서 감기에 걸렸어요."
+   ],
+   "examples": [
+    {"ko": "은행에 가는 김에 우체국에도 들렀어요.", "vi": "Nhân tiện đi ngân hàng, tôi ghé luôn bưu điện."},
+    {"ko": "부산으로 출장을 간 김에 친구를 만났어요.", "vi": "Nhân dịp đi công tác Busan, tôi đã gặp bạn."},
+    {"ko": "커피를 사러 가는 김에 제 것도 좀 사다 주세요.", "vi": "Nhân tiện đi mua cà phê, mua giúp tôi một cốc với nhé."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Đi công tác về",
+  "context": "Jimin và Huy làm cùng bộ phận. Huy vừa đi công tác Busan về, thấy Jimin vẫn đang ở văn phòng lúc tối.",
+  "speakers": {
+   "A": {"name": "Jimin", "nameKo": "지민", "gender": "female"},
+   "B": {"name": "Huy", "nameKo": "후이", "gender": "male"}
+  },
+  "lines": [
+   {"speaker": "A", "ko": "후이 씨, 출장에서 바로 온 거예요? 피곤할 텐데 왜 집에 안 가고 회사로 왔어요?", "vi": "Anh Huy, anh đi công tác về là đến thẳng đây à? Chắc mệt rồi, sao không về nhà mà lại đến công ty?"},
+   {"speaker": "B", "ko": "보고서 마감이 내일이라서요. 지민 씨는 오늘도 야근해요?", "vi": "Vì mai là hạn nộp báo cáo. Jimin hôm nay cũng làm thêm à?"},
+   {"speaker": "A", "ko": "네, 휴가를 다녀왔더니 일이 많이 밀렸어요. 출장은 어땠어요?", "vi": "Vâng, tôi đi nghỉ phép về thì việc dồn lại nhiều quá. Chuyến công tác thế nào?"},
+   {"speaker": "B", "ko": "좋았어요. 거래처 사람들이 아주 친절하더라고요.", "vi": "Tốt lắm. Tôi thấy người bên đối tác rất thân thiện."},
+   {"speaker": "A", "ko": "다행이네요. 부산까지 갔는데 바다는 봤어요?", "vi": "May quá. Đến tận Busan rồi, anh có ngắm biển không?"},
+   {"speaker": "B", "ko": "네, 간 김에 해운대에 잠깐 들렀어요. 평일인데도 사람이 많더라고요.", "vi": "Có, nhân tiện đến đó tôi ghé Haeundae một lát. Ngày thường mà vẫn thấy đông người."},
+   {"speaker": "A", "ko": "부럽네요. 아, 편의점에 가려고 하는데 뭐 필요한 거 없어요?", "vi": "Thích thế. À, tôi định ra cửa hàng tiện lợi, anh có cần gì không?"},
+   {"speaker": "B", "ko": "그럼 가는 김에 커피 한 잔만 사다 주세요.", "vi": "Vậy nhân tiện chị mua giúp tôi một cốc cà phê nhé."},
+   {"speaker": "A", "ko": "알겠어요. 빨리 처리하고 같이 퇴근해요!", "vi": "Được rồi. Mình xử lý nhanh rồi cùng về nhé!"}
+  ]
+ },
+ "exercises": [
+  {"id": "s4u7-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để kể lại điều mình đã trực tiếp thấy.", "sentence": "어제 사무실에 갔는데 부장님이 혼자 ___.", "sentenceVi": "Hôm qua tôi đến văn phòng thì thấy trưởng bộ phận đang làm việc một mình.", "options": ["일하시더라고요", "일하실 텐데요", "일하시는 김에요", "일하시기는요"], "answer": 0, "explanation": "Kể lại điều chính mắt mình thấy → V-더라고요; nói về 부장님 nên thêm kính ngữ -시-: 일하시더라고요. -(으)ㄹ 텐데요 là phỏng đoán, -기는요 là phủ nhận lời người khác."},
+  {"id": "s4u7-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "지금은 길이 많이 ___ 지하철을 타는 게 어때요?", "sentenceVi": "Giờ này chắc đường tắc lắm, hay là đi tàu điện ngầm?", "options": ["막히느라고", "막힐 텐데", "막히는 김에", "막히려고"], "answer": 1, "explanation": "Phỏng đoán làm bối cảnh cho lời đề nghị → -(으)ㄹ 텐데: 막힐 텐데."},
+  {"id": "s4u7-e3", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng để điền vào chỗ trống.", "sentence": "우체국에 가는 ___ 이 편지도 좀 부쳐 주세요.", "sentenceVi": "Nhân tiện đi bưu điện, anh gửi giúp tôi cả lá thư này nhé.", "options": ["바람에", "대신에", "반면에", "김에"], "answer": 3, "explanation": "“Nhân tiện” = V-는 김에. -는 바람에 = vì (chuyện bất ngờ, xấu), -는 대신에 = thay vì, -는 반면에 = trái lại."},
+  {"id": "s4u7-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "야근", "vi": "làm thêm buổi tối"}, {"ko": "회식", "vi": "liên hoan công ty"}, {"ko": "출장", "vi": "chuyến công tác"}, {"ko": "결재", "vi": "sự phê duyệt"}, {"ko": "마감", "vi": "hạn chót"}], "explanation": "야근 (làm đêm), 회식 (liên hoan), 출장 (công tác), 결재 (phê duyệt), 마감 (hạn chót)."},
+  {"id": "s4u7-e5", "type": "reading", "skill": "reading", "prompt": "Đọc thư điện tử và trả lời câu hỏi.", "passage": "안녕하세요, 김 과장님. 영업부 후이입니다. 바쁘실 텐데 갑자기 연락드려서 죄송합니다. 다음 주 화요일 회의를 수요일로 바꿀 수 있을까요? 화요일에 거래처 손님이 오셔서 제가 공항에 나가야 합니다. 회의 자료는 월요일까지 보내 드리겠습니다. 확인하시고 답장 부탁드립니다.", "passageVi": "Chào trưởng phòng Kim. Tôi là Huy, phòng kinh doanh. Chắc chị đang bận mà tôi lại đột ngột liên lạc, mong chị thông cảm. Cuộc họp thứ Ba tuần sau có thể đổi sang thứ Tư được không ạ? Thứ Ba có khách bên đối tác đến nên tôi phải ra sân bay. Tài liệu họp tôi sẽ gửi chậm nhất là thứ Hai. Mong chị xem và phản hồi giúp.", "question": "Huy viết thư này để làm gì?", "options": ["Xin nghỉ phép", "Mời trưởng phòng đi liên hoan", "Xin đổi ngày họp", "Báo tin thôi việc"], "answer": 2, "explanation": "“화요일 회의를 수요일로 바꿀 수 있을까요?” → xin đổi lịch họp từ thứ Ba sang thứ Tư."},
+  {"id": "s4u7-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "나는 올해 한국 회사에 입사했다. 처음에는 상사의 눈치를 보느라고 일이 끝나도 퇴근하지 못했다. 그런데 어느 날 부장님이 나를 부르셨다. 나는 실수한 줄 알고 걱정했다. 부장님은 일이 끝나면 먼저 가도 된다고 하셨다. 알고 보니 부장님도 일찍 퇴근하는 것을 좋아하셨다. 그날부터 나는 마음 편하게 근무하고 있다.", "passageVi": "Năm nay tôi vào làm ở một công ty Hàn Quốc. Lúc đầu, vì mải dè chừng cấp trên nên xong việc rồi tôi cũng không về được. Nhưng một hôm, trưởng bộ phận gọi tôi. Tôi lo vì tưởng mình mắc lỗi. Ông bảo xong việc thì cứ về trước cũng được. Hóa ra chính ông cũng thích về sớm. Từ hôm đó tôi làm việc rất thoải mái.", "question": "Trưởng bộ phận gọi người viết để nói gì?", "options": ["Xong việc thì có thể về trước", "Hôm nay phải làm thêm", "Báo cáo có lỗi", "Được thăng chức"], "answer": 0, "explanation": "“일이 끝나면 먼저 가도 된다고 하셨다” → xong việc thì về trước được."},
+  {"id": "s4u7-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn ý đúng với câu nói.", "audio": "회의실에 갔더니 회의가 벌써 끝났더라고요.", "voice": "male", "options": ["Người nói đã dự họp từ đầu đến cuối.", "Khi người nói đến phòng họp thì cuộc họp đã kết thúc.", "Người nói nghe đồng nghiệp kể là họp xong rồi.", "Người nói đang chờ cuộc họp bắt đầu."], "answer": 1, "explanation": "-았/었더라고요: chính người nói đến nơi và thấy việc đã xong rồi."},
+  {"id": "s4u7-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn lời đáp phù hợp.", "audio": "저 지금 커피 사러 나가는데 뭐 필요한 거 있어요?", "voice": "female", "options": ["어제 야근해서 피곤했어요.", "네, 커피가 정말 맛있더라고요.", "그럼 가는 김에 물 한 병만 사다 주세요.", "회의 자료는 벌써 보냈어요."], "answer": 2, "explanation": "Được hỏi có cần gì không → nhờ “nhân tiện mua giúp một chai nước” (가는 김에)."},
+  {"id": "s4u7-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "출장을 간 김에 고향 친구를 만났어요.", "voice": "female", "words": ["출장을", "간", "김에", "고향", "친구를", "만났어요."], "translation": "Nhân dịp đi công tác, tôi đã gặp bạn cùng quê.", "explanation": "Việc đi công tác đã xảy ra nên dùng V-(으)ㄴ 김에: 간 김에."},
+  {"id": "s4u7-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "일이 많을 텐데 제가 좀 도와줄까요?", "voice": "male", "words": ["일이", "많을", "텐데", "제가", "좀", "도와줄까요?"], "translation": "Chắc nhiều việc lắm, để tôi giúp một tay nhé?", "explanation": "많을 텐데 nêu phỏng đoán, vế sau là lời đề nghị giúp đỡ."}
+ ]
+}

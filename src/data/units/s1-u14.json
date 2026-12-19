@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {"ko":"받다","vi":"nhận","roman":"batda","note":"[받따]; 받아요 [바다요].","example":"생일에 선물을 많이 받았어요.","exampleVi":"Vào sinh nhật tôi đã nhận được nhiều quà."},
+  {"ko":"선물","vi":"quà, món quà","roman":"seonmul","note":"선물을 주다 = tặng quà; 선물을 받다 = nhận quà.","example":"친구한테 선물을 받았어요.","exampleVi":"Tôi đã nhận quà từ bạn."},
+  {"ko":"케이크","vi":"bánh kem","roman":"keikeu","example":"생일 케이크가 아주 맛있어요.","exampleVi":"Bánh sinh nhật rất ngon."},
+  {"ko":"꽃","vi":"hoa","roman":"kkot","note":"Đọc là [꼳]; 꽃을 [꼬츨], 꽃이 [꼬치].","example":"어머니께 꽃을 드렸어요.","exampleVi":"Tôi đã tặng hoa cho mẹ."},
+  {"ko":"파티","vi":"bữa tiệc","roman":"pati","example":"토요일에 집에서 파티를 해요.","exampleVi":"Thứ Bảy tôi mở tiệc ở nhà."},
+  {"ko":"미역국","vi":"canh rong biển","roman":"miyeokguk","note":"[미역꾹]. Món người Hàn thường ăn vào ngày sinh nhật.","example":"한국 사람은 생일에 미역국을 먹어요.","exampleVi":"Người Hàn ăn canh rong biển vào ngày sinh nhật."},
+  {"ko":"카드","vi":"thiệp, thẻ","roman":"kadeu","note":"생일 카드 = thiệp sinh nhật.","example":"친구에게 생일 카드를 줬어요.","exampleVi":"Tôi đã tặng bạn thiệp sinh nhật."},
+  {"ko":"노래","vi":"bài hát","roman":"norae","note":"노래하다 = hát.","example":"저는 이 노래를 좋아해요.","exampleVi":"Tôi thích bài hát này."},
+  {"ko":"일","vi":"việc, công việc","roman":"il","note":"일이 있다 = có việc (bận); 일이 많다 = nhiều việc.","example":"오늘은 일이 많아요.","exampleVi":"Hôm nay tôi có nhiều việc."},
+  {"ko":"축하하다","vi":"chúc mừng","roman":"chukahada","note":"[추카하다] – ㄱ + ㅎ bật hơi thành ㅋ. 생일 축하해요! = Chúc mừng sinh nhật!","example":"민수 씨, 생일 축하해요!","exampleVi":"Anh Minsu, chúc mừng sinh nhật!"},
+  {"ko":"초대하다","vi":"mời (đến chơi, dự tiệc)","roman":"chodaehada","example":"생일 파티에 친구들을 초대했어요.","exampleVi":"Tôi đã mời các bạn đến tiệc sinh nhật."},
+  {"ko":"준비하다","vi":"chuẩn bị","roman":"junbihada","note":"Hanja 準備 = chuẩn bị.","example":"어머니가 음식을 준비하셨어요.","exampleVi":"Mẹ tôi đã chuẩn bị đồ ăn."},
+  {"ko":"만들다","vi":"làm ra, nấu (món ăn)","roman":"mandeulda","example":"저는 케이크를 만들었어요.","exampleVi":"Tôi đã làm bánh kem."},
+  {"ko":"행복하다","vi":"hạnh phúc","roman":"haengbokada","note":"[행보카다] – ㄱ + ㅎ bật hơi thành ㅋ.","example":"가족하고 같이 있어서 행복해요.","exampleVi":"Vì được ở cùng gia đình nên tôi hạnh phúc."},
+  {"ko":"피곤하다","vi":"mệt, mệt mỏi","roman":"pigonhada","example":"어제 일을 많이 했어요. 그래서 피곤해요.","exampleVi":"Hôm qua tôi làm nhiều việc. Vì vậy tôi mệt."},
+  {"ko":"늦다","vi":"muộn, trễ","roman":"neutda","note":"[늗따]; 늦어요 [느저요].","example":"민수 씨가 파티에 늦었어요.","exampleVi":"Minsu đã đến tiệc muộn."}
+ ],
+ "grammar": [
+  {"pattern":"V-아/어 주다","meaning":"Làm ... cho / làm giúp ...","explanation":"Cấu trúc này diễn tả người nói hoặc ai đó làm một việc có lợi cho người khác. Dạng -아/어 주세요 dùng để nhờ vả lịch sự (“Hãy ... giúp tôi”), còn -아/어 줄게요 dùng khi mình hứa làm giúp người nghe. Người được giúp đi với 에게/한테 khi có món đồ được trao hay làm cho người đó. Nếu người nhận là bề trên, đổi 주다 thành 드리다: 어머니께 케이크를 만들어 드렸어요. So với -(으)세요 (yêu cầu, khuyên người nghe làm), -아/어 주세요 nhấn mạnh việc đó là giúp cho mình nên nghe mềm hơn khi nhờ.","rules":[
+    {"condition":"Nguyên âm cuối của thân từ là ㅏ, ㅗ","form":"V-아 주다","sample":"사다 → 사 주다, 오다 → 와 주다"},
+    {"condition":"Các nguyên âm khác","form":"V-어 주다","sample":"찍다 → 찍어 주다, 만들다 → 만들어 주다, 읽다 → 읽어 주다"},
+    {"condition":"Động từ có 하다","form":"해 주다","sample":"준비하다 → 준비해 주다, 전화하다 → 전화해 주다"},
+    {"condition":"Làm cho người bề trên","form":"V-아/어 드리다","sample":"사다 → 사 드리다, 만들다 → 만들어 드리다"}],
+   "mistakes":["❌ 사진을 찍고 주세요. → ✅ 사진을 찍어 주세요. (Phải nối bằng -아/어, không dùng -고.)","❌ 할머니께 케이크를 만들어 줬어요. → ✅ 할머니께 케이크를 만들어 드렸어요. (Người nhận là bề trên thì dùng 드리다.)"],
+   "examples":[{"ko":"친구가 저에게 케이크를 만들어 줬어요.","vi":"Bạn đã làm bánh kem cho tôi."},{"ko":"사진을 찍어 주세요.","vi":"Xin chụp ảnh giúp tôi."},{"ko":"제가 커피를 사 줄게요.","vi":"Tôi sẽ mua cà phê cho bạn."}]},
+  {"pattern":"못 + V","meaning":"Không thể ..., không ... được","explanation":"못 đứng trước động từ, cho biết muốn làm nhưng không làm được vì thiếu khả năng hoặc do hoàn cảnh (bận, mệt, có việc...). Nó khác với 안: 안 가요 là không đi (do ý muốn hoặc chỉ nêu sự thật), còn 못 가요 là không đi được. 못 chỉ đi với động từ, không đặt trước tính từ. Với động từ dạng danh từ + 하다, 못 đứng ngay trước 하다. Chú ý phát âm: 못 가요 [몯까요], 못 먹어요 [몬머거요], 못 해요 [모태요], 못 와요 [모돠요].","rules":[
+    {"condition":"Động từ thường","form":"못 + V","sample":"가다 → 못 가요, 먹다 → 못 먹어요, 사다 → 못 샀어요"},
+    {"condition":"Danh từ + 하다","form":"N(을/를) 못 하다","sample":"공부하다 → 공부를 못 해요, 운동하다 → 운동을 못 했어요"}],
+   "mistakes":["❌ 못 공부했어요. → ✅ 공부를 못 했어요. (Với N + 하다, 못 đứng ngay trước 하다.)","❌ 오늘은 못 추워요. → ✅ 오늘은 안 추워요. (못 không đi với tính từ.)"],
+   "examples":[{"ko":"일이 많아요. 그래서 파티에 못 가요.","vi":"Tôi nhiều việc. Vì vậy tôi không đi dự tiệc được."},{"ko":"저는 김치를 못 먹어요.","vi":"Tôi không ăn được kim chi."},{"ko":"어제 숙제를 못 했어요.","vi":"Hôm qua tôi đã không làm được bài tập."}]},
+  {"pattern":"V/A-아/어서 (lý do)","meaning":"Vì ... nên ...","explanation":"-아/어서 nối hai vế: vế trước là lý do, vế sau là kết quả. Dùng được cho cả động từ và tính từ. Trước -아/어서 không dùng dạng quá khứ -았/었-; thì của câu chỉ thể hiện ở vế cuối. Vế sau không dùng câu yêu cầu hay rủ rê như -(으)세요, -(으)ㄹ까요?. Câu có -아/어서 tương đương hai câu nối bằng 그래서 (vì vậy).","rules":[
+    {"condition":"Nguyên âm cuối là ㅏ, ㅗ","form":"-아서","sample":"많다 → 많아서, 가다 → 가서, 오다 → 와서"},
+    {"condition":"Các nguyên âm khác","form":"-어서","sample":"없다 → 없어서, 늦다 → 늦어서"},
+    {"condition":"하다","form":"해서","sample":"피곤하다 → 피곤해서, 운동하다 → 운동해서"},
+    {"condition":"Bất quy tắc ㅂ","form":"ㅂ → 우 + 어서 = 워서","sample":"춥다 → 추워서, 어렵다 → 어려워서"}],
+   "mistakes":["❌ 어제 피곤했어서 일찍 잤어요. → ✅ 어제 피곤해서 일찍 잤어요. (Không dùng quá khứ trước -아/어서.)","❌ 추워서 집에 오세요. → ✅ 추워요. 집에 오세요. (Vế sau -아/어서 không phải câu yêu cầu; hãy tách thành hai câu.)"],
+   "examples":[{"ko":"피곤해서 일찍 잤어요.","vi":"Vì mệt nên tôi đã ngủ sớm."},{"ko":"시간이 없어서 선물을 못 샀어요.","vi":"Vì không có thời gian nên tôi không mua quà được."},{"ko":"늦어서 미안해요.","vi":"Xin lỗi vì tôi đến muộn."}]}
+ ],
+ "dialogue": {"title":"Mời đến tiệc sinh nhật","context":"Hương sắp đến sinh nhật. Cô mời Minsu, bạn cùng lớp, đến dự tiệc.",
+  "speakers":{"A":{"name":"Hương","nameKo":"흐엉","gender":"female"},"B":{"name":"Minsu","nameKo":"민수","gender":"male"}},
+  "lines":[
+   {"speaker":"A","ko":"민수 씨, 토요일이 제 생일이에요. 우리 집에 파티하러 오세요.","vi":"Anh Minsu, thứ Bảy là sinh nhật em. Anh đến nhà em dự tiệc nhé."},
+   {"speaker":"B","ko":"생일 축하해요! 파티는 몇 시예요?","vi":"Chúc mừng sinh nhật em! Tiệc lúc mấy giờ?"},
+   {"speaker":"A","ko":"저녁 여섯 시예요. 지훈 씨하고 란 씨도 초대했어요.","vi":"Sáu giờ tối ạ. Em cũng mời anh Jihun và chị Lan rồi."},
+   {"speaker":"B","ko":"지훈 씨는 토요일에 일이 있어서 못 와요.","vi":"Jihun có việc vào thứ Bảy nên không đến được."},
+   {"speaker":"A","ko":"그래요? 그럼 민수 씨가 사진을 찍어 주세요.","vi":"Vậy à? Thế thì anh Minsu chụp ảnh giúp em nhé."},
+   {"speaker":"B","ko":"네, 좋아요. 케이크도 준비했어요?","vi":"Ừ, được. Em chuẩn bị bánh kem chưa?"},
+   {"speaker":"A","ko":"아니요, 시간이 없어서 못 샀어요.","vi":"Chưa ạ, em không có thời gian nên chưa mua được."},
+   {"speaker":"B","ko":"그럼 제가 케이크를 만들어 줄게요.","vi":"Vậy anh sẽ làm bánh kem cho em."}]},
+ "exercises": [
+  {"id":"s1u14-e1","type":"fill","skill":"reading","prompt":"Chọn dạng đúng để điền vào chỗ trống.","sentence":"친구가 제 사진을 ___.","sentenceVi":"Bạn đã chụp ảnh giúp tôi.","options":["찍어 줬어요","찍고 줬어요","찍아 줬어요"],"answer":0,"explanation":"“Làm giúp” là V-아/어 주다. Nguyên âm của 찍 là ㅣ nên dùng 어: 찍어 주다 → 찍어 줬어요."},
+  {"id":"s1u14-e2","type":"fill","skill":"reading","prompt":"Chọn cách nói đúng cho “không đi được”.","sentence":"내일은 일이 있어서 파티에 ___.","sentenceVi":"Ngày mai tôi có việc nên không đi dự tiệc được.","options":["못 가요","못 갔어요","가요 못"],"answer":0,"explanation":"못 đứng trước động từ. 내일 (ngày mai) chưa xảy ra nên không dùng quá khứ 못 갔어요."},
+  {"id":"s1u14-e3","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của 피곤하다.","sentence":"어제 ___ 일찍 잤어요.","sentenceVi":"Hôm qua vì mệt nên tôi đã ngủ sớm.","options":["피곤해서","피곤했어서","피곤하지만"],"answer":0,"explanation":"Lý do dùng -아/어서: 하다 → 해서. Trước -아/어서 không dùng quá khứ; 피곤하지만 nghĩa là “tuy mệt nhưng”."},
+  {"id":"s1u14-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"생일을 축하하다","vi":"chúc mừng sinh nhật"},{"ko":"친구를 초대하다","vi":"mời bạn bè"},{"ko":"음식을 준비하다","vi":"chuẩn bị đồ ăn"},{"ko":"사진을 찍다","vi":"chụp ảnh"},{"ko":"선물을 받다","vi":"nhận quà"}],"explanation":"축하하다 = chúc mừng, 초대하다 = mời, 준비하다 = chuẩn bị, 찍다 = chụp, 받다 = nhận."},
+  {"id":"s1u14-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn nhật ký và trả lời câu hỏi.","passage":"어제는 제 생일이었어요. 아침에 미역국을 먹었어요. 어머니가 케이크를 만들어 주셨어요. 저녁에는 친구들하고 파티를 했어요. 민수 씨는 저에게 꽃을 줬어요.","passageVi":"Hôm qua là sinh nhật tôi. Buổi sáng tôi ăn canh rong biển. Mẹ làm bánh kem cho tôi. Buổi tối tôi mở tiệc cùng bạn bè. Minsu tặng hoa cho tôi.","question":"Mẹ đã làm gì cho người viết?","options":["Làm bánh kem","Tặng hoa","Chụp ảnh","Mua sách"],"answer":0,"explanation":"“어머니가 케이크를 만들어 주셨어요” = mẹ đã làm bánh kem cho tôi. Hoa là quà của Minsu."},
+  {"id":"s1u14-e6","type":"reading","skill":"reading","prompt":"Đọc tin nhắn và trả lời câu hỏi.","passage":"흐엉 씨, 생일 축하해요! 저는 오늘 일이 많아서 파티에 못 가요. 미안해요. 선물은 민수 씨에게 줬어요. 내일 전화할게요.","passageVi":"Hương ơi, chúc mừng sinh nhật! Hôm nay mình nhiều việc nên không đi dự tiệc được. Xin lỗi nhé. Quà mình đã đưa cho Minsu. Ngày mai mình sẽ gọi điện.","question":"Vì sao người gửi không đến dự tiệc được?","options":["Vì nhiều việc","Vì mệt","Vì chưa mua quà","Vì không được mời"],"answer":0,"explanation":"“일이 많아서 파티에 못 가요” = vì nhiều việc nên không đến được. Quà thì đã nhờ Minsu."},
+  {"id":"s1u14-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn nghĩa đúng.","audio":"시간이 없어서 선물을 못 샀어요.","voice":"female","options":["Vì không có thời gian nên tôi không mua quà được.","Vì không có tiền nên tôi không mua quà được.","Vì không có thời gian nên tôi không làm bánh được."],"answer":0,"explanation":"시간이 없어서 = vì không có thời gian; 선물을 못 샀어요 = không mua quà được."},
+  {"id":"s1u14-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn câu đáp phù hợp nhất.","audio":"사진을 찍어 주세요.","voice":"male","options":["네, 찍어 줄게요.","네, 생일이에요.","네, 케이크를 먹었어요."],"answer":0,"explanation":"Người nói nhờ chụp ảnh giúp, nên câu đáp phù hợp là “Vâng, tôi sẽ chụp cho”."},
+  {"id":"s1u14-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"친구가 저에게 케이크를 만들어 줬어요.","voice":"female","words":["친구가","저에게","케이크를","만들어","줬어요."],"translation":"Bạn đã làm bánh kem cho tôi.","explanation":"Chủ ngữ (친구가) + người nhận (저에게) + tân ngữ (케이크를) + V-아/어 줬어요."},
+  {"id":"s1u14-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"피곤해서 운동을 못 했어요.","voice":"male","words":["피곤해서","운동을","못","했어요."],"translation":"Vì mệt nên tôi không tập thể dục được.","explanation":"Lý do (피곤해서) đứng trước. Với 운동하다, 못 đứng ngay trước 하다: 운동을 못 했어요 [모태써요]."}
+ ]
+}

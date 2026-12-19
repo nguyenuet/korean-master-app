@@ -137,6 +137,9 @@ export interface Unit {
   exercises: Exercise[];
 }
 
+/** What a lesson JSON file holds; titles etc. come from the outline in curriculum.ts */
+export type UnitContent = Pick<Unit, 'vocab' | 'grammar' | 'dialogue' | 'exercises'>;
+
 export interface UnitOutline {
   id: string;
   level: number;

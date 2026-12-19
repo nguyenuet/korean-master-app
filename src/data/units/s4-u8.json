@@ -1,0 +1,113 @@
+{
+ "vocab": [
+  {"ko": "사건", "vi": "vụ việc, vụ án", "roman": "sageon", "note": "[사껀]. Hanja 事件 = sự kiện. Phân biệt với 사고 (tai nạn).", "example": "경찰이 그 사건을 조사하고 있어요.", "exampleVi": "Cảnh sát đang điều tra vụ việc đó."},
+  {"ko": "화재", "vi": "hỏa hoạn", "roman": "hwajae", "note": "Hanja 火災 = hỏa tai. Văn nói: 불이 나다.", "example": "어젯밤 시장에서 화재가 났습니다.", "exampleVi": "Tối qua đã xảy ra hỏa hoạn ở chợ."},
+  {"ko": "발생하다", "vi": "xảy ra, phát sinh", "roman": "balsaenghada", "note": "[발쌩하다]. Hanja 發生 = phát sinh.", "example": "고속 도로에서 교통사고가 발생했습니다.", "exampleVi": "Đã xảy ra tai nạn giao thông trên đường cao tốc."},
+  {"ko": "원인", "vi": "nguyên nhân", "roman": "wonin", "note": "[워닌]. Hanja 原因 = nguyên nhân.", "example": "사고의 원인은 아직 모릅니다.", "exampleVi": "Vẫn chưa biết nguyên nhân tai nạn."},
+  {"ko": "부주의", "vi": "sự bất cẩn", "roman": "bujuui", "note": "Hanja 不注意 = bất chú ý. Trái nghĩa: 주의.", "example": "작은 부주의가 큰 사고가 될 수 있어요.", "exampleVi": "Bất cẩn nhỏ có thể thành tai nạn lớn."},
+  {"ko": "과속", "vi": "việc chạy quá tốc độ", "roman": "gwasok", "note": "Hanja 過速 = quá tốc.", "example": "비가 오는 날에 과속을 하면 위험해요.", "exampleVi": "Chạy quá tốc độ vào ngày mưa rất nguy hiểm."},
+  {"ko": "음주 운전", "vi": "lái xe sau khi uống rượu", "roman": "eumju unjeon", "note": "Hanja 飮酒 = ẩm tửu. Lái xe khi buồn ngủ: 졸음운전.", "example": "음주 운전은 절대로 하면 안 됩니다.", "exampleVi": "Tuyệt đối không được lái xe sau khi uống rượu."},
+  {"ko": "충돌하다", "vi": "va chạm, đâm vào nhau", "roman": "chungdolhada", "note": "Đi với 와/과 hoặc 이/가.", "example": "버스와 택시가 충돌했어요.", "exampleVi": "Xe buýt và taxi đã đâm vào nhau."},
+  {"ko": "신고하다", "vi": "trình báo, khai báo", "roman": "singohada", "note": "Ở Hàn Quốc: 112 (cảnh sát), 119 (cứu hỏa, cấp cứu).", "example": "불이 나면 119에 신고하세요.", "exampleVi": "Nếu có cháy hãy gọi báo 119."},
+  {"ko": "목격자", "vi": "nhân chứng", "roman": "mokgyeokja", "note": "[목껵짜]. 목격하다: chứng kiến.", "example": "경찰은 사고 목격자를 찾고 있습니다.", "exampleVi": "Cảnh sát đang tìm nhân chứng vụ tai nạn."},
+  {"ko": "구급차", "vi": "xe cấp cứu", "roman": "gugeupcha", "note": "Hanja 救急車 = cứu cấp xa.", "example": "구급차가 5분 만에 도착했어요.", "exampleVi": "Xe cấp cứu đến nơi sau 5 phút."},
+  {"ko": "소방관", "vi": "lính cứu hỏa", "roman": "sobanggwan", "note": "소방서: trạm cứu hỏa.", "example": "소방관들이 불을 껐어요.", "exampleVi": "Lính cứu hỏa đã dập lửa."},
+  {"ko": "구조하다", "vi": "cứu hộ, cứu", "roman": "gujohada", "note": "Hanja 救助 = cứu trợ.", "example": "소방관이 아이를 구조했습니다.", "exampleVi": "Lính cứu hỏa đã cứu đứa bé."},
+  {"ko": "대피하다", "vi": "sơ tán, lánh nạn", "roman": "daepihada", "example": "젖은 수건으로 코와 입을 막고 대피하세요.", "exampleVi": "Hãy bịt mũi và miệng bằng khăn ướt rồi sơ tán."},
+  {"ko": "부상을 입다", "vi": "bị thương", "roman": "busangeul ipda", "note": "[부상을 입따]. Trang trọng hơn 다치다. Tử vong: 사망하다.", "example": "운전자가 가벼운 부상을 입었습니다.", "exampleVi": "Người lái xe bị thương nhẹ."},
+  {"ko": "피해", "vi": "thiệt hại", "roman": "pihae", "note": "Hanja 被害 = bị hại. 피해를 입다: chịu thiệt hại.", "example": "이번 태풍으로 피해가 컸어요.", "exampleVi": "Cơn bão lần này gây thiệt hại lớn."},
+  {"ko": "정전", "vi": "sự mất điện", "roman": "jeongjeon", "note": "Hanja 停電 = đình điện. 정전이 되다: bị mất điện. 멈추다: dừng lại.", "example": "갑자기 정전이 돼서 엘리베이터가 멈췄어요.", "exampleVi": "Bỗng dưng mất điện nên thang máy dừng lại."},
+  {"ko": "조사하다", "vi": "điều tra", "roman": "josahada", "example": "경찰이 화재의 원인을 조사했습니다.", "exampleVi": "Cảnh sát đã điều tra nguyên nhân vụ cháy."}
+ ],
+ "grammar": [
+  {
+   "pattern": "V-(으)ㄴ 채(로)",
+   "meaning": "Trong khi vẫn (để nguyên) ..., vẫn ... mà ...",
+   "explanation": "Diễn tả việc giữ nguyên một trạng thái rồi làm hành động ở vế sau. Trạng thái đó thường là điều bất thường, không nên có trong tình huống ấy: 신발을 신은 채 방에 들어가다. Hai vế cùng chủ ngữ, có thể bỏ 로. Trước 채 luôn dùng -(으)ㄴ vì trạng thái là kết quả của hành động đã xong, kể cả khi nói về hiện tại. Khác -(으)면서: -(으)면서 là hai hành động cùng diễn ra, còn -(으)ㄴ 채 là trạng thái giữ nguyên.",
+   "rules": [
+    {"condition": "Động từ có patchim", "form": "V + -은 채(로)", "sample": "입다 → 입은 채로, 신다 → 신은 채로"},
+    {"condition": "Động từ không có patchim hoặc có patchim ㄹ", "form": "V + -ㄴ 채(로)", "sample": "켜다 → 켠 채로, 열다 → 연 채로"},
+    {"condition": "Trạng thái “chưa, không ...”", "form": "V + -지 않은 채 / 못한 채", "sample": "먹지 못한 채, 알지 못한 채"}
+   ],
+   "mistakes": [
+    "Dùng -는 trước 채: ❌ 텔레비전을 켜는 채로 잤어요 → ✅ 텔레비전을 켠 채로 잤어요.",
+    "Dùng cho hai hành động cùng lúc: ❌ 음악을 들은 채로 운전했어요 → ✅ 음악을 들으면서 운전했어요. Nghe nhạc là hành động, không phải trạng thái giữ nguyên."
+   ],
+   "examples": [
+    {"ko": "너무 피곤해서 불을 켠 채로 잠이 들었어요.", "vi": "Mệt quá nên tôi ngủ thiếp đi khi đèn vẫn bật."},
+    {"ko": "사람들은 신발도 신지 못한 채 밖으로 대피했어요.", "vi": "Mọi người chạy ra ngoài lánh nạn khi còn chưa kịp đi giày."},
+    {"ko": "창문을 연 채로 외출하면 위험해요.", "vi": "Ra ngoài mà vẫn để cửa sổ mở thì nguy hiểm."}
+   ]
+  },
+  {
+   "pattern": "N(으)로 인해(서)",
+   "meaning": "Do ..., vì ... (trang trọng)",
+   "explanation": "Nêu nguyên nhân bằng danh từ, dùng trong tin tức, báo cáo, văn viết trang trọng. Nghĩa giống N 때문에 nhưng khách quan hơn. Thường nói về kết quả xấu như 사고, 피해, nhưng vẫn dùng được cho kết quả trung tính. Vì trang trọng nên không hợp với chuyện riêng hằng ngày và không dùng với mệnh lệnh, rủ rê. Đứng trước danh từ thì dùng (으)로 인한 N.",
+   "rules": [
+    {"condition": "Danh từ có patchim (trừ ㄹ)", "form": "N + 으로 인해(서)", "sample": "태풍 → 태풍으로 인해, 과속 → 과속으로 인해"},
+    {"condition": "Danh từ không có patchim hoặc có patchim ㄹ", "form": "N + 로 인해(서)", "sample": "화재 → 화재로 인해, 폭설 → 폭설로 인해"},
+    {"condition": "Bổ nghĩa cho danh từ", "form": "N + (으)로 인한 + N", "sample": "부주의로 인한 사고 (tai nạn do bất cẩn)"}
+   ],
+   "mistakes": [
+    "Dùng sau động từ mà không đổi thành danh từ: ❌ 비가 와서 인해 → ✅ 비로 인해.",
+    "Dùng trong lời rủ, sai khiến: ❌ 비로 인해 집에 계세요 → ✅ 비가 오니까 집에 계세요."
+   ],
+   "examples": [
+    {"ko": "태풍으로 인해 비행기가 뜨지 못했습니다.", "vi": "Do bão, máy bay không cất cánh được."},
+    {"ko": "화재로 인해서 두 명이 부상을 입었습니다.", "vi": "Do hỏa hoạn, hai người bị thương."},
+    {"ko": "음주 운전으로 인한 사고를 줄여야 합니다.", "vi": "Phải giảm tai nạn do lái xe khi say rượu."}
+   ]
+  },
+  {
+   "pattern": "V-는 탓에, N 탓에",
+   "meaning": "Tại vì ... (dẫn đến kết quả xấu)",
+   "explanation": "Nêu nguyên nhân dẫn đến kết quả tiêu cực, có ý đổ lỗi cho nguyên nhân đó. Đây là cặp trái nghĩa với 덕분에 đã học (nhờ có ... nên kết quả tốt). Vế sau không dùng mệnh lệnh, rủ rê. Cuối câu có thể nói N 탓이다: 제 탓이에요 (lỗi tại tôi). So với -는 바람에 (việc bất ngờ), -는 탓에 dùng được với cả tính từ và tình trạng kéo dài.",
+   "rules": [
+    {"condition": "Động từ hiện tại, 있다/없다", "form": "V + -는 탓에", "sample": "서두르다 → 서두르는 탓에, 없다 → 없는 탓에"},
+    {"condition": "Động từ quá khứ", "form": "V + -(으)ㄴ 탓에", "sample": "마시다 → 마신 탓에, 늦다 → 늦은 탓에"},
+    {"condition": "Tính từ", "form": "A + -(으)ㄴ 탓에", "sample": "어둡다 → 어두운 탓에, 급하다 → 급한 탓에"},
+    {"condition": "Danh từ", "form": "N + 탓에", "sample": "부주의 탓에, 날씨 탓에"}
+   ],
+   "mistakes": [
+    "Dùng cho kết quả tốt: ❌ 친구가 도와준 탓에 시험을 잘 봤어요 → ✅ 친구가 도와준 덕분에 시험을 잘 봤어요.",
+    "Dùng -는 với tính từ: ❌ 길이 어둡는 탓에 → ✅ 길이 어두운 탓에."
+   ],
+   "examples": [
+    {"ko": "길이 미끄러운 탓에 사고가 많이 났어요.", "vi": "Tại đường trơn nên xảy ra nhiều tai nạn."},
+    {"ko": "휴대폰을 보면서 걸은 탓에 넘어졌어요.", "vi": "Tại vừa đi vừa nhìn điện thoại nên tôi bị ngã."},
+    {"ko": "작은 부주의 탓에 큰 피해를 입었습니다.", "vi": "Chỉ tại một chút bất cẩn mà chịu thiệt hại lớn."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Cháy ở chung cư bên cạnh",
+  "context": "Sáng thứ Hai, Thu và Sangho nói chuyện về vụ cháy tối qua gần nhà Sangho.",
+  "speakers": {
+   "A": {"name": "Thu", "nameKo": "투", "gender": "female"},
+   "B": {"name": "Sangho", "nameKo": "상호", "gender": "male"}
+  },
+  "lines": [
+   {"speaker": "A", "ko": "상호 씨, 어젯밤에 집 근처에서 불이 났다면서요? 괜찮아요?", "vi": "Anh Sangho, nghe nói tối qua gần nhà anh có cháy phải không? Anh có sao không?"},
+   {"speaker": "B", "ko": "네, 저는 괜찮아요. 옆 아파트에서 화재가 발생했는데 정말 무섭더라고요.", "vi": "Vâng, tôi không sao. Chung cư bên cạnh xảy ra cháy, đáng sợ lắm."},
+   {"speaker": "A", "ko": "사람들은 모두 대피했어요?", "vi": "Mọi người sơ tán hết được chứ?"},
+   {"speaker": "B", "ko": "네, 다들 잠옷을 입은 채로 뛰어나왔어요. 다행히 소방차가 빨리 왔어요.", "vi": "Vâng, ai cũng chạy ra khi vẫn mặc đồ ngủ. May mà xe cứu hỏa đến nhanh."},
+   {"speaker": "A", "ko": "다친 사람은 없었어요?", "vi": "Không có ai bị thương chứ?"},
+   {"speaker": "B", "ko": "한 명이 가벼운 부상을 입어서 구급차로 병원에 갔대요.", "vi": "Nghe nói một người bị thương nhẹ, được xe cấp cứu đưa đến bệnh viện."},
+   {"speaker": "A", "ko": "화재 원인은 뭐예요?", "vi": "Nguyên nhân cháy là gì?"},
+   {"speaker": "B", "ko": "가스불을 끄지 않은 채 외출한 탓에 불이 났다고 해요.", "vi": "Nghe nói cháy là tại có người ra ngoài mà chưa tắt bếp ga."},
+   {"speaker": "A", "ko": "뉴스에서도 부주의로 인한 화재가 많다고 하더라고요. 우리도 조심해야겠어요.", "vi": "Tôi thấy thời sự cũng nói nhiều vụ cháy là do bất cẩn. Chúng ta cũng phải cẩn thận mới được."}
+  ]
+ },
+ "exercises": [
+  {"id": "s4u8-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "어제 너무 피곤해서 옷을 ___ 채로 잠이 들었어요.", "sentenceVi": "Hôm qua mệt quá nên tôi ngủ thiếp đi khi vẫn mặc nguyên quần áo.", "options": ["입는", "입을", "입은", "입고"], "answer": 2, "explanation": "Trước 채(로) luôn dùng V-(으)ㄴ: 입다 → 입은 채로 (vẫn mặc nguyên)."},
+  {"id": "s4u8-e2", "type": "fill", "skill": "reading", "prompt": "Chọn cụm từ đúng để hoàn thành câu tin tức.", "sentence": "태풍___ 학교가 문을 닫았습니다.", "sentenceVi": "Do bão, trường học đã đóng cửa.", "options": ["으로 인해", "을 위해", "에 비해", "을 비롯해"], "answer": 0, "explanation": "Nêu nguyên nhân trang trọng → N(으)로 인해. 을 위해 = vì, để cho; 에 비해 = so với; 을 비롯해 = tiêu biểu là."},
+  {"id": "s4u8-e3", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng để điền vào chỗ trống.", "sentence": "운전자가 과속을 한 ___ 사고가 났습니다.", "sentenceVi": "Tại người lái xe chạy quá tốc độ nên đã xảy ra tai nạn.", "options": ["덕분에", "반면에", "채로", "탓에"], "answer": 3, "explanation": "Nguyên nhân dẫn đến kết quả xấu → -(으)ㄴ 탓에. 덕분에 chỉ dùng cho kết quả tốt."},
+  {"id": "s4u8-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "화재", "vi": "hỏa hoạn"}, {"ko": "정전", "vi": "mất điện"}, {"ko": "목격자", "vi": "nhân chứng"}, {"ko": "구급차", "vi": "xe cấp cứu"}, {"ko": "과속", "vi": "chạy quá tốc độ"}], "explanation": "화재 (hỏa tai), 정전 (đình điện), 목격자 (nhân chứng), 구급차 (xe cấp cứu), 과속 (quá tốc độ)."},
+  {"id": "s4u8-e5", "type": "reading", "skill": "reading", "prompt": "Đọc bản tin và trả lời câu hỏi.", "passage": "오늘 아침 7시쯤 시청 앞 도로에서 버스와 트럭이 충돌했습니다. 이 사고로 인해 버스에 탄 사람 세 명이 부상을 입었습니다. 사망한 사람은 없습니다. 경찰은 트럭 운전자의 졸음운전 탓에 사고가 난 것으로 보고 있습니다. 사고 때문에 이 길은 두 시간 동안 막혔습니다. 경찰은 목격자를 찾고 있습니다.", "passageVi": "Khoảng 7 giờ sáng nay, xe buýt và xe tải đã đâm nhau trên đường trước tòa thị chính. Do tai nạn này, ba người đi xe buýt bị thương. Không có người tử vong. Cảnh sát cho rằng tai nạn xảy ra tại tài xế xe tải lái xe trong tình trạng buồn ngủ. Vì tai nạn, con đường này bị tắc suốt hai tiếng. Cảnh sát đang tìm nhân chứng.", "question": "Theo cảnh sát, nguyên nhân tai nạn là gì?", "options": ["Đường trơn do mưa", "Tài xế xe tải buồn ngủ khi lái xe", "Xe buýt chạy quá tốc độ", "Tài xế xe tải đã uống rượu"], "answer": 1, "explanation": "“트럭 운전자의 졸음운전 탓에 사고가 난 것으로 보고 있습니다” → do tài xế xe tải buồn ngủ."},
+  {"id": "s4u8-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài hướng dẫn và trả lời câu hỏi.", "passage": "건물에 불이 났을 때는 이렇게 하십시오. 먼저 큰 소리로 “불이야!”라고 말해서 사람들에게 알리십시오. 엘리베이터는 정전으로 인해 멈출 수 있으니까 타면 안 됩니다. 계단으로 대피하십시오. 연기가 많으면 젖은 수건으로 코와 입을 막은 채 낮은 자세로 나가야 합니다. 안전한 곳에 도착하면 119에 신고하십시오.", "passageVi": "Khi tòa nhà bị cháy, hãy làm như sau. Trước hết hãy hô to “Cháy!” để báo cho mọi người. Không được đi thang máy vì thang có thể dừng do mất điện. Hãy sơ tán bằng cầu thang bộ. Nếu nhiều khói, phải đi ra trong tư thế thấp, bịt mũi và miệng bằng khăn ướt. Khi đến nơi an toàn, hãy gọi báo 119.", "question": "Vì sao không được đi thang máy khi có cháy?", "options": ["Vì thang máy có thể dừng do mất điện", "Vì thang máy quá chậm", "Vì thang máy chỉ dành cho lính cứu hỏa", "Vì trong thang máy không gọi điện được"], "answer": 0, "explanation": "“엘리베이터는 정전으로 인해 멈출 수 있으니까 타면 안 됩니다” → có thể dừng vì mất điện."},
+  {"id": "s4u8-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "아이가 신발을 신은 채로 방에 들어왔어요.", "voice": "female", "options": ["Đứa bé cởi giày rồi vào phòng.", "Đứa bé vào phòng để lấy giày.", "Đứa bé vào phòng mà vẫn đi giày.", "Đứa bé đi giày rồi ra khỏi phòng."], "answer": 2, "explanation": "신발을 신은 채로 = vẫn đi nguyên giày; 방에 들어왔어요 = đã vào phòng."},
+  {"id": "s4u8-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe bản tin ngắn và chọn nội dung đúng.", "audio": "어젯밤 정전으로 인해 지하철이 30분 동안 멈췄습니다.", "voice": "male", "options": ["Tàu điện ngầm dừng 30 phút vì hỏa hoạn.", "Tàu điện ngầm dừng 30 phút vì mất điện.", "Khu phố mất điện suốt đêm qua.", "Tàu điện ngầm đến muộn 13 phút."], "answer": 1, "explanation": "정전으로 인해 = do mất điện; 30분 동안 멈췄습니다 = dừng trong 30 phút."},
+  {"id": "s4u8-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "길이 어두운 탓에 사고가 자주 나요.", "voice": "female", "words": ["길이", "어두운", "탓에", "사고가", "자주", "나요."], "translation": "Tại đường tối nên hay xảy ra tai nạn.", "explanation": "Tính từ 어둡다 → 어두운 탓에; 사고가 나다 = xảy ra tai nạn."},
+  {"id": "s4u8-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "화재로 인해 사람들이 밖으로 대피했습니다.", "voice": "male", "words": ["화재로", "인해", "사람들이", "밖으로", "대피했습니다."], "translation": "Do hỏa hoạn, mọi người đã sơ tán ra ngoài.", "explanation": "화재 không có patchim → 화재로 인해; 밖으로 대피하다 = sơ tán ra ngoài."}
+ ]
+}

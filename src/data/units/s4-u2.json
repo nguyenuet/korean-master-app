@@ -1,0 +1,113 @@
+{
+ "vocab": [
+  {"ko": "집안일", "vi": "việc nhà", "roman": "jibannil", "note": "[지반닐] – thêm âm ㄴ.", "example": "주말에는 온 가족이 집안일을 해요.", "exampleVi": "Cuối tuần cả nhà cùng làm việc nhà."},
+  {"ko": "맞벌이", "vi": "việc hai vợ chồng cùng đi làm", "roman": "matbeori", "note": "[맏뻐리]. 맞벌이 부부: vợ chồng cùng đi làm.", "example": "우리 부모님은 맞벌이를 하세요.", "exampleVi": "Bố mẹ tôi đều đi làm."},
+  {"ko": "분담하다", "vi": "phân chia, chia nhau làm", "roman": "bundamhada", "note": "Hanja 分擔 = phân đảm.", "example": "우리 부부는 집안일을 분담해요.", "exampleVi": "Vợ chồng tôi chia nhau việc nhà."},
+  {"ko": "미루다", "vi": "trì hoãn, để lại sau", "roman": "miruda", "example": "청소를 자꾸 미루면 더 힘들어져요.", "exampleVi": "Cứ trì hoãn việc dọn dẹp thì sẽ càng vất vả."},
+  {"ko": "치우다", "vi": "dọn, dọn dẹp", "roman": "chiuda", "example": "밥을 먹고 나서 식탁을 치웠어요.", "exampleVi": "Ăn cơm xong tôi dọn bàn ăn."},
+  {"ko": "어지르다", "vi": "bày bừa, làm bừa bộn", "roman": "eojireuda", "note": "Bất quy tắc 르: 어질러요. Trái nghĩa với 치우다.", "example": "아이들이 방을 어질러 놓았어요.", "exampleVi": "Bọn trẻ đã bày bừa khắp phòng."},
+  {"ko": "쓸다", "vi": "quét", "roman": "sseulda", "note": "Lược bỏ ㄹ: 쓰니까, 씁니다.", "example": "빗자루로 마당을 쓸었어요.", "exampleVi": "Tôi đã quét sân bằng chổi."},
+  {"ko": "걸레질", "vi": "việc lau nhà bằng giẻ", "roman": "geollejil", "note": "걸레: giẻ lau; 걸레질을 하다: lau nhà.", "example": "바닥을 쓸고 나서 걸레질을 하세요.", "exampleVi": "Quét sàn xong rồi hãy lau nhà."},
+  {"ko": "먼지", "vi": "bụi", "roman": "meonji", "note": "먼지가 쌓이다: bụi bám, bụi phủ.", "example": "책상 위에 먼지가 많이 쌓였어요.", "exampleVi": "Trên bàn bám rất nhiều bụi."},
+  {"ko": "얼룩", "vi": "vết bẩn, vết ố", "roman": "eolluk", "note": "얼룩이 지다: bị ố; 얼룩을 빼다: tẩy vết ố. Mẹo của người Hàn: dùng 식초 (giấm).", "example": "흰옷에 커피 얼룩이 졌어요.", "exampleVi": "Áo trắng bị dính vết cà phê."},
+  {"ko": "세제", "vi": "chất tẩy rửa, bột giặt", "roman": "seje", "example": "세제를 너무 많이 넣지 마세요.", "exampleVi": "Đừng cho quá nhiều bột giặt."},
+  {"ko": "널다", "vi": "phơi", "roman": "neolda", "note": "Lược bỏ ㄹ: 너는, 넙니다. 빨래를 널다: phơi quần áo.", "example": "날씨가 좋아서 빨래를 밖에 널었어요.", "exampleVi": "Trời đẹp nên tôi phơi đồ ở ngoài."},
+  {"ko": "개다", "vi": "gấp (quần áo, chăn)", "roman": "gaeda", "note": "Còn có từ đồng âm 날씨가 개다: trời quang.", "example": "마른 빨래를 개서 서랍에 넣었어요.", "exampleVi": "Tôi gấp quần áo khô rồi cất vào ngăn kéo."},
+  {"ko": "다림질", "vi": "việc là, ủi quần áo", "roman": "darimjil", "note": "다리미: bàn là; 다림질을 하다: là quần áo.", "example": "셔츠를 입기 전에 다림질을 해요.", "exampleVi": "Trước khi mặc áo sơ mi tôi là áo."},
+  {"ko": "분리수거", "vi": "việc phân loại và thu gom rác", "roman": "bullisugeo", "note": "[불리수거]", "example": "우리 아파트는 수요일에 분리수거를 해요.", "exampleVi": "Chung cư tôi thu gom rác phân loại vào thứ Tư."},
+  {"ko": "티가 나다", "vi": "lộ rõ, nhìn là thấy", "roman": "tiga nada", "note": "티가 안 나다: không ai nhận ra, không thấy kết quả.", "example": "집안일은 열심히 해도 티가 안 나요.", "exampleVi": "Việc nhà có làm chăm chỉ cũng chẳng ai thấy."},
+  {"ko": "손이 많이 가다", "vi": "tốn nhiều công, nhiều công đoạn", "roman": "soni mani gada", "note": "[소니 마니 가다]", "example": "김치는 손이 많이 가는 음식이에요.", "exampleVi": "Kimchi là món tốn nhiều công."},
+  {"ko": "벅차다", "vi": "quá sức, quá tải", "roman": "beokchada", "example": "혼자 아이 셋을 키우는 것은 벅차요.", "exampleVi": "Một mình nuôi ba đứa con là quá sức."}
+ ],
+ "grammar": [
+  {
+   "pattern": "V-느라고",
+   "meaning": "Vì mải, vì bận ... nên (không làm được, bị ảnh hưởng)",
+   "explanation": "Nêu việc chiếm thời gian, công sức ở vế trước làm nguyên nhân, dẫn đến kết quả không tốt hoặc không làm được việc khác ở vế sau. Hai vế phải cùng chủ ngữ. Chỉ dùng với động từ chỉ hành động có kéo dài, không dùng với tính từ. Không chia quá khứ trước -느라고, và vế sau không dùng mệnh lệnh hay rủ rê. So với -아/어서 dùng cho mọi lý do, -느라고 chỉ dùng khi vế trước là việc làm mất thời gian, công sức. Khi nói thường rút gọn thành -느라.",
+   "rules": [
+    {"condition": "Động từ (có hoặc không có patchim)", "form": "V + -느라고", "sample": "청소하다 → 청소하느라고, 찾다 → 찾느라고"},
+    {"condition": "Động từ có patchim ㄹ", "form": "Bỏ ㄹ + -느라고", "sample": "만들다 → 만드느라고, 놀다 → 노느라고"}
+   ],
+   "mistakes": [
+    "Hai vế khác chủ ngữ: ❌ 아이가 우느라고 제가 못 잤어요 → ✅ 아이가 울어서 제가 못 잤어요. Khác chủ ngữ thì dùng -아/어서.",
+    "Chia quá khứ: ❌ 청소했느라고 전화를 못 받았어요 → ✅ 청소하느라고 전화를 못 받았어요.",
+    "Dùng với tính từ: ❌ 바쁘느라고 못 갔어요 → ✅ 바빠서 못 갔어요."
+   ],
+   "examples": [
+    {"ko": "빨래를 너느라고 전화 소리를 못 들었어요.", "vi": "Vì mải phơi đồ nên tôi không nghe thấy tiếng điện thoại."},
+    {"ko": "이삿짐을 정리하느라고 주말에 쉬지 못했어요.", "vi": "Vì bận sắp xếp đồ chuyển nhà nên cuối tuần tôi không nghỉ được."},
+    {"ko": "집들이 음식을 만드느라 너무 힘들었어요.", "vi": "Vì nấu đồ ăn cho tiệc tân gia nên tôi rất mệt."}
+   ]
+  },
+  {
+   "pattern": "V/A-(으)ㄴ/는 척하다",
+   "meaning": "Giả vờ ..., làm ra vẻ ...",
+   "explanation": "Diễn tả việc làm ra vẻ như một điều là thật trong khi sự thật không phải vậy. Phần trước 척하다 chia như định ngữ: động từ dùng -는, tính từ dùng -(으)ㄴ, việc đã xong dùng V-(으)ㄴ. Thì của cả câu thể hiện ở 하다: 척했어요, 척하지 마세요. Trong sách vở còn gặp -(으)ㄴ/는 체하다 cùng nghĩa.",
+   "rules": [
+    {"condition": "Động từ, 있다/없다 (hiện tại)", "form": "V + -는 척하다", "sample": "자다 → 자는 척하다, 모르다 → 모르는 척하다"},
+    {"condition": "Động từ (việc đã xong)", "form": "V + -(으)ㄴ 척하다", "sample": "먹다 → 먹은 척하다, 보다 → 본 척하다"},
+    {"condition": "Tính từ", "form": "A + -(으)ㄴ 척하다", "sample": "바쁘다 → 바쁜 척하다, 괜찮다 → 괜찮은 척하다"},
+    {"condition": "Danh từ", "form": "N + 인 척하다", "sample": "학생 → 학생인 척하다"}
+   ],
+   "mistakes": [
+    "Dùng -는 với tính từ: ❌ 바쁘는 척했어요 → ✅ 바쁜 척했어요.",
+    "Chia sai chỗ thì quá khứ: ❌ 어제 동생이 잤는 척해요 → ✅ 어제 동생이 자는 척했어요. Việc giả vờ ở quá khứ thì chia quá khứ ở 하다."
+   ],
+   "examples": [
+    {"ko": "동생은 청소하기 싫어서 자는 척했어요.", "vi": "Em tôi không muốn dọn dẹp nên giả vờ ngủ."},
+    {"ko": "힘들면 괜찮은 척하지 말고 말해 주세요.", "vi": "Nếu mệt thì đừng tỏ ra không sao mà hãy nói với tôi."},
+    {"ko": "숙제를 안 했는데 다 한 척했어요.", "vi": "Tôi chưa làm bài tập nhưng giả vờ là đã làm xong."}
+   ]
+  },
+  {
+   "pattern": "여간 A-(으)ㄴ/V-는 것이 아니다",
+   "meaning": "Không phải ... vừa đâu (= rất, vô cùng ...)",
+   "explanation": "여간 là phó từ nghĩa “(ở mức) bình thường”, luôn đi với câu phủ định. Cả cấu trúc nhìn là phủ định nhưng nghĩa là khẳng định mạnh: 여간 힘든 것이 아니다 = rất vất vả. Chủ yếu dùng với tính từ; với động từ thường có phó từ chỉ mức độ như 잘, 많이 đi kèm. Khi nói, 것이 아니다 rút thành 게 아니에요, việc đã qua dùng 게 아니었어요.",
+   "rules": [
+    {"condition": "Tính từ", "form": "여간 A + -(으)ㄴ 것이 아니다", "sample": "힘들다 → 여간 힘든 것이 아니다, 귀찮다 → 여간 귀찮은 것이 아니다"},
+    {"condition": "Động từ, 있다/없다", "form": "여간 (phó từ) V + -는 것이 아니다", "sample": "잘하다 → 여간 잘하는 것이 아니다, 재미있다 → 여간 재미있는 것이 아니다"},
+    {"condition": "Văn nói", "form": "여간 ... -(으)ㄴ/는 게 아니에요", "sample": "여간 비싼 게 아니에요."}
+   ],
+   "mistakes": [
+    "Dùng 여간 trong câu khẳng định: ❌ 청소가 여간 힘들어요 → ✅ 청소가 여간 힘든 게 아니에요.",
+    "Dùng để nói “không khó lắm”: ❌ 시험이 여간 어려운 게 아니에요 → ✅ 시험이 별로 어렵지 않아요. 여간 어려운 게 아니다 có nghĩa ngược lại: rất khó."
+   ],
+   "examples": [
+    {"ko": "혼자 이불을 빠는 일은 여간 힘든 것이 아니에요.", "vi": "Một mình giặt chăn vất vả không phải vừa đâu."},
+    {"ko": "고양이 털을 치우는 게 여간 귀찮은 게 아니에요.", "vi": "Dọn lông mèo phiền vô cùng."},
+    {"ko": "우리 남편은 요리를 여간 잘하는 게 아니에요.", "vi": "Chồng tôi nấu ăn giỏi không phải vừa."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Ai làm việc nhà?",
+  "context": "Hà và Minsu là vợ chồng mới cưới, cả hai đều đi làm. Tối thứ Sáu, Hà về nhà muộn.",
+  "speakers": {
+   "A": {"name": "Hà", "nameKo": "하", "gender": "female"},
+   "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}
+  },
+  "lines": [
+   {"speaker": "A", "ko": "여보, 자요? 자는 척하지 말고 좀 일어나 봐요.", "vi": "Anh ơi, ngủ à? Đừng giả vờ ngủ nữa, dậy một chút đi."},
+   {"speaker": "B", "ko": "아, 들켰네요. 세탁기를 돌리느라고 피곤해서 잠깐 누워 있었어요.", "vi": "Ôi, bị phát hiện rồi. Anh giặt đồ mệt quá nên nằm một lát."},
+   {"speaker": "A", "ko": "그런데 빨래는 아직도 세탁기 안에 있던데요. 안 널었어요?", "vi": "Nhưng em thấy quần áo vẫn còn trong máy giặt mà. Anh chưa phơi à?"},
+   {"speaker": "B", "ko": "미안해요. 이따가 하려고 미뤘어요. 당신은 왜 이렇게 늦었어요?", "vi": "Anh xin lỗi. Anh định lát nữa làm nên để lại. Sao em về muộn thế?"},
+   {"speaker": "A", "ko": "보고서를 쓰느라 늦었어요. 일하면서 집안일까지 하는 게 여간 벅찬 게 아니에요.", "vi": "Em mải viết báo cáo nên về muộn. Vừa đi làm vừa làm cả việc nhà thật sự quá sức."},
+   {"speaker": "B", "ko": "맞아요. 그럼 우리 집안일을 다시 분담하는 게 어때요?", "vi": "Đúng vậy. Hay là mình phân chia lại việc nhà nhé?"},
+   {"speaker": "A", "ko": "좋아요. 나는 빨래를 개고 다림질을 할게요.", "vi": "Được đấy. Em sẽ gấp quần áo và là đồ."},
+   {"speaker": "B", "ko": "그럼 나는 바닥을 쓸고 걸레질을 할게요. 분리수거도 내가 할게요.", "vi": "Vậy anh sẽ quét và lau nhà. Phân loại rác cũng để anh làm."},
+   {"speaker": "A", "ko": "고마워요. 이번에는 바쁜 척하면서 미루지 마세요!", "vi": "Cảm ơn anh. Lần này đừng có giả vờ bận rồi để đấy nhé!"}
+  ]
+ },
+ "exercises": [
+  {"id": "s4u2-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "어제 집을 ___ 약속 시간에 늦었어요.", "sentenceVi": "Hôm qua vì mải dọn nhà nên tôi đến trễ hẹn.", "options": ["치우느라고", "치웠느라고", "치우려면", "치우자마자"], "answer": 0, "explanation": "Việc dọn nhà chiếm thời gian, dẫn đến kết quả không tốt, cùng chủ ngữ → V-느라고. Không chia quá khứ trước -느라고."},
+  {"id": "s4u2-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "남편은 설거지를 하기 싫어서 ___ 척했어요.", "sentenceVi": "Chồng tôi không muốn rửa bát nên giả vờ bận.", "options": ["바쁘는", "바쁜", "바빠서", "바쁠"], "answer": 1, "explanation": "바쁘다 là tính từ nên dùng A-(으)ㄴ 척하다 → 바쁜 척했어요."},
+  {"id": "s4u2-e3", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng để điền vào chỗ trống.", "sentence": "매일 다림질을 하는 것은 ___ 귀찮은 일이 아니에요.", "sentenceVi": "Ngày nào cũng phải là quần áo thì phiền phức vô cùng.", "options": ["아주", "여간", "아무리", "제일"], "answer": 1, "explanation": "여간 + ... 아니다 nhấn mạnh “rất, vô cùng”. Nếu dùng 아주 hoặc 제일 thì câu sẽ mang nghĩa phủ định “không phải việc rất/ nhất phiền”, trái với câu tiếng Việt."},
+  {"id": "s4u2-e4", "type": "match", "skill": "reading", "prompt": "Nối cụm từ với nghĩa tiếng Việt.", "pairs": [{"ko": "빨래를 널다", "vi": "phơi quần áo"}, {"ko": "빨래를 개다", "vi": "gấp quần áo"}, {"ko": "바닥을 쓸다", "vi": "quét sàn"}, {"ko": "방을 어지르다", "vi": "bày bừa phòng"}, {"ko": "집안일을 분담하다", "vi": "chia nhau việc nhà"}], "explanation": "널다 = phơi, 개다 = gấp, 쓸다 = quét, 어지르다 = bày bừa, 분담하다 = phân chia."},
+  {"id": "s4u2-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "우리 부부는 맞벌이를 한다. 결혼 초에는 집안일 때문에 자주 싸웠다. 나는 청소하느라고 쉬지 못하는데 남편은 텔레비전만 봤기 때문이다. 그래서 우리는 할 일을 종이에 써서 냉장고에 붙여 놓았다. 남편은 요리와 설거지를 하고 나는 빨래와 청소를 한다. 일을 분담하고 나서 싸우는 일이 거의 없어졌다.", "passageVi": "Vợ chồng tôi đều đi làm. Hồi mới cưới, chúng tôi hay cãi nhau vì việc nhà. Bởi vì tôi mải dọn dẹp không được nghỉ, còn chồng thì chỉ xem tivi. Vì vậy chúng tôi viết những việc phải làm ra giấy rồi dán lên tủ lạnh. Chồng tôi nấu ăn và rửa bát, còn tôi giặt giũ và dọn dẹp. Sau khi chia việc, chúng tôi hầu như không còn cãi nhau nữa.", "question": "Vợ chồng này đã giải quyết mâu thuẫn bằng cách nào?", "options": ["Thuê người giúp việc", "Người vợ nghỉ làm ở nhà", "Viết ra việc cần làm rồi chia nhau", "Mua máy rửa bát"], "answer": 2, "explanation": "“할 일을 종이에 써서 냉장고에 붙여 놓았다”, “일을 분담하고 나서 싸우는 일이 거의 없어졌다” → viết ra và chia việc."},
+  {"id": "s4u2-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "주말에 흰 셔츠에 커피를 쏟았다. 바로 빨지 않고 미루다 보니 얼룩이 남았다. 세제를 많이 넣고 빨았지만 얼룩은 없어지지 않았다. 그래서 어머니께 전화를 드렸다. 어머니는 따뜻한 물에 식초를 조금 넣으라고 하셨다. 어머니 말씀대로 했더니 얼룩이 거의 없어졌다. 앞으로는 얼룩이 생기면 바로 빨아야겠다.", "passageVi": "Cuối tuần tôi làm đổ cà phê lên áo sơ mi trắng. Vì không giặt ngay mà cứ để đấy nên còn lại vết ố. Tôi cho nhiều bột giặt rồi giặt nhưng vết ố không hết. Vì vậy tôi gọi điện cho mẹ. Mẹ bảo cho một ít giấm vào nước ấm. Tôi làm đúng lời mẹ thì vết ố gần như hết hẳn. Từ giờ có vết bẩn là tôi phải giặt ngay mới được.", "question": "Người viết rút ra điều gì?", "options": ["Nên cho thật nhiều bột giặt", "Không nên mặc áo trắng", "Nên nhờ mẹ giặt hộ", "Có vết bẩn thì phải giặt ngay"], "answer": 3, "explanation": "Câu cuối: “앞으로는 얼룩이 생기면 바로 빨아야겠다” → có vết bẩn là giặt ngay."},
+  {"id": "s4u2-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "아이 방을 치우는 게 여간 힘든 게 아니에요.", "voice": "female", "options": ["Dọn phòng của con rất vất vả.", "Dọn phòng của con không vất vả lắm.", "Con tôi rất ghét dọn phòng.", "Dọn phòng của con không khó bằng nấu ăn."], "answer": 0, "explanation": "여간 힘든 게 아니에요 = rất vất vả. Hình thức phủ định nhưng nghĩa khẳng định mạnh."},
+  {"id": "s4u2-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "어제 왜 전화를 안 받았어요?", "voice": "male", "options": ["네, 세제를 많이 넣었어요.", "걸레질을 하느라고 못 들었어요.", "빨래를 밖에 널어 주세요.", "집안일을 같이 분담할까요?"], "answer": 1, "explanation": "Hỏi lý do không nghe máy → “Vì mải lau nhà nên không nghe thấy” (V-느라고)."},
+  {"id": "s4u2-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "동생은 내 말을 못 들은 척했어요.", "voice": "female", "words": ["동생은", "내", "말을", "못", "들은", "척했어요."], "translation": "Em tôi giả vờ không nghe thấy lời tôi nói.", "explanation": "듣다 (bất quy tắc ㄷ) → 들은 척하다 = giả vờ (đã) nghe; thêm 못 = giả vờ không nghe thấy."},
+  {"id": "s4u2-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "손님 음식을 만드느라고 하루 종일 쉬지 못했어요.", "voice": "male", "words": ["손님", "음식을", "만드느라고", "하루", "종일", "쉬지", "못했어요."], "translation": "Vì mải nấu đồ ăn đãi khách nên cả ngày tôi không được nghỉ.", "explanation": "만들다 bỏ ㄹ trước -느라고 → 만드느라고. Vế sau là việc không làm được: 쉬지 못했어요."}
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "vocab": [
+  {"ko":"대중 매체","vi":"phương tiện truyền thông đại chúng","roman":"daejung maeche","note":"대중 = đại chúng.","example":"신문과 텔레비전은 대표적인 대중 매체이다.","exampleVi":"Báo và tivi là những phương tiện truyền thông đại chúng tiêu biểu."},
+  {"ko":"언론","vi":"báo chí, truyền thông","roman":"eollon","note":"언론 = ngôn luận; phát âm [얼론].","example":"언론은 사실을 정확하게 알려야 한다.","exampleVi":"Báo chí phải đưa tin chính xác sự thật."},
+  {"ko":"시청자","vi":"khán giả xem truyền hình","roman":"sicheongja","note":"시청자 = thị thính giả (người nghe nhìn).","example":"그 프로그램은 시청자에게 큰 사랑을 받았다.","exampleVi":"Chương trình đó được khán giả vô cùng yêu mến."},
+  {"ko":"시청률","vi":"tỉ lệ người xem, rating","roman":"sicheongnyul","note":"Phát âm [시청뉼].","example":"마지막 회의 시청률이 가장 높았다.","exampleVi":"Tỉ lệ người xem của tập cuối là cao nhất."},
+  {"ko":"보도하다","vi":"đưa tin","roman":"bodohada","note":"보도 = báo đạo. Dạng danh từ: 뉴스 보도.","example":"모든 방송국이 그 사고를 보도했다.","exampleVi":"Tất cả đài truyền hình đều đưa tin về vụ tai nạn đó."},
+  {"ko":"전달하다","vi":"truyền đạt, chuyển tải","roman":"jeondalhada","note":"전달 = truyền đạt.","example":"이 광고는 환경의 중요성을 잘 전달한다.","exampleVi":"Quảng cáo này truyền tải tốt tầm quan trọng của môi trường."},
+  {"ko":"구독하다","vi":"đăng ký theo dõi, đặt mua dài hạn (báo, kênh)","roman":"gudokada","note":"Phát âm [구도카다].","example":"저는 한국어를 가르치는 채널을 구독하고 있어요.","exampleVi":"Tôi đang theo dõi một kênh dạy tiếng Hàn."},
+  {"ko":"광고 모델","vi":"người mẫu quảng cáo, gương mặt quảng cáo","roman":"gwanggo model","example":"그 배우는 화장품 광고 모델이 되었다.","exampleVi":"Diễn viên đó đã trở thành gương mặt quảng cáo mỹ phẩm."},
+  {"ko":"공익 광고","vi":"quảng cáo công ích, quảng cáo vì cộng đồng","roman":"gongik gwanggo","note":"공익 = công ích.","example":"물을 아껴 쓰자는 공익 광고를 봤어요.","exampleVi":"Tôi đã xem một quảng cáo công ích kêu gọi tiết kiệm nước."},
+  {"ko":"허위 광고","vi":"quảng cáo sai sự thật","roman":"heowi gwanggo","note":"허위 = hư ngụy (giả dối).","example":"허위 광고를 믿고 물건을 샀다가 후회했다.","exampleVi":"Tôi đã tin quảng cáo sai sự thật mà mua hàng rồi hối hận."},
+  {"ko":"홍보하다","vi":"quảng bá","roman":"hongbohada","example":"인터넷으로 새 상품을 홍보하고 있다.","exampleVi":"Chúng tôi đang quảng bá sản phẩm mới qua internet."},
+  {"ko":"과장되다","vi":"bị phóng đại, bị thổi phồng","roman":"gwajangdoeda","note":"과장 = khoa trương.","example":"그 기사의 내용은 조금 과장되었다.","exampleVi":"Nội dung bài báo đó hơi bị phóng đại."},
+  {"ko":"자극적이다","vi":"gây sốc, giật gân, có tính kích thích","roman":"jageukjeogida","note":"Phát âm [자극쩌기다]. 자극 = thích kích, tức kích thích.","example":"아이들이 보기에는 너무 자극적인 장면이다.","exampleVi":"Đó là cảnh quá giật gân đối với trẻ em."},
+  {"ko":"신뢰하다","vi":"tin cậy, tin tưởng","roman":"silloehada","note":"신뢰 = tín lại; phát âm [실뢰하다].","example":"소비자들은 그 회사의 제품을 신뢰한다.","exampleVi":"Người tiêu dùng tin tưởng sản phẩm của công ty đó."},
+  {"ko":"영향을 미치다","vi":"gây ảnh hưởng","roman":"yeonghyangeul michida","note":"영향 = ảnh hưởng. Dùng với 에/에게: N에 영향을 미치다.","example":"광고는 사람들의 소비에 영향을 미친다.","exampleVi":"Quảng cáo ảnh hưởng đến việc tiêu dùng của mọi người."},
+  {"ko":"효과적이다","vi":"có hiệu quả, có tác dụng","roman":"hyogwajeogida","note":"효과 = hiệu quả.","example":"짧은 광고가 더 효과적일 때도 있다.","exampleVi":"Cũng có khi quảng cáo ngắn lại hiệu quả hơn."},
+  {"ko":"유행어","vi":"từ ngữ thịnh hành, câu nói hot","roman":"yuhaengeo","note":"유행 = lưu hành.","example":"그 광고의 노래 가사가 유행어가 되었다.","exampleVi":"Lời bài hát trong quảng cáo đó đã trở thành câu cửa miệng."},
+  {"ko":"구매하다","vi":"mua (trang trọng)","roman":"gumaehada","note":"Trang trọng hơn 사다, hay gặp trong kinh doanh.","example":"구매하신 상품은 내일 배달됩니다.","exampleVi":"Sản phẩm quý khách đã mua sẽ được giao vào ngày mai."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄴ/는 듯하다","meaning":"Có vẻ như..., dường như...","explanation":"Diễn tả phỏng đoán của người nói dựa trên hoàn cảnh hoặc điều quan sát được. Nghĩa gần như -(으)ㄴ/는 것 같다 nhưng mang tính văn viết, trang trọng và điềm đạm hơn, nên hay gặp trong bài báo, bài bình luận. Định ngữ trước 듯하다 chia theo thì: -는 cho việc đang diễn ra, -(으)ㄴ cho việc đã xảy ra, -(으)ㄹ cho việc sắp tới. Bản thân 듯하다 là tính từ nên dạng văn viết là 듯하다, không phải 듯한다.","rules":[
+    {"condition":"Động từ hiện tại; 있다/없다","form":"V + 는 듯하다","sample":"좋아하다 → 좋아하는 듯하다, 재미있다 → 재미있는 듯하다"},
+    {"condition":"Động từ quá khứ","form":"V + (으)ㄴ 듯하다","sample":"끝나다 → 끝난 듯하다, 먹다 → 먹은 듯하다"},
+    {"condition":"Việc chưa xảy ra","form":"V/A + (으)ㄹ 듯하다","sample":"오다 → 올 듯하다, 늦다 → 늦을 듯하다"},
+    {"condition":"Tính từ / Danh từ ở hiện tại","form":"A + (으)ㄴ 듯하다 / N + 인 듯하다","sample":"바쁘다 → 바쁜 듯하다, 학생 → 학생인 듯하다"}
+   ],"mistakes":[
+    "Dùng định ngữ động từ cho tính từ: ❌ 요즘 바쁘는 듯해요. → ✅ 요즘 바쁜 듯해요.",
+    "Chia 듯하다 như động từ: ❌ 인기가 많은 듯한다. → ✅ 인기가 많은 듯하다. (듯하다 là tính từ.)",
+    "Nhầm thì: ❌ 어제 회의가 일찍 끝나는 듯해요. → ✅ 어제 회의가 일찍 끝난 듯해요. (Việc đã xong dùng -(으)ㄴ.)"
+   ],"examples":[
+    {"ko":"댓글이 많네요. 사람들이 이 영상을 좋아하는 듯해요.","vi":"Nhiều bình luận nhỉ. Có vẻ mọi người thích video này."},
+    {"ko":"그 광고는 효과가 별로 없는 듯하다.","vi":"Quảng cáo đó dường như không hiệu quả lắm."},
+    {"ko":"하늘이 흐리네요. 곧 비가 올 듯해요.","vi":"Trời âm u nhỉ. Có vẻ sắp mưa."}
+   ]},
+  {"pattern":"V/A-기만 하다","meaning":"Chỉ... (mà thôi); chỉ thấy...","explanation":"Với động từ, mẫu này diễn tả chỉ làm duy nhất một hành động, không làm việc nào khác. Với tính từ, nó nhấn mạnh rằng chỉ có một trạng thái đó, thường ngụ ý trái với mong đợi hoặc trái với lời người khác. Thì và đuôi câu được chia ở 하다. Với động từ dạng N하다, người ta hay nói N만 하다: 공부하다 → 공부만 하다. Dạng -기만 하면 nghĩa là “hễ cứ... là”, còn -기만 해도 là “chỉ cần... thôi cũng”.","rules":[
+    {"condition":"Mọi động từ, tính từ (có hay không có patchim)","form":"V/A + 기만 하다","sample":"웃다 → 웃기만 하다, 보다 → 보기만 하다, 비싸다 → 비싸기만 하다"},
+    {"condition":"Động từ dạng N하다","form":"N + 만 하다","sample":"공부하다 → 공부만 하다, 일하다 → 일만 하다"},
+    {"condition":"Quá khứ: chia ở 하다","form":"V/A + 기만 했다","sample":"울다 → 울기만 했어요, 듣다 → 듣기만 했어요"}
+   ],"mistakes":[
+    "Chia quá khứ ở trước 기만: ❌ 아이가 울었기만 해요. → ✅ 아이가 울기만 했어요.",
+    "Giữ lại tiểu từ 만 ở danh từ nên lặp ý: ❌ 텔레비전만 보기만 해요. → ✅ 텔레비전을 보기만 해요. (Chỉ dùng 만 một lần.)"
+   ],"examples":[
+    {"ko":"제가 물어봤는데 동생은 웃기만 했어요.","vi":"Tôi hỏi nhưng em tôi chỉ cười."},
+    {"ko":"보기만 하지 말고 좀 도와주세요.","vi":"Đừng chỉ đứng nhìn, giúp tôi một tay đi."},
+    {"ko":"그 화장품은 비싸기만 하고 효과가 없어요.","vi":"Mỹ phẩm đó chỉ được cái đắt chứ không có tác dụng."}
+   ]},
+  {"pattern":"V/A-다는 점에서","meaning":"Ở điểm là..., xét ở chỗ...","explanation":"Dùng để nêu ra một khía cạnh làm cơ sở cho lời đánh giá, so sánh ở vế sau. 점 nghĩa là “điểm”, còn -다는 là dạng rút gọn của -다고 하는, nên cách chia giống câu gián tiếp -다고. Vế sau thường là lời nhận xét: 의미가 있다, 효과적이다, 비슷하다, 다르다, 중요하다. Đây là cách nói lịch sự, có lập luận, hợp với bài viết và thảo luận.","rules":[
+    {"condition":"Động từ hiện tại: không patchim hoặc ㄹ / có patchim","form":"V + ㄴ다는 / 는다는 점에서","sample":"알리다 → 알린다는 점에서, 만들다 → 만든다는 점에서, 읽다 → 읽는다는 점에서"},
+    {"condition":"Tính từ, 있다/없다","form":"A + 다는 점에서","sample":"싸다 → 싸다는 점에서, 있다 → 있다는 점에서"},
+    {"condition":"Quá khứ","form":"V/A + 았/었다는 점에서","sample":"바꾸다 → 바꿨다는 점에서"},
+    {"condition":"Danh từ","form":"N + (이)라는 점에서","sample":"광고 → 광고라는 점에서, 처음 → 처음이라는 점에서"}
+   ],"mistakes":[
+    "Dùng dạng của tính từ cho động từ: ❌ 문제를 알리다는 점에서 → ✅ 문제를 알린다는 점에서.",
+    "Dùng -다는 cho danh từ: ❌ 처음이다는 점에서 → ✅ 처음이라는 점에서."
+   ],"examples":[
+    {"ko":"이 광고는 짧지만 기억에 남는다는 점에서 효과적이다.","vi":"Quảng cáo này hiệu quả ở điểm tuy ngắn nhưng đọng lại trong trí nhớ."},
+    {"ko":"두 신문은 값이 싸다는 점에서 비슷해요.","vi":"Hai tờ báo giống nhau ở điểm giá rẻ."},
+    {"ko":"그 방송은 어린이를 위한 프로그램이라는 점에서 의미가 있다.","vi":"Chương trình đó có ý nghĩa ở chỗ nó là chương trình dành cho thiếu nhi."}
+   ]}
+ ],
+ "dialogue": {"title":"Quảng cáo này có đáng tin không?","context":"Ji-su và Nam đang xem quảng cáo trên điện thoại trong giờ nghỉ trưa.","speakers":{"A":{"name":"Ji-su","nameKo":"지수","gender":"female"},"B":{"name":"Nam","nameKo":"남","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"남 씨, 이 광고 봤어요? 요즘 시청자들에게 인기가 아주 많은 듯해요.","vi":"Nam ơi, anh xem quảng cáo này chưa? Dạo này có vẻ khán giả thích nó lắm."},
+  {"speaker":"B","ko":"네, 봤어요. 유명한 가수가 말없이 춤을 추기만 하는 광고지요?","vi":"Vâng, tôi xem rồi. Là quảng cáo mà một ca sĩ nổi tiếng chỉ nhảy chứ không nói gì đúng không?"},
+  {"speaker":"A","ko":"맞아요. 상품 설명은 전혀 없지만 기억에 잘 남아요.","vi":"Đúng rồi. Hoàn toàn không có giới thiệu sản phẩm nhưng rất dễ nhớ."},
+  {"speaker":"B","ko":"짧은 시간에 관심을 끈다는 점에서 아주 효과적이에요.","vi":"Nó rất hiệu quả ở điểm thu hút được sự chú ý trong thời gian ngắn."},
+  {"speaker":"A","ko":"그런데 이 화장품 광고는 좀 과장된 듯해요. 하루만 써도 피부가 달라진다고 하잖아요.","vi":"Nhưng quảng cáo mỹ phẩm này thì có vẻ hơi phóng đại. Họ bảo chỉ dùng một ngày là da đã khác mà."},
+  {"speaker":"B","ko":"저도 그 광고를 믿고 샀는데 비싸기만 하고 효과는 없었어요.","vi":"Tôi cũng tin quảng cáo đó mà mua, nhưng chỉ được cái đắt chứ chẳng có tác dụng."},
+  {"speaker":"A","ko":"정말요? 소비자를 속인다는 점에서 허위 광고와 같네요.","vi":"Thật à? Vậy thì xét ở chỗ lừa người tiêu dùng, nó chẳng khác gì quảng cáo sai sự thật."},
+  {"speaker":"B","ko":"그래서 요즘은 물건을 구매하기 전에 사용 후기를 꼭 읽어 봐요.","vi":"Vì thế dạo này trước khi mua hàng tôi nhất định đọc đánh giá của người dùng."},
+  {"speaker":"A","ko":"좋은 습관이네요. 저도 광고만 신뢰하지 말아야겠어요.","vi":"Thói quen hay đấy. Tôi cũng phải thôi chỉ tin vào quảng cáo mới được."}
+ ]},
+ "exercises": [
+  {"id":"s4u12-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"댓글이 계속 늘어나네요. 이 광고가 시청자들에게 인기가 ___.","sentenceVi":"Bình luận cứ tăng liên tục nhỉ. Có vẻ quảng cáo này được khán giả yêu thích.","options":["있기는요","있는 듯해요","있는 척해요","있으면 돼요"],"answer":1,"explanation":"Nhìn vào số bình luận để phỏng đoán → -는 듯하다: 있는 듯해요 (có vẻ như có)."},
+  {"id":"s4u12-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"동생은 숙제도 안 하고 하루 종일 텔레비전을 ___.","sentenceVi":"Em tôi chẳng làm bài tập mà cả ngày chỉ xem tivi.","options":["볼 만해요","볼 필요가 없어요","보기만 해요","볼 뻔했어요"],"answer":2,"explanation":"Chỉ làm một việc duy nhất → V-기만 하다: 보기만 해요."},
+  {"id":"s4u12-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"공익 광고는 사회 문제를 많은 사람에게 ___ 의미가 있다.","sentenceVi":"Quảng cáo công ích có ý nghĩa ở điểm nó cho nhiều người biết đến các vấn đề xã hội.","options":["알린다는 점에서","알릴까 봐","알리자마자","알리는 척하면서"],"answer":0,"explanation":"Nêu khía cạnh làm cơ sở đánh giá (의미가 있다) → V-ㄴ/는다는 점에서: 알린다는 점에서."},
+  {"id":"s4u12-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"시청률","vi":"tỉ lệ người xem"},{"ko":"허위 광고","vi":"quảng cáo sai sự thật"},{"ko":"신뢰하다","vi":"tin cậy"},{"ko":"보도하다","vi":"đưa tin"},{"ko":"구매하다","vi":"mua"}],"explanation":"시청률 = tỉ lệ người xem, 허위 광고 = quảng cáo sai sự thật, 신뢰하다 = tin cậy, 보도하다 = đưa tin, 구매하다 = mua (trang trọng)."},
+  {"id":"s4u12-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"지난주에 버스 정류장에서 공익 광고를 하나 보았다. 멀리서 볼 때는 바다에 사는 물고기들의 사진 같았다. 그런데 가까이에서 보니까 그 물고기는 모두 비닐봉지였다. 광고에는 긴 설명이 없었고 “바다를 살려 주세요.”라는 문장만 있었다. 이 광고는 환경 문제를 쉽고 강하게 전달한다는 점에서 아주 효과적이라고 생각한다. 나도 그 광고를 본 후에 비닐봉지를 덜 쓰게 되었다. 좋은 광고는 사람의 행동까지 바꾸는 듯하다.","passageVi":"Tuần trước tôi thấy một quảng cáo công ích ở trạm xe buýt. Nhìn từ xa, nó giống như bức ảnh những con cá sống ở biển. Nhưng nhìn gần thì tất cả những con cá đó đều là túi ni lông. Quảng cáo không có lời giải thích dài mà chỉ có câu “Hãy cứu lấy biển.” Tôi nghĩ quảng cáo này rất hiệu quả ở điểm nó truyền tải vấn đề môi trường một cách dễ hiểu và mạnh mẽ. Sau khi xem quảng cáo đó, tôi cũng dùng ít túi ni lông hơn. Dường như quảng cáo hay thay đổi được cả hành động của con người.","question":"Vì sao người viết cho rằng quảng cáo này hiệu quả?","options":["Vì có lời giải thích dài và chi tiết","Vì có người mẫu nổi tiếng xuất hiện","Vì truyền tải vấn đề môi trường dễ hiểu và mạnh mẽ","Vì giúp bán được nhiều túi ni lông"],"answer":2,"explanation":"“환경 문제를 쉽고 강하게 전달한다는 점에서 아주 효과적이라고 생각한다.” Bài còn nói rõ quảng cáo không có lời giải thích dài."},
+  {"id":"s4u12-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"인터넷 뉴스를 볼 때 자극적인 제목 때문에 기사를 읽는 사람이 많다. 그러나 읽어 보면 내용이 제목과 다를 때가 있다. 이런 기사가 늘어나면 사람들은 언론을 신뢰하지 않게 된다. 따라서 제목만 보고 내용을 믿으면 안 된다. 언제 누가 쓴 기사인지 확인하고 다른 언론의 보도와 비교해 보는 것이 좋다. 친구에게 기사를 보내기 전에도 사실인지 다시 한번 확인해야 한다.","passageVi":"Khi xem tin tức trên mạng, nhiều người đọc bài vì tiêu đề giật gân. Nhưng đọc rồi mới thấy có lúc nội dung khác với tiêu đề. Nếu những bài như vậy tăng lên, mọi người sẽ không còn tin báo chí nữa. Vì vậy không được chỉ nhìn tiêu đề mà tin nội dung. Nên kiểm tra bài do ai viết, viết khi nào và so sánh với tin của báo khác. Trước khi gửi bài cho bạn bè cũng phải kiểm tra lại một lần nữa xem có đúng sự thật không.","question":"이 글의 중심 생각은 무엇입니까?","options":["언론은 기사를 더 많이 써야 한다.","인터넷 뉴스는 볼 필요가 없다.","제목이 자극적인 기사는 믿을 만하다.","제목만 믿지 말고 내용이 사실인지 확인해야 한다."],"answer":3,"explanation":"Bài khuyên đừng chỉ nhìn tiêu đề mà tin (제목만 보고 내용을 믿으면 안 된다) và phải kiểm tra xem có đúng sự thật không (사실인지 확인해야 한다)."},
+  {"id":"s4u12-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói xem tin tức bằng cách nào.","audio":"저는 텔레비전을 거의 안 봐요. 뉴스는 아침에 지하철에서 휴대 전화로 읽어요.","voice":"male","options":["Xem tivi ở nhà buổi sáng","Đọc báo giấy trên xe buýt","Đọc bằng điện thoại trên tàu điện ngầm"],"answer":2,"explanation":"“지하철에서 휴대 전화로 읽어요” = đọc bằng điện thoại trên tàu điện ngầm."},
+  {"id":"s4u12-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói nghĩ gì về chiếc máy hút bụi.","audio":"이 청소기는 광고에서 본 것과 너무 달라요. 무겁기만 하고 청소는 잘 안 돼요.","voice":"female","options":["Vừa nhẹ vừa hút sạch","Nặng mà lại hút không sạch","Nặng nhưng hút rất sạch","Giống hệt như trong quảng cáo"],"answer":1,"explanation":"무겁기만 하고 = chỉ được cái nặng; 청소는 잘 안 돼요 = hút không sạch; 광고와 너무 달라요 = khác xa quảng cáo."},
+  {"id":"s4u12-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"광고가 소비자에게 큰 영향을 미치는 듯해요.","voice":"female","words":["광고가","소비자에게","큰","영향을","미치는","듯해요."],"translation":"Có vẻ quảng cáo ảnh hưởng lớn đến người tiêu dùng.","explanation":"N에게 영향을 미치다 = ảnh hưởng đến ai; thêm -는 듯해요 để phỏng đoán: 미치는 듯해요."},
+  {"id":"s4u12-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"이 방송은 내용이 정확하다는 점에서 인기가 많습니다.","voice":"male","words":["이","방송은","내용이","정확하다는","점에서","인기가","많습니다."],"translation":"Chương trình này được yêu thích ở điểm nội dung chính xác.","explanation":"Tính từ 정확하다 + 다는 점에서 nêu khía cạnh, sau đó là nhận xét 인기가 많습니다."}
+ ]
+}

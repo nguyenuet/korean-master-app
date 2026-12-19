@@ -1,0 +1,89 @@
+{
+ "vocab": [
+  {"ko": "교환하다", "vi": "đổi (hàng)", "roman": "gyohwanhada", "note": "Hán Việt: giao hoán. 큰 사이즈로 교환하다: đổi sang cỡ lớn.", "example": "옷이 작아서 큰 사이즈로 교환했어요.", "exampleVi": "Áo chật nên tôi đã đổi sang cỡ lớn."},
+  {"ko": "환불하다", "vi": "hoàn tiền, trả lại tiền", "roman": "hwanbulhada", "note": "Khách hàng thường nói 환불받다 (được hoàn tiền).", "example": "일주일 안에 오시면 환불해 드립니다.", "exampleVi": "Nếu quý khách đến trong vòng một tuần, chúng tôi sẽ hoàn tiền."},
+  {"ko": "영수증", "vi": "hóa đơn, biên lai", "roman": "yeongsujeung", "example": "교환할 때는 영수증이 필요해요.", "exampleVi": "Khi đổi hàng cần có hóa đơn."},
+  {"ko": "매장", "vi": "cửa hàng, gian hàng", "roman": "maejang", "example": "이 매장에는 여자 옷만 있어요.", "exampleVi": "Gian hàng này chỉ có quần áo nữ."},
+  {"ko": "품질", "vi": "chất lượng (sản phẩm)", "roman": "pumjil", "note": "Hán Việt: phẩm chất.", "example": "이 가방은 품질이 아주 좋아요.", "exampleVi": "Chiếc túi này chất lượng rất tốt."},
+  {"ko": "할인", "vi": "giảm giá", "roman": "harin", "note": "[하린].", "example": "이 신발은 이번 주에 30% 할인해요.", "exampleVi": "Tuần này đôi giày này giảm giá 30%."},
+  {"ko": "저렴하다", "vi": "rẻ, giá phải chăng", "roman": "jeoryeomhada", "note": "Lịch sự hơn 싸다.", "example": "시장은 백화점보다 가격이 저렴해요.", "exampleVi": "Chợ có giá rẻ hơn trung tâm thương mại."},
+  {"ko": "주문하다", "vi": "đặt hàng, gọi món", "roman": "jumunhada", "example": "인터넷으로 책을 주문했어요.", "exampleVi": "Tôi đặt mua sách qua mạng."},
+  {"ko": "배송", "vi": "giao hàng, vận chuyển", "roman": "baesong", "example": "배송은 보통 이틀 걸려요.", "exampleVi": "Giao hàng thường mất hai ngày."},
+  {"ko": "반품하다", "vi": "trả hàng", "roman": "banpumhada", "example": "색깔이 마음에 안 들어서 반품했어요.", "exampleVi": "Tôi không thích màu nên đã trả hàng."},
+  {"ko": "마음에 들다", "vi": "vừa ý, hài lòng", "roman": "maeume deulda", "note": "Vật được thích đi với 이/가.", "example": "이 디자인이 제일 마음에 들어요.", "exampleVi": "Tôi ưng mẫu này nhất."},
+  {"ko": "어울리다", "vi": "hợp (với người, với đồ khác)", "roman": "eoullida", "note": "Đi với 에게 / 한테 hoặc 와/과.", "example": "파란색 셔츠가 잘 어울려요.", "exampleVi": "Áo sơ mi màu xanh rất hợp với bạn."},
+  {"ko": "유행", "vi": "mốt, sự thịnh hành", "roman": "yuhaeng", "note": "Hán Việt: lưu hành.", "example": "요즘 이런 바지가 유행이에요.", "exampleVi": "Dạo này kiểu quần này đang là mốt."},
+  {"ko": "충동구매", "vi": "mua sắm bốc đồng", "roman": "chungdonggumae", "note": "Hán Việt: xung động cấu mãi.", "example": "세일 기간에는 충동구매를 조심해야 돼요.", "exampleVi": "Vào đợt giảm giá phải cẩn thận kẻo mua sắm bốc đồng."},
+  {"ko": "후회하다", "vi": "hối hận, tiếc", "roman": "huhoehada", "note": "Hán Việt: hậu hối.", "example": "비싼 옷을 산 것을 후회하고 있어요.", "exampleVi": "Tôi đang hối hận vì đã mua bộ đồ đắt tiền."},
+  {"ko": "고객", "vi": "khách hàng", "roman": "gogaek", "note": "Hán Việt: cố khách.", "example": "이 가게는 고객에게 아주 친절해요.", "exampleVi": "Cửa hàng này rất tử tế với khách hàng."},
+  {"ko": "직접", "vi": "trực tiếp, tự mình", "roman": "jikjeop", "note": "[직쩝]. Hán Việt: trực tiếp.", "example": "옷은 직접 입어 보고 사는 게 좋아요.", "exampleVi": "Quần áo nên mặc thử trực tiếp rồi hẵng mua."},
+  {"ko": "구멍이 나다", "vi": "bị thủng lỗ", "roman": "gumeongi nada", "example": "새로 산 양말에 구멍이 났어요.", "exampleVi": "Đôi tất mới mua bị thủng lỗ."}
+ ],
+ "grammar": [
+  {"pattern": "V-는 대신(에), N 대신(에)", "meaning": "thay vì …, thay cho …; bù lại …", "explanation": "Nghĩa thứ nhất là thay thế: không làm việc ở vế trước mà làm việc ở vế sau. Nghĩa thứ hai là bù trừ: vế trước có điểm này thì bù lại vế sau có điểm khác. Với nghĩa bù trừ, tính từ cũng dùng được ở dạng -(으)ㄴ 대신에. 에 có thể bỏ. So với -지 말고, vốn đi với câu khuyên hay rủ rê, -는 대신에 dùng được cả trong câu kể.", "rules": [
+   {"condition": "Động từ (hiện tại)", "form": "V + 는 대신(에)", "sample": "사다 → 사는 대신에, 먹다 → 먹는 대신에, 만들다 → 만드는 대신에"},
+   {"condition": "Tính từ (nghĩa bù trừ)", "form": "A + (으)ㄴ 대신(에)", "sample": "비싸다 → 비싼 대신에, 작다 → 작은 대신에"},
+   {"condition": "Danh từ", "form": "N + 대신(에)", "sample": "커피 → 커피 대신에, 언니 → 언니 대신에"}
+  ], "mistakes": [
+   "❌ 백화점에 가 대신에 시장에 갔어요. → ✅ 백화점에 가는 대신에 시장에 갔어요. (động từ phải có -는)",
+   "❌ 커피의 대신에 차를 마셔요. → ✅ 커피 대신에 차를 마셔요. (danh từ đứng ngay trước 대신)"
+  ], "examples": [
+   {"ko": "매장에 가는 대신에 인터넷으로 주문했어요.", "vi": "Thay vì đến cửa hàng, tôi đã đặt mua qua mạng."},
+   {"ko": "환불 대신에 교환을 해 드리겠습니다.", "vi": "Chúng tôi sẽ đổi hàng thay cho hoàn tiền."},
+   {"ko": "이 가게는 비싼 대신에 품질이 좋아요.", "vi": "Cửa hàng này đắt nhưng bù lại chất lượng tốt."}
+  ]},
+  {"pattern": "V/A-기는 하다", "meaning": "thì có … đấy (nhưng …)", "explanation": "Dùng khi thừa nhận một điều nhưng vẫn còn ý dè dặt, trái ngược phía sau. Vì vậy câu thường tiếp tục bằng 하지만, 그런데, hoặc nối luôn thành -기는 하지만, -기는 한데. Cũng có thể lặp lại chính động từ, tính từ: 좋기는 좋은데. Thì quá khứ đặt ở 하다, không đặt ở từ đứng trước 기. Trong lời nói, 기는 thường rút thành 긴.", "rules": [
+   {"condition": "Động từ, hiện tại", "form": "V + 기는 하다 (해요 / 하는데)", "sample": "먹다 → 먹기는 해요, 먹기는 하는데"},
+   {"condition": "Tính từ, hiện tại", "form": "A + 기는 하다 (해요 / 한데)", "sample": "예쁘다 → 예쁘기는 해요, 예쁘기는 한데"},
+   {"condition": "Quá khứ", "form": "V/A + 기는 했다", "sample": "사다 → 사기는 했어요, 사기는 했지만"}
+  ], "mistakes": [
+   "❌ 옷을 샀기는 해요. → ✅ 옷을 사기는 했어요. (quá khứ chia ở 하다)",
+   "❌ 이 옷이 예쁘기는 하는데 비싸요. → ✅ 이 옷이 예쁘기는 한데 비싸요. (sau tính từ, 하다 chia như tính từ: 한데)"
+  ], "examples": [
+   {"ko": "이 가방이 마음에 들기는 하지만 너무 비싸요.", "vi": "Chiếc túi này vừa ý thì có vừa ý nhưng đắt quá."},
+   {"ko": "디자인이 예쁘기는 한데 저한테 안 어울려요.", "vi": "Mẫu thì đẹp đấy, nhưng không hợp với tôi."},
+   {"ko": "주문하기는 했는데 아직 배송이 안 됐어요.", "vi": "Đặt hàng thì đặt rồi, nhưng vẫn chưa được giao."}
+  ]},
+  {"pattern": "V-(으)ㄹ걸 그랬다", "meaning": "biết thế thì đã …, lẽ ra nên …", "explanation": "Diễn tả sự tiếc nuối của người nói về việc mình đã không làm. Nếu tiếc vì đã lỡ làm, dùng -지 말걸 그랬다. Chỉ nói về hành động của chính mình, chủ ngữ thường được lược bỏ. Khi tự nhủ hoặc nói thân mật có thể bỏ 그랬다: 살걸. Đọc là [ㄹ껄].", "rules": [
+   {"condition": "Không có patchim", "form": "V + ㄹ걸 그랬다", "sample": "사다 → 살걸 그랬어요, 보다 → 볼걸 그랬어요"},
+   {"condition": "Có patchim", "form": "V + 을걸 그랬다", "sample": "입다 → 입을걸 그랬어요, 듣다 → 들을걸 그랬어요"},
+   {"condition": "Thân từ ㄹ", "form": "V + 걸 그랬다", "sample": "만들다 → 만들걸 그랬어요"},
+   {"condition": "Tiếc vì đã làm", "form": "V + 지 말걸 그랬다", "sample": "사다 → 사지 말걸 그랬어요"}
+  ], "mistakes": [
+   "❌ 어제 샀을걸 그랬어요. → ✅ 어제 살걸 그랬어요. (không thêm 았/었 trước ㄹ걸)",
+   "❌ 옷이 작아요. 큰 사이즈를 사지 말걸 그랬어요. → ✅ 옷이 작아요. 큰 사이즈를 살걸 그랬어요. (tiếc vì đã không mua thì dùng -(으)ㄹ걸; -지 말걸 là tiếc vì đã lỡ mua)"
+  ], "examples": [
+   {"ko": "세일할 때 살걸 그랬어요.", "vi": "Biết thế đã mua lúc giảm giá."},
+   {"ko": "사기 전에 한번 입어 볼걸 그랬어요.", "vi": "Lẽ ra tôi nên mặc thử trước khi mua."},
+   {"ko": "이 신발을 사지 말걸 그랬어요.", "vi": "Biết thế đã không mua đôi giày này."}
+  ]}
+ ],
+ "dialogue": {
+  "title": "Đổi áo khoác",
+  "context": "Minh mang chiếc áo khoác mua tuần trước đến cửa hàng để đổi. Nhân viên cửa hàng tiếp anh.",
+  "speakers": {"A": {"name": "Nhân viên", "nameKo": "점원", "gender": "female"}, "B": {"name": "Minh", "nameKo": "민", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "어서 오세요, 고객님. 무엇을 도와드릴까요?", "vi": "Xin chào quý khách. Tôi có thể giúp gì ạ?"},
+   {"speaker": "B", "ko": "지난주에 여기에서 이 재킷을 샀는데 집에서 입어 보니까 좀 작아요.", "vi": "Tuần trước tôi mua chiếc áo khoác này ở đây, về nhà mặc thử thì thấy hơi chật."},
+   {"speaker": "A", "ko": "아, 그러세요? 디자인은 마음에 드시나요?", "vi": "Vậy ạ? Mẫu mã thì quý khách có ưng không ạ?"},
+   {"speaker": "B", "ko": "네, 마음에 들기는 하는데 불편해서 입을 수가 없어요. 사기 전에 입어 볼걸 그랬어요.", "vi": "Vâng, ưng thì có ưng, nhưng khó chịu quá nên tôi không mặc được. Lẽ ra tôi nên mặc thử trước khi mua."},
+   {"speaker": "A", "ko": "그럼 큰 사이즈로 교환해 드릴까요? 영수증은 가지고 오셨어요?", "vi": "Vậy tôi đổi cho quý khách cỡ lớn hơn nhé? Quý khách có mang hóa đơn không ạ?"},
+   {"speaker": "B", "ko": "네, 여기 있어요. 큰 사이즈도 검은색이 있나요?", "vi": "Có, đây ạ. Cỡ lớn có màu đen không?"},
+   {"speaker": "A", "ko": "죄송합니다. 큰 사이즈는 검은색이 없어요. 검은색 대신에 파란색은 어떠세요?", "vi": "Xin lỗi quý khách. Cỡ lớn thì không có màu đen ạ. Thay cho màu đen, quý khách thấy màu xanh thế nào?"},
+   {"speaker": "B", "ko": "파란색도 예쁘기는 한데 저한테 안 어울릴 것 같아요. 교환하는 대신에 환불해 주세요.", "vi": "Màu xanh cũng đẹp đấy, nhưng chắc không hợp với tôi. Thay vì đổi thì chị hoàn tiền cho tôi nhé."},
+   {"speaker": "A", "ko": "네, 알겠습니다. 카드를 주시면 바로 환불해 드리겠습니다.", "vi": "Vâng, tôi hiểu rồi ạ. Quý khách đưa thẻ thì tôi hoàn tiền ngay."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u4-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "새 옷을 ___ 대신에 언니 옷을 빌려 입었어요.", "sentenceVi": "Thay vì mua quần áo mới, tôi đã mượn đồ của chị để mặc.", "options": ["사는", "사기", "사고", "사서"], "answer": 0, "explanation": "Động từ đứng trước 대신에 dùng dạng -는: 사는 대신에 (thay vì mua)."},
+  {"id": "s3u4-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "이 구두는 ___ 한데 발이 아파서 못 신겠어요.", "sentenceVi": "Đôi giày này đẹp thì có đẹp, nhưng đau chân nên tôi không đi được.", "options": ["예쁘기는", "예쁜 게", "예뻤기는", "예쁘면"], "answer": 0, "explanation": "Thừa nhận một điều rồi nêu điều trái lại: -기는 하다 → 예쁘기는 한데. Trước 기 không chia quá khứ."},
+  {"id": "s3u4-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "구두를 신고 와서 발이 너무 아파요. 운동화를 ___.", "sentenceVi": "Tôi đi giày da nên đau chân quá. Biết thế đã đi giày thể thao.", "options": ["신을걸 그랬어요", "신지 말걸 그랬어요", "신은 적이 있어요", "신으면 안 돼요"], "answer": 0, "explanation": "Tiếc vì đã không đi giày thể thao → 신을걸 그랬어요. 신지 말걸 그랬어요 lại có nghĩa “biết thế đã không đi giày thể thao”."},
+  {"id": "s3u4-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "영수증", "vi": "hóa đơn"}, {"ko": "품질", "vi": "chất lượng"}, {"ko": "배송", "vi": "giao hàng"}, {"ko": "할인", "vi": "giảm giá"}, {"ko": "고객", "vi": "khách hàng"}], "explanation": "영수증 là hóa đơn cần có khi đổi trả. 품질 là chất lượng, 배송 là giao hàng, 할인 là giảm giá, 고객 là khách hàng."},
+  {"id": "s3u4-e5", "type": "reading", "skill": "reading", "prompt": "Đọc thông báo của cửa hàng và chọn ý đúng.", "passage": "저희 매장에서 산 옷은 일주일 안에 교환하거나 환불할 수 있습니다. 교환하실 때는 영수증을 꼭 가지고 오십시오. 영수증이 없으면 환불이 안 됩니다. 한 번 입은 옷이나 세탁한 옷은 교환할 수 없습니다. 할인하는 옷은 환불하는 대신에 다른 옷으로 바꿔 드립니다.", "passageVi": "Quần áo mua tại cửa hàng chúng tôi có thể đổi hoặc hoàn tiền trong vòng một tuần. Khi đổi hàng, xin nhớ mang theo hóa đơn. Không có hóa đơn thì không được hoàn tiền. Đồ đã mặc hoặc đã giặt thì không đổi được. Với hàng giảm giá, thay vì hoàn tiền, chúng tôi sẽ đổi sang món khác.", "question": "Với hàng giảm giá thì thế nào?", "options": ["Được đổi sang món khác", "Được hoàn tiền trong một tuần", "Không được đổi cũng không được trả", "Được đổi cả khi đã giặt"], "answer": 0, "explanation": "할인하는 옷은 환불하는 대신에 다른 옷으로 바꿔 드립니다 → hàng giảm giá không hoàn tiền mà đổi sang món khác."},
+  {"id": "s3u4-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và trả lời câu hỏi.", "passage": "어제 백화점에 선물을 사러 갔어요. 그런데 구두 매장에서 50% 할인을 하고 있었어요. 빨간 구두가 정말 예뻐서 바로 샀어요. 집에 와서 신어 보니까 예쁘기는 한데 제 옷하고 하나도 안 어울렸어요. 사기 전에 좀 더 생각할걸 그랬어요. 다음에는 충동구매를 하지 않을 거예요.", "passageVi": "Hôm qua tôi đến trung tâm thương mại mua quà. Thế mà gian hàng giày đang giảm giá 50%. Đôi giày đỏ đẹp quá nên tôi mua ngay. Về nhà đi thử thì đẹp thì có đẹp, nhưng chẳng hợp chút nào với quần áo của tôi. Lẽ ra tôi nên nghĩ kỹ hơn trước khi mua. Lần sau tôi sẽ không mua sắm bốc đồng nữa.", "question": "Vì sao người viết hối hận?", "options": ["Vì giày không hợp với quần áo của mình", "Vì giày quá nhỏ", "Vì mua giày đúng lúc giá đắt", "Vì giày bị thủng lỗ"], "answer": 0, "explanation": "제 옷하고 하나도 안 어울렸어요 → giày không hợp với quần áo. Giày được giảm 50%, và bài không nói giày nhỏ hay hỏng."},
+  {"id": "s3u4-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn điều người nói tiếc nuối.", "audio": "이 가방을 지난주에 샀는데 오늘부터 세일이에요. 조금 더 기다릴걸 그랬어요.", "voice": "female", "options": ["Đã mua trước khi có đợt giảm giá", "Đã không mua chiếc túi", "Đã làm mất chiếc túi", "Đã mua nhầm màu"], "answer": 0, "explanation": "조금 더 기다릴걸 그랬어요 = biết thế đã chờ thêm chút nữa, vì hôm nay mới bắt đầu giảm giá."},
+  {"id": "s3u4-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "새로 산 바지는 마음에 들어요?", "voice": "male", "options": ["마음에 들기는 하는데 좀 길어요.", "바지를 교환하러 갔어요.", "바지 대신에 치마를 샀어요.", "인터넷으로 주문했어요."], "answer": 0, "explanation": "Câu hỏi “Có ưng chiếc quần mới mua không?” → 마음에 들기는 하는데 좀 길어요 (ưng thì có ưng, nhưng hơi dài)."},
+  {"id": "s3u4-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "커피 대신에 따뜻한 차를 주문했어요.", "voice": "female", "words": ["커피", "대신에", "따뜻한", "차를", "주문했어요."], "translation": "Tôi đã gọi trà nóng thay cho cà phê.", "explanation": "N 대신에: danh từ 커피 đứng ngay trước 대신에, không thêm trợ từ."},
+  {"id": "s3u4-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "가격이 저렴하기는 하지만 품질이 안 좋아요.", "voice": "male", "words": ["가격이", "저렴하기는", "하지만", "품질이", "안", "좋아요."], "translation": "Giá rẻ thì có rẻ, nhưng chất lượng không tốt.", "explanation": "-기는 하지만 nêu điều thừa nhận ở vế trước, điều trái lại 품질이 안 좋아요 ở vế sau."}
+ ]
+}

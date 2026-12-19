@@ -1,0 +1,107 @@
+{
+ "vocab": [
+  {"ko": "부동산", "vi": "văn phòng nhà đất; bất động sản", "roman": "budongsan", "note": "不動産 = bất động sản. Ở Hàn Quốc muốn thuê nhà thường đến 부동산.", "example": "집을 구하러 부동산에 갔어요.", "exampleVi": "Tôi đến văn phòng nhà đất để tìm nhà."},
+  {"ko": "구하다", "vi": "tìm kiếm (nhà, việc, người)", "roman": "guhada", "note": "집을 구하다 = tìm nhà, 아르바이트를 구하다 = tìm việc làm thêm.", "example": "학교 근처에서 방을 구하고 있어요.", "exampleVi": "Tôi đang tìm phòng gần trường."},
+  {"ko": "원룸", "vi": "phòng trọ khép kín một phòng", "roman": "wollum", "note": "Đọc [월룸] theo quy tắc, nhưng thực tế hay nghe [원눔]. Từ gốc Anh: one room, phổ biến với sinh viên.", "example": "저는 작은 원룸에 살아요.", "exampleVi": "Tôi sống trong một phòng trọ khép kín nhỏ."},
+  {"ko": "월세", "vi": "tiền thuê nhà hằng tháng; hình thức thuê theo tháng", "roman": "wolse", "note": "[월쎄]. 月貰 = nguyệt thế.", "example": "월세가 얼마예요?", "exampleVi": "Tiền thuê mỗi tháng bao nhiêu?"},
+  {"ko": "보증금", "vi": "tiền đặt cọc", "roman": "bojeunggeum", "note": "保證金 = bảo chứng kim. Khi chuyển đi sẽ được trả lại.", "example": "보증금이 너무 비싸요.", "exampleVi": "Tiền đặt cọc đắt quá."},
+  {"ko": "관리비", "vi": "phí quản lý", "roman": "gwallibi", "note": "[괄리비] – ㄴ + ㄹ thành ㄹㄹ. 管理費 = quản lý phí.", "example": "관리비는 한 달에 오만 원이에요.", "exampleVi": "Phí quản lý là 50.000 won một tháng."},
+  {"ko": "계약하다", "vi": "ký hợp đồng", "roman": "gyeyakada", "note": "[계야카다], cũng đọc [게야카다]. 契約 = khế ước.", "example": "어제 새 집을 계약했어요.", "exampleVi": "Hôm qua tôi đã ký hợp đồng thuê nhà mới."},
+  {"ko": "계약서", "vi": "bản hợp đồng", "roman": "gyeyakseo", "note": "[계약써], cũng đọc [게약써].", "example": "계약서를 잘 읽어 보세요.", "exampleVi": "Hãy đọc kỹ hợp đồng."},
+  {"ko": "집주인", "vi": "chủ nhà", "roman": "jipjuin", "note": "[집쭈인]. 주인 = chủ nhân.", "example": "집주인이 친절해서 좋아요.", "exampleVi": "Chủ nhà thân thiện nên tôi rất thích."},
+  {"ko": "이사하다", "vi": "chuyển nhà", "roman": "isahada", "note": "이사 가다 = chuyển đi, 이사 오다 = chuyển đến.", "example": "다음 주에 이사할 거예요.", "exampleVi": "Tuần sau tôi sẽ chuyển nhà."},
+  {"ko": "주변", "vi": "xung quanh", "roman": "jubyeon", "note": "周邊 = chu biên.", "example": "집 주변에 시장이 있어요.", "exampleVi": "Xung quanh nhà có chợ."},
+  {"ko": "햇빛", "vi": "ánh nắng", "roman": "haetbit", "note": "[핻삗].", "example": "이 방은 햇빛이 잘 들어와요.", "exampleVi": "Phòng này đón nhiều nắng."},
+  {"ko": "가구", "vi": "đồ nội thất", "roman": "gagu", "note": "家具 = gia cụ.", "example": "방에 가구가 다 있어요.", "exampleVi": "Trong phòng có đủ đồ nội thất."},
+  {"ko": "세탁기", "vi": "máy giặt", "roman": "setakgi", "note": "[세탁끼]. 洗濯機.", "example": "세탁기가 있어서 편리해요.", "exampleVi": "Có máy giặt nên tiện lắm."},
+  {"ko": "냉장고", "vi": "tủ lạnh", "roman": "naengjanggo", "note": "冷藏庫 = lãnh tàng khố.", "example": "우유를 냉장고에 넣으세요.", "exampleVi": "Hãy cho sữa vào tủ lạnh."},
+  {"ko": "열쇠", "vi": "chìa khóa", "roman": "yeolsoe", "note": "[열쐬].", "example": "열쇠를 책상 위에 놓았어요.", "exampleVi": "Tôi để chìa khóa trên bàn."}
+ ],
+ "grammar": [
+  {
+   "pattern": "V-아/어다 주다",
+   "meaning": "(đi) lấy/mua... rồi mang đến cho",
+   "explanation": "Diễn tả việc làm gì ở một nơi rồi mang kết quả đến nơi khác cho ai đó. Vì có sự di chuyển nên khác với -아/어 주다: 우유를 사 줬어요 là trả tiền mua sữa cho ai (tặng, đãi), còn 우유를 사다 줬어요 là đi mua sữa rồi đem về cho. Hay dùng khi nhờ vả: 사다 주세요, 찾아다 주세요, 빌려다 주세요. Hai từ đã thành từ cố định, viết liền: 데려다주다 (đưa ai đến nơi), 갖다주다 (mang đến cho). Nếu người nhận là người trên thì dùng 드리다: 사다 드리다.",
+   "rules": [
+    {"condition": "Nguyên âm cuối là ㅏ, ㅗ", "form": "V + 아다 주다", "sample": "사다 → 사다 주다, 찾다 → 찾아다 주다"},
+    {"condition": "Nguyên âm cuối là âm khác", "form": "V + 어다 주다", "sample": "빌리다 → 빌려다 주다"},
+    {"condition": "Từ cố định (viết liền)", "form": "데려다주다, 갖다주다 (kính trọng: 데려다드리다, 갖다드리다)", "sample": "집까지 데려다줬어요, 물 좀 갖다주세요"},
+    {"condition": "Người nhận là người trên", "form": "V + 아/어다 드리다", "sample": "약을 사다 드렸어요"}
+   ],
+   "mistakes": [
+    "❌ 편의점에서 우유를 샀다 주세요. → ✅ 편의점에서 우유를 사다 주세요. (Không thêm quá khứ trước 다.)",
+    "❌ 친구가 저를 집까지 데려 줬어요. → ✅ 친구가 저를 집까지 데려다줬어요. (Đưa ai đến nơi nào đó là 데려다주다.)"
+   ],
+   "examples": [
+    {"ko": "약국에서 감기약 좀 사다 주세요.", "vi": "Ra hiệu thuốc mua giúp tôi thuốc cảm với."},
+    {"ko": "도서관에서 책을 빌려다 줬어요.", "vi": "Tôi đã mượn sách ở thư viện đem về cho (bạn ấy)."},
+    {"ko": "집주인이 우리를 역까지 데려다줬어요.", "vi": "Chủ nhà đã đưa chúng tôi ra tận ga."}
+   ]
+  },
+  {
+   "pattern": "V-(으)ㄹ 필요가 있다/없다",
+   "meaning": "Cần phải... / không cần phải...",
+   "explanation": "-(으)ㄹ 필요가 있다 nói rằng việc gì đó là cần thiết, thường dùng để khuyên một cách nhẹ nhàng. -(으)ㄹ 필요가 없다 nghĩa là không cần làm. Trong lời nói hằng ngày, dạng phủ định và câu hỏi dùng nhiều hơn, và thường bỏ 가: 갈 필요 없어요. So với -아/어야 하다 (bắt buộc phải), -(으)ㄹ 필요가 있다 nhẹ hơn. Danh từ thì dùng N이/가 필요하다: 열쇠가 필요해요.",
+   "rules": [
+    {"condition": "Thân từ không có patchim hoặc có patchim ㄹ", "form": "V + ㄹ 필요가 있다/없다", "sample": "사다 → 살 필요가 없어요, 만들다 → 만들 필요가 있어요"},
+    {"condition": "Thân từ có patchim", "form": "V + 을 필요가 있다/없다", "sample": "읽다 → 읽을 필요가 있어요, 찾다 → 찾을 필요가 없어요"},
+    {"condition": "Danh từ", "form": "N이/가 필요하다", "sample": "보증금이 필요해요, 시간이 필요해요"}
+   ],
+   "mistakes": [
+    "❌ 가구를 사는 필요가 없어요. → ✅ 가구를 살 필요가 없어요. (Trước 필요 dùng -(으)ㄹ.)",
+    "❌ 열쇠를 필요해요. → ✅ 열쇠가 필요해요. (필요하다 là tính từ nên dùng 이/가.)"
+   ],
+   "examples": [
+    {"ko": "계약서를 잘 읽을 필요가 있어요.", "vi": "Cần đọc kỹ hợp đồng."},
+    {"ko": "세탁기가 있으니까 살 필요가 없어요.", "vi": "Có máy giặt rồi nên không cần mua."},
+    {"ko": "역이 가까우니까 택시를 탈 필요가 없어요.", "vi": "Ga ở gần nên không cần đi taxi."}
+   ]
+  },
+  {
+   "pattern": "V-(으)ㄴ 다음에",
+   "meaning": "Sau khi...",
+   "explanation": "Diễn tả việc ở vế sau xảy ra sau khi việc ở vế trước đã xong. Nghĩa gần như -(으)ㄴ 후에 đã học; -(으)ㄴ 다음에 dùng nhiều hơn khi nói và nhấn mạnh thứ tự các bước. Trước 다음에 luôn dùng -(으)ㄴ dù cả câu nói về tương lai. Chỉ gắn với động từ. Trái nghĩa với V-기 전에 (trước khi). Với danh từ dùng N 다음에: 수업 다음에.",
+   "rules": [
+    {"condition": "Thân từ không có patchim", "form": "V + ㄴ 다음에", "sample": "보다 → 본 다음에, 계약하다 → 계약한 다음에"},
+    {"condition": "Thân từ có patchim", "form": "V + 은 다음에", "sample": "먹다 → 먹은 다음에, 읽다 → 읽은 다음에"},
+    {"condition": "Patchim ㄹ, bất quy tắc ㄷ", "form": "rụng ㄹ + ㄴ; ㄷ → ㄹ + 은", "sample": "만들다 → 만든 다음에, 듣다 → 들은 다음에"}
+   ],
+   "mistakes": [
+    "❌ 방을 볼 다음에 결정할게요. → ✅ 방을 본 다음에 결정할게요. (Việc trước phải xong nên dùng -(으)ㄴ.)",
+    "❌ 밥을 먹었은 다음에 이를 닦아요. → ✅ 밥을 먹은 다음에 이를 닦아요. (Không thêm 았/었.)"
+   ],
+   "examples": [
+    {"ko": "방을 본 다음에 결정하세요.", "vi": "Hãy xem phòng rồi hẵng quyết định."},
+    {"ko": "이사한 다음에 친구들을 초대할 거예요.", "vi": "Sau khi chuyển nhà tôi sẽ mời bạn bè đến."},
+    {"ko": "계약서를 다 읽은 다음에 이름을 썼어요.", "vi": "Tôi đọc hết hợp đồng rồi mới viết tên."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Tìm phòng trọ",
+  "context": "Ngân đến văn phòng nhà đất của anh Dongsu để tìm phòng trọ gần trường.",
+  "speakers": {"A": {"name": "Ngân", "nameKo": "응언", "gender": "female"}, "B": {"name": "Dongsu", "nameKo": "동수", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "안녕하세요? 학교 근처에서 원룸을 구하고 있어요.", "vi": "Xin chào. Tôi đang tìm phòng trọ khép kín gần trường."},
+   {"speaker": "B", "ko": "네, 좋은 방이 하나 있습니다. 월세는 사십만 원이고 관리비는 오만 원이에요.", "vi": "Vâng, có một phòng tốt. Tiền thuê tháng là 400.000 won, phí quản lý 50.000 won."},
+   {"speaker": "A", "ko": "방에 가구가 있어요?", "vi": "Trong phòng có đồ nội thất không ạ?"},
+   {"speaker": "B", "ko": "네, 침대하고 냉장고, 세탁기가 다 있어서 새로 살 필요가 없어요.", "vi": "Có, giường, tủ lạnh, máy giặt đủ cả nên không cần mua mới."},
+   {"speaker": "A", "ko": "잘됐네요. 방을 본 다음에 결정하고 싶어요.", "vi": "Hay quá. Tôi muốn xem phòng rồi mới quyết định."},
+   {"speaker": "B", "ko": "그럼 지금 같이 가시겠어요? 제가 차로 데려다드릴게요.", "vi": "Vậy chị đi xem cùng tôi luôn nhé? Tôi sẽ chở chị đến đó."},
+   {"speaker": "A", "ko": "고맙습니다. 그런데 오늘 바로 계약할 필요가 있어요?", "vi": "Cảm ơn anh. Nhưng có cần ký hợp đồng ngay hôm nay không?"},
+   {"speaker": "B", "ko": "아니요, 천천히 생각하세요. 제가 열쇠를 찾을 테니까 잠깐 앉아 계세요. 커피도 갖다드릴게요.", "vi": "Không, chị cứ suy nghĩ thong thả. Tôi tìm chìa khóa đã, chị ngồi đợi một lát nhé. Tôi sẽ mang cà phê ra cho chị."}
+  ]
+ },
+ "exercises": [
+  {"id": "s2u17-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "머리가 아파요. 약국에서 약 좀 ___ 주세요.", "sentenceVi": "Tôi đau đầu. Ra hiệu thuốc mua giúp tôi ít thuốc mang về với.", "options": ["사고", "샀다", "사다", "사러"], "answer": 2, "explanation": "Nhờ ai đi mua rồi mang về: V-아/어다 주다 → 사다 주세요. Trước 다 không dùng quá khứ."},
+  {"id": "s2u17-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "방에 냉장고가 있으니까 새로 ___ 필요가 없어요.", "sentenceVi": "Trong phòng có tủ lạnh rồi nên không cần mua mới.", "options": ["살", "사는", "산", "사기"], "answer": 0, "explanation": "Trước 필요가 있다/없다 dùng -(으)ㄹ: 사다 → 살 필요가 없어요."},
+  {"id": "s2u17-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "계약서를 잘 ___ 다음에 계약하세요.", "sentenceVi": "Hãy đọc kỹ hợp đồng rồi hẵng ký.", "options": ["읽는", "읽을", "읽은", "읽었는"], "answer": 2, "explanation": "Sau khi xong việc trước mới làm việc sau: V-(으)ㄴ 다음에 → 읽은 다음에."},
+  {"id": "s2u17-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "월세", "vi": "tiền thuê hằng tháng"}, {"ko": "보증금", "vi": "tiền đặt cọc"}, {"ko": "관리비", "vi": "phí quản lý"}, {"ko": "집주인", "vi": "chủ nhà"}, {"ko": "계약서", "vi": "bản hợp đồng"}], "explanation": "월세 (tiền thuê tháng), 보증금 (tiền cọc), 관리비 (phí quản lý), 집주인 (chủ nhà), 계약서 (hợp đồng)."},
+  {"id": "s2u17-e5", "type": "reading", "skill": "reading", "prompt": "Đọc tờ quảng cáo cho thuê phòng và trả lời câu hỏi.", "passage": "깨끗한 원룸이 있습니다. 월세는 삼십오만 원이고 관리비는 없습니다. 침대와 책상, 세탁기가 있습니다. 냉장고는 없습니다. 지하철역까지 걸어서 오 분 걸립니다.", "passageVi": "Có phòng trọ khép kín sạch sẽ. Tiền thuê tháng 350.000 won, không có phí quản lý. Có giường, bàn học và máy giặt. Không có tủ lạnh. Đi bộ đến ga tàu điện ngầm mất 5 phút.", "question": "Nếu thuê phòng này, người thuê cần mua thêm thứ gì?", "options": ["Giường", "Tủ lạnh", "Máy giặt", "Bàn học"], "answer": 1, "explanation": "“냉장고는 없습니다” = không có tủ lạnh. Giường, bàn học, máy giặt đều có sẵn."},
+  {"id": "s2u17-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 지난달에 이사했어요. 새 집은 학교에서 좀 멀지만 햇빛이 잘 들어와요. 주변도 조용하고 공원이 있어요. 이사한 날에 친구가 와서 도와줬어요. 일이 다 끝난 다음에 같이 저녁을 먹었어요.", "passageVi": "Tháng trước tôi đã chuyển nhà. Nhà mới hơi xa trường nhưng đón nhiều nắng. Xung quanh cũng yên tĩnh và có công viên. Hôm chuyển nhà, bạn tôi đã đến giúp. Xong hết việc, chúng tôi cùng ăn tối.", "question": "Nhà mới có điểm gì chưa tốt?", "options": ["Xung quanh ồn ào", "Hơi xa trường", "Không có nắng", "Không có công viên"], "answer": 1, "explanation": "“학교에서 좀 멀지만” = hơi xa trường. Nhà có nắng, yên tĩnh và gần công viên."},
+  {"id": "s2u17-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "친구가 집까지 데려다줬어요.", "voice": "female", "options": ["Bạn tôi đã đưa tôi về tận nhà.", "Bạn tôi đã đến nhà tôi chơi.", "Tôi đã đưa bạn tôi về nhà."], "answer": 0, "explanation": "데려다주다 = đưa ai đến nơi; chủ ngữ là 친구가 nên bạn là người đưa."},
+  {"id": "s2u17-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "제가 가구를 사야 해요?", "voice": "male", "options": ["아니요, 살 필요 없어요. 방에 다 있어요.", "네, 어제 이사했어요.", "아니요, 월세가 비싸요."], "answer": 0, "explanation": "Câu hỏi: “Tôi có phải mua đồ nội thất không?”. Trả lời hợp lý: không cần mua, trong phòng có đủ."},
+  {"id": "s2u17-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "방을 본 다음에 부동산에 전화할게요.", "voice": "female", "words": ["방을", "본", "다음에", "부동산에", "전화할게요."], "translation": "Xem phòng xong tôi sẽ gọi cho văn phòng nhà đất.", "explanation": "Việc làm trước (방을 본 다음에) đứng đầu câu, việc làm sau (전화할게요) đứng cuối."},
+  {"id": "s2u17-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "집이 가까우니까 버스를 탈 필요가 없어요.", "voice": "male", "words": ["집이", "가까우니까", "버스를", "탈", "필요가", "없어요."], "translation": "Nhà gần nên không cần đi xe buýt.", "explanation": "Lý do với -(으)니까 đứng trước; 타다 → 탈 필요가 없어요."}
+ ]
+}

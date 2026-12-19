@@ -1,0 +1,109 @@
+{
+ "vocab": [
+  {"ko":"언제","vi":"khi nào, bao giờ","roman":"eonje","note":"언제 không cần 에: 언제 가요?","example":"시험이 언제예요?","exampleVi":"Khi nào thi?"},
+  {"ko":"며칠","vi":"ngày mấy, ngày bao nhiêu","roman":"myeochil","note":"Luôn viết 며칠, không viết 몇 일.","example":"오늘이 며칠이에요?","exampleVi":"Hôm nay là ngày mấy?"},
+  {"ko":"요일","vi":"thứ (trong tuần)","roman":"yoil","example":"오늘이 무슨 요일이에요?","exampleVi":"Hôm nay là thứ mấy?"},
+  {"ko":"오늘","vi":"hôm nay","roman":"oneul","note":"Không đi với 에.","example":"오늘은 화요일이에요.","exampleVi":"Hôm nay là thứ Ba."},
+  {"ko":"내일","vi":"ngày mai","roman":"naeil","note":"Không đi với 에.","example":"내일 학교에 안 가요.","exampleVi":"Ngày mai tôi không đến trường."},
+  {"ko":"이번 주","vi":"tuần này","roman":"ibeon ju","note":"[이번 쭈]. Đi với 에: 이번 주에.","example":"이번 주에 시험이 있어요.","exampleVi":"Tuần này tôi có bài thi."},
+  {"ko":"다음 주","vi":"tuần sau","roman":"daeum ju","note":"[다음 쭈]. 다음 = tiếp theo.","example":"다음 주에 한국에 가요.","exampleVi":"Tuần sau tôi đi Hàn Quốc."},
+  {"ko":"생일","vi":"sinh nhật","roman":"saengil","note":"Gốc Hán: 生日 (sinh nhật).","example":"제 생일은 오월 이 일이에요.","exampleVi":"Sinh nhật của tôi là ngày 2 tháng 5."},
+  {"ko":"시험","vi":"bài thi, kỳ thi","roman":"siheom","note":"Gốc Hán: 試驗 (thí nghiệm), trong tiếng Hàn là “thi”. 시험을 보다 = thi.","example":"금요일에 시험을 봐요.","exampleVi":"Thứ Sáu tôi thi."},
+  {"ko":"회의","vi":"cuộc họp","roman":"hoeui","note":"Gốc Hán: 會議 (hội nghị). Trong lời nói thường nghe là [회이].","example":"월요일에 회의가 있습니다.","exampleVi":"Thứ Hai có cuộc họp."},
+  {"ko":"방학","vi":"kỳ nghỉ (của học sinh, sinh viên)","roman":"banghak","note":"Chỉ dùng cho trường học, không dùng cho công ty.","example":"방학은 칠월부터 팔월까지예요.","exampleVi":"Kỳ nghỉ từ tháng 7 đến tháng 8."},
+  {"ko":"한국어","vi":"tiếng Hàn","roman":"hangugeo","note":"[한구거] – nối âm. Tương tự: 베트남어 = tiếng Việt, 영어 = tiếng Anh.","example":"저는 한국어를 공부해요.","exampleVi":"Tôi học tiếng Hàn."},
+  {"ko":"영화","vi":"phim, phim điện ảnh","roman":"yeonghwa","note":"영화를 보다 = xem phim.","example":"친구하고 영화를 봐요.","exampleVi":"Tôi xem phim với bạn."},
+  {"ko":"배우다","vi":"học (một môn, một kỹ năng)","roman":"baeuda","note":"Dạng 어요: 배워요 (우 + 어 → 워).","example":"목요일에 한국어를 배워요.","exampleVi":"Thứ Năm tôi học tiếng Hàn."},
+  {"ko":"가르치다","vi":"dạy","roman":"gareuchida","note":"Dạng 어요: 가르쳐요 [가르처요].","example":"저는 한국어를 가르칩니다.","exampleVi":"Tôi dạy tiếng Hàn."},
+  {"ko":"같이","vi":"cùng, cùng nhau","roman":"gachi","note":"[가치] – ㅌ trước 이 đọc thành ㅊ.","example":"친구와 같이 공부합니다.","exampleVi":"Tôi học cùng với bạn."}
+ ],
+ "grammar": [
+  {
+   "pattern":"Ngày, tháng, năm và thứ (년/월/일/요일)",
+   "meaning":"Cách nói ngày tháng",
+   "explanation":"Ngày tháng trong tiếng Hàn đi từ lớn đến nhỏ: năm → tháng → ngày → thứ, ngược với tiếng Việt. Cả ba đơn vị 년, 월, 일 đều dùng số Hán Hàn. Riêng tháng 6 là 유월 và tháng 10 là 시월 (bỏ patchim của 육, 십). Bảy thứ trong tuần là 월요일 (Hai), 화요일 (Ba), 수요일 (Tư), 목요일 (Năm), 금요일 (Sáu), 토요일 (Bảy), 일요일 (Chủ nhật). Khi nói việc xảy ra vào ngày nào, gắn 에 ở cuối cụm. Câu hỏi: 몇 월 며칠이에요? (ngày mấy tháng mấy), 무슨 요일이에요? (thứ mấy).",
+   "rules":[
+    {"condition":"Năm, tháng, ngày: số Hán Hàn","form":"N년 N월 N일","sample":"2026년 3월 5일 → 이천이십육 년 삼월 오 일"},
+    {"condition":"Hai tháng đặc biệt","form":"6월 → 유월, 10월 → 시월","sample":"6월 10일 → 유월 십 일, 10월 9일 → 시월 구 일"},
+    {"condition":"Nói hành động vào ngày, thứ nào","form":"N일 / N요일 + 에","sample":"토요일에 만나요. 팔월 이십 일에 가요."}
+   ],
+   "mistakes":[
+    "Nói ngày trước tháng theo tiếng Việt: ❌ 오 일 삼월 → ✅ 삼월 오 일.",
+    "Đọc sai tháng 6, tháng 10: ❌ 육월, ❌ 십월 → ✅ 유월, ✅ 시월.",
+    "Viết câu hỏi ngày sai chính tả: ❌ 몇 일이에요? → ✅ 며칠이에요?"
+   ],
+   "examples":[
+    {"ko":"오늘은 시월 구 일 금요일이에요.","vi":"Hôm nay là thứ Sáu, ngày 9 tháng 10."},
+    {"ko":"생일이 몇 월 며칠이에요?","vi":"Sinh nhật bạn là ngày mấy tháng mấy?"},
+    {"ko":"수요일에 시험이 있어요.","vi":"Thứ Tư tôi có bài thi."}
+   ]
+  },
+  {
+   "pattern":"N와/과, N하고",
+   "meaning":"Và; với, cùng với",
+   "explanation":"와/과 và 하고 nối hai danh từ, nghĩa là “và”: 빵과 우유. Khi đứng sau người cùng làm việc gì, chúng nghĩa là “với, cùng với”, thường đi kèm 같이: 친구하고 같이 가요. 와/과 hay dùng trong văn viết và lời nói trang trọng, 하고 dùng nhiều trong lời nói hằng ngày. Chúng chỉ nối danh từ, không nối hai động từ hay hai câu. Chú ý: danh từ có patchim dùng 과, không có patchim dùng 와, ngược với cảm giác quen thuộc ở 을/를.",
+   "rules":[
+    {"condition":"Danh từ có patchim","form":"N + 과","sample":"빵 → 빵과 우유, 선생님 → 선생님과"},
+    {"condition":"Danh từ không có patchim","form":"N + 와","sample":"사과 → 사과와 빵, 친구 → 친구와"},
+    {"condition":"Mọi danh từ (văn nói)","form":"N + 하고","sample":"책 → 책하고 공책, 커피 → 커피하고 물"}
+   ],
+   "mistakes":[
+    "Dùng ngược 와/과: ❌ 책와 공책 → ✅ 책과 공책; ❌ 친구과 → ✅ 친구와.",
+    "Dùng 하고 để nối hai động từ: ❌ 먹어요 하고 자요 → ✅ 밥을 먹어요. 그리고 자요 (nối hai câu dùng 그리고).",
+    "Đặt 같이 trước tiểu từ: ❌ 친구 같이와 → ✅ 친구와 같이."
+   ],
+   "examples":[
+    {"ko":"월요일과 수요일에 수업이 있습니다.","vi":"Tôi có giờ học vào thứ Hai và thứ Tư."},
+    {"ko":"빵하고 우유를 사요.","vi":"Tôi mua bánh mì và sữa."},
+    {"ko":"일요일에 친구하고 같이 영화를 봐요.","vi":"Chủ nhật tôi xem phim cùng với bạn."}
+   ]
+  },
+  {
+   "pattern":"V/A-ㅂ니다/습니다, -ㅂ니까/습니까?",
+   "meaning":"Đuôi câu trang trọng (trần thuật / câu hỏi)",
+   "explanation":"Đây là đuôi câu lịch sự, trang trọng, dùng khi họp hành, thuyết trình, phát biểu, trong tin tức hoặc khi nói với người mới gặp. Câu trần thuật kết thúc bằng -ㅂ니다/습니다, câu hỏi bằng -ㅂ니까/습니까? Nghĩa giống -아요/어요 nhưng sắc thái trang trọng hơn. Khác với -아요/어요, đuôi này không phụ thuộc nguyên âm mà chỉ phụ thuộc thân từ có patchim hay không. Dạng 입니다/입니까 đã học ở bài 1 chính là 이다 + -ㅂ니다/ㅂ니까.",
+   "rules":[
+    {"condition":"Thân từ không có patchim","form":"V/A + ㅂ니다 / ㅂ니까?","sample":"가다 → 갑니다, 배우다 → 배웁니까?, 공부하다 → 공부합니다"},
+    {"condition":"Thân từ có patchim","form":"V/A + 습니다 / 습니까?","sample":"먹다 → 먹습니다, 읽다 → 읽습니까?, 있다 → 있습니다"},
+    {"condition":"Thân từ có patchim ㄹ: bỏ ㄹ","form":"ㄹ rụng + ㅂ니다 / ㅂ니까?","sample":"만들다 (làm ra) → 만듭니다"}
+   ],
+   "mistakes":[
+    "Thân có patchim mà dùng -ㅂ니다: ❌ 먹읍니다 → ✅ 먹습니다.",
+    "Thân không có patchim mà dùng -습니다: ❌ 가습니다 → ✅ 갑니다.",
+    "Dùng đuôi trần thuật cho câu hỏi: ❌ 어디에 갑니다? → ✅ 어디에 갑니까?"
+   ],
+   "examples":[
+    {"ko":"저는 매일 한국어를 배웁니다.","vi":"Tôi học tiếng Hàn mỗi ngày."},
+    {"ko":"회의는 몇 시에 시작합니까?","vi":"Cuộc họp bắt đầu lúc mấy giờ?"},
+    {"ko":"오늘은 수업이 없습니다.","vi":"Hôm nay không có giờ học."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title":"Cuộc họp tuần sau",
+  "context":"Ở công ty, Hương hỏi trưởng nhóm Park Jihun về lịch họp. Hai người nói chuyện công việc nên dùng đuôi câu trang trọng.",
+  "speakers":{"A":{"name":"Hương","nameKo":"흐엉","gender":"female"},"B":{"name":"Park Jihun","nameKo":"박지훈","gender":"male"}},
+  "lines":[
+   {"speaker":"A","ko":"안녕하세요. 다음 주 회의는 언제입니까?","vi":"Xin chào anh. Cuộc họp tuần sau là khi nào ạ?"},
+   {"speaker":"B","ko":"유월 십이 일 금요일입니다. 오후 두 시에 시작합니다.","vi":"Thứ Sáu, ngày 12 tháng 6. Bắt đầu lúc 2 giờ chiều."},
+   {"speaker":"A","ko":"누구와 같이 회의를 합니까?","vi":"Chúng ta họp cùng với ai ạ?"},
+   {"speaker":"B","ko":"한국 회사 사람들하고 같이 합니다. 흐엉 씨는 한국어를 배웁니까?","vi":"Họp cùng người của công ty Hàn Quốc. Chị Hương có học tiếng Hàn không?"},
+   {"speaker":"A","ko":"네, 화요일과 목요일에 배웁니다. 다음 주에 시험을 봅니다.","vi":"Vâng, tôi học vào thứ Ba và thứ Năm. Tuần sau tôi thi."},
+   {"speaker":"B","ko":"아, 그렇습니까? 시험은 며칠입니까?","vi":"À, thế à? Thi ngày mấy vậy?"},
+   {"speaker":"A","ko":"유월 십일 일 목요일입니다.","vi":"Thứ Năm, ngày 11 tháng 6 ạ."},
+   {"speaker":"B","ko":"목요일에는 회의가 없습니다. 좋습니다.","vi":"Thứ Năm không có cuộc họp. Tốt rồi."}
+  ]
+ },
+ "exercises": [
+  {"id":"s1u7-e1","type":"fill","skill":"reading","prompt":"Chọn cách nói tháng đúng.","sentence":"제 생일은 ___ 이십 일이에요.","sentenceVi":"Sinh nhật của tôi là ngày 20 tháng 6.","options":["육월","유월","여섯월"],"answer":1,"explanation":"Tháng dùng số Hán Hàn, nhưng 6월 là trường hợp đặc biệt: 육 bỏ patchim → 유월."},
+  {"id":"s1u7-e2","type":"fill","skill":"reading","prompt":"Chọn tiểu từ đúng để điền vào chỗ trống.","sentence":"빵___ 우유를 사요.","sentenceVi":"Tôi mua bánh mì và sữa.","options":["과","와","를"],"answer":0,"explanation":"빵 có patchim ㅇ nên dùng 과 → 빵과 우유. Danh từ không có patchim mới dùng 와."},
+  {"id":"s1u7-e3","type":"fill","skill":"reading","prompt":"Chọn đuôi câu trang trọng đúng.","sentence":"수진 씨는 지금 책을 ___.","sentenceVi":"Bây giờ Sujin đọc sách.","options":["읽ㅂ니다","읽습니다","읽읍니다","읽습니까"],"answer":1,"explanation":"읽다 có patchim nên dùng -습니다 → 읽습니다. -습니까 chỉ dùng cho câu hỏi."},
+  {"id":"s1u7-e4","type":"match","skill":"reading","prompt":"Nối các thứ trong tuần với nghĩa tiếng Việt.","pairs":[{"ko":"화요일","vi":"thứ Ba"},{"ko":"수요일","vi":"thứ Tư"},{"ko":"목요일","vi":"thứ Năm"},{"ko":"토요일","vi":"thứ Bảy"},{"ko":"일요일","vi":"Chủ nhật"}],"explanation":"Thứ tự trong tuần: 월 (Hai), 화 (Ba), 수 (Tư), 목 (Năm), 금 (Sáu), 토 (Bảy), 일 (Chủ nhật) + 요일."},
+  {"id":"s1u7-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn giới thiệu và trả lời câu hỏi.","passage":"저는 김수진입니다. 한국어 선생님입니다. 월요일부터 목요일까지 한국어를 가르칩니다. 금요일에 영어를 배웁니다. 일요일에 친구와 같이 영화를 봅니다.","passageVi":"Tôi là Kim Sujin. Tôi là giáo viên tiếng Hàn. Tôi dạy tiếng Hàn từ thứ Hai đến thứ Năm. Thứ Sáu tôi học tiếng Anh. Chủ nhật tôi xem phim cùng bạn.","question":"Cô Sujin làm gì vào thứ Sáu?","options":["Dạy tiếng Hàn","Xem phim với bạn","Học tiếng Anh","Dạy tiếng Anh"],"answer":2,"explanation":"“금요일에 영어를 배웁니다.” → Thứ Sáu cô học tiếng Anh (배우다 = học, khác với 가르치다 = dạy)."},
+  {"id":"s1u7-e6","type":"reading","skill":"reading","prompt":"Đọc thông báo và trả lời câu hỏi.","passage":"안녕하세요? 한국어 시험은 칠월 십오 일 수요일입니다. 시험은 오전 열 시에 시작합니다. 열두 시에 끝납니다. 방학은 칠월 이십 일부터입니다.","passageVi":"Xin chào. Bài thi tiếng Hàn là thứ Tư, ngày 15 tháng 7. Bài thi bắt đầu lúc 10 giờ sáng. Kết thúc lúc 12 giờ. Kỳ nghỉ bắt đầu từ ngày 20 tháng 7.","question":"Điều nào đúng với thông báo?","options":["Thi vào ngày 20 tháng 7","Bài thi bắt đầu lúc 12 giờ","Thi vào thứ Năm","Kỳ nghỉ bắt đầu sau ngày thi"],"answer":3,"explanation":"Thi ngày 15 tháng 7 (칠월 십오 일), nghỉ từ ngày 20 tháng 7 (칠월 이십 일부터), nên kỳ nghỉ bắt đầu sau ngày thi."},
+  {"id":"s1u7-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ngày đúng.","audio":"오늘은 시월 삼 일 토요일이에요.","voice":"female","options":["Thứ Bảy, ngày 3 tháng 10","Thứ Bảy, ngày 10 tháng 3","Thứ Sáu, ngày 3 tháng 10","Thứ Bảy, ngày 4 tháng 10"],"answer":0,"explanation":"시월 = tháng 10, 삼 일 = ngày 3, 토요일 = thứ Bảy. Tiếng Hàn nói tháng trước, ngày sau."},
+  {"id":"s1u7-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi và chọn câu trả lời phù hợp.","audio":"회의는 무슨 요일입니까?","voice":"male","options":["오후 세 시입니다.","화요일입니다.","회사 사람입니다.","네, 회의가 있습니다."],"answer":1,"explanation":"무슨 요일입니까? hỏi “thứ mấy”, nên câu trả lời là 화요일입니다 (thứ Ba)."},
+  {"id":"s1u7-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 내일 친구하고 같이 영화를 봅니다","voice":"male","words":["저는","내일","친구하고","같이","영화를","봅니다"],"translation":"Ngày mai tôi xem phim cùng với bạn.","explanation":"친구하고 같이 = cùng với bạn. 보다 không có patchim nên thành 봅니다."},
+  {"id":"s1u7-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"다음 주 월요일에 시험이 있어요","voice":"female","words":["다음","주","월요일에","시험이","있어요"],"translation":"Thứ Hai tuần sau tôi có bài thi.","explanation":"Thời gian đi từ lớn đến nhỏ: 다음 주 (tuần sau) → 월요일 (thứ Hai), 에 gắn ở cuối cụm."}
+ ]
+}

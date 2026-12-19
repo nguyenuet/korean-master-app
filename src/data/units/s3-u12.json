@@ -1,0 +1,114 @@
+{
+ "vocab": [
+  {"ko": "검색하다", "vi": "tìm kiếm (thông tin)", "roman": "geomsaekada", "note": "[검새카다]. Khác 찾다 (tìm nói chung): 검색하다 dùng khi tra trên mạng, trong máy.", "example": "모르는 단어를 인터넷에서 검색했어요.", "exampleVi": "Tôi đã tìm từ không biết trên mạng."},
+  {"ko": "사이트", "vi": "trang web", "roman": "saiteu", "note": "Viết đầy đủ: 웹사이트. Trang chủ của một tổ chức thường gọi là 홈페이지.", "example": "이 사이트에는 한국어 자료가 많아요.", "exampleVi": "Trang web này có nhiều tài liệu tiếng Hàn."},
+  {"ko": "접속하다", "vi": "truy cập, kết nối", "roman": "jeopsokada", "note": "[접쏘카다]. N에 접속하다.", "example": "사람이 너무 많아서 사이트에 접속할 수 없어요.", "exampleVi": "Vì quá đông người nên không truy cập được vào trang web."},
+  {"ko": "회원 가입", "vi": "đăng ký thành viên", "roman": "hoewon gaip", "note": "Động từ: 회원 가입을 하다, 가입하다.", "example": "회원 가입을 하면 할인을 받을 수 있어요.", "exampleVi": "Nếu đăng ký thành viên thì được giảm giá."},
+  {"ko": "아이디", "vi": "tên đăng nhập, tài khoản (ID)", "roman": "aidi", "example": "아이디와 비밀번호를 입력해 주세요.", "exampleVi": "Vui lòng nhập tên đăng nhập và mật khẩu."},
+  {"ko": "입력하다", "vi": "nhập (dữ liệu)", "roman": "imnyeokada", "note": "[임녀카다]", "example": "여기에 이름과 전화번호를 입력하세요.", "exampleVi": "Hãy nhập tên và số điện thoại vào đây."},
+  {"ko": "개인 정보", "vi": "thông tin cá nhân", "roman": "gaein jeongbo", "note": "개인 = cá nhân, 정보 = thông tin (từ Hán Hàn).", "example": "모르는 사람에게 개인 정보를 알려 주면 안 돼요.", "exampleVi": "Không được cho người lạ biết thông tin cá nhân."},
+  {"ko": "게시판", "vi": "bảng tin, diễn đàn", "roman": "gesipan", "example": "질문이 있으면 게시판에 쓰세요.", "exampleVi": "Nếu có câu hỏi thì hãy viết lên bảng tin."},
+  {"ko": "댓글", "vi": "bình luận", "roman": "daetgeul", "note": "[대끌]. 댓글을 달다 = viết bình luận.", "example": "친구의 사진에 댓글을 달았어요.", "exampleVi": "Tôi đã bình luận vào ảnh của bạn."},
+  {"ko": "올리다", "vi": "đăng lên, đưa lên", "roman": "ollida", "note": "Nghĩa gốc: nâng lên. 사진을 올리다, 글을 올리다 = đăng ảnh, đăng bài.", "example": "여행 사진을 인터넷에 올렸어요.", "exampleVi": "Tôi đã đăng ảnh du lịch lên mạng."},
+  {"ko": "내려받다", "vi": "tải xuống", "roman": "naeryeobatda", "note": "[내려받따]. Từ đồng nghĩa trong khẩu ngữ: 다운로드하다.", "example": "수업 자료를 내려받았어요.", "exampleVi": "Tôi đã tải tài liệu bài học xuống."},
+  {"ko": "파일", "vi": "tệp, tập tin", "roman": "pail", "example": "파일 이름을 바꿔 주세요.", "exampleVi": "Hãy đổi tên tệp giúp tôi."},
+  {"ko": "첨부하다", "vi": "đính kèm", "roman": "cheombuhada", "note": "파일을 첨부하다 = đính kèm tệp.", "example": "이메일에 사진을 첨부했어요.", "exampleVi": "Tôi đã đính kèm ảnh vào email."},
+  {"ko": "저장하다", "vi": "lưu", "roman": "jeojanghada", "example": "파일을 저장하고 컴퓨터를 끄세요.", "exampleVi": "Hãy lưu tệp rồi tắt máy tính."},
+  {"ko": "삭제하다", "vi": "xóa", "roman": "sakjehada", "note": "[삭쩨하다]. Từ thuần Hàn cùng nghĩa: 지우다.", "example": "필요 없는 파일은 삭제하세요.", "exampleVi": "Tệp không cần thiết thì hãy xóa đi."},
+  {"ko": "공유하다", "vi": "chia sẻ", "roman": "gongyuhada", "example": "좋은 정보를 친구들과 공유했어요.", "exampleVi": "Tôi đã chia sẻ thông tin hay với bạn bè."},
+  {"ko": "화면", "vi": "màn hình", "roman": "hwamyeon", "example": "화면을 오래 보면 눈이 아파요.", "exampleVi": "Nhìn màn hình lâu thì đau mắt."},
+  {"ko": "중독", "vi": "sự nghiện", "roman": "jungdok", "note": "인터넷 중독 = nghiện internet, 게임 중독 = nghiện game. Cũng có nghĩa “trúng độc”.", "example": "게임 중독은 건강에 안 좋아요.", "exampleVi": "Nghiện game không tốt cho sức khỏe."}
+ ],
+ "grammar": [
+  {
+   "pattern": "V/A + (으)ㅁ",
+   "meaning": "Danh từ hóa: việc ..., sự ...",
+   "explanation": "Đuôi -(으)ㅁ biến động từ, tính từ, câu thành danh từ. Nó dùng nhiều trong văn viết, nhất là ở thông báo, ghi chú ngắn gọn (kết thúc câu bằng -음/-ㅁ), và trước các từ như 알다, 사실, 느끼다. -(으)ㅁ thường chỉ sự việc đã rõ, đã xảy ra, nên có thể gắn quá khứ: -았/었음. Trong khẩu ngữ, người Hàn dùng -는 것: 거짓말임을 알았어요 (văn viết) = 거짓말인 것을 알았어요 (nói). Một số từ đã thành danh từ cố định: 도움, 웃음, 즐거움, 어려움.",
+   "rules": [
+    {"condition": "Thân từ không có patchim", "form": "-ㅁ", "sample": "사용하다 → 사용함, 아니다 → 아님, 바쁘다 → 바쁨"},
+    {"condition": "Thân từ có patchim", "form": "-음", "sample": "있다 → 있음, 없다 → 없음, 좋다 → 좋음"},
+    {"condition": "Patchim ㄹ / bất quy tắc ㅂ", "form": "-ㄻ / -움", "sample": "만들다 → 만듦, 어렵다 → 어려움"},
+    {"condition": "Quá khứ / danh từ", "form": "-았/었음 / N임", "sample": "끝나다 → 끝났음, 학생 → 학생임"}
+   ],
+   "mistakes": [
+    "❌ 저는 노래 부름을 좋아해요. → ✅ 저는 노래 부르는 것을 좋아해요. (Nói về sở thích thì dùng -는 것.)",
+    "❌ 만들음 → ✅ 만듦. (Patchim ㄹ giữ lại và thêm ㅁ.)",
+    "❌ 오늘 수업 없음이에요. → ✅ 오늘 수업 없음. (Trong thông báo, -(으)ㅁ đã kết thúc câu, không thêm 이에요.)"
+   ],
+   "examples": [
+    {"ko": "내일 회의 없음.", "vi": "Ngày mai không có cuộc họp. (ghi chú)"},
+    {"ko": "그 글이 거짓말임을 알았습니다.", "vi": "Tôi đã biết bài viết đó là lời nói dối."},
+    {"ko": "비밀번호는 매달 바꿔야 함.", "vi": "Mật khẩu phải đổi hằng tháng. (thông báo)"}
+   ]
+  },
+  {
+   "pattern": "V + (으)라고 하다",
+   "meaning": "Bảo (ai) làm gì, yêu cầu ... (gián tiếp câu mệnh lệnh)",
+   "explanation": "Dùng để thuật lại lời sai bảo, yêu cầu, khuyên nhủ (-(으)세요, -아/어, -지 마세요). Người được bảo đi với 에게/한테, người lớn tuổi dùng 께. Câu phủ định là -지 말라고 하다. Nếu người nói nhờ ai làm gì cho chính mình (주세요) thì dùng 달라고 하다; nếu bảo làm cho người thứ ba thì dùng 주라고 하다. Phân biệt với -다고 하다 (thuật lại câu kể) và -냐고 하다 (thuật lại câu hỏi).",
+   "rules": [
+    {"condition": "Thân từ không có patchim hoặc có patchim ㄹ", "form": "-라고 하다", "sample": "오다 → 오라고, 만들다 → 만들라고"},
+    {"condition": "Thân từ có patchim", "form": "-으라고 하다", "sample": "읽다 → 읽으라고, 듣다 → 들으라고 (bất quy tắc ㄷ)"},
+    {"condition": "Phủ định: -지 마세요", "form": "-지 말라고 하다", "sample": "가지 마세요 → 가지 말라고 했어요"},
+    {"condition": "주세요 (cho người nói / cho người khác)", "form": "달라고 하다 / 주라고 하다", "sample": "“도와주세요” → 도와 달라고 했어요; “민수 씨를 도와주세요” → 민수 씨를 도와주라고 했어요"}
+   ],
+   "mistakes": [
+    "❌ 선생님이 숙제를 한다고 하셨어요. (muốn nói “thầy bảo làm bài tập”) → ✅ 선생님이 숙제를 하라고 하셨어요. (Câu mệnh lệnh dùng -(으)라고.)",
+    "❌ 안 가라고 했어요. → ✅ 가지 말라고 했어요. (Phủ định dùng -지 말라고.)",
+    "❌ 친구가 자기한테 전화해 주라고 했어요. → ✅ 친구가 자기한테 전화해 달라고 했어요. (Người nhờ cũng là người nhận thì dùng 달라고.)"
+   ],
+   "examples": [
+    {"ko": "의사가 저에게 물을 많이 마시라고 했어요.", "vi": "Bác sĩ bảo tôi uống nhiều nước."},
+    {"ko": "엄마가 동생한테 게임을 하지 말라고 하셨어요.", "vi": "Mẹ bảo em tôi đừng chơi game."},
+    {"ko": "친구가 저한테 사진을 보내 달라고 했어요.", "vi": "Bạn nhờ tôi gửi ảnh cho bạn ấy."}
+   ]
+  },
+  {
+   "pattern": "V + 자고 하다",
+   "meaning": "Rủ ..., đề nghị cùng ... (gián tiếp câu rủ rê)",
+   "explanation": "Dùng để thuật lại lời rủ, lời đề nghị cùng làm, tức là các câu gốc như -자, -(으)ㄹ까요?, -(으)ㄹ래요?. Chỉ đi với động từ vì tính từ không có câu rủ rê. Phủ định là -지 말자고 하다 (rủ đừng làm). Khác với -(으)라고 하다: -(으)라고 là bảo người khác làm, còn -자고 là rủ làm cùng.",
+   "rules": [
+    {"condition": "Mọi động từ, có hay không có patchim", "form": "V + 자고 하다", "sample": "가다 → 가자고, 먹다 → 먹자고, 만들다 → 만들자고"},
+    {"condition": "Phủ định", "form": "V + 지 말자고 하다", "sample": "사다 → 사지 말자고 했어요"},
+    {"condition": "Câu gốc là -(으)ㄹ까요? / -자", "form": "→ -자고 하다", "sample": "“같이 갈까요?” → 같이 가자고 했어요"}
+   ],
+   "mistakes": [
+    "❌ 친구가 같이 영화를 보라고 했어요. (muốn nói “bạn rủ xem”) → ✅ 친구가 같이 영화를 보자고 했어요. (Rủ cùng làm dùng -자고.)",
+    "❌ 먹으자고 했어요 → ✅ 먹자고 했어요. (Không thêm 으.)",
+    "❌ 안 사자고 했어요. → ✅ 사지 말자고 했어요. (Phủ định của lời rủ là -지 말자고.)"
+   ],
+   "examples": [
+    {"ko": "지우 씨가 주말에 같이 등산하자고 했어요.", "vi": "Ji-u rủ cuối tuần cùng đi leo núi."},
+    {"ko": "동생이 점심에 냉면을 먹자고 해요.", "vi": "Em tôi rủ trưa nay ăn mì lạnh."},
+    {"ko": "비가 와서 친구가 오늘은 나가지 말자고 했어요.", "vi": "Vì trời mưa nên bạn tôi bảo hôm nay đừng ra ngoài."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Thông báo trên bảng tin của câu lạc bộ",
+  "context": "Su-jin báo cho Nam biết thông báo mới trên trang web của câu lạc bộ chụp ảnh.",
+  "speakers": {"A": {"name": "Su-jin", "nameKo": "수진", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "남 씨, 사진 동아리 게시판 봤어요?", "vi": "Nam ơi, bạn xem bảng tin của câu lạc bộ ảnh chưa?"},
+   {"speaker": "B", "ko": "아니요, 아직 못 봤어요. 뭐라고 쓰여 있어요?", "vi": "Chưa, tôi vẫn chưa xem. Trên đó viết gì thế?"},
+   {"speaker": "A", "ko": "‘이번 주 토요일 모임 없음’이라고 쓰여 있어요.", "vi": "Trên đó viết “Thứ Bảy tuần này không có buổi họp”."},
+   {"speaker": "B", "ko": "그래요? 그럼 사진 파일은 언제 줘야 해요?", "vi": "Thế à? Vậy bao giờ phải đưa tệp ảnh?"},
+   {"speaker": "A", "ko": "회장님이 금요일까지 홈페이지에 올리라고 하셨어요.", "vi": "Chủ tịch câu lạc bộ bảo đăng lên trang chủ trước hết thứ Sáu."},
+   {"speaker": "B", "ko": "큰일 났네요. 비밀번호를 잊어버려서 홈페이지에 접속할 수 없어요.", "vi": "Gay rồi. Tôi quên mật khẩu nên không truy cập vào trang chủ được."},
+   {"speaker": "A", "ko": "그럼 이메일 주소를 입력하고 새 비밀번호를 만들면 돼요.", "vi": "Thế thì nhập địa chỉ email rồi tạo mật khẩu mới là được."},
+   {"speaker": "B", "ko": "고마워요. 참, 지우 씨가 토요일에 다 같이 영화를 보자고 했어요. 수진 씨도 갈래요?", "vi": "Cảm ơn bạn. À, Ji-u rủ mọi người thứ Bảy cùng đi xem phim. Su-jin cũng đi chứ?"},
+   {"speaker": "A", "ko": "좋아요. 재미있는 영화가 있는지 제가 검색해 볼게요.", "vi": "Được đấy. Để tôi tìm thử xem có phim nào hay không."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u12-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng câu gián tiếp đúng.", "sentence": "선생님이 저한테 이메일에 파일을 ___ 하셨어요.", "sentenceVi": "Thầy bảo tôi đính kèm tệp vào email.", "options": ["첨부하냐고", "첨부하자고", "첨부하라고", "첨부했다고"], "answer": 2, "explanation": "Thuật lại lời yêu cầu dùng -(으)라고 하다: 첨부하다 → 첨부하라고. -자고 là rủ, -냐고 là hỏi, -다고 là kể."},
+  {"id": "s3u12-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng câu gián tiếp đúng.", "sentence": "친구가 저한테 주말에 같이 ___ 했어요.", "sentenceVi": "Bạn rủ tôi cuối tuần cùng tập thể dục.", "options": ["운동하자고", "운동하라고", "운동했냐고", "운동한다고"], "answer": 0, "explanation": "Thuật lại lời rủ cùng làm dùng -자고 하다: 운동하자고 했어요."},
+  {"id": "s3u12-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào câu văn viết.", "sentence": "나중에 그 글이 사실이 ___ 알게 되었습니다.", "sentenceVi": "Về sau tôi đã biết rằng bài viết đó không phải là sự thật.", "options": ["아니지만", "아님을", "아니거나", "아니려면"], "answer": 1, "explanation": "Trước 알다 cần một danh từ làm tân ngữ: 아니다 + ㅁ → 아님 + 을."},
+  {"id": "s3u12-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "검색하다", "vi": "tìm kiếm"}, {"ko": "저장하다", "vi": "lưu"}, {"ko": "삭제하다", "vi": "xóa"}, {"ko": "내려받다", "vi": "tải xuống"}, {"ko": "공유하다", "vi": "chia sẻ"}], "explanation": "Đây là các thao tác cơ bản trên máy tính. Cặp trái nghĩa nên nhớ: 올리다 (đăng lên) – 내려받다 (tải xuống), 저장하다 (lưu) – 삭제하다 (xóa)."},
+  {"id": "s3u12-e5", "type": "reading", "skill": "reading", "prompt": "Đọc thông báo và trả lời câu hỏi.", "passage": "[알림] 우리 동아리 홈페이지를 새로 만들었음. 회원은 모두 다시 회원 가입을 해야 함. 회원 가입은 이번 주 금요일까지 할 수 있음. 비밀번호는 다른 사람에게 알려 주면 안 됨. 게시판에 개인 정보를 쓰지 말아야 함. 질문이 있는 사람은 회장에게 이메일을 보내면 됨.", "passageVi": "[Thông báo] Câu lạc bộ chúng ta đã làm trang chủ mới. Tất cả thành viên phải đăng ký lại. Có thể đăng ký đến hết thứ Sáu tuần này. Không được cho người khác biết mật khẩu. Không viết thông tin cá nhân lên bảng tin. Ai có câu hỏi thì gửi email cho chủ tịch.", "question": "Nội dung nào đúng với thông báo?", "options": ["Câu hỏi phải viết lên bảng tin", "Chỉ người mới cần đăng ký", "Có thể đăng ký đến Chủ nhật", "Mọi thành viên đều phải đăng ký lại"], "answer": 3, "explanation": "“회원은 모두 다시 회원 가입을 해야 함” → tất cả thành viên phải đăng ký lại. Hạn là thứ Sáu, còn câu hỏi thì gửi email cho chủ tịch."},
+  {"id": "s3u12-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 작년까지 밤늦게 인터넷을 했어요. 잠을 잘 못 자서 건강이 안 좋아졌어요. 의사 선생님은 밤에 휴대폰 화면을 보지 말라고 하셨어요. 친구는 저녁에 같이 운동하자고 했어요. 그래서 요즘은 인터넷을 하는 대신 친구와 공원에서 운동해요. 이제 잠도 잘 자고 기분도 좋아요.", "passageVi": "Đến năm ngoái tôi vẫn lên mạng đến khuya. Vì ngủ không ngon nên sức khỏe xấu đi. Bác sĩ bảo tôi ban đêm đừng nhìn màn hình điện thoại. Bạn tôi rủ buổi tối cùng tập thể dục. Vì thế dạo này thay vì lên mạng, tôi tập thể dục với bạn ở công viên. Bây giờ tôi ngủ ngon và tâm trạng cũng tốt.", "question": "Bạn của người viết đã nói gì?", "options": ["Rủ cùng tập thể dục", "Bảo đừng dùng điện thoại ban đêm", "Khuyên đi khám bác sĩ", "Hỏi vì sao ngủ không ngon"], "answer": 0, "explanation": "“친구는 저녁에 같이 운동하자고 했어요” → bạn rủ cùng tập thể dục. Người dặn đừng nhìn màn hình là bác sĩ."},
+  {"id": "s3u12-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nội dung đúng.", "audio": "수진 씨가 저한테 비밀번호를 바꾸라고 했어요.", "voice": "male", "options": ["Su-jin hỏi mật khẩu của tôi", "Su-jin bảo tôi đổi mật khẩu", "Su-jin nói đã đổi mật khẩu", "Tôi bảo Su-jin đổi mật khẩu"], "answer": 1, "explanation": "바꾸라고 했어요 = bảo hãy đổi. Người nói ra lời này là Su-jin, người được bảo là “tôi” (저한테)."},
+  {"id": "s3u12-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn việc người nói được dặn.", "audio": "오빠가 모르는 사람이 보낸 파일은 열지 말라고 했어요.", "voice": "female", "options": ["Không gửi tệp cho người lạ", "Xóa hết tệp trong máy", "Lưu tệp trước khi mở", "Không mở tệp do người lạ gửi"], "answer": 3, "explanation": "열지 말라고 했어요 = bảo đừng mở; 모르는 사람이 보낸 파일 = tệp người lạ gửi."},
+  {"id": "s3u12-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "친구가 여행 사진을 보내 달라고 했어요.", "voice": "female", "words": ["친구가", "여행", "사진을", "보내", "달라고", "했어요."], "translation": "Bạn nhờ tôi gửi ảnh du lịch cho bạn ấy.", "explanation": "Câu gốc: “여행 사진을 보내 주세요.” Người nhờ là người nhận nên 주세요 → 달라고 했어요."},
+  {"id": "s3u12-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "동생이 저녁에 김밥을 먹자고 했어요.", "voice": "male", "words": ["동생이", "저녁에", "김밥을", "먹자고", "했어요."], "translation": "Em tôi rủ tối nay ăn kimbap.", "explanation": "Chủ ngữ + thời gian + tân ngữ + V자고 했어요 (rủ)."}
+ ]
+}

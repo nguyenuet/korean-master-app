@@ -1,0 +1,66 @@
+{
+ "vocab": [
+  {"ko":"복습","vi":"sự ôn tập","roman":"bokseup","note":"[복씁]. 복습하다 = ôn tập.","example":"저녁에 한 시간 복습해요.","exampleVi":"Buổi tối tôi ôn bài một tiếng."},
+  {"ko":"대화","vi":"hội thoại, cuộc trò chuyện","roman":"daehwa","note":"Hanja 對話 = đối thoại.","example":"대화를 듣고 대답하세요.","exampleVi":"Hãy nghe hội thoại và trả lời."},
+  {"ko":"문제","vi":"câu hỏi (bài thi); vấn đề","roman":"munje","note":"Hanja 問題 = vấn đề. 문제를 풀다 = giải bài.","example":"이 문제는 어려워요.","exampleVi":"Câu này khó."},
+  {"ko":"단어","vi":"từ vựng, từ","roman":"daneo","note":"[다너]","example":"오늘 단어를 스무 개 배웠어요.","exampleVi":"Hôm nay tôi đã học hai mươi từ."},
+  {"ko":"문법","vi":"ngữ pháp","roman":"munbeop","note":"[문뻡]. Hanja 文法 = văn pháp.","example":"한국어 문법은 재미있어요.","exampleVi":"Ngữ pháp tiếng Hàn thú vị."},
+  {"ko":"발음","vi":"phát âm","roman":"bareum","note":"[바름]. Hanja 發音 = phát âm.","example":"란 씨는 발음이 좋아요.","exampleVi":"Lan phát âm tốt."},
+  {"ko":"뜻","vi":"nghĩa, ý nghĩa","roman":"tteut","note":"Đọc là [뜯]; 뜻이 [뜨시].","example":"이 단어는 뜻이 뭐예요?","exampleVi":"Từ này nghĩa là gì?"},
+  {"ko":"질문","vi":"câu hỏi (để hỏi ai)","roman":"jilmun","note":"질문하다 = đặt câu hỏi.","example":"선생님, 질문이 있어요.","exampleVi":"Thưa cô, em có câu hỏi."},
+  {"ko":"사전","vi":"từ điển","roman":"sajeon","note":"사전을 찾다 = tra từ điển.","example":"뜻을 모르면 사전을 찾으세요.","exampleVi":"Nếu không biết nghĩa thì hãy tra từ điển."},
+  {"ko":"문장","vi":"câu","roman":"munjang","note":"Hanja 文章 = văn chương, nhưng trong tiếng Hàn nghĩa là “câu”.","example":"긴 문장을 읽었어요.","exampleVi":"Tôi đã đọc câu dài."},
+  {"ko":"교실","vi":"phòng học, lớp học","roman":"gyosil","example":"학생들이 교실에 있어요.","exampleVi":"Các học sinh ở trong lớp."},
+  {"ko":"대답하다","vi":"trả lời","roman":"daedapada","note":"[대다파다]","example":"질문을 듣고 대답하세요.","exampleVi":"Hãy nghe câu hỏi và trả lời."},
+  {"ko":"연습하다","vi":"luyện tập","roman":"yeonseupada","note":"[연스파다]. Hanja 練習 = luyện tập.","example":"매일 발음을 연습해요.","exampleVi":"Mỗi ngày tôi luyện phát âm."},
+  {"ko":"외우다","vi":"học thuộc, ghi nhớ","roman":"oeuda","note":"Hiện tại: 외워요.","example":"버스에서 단어를 외워요.","exampleVi":"Tôi học thuộc từ trên xe buýt."},
+  {"ko":"틀리다","vi":"sai","roman":"teullida","note":"Khi nói một câu, một đáp án bị sai thường dùng quá khứ: 틀렸어요.","example":"이 문장은 문법이 틀렸어요.","exampleVi":"Câu này sai ngữ pháp."},
+  {"ko":"맞다","vi":"đúng","roman":"matda","note":"[맏따]; 맞아요 [마자요].","example":"네, 그 대답이 맞아요.","exampleVi":"Vâng, câu trả lời đó đúng."}
+ ],
+ "grammar": [
+  {"pattern":"Ôn tiểu từ: 은/는, 이/가, 을/를, 에, 에서, (으)로","meaning":"Chọn đúng tiểu từ theo vai trò của danh từ","explanation":"Tiểu từ cho biết danh từ giữ vai trò gì trong câu. 은/는 nêu chủ đề hoặc đối chiếu (“còn ... thì”), 이/가 đánh dấu chủ ngữ, nhất là khi giới thiệu thông tin mới hoặc đi với 있다/없다, 좋다, 아프다. 을/를 đánh dấu tân ngữ. 에 và 에서 dễ nhầm nhất: 에 chỉ nơi tồn tại, nơi đến và thời điểm; 에서 chỉ nơi diễn ra hành động hoặc điểm xuất phát. (으)로 chỉ hướng hoặc phương tiện.","rules":[
+    {"condition":"Chủ đề / chủ ngữ","form":"N은/는, N이/가","sample":"저는 학생이에요. 질문이 있어요."},
+    {"condition":"Tân ngữ","form":"N을/를","sample":"단어를 외워요. 시험을 봐요."},
+    {"condition":"Nơi tồn tại, nơi đến, thời điểm / nơi hành động, điểm xuất phát","form":"N에 / N에서","sample":"교실에 있어요. 아홉 시에 시작해요. / 교실에서 공부해요. 집에서 학교까지"},
+    {"condition":"Hướng, phương tiện","form":"N(으)로","sample":"교실로 오세요. 지하철로 가요."}],
+   "mistakes":["❌ 도서관에 공부해요. → ✅ 도서관에서 공부해요. (Nơi diễn ra hành động dùng 에서.)","❌ 교실에서 있어요. → ✅ 교실에 있어요. (있다 “ở” đi với 에.)","❌ 지하철를 타요. → ✅ 지하철을 타요. (Có patchim dùng 을.)"],
+   "examples":[{"ko":"저는 도서관에서 단어를 외워요.","vi":"Tôi học thuộc từ ở thư viện."},{"ko":"선생님이 교실에 계세요.","vi":"Cô giáo ở trong lớp."},{"ko":"학교에 버스로 가요.","vi":"Tôi đến trường bằng xe buýt."}]},
+  {"pattern":"Ôn thì: hiện tại, quá khứ, tương lai","meaning":"Chia đúng thì theo thời điểm của hành động","explanation":"Hiện tại dùng -아/어요, nói về thói quen, sự thật hoặc việc đang, sắp làm. Quá khứ dùng -았/었어요, đi với 어제, 지난주, 작년. Tương lai, dự định dùng -(으)ㄹ 거예요, đi với 내일, 다음 주. Hãy tìm từ chỉ thời gian trong câu trước rồi mới chọn thì. Ngoài ra đã học -(으)ㄹ게요 (hứa với người nghe) và -(으)려고 하다 (định làm).","rules":[
+    {"condition":"Hiện tại","form":"-아/어요, -ㅂ니다/습니다","sample":"외우다 → 외워요, 공부하다 → 공부합니다"},
+    {"condition":"Quá khứ","form":"-았/었어요","sample":"보다 → 봤어요, 시작하다 → 시작했어요"},
+    {"condition":"Tương lai, dự định","form":"-(으)ㄹ 거예요","sample":"연습하다 → 연습할 거예요, 읽다 → 읽을 거예요"},
+    {"condition":"Đang diễn ra","form":"-고 있다","sample":"복습하다 → 복습하고 있어요"}],
+   "mistakes":["❌ 어제 시험을 봐요. → ✅ 어제 시험을 봤어요. (어제 đi với quá khứ.)","❌ 내일 복습했을 거예요. → ✅ 내일 복습할 거예요. (Việc sẽ làm ngày mai không thêm 았/었.)"],
+   "examples":[{"ko":"저는 매일 단어를 외워요.","vi":"Mỗi ngày tôi học thuộc từ vựng."},{"ko":"지난주에 시험이 끝났어요.","vi":"Tuần trước kỳ thi đã kết thúc."},{"ko":"내일부터 발음을 연습할 거예요.","vi":"Từ ngày mai tôi sẽ luyện phát âm."}]},
+  {"pattern":"Ôn bất quy tắc: ㅂ, ㄷ, ㅡ, ㄹ","meaning":"Những thân từ thay đổi khi gặp đuôi câu","explanation":"Bốn nhóm này thay đổi ở những chỗ khác nhau. Nhóm ㅂ và ㄷ đổi trước nguyên âm (kể cả 으): ㅂ thành 우, ㄷ thành ㄹ. Nhóm ㅡ chỉ mất ㅡ trước -아/어. Nhóm ㄹ thì ngược lại: giữ nguyên trước nguyên âm, mất ㄹ trước ㄴ, ㅂ, ㅅ. Nhớ các từ chia bình thường: 입다 → 입어요, 받다 → 받아요. Riêng 돕다 (giúp) đổi thành 도와요, không phải 도워요.","rules":[
+    {"condition":"ㅂ + nguyên âm","form":"ㅂ → 우","sample":"어렵다 → 어려워요, 어려우면, 어려운 문제"},
+    {"condition":"ㄷ + nguyên âm","form":"ㄷ → ㄹ","sample":"듣다 → 들어요, 들으면; 묻다 → 물었어요"},
+    {"condition":"ㅡ + 아/어","form":"bỏ ㅡ","sample":"바쁘다 → 바빠요, 쓰다 → 써요"},
+    {"condition":"ㄹ + ㄴ, ㅂ, ㅅ","form":"bỏ ㄹ","sample":"길다 → 긴 문장, 살다 → 사세요, 만들다 → 만듭니다"}],
+   "mistakes":["❌ 시험이 어렵어요. → ✅ 시험이 어려워요. (ㅂ → 우 trước nguyên âm.)","❌ 친구에게 뜻을 묻었어요. → ✅ 친구에게 뜻을 물었어요. (ㄷ → ㄹ trước nguyên âm.)","❌ 길은 문장 → ✅ 긴 문장 (Bỏ ㄹ rồi thêm ㄴ.)"],
+   "examples":[{"ko":"문법이 어려워서 친구에게 물었어요.","vi":"Vì ngữ pháp khó nên tôi đã hỏi bạn."},{"ko":"이름을 여기에 써 주세요.","vi":"Xin viết tên vào đây giúp tôi."},{"ko":"긴 문장을 듣고 썼어요.","vi":"Tôi đã nghe và viết câu dài."}]}
+ ],
+ "dialogue": {"title":"Cùng ôn thi","context":"Kỳ thi cuối khóa sắp đến. Lan và Junho, bạn cùng lớp, nói chuyện về việc ôn bài.",
+  "speakers":{"A":{"name":"Lan","nameKo":"란","gender":"female"},"B":{"name":"Junho","nameKo":"준호","gender":"male"}},
+  "lines":[
+   {"speaker":"A","ko":"준호 씨, 어제 뭐 했어요?","vi":"Junho ơi, hôm qua bạn làm gì?"},
+   {"speaker":"B","ko":"도서관에서 문법을 복습했어요. 어려워서 친구에게 많이 물었어요.","vi":"Mình ôn ngữ pháp ở thư viện. Khó quá nên mình hỏi bạn nhiều lắm."},
+   {"speaker":"A","ko":"저는 어제 바빠서 공부를 못 했어요. 시험은 몇 시에 시작해요?","vi":"Hôm qua mình bận nên không học được. Mấy giờ bắt đầu thi nhỉ?"},
+   {"speaker":"B","ko":"내일 아홉 시에 시작해요. 오늘 같이 공부할까요?","vi":"Chín giờ ngày mai bắt đầu. Hôm nay mình học cùng nhau nhé?"},
+   {"speaker":"A","ko":"좋아요. 저는 긴 문장이 어려워요.","vi":"Được đó. Mình thấy câu dài khó lắm."},
+   {"speaker":"B","ko":"그럼 긴 문장을 같이 읽고 발음도 연습해요.","vi":"Vậy mình cùng đọc câu dài và luyện cả phát âm nữa."},
+   {"speaker":"A","ko":"네, 저는 저녁에 단어도 외울 거예요. 어디로 갈까요?","vi":"Ừ, buổi tối mình cũng sẽ học thuộc từ vựng. Mình đi đâu nhỉ?"},
+   {"speaker":"B","ko":"수업이 끝난 후에 2층 교실로 오세요.","vi":"Sau khi tan học bạn đến phòng học ở tầng 2 nhé."}]},
+ "exercises": [
+  {"id":"s1u20-e1","type":"fill","skill":"reading","prompt":"Chọn tiểu từ đúng để điền vào chỗ trống.","sentence":"저는 도서관___ 문법을 복습해요.","sentenceVi":"Tôi ôn ngữ pháp ở thư viện.","options":["에서","에","으로"],"answer":0,"explanation":"Nơi diễn ra hành động (복습하다) dùng 에서. 에 chỉ nơi tồn tại hoặc nơi đến."},
+  {"id":"s1u20-e2","type":"fill","skill":"reading","prompt":"Chọn thì đúng của 보다.","sentence":"저는 지난주에 시험을 ___.","sentenceVi":"Tuần trước tôi đã thi.","options":["봤어요","봐요","볼 거예요"],"answer":0,"explanation":"지난주 (tuần trước) là quá khứ nên dùng -았/었어요: 보다 → 봤어요."},
+  {"id":"s1u20-e3","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của 묻다.","sentence":"단어가 어려워서 친구에게 뜻을 ___.","sentenceVi":"Vì từ khó nên tôi đã hỏi bạn nghĩa của từ.","options":["물었어요","묻었어요","무웠어요"],"answer":0,"explanation":"묻다 (hỏi) là bất quy tắc ㄷ: trước nguyên âm ㄷ → ㄹ → 물었어요."},
+  {"id":"s1u20-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"단어를 외우다","vi":"học thuộc từ vựng"},{"ko":"시험을 보다","vi":"thi, làm bài kiểm tra"},{"ko":"사전을 찾다","vi":"tra từ điển"},{"ko":"발음을 연습하다","vi":"luyện phát âm"},{"ko":"질문에 대답하다","vi":"trả lời câu hỏi"}],"explanation":"외우다 = học thuộc, 시험을 보다 = thi, 사전을 찾다 = tra từ điển, 연습하다 = luyện tập, 대답하다 = trả lời."},
+  {"id":"s1u20-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"내일 한국어 시험이 있어요. 저는 어제 단어를 외웠어요. 오늘은 문법을 복습할 거예요. 문법이 좀 어려워요. 그래서 저녁에 친구하고 같이 공부할 거예요.","passageVi":"Ngày mai có bài thi tiếng Hàn. Hôm qua tôi đã học thuộc từ vựng. Hôm nay tôi sẽ ôn ngữ pháp. Ngữ pháp hơi khó. Vì vậy buổi tối tôi sẽ học cùng bạn.","question":"Hôm nay người này sẽ làm gì?","options":["Ôn ngữ pháp","Học thuộc từ vựng","Thi tiếng Hàn","Luyện phát âm"],"answer":0,"explanation":"“오늘은 문법을 복습할 거예요” = hôm nay sẽ ôn ngữ pháp. Từ vựng là việc hôm qua, thi là ngày mai."},
+  {"id":"s1u20-e6","type":"reading","skill":"reading","prompt":"Đọc thông báo của cô giáo và trả lời câu hỏi.","passage":"여러분, 시험은 금요일 오전 열 시에 시작해요. 2층 교실로 오세요. 늦지 마세요. 교실에서 휴대폰을 보지 마세요. 질문이 있으면 저에게 전화해 주세요.","passageVi":"Các em, kỳ thi bắt đầu lúc mười giờ sáng thứ Sáu. Hãy đến phòng học tầng 2. Đừng đến muộn. Đừng xem điện thoại trong phòng học. Nếu có câu hỏi thì hãy gọi điện cho cô.","question":"Câu nào đúng với thông báo?","options":["Kỳ thi bắt đầu vào buổi sáng.","Có thể xem điện thoại trong phòng học.","Kỳ thi vào thứ Năm.","Học sinh phải đến thư viện."],"answer":0,"explanation":"“금요일 오전 열 시에 시작해요” = bắt đầu lúc mười giờ sáng thứ Sáu. Địa điểm là phòng học tầng 2 và không được xem điện thoại."},
+  {"id":"s1u20-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn nghĩa đúng.","audio":"내일부터 발음을 연습할 거예요.","voice":"female","options":["Từ ngày mai tôi sẽ luyện phát âm.","Hôm qua tôi đã luyện phát âm.","Từ ngày mai tôi sẽ học ngữ pháp."],"answer":0,"explanation":"내일부터 = từ ngày mai; 발음 = phát âm; 연습할 거예요 = sẽ luyện tập (tương lai)."},
+  {"id":"s1u20-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi và chọn câu trả lời phù hợp.","audio":"수업이 몇 시에 끝나요?","voice":"male","options":["네 시에 끝나요.","교실에서 해요.","네 시간 공부했어요."],"answer":0,"explanation":"몇 시에 = lúc mấy giờ, nên trả lời bằng thời điểm: 네 시에 끝나요. 네 시간 là khoảng thời gian “bốn tiếng”."},
+  {"id":"s1u20-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 어제 긴 문장을 외웠어요.","voice":"male","words":["저는","어제","긴","문장을","외웠어요."],"translation":"Hôm qua tôi đã học thuộc một câu dài.","explanation":"길다 bỏ ㄹ trước ㄴ → 긴 문장. 어제 đi với quá khứ 외웠어요."},
+  {"id":"s1u20-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 학교에 지하철로 가요.","voice":"female","words":["저는","학교에","지하철로","가요."],"translation":"Tôi đến trường bằng tàu điện ngầm.","explanation":"학교에 (nơi đến) + 지하철로 (phương tiện). 지하철 có patchim ㄹ nên dùng 로."}
+ ]
+}

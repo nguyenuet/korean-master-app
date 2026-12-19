@@ -1,0 +1,86 @@
+{
+ "vocab": [
+  {"ko":"문화유산","vi":"di sản văn hóa","roman":"munhwayusan","note":"문화 = văn hóa, 유산 = di sản.","example":"문화유산은 한번 사라지면 다시 만들 수 없다.","exampleVi":"Di sản văn hóa một khi đã mất thì không thể tạo lại."},
+  {"ko":"유적지","vi":"khu di tích","roman":"yujeokji","note":"유적 = di tích; phát âm [유적찌].","example":"학생들이 역사 유적지를 방문했다.","exampleVi":"Học sinh đã đến thăm khu di tích lịch sử."},
+  {"ko":"유물","vi":"di vật, cổ vật","roman":"yumul","note":"유물 = di vật.","example":"박물관에서 천 년 전의 유물을 봤어요.","exampleVi":"Tôi đã xem những cổ vật từ một nghìn năm trước ở bảo tàng."},
+  {"ko":"궁궐","vi":"cung điện","roman":"gunggwol","note":"궁궐 = cung khuyết.","example":"서울에는 오래된 궁궐이 여러 개 있다.","exampleVi":"Ở Seoul có nhiều cung điện lâu đời."},
+  {"ko":"왕조","vi":"triều đại, vương triều","roman":"wangjo","note":"왕조 = vương triều.","example":"조선 왕조는 1392년에 시작되었다.","exampleVi":"Triều đại Joseon bắt đầu vào năm 1392."},
+  {"ko":"건축물","vi":"công trình kiến trúc","roman":"geonchungmul","note":"건축 = kiến trúc; phát âm [건충물].","example":"이 건축물은 못을 쓰지 않고 지었다.","exampleVi":"Công trình này được dựng mà không dùng đinh."},
+  {"ko":"조상","vi":"tổ tiên","roman":"josang","note":"조상 = tổ tiên (tổ thượng).","example":"설날에는 조상에게 차례를 지낸다.","exampleVi":"Vào Tết Nguyên đán, người ta làm lễ cúng tổ tiên."},
+  {"ko":"후손","vi":"con cháu, hậu duệ","roman":"huson","note":"후손 = hậu tôn. Trái nghĩa: 조상.","example":"후손에게 깨끗한 자연을 물려주어야 한다.","exampleVi":"Phải để lại thiên nhiên trong sạch cho con cháu."},
+  {"ko":"백성","vi":"dân chúng, bách tính (thời xưa)","roman":"baekseong","note":"백성 = bách tính; phát âm [백썽].","example":"왕은 백성의 생활을 걱정했다.","exampleVi":"Nhà vua lo lắng cho đời sống của dân chúng."},
+  {"ko":"전쟁","vi":"chiến tranh","roman":"jeonjaeng","note":"전쟁 = chiến tranh.","example":"전쟁 때문에 많은 집이 불에 탔다.","exampleVi":"Vì chiến tranh, nhiều ngôi nhà đã bị cháy."},
+  {"ko":"가치","vi":"giá trị","roman":"gachi","note":"가치 = giá trị.","example":"이 책은 역사적인 가치가 높다.","exampleVi":"Cuốn sách này có giá trị lịch sử cao."},
+  {"ko":"자부심","vi":"lòng tự hào","roman":"jabusim","note":"Hay dùng: 자부심을 느끼다, 자부심을 가지다.","example":"우리는 전통문화에 자부심을 가지고 있다.","exampleVi":"Chúng tôi tự hào về văn hóa truyền thống."},
+  {"ko":"지정되다","vi":"được chỉ định, được công nhận chính thức","roman":"jijeongdoeda","note":"Hay dùng: N(으)로 지정되다.","example":"이 절은 국보로 지정되었다.","exampleVi":"Ngôi chùa này được công nhận là quốc bảo."},
+  {"ko":"보존하다","vi":"bảo tồn, gìn giữ","roman":"bojonhada","note":"보존 = bảo tồn.","example":"주민들은 오래된 마을을 그대로 보존하고 있다.","exampleVi":"Cư dân đang bảo tồn nguyên vẹn ngôi làng cổ."},
+  {"ko":"복원하다","vi":"phục dựng, khôi phục","roman":"bogwonhada","note":"복원 = phục nguyên; phát âm [보권하다].","example":"불에 탄 건물을 옛날 모습대로 복원했다.","exampleVi":"Tòa nhà bị cháy đã được phục dựng theo dáng vẻ ngày xưa."},
+  {"ko":"훼손되다","vi":"bị hư hại, bị làm hỏng","roman":"hwesondoeda","example":"안내문이 있었지만 낙서 때문에 벽화가 훼손되었다.","exampleVi":"Dù có biển hướng dẫn, bức bích họa vẫn bị hư hại vì những hình vẽ bậy."},
+  {"ko":"발굴하다","vi":"khai quật","roman":"balgulhada","note":"발굴 = phát quật.","example":"도로 공사를 하던 곳에서 전문가들이 유물을 발굴했다.","exampleVi":"Các chuyên gia đã khai quật được cổ vật ở nơi đang thi công đường."},
+  {"ko":"우수하다","vi":"ưu tú, xuất sắc","roman":"usuhada","note":"우수 = ưu tú.","example":"옛날 사람들의 기술은 아주 우수했다.","exampleVi":"Kỹ thuật của người xưa rất xuất sắc."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)며","meaning":"Và...; vừa... vừa...","explanation":"Có hai nghĩa. Thứ nhất, liệt kê hai sự việc, đặc điểm ngang hàng, giống -고 nhưng trang trọng và thiên về văn viết. Thứ hai, diễn tả hai hành động xảy ra cùng lúc, giống -(으)면서; khi đó hai vế phải cùng chủ ngữ. Mẫu này hay gặp trong bài báo, lời thuyết minh, bài phát biểu; khi trò chuyện người Hàn thường dùng -고 và -(으)면서. Khi liệt kê, vế trước có thể chia quá khứ (-았/었으며); khi mang nghĩa “vừa... vừa” thì không chia.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ","form":"V/A + 며","sample":"유명하다 → 유명하며, 만들다 → 만들며"},
+    {"condition":"Thân từ có patchim","form":"V/A + 으며","sample":"높다 → 높으며, 듣다 → 들으며, 아름답다 → 아름다우며"},
+    {"condition":"Quá khứ (chỉ khi liệt kê)","form":"V/A + 았/었으며","sample":"짓다 → 지었으며, 시작되다 → 시작되었으며"},
+    {"condition":"Danh từ","form":"N + (이)며","sample":"화가 → 화가며, 시인 → 시인이며"}
+   ],"mistakes":[
+    "Thêm 으 sau patchim ㄹ: ❌ 만들으며 → ✅ 만들며.",
+    "Chia quá khứ khi nói hai việc cùng lúc: ❌ 음악을 들었으며 공부했다. (ý: vừa nghe nhạc vừa học) → ✅ 음악을 들으며 공부했다.",
+    "Hai chủ ngữ khác nhau cho nghĩa “vừa... vừa”: ❌ 나는 요리하며 동생은 노래했다. → ✅ 나는 요리하고 동생은 노래했다."
+   ],"examples":[
+    {"ko":"이 절은 산속에 있으며 경치가 매우 아름답다.","vi":"Ngôi chùa này nằm trong núi và có cảnh rất đẹp."},
+    {"ko":"그 탑은 천 년 전에 지어졌으며 국보로 지정되었다.","vi":"Ngọn tháp đó được xây cách đây một nghìn năm và được công nhận là quốc bảo."},
+    {"ko":"우리는 안내원의 설명을 들으며 궁궐을 구경했다.","vi":"Chúng tôi vừa nghe hướng dẫn viên thuyết minh vừa tham quan cung điện."}
+   ]},
+  {"pattern":"V-고도","meaning":"Dù đã... mà vẫn...","explanation":"Diễn tả kết quả hoặc hành động ở vế sau trái với điều đương nhiên phải xảy ra sau khi đã làm vế trước. Chỉ kết hợp trực tiếp với động từ khi mang nghĩa này và hai vế phải cùng chủ ngữ. Không chia thì trước -고도, kể cả khi nói chuyện đã qua. Không dùng vế sau là câu mệnh lệnh, rủ rê. Dạng phủ định -지 않고도 nghĩa là “không... mà vẫn (được)”. Với hai tính từ, -고도 nối hai tính chất tưởng như trái nhau: 가깝고도 먼 나라 (đất nước vừa gần lại vừa xa).","rules":[
+    {"condition":"Mọi động từ, không chia thì","form":"V + 고도","sample":"알다 → 알고도, 먹다 → 먹고도, 듣다 → 듣고도"},
+    {"condition":"Phủ định: không làm mà vẫn","form":"V + 지 않고도","sample":"가다 → 가지 않고도, 쓰다 → 쓰지 않고도"},
+    {"condition":"Hai tính từ trái chiều","form":"A + 고도 + A + (으)ㄴ N","sample":"가깝다, 멀다 → 가깝고도 먼 나라"}
+   ],"mistakes":[
+    "Chia quá khứ trước 고도: ❌ 밥을 먹었고도 배가 고프다. → ✅ 밥을 먹고도 배가 고프다.",
+    "Hai chủ ngữ khác nhau: ❌ 내가 부르고도 동생은 오지 않았다. → ✅ 내가 불렀지만 동생은 오지 않았다."
+   ],"examples":[
+    {"ko":"그는 그 사실을 알고도 말하지 않았다.","vi":"Anh ta dù biết sự thật đó mà vẫn không nói."},
+    {"ko":"밥을 두 그릇이나 먹고도 배가 고프대요.","vi":"Ăn tận hai bát cơm rồi mà nó bảo vẫn đói."},
+    {"ko":"인터넷 덕분에 박물관에 가지 않고도 유물을 볼 수 있다.","vi":"Nhờ internet, không đến bảo tàng mà vẫn có thể xem cổ vật."}
+   ]},
+  {"pattern":"N(으)로 / V/A-다고 알려져 있다","meaning":"Được biết đến là..., người ta biết rằng...","explanation":"Dùng để giới thiệu một thông tin mà nhiều người đã biết hoặc thường được công nhận. N(으)로 알려져 있다 đi với danh từ chỉ tên gọi, đặc điểm; -다고 알려져 있다 đi với cả một mệnh đề, chia như câu gián tiếp. Cách nói này khách quan, hợp với bài giới thiệu, thuyết minh. So với N(으)로 유명하다 (nổi tiếng vì), 알려져 있다 trung tính hơn: chỉ nói rằng mọi người biết như thế.","rules":[
+    {"condition":"Danh từ: có patchim (trừ ㄹ) / không có patchim hoặc patchim ㄹ","form":"N + 으로 / 로 알려져 있다","sample":"음식 → 음식으로 알려져 있다, 화가 → 화가로 알려져 있다"},
+    {"condition":"Động từ hiện tại","form":"V + ㄴ/는다고 알려져 있다","sample":"살다 → 산다고 알려져 있다, 먹다 → 먹는다고 알려져 있다"},
+    {"condition":"Tính từ / Danh từ + 이다","form":"A + 다고 / N + (이)라고 알려져 있다","sample":"좋다 → 좋다고 알려져 있다, 사실 → 사실이라고 알려져 있다"},
+    {"condition":"Quá khứ","form":"V/A + 았/었다고 알려져 있다","sample":"짓다 → 지었다고 알려져 있다"}
+   ],"mistakes":[
+    "Dùng 을/를 trước 알려져 있다: ❌ 이곳을 관광지로 알려져 있다. → ✅ 이곳은 관광지로 알려져 있다. (Đây là dạng bị động nên dùng 은/는, 이/가.)",
+    "Chia động từ như tính từ: ❌ 이 산에는 곰이 살다고 알려져 있다. → ✅ 이 산에는 곰이 산다고 알려져 있다."
+   ],"examples":[
+    {"ko":"이 마을은 유명한 시인의 고향으로 알려져 있다.","vi":"Ngôi làng này được biết đến là quê hương của một nhà thơ nổi tiếng."},
+    {"ko":"인삼은 건강에 좋다고 알려져 있다.","vi":"Nhân sâm được biết là tốt cho sức khỏe."},
+    {"ko":"이 다리는 오백 년 전에 만들어졌다고 알려져 있다.","vi":"Người ta biết rằng cây cầu này được làm cách đây năm trăm năm."}
+   ]}
+ ],
+ "dialogue": {"title":"Nghe thuyết minh ở cung Gyeongbokgung","context":"Seo-yeon là hướng dẫn viên ở cung Gyeongbokgung. Long, một du khách Việt Nam, vừa nghe thuyết minh vừa hỏi chuyện.","speakers":{"A":{"name":"Seo-yeon","nameKo":"서연","gender":"female"},"B":{"name":"Long","nameKo":"롱","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"지금 보시는 궁궐은 경복궁입니다. 조선 왕조의 첫 번째 궁궐이며 1395년에 지어졌습니다.","vi":"Cung điện quý khách đang xem là Gyeongbokgung. Đây là cung điện đầu tiên của triều đại Joseon và được xây năm 1395."},
+  {"speaker":"B","ko":"그럼 이 건축물들이 모두 육백 년이 넘었어요?","vi":"Vậy những công trình này đều đã hơn sáu trăm năm ạ?"},
+  {"speaker":"A","ko":"아닙니다. 원래 건물은 전쟁 때 불에 탔으며 지금 건물은 나중에 다시 지은 것입니다.","vi":"Không ạ. Các tòa nhà ban đầu đã bị cháy trong chiến tranh, còn các tòa nhà hiện nay là được xây lại về sau."},
+  {"speaker":"B","ko":"저는 한국 역사를 배우고도 그 사실을 몰랐어요.","vi":"Tôi đã học lịch sử Hàn Quốc mà vẫn không biết điều đó."},
+  {"speaker":"A","ko":"모르시는 분이 많습니다. 그래서 훼손된 건물을 오랫동안 복원해 왔습니다.","vi":"Nhiều người cũng không biết ạ. Vì vậy, các tòa nhà bị hư hại đã được phục dựng trong suốt thời gian dài."},
+  {"speaker":"B","ko":"베트남 후에에도 궁궐이 있는데 전쟁 때 많이 훼손되었다고 알려져 있어요.","vi":"Ở Huế, Việt Nam cũng có cung điện, và được biết là đã hư hại nhiều trong chiến tranh."},
+  {"speaker":"A","ko":"아, 후에요? 세계 문화유산으로 지정된 곳이지요?","vi":"À, Huế ạ? Là nơi được công nhận là di sản văn hóa thế giới đúng không ạ?"},
+  {"speaker":"B","ko":"네, 조상들의 우수한 기술을 볼 수 있어서 저도 자부심을 느껴요.","vi":"Vâng, ở đó có thể thấy kỹ thuật xuất sắc của tổ tiên nên tôi cũng thấy tự hào."},
+  {"speaker":"A","ko":"두 궁궐 모두 후손을 위해서 잘 보존해야겠네요.","vi":"Cả hai cung điện đều phải được bảo tồn thật tốt cho con cháu nhỉ."}
+ ]},
+ "exercises": [
+  {"id":"s4u14-e1","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"이 유적지는 경치가 ___ 교통도 편리하다.","sentenceVi":"Khu di tích này có phong cảnh đẹp và giao thông cũng thuận tiện.","options":["아름답거나","아름다우며","아름다울까 봐","아름다운 척하며"],"answer":1,"explanation":"Liệt kê hai đặc điểm tốt ngang hàng (chú ý 교통도) → -(으)며. 아름답다 bất quy tắc ㅂ: 아름다우며."},
+  {"id":"s4u14-e2","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"그는 사실을 ___ 모르는 척했다.","sentenceVi":"Anh ta dù biết sự thật mà vẫn giả vờ không biết.","options":["알려면","알도록","알고도","알수록"],"answer":2,"explanation":"Biết rồi mà vẫn giả vờ không biết, trái với lẽ thường → V-고도: 알고도."},
+  {"id":"s4u14-e3","type":"fill","skill":"reading","prompt":"Chọn tiểu từ thích hợp để điền vào chỗ trống.","sentence":"이 도시는 옛날 왕조의 수도___ 알려져 있다.","sentenceVi":"Thành phố này được biết đến là kinh đô của triều đại xưa.","options":["로","에게","보다","를"],"answer":0,"explanation":"N(으)로 알려져 있다 = được biết đến là. 수도 không có patchim → 수도로. Vì 알려져 있다 là bị động nên không dùng 를."},
+  {"id":"s4u14-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"보존하다","vi":"bảo tồn"},{"ko":"훼손되다","vi":"bị hư hại"},{"ko":"발굴하다","vi":"khai quật"},{"ko":"자부심","vi":"lòng tự hào"},{"ko":"후손","vi":"con cháu"}],"explanation":"보존하다 = bảo tồn, 훼손되다 = bị hư hại, 발굴하다 = khai quật, 자부심 = lòng tự hào, 후손 = con cháu."},
+  {"id":"s4u14-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"한글은 조선의 세종대왕이 만들었으며 1446년에 세상에 알려졌다. 그 전에는 한자를 사용했는데 한자는 수가 많아서 배우기 어려웠다. 그래서 글을 읽지 못하는 백성이 많았다. 세종대왕은 누구나 쉽게 글을 배울 수 있도록 한글을 만들었다. 한글은 배우기 쉽고 과학적이라고 알려져 있다. 한국에서는 10월 9일이 한글날이다. 한국 사람들은 한글에 큰 자부심을 느낀다.","passageVi":"Chữ Hangeul do vua Sejong của triều Joseon tạo ra và được công bố năm 1446. Trước đó người ta dùng chữ Hán, nhưng chữ Hán có số lượng nhiều nên khó học. Vì vậy có nhiều dân chúng không biết đọc chữ. Vua Sejong đã tạo ra Hangeul để ai cũng có thể học chữ dễ dàng. Hangeul được biết đến là dễ học và có tính khoa học. Ở Hàn Quốc, ngày 9 tháng 10 là ngày Hangeul. Người Hàn Quốc rất tự hào về Hangeul.","question":"Vua Sejong tạo ra chữ mới để làm gì?","options":["Để viết lại lịch sử triều đại","Để người nước ngoài học tiếng Hàn","Để kỷ niệm ngày 9 tháng 10","Để ai cũng có thể học chữ một cách dễ dàng"],"answer":3,"explanation":"“누구나 쉽게 글을 배울 수 있도록 한글을 만들었다” – -도록 ở đây chỉ mục đích."},
+  {"id":"s4u14-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"우리 동네에는 오래된 절이 하나 있다. 이 절은 삼백 년 전에 지어졌다고 알려져 있으며 벽에 있는 그림이 특히 아름답다. 그런데 몇 년 전부터 벽에 낙서를 하는 관광객이 많아졌다. 안내문을 읽고도 낙서를 하는 사람이 있었다. 그래서 주민들이 문화유산을 지키는 모임을 만들었다. 주민들은 주말마다 절을 청소하며 관광객에게 그림의 가치를 설명한다. 그 후 낙서가 많이 줄었다.","passageVi":"Ở khu tôi có một ngôi chùa cổ. Chùa được biết là xây cách đây ba trăm năm và các bức tranh trên tường đặc biệt đẹp. Nhưng từ vài năm trước, ngày càng nhiều du khách viết vẽ bậy lên tường. Có người đọc biển hướng dẫn rồi mà vẫn vẽ bậy. Vì vậy cư dân lập một nhóm bảo vệ di sản văn hóa. Cuối tuần nào họ cũng vừa dọn dẹp chùa vừa giải thích giá trị của các bức tranh cho du khách. Sau đó, việc vẽ bậy đã giảm nhiều.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["절에는 안내문이 없었다.","주민들이 벽에 새 그림을 그렸다.","주민들의 노력으로 낙서가 줄었다.","이 절은 작년에 지어졌다."],"answer":2,"explanation":"Cư dân lập nhóm, dọn dẹp và giải thích cho du khách, “그 후 낙서가 많이 줄었다” → nhờ nỗ lực của cư dân mà vẽ bậy giảm."},
+  {"id":"s4u14-e7","type":"listen-choice","skill":"listening","prompt":"Nghe thông báo ở bảo tàng và chọn ý đúng.","audio":"이 박물관에는 옛날 왕이 쓰던 유물이 많습니다. 사진은 찍으셔도 되지만 유물을 만지시면 안 됩니다.","voice":"female","options":["Được chụp ảnh nhưng không được chạm vào cổ vật.","Không được chụp ảnh nhưng được chạm vào cổ vật.","Được chụp ảnh và chạm vào cổ vật.","Không được chụp ảnh và cũng không được chạm vào cổ vật."],"answer":0,"explanation":"사진은 찍으셔도 되지만 = được chụp ảnh; 만지시면 안 됩니다 = không được chạm vào."},
+  {"id":"s4u14-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao công trình xây dựng phải dừng lại.","audio":"도로 공사를 하다가 땅속에서 옛날 유물이 나왔습니다. 그래서 공사를 멈추고 전문가들이 유물을 발굴하고 있습니다.","voice":"male","options":["Vì thời tiết xấu","Vì xảy ra tai nạn","Vì tìm thấy cổ vật dưới đất","Vì thiếu tiền xây đường"],"answer":2,"explanation":"“땅속에서 옛날 유물이 나왔습니다. 그래서 공사를 멈추고...” → dừng vì có cổ vật dưới lòng đất."},
+  {"id":"s4u14-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"우리는 조상의 문화유산을 잘 보존해야 합니다.","voice":"female","words":["우리는","조상의","문화유산을","잘","보존해야","합니다."],"translation":"Chúng ta phải bảo tồn tốt di sản văn hóa của tổ tiên.","explanation":"Chủ ngữ + tân ngữ (조상의 문화유산을) + phó từ 잘 + 보존해야 합니다."},
+  {"id":"s4u14-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"그는 안내문을 읽고도 규칙을 지키지 않았습니다.","voice":"male","words":["그는","안내문을","읽고도","규칙을","지키지","않았습니다."],"translation":"Anh ta dù đã đọc biển hướng dẫn mà vẫn không giữ quy tắc.","explanation":"읽고도 = dù đã đọc mà vẫn; vế sau trái với mong đợi: 규칙을 지키지 않았습니다."}
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "vocab": [
+  {"ko": "예절", "vi": "phép lịch sự, lễ nghi", "roman": "yejeol", "note": "식사 예절 = phép lịch sự khi ăn uống, 전화 예절 = phép lịch sự khi gọi điện.", "example": "나라마다 식사 예절이 달라요.", "exampleVi": "Mỗi nước có phép lịch sự khi ăn uống khác nhau."},
+  {"ko": "규칙", "vi": "quy tắc, nội quy", "roman": "gyuchik", "note": "규칙 = quy tắc (từ Hán Hàn).", "example": "기숙사 규칙을 잘 읽어 보세요.", "exampleVi": "Hãy đọc kỹ nội quy ký túc xá."},
+  {"ko": "지키다", "vi": "tuân thủ, giữ gìn", "roman": "jikida", "note": "규칙을 지키다 (tuân thủ quy tắc), 약속을 지키다 (giữ lời hứa), 시간을 지키다 (đúng giờ).", "example": "약속 시간을 꼭 지켜 주세요.", "exampleVi": "Xin nhất định đúng giờ hẹn."},
+  {"ko": "어기다", "vi": "vi phạm, làm trái", "roman": "eogida", "note": "Trái nghĩa với 지키다.", "example": "규칙을 어기면 기숙사에서 나가야 해요.", "exampleVi": "Nếu vi phạm nội quy thì phải rời ký túc xá."},
+  {"ko": "호칭", "vi": "cách xưng hô, danh xưng", "roman": "hoching", "example": "한국어는 호칭이 많아서 처음에는 어려웠어요.", "exampleVi": "Tiếng Hàn có nhiều cách xưng hô nên lúc đầu tôi thấy khó."},
+  {"ko": "웃어른", "vi": "người lớn tuổi, bậc bề trên", "roman": "udeoreun", "note": "[우더른]", "example": "웃어른께 먼저 인사하세요.", "exampleVi": "Hãy chào người lớn tuổi trước."},
+  {"ko": "고개를 숙이다", "vi": "cúi đầu", "roman": "gogaereul sugida", "example": "한국 사람들은 고개를 숙여서 인사해요.", "exampleVi": "Người Hàn Quốc cúi đầu khi chào."},
+  {"ko": "공손하다", "vi": "lễ phép, kính cẩn", "roman": "gongsonhada", "example": "전화를 받을 때 공손하게 말하세요.", "exampleVi": "Khi nghe điện thoại hãy nói năng lễ phép."},
+  {"ko": "노약자석", "vi": "ghế ưu tiên (người già, người yếu)", "roman": "noyakjaseok", "note": "[노약짜석]. 노약자 = người già và người yếu.", "example": "노약자석에는 젊은 사람들이 잘 안 앉아요.", "exampleVi": "Người trẻ thường không ngồi vào ghế ưu tiên."},
+  {"ko": "예의", "vi": "lễ độ, phép tắc", "roman": "yeui", "note": "예의가 바르다 = lễ phép, 예의가 없다 = vô lễ.", "example": "그 학생은 예의가 바르고 친절해요.", "exampleVi": "Học sinh đó lễ phép và thân thiện."},
+  {"ko": "질서", "vi": "trật tự", "roman": "jilseo", "note": "[질써]. 질서를 지키다 = giữ trật tự.", "example": "지하철을 탈 때 질서를 지킵시다.", "exampleVi": "Hãy giữ trật tự khi lên tàu điện ngầm."},
+  {"ko": "안내문", "vi": "bản hướng dẫn, thông báo", "roman": "annaemun", "example": "박물관 입구에 안내문이 있어요.", "exampleVi": "Ở lối vào bảo tàng có bản hướng dẫn."},
+  {"ko": "새치기하다", "vi": "chen ngang", "roman": "saechigihada", "example": "줄을 설 때 새치기하지 마세요.", "exampleVi": "Khi xếp hàng đừng chen ngang."},
+  {"ko": "삼가다", "vi": "tránh, hạn chế (làm điều gì)", "roman": "samgada", "note": "Dạng đúng là 삼가다, không phải 삼가하다. Hay gặp trong thông báo: 삼가 주세요.", "example": "도서관에서는 통화를 삼가 주세요.", "exampleVi": "Trong thư viện xin tránh nói chuyện điện thoại."},
+  {"ko": "함부로", "vi": "tùy tiện, bừa bãi", "roman": "hamburo", "note": "Thường đi với câu mang ý không nên làm.", "example": "다른 사람의 물건을 함부로 만지지 마세요.", "exampleVi": "Đừng tùy tiện chạm vào đồ của người khác."},
+  {"ko": "실례하다", "vi": "thất lễ, làm phiền", "roman": "sillyehada", "note": "실례합니다 = xin lỗi, làm phiền (khi bắt chuyện); 실례지만 ... = xin lỗi, cho tôi hỏi ...", "example": "실례지만 여기가 어디예요?", "exampleVi": "Xin lỗi, cho tôi hỏi đây là đâu ạ?"},
+  {"ko": "금지하다", "vi": "cấm", "roman": "geumjihada", "note": "Trên biển báo hay viết: 출입 금지 (cấm vào), 흡연 금지 (cấm hút thuốc).", "example": "이 건물에서는 흡연을 금지하고 있습니다.", "exampleVi": "Tòa nhà này cấm hút thuốc."},
+  {"ko": "벌금", "vi": "tiền phạt", "roman": "beolgeum", "note": "벌금을 내다 = nộp phạt.", "example": "여기에 쓰레기를 버리면 벌금을 내야 해요.", "exampleVi": "Vứt rác ở đây thì phải nộp phạt."}
+ ],
+ "grammar": [
+  {
+   "pattern": "N대로, V + 는 대로",
+   "meaning": "Theo như ..., đúng như ...",
+   "explanation": "Diễn tả việc làm đúng theo, không khác với một chuẩn nào đó: lời nói, quy định, kế hoạch, cách làm. Sau danh từ, 대로 là tiểu từ nên viết liền (규칙대로); sau động từ, tính từ thì 대로 viết cách (하는 대로). Nếu việc ở vế trước đã xảy ra thì dùng -(으)ㄴ 대로. Ngoài ra V-는 대로 còn có nghĩa “ngay khi, vừa ... là”: 도착하는 대로 전화하세요 (đến nơi là gọi ngay nhé).",
+   "rules": [
+    {"condition": "Danh từ (viết liền)", "form": "N대로", "sample": "규칙 → 규칙대로, 계획 → 계획대로, 마음 → 마음대로"},
+    {"condition": "Động từ, hiện tại", "form": "V + 는 대로", "sample": "하다 → 하는 대로, 알다 → 아는 대로"},
+    {"condition": "Động từ, quá khứ", "form": "V + (으)ㄴ 대로", "sample": "배우다 → 배운 대로, 듣다 → 들은 대로"},
+    {"condition": "Tính từ", "form": "A + (으)ㄴ 대로", "sample": "편하다 → 편한 대로"}
+   ],
+   "mistakes": [
+    "❌ 어제 배우는 대로 해 보세요. → ✅ 어제 배운 대로 해 보세요. (Việc học đã xảy ra hôm qua nên dùng -(으)ㄴ 대로.)",
+    "❌ 규칙 대로 하세요. → ✅ 규칙대로 하세요. (Sau danh từ viết liền.)",
+    "❌ 선생님 말씀을 대로 했어요. → ✅ 선생님 말씀대로 했어요. (Không thêm 을/를 trước 대로.)"
+   ],
+   "examples": [
+    {"ko": "규칙대로 하지 않으면 벌금을 내야 해요.", "vi": "Không làm theo đúng quy tắc thì phải nộp phạt."},
+    {"ko": "제가 하는 대로 따라 하세요.", "vi": "Hãy làm theo đúng như tôi làm."},
+    {"ko": "어머니가 가르쳐 주신 대로 인사했어요.", "vi": "Tôi đã chào đúng như mẹ dạy."}
+   ]
+  },
+  {
+   "pattern": "V + 지 않으면 안 되다",
+   "meaning": "Không ... là không được, nhất định phải ...",
+   "explanation": "Hai lần phủ định để nhấn mạnh việc nhất định phải làm. Nghĩa giống -아/어야 하다 nhưng mạnh hơn, hay dùng khi nói về quy định, nghĩa vụ, tình thế bắt buộc. Trong khẩu ngữ có thể nói ngắn: 안 V-(으)면 안 되다. Chú ý phân biệt với -(으)면 안 되다 (không được làm): 신발을 벗으면 안 돼요 = không được cởi giày; 신발을 벗지 않으면 안 돼요 = phải cởi giày.",
+   "rules": [
+    {"condition": "Mọi động từ, có hay không có patchim", "form": "V + 지 않으면 안 되다", "sample": "지키다 → 지키지 않으면 안 돼요, 먹다 → 먹지 않으면 안 돼요"},
+    {"condition": "Cách nói ngắn trong khẩu ngữ", "form": "안 V + (으)면 안 되다", "sample": "가다 → 안 가면 안 돼요"},
+    {"condition": "Quá khứ: chia ở 되다", "form": "V + 지 않으면 안 됐다", "sample": "기다리지 않으면 안 됐어요"}
+   ],
+   "mistakes": [
+    "❌ (muốn nói “phải cởi giày”) 신발을 벗으면 안 돼요. → ✅ 신발을 벗지 않으면 안 돼요. (Thiếu -지 않- thì nghĩa thành “không được cởi”.)",
+    "❌ 규칙을 지키지 않으면 안 해요. → ✅ 규칙을 지키지 않으면 안 돼요. (Cuối mẫu câu là 되다, không phải 하다.)",
+    "❌ 줄을 서지 않으면 안 되요. → ✅ 줄을 서지 않으면 안 돼요. (되 + 어요 viết là 돼요.)"
+   ],
+   "examples": [
+    {"ko": "회사에서는 존댓말을 쓰지 않으면 안 돼요.", "vi": "Ở công ty không dùng kính ngữ là không được."},
+    {"ko": "차를 탈 때는 안전벨트를 매지 않으면 안 됩니다.", "vi": "Khi đi ô tô nhất định phải thắt dây an toàn."},
+    {"ko": "시험을 볼 때 학생증을 보여 주지 않으면 안 돼요.", "vi": "Khi đi thi nhất định phải xuất trình thẻ sinh viên."}
+   ]
+  },
+  {
+   "pattern": "V + (으)려던 참이다",
+   "meaning": "Đang định ..., vừa định ... (ngay lúc này)",
+   "explanation": "Cho biết người nói đang định làm việc gì ngay lúc đó thì có việc khác xảy ra hoặc có ai nhắc tới. Hiện tại dùng 참이에요, kể lại thì dùng 참이었어요; hai cách gần như nhau, hay đi với 지금, 마침 (vừa đúng lúc). So với -(으)려고 하다 (dự định nói chung, gần hay xa đều được), mẫu này chỉ dùng cho ý định thực hiện ngay tức thì. Chủ ngữ là người, động từ là hành động có chủ ý.",
+   "rules": [
+    {"condition": "Thân từ không có patchim", "form": "-려던 참이다", "sample": "전화하다 → 전화하려던 참이에요, 나가다 → 나가려던 참이에요"},
+    {"condition": "Thân từ có patchim", "form": "-으려던 참이다", "sample": "먹다 → 먹으려던 참이에요, 묻다 → 물으려던 참이에요"},
+    {"condition": "Patchim ㄹ", "form": "-려던 참이다", "sample": "만들다 → 만들려던 참이에요"}
+   ],
+   "mistakes": [
+    "❌ 내년에 유학을 가려던 참이에요. → ✅ 내년에 유학을 가려고 해요. (Kế hoạch xa không dùng -(으)려던 참이다.)",
+    "❌ 비가 오려던 참이에요. → ✅ 비가 오려고 해요. (Thời tiết không có ý định của con người.)",
+    "❌ 지금 점심을 먹려던 참이에요. → ✅ 지금 점심을 먹으려던 참이에요. (Thân từ có patchim phải dùng -으려던.)"
+   ],
+   "examples": [
+    {"ko": "지금 막 나가려던 참이에요.", "vi": "Tôi vừa định ra ngoài ngay bây giờ."},
+    {"ko": "저도 그 이야기를 하려던 참이었어요.", "vi": "Tôi cũng đang định nói chuyện đó."},
+    {"ko": "점심을 먹으려던 참인데 같이 먹을래요?", "vi": "Tôi đang định ăn trưa, bạn ăn cùng không?"}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Lần đầu đến thăm nhà người Hàn",
+  "context": "Ngày mai Bình đến ăn tối ở nhà một người bạn Hàn Quốc. Seo-yeon gọi điện và chỉ cho Bình vài phép lịch sự.",
+  "speakers": {"A": {"name": "Seo-yeon", "nameKo": "서연", "gender": "female"}, "B": {"name": "Bình", "nameKo": "빈", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "여보세요? 빈 씨, 지금 통화할 수 있어요?", "vi": "A lô? Bình à, bây giờ nói chuyện được không?"},
+   {"speaker": "B", "ko": "네, 저도 서연 씨한테 전화하려던 참이었어요. 내일 한국 친구 집에 가는데 한국 예절을 잘 몰라요.", "vi": "Vâng, tôi cũng đang định gọi cho Seo-yeon. Ngày mai tôi đến nhà bạn người Hàn mà không rành phép lịch sự Hàn Quốc."},
+   {"speaker": "A", "ko": "그래요? 집에 웃어른도 계세요?", "vi": "Thế à? Nhà bạn ấy có người lớn tuổi không?"},
+   {"speaker": "B", "ko": "네, 할아버지께서 같이 사세요. 어떻게 인사해야 해요?", "vi": "Có, ông của bạn ấy sống cùng. Tôi phải chào thế nào?"},
+   {"speaker": "A", "ko": "고개를 숙여서 인사하세요. 그리고 존댓말을 쓰지 않으면 안 돼요.", "vi": "Bạn hãy cúi đầu chào. Và nhất định phải dùng kính ngữ."},
+   {"speaker": "B", "ko": "식사할 때 지켜야 하는 예절도 있어요?", "vi": "Khi ăn có phép lịch sự nào phải giữ không?"},
+   {"speaker": "A", "ko": "네, 할아버지께서 먼저 드신 후에 먹어야 해요. 물건은 두 손으로 받으세요.", "vi": "Có, phải đợi ông ăn trước rồi mới ăn. Còn khi nhận đồ thì hãy nhận bằng hai tay."},
+   {"speaker": "B", "ko": "고마워요. 서연 씨가 가르쳐 준 대로 할게요.", "vi": "Cảm ơn bạn. Tôi sẽ làm đúng như Seo-yeon chỉ."},
+   {"speaker": "A", "ko": "실수할까 봐 너무 걱정하지 마세요. 배려하는 마음이 더 중요해요.", "vi": "Đừng quá lo mình sẽ mắc lỗi. Tấm lòng biết nghĩ cho người khác mới quan trọng hơn."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u15-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "어제 선생님께 ___ 대로 인사했어요.", "sentenceVi": "Tôi đã chào đúng như đã học từ cô giáo hôm qua.", "options": ["배울", "배운", "배워서", "배우기"], "answer": 1, "explanation": "Việc học đã xảy ra hôm qua → V + (으)ㄴ 대로: 배우다 → 배운 대로."},
+  {"id": "s3u15-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "기숙사 규칙입니다. 밤 11시까지 ___.", "sentenceVi": "Đây là nội quy ký túc xá. Nhất định phải về trước 11 giờ đêm.", "options": ["들어오면 안 됩니다", "들어오려던 참입니다", "들어온 적이 없습니다", "들어오지 않으면 안 됩니다"], "answer": 3, "explanation": "“Nhất định phải về” → -지 않으면 안 되다. Nếu bỏ -지 않- thì thành “không được về”, nghĩa ngược lại."},
+  {"id": "s3u15-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để hoàn thành hội thoại.", "sentence": "가: 민수 씨, 점심 먹었어요? 나: 아니요, 지금 막 ___.", "sentenceVi": "A: Min-su, anh ăn trưa chưa? B: Chưa, tôi đang định ăn ngay bây giờ đây.", "options": ["먹으려던 참이에요", "먹은 적이 있어요", "먹은 대로예요", "먹어 왔어요"], "answer": 0, "explanation": "Đang định làm ngay lúc được hỏi → -(으)려던 참이다: 먹다 → 먹으려던 참이에요."},
+  {"id": "s3u15-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "어기다", "vi": "vi phạm"}, {"ko": "벌금", "vi": "tiền phạt"}, {"ko": "삼가다", "vi": "tránh, hạn chế"}, {"ko": "새치기하다", "vi": "chen ngang"}, {"ko": "공손하다", "vi": "lễ phép"}], "explanation": "Cụm nên nhớ: 규칙을 어기다 (vi phạm nội quy), 벌금을 내다 (nộp phạt), 통화를 삼가다 (tránh nói chuyện điện thoại)."},
+  {"id": "s3u15-e5", "type": "reading", "skill": "reading", "prompt": "Đọc nội quy thư viện và trả lời câu hỏi.", "passage": "도서관 규칙입니다. 도서관에 들어올 때 학생증을 보여 주지 않으면 안 됩니다. 도서관에서는 떠들거나 전화하면 안 됩니다. 음식은 가지고 들어올 수 없지만 물은 괜찮습니다. 책은 2주 동안 빌릴 수 있습니다. 모두 규칙대로 해 주시기 바랍니다.", "passageVi": "Đây là nội quy thư viện. Khi vào thư viện, nhất định phải xuất trình thẻ sinh viên. Trong thư viện không được làm ồn hoặc gọi điện thoại. Không được mang thức ăn vào nhưng nước thì được. Sách được mượn trong hai tuần. Mong mọi người làm đúng theo nội quy.", "question": "Nội dung nào đúng với nội quy?", "options": ["Không cần thẻ sinh viên khi vào", "Được gọi điện nếu nói nhỏ", "Được mang nước vào thư viện", "Được mượn sách trong một tháng"], "answer": 2, "explanation": "“음식은 가지고 들어올 수 없지만 물은 괜찮습니다” → không mang thức ăn nhưng nước thì được."},
+  {"id": "s3u15-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "한국에서는 웃어른께 물건을 드릴 때 두 손으로 드려요. 저는 처음에 이 예절을 몰라서 한 손으로 선물을 드렸어요. 그때 한국 친구가 저에게 두 손으로 드리라고 했어요. 저는 친구가 말한 대로 다시 드렸어요. 할머니께서는 웃으면서 괜찮다고 하셨어요. 그날 한국 예절을 하나 배웠어요.", "passageVi": "Ở Hàn Quốc, khi đưa đồ cho người lớn tuổi thì đưa bằng hai tay. Lúc đầu tôi không biết phép lịch sự này nên đã tặng quà bằng một tay. Khi đó người bạn Hàn Quốc bảo tôi đưa bằng hai tay. Tôi đã đưa lại đúng như lời bạn nói. Bà cười và bảo không sao. Hôm đó tôi đã học được một phép lịch sự của Hàn Quốc.", "question": "Người bạn Hàn Quốc đã bảo người viết làm gì?", "options": ["Đưa quà bằng hai tay", "Cúi đầu xin lỗi bà", "Mua món quà khác", "Nhận quà bằng một tay"], "answer": 0, "explanation": "“두 손으로 드리라고 했어요” → bảo đưa (quà) bằng hai tay."},
+  {"id": "s3u15-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng của quy định.", "audio": "여기에서는 신발을 벗지 않으면 안 됩니다.", "voice": "female", "options": ["Không được cởi giày ở đây", "Phải cởi giày ở đây", "Cởi giày hay không đều được", "Ở đây có chỗ bán giày"], "answer": 1, "explanation": "벗지 않으면 안 됩니다 = không cởi là không được → phải cởi. Hai lần phủ định thành khẳng định mạnh."},
+  {"id": "s3u15-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết người nói đang định làm gì.", "audio": "아, 빈 씨! 지금 빈 씨한테 전화하려던 참이었어요.", "voice": "male", "options": ["Đến nhà Bình", "Chờ điện thoại của Bình", "Gọi điện cho Bình", "Nhắn tin cho Bình"], "answer": 2, "explanation": "전화하려던 참이었어요 = đang định gọi điện; 빈 씨한테 = cho Bình."},
+  {"id": "s3u15-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "제가 하는 대로 따라 해 보세요.", "voice": "female", "words": ["제가", "하는", "대로", "따라", "해", "보세요."], "translation": "Hãy thử làm theo đúng như tôi làm.", "explanation": "V + 는 대로 (đúng như) đứng trước hành động chính 따라 하다 (làm theo)."},
+  {"id": "s3u15-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "웃어른께는 존댓말을 쓰지 않으면 안 돼요.", "voice": "male", "words": ["웃어른께는", "존댓말을", "쓰지", "않으면", "안", "돼요."], "translation": "Với người lớn tuổi nhất định phải dùng kính ngữ.", "explanation": "쓰지 않으면 안 돼요 = không dùng là không được → phải dùng."}
+ ]
+}

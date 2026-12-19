@@ -1,0 +1,115 @@
+{
+ "vocab": [
+  {"ko": "소식", "vi": "tin tức, tin (về ai, việc gì)", "roman": "sosik", "note": "소식 là tin về người, việc mình quan tâm; 뉴스 là bản tin thời sự.", "example": "고향 친구한테서 반가운 소식이 왔어요.", "exampleVi": "Tôi nhận được tin vui từ bạn ở quê."},
+  {"ko": "소문", "vi": "tin đồn", "roman": "somun", "note": "소문이 나다 = có tin đồn, tiếng đồn lan ra.", "example": "그 식당은 맛있다고 소문이 났어요.", "exampleVi": "Tiếng đồn lan ra là quán ăn đó ngon."},
+  {"ko": "사실", "vi": "sự thật", "roman": "sasil", "note": "사실 = sự thật (từ Hán Hàn). Đứng đầu câu: 사실 ... = thật ra ...", "example": "그 이야기는 사실이 아니에요.", "exampleVi": "Chuyện đó không phải sự thật."},
+  {"ko": "기사", "vi": "bài báo, bản tin", "roman": "gisa", "note": "Từ đồng âm 기사 còn có nghĩa “tài xế, thợ kỹ thuật”: 수리 기사.", "example": "아침에 재미있는 기사를 읽었어요.", "exampleVi": "Buổi sáng tôi đã đọc một bài báo thú vị."},
+  {"ko": "기자", "vi": "phóng viên, nhà báo", "roman": "gija", "note": "기자 = ký giả (từ Hán Hàn).", "example": "제 꿈은 신문 기자가 되는 거예요.", "exampleVi": "Ước mơ của tôi là trở thành nhà báo."},
+  {"ko": "인터뷰", "vi": "cuộc phỏng vấn", "roman": "inteobyu", "note": "Phỏng vấn báo chí là 인터뷰; phỏng vấn xin việc thường là 면접.", "example": "유명한 작가와 인터뷰를 했어요.", "exampleVi": "Tôi đã phỏng vấn một nhà văn nổi tiếng."},
+  {"ko": "제목", "vi": "tiêu đề, nhan đề", "roman": "jemok", "note": "제목 = đề mục (từ Hán Hàn).", "example": "글의 제목을 먼저 정하세요.", "exampleVi": "Hãy chọn tiêu đề bài viết trước."},
+  {"ko": "주제", "vi": "chủ đề", "roman": "juje", "note": "주제 = chủ đề (từ Hán Hàn).", "example": "이번 글쓰기의 주제는 환경이에요.", "exampleVi": "Chủ đề bài viết lần này là môi trường."},
+  {"ko": "내용", "vi": "nội dung", "roman": "naeyong", "note": "내용 = nội dung (từ Hán Hàn).", "example": "이 책의 내용이 조금 어려워요.", "exampleVi": "Nội dung cuốn sách này hơi khó."},
+  {"ko": "문장", "vi": "câu (văn)", "roman": "munjang", "note": "문장 là câu, 단어 là từ, 글 là bài viết.", "example": "짧은 문장으로 써 보세요.", "exampleVi": "Hãy thử viết bằng câu ngắn."},
+  {"ko": "맞춤법", "vi": "chính tả", "roman": "matchumbeop", "note": "[맏춤뻡]", "example": "한국어는 맞춤법이 어려워요.", "exampleVi": "Chính tả tiếng Hàn khó."},
+  {"ko": "의견", "vi": "ý kiến", "roman": "uigyeon", "note": "의견 = ý kiến (từ Hán Hàn).", "example": "여러분의 의견을 듣고 싶습니다.", "exampleVi": "Tôi muốn nghe ý kiến của mọi người."},
+  {"ko": "보고서", "vi": "bản báo cáo", "roman": "bogoseo", "example": "내일까지 보고서를 내야 해요.", "exampleVi": "Tôi phải nộp báo cáo trước ngày mai."},
+  {"ko": "전하다", "vi": "chuyển lời, chuyển đến", "roman": "jeonhada", "note": "안부를 전하다 = chuyển lời hỏi thăm.", "example": "부모님께 안부를 전해 주세요.", "exampleVi": "Cho tôi gửi lời hỏi thăm bố mẹ bạn."},
+  {"ko": "알리다", "vi": "thông báo, cho biết", "roman": "allida", "note": "Sai khiến của 알다 (biết).", "example": "친구들에게 결혼 소식을 알렸어요.", "exampleVi": "Tôi đã báo tin kết hôn cho bạn bè."},
+  {"ko": "표현하다", "vi": "diễn đạt, thể hiện", "roman": "pyohyeonhada", "note": "표현 = biểu hiện (từ Hán Hàn).", "example": "제 생각을 한국어로 표현하기 어려워요.", "exampleVi": "Khó diễn đạt suy nghĩ của tôi bằng tiếng Hàn."},
+  {"ko": "요약하다", "vi": "tóm tắt", "roman": "yoyakada", "note": "[요야카다]", "example": "기사를 세 문장으로 요약했어요.", "exampleVi": "Tôi đã tóm tắt bài báo trong ba câu."},
+  {"ko": "수정하다", "vi": "chỉnh sửa (bài viết, kế hoạch)", "roman": "sujeonghada", "note": "Sửa máy móc thì dùng 수리하다.", "example": "선생님의 의견을 듣고 글을 수정했어요.", "exampleVi": "Tôi nghe ý kiến của thầy rồi sửa lại bài viết."}
+ ],
+ "grammar": [
+  {
+   "pattern": "Văn viết: V + ㄴ/는다, A + 다, N(이)다",
+   "meaning": "Đuôi câu kể trong văn viết",
+   "explanation": "Đây là đuôi câu trung tính dùng trong báo chí, báo cáo, sách, bài luận, nhật ký và phần viết của kỳ thi TOPIK II. Người viết không hướng đến một người nghe cụ thể nên không thêm 요 hay -습니다. Trong cả bài phải dùng thống nhất một kiểu đuôi câu. Tự xưng là 나, 우리 chứ không dùng 저, 저희. Trong khẩu ngữ, kiểu này cũng gặp khi nói thân mật hoặc tự nói với mình.",
+   "rules": [
+    {"condition": "Động từ, hiện tại", "form": "-ㄴ다 (không patchim, ㄹ) / -는다 (có patchim)", "sample": "가다 → 간다, 만들다 → 만든다, 읽다 → 읽는다"},
+    {"condition": "Tính từ, 있다/없다", "form": "-다", "sample": "좋다 → 좋다, 많다 → 많다, 있다 → 있다"},
+    {"condition": "Danh từ", "form": "N이다 (sau nguyên âm có thể bỏ 이), N이/가 아니다", "sample": "학생이다, 기자다, 사실이 아니다"},
+    {"condition": "Quá khứ / tương lai", "form": "-았/었다 / -(으)ㄹ 것이다", "sample": "갔다, 좋았다 / 갈 것이다, 좋을 것이다"}
+   ],
+   "mistakes": [
+    "❌ 나는 매일 책을 읽다. → ✅ 나는 매일 책을 읽는다. (Động từ hiện tại phải có -ㄴ/는다.)",
+    "❌ 오늘은 날씨가 좋는다. → ✅ 오늘은 날씨가 좋다. (Tính từ chỉ dùng -다.)",
+    "❌ 저는 학교에 간다. → ✅ 나는 학교에 간다. (Văn viết kiểu này xưng 나, không xưng 저.)"
+   ],
+   "examples": [
+    {"ko": "나는 주말마다 도서관에서 책을 읽는다.", "vi": "Cuối tuần nào tôi cũng đọc sách ở thư viện."},
+    {"ko": "요즘 한국어를 배우는 사람이 많다.", "vi": "Dạo này có nhiều người học tiếng Hàn."},
+    {"ko": "어제 친구와 함께 전시회에 갔다.", "vi": "Hôm qua tôi đã đi xem triển lãm cùng bạn."}
+   ]
+  },
+  {
+   "pattern": "-대요 / -냬요 / -래요 / -재요",
+   "meaning": "Nghe nói ... / hỏi là ... / bảo hãy ... / rủ ... (gián tiếp rút gọn)",
+   "explanation": "Trong khẩu ngữ, các câu gián tiếp được nói gọn: -다고 해요 → -대요 (kể), -냐고 해요 → -냬요 (hỏi), -(으)라고 해요 → -(으)래요 (bảo), -자고 해요 → -재요 (rủ). Với danh từ, (이)라고 해요 → (이)래요. Dùng để truyền lại tin hoặc lời vừa nghe; không dùng trong văn viết trang trọng. Chú ý phân biệt -대요 (nghe người khác nói) với -던데요 (chính mình chứng kiến).",
+   "rules": [
+    {"condition": "Câu kể", "form": "V-ㄴ/는대요, A-대요, -았/었대요, N(이)래요", "sample": "가다 → 간대요, 좋다 → 좋대요, 왔다 → 왔대요, 학생 → 학생이래요"},
+    {"condition": "Câu hỏi", "form": "-냬요", "sample": "“어디 가요?” → 어디 가냬요"},
+    {"condition": "Câu mệnh lệnh", "form": "-(으)래요, phủ định -지 말래요", "sample": "“앉으세요” → 앉으래요, “가지 마세요” → 가지 말래요"},
+    {"condition": "Câu rủ rê", "form": "-재요, phủ định -지 말재요", "sample": "“같이 먹어요” → 같이 먹재요"}
+   ],
+   "mistakes": [
+    "❌ 내일 비가 오대요. → ✅ 내일 비가 온대요. (Động từ hiện tại: -ㄴ/는대요.)",
+    "❌ 그 사람은 기자대요. → ✅ 그 사람은 기자래요. (Danh từ dùng (이)래요.)",
+    "❌ 친구가 같이 영화 보래요. (muốn nói “bạn rủ xem”) → ✅ 친구가 같이 영화 보재요. (-래요 là bảo làm, -재요 là rủ làm cùng.)"
+   ],
+   "examples": [
+    {"ko": "민수 씨가 다음 달에 결혼한대요.", "vi": "Nghe nói tháng sau Min-su kết hôn."},
+    {"ko": "엄마가 빨리 집에 오래요.", "vi": "Mẹ bảo về nhà nhanh lên."},
+    {"ko": "동생이 저한테 언제 오냬요. 그리고 저녁을 같이 먹재요.", "vi": "Em tôi hỏi bao giờ tôi về. Rồi còn rủ ăn tối cùng."}
+   ]
+  },
+  {
+   "pattern": "-다고 들었다",
+   "meaning": "(Tôi) nghe nói rằng ...",
+   "explanation": "Dùng để nói điều mình đã nghe được từ người khác hoặc từ tin tức. Phần trước 들었다 chia giống -다고 하다: động từ -ㄴ/는다고, tính từ -다고, danh từ (이)라고, quá khứ -았/었다고. Nguồn tin đi với 한테서/에게서 (người) hoặc 에서 (báo, đài): 친구한테서 ... 들었어요, 뉴스에서 ... 들었어요. So với -대요, mẫu này nhấn mạnh “tôi đã nghe”, hợp cả khi bắt chuyện, xác nhận thông tin lẫn khi nói trang trọng: -다고 들었습니다.",
+   "rules": [
+    {"condition": "Động từ, hiện tại", "form": "-ㄴ/는다고 들었다", "sample": "살다 → 산다고 들었어요, 먹다 → 먹는다고 들었어요"},
+    {"condition": "Tính từ, 있다/없다", "form": "-다고 들었다", "sample": "바쁘다 → 바쁘다고 들었어요, 있다 → 있다고 들었어요"},
+    {"condition": "Danh từ", "form": "N(이)라고 들었다", "sample": "사실 → 사실이라고 들었어요, 기자 → 기자라고 들었어요"},
+    {"condition": "Quá khứ / tương lai", "form": "-았/었다고 / -(으)ㄹ 거라고 들었다", "sample": "합격했다고 들었어요, 올 거라고 들었어요"}
+   ],
+   "mistakes": [
+    "❌ 그 소식이 사실다고 들었어요. → ✅ 그 소식이 사실이라고 들었어요. (Danh từ dùng (이)라고.)",
+    "❌ 다음 달에 결혼하다고 들었어요. → ✅ 다음 달에 결혼한다고 들었어요. (Động từ hiện tại phải có -ㄴ/는다고.)",
+    "❌ (việc đã qua) 어제 사고가 난다고 들었어요. → ✅ 어제 사고가 났다고 들었어요. (Việc đã xảy ra thì dùng -았/었다고.)"
+   ],
+   "examples": [
+    {"ko": "시험이 아주 어렵다고 들었어요.", "vi": "Tôi nghe nói kỳ thi rất khó."},
+    {"ko": "뉴스에서 내일 눈이 온다고 들었어요.", "vi": "Tôi nghe bản tin nói ngày mai có tuyết."},
+    {"ko": "한국에서 오래 사셨다고 들었습니다.", "vi": "Tôi nghe nói ông/bà đã sống lâu ở Hàn Quốc."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Bài báo cho tờ báo trường",
+  "context": "So-ra và Long cùng ở câu lạc bộ báo của trường. So-ra có một tin nóng muốn viết bài.",
+  "speakers": {"A": {"name": "So-ra", "nameKo": "소라", "gender": "female"}, "B": {"name": "Long", "nameKo": "롱", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "롱 씨, 그 소식 들었어요? 김 선생님이 다음 달에 결혼하신대요.", "vi": "Long ơi, nghe tin đó chưa? Nghe nói thầy Kim tháng sau kết hôn đấy."},
+   {"speaker": "B", "ko": "정말이에요? 저는 내년에 하신다고 들었어요. 그냥 소문 아니에요?", "vi": "Thật à? Tôi nghe nói sang năm thầy mới cưới mà. Không phải chỉ là tin đồn chứ?"},
+   {"speaker": "A", "ko": "사실이에요. 제가 선생님께 직접 들었어요. 그래서 민지 씨가 이 소식을 학교 신문에 쓰재요.", "vi": "Thật mà. Tôi nghe trực tiếp từ thầy. Vì vậy Min-ji rủ chúng mình viết tin này lên báo trường."},
+   {"speaker": "B", "ko": "좋은 생각이네요. 누가 기사를 써요?", "vi": "Ý hay đấy. Ai viết bài?"},
+   {"speaker": "A", "ko": "민지 씨가 롱 씨한테 쓰래요. 롱 씨가 글을 제일 잘 쓰잖아요.", "vi": "Min-ji bảo Long viết. Bạn viết hay nhất mà."},
+   {"speaker": "B", "ko": "제가요? 저는 맞춤법도 자주 틀리는데요.", "vi": "Tôi á? Tôi còn hay sai chính tả nữa."},
+   {"speaker": "A", "ko": "제가 수정해 줄게요. 짧은 문장으로 쉽게 쓰면 돼요.", "vi": "Tôi sẽ sửa giúp. Chỉ cần viết câu ngắn, dễ hiểu là được."},
+   {"speaker": "B", "ko": "그럼 첫 문장은 ‘김 선생님이 다음 달 10일에 결혼한다.’ 어때요?", "vi": "Vậy câu đầu tiên là “Thầy Kim kết hôn vào ngày 10 tháng sau.” được không?"},
+   {"speaker": "A", "ko": "좋아요! 제목은 ‘반가운 소식이 있다’로 해요.", "vi": "Được đấy! Tiêu đề thì đặt là “Có tin vui” nhé."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u19-e1", "type": "fill", "skill": "reading", "prompt": "Chọn đuôi câu đúng trong văn viết.", "sentence": "나는 매일 아침 신문을 ___.", "sentenceVi": "Sáng nào tôi cũng đọc báo. (văn viết)", "options": ["읽다", "읽은다", "읽는다", "읽어요"], "answer": 2, "explanation": "Văn viết (xưng 나), động từ có patchim ở hiện tại: V + 는다 → 읽는다. 읽다 chỉ là dạng từ điển."},
+  {"id": "s3u19-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng rút gọn đúng để truyền lại lời nói.", "sentence": "선생님: “보고서를 수정하세요.” → 선생님이 보고서를 ___.", "sentenceVi": "Thầy giáo: “Hãy sửa báo cáo.” → Thầy bảo hãy sửa báo cáo.", "options": ["수정하래요", "수정하재요", "수정하냬요", "수정한대요"], "answer": 0, "explanation": "Câu gốc là yêu cầu (-(으)세요) → -(으)라고 해요 rút gọn thành -(으)래요: 수정하래요."},
+  {"id": "s3u19-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "그 소문이 ___ 들었어요.", "sentenceVi": "Tôi nghe nói tin đồn đó là sự thật.", "options": ["사실다고", "사실이라고", "사실한다고", "사실이냐고"], "answer": 1, "explanation": "Với danh từ: N(이)라고 들었다. 사실 có patchim → 사실이라고."},
+  {"id": "s3u19-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "제목", "vi": "tiêu đề"}, {"ko": "맞춤법", "vi": "chính tả"}, {"ko": "의견", "vi": "ý kiến"}, {"ko": "소문", "vi": "tin đồn"}, {"ko": "요약하다", "vi": "tóm tắt"}], "explanation": "제목 là tên bài viết, 주제 là chủ đề; 소문 là tin chưa chắc chắn, 사실 là sự thật."},
+  {"id": "s3u19-e5", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và trả lời câu hỏi.", "passage": "나는 매일 밤 한국어로 일기를 쓴다. 처음에는 한 문장을 쓰는 것도 어려웠다. 맞춤법을 몰라서 많이 틀렸다. 하지만 꾸준히 쓰니까 글쓰기가 점점 쉬워졌다. 요즘은 내 생각을 한국어로 표현하는 것이 재미있다. 앞으로도 계속 일기를 쓸 것이다.", "passageVi": "Tối nào tôi cũng viết nhật ký bằng tiếng Hàn. Lúc đầu viết một câu thôi cũng khó. Tôi không biết chính tả nên sai nhiều. Nhưng vì viết đều đặn nên việc viết dần trở nên dễ hơn. Dạo này tôi thấy thú vị khi diễn đạt suy nghĩ của mình bằng tiếng Hàn. Sau này tôi sẽ vẫn tiếp tục viết nhật ký.", "question": "Nhờ đâu mà người viết thấy viết tiếng Hàn dễ hơn?", "options": ["Nhờ đọc nhiều báo", "Nhờ học thuộc câu mẫu", "Nhờ thầy sửa bài", "Nhờ viết nhật ký đều đặn"], "answer": 3, "explanation": "“꾸준히 쓰니까 글쓰기가 점점 쉬워졌다” → vì viết đều đặn nên việc viết dễ dần."},
+  {"id": "s3u19-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bản tin ngắn và trả lời câu hỏi.", "passage": "한국대학교 도서관이 다음 달 1일부터 밤 12시까지 문을 연다. 지금까지는 밤 10시에 문을 닫아서 학생들이 불편해했다. 학교 신문 인터뷰에서 한 학생은 “늦게까지 공부할 수 있어서 좋다”고 했다. 하지만 일요일에는 지금처럼 오후 6시에 문을 닫는다. 도서관은 학생들의 의견을 더 들을 것이라고 한다.", "passageVi": "Thư viện Trường Đại học Hankuk sẽ mở cửa đến 12 giờ đêm từ ngày 1 tháng sau. Đến nay thư viện đóng cửa lúc 10 giờ tối nên sinh viên thấy bất tiện. Trả lời phỏng vấn của báo trường, một sinh viên nói: “Học được đến khuya nên thích lắm.” Nhưng Chủ nhật thư viện vẫn đóng cửa lúc 6 giờ chiều như hiện nay. Thư viện cho biết sẽ lắng nghe thêm ý kiến của sinh viên.", "question": "Nội dung nào đúng với bản tin?", "options": ["Chủ nhật thư viện vẫn đóng cửa lúc 6 giờ chiều", "Hiện nay thư viện mở đến 12 giờ đêm", "Sinh viên không thích thay đổi này", "Chủ nhật thư viện nghỉ cả ngày"], "answer": 0, "explanation": "“일요일에는 지금처럼 오후 6시에 문을 닫는다.” Mở đến 12 giờ đêm là từ ngày 1 tháng sau, chưa phải hiện nay."},
+  {"id": "s3u19-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nội dung đúng.", "audio": "민지 씨가 저한테 주말에 같이 영화 보재요.", "voice": "female", "options": ["Min-ji hỏi tôi đã xem phim chưa", "Min-ji bảo tôi đi xem phim một mình", "Min-ji rủ tôi cuối tuần đi xem phim", "Min-ji nói cuối tuần đã xem phim"], "answer": 2, "explanation": "보재요 = 보자고 해요 → rủ cùng xem."},
+  {"id": "s3u19-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết người nói đã nghe được tin gì.", "audio": "남 씨가 한국 회사에 취직했다고 들었어요.", "voice": "male", "options": ["Nam muốn xin việc ở công ty Hàn Quốc", "Nam đã có việc ở công ty Hàn Quốc", "Nam đã nghỉ việc ở công ty Hàn Quốc", "Nam đi du lịch Hàn Quốc"], "answer": 1, "explanation": "취직했다고 들었어요 = tôi nghe nói đã xin được việc (quá khứ -았/었다고)."},
+  {"id": "s3u19-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "그 작가의 새 책이 아주 재미있대요.", "voice": "female", "words": ["그", "작가의", "새", "책이", "아주", "재미있대요."], "translation": "Nghe nói cuốn sách mới của nhà văn đó rất hay.", "explanation": "재미있대요 = 재미있다고 해요 (nghe người khác nói). 아주 đứng ngay trước 재미있대요."},
+  {"id": "s3u19-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "뉴스에서 내일부터 추워진다고 들었어요.", "voice": "male", "words": ["뉴스에서", "내일부터", "추워진다고", "들었어요."], "translation": "Tôi nghe bản tin nói từ ngày mai trời trở lạnh.", "explanation": "Nguồn tin (뉴스에서) + nội dung (추워진다고) + 들었어요."}
+ ]
+}

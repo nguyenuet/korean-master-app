@@ -1,0 +1,108 @@
+{
+ "vocab": [
+  {"ko": "계획", "vi": "kế hoạch", "roman": "gyehoek", "note": "Thường đọc [게획]. 計劃 = kế hoạch. 계획을 세우다 = lập kế hoạch.", "example": "새해 계획을 세웠어요?", "exampleVi": "Bạn đã lập kế hoạch năm mới chưa?"},
+  {"ko": "세우다", "vi": "lập, dựng nên", "roman": "seuda", "note": "Đi với 계획 (kế hoạch), 목표 (mục tiêu).", "example": "방학 계획을 세우고 있어요.", "exampleVi": "Tôi đang lập kế hoạch cho kỳ nghỉ."},
+  {"ko": "목표", "vi": "mục tiêu", "roman": "mokpyo", "note": "目標 = mục tiêu.", "example": "올해 목표는 한국어를 잘하는 거예요.", "exampleVi": "Mục tiêu năm nay của tôi là giỏi tiếng Hàn."},
+  {"ko": "꿈", "vi": "ước mơ, giấc mơ", "roman": "kkum", "example": "제 꿈은 의사예요.", "exampleVi": "Ước mơ của tôi là làm bác sĩ."},
+  {"ko": "이루다", "vi": "đạt được, thực hiện", "roman": "iruda", "note": "꿈을 이루다 = thực hiện ước mơ.", "example": "드디어 꿈을 이루었어요.", "exampleVi": "Cuối cùng tôi đã thực hiện được ước mơ."},
+  {"ko": "미래", "vi": "tương lai", "roman": "mirae", "note": "未來 = vị lai.", "example": "미래를 위해서 열심히 공부해요.", "exampleVi": "Tôi học chăm chỉ vì tương lai."},
+  {"ko": "유학", "vi": "du học", "roman": "yuhak", "note": "留學 = lưu học. 유학을 가다 = đi du học.", "example": "내년에 한국으로 유학을 갈 거예요.", "exampleVi": "Sang năm tôi sẽ đi du học Hàn Quốc."},
+  {"ko": "졸업하다", "vi": "tốt nghiệp", "roman": "joreopada", "note": "[조러파다]. 대학교를 졸업하다 = tốt nghiệp đại học.", "example": "저는 작년에 대학교를 졸업했어요.", "exampleVi": "Năm ngoái tôi đã tốt nghiệp đại học."},
+  {"ko": "취직하다", "vi": "xin được việc, có việc làm", "roman": "chwijikada", "note": "[취지카다]. Dùng với 에: 회사에 취직하다.", "example": "누나가 은행에 취직했어요.", "exampleVi": "Chị tôi đã xin được việc ở ngân hàng."},
+  {"ko": "합격하다", "vi": "đỗ, thi đậu", "roman": "hapgyeokada", "note": "[합껴카다]. 合格 = hợp cách. Dùng với 에: 시험에 합격하다.", "example": "시험에 합격해서 기뻐요.", "exampleVi": "Tôi vui vì đã thi đỗ."},
+  {"ko": "자격증", "vi": "chứng chỉ, giấy chứng nhận", "roman": "jagyeokjeung", "note": "[자격쯩]. 자격증을 따다 = lấy chứng chỉ.", "example": "요리사 자격증을 따고 싶어요.", "exampleVi": "Tôi muốn lấy chứng chỉ đầu bếp."},
+  {"ko": "따다", "vi": "lấy được (bằng, điểm); hái", "roman": "ttada", "example": "동생이 운전면허를 땄어요.", "exampleVi": "Em tôi đã lấy được bằng lái xe."},
+  {"ko": "노력하다", "vi": "nỗ lực, cố gắng", "roman": "noryeokada", "note": "[노려카다]. 努力 = nỗ lực.", "example": "더 노력하면 잘할 수 있어요.", "exampleVi": "Nếu cố gắng hơn thì bạn có thể làm tốt."},
+  {"ko": "포기하다", "vi": "bỏ cuộc, từ bỏ", "roman": "pogihada", "example": "어려워도 괜찮아요. 포기하지 마세요.", "exampleVi": "Khó cũng không sao. Đừng bỏ cuộc."},
+  {"ko": "결심하다", "vi": "quyết tâm", "roman": "gyeolsimhada", "note": "[결씸하다]. 決心 = quyết tâm. Hay gặp: -기로 결심하다.", "example": "매일 운동하기로 결심했어요.", "exampleVi": "Tôi đã quyết tâm tập thể dục mỗi ngày."},
+  {"ko": "담배를 끊다", "vi": "bỏ thuốc lá", "roman": "dambaereul kkeunta", "note": "끊다 [끈타]; 끊어요 [끄너요].", "example": "아버지가 담배를 끊으셨어요.", "exampleVi": "Bố tôi đã bỏ thuốc lá."}
+ ],
+ "grammar": [
+  {
+   "pattern": "V/A-았/었으면 좋겠다",
+   "meaning": "Ước gì..., mong là..., giá mà... thì tốt",
+   "explanation": "Dùng để nói lên mong muốn, hy vọng về một việc chưa xảy ra hoặc khác với thực tế. Tuy có hình thức quá khứ -았/었- nhưng nghĩa không phải quá khứ mà là điều mong ước. So với V-고 싶다 (chỉ nói về việc chính mình muốn làm), mẫu này dùng được cho người khác, sự vật, thời tiết: 비가 왔으면 좋겠어요. Nó cũng là cách nhờ, khuyên khéo: 일찍 왔으면 좋겠어요 (mong bạn đến sớm). Với danh từ dùng N이었으면/였으면 좋겠다.",
+   "rules": [
+    {"condition": "Nguyên âm cuối là ㅏ, ㅗ", "form": "V/A + 았으면 좋겠다", "sample": "가다 → 갔으면 좋겠어요, 좋다 → 좋았으면 좋겠어요"},
+    {"condition": "Nguyên âm cuối là âm khác", "form": "V/A + 었으면 좋겠다", "sample": "있다 → 있었으면 좋겠어요, 쉬다 → 쉬었으면 좋겠어요"},
+    {"condition": "Từ có 하다", "form": "V/A + 했으면 좋겠다", "sample": "합격하다 → 합격했으면 좋겠어요"},
+    {"condition": "Danh từ có / không có patchim", "form": "N이었으면 / N였으면 좋겠다", "sample": "방학 → 방학이었으면, 부자 → 부자였으면"}
+   ],
+   "mistakes": [
+    "❌ 시험에 합격했으면 좋았어요. → ✅ 시험에 합격했으면 좋겠어요. (Mong ước thì cuối câu phải là 좋겠다.)",
+    "❌ 동생이 열심히 공부하고 싶어요. (ý: tôi mong em học chăm) → ✅ 동생이 열심히 공부했으면 좋겠어요. (Mong người khác làm thì không dùng -고 싶다.)"
+   ],
+   "examples": [
+    {"ko": "이번 시험에 꼭 합격했으면 좋겠어요.", "vi": "Mong là kỳ thi này tôi nhất định sẽ đỗ."},
+    {"ko": "내일은 비가 안 왔으면 좋겠어요.", "vi": "Mong là ngày mai trời không mưa."},
+    {"ko": "집이 좀 더 넓었으면 좋겠어요.", "vi": "Ước gì nhà rộng hơn một chút."}
+   ]
+  },
+  {
+   "pattern": "V-기 위해서, N을/를 위해서",
+   "meaning": "Để..., vì (mục đích, lợi ích của)...",
+   "explanation": "V-기 위해서 nêu mục đích của hành động ở vế sau; hai vế có cùng chủ ngữ. N을/를 위해서 nghĩa là “vì N”, làm điều gì có lợi cho người hoặc việc đó: 가족을 위해서. So với V-(으)러 (chỉ dùng trước 가다, 오다), -기 위해서 dùng được với mọi động từ và nghe trang trọng hơn. Khác với V-(으)려고 하다 (định làm), vế sau của -기 위해서 là việc làm để đạt mục đích. Thường chỉ gắn với động từ; tính từ cần đổi thành động từ bằng -아/어지다: 건강해지기 위해서. Có thể bỏ 서: -기 위해.",
+   "rules": [
+    {"condition": "Mọi động từ, có hay không có patchim", "form": "V + 기 위해서", "sample": "사다 → 사기 위해서, 먹다 → 먹기 위해서"},
+    {"condition": "Danh từ có patchim", "form": "N + 을 위해서", "sample": "가족 → 가족을 위해서, 건강 → 건강을 위해서"},
+    {"condition": "Danh từ không có patchim", "form": "N + 를 위해서", "sample": "미래 → 미래를 위해서, 친구 → 친구를 위해서"}
+   ],
+   "mistakes": [
+    "❌ 자격증을 땄기 위해서 공부해요. → ✅ 자격증을 따기 위해서 공부해요. (Không thêm thì quá khứ trước 기.)",
+    "❌ 가족이 위해서 요리해요. → ✅ 가족을 위해서 요리해요. (Dùng tiểu từ 을/를.)",
+    "❌ 비가 오기 위해서 집에 있어요. → ✅ 비가 오기 때문에 집에 있어요. (Đây là lý do, không phải mục đích.)"
+   ],
+   "examples": [
+    {"ko": "한국으로 유학을 가기 위해서 한국어를 배워요.", "vi": "Tôi học tiếng Hàn để đi du học Hàn Quốc."},
+    {"ko": "건강을 위해서 담배를 끊었어요.", "vi": "Vì sức khỏe, tôi đã bỏ thuốc lá."},
+    {"ko": "어머니를 위해서 저녁을 만들었어요.", "vi": "Tôi đã nấu bữa tối cho mẹ."}
+   ]
+  },
+  {
+   "pattern": "V-(으)ㄹ지 모르겠다",
+   "meaning": "Không biết có... hay không / không biết sẽ...",
+   "explanation": "Dùng khi người nói không chắc về một việc chưa xảy ra, thường kèm chút lo lắng. Nếu có từ để hỏi (뭐, 언제, 어디, 누가...) thì nghĩa là “không biết sẽ...”: 뭘 먹을지 모르겠어요. Nếu không có từ để hỏi thì nghĩa là “không biết có... không”: 합격할지 모르겠어요. So với -는지/-(으)ㄴ지 모르다 đã học (hỏi về sự thật hiện tại hoặc quá khứ), -(으)ㄹ지 hướng về tương lai, phỏng đoán. Có thể đặt hai khả năng cạnh nhau: 갈지 안 갈지 모르겠어요.",
+   "rules": [
+    {"condition": "Thân từ không có patchim hoặc có patchim ㄹ", "form": "V + ㄹ지 모르겠다", "sample": "가다 → 갈지 모르겠어요, 살다 → 살지 모르겠어요"},
+    {"condition": "Thân từ có patchim", "form": "V + 을지 모르겠다", "sample": "먹다 → 먹을지 모르겠어요"},
+    {"condition": "Bất quy tắc ㄷ, ㅅ", "form": "ㄷ → ㄹ + 을지, ㅅ rụng + 을지", "sample": "듣다 → 들을지 모르겠어요, 낫다 → 나을지 모르겠어요"}
+   ],
+   "mistakes": [
+    "❌ 내년에 어디에서 살았는지 모르겠어요. → ✅ 내년에 어디에서 살지 모르겠어요. (Việc tương lai chưa chắc thì dùng -(으)ㄹ지; -았/었는지 nói về việc đã xảy ra.)",
+    "❌ 뭘 먹을 지 모르겠어요. → ✅ 뭘 먹을지 모르겠어요. (ㄹ지 viết liền; 지 viết cách chỉ khi nói khoảng thời gian: 먹은 지.)"
+   ],
+   "examples": [
+    {"ko": "졸업한 후에 뭘 할지 모르겠어요.", "vi": "Tôi không biết sau khi tốt nghiệp sẽ làm gì."},
+    {"ko": "제가 잘할 수 있을지 모르겠어요.", "vi": "Không biết tôi có làm tốt được không."},
+    {"ko": "친구가 이 선물을 좋아할지 모르겠어요.", "vi": "Không biết bạn tôi có thích món quà này không."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Kế hoạch sau khi tốt nghiệp",
+  "context": "Jisu và Nam ngồi ở quán cà phê, nói về kế hoạch năm sau.",
+  "speakers": {"A": {"name": "Jisu", "nameKo": "지수", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "남 씨, 졸업한 후에 뭐 할 거예요?", "vi": "Nam, tốt nghiệp xong anh sẽ làm gì?"},
+   {"speaker": "B", "ko": "한국 회사에 취직하고 싶어요. 그래서 컴퓨터 자격증을 따기 위해서 공부하고 있어요.", "vi": "Tôi muốn xin việc ở công ty Hàn Quốc. Vì thế tôi đang học để lấy chứng chỉ tin học."},
+   {"speaker": "A", "ko": "좋은 계획이네요. 시험은 언제예요?", "vi": "Kế hoạch hay đấy. Khi nào thi vậy?"},
+   {"speaker": "B", "ko": "다음 달이에요. 그런데 합격할지 모르겠어요.", "vi": "Tháng sau. Nhưng không biết tôi có đỗ không."},
+   {"speaker": "A", "ko": "남 씨는 매일 노력하잖아요. 걱정하지 마세요.", "vi": "Ngày nào anh cũng cố gắng mà. Đừng lo."},
+   {"speaker": "B", "ko": "고마워요. 꼭 합격했으면 좋겠어요. 지수 씨는 무슨 계획이 있어요?", "vi": "Cảm ơn. Mong là tôi sẽ đỗ. Còn Jisu có kế hoạch gì?"},
+   {"speaker": "A", "ko": "저는 꿈을 이루기 위해서 미국으로 유학을 가려고 해요.", "vi": "Tôi định đi du học Mỹ để thực hiện ước mơ."},
+   {"speaker": "B", "ko": "멋있네요! 우리 포기하지 말고 열심히 합시다.", "vi": "Tuyệt quá! Chúng ta đừng bỏ cuộc và cùng cố gắng nhé."}
+  ]
+ },
+ "exercises": [
+  {"id": "s2u14-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "내일 여행을 가요. 날씨가 ___.", "sentenceVi": "Ngày mai tôi đi du lịch. Mong là thời tiết đẹp.", "options": ["좋았으면 좋겠어요", "좋고 싶어요", "좋은 적이 있어요", "좋기로 했어요"], "answer": 0, "explanation": "Mong ước về thời tiết: A-았/었으면 좋겠다. -고 싶다 chỉ đi với động từ và nói về việc bản thân muốn làm."},
+  {"id": "s2u14-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "집을 ___ 열심히 일하고 있어요.", "sentenceVi": "Tôi đang làm việc chăm chỉ để mua nhà.", "options": ["샀기 위해서", "사기 때문에", "사기 위해서", "사면서"], "answer": 2, "explanation": "Nêu mục đích thì dùng V-기 위해서, không thêm quá khứ trước 기. 사기 때문에 chỉ lý do, 사면서 = vừa mua vừa..."},
+  {"id": "s2u14-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "내년에 어느 회사에 ___ 아직 모르겠어요.", "sentenceVi": "Tôi vẫn chưa biết sang năm sẽ vào làm ở công ty nào.", "options": ["취직했는지", "취직할지", "취직한 지", "취직하기"], "answer": 1, "explanation": "Việc của năm sau, chưa biết → -(으)ㄹ지 모르겠다: 취직할지. 취직했는지 nói về việc đã xảy ra, trái với 내년에."},
+  {"id": "s2u14-e4", "type": "match", "skill": "reading", "prompt": "Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "계획을 세우다", "vi": "lập kế hoạch"}, {"ko": "꿈을 이루다", "vi": "thực hiện ước mơ"}, {"ko": "자격증을 따다", "vi": "lấy chứng chỉ"}, {"ko": "담배를 끊다", "vi": "bỏ thuốc lá"}, {"ko": "시험에 합격하다", "vi": "thi đỗ"}], "explanation": "Các cụm cố định: 계획을 세우다 (lập kế hoạch), 꿈을 이루다 (thực hiện ước mơ), 자격증을 따다 (lấy chứng chỉ), 담배를 끊다 (bỏ thuốc), 시험에 합격하다 (thi đỗ)."},
+  {"id": "s2u14-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "제 꿈은 요리사예요. 꿈을 이루기 위해서 작년부터 요리를 배우고 있어요. 내년에는 자격증을 딸 거예요. 그리고 나중에 베트남 식당을 열고 싶어요. 많은 사람들이 우리 식당에 왔으면 좋겠어요.", "passageVi": "Ước mơ của tôi là làm đầu bếp. Để thực hiện ước mơ, tôi học nấu ăn từ năm ngoái. Sang năm tôi sẽ lấy chứng chỉ. Rồi sau này tôi muốn mở nhà hàng Việt Nam. Mong là nhiều người sẽ đến nhà hàng của chúng tôi.", "question": "Người này đang làm gì để thực hiện ước mơ?", "options": ["Mở nhà hàng", "Học nấu ăn", "Làm thêm ở nhà hàng", "Đi du học"], "answer": 1, "explanation": "“작년부터 요리를 배우고 있어요” = học nấu ăn từ năm ngoái. Mở nhà hàng là việc muốn làm sau này."},
+  {"id": "s2u14-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "새해에 저는 두 가지를 결심했어요. 첫째, 건강을 위해서 매일 삼십 분 걷기로 했어요. 둘째, 커피를 조금만 마시기로 했어요. 걷는 것은 재미있지만 커피는 정말 좋아해서 잘할 수 있을지 모르겠어요.", "passageVi": "Năm mới tôi đã quyết tâm hai điều. Thứ nhất, vì sức khỏe, tôi quyết định đi bộ 30 phút mỗi ngày. Thứ hai, tôi quyết định chỉ uống ít cà phê. Đi bộ thì thú vị, nhưng cà phê tôi thích lắm nên không biết có làm được không.", "question": "Người viết lo mình khó làm được điều gì?", "options": ["Đi bộ mỗi ngày", "Dậy sớm", "Uống ít cà phê", "Bỏ thuốc lá"], "answer": 2, "explanation": "“커피는 정말 좋아해서 잘할 수 있을지 모르겠어요” → người viết không chắc mình giảm được cà phê."},
+  {"id": "s2u14-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "동생이 시험에 합격했으면 좋겠어요.", "voice": "male", "options": ["Em tôi đã thi đỗ nên tôi rất vui.", "Tôi mong em tôi thi đỗ.", "Tôi không biết em tôi có thi đỗ không."], "answer": 1, "explanation": "-았/었으면 좋겠다 là mong ước về việc chưa xảy ra: mong em thi đỗ."},
+  {"id": "s2u14-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "왜 한국어를 배워요?", "voice": "female", "options": ["한국에서 취직하기 위해서 배워요.", "작년에 졸업했어요.", "언제 갈지 모르겠어요."], "answer": 0, "explanation": "Hỏi lý do, mục đích (왜) nên trả lời bằng -기 위해서: để xin việc ở Hàn Quốc."},
+  {"id": "s2u14-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "가족을 위해서 열심히 일하고 있어요.", "voice": "male", "words": ["가족을", "위해서", "열심히", "일하고", "있어요."], "translation": "Tôi đang làm việc chăm chỉ vì gia đình.", "explanation": "N을/를 위해서 = vì N; trạng từ 열심히 đứng trước động từ 일하다."},
+  {"id": "s2u14-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "방학 때 어디로 여행을 갈지 모르겠어요.", "voice": "female", "words": ["방학", "때", "어디로", "여행을", "갈지", "모르겠어요."], "translation": "Tôi không biết kỳ nghỉ sẽ đi du lịch ở đâu.", "explanation": "Có từ để hỏi 어디로 nên 갈지 모르겠어요 nghĩa là “không biết sẽ đi đâu”."}
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "vocab": [
+  {"ko":"심리","vi":"tâm lý","roman":"simni","note":"심리 = tâm lý; phát âm [심니].","example":"광고는 소비자의 심리를 이용한다.","exampleVi":"Quảng cáo lợi dụng tâm lý người tiêu dùng."},
+  {"ko":"압박감","vi":"cảm giác áp lực","roman":"apbakgam","note":"압박 = áp bách; phát âm [압빡깜].","example":"시험을 앞두고 압박감을 많이 느꼈다.","exampleVi":"Trước kỳ thi, tôi cảm thấy rất áp lực."},
+  {"ko":"자존감","vi":"lòng tự trọng, sự trân trọng bản thân","roman":"jajongam","note":"Hay dùng: 자존감이 높다/낮다.","example":"자존감이 높은 사람은 남과 자신을 비교하지 않는다.","exampleVi":"Người biết trân trọng bản thân không so sánh mình với người khác."},
+  {"ko":"여유","vi":"sự thong thả, dư dả (thời gian, tâm trí)","roman":"yeoyu","example":"바쁠 때일수록 마음의 여유가 필요해요.","exampleVi":"Càng lúc bận rộn lại càng cần sự thong thả trong lòng."},
+  {"ko":"외로움","vi":"nỗi cô đơn","roman":"oeroum","note":"Danh từ của 외롭다 (cô đơn).","example":"유학 생활을 하면서 외로움을 많이 느꼈다.","exampleVi":"Trong thời gian du học, tôi đã cảm thấy rất cô đơn."},
+  {"ko":"명상","vi":"thiền","roman":"myeongsang","note":"Hay dùng: 명상을 하다.","example":"아침마다 십 분씩 명상을 해요.","exampleVi":"Sáng nào tôi cũng thiền mười phút."},
+  {"ko":"불안하다","vi":"bất an, lo lắng","roman":"buranhada","note":"불안 = bất an; phát âm [부란하다].","example":"면접 결과를 기다리는 동안 마음이 불안했다.","exampleVi":"Trong lúc chờ kết quả phỏng vấn, lòng tôi bất an."},
+  {"ko":"우울하다","vi":"u sầu, buồn chán, trầm uất","roman":"uulhada","note":"우울 = ưu uất.","example":"비가 며칠 동안 계속 와서 기분이 우울해요.","exampleVi":"Mưa liên tục mấy ngày nên tâm trạng tôi buồn chán."},
+  {"ko":"예민하다","vi":"nhạy cảm, dễ cáu","roman":"yeminhada","note":"예민 = nhuệ mẫn.","example":"잠을 못 자면 사람이 예민해진다.","exampleVi":"Không ngủ được thì con người dễ trở nên cáu kỉnh."},
+  {"ko":"무기력하다","vi":"uể oải, không còn sức lực, động lực","roman":"mugiryeokada","note":"Phát âm [무기려카다].","example":"아무것도 하기 싫고 무기력할 때는 잠깐 걸어 보세요.","exampleVi":"Những lúc uể oải, chẳng muốn làm gì, bạn hãy thử đi bộ một chút."},
+  {"ko":"부담스럽다","vi":"thấy nặng nề, thấy áp lực, ngại","roman":"budamseureopda","note":"Bất quy tắc ㅂ: 부담스러워요.","example":"너무 비싼 선물은 받기가 부담스러워요.","exampleVi":"Món quà đắt quá thì tôi ngại nhận."},
+  {"ko":"지치다","vi":"kiệt sức, mệt mỏi rã rời","roman":"jichida","example":"하루 종일 일해서 몸도 마음도 지쳤다.","exampleVi":"Làm việc cả ngày nên cả thể xác lẫn tinh thần tôi đều kiệt sức."},
+  {"ko":"억누르다","vi":"kìm nén, đè nén","roman":"eongnureuda","note":"Bất quy tắc 르: 억눌러요. Phát âm [엉누르다].","example":"화를 계속 억누르면 병이 될 수 있다.","exampleVi":"Cứ kìm nén cơn giận mãi thì có thể thành bệnh."},
+  {"ko":"털어놓다","vi":"giãi bày, thổ lộ","roman":"teoreonota","note":"Phát âm [터러노타].","example":"친한 친구에게 고민을 털어놓았다.","exampleVi":"Tôi đã giãi bày nỗi lo với người bạn thân."},
+  {"ko":"공감하다","vi":"đồng cảm","roman":"gonggamhada","note":"공감 = cộng cảm. Dùng với 에: N에 공감하다.","example":"많은 사람이 그 이야기에 공감했다.","exampleVi":"Nhiều người đã đồng cảm với câu chuyện đó."},
+  {"ko":"위로하다","vi":"an ủi","roman":"wirohada","note":"위로 = úy lạo.","example":"시험에 떨어진 친구를 위로해 주었다.","exampleVi":"Tôi đã an ủi người bạn thi trượt."},
+  {"ko":"극복하다","vi":"khắc phục, vượt qua","roman":"geukbokada","note":"극복 = khắc phục; phát âm [극뽀카다].","example":"그는 어려움을 극복하고 꿈을 이루었다.","exampleVi":"Anh ấy đã vượt qua khó khăn và thực hiện được ước mơ."},
+  {"ko":"스트레스를 풀다","vi":"giải tỏa căng thẳng, xả stress","roman":"seuteureseureul pulda","note":"Ngược lại: 스트레스를 받다 (bị căng thẳng).","example":"저는 노래를 부르면서 스트레스를 풀어요.","exampleVi":"Tôi giải tỏa căng thẳng bằng cách ca hát."}
+ ],
+ "grammar": [
+  {"pattern":"V-(으)려다가","meaning":"Định... nhưng rồi (lại thôi/làm khác)","explanation":"Là dạng rút gọn của -(으)려고 하다가. Diễn tả chủ ngữ vốn định làm việc ở vế trước nhưng dừng lại hoặc chuyển sang việc khác ở vế sau. Chỉ đi với động từ và hai vế phải cùng chủ ngữ. Có thể rút gọn tiếp thành -(으)려다. Khác với -다가: -다가 nói việc đang làm dở thì chuyển, còn -(으)려다가 nói việc mới chỉ có ý định, chưa làm. Vế sau thường ở quá khứ, không dùng câu mệnh lệnh hay rủ rê.","rules":[
+    {"condition":"Thân động từ không có patchim hoặc có patchim ㄹ","form":"V + 려다가","sample":"가다 → 가려다가, 만들다 → 만들려다가"},
+    {"condition":"Thân động từ có patchim","form":"V + 으려다가","sample":"먹다 → 먹으려다가, 참다 → 참으려다가"},
+    {"condition":"Bất quy tắc ㄷ, ㅂ, ㅅ","form":"Biến đổi rồi + (으)려다가","sample":"듣다 → 들으려다가, 돕다 → 도우려다가, 짓다 → 지으려다가"}
+   ],"mistakes":[
+    "Hai chủ ngữ khác nhau: ❌ 내가 전화하려다가 친구가 왔어요. → ✅ 내가 전화하려고 했는데 친구가 왔어요.",
+    "Thêm 으 sau patchim ㄹ: ❌ 만들으려다가 → ✅ 만들려다가.",
+    "Dùng cho việc đã làm dở: ❌ 책을 읽으려다가 잠이 들었어요. (ý: đang đọc thì ngủ mất) → ✅ 책을 읽다가 잠이 들었어요."
+   ],"examples":[
+    {"ko":"운동하러 가려다가 피곤해서 그냥 집에 있었어요.","vi":"Tôi định đi tập nhưng mệt nên thôi cứ ở nhà."},
+    {"ko":"친구에게 화를 내려다가 참았다.","vi":"Tôi định nổi giận với bạn nhưng rồi nhịn."},
+    {"ko":"택시를 타려다가 길이 막혀서 지하철을 탔어요.","vi":"Tôi định đi taxi nhưng tắc đường nên đã đi tàu điện ngầm."}
+   ]},
+  {"pattern":"V-기 십상이다","meaning":"Rất dễ (bị)..., kiểu gì cũng...","explanation":"Diễn tả rằng trong hoàn cảnh đó, khả năng xảy ra kết quả không tốt là rất cao. 십상 là rút gọn của 십상팔구 (mười phần thì tám, chín). Vế trước thường là điều kiện với -(으)면, -다가는. So với -기 마련이다 (đương nhiên sẽ, dùng cho quy luật tự nhiên cả tốt lẫn xấu), -기 십상이다 chỉ dùng cho việc không mong muốn và mang tính cảnh báo. Không dùng để kể lại một việc cụ thể đã xảy ra.","rules":[
+    {"condition":"Mọi động từ (có hay không có patchim)","form":"V + 기 십상이다","sample":"실수하다 → 실수하기 십상이다, 걸리다 → 걸리기 십상이다, 늦다 → 늦기 십상이다"},
+    {"condition":"Đuôi câu: chia ở 십상이다","form":"V + 기 십상이에요 / 십상입니다","sample":"다치다 → 다치기 십상이에요"}
+   ],"mistakes":[
+    "Dùng cho kết quả tốt: ❌ 열심히 하면 성공하기 십상이에요. → ✅ 열심히 하면 성공할 수 있어요.",
+    "Kể việc đã xảy ra: ❌ 어제 넘어지기 십상이었어요. (ý: hôm qua suýt ngã) → ✅ 어제 넘어질 뻔했어요."
+   ],"examples":[
+    {"ko":"아침을 굶으면 점심에 과식하기 십상이다.","vi":"Nhịn bữa sáng thì trưa rất dễ ăn quá nhiều."},
+    {"ko":"서두르면 실수하기 십상이에요.","vi":"Vội vàng thì rất dễ mắc lỗi."},
+    {"ko":"그렇게 얇게 입고 나가면 감기에 걸리기 십상이에요.","vi":"Mặc mỏng thế mà ra ngoài thì kiểu gì cũng bị cảm."}
+   ]},
+  {"pattern":"V/A-(으)ㄹ 따름이다","meaning":"Chỉ... mà thôi, chỉ biết...","explanation":"Nhấn mạnh rằng ngoài điều đó ra không còn gì khác. Với tính từ cảm xúc như 고맙다, 미안하다, 기쁘다, nó diễn tả tình cảm chân thành: chỉ biết cảm ơn, chỉ thấy có lỗi. Với động từ, nó nói rằng người nói chỉ làm đúng việc đó, thường để tỏ ý khiêm tốn. Sắc thái trang trọng, hay dùng trong bài phát biểu, thư từ. So với -기만 하다 (chỉ làm một hành động), -(으)ㄹ 따름이다 thiên về bày tỏ thái độ, cảm xúc của người nói.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 따름이다","sample":"기쁘다 → 기쁠 따름이다, 감사하다 → 감사할 따름이다"},
+    {"condition":"Thân từ có patchim","form":"V/A + 을 따름이다","sample":"고맙다 → 고마울 따름이다, 믿다 → 믿을 따름이다"},
+    {"condition":"Quá khứ","form":"V/A + 았/었을 따름이다","sample":"하다 → 했을 따름이다"},
+    {"condition":"Danh từ","form":"N + 일 따름이다","sample":"학생 → 학생일 따름이다"}
+   ],"mistakes":[
+    "Dùng định ngữ -는: ❌ 할 일을 하는 따름입니다. → ✅ 할 일을 할 따름입니다.",
+    "Quên biến đổi ㅂ: ❌ 고맙을 따름이에요. → ✅ 고마울 따름이에요."
+   ],"examples":[
+    {"ko":"이렇게 도와주셔서 감사할 따름입니다.","vi":"Được anh chị giúp đỡ thế này, tôi chỉ biết cảm ơn."},
+    {"ko":"저는 제 일을 했을 따름이에요.","vi":"Tôi chỉ làm việc của mình thôi."},
+    {"ko":"약속을 지키지 못해서 죄송할 따름입니다.","vi":"Tôi không giữ được lời hứa, chỉ biết xin lỗi."}
+   ]}
+ ],
+ "dialogue": {"title":"Đừng chịu đựng một mình","context":"Ha-young dạo này trông mệt mỏi. Huy, đồng nghiệp của cô, hỏi thăm trong giờ nghỉ.","speakers":{"A":{"name":"Ha-young","nameKo":"하영","gender":"female"},"B":{"name":"Huy","nameKo":"후이","gender":"male"}},"lines":[
+  {"speaker":"B","ko":"하영 씨, 요즘 많이 지쳐 보여요. 무슨 일 있어요?","vi":"Ha-young, dạo này trông chị mệt mỏi lắm. Có chuyện gì à?"},
+  {"speaker":"A","ko":"회사 일 때문에 압박감이 커요. 어제도 팀장님께 말씀드리려다가 그만뒀어요.","vi":"Tôi bị áp lực lớn vì việc công ty. Hôm qua tôi cũng định nói với trưởng nhóm nhưng rồi lại thôi."},
+  {"speaker":"B","ko":"왜요? 혼자 참다가는 병이 나기 십상이에요.","vi":"Sao thế? Cứ chịu đựng một mình thì rất dễ đổ bệnh đấy."},
+  {"speaker":"A","ko":"다들 바쁜데 제 고민을 털어놓기가 부담스러웠어요.","vi":"Mọi người đều bận nên tôi ngại giãi bày nỗi lo của mình."},
+  {"speaker":"B","ko":"저도 작년에 그랬어요. 괜찮은 척하다가 나중에는 아주 우울해졌어요.","vi":"Năm ngoái tôi cũng thế. Cứ giả vờ ổn rồi về sau trở nên rất u uất."},
+  {"speaker":"A","ko":"정말요? 어떻게 극복했어요?","vi":"Thật à? Anh đã vượt qua bằng cách nào?"},
+  {"speaker":"B","ko":"심리 상담을 받았어요. 주말마다 명상을 하면서 마음의 여유도 찾았어요.","vi":"Tôi đã đi tư vấn tâm lý. Cuối tuần nào tôi cũng thiền và tìm lại được sự thong thả trong lòng."},
+  {"speaker":"A","ko":"저도 상담을 받아 봐야겠어요. 제 이야기를 들어 주셔서 고마울 따름이에요.","vi":"Tôi cũng phải thử đi tư vấn mới được. Anh lắng nghe chuyện của tôi, tôi chỉ biết cảm ơn."},
+  {"speaker":"B","ko":"별말씀을요. 힘들 때는 꼭 연락하세요.","vi":"Có gì đâu. Những lúc khó khăn chị nhất định phải liên lạc nhé."}
+ ]},
+ "exercises": [
+  {"id":"s4u16-e1","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"친구에게 전화를 ___ 시간이 너무 늦어서 문자를 보냈어요.","sentenceVi":"Tôi định gọi điện cho bạn nhưng muộn quá nên đã nhắn tin.","options":["할수록","하려다가","하느라고","할 정도로"],"answer":1,"explanation":"Định gọi nhưng chuyển sang nhắn tin → V-(으)려다가: 하려다가."},
+  {"id":"s4u16-e2","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"스트레스를 억누르기만 하면 병이 나기 ___.","sentenceVi":"Nếu chỉ biết đè nén căng thẳng thì rất dễ đổ bệnh.","options":["바라요","그지없어요","위해서예요","십상이에요"],"answer":3,"explanation":"Khả năng cao xảy ra kết quả xấu → V-기 십상이다: 병이 나기 십상이에요."},
+  {"id":"s4u16-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"힘들 때 옆에 있어 준 친구들에게 ___.","sentenceVi":"Tôi chỉ biết cảm ơn những người bạn đã ở bên khi tôi khó khăn.","options":["고마울 따름이에요","고맙기는요","고마울 뻔했어요"],"answer":0,"explanation":"Bày tỏ tình cảm chân thành “chỉ biết cảm ơn” → -(으)ㄹ 따름이다. 고맙다 bất quy tắc ㅂ: 고마울 따름이에요."},
+  {"id":"s4u16-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"털어놓다","vi":"giãi bày"},{"ko":"극복하다","vi":"vượt qua"},{"ko":"위로하다","vi":"an ủi"},{"ko":"억누르다","vi":"kìm nén"},{"ko":"불안하다","vi":"bất an"}],"explanation":"털어놓다 = giãi bày, 극복하다 = vượt qua (khắc phục), 위로하다 = an ủi, 억누르다 = kìm nén, 불안하다 = bất an."},
+  {"id":"s4u16-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"인터넷에서 다른 사람의 사진을 자주 보면 자신의 생활과 비교하기 쉽다. 사진 속의 사람들은 모두 행복하고 여유가 있어 보이기 때문이다. 그러나 사람들은 보통 좋은 순간의 사진만 올린다. 이것을 잊고 자신을 남과 비교하면 자존감이 낮아지기 십상이다. 그럴 때는 휴대 전화를 잠깐 끄고 오늘 잘한 일을 세 가지 써 보는 것이 좋다. 아주 작은 일도 괜찮다. 이렇게 하다 보면 남이 아니라 자신의 생활에 집중하게 될 것이다.","passageVi":"Nếu thường xuyên xem ảnh của người khác trên mạng, ta dễ so sánh với cuộc sống của mình. Bởi những người trong ảnh trông ai cũng hạnh phúc và thong thả. Nhưng mọi người thường chỉ đăng ảnh những khoảnh khắc đẹp. Nếu quên điều đó mà so sánh mình với người khác thì rất dễ đánh giá thấp bản thân. Những lúc ấy, nên tắt điện thoại một lát và thử viết ra ba việc mình làm tốt hôm nay. Việc rất nhỏ cũng được. Cứ làm như vậy, ta sẽ tập trung vào cuộc sống của chính mình chứ không phải của người khác.","question":"이 글의 중심 생각은 무엇입니까?","options":["사진을 많이 올리면 자존감이 높아진다.","인터넷을 하면 친구를 많이 사귈 수 있다.","남과 비교하지 말고 자신의 생활에 집중해야 한다.","행복한 순간은 꼭 사진으로 찍어야 한다."],"answer":2,"explanation":"Bài nói so sánh với người khác thì dễ mất tự tin (자존감이 낮아지기 십상이다) và khuyên tập trung vào cuộc sống của mình (자신의 생활에 집중하게 될 것이다)."},
+  {"id":"s4u16-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"시험을 앞두고 나는 작은 소리에도 화를 낼 정도로 예민해졌다. 어느 날 저녁 공부를 하다가 답답해서 집을 나왔다. 버스를 타려다가 그냥 강 옆을 걷기 시작했다. 한 시간쯤 걸으니까 불안하던 마음이 편해졌다. 그날부터 나는 저녁마다 삼십 분씩 걷는다. 성적이 갑자기 오르지는 않았다. 그러나 압박감을 극복할 힘이 생겨서 기쁠 따름이다.","passageVi":"Trước kỳ thi, tôi trở nên nhạy cảm đến mức nổi giận cả với tiếng động nhỏ. Một buổi tối nọ, đang học thì thấy ngột ngạt nên tôi ra khỏi nhà. Tôi định đi xe buýt nhưng rồi cứ thế đi bộ dọc bờ sông. Đi được khoảng một tiếng, tâm trạng bất an trở nên nhẹ nhõm. Từ hôm đó, tối nào tôi cũng đi bộ ba mươi phút. Điểm số không tăng ngay. Nhưng tôi có được sức mạnh để vượt qua áp lực nên chỉ thấy vui thôi.","question":"Đi bộ mỗi tối đã giúp gì cho người viết?","options":["Điểm thi tăng vọt","Có sức mạnh để vượt qua áp lực","Giảm cân nhanh chóng","Kết thêm nhiều bạn mới"],"answer":1,"explanation":"“압박감을 극복할 힘이 생겨서 기쁠 따름이다.” Còn điểm số thì “갑자기 오르지는 않았다” (không tăng ngay)."},
+  {"id":"s4u16-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết dạo này người nói giải tỏa căng thẳng bằng cách nào.","audio":"예전에는 스트레스를 받으면 매운 음식을 먹었어요. 그런데 배가 자주 아파서 요즘은 노래를 부르면서 스트레스를 풀어요.","voice":"female","options":["Ăn đồ cay","Đi bộ","Ngủ thật nhiều","Ca hát"],"answer":3,"explanation":"“요즘은 노래를 부르면서 스트레스를 풀어요.” Ăn đồ cay là cách trước đây (예전에는)."},
+  {"id":"s4u16-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn lời khuyên của người nói.","audio":"고민을 말하려다가 참은 적이 많지요? 혼자 참지 말고 믿을 수 있는 친구에게 털어놓으세요.","voice":"male","options":["Hãy giãi bày với người bạn đáng tin.","Hãy tự mình chịu đựng nỗi lo.","Hãy viết nỗi lo vào nhật ký.","Hãy giữ bí mật giúp bạn bè."],"answer":0,"explanation":"“믿을 수 있는 친구에게 털어놓으세요” = hãy giãi bày với người bạn đáng tin; 혼자 참지 말고 = đừng chịu đựng một mình."},
+  {"id":"s4u16-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"친구에게 화를 내려다가 그냥 참았어요.","voice":"female","words":["친구에게","화를","내려다가","그냥","참았어요."],"translation":"Tôi định nổi giận với bạn nhưng rồi cứ thế nhịn.","explanation":"화를 내다 (nổi giận) + 려다가 = định nổi giận nhưng; vế sau cho biết đã nhịn: 그냥 참았어요."},
+  {"id":"s4u16-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"이렇게 무리하면 금방 지치기 십상입니다.","voice":"male","words":["이렇게","무리하면","금방","지치기","십상입니다."],"translation":"Cứ làm quá sức thế này thì rất dễ nhanh chóng kiệt sức.","explanation":"Điều kiện (이렇게 무리하면) + kết quả xấu dễ xảy ra (금방 지치기 십상입니다)."}
+ ]
+}

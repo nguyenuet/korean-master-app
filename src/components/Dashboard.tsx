@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Cloud, CheckCircle2, Lock, Play, RotateCcw } from 'lucide-react';
-import { LEVELS, UNITS } from '../data/curriculum';
+import { LEVELS, hasUnit } from '../data/curriculum';
 import { useProgress } from '../services/progress';
 import { StreakCalendar } from './StreakCalendar';
 
@@ -84,7 +84,7 @@ export function Dashboard({
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
               {l.units.map((u) => {
-                const full = UNITS[u.id];
+                const full = hasUnit(u.id);
                 const st = progress.units[u.id];
                 return (
                   <div

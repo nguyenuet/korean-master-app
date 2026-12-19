@@ -1,0 +1,85 @@
+{
+ "vocab": [
+  {"ko":"작품","vi":"tác phẩm","roman":"jakpum","note":"작품 = tác phẩm.","example":"이 작품은 화가가 마지막으로 그린 그림이다.","exampleVi":"Tác phẩm này là bức tranh cuối cùng mà họa sĩ vẽ."},
+  {"ko":"전시회","vi":"triển lãm, buổi trưng bày","roman":"jeonsihoe","example":"주말에 친구와 사진 전시회에 다녀왔어요.","exampleVi":"Cuối tuần tôi đã đi xem triển lãm ảnh với bạn."},
+  {"ko":"화가","vi":"họa sĩ","roman":"hwaga","note":"화가 = họa gia.","example":"그 화가는 바다를 즐겨 그렸다.","exampleVi":"Họa sĩ đó thích vẽ biển."},
+  {"ko":"조각","vi":"điêu khắc, tác phẩm điêu khắc","roman":"jogak","note":"Từ đồng âm 조각 còn nghĩa là “mảnh, miếng”.","example":"미술관 앞에 큰 조각 작품이 서 있다.","exampleVi":"Trước bảo tàng mỹ thuật có một tác phẩm điêu khắc lớn."},
+  {"ko":"시인","vi":"nhà thơ","roman":"siin","note":"시 = thi (thơ), 시인 = thi nhân.","example":"그 시인의 시는 짧지만 감동적이다.","exampleVi":"Thơ của nhà thơ đó ngắn nhưng cảm động."},
+  {"ko":"고전 문학","vi":"văn học cổ điển","roman":"gojeon munhak","note":"고전 = cổ điển, 문학 = văn học.","example":"대학교에서 고전 문학을 전공했어요.","exampleVi":"Tôi học chuyên ngành văn học cổ điển ở đại học."},
+  {"ko":"등장인물","vi":"nhân vật (trong truyện, phim, kịch)","roman":"deungjanginmul","note":"인물 = nhân vật.","example":"이 소설은 등장인물이 많아서 좀 복잡하다.","exampleVi":"Tiểu thuyết này nhiều nhân vật nên hơi phức tạp."},
+  {"ko":"배경","vi":"bối cảnh, nền","roman":"baegyeong","note":"배경 = bối cảnh.","example":"이 영화의 배경은 작은 바닷가 마을이다.","exampleVi":"Bối cảnh của bộ phim này là một ngôi làng nhỏ ven biển."},
+  {"ko":"비극","vi":"bi kịch","roman":"bigeuk","note":"비극 = bi kịch. Trái nghĩa: 희극 (hài kịch).","example":"주인공이 죽는 비극이라서 많이 울었다.","exampleVi":"Vì là bi kịch nhân vật chính chết nên tôi đã khóc nhiều."},
+  {"ko":"걸작","vi":"kiệt tác","roman":"geoljak","note":"걸작 = kiệt tác; phát âm [걸짝].","example":"이 그림은 20세기 최고의 걸작이다.","exampleVi":"Bức tranh này là kiệt tác hàng đầu của thế kỷ 20."},
+  {"ko":"감상하다","vi":"thưởng thức (nghệ thuật)","roman":"gamsanghada","note":"Dùng với tranh, nhạc, phim; không dùng với món ăn.","example":"저는 혼자 음악을 감상하는 시간을 좋아해요.","exampleVi":"Tôi thích khoảng thời gian thưởng thức âm nhạc một mình."},
+  {"ko":"창작하다","vi":"sáng tác","roman":"changjakada","note":"창작 = sáng tác; phát âm [창자카다].","example":"그는 평생 동안 시를 창작했다.","exampleVi":"Ông ấy sáng tác thơ suốt cả đời."},
+  {"ko":"표현하다","vi":"biểu hiện, thể hiện, diễn đạt","roman":"pyohyeonhada","note":"표현 = biểu hiện.","example":"화가는 외로움을 파란색으로 표현했다.","exampleVi":"Họa sĩ đã thể hiện nỗi cô đơn bằng màu xanh."},
+  {"ko":"상징하다","vi":"tượng trưng cho","roman":"sangjinghada","note":"상징 = tượng trưng.","example":"비둘기는 평화를 상징한다.","exampleVi":"Chim bồ câu tượng trưng cho hòa bình."},
+  {"ko":"섬세하다","vi":"tinh tế, tỉ mỉ","roman":"seomsehada","example":"작가는 주인공의 마음을 섬세하게 표현했다.","exampleVi":"Tác giả đã thể hiện tâm trạng nhân vật chính một cách tinh tế."},
+  {"ko":"생생하다","vi":"sống động","roman":"saengsaenghada","example":"그날의 기억이 아직도 생생하다.","exampleVi":"Ký ức ngày hôm đó đến giờ vẫn còn sống động."},
+  {"ko":"몰입하다","vi":"đắm chìm, nhập tâm","roman":"moripada","note":"Phát âm [모리파다]. Dùng với 에: N에 몰입하다.","example":"소설에 몰입해서 시간이 가는 줄도 몰랐다.","exampleVi":"Tôi đắm chìm vào tiểu thuyết đến mức không biết thời gian trôi."},
+  {"ko":"여운","vi":"dư âm","roman":"yeoun","note":"여운 = dư vận. Hay dùng: 여운이 남다.","example":"영화가 끝난 후에도 여운이 오래 남았다.","exampleVi":"Dư âm vẫn còn mãi ngay cả sau khi phim kết thúc."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄹ 듯(이), -는 듯(이)","meaning":"Như thể..., như sắp...","explanation":"Dùng để ví von: hành động hay trạng thái ở vế sau trông giống như vế trước. -는 듯이 ví với việc đang diễn ra, -(으)ㄴ 듯이 ví với việc đã xảy ra, còn -(으)ㄹ 듯이 ví với việc sắp xảy ra đến nơi. 이 có thể lược bỏ: 날아갈 듯 기쁘다. Nhiều cách nói đã thành cố định như 날아갈 듯이 기쁘다 (vui như bay lên), 쥐 죽은 듯이 조용하다 (im phăng phắc). Khác với -는 듯하다 đứng cuối câu để phỏng đoán, -는 듯이 đứng giữa câu và bổ nghĩa cho vế sau.","rules":[
+    {"condition":"Như đang làm (hiện tại); 있다/없다","form":"V + 는 듯(이)","sample":"알다 → 아는 듯이, 없다 → 없는 듯이"},
+    {"condition":"Như đã làm (quá khứ)","form":"V + (으)ㄴ 듯(이)","sample":"되다 → 된 듯이, 죽다 → 죽은 듯이"},
+    {"condition":"Như sắp làm, sắp xảy ra","form":"V + (으)ㄹ 듯(이)","sample":"날아가다 → 날아갈 듯이, 울다 → 울 듯이"},
+    {"condition":"Tính từ ở hiện tại","form":"A + (으)ㄴ 듯(이)","sample":"부끄럽다 → 부끄러운 듯이, 바쁘다 → 바쁜 듯이"}
+   ],"mistakes":[
+    "Chọn sai thì: ❌ 날아가는 듯이 기뻤어요. → ✅ 날아갈 듯이 기뻤어요. (Cảm giác “như sắp bay lên” dùng -(으)ㄹ.)",
+    "Nhầm với danh từ + 처럼: ❌ 그는 가수인 처럼 노래했다. → ✅ 그는 가수처럼 노래했다. (Với danh từ thường dùng 처럼; -듯이 đi sau định ngữ của động từ, tính từ.)"
+   ],"examples":[
+    {"ko":"대회에서 상을 받고 날아갈 듯이 기뻤다.","vi":"Được giải trong cuộc thi, tôi vui như thể sắp bay lên."},
+    {"ko":"그는 모든 것을 아는 듯이 말했다.","vi":"Anh ta nói như thể biết hết mọi chuyện."},
+    {"ko":"공연이 시작되자마자 극장은 쥐 죽은 듯이 조용해졌다.","vi":"Buổi diễn vừa bắt đầu, nhà hát liền im phăng phắc (như chuột chết)."}
+   ]},
+  {"pattern":"A-기 그지없다","meaning":"Vô cùng..., ... khôn xiết","explanation":"Diễn tả mức độ của cảm xúc hay trạng thái là cực lớn, không có giới hạn (그지없다 = không có điểm dừng). Chỉ kết hợp với tính từ, nhất là tính từ cảm xúc hoặc đánh giá như 기쁘다, 슬프다, 부끄럽다, 아름답다. Đây là cách nói văn chương, trang trọng; trong hội thoại thường ngày người ta nói 정말, 너무, 아주. Thì được chia ở 그지없다.","rules":[
+    {"condition":"Mọi tính từ (có hay không có patchim)","form":"A + 기 그지없다","sample":"아름답다 → 아름답기 그지없다, 기쁘다 → 기쁘기 그지없다"},
+    {"condition":"Quá khứ: chia ở 그지없다","form":"A + 기 그지없었다","sample":"슬프다 → 슬프기 그지없었다"},
+    {"condition":"Bổ nghĩa cho danh từ","form":"A + 기 그지없는 N","sample":"평범하다 → 평범하기 그지없는 이야기"}
+   ],"mistakes":[
+    "Dùng với động từ: ❌ 울기 그지없었다. → ✅ 슬프기 그지없었다. (Chỉ đi với tính từ.)",
+    "Chia thì ở tính từ: ❌ 아름다웠기 그지없다. → ✅ 아름답기 그지없었다."
+   ],"examples":[
+    {"ko":"산 위에서 바라본 바다는 아름답기 그지없었다.","vi":"Biển nhìn từ trên núi đẹp vô cùng."},
+    {"ko":"선생님을 다시 뵙게 되어 기쁘기 그지없습니다.","vi":"Được gặp lại thầy, em vui khôn xiết."},
+    {"ko":"평범하기 그지없는 이야기지만 이상하게 감동적이다.","vi":"Một câu chuyện vô cùng bình thường nhưng lạ thay lại cảm động."}
+   ]},
+  {"pattern":"N조차, N마저","meaning":"Ngay cả N (cũng); đến cả N (cuối cùng) cũng","explanation":"Cả hai đều nhấn mạnh “ngay cả N cũng”, thường trong tình huống xấu hoặc ngoài mong đợi. N조차 nêu điều tối thiểu, cơ bản nhất mà cũng không được, nên hầu như luôn đi với câu phủ định: 이름조차 모른다. N마저 nêu cái cuối cùng còn lại cũng nốt: hết cái này đến cái kia, và đến N cũng vậy; dùng được cả ở câu khẳng định lẫn phủ định. So với 도 (cũng), hai tiểu từ này mạnh hơn nhiều và mang cảm giác tiếc nuối, ngạc nhiên.","rules":[
+    {"condition":"Danh từ, có hay không có patchim","form":"N + 조차 / N + 마저","sample":"이름 → 이름조차, 친구 → 친구마저"},
+    {"condition":"Thay cho 이/가, 을/를 (bỏ hai tiểu từ này)","form":"N + 조차/마저","sample":"물을 → 물조차, 집이 → 집마저"},
+    {"condition":"Đứng sau tiểu từ khác như 에게, 에서","form":"N에게 + 조차/마저","sample":"가족에게 → 가족에게조차"},
+    {"condition":"Động từ với -(으)ㄹ 수 없다","form":"V + (으)ㄹ 수조차 없다","sample":"상상하다 → 상상할 수조차 없다"}
+   ],"mistakes":[
+    "Dùng chung với 을/를: ❌ 물을조차 못 마셨어요. → ✅ 물조차 못 마셨어요.",
+    "Dùng 조차 trong câu khẳng định vui vẻ: ❌ 동생조차 합격해서 기뻐요. → ✅ 동생까지 합격해서 기뻐요. (조차 hợp với câu phủ định, tình huống xấu.)"
+   ],"examples":[
+    {"ko":"그 화가는 너무 가난해서 물감조차 살 수 없었다.","vi":"Họa sĩ đó nghèo đến mức ngay cả màu vẽ cũng không mua nổi."},
+    {"ko":"바빠서 점심 먹을 시간조차 없어요.","vi":"Tôi bận đến nỗi ngay cả thời gian ăn trưa cũng không có."},
+    {"ko":"형도 누나도 떠나고 이제 동생마저 집을 떠났다.","vi":"Anh và chị đều đi rồi, giờ đến cả em út cũng rời nhà."}
+   ]}
+ ],
+ "dialogue": {"title":"Dư âm của một vở bi kịch","context":"Yu-jin vừa đi xem kịch tối qua. Đức, bạn cùng câu lạc bộ đọc sách, hỏi cô về vở kịch.","speakers":{"A":{"name":"Yu-jin","nameKo":"유진","gender":"female"},"B":{"name":"Đức","nameKo":"득","gender":"male"}},"lines":[
+  {"speaker":"B","ko":"유진 씨, 어제 본 연극은 어땠어요? 비극이라고 들었어요.","vi":"Yu-jin, vở kịch xem hôm qua thế nào? Tôi nghe nói là bi kịch."},
+  {"speaker":"A","ko":"정말 감동적이었어요. 배우가 진짜 주인공이 된 듯이 연기했어요.","vi":"Cảm động lắm. Diễn viên diễn như thể đã thật sự trở thành nhân vật chính."},
+  {"speaker":"B","ko":"관객들도 많이 몰입했겠네요.","vi":"Chắc khán giả cũng nhập tâm lắm nhỉ."},
+  {"speaker":"A","ko":"네, 마지막 장면에서는 숨소리조차 들리지 않았어요.","vi":"Vâng, ở cảnh cuối, ngay cả tiếng thở cũng không nghe thấy."},
+  {"speaker":"B","ko":"도대체 어떤 이야기예요?","vi":"Rốt cuộc là câu chuyện thế nào vậy?"},
+  {"speaker":"A","ko":"주인공은 전쟁에서 가족을 잃어요. 그리고 나중에는 하나밖에 없는 친구마저 떠나요.","vi":"Nhân vật chính mất gia đình trong chiến tranh. Rồi sau đó đến cả người bạn duy nhất cũng ra đi."},
+  {"speaker":"B","ko":"슬프기 그지없는 이야기네요. 원래 소설이지요?","vi":"Câu chuyện buồn vô cùng nhỉ. Nguyên tác là tiểu thuyết đúng không?"},
+  {"speaker":"A","ko":"맞아요. 등장인물의 마음을 섬세하게 표현한 걸작이에요.","vi":"Đúng rồi. Đó là kiệt tác thể hiện tinh tế tâm tư của các nhân vật."},
+  {"speaker":"B","ko":"그럼 저도 책부터 읽어 봐야겠어요.","vi":"Vậy thì tôi cũng phải đọc sách trước mới được."}
+ ]},
+ "exercises": [
+  {"id":"s4u13-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"합격 소식을 듣고 ___ 기뻤어요.","sentenceVi":"Nghe tin đỗ, tôi vui như thể sắp bay lên.","options":["날아갈 텐데","날아가느라고","날아갈 듯이","날아간 탓에"],"answer":2,"explanation":"Ví von “như sắp bay lên” → -(으)ㄹ 듯이: 날아갈 듯이 기쁘다 là cách nói cố định."},
+  {"id":"s4u13-e2","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"전시회에서 본 그 조각은 아름답기 ___.","sentenceVi":"Tác phẩm điêu khắc tôi thấy ở triển lãm đẹp vô cùng.","options":["그지없었다","어려웠다","바랐다"],"answer":0,"explanation":"A-기 그지없다 = vô cùng... 아름답기 그지없었다 = đẹp vô cùng."},
+  {"id":"s4u13-e3","type":"fill","skill":"reading","prompt":"Chọn tiểu từ thích hợp để điền vào chỗ trống.","sentence":"너무 바빠서 물 마실 시간___ 없었어요.","sentenceVi":"Tôi bận đến nỗi ngay cả thời gian uống nước cũng không có.","options":["처럼","조차","보다","대로"],"answer":1,"explanation":"Điều tối thiểu nhất cũng không có → N조차 + phủ định: 시간조차 없었어요."},
+  {"id":"s4u13-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"걸작","vi":"kiệt tác"},{"ko":"여운","vi":"dư âm"},{"ko":"비극","vi":"bi kịch"},{"ko":"배경","vi":"bối cảnh"},{"ko":"상징하다","vi":"tượng trưng"}],"explanation":"Đều là từ gốc Hán gần với tiếng Việt: 걸작 = kiệt tác, 비극 = bi kịch, 배경 = bối cảnh, 상징 = tượng trưng; 여운 = dư âm."},
+  {"id":"s4u13-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"지난 주말에 친구와 함께 어느 화가의 전시회에 갔다. 그 화가는 젊었을 때 사고로 오른손을 잃었다. 나중에는 병 때문에 왼손마저 쓸 수 없게 되었다. 그러나 그는 그림을 포기하지 않고 입으로 작품을 그렸다. 그림 속의 바다는 파도 소리가 들릴 듯이 생생했다. 작품을 감상하면서 작은 일도 쉽게 포기하던 내 모습이 부끄럽기 그지없었다. 전시회의 여운은 오래 남을 것이다.","passageVi":"Cuối tuần trước tôi cùng bạn đến triển lãm của một họa sĩ. Thời trẻ, họa sĩ ấy mất tay phải trong một tai nạn. Về sau, vì bệnh mà ngay cả tay trái ông cũng không dùng được nữa. Nhưng ông không từ bỏ hội họa mà vẽ bằng miệng. Biển trong tranh sống động như thể nghe được cả tiếng sóng. Khi thưởng thức tác phẩm, tôi thấy vô cùng xấu hổ về bản thân mình, người từng dễ dàng bỏ cuộc cả trong những việc nhỏ. Dư âm của buổi triển lãm hẳn sẽ còn mãi.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["화가는 왼손으로 바다를 그렸다.","화가는 사고가 난 후에 그림을 포기했다.","화가는 손을 쓸 수 없어서 입으로 그림을 그렸다.","나는 혼자 전시회에 갔다."],"answer":2,"explanation":"Tay phải bị mất, “왼손마저 쓸 수 없게 되었다” và “입으로 작품을 그렸다” → vẽ bằng miệng vì không dùng được tay."},
+  {"id":"s4u13-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"나는 예전에 시를 어렵다고 생각했다. 학교에서 시를 외우고 시험을 보기만 했기 때문이다. 그런데 작년에 우연히 짧은 시를 읽고 생각이 바뀌었다. 그 시에서 겨울나무는 힘든 시간을 참는 사람을 상징했다. 취업 준비로 힘들던 나에게는 시인이 내 마음을 아는 듯이 느껴졌다. 그 후로 나는 매일 밤 시를 읽는다. 시는 머리로 외우는 글이 아니라 마음으로 느끼는 글이다.","passageVi":"Trước đây tôi nghĩ thơ rất khó. Bởi ở trường tôi chỉ học thuộc thơ rồi đi thi. Nhưng năm ngoái tình cờ đọc một bài thơ ngắn, suy nghĩ của tôi đã thay đổi. Trong bài thơ đó, cây mùa đông tượng trưng cho người chịu đựng quãng thời gian khó khăn. Với tôi, người đang vất vả chuẩn bị xin việc, cảm giác như thể nhà thơ hiểu lòng mình. Từ đó, đêm nào tôi cũng đọc thơ. Thơ không phải thứ để học thuộc bằng đầu óc mà là thứ để cảm nhận bằng trái tim.","question":"Trong bài thơ, “cây mùa đông” tượng trưng cho điều gì?","options":["Người chịu đựng quãng thời gian khó khăn","Niềm vui khi tìm được việc làm","Nhà thơ yêu thiên nhiên","Học sinh học thuộc thơ để đi thi"],"answer":0,"explanation":"“겨울나무는 힘든 시간을 참는 사람을 상징했다” = cây mùa đông tượng trưng cho người chịu đựng thời gian khó khăn."},
+  {"id":"s4u13-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói khen điều gì ở cuốn tiểu thuyết.","audio":"이 소설은 이야기가 간단하지만 등장인물의 마음이 아주 섬세하게 표현되어 있어요.","voice":"female","options":["Cốt truyện phức tạp và bất ngờ","Tâm tư nhân vật được thể hiện tinh tế","Bối cảnh lịch sử rộng lớn","Có rất nhiều nhân vật"],"answer":1,"explanation":"“등장인물의 마음이 아주 섬세하게 표현되어 있어요” = tâm tư nhân vật được thể hiện rất tinh tế; cốt truyện thì đơn giản (간단하다)."},
+  {"id":"s4u13-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao người nói không hài lòng với buổi diễn.","audio":"극장에 늦게 도착해서 첫 장면을 못 봤어요. 게다가 자리마저 너무 멀어서 배우의 얼굴이 잘 안 보였어요.","voice":"male","options":["Vì diễn viên diễn không hay","Vì vé quá đắt","Vì đến muộn và chỗ ngồi quá xa","Vì buổi diễn bị hủy"],"answer":2,"explanation":"늦게 도착해서 첫 장면을 못 봤다 (đến muộn, lỡ cảnh đầu) và 자리마저 너무 멀다 (đến cả chỗ ngồi cũng quá xa)."},
+  {"id":"s4u13-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"그 배우는 진짜 우는 듯이 연기했어요.","voice":"female","words":["그","배우는","진짜","우는","듯이","연기했어요."],"translation":"Diễn viên đó diễn như thể đang khóc thật.","explanation":"울다 bỏ ㄹ + 는 듯이 → 우는 듯이, bổ nghĩa cho động từ 연기했어요 đứng sau."},
+  {"id":"s4u13-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 그 시인의 이름조차 몰랐습니다.","voice":"male","words":["저는","그","시인의","이름조차","몰랐습니다."],"translation":"Ngay cả tên của nhà thơ đó tôi cũng không biết.","explanation":"이름조차 thay cho 이름을, đi với ý phủ định 몰랐습니다: ngay cả tên cũng không biết."}
+ ]
+}

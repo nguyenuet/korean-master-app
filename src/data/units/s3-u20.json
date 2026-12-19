@@ -1,0 +1,114 @@
+{
+ "vocab": [
+  {"ko": "복습하다", "vi": "ôn tập, ôn bài", "roman": "bokseupada", "note": "[복쓰파다]. 복습 = phục tập (từ Hán Hàn).", "example": "집에 오자마자 오늘 배운 것을 복습해요.", "exampleVi": "Vừa về đến nhà là tôi ôn lại những gì đã học hôm nay."},
+  {"ko": "예습하다", "vi": "chuẩn bị bài trước", "roman": "yeseupada", "note": "[예스파다]. Trái nghĩa với 복습하다.", "example": "수업 전에 단어를 예습하면 이해하기 쉬워요.", "exampleVi": "Nếu xem trước từ vựng trước giờ học thì dễ hiểu bài."},
+  {"ko": "향상되다", "vi": "được nâng cao, tiến bộ", "roman": "hyangsangdoeda", "note": "Khẩu ngữ hay dùng 늘다: 실력이 늘다.", "example": "매일 들었더니 듣기 실력이 향상되었어요.", "exampleVi": "Ngày nào tôi cũng nghe nên khả năng nghe đã tiến bộ."},
+  {"ko": "어휘", "vi": "từ vựng", "roman": "eohwi", "note": "어휘 = ngữ vựng (từ Hán Hàn). 어휘력 = vốn từ.", "example": "어휘를 많이 알아야 글을 잘 쓸 수 있어요.", "exampleVi": "Phải biết nhiều từ vựng thì mới viết tốt được."},
+  {"ko": "억양", "vi": "ngữ điệu", "roman": "eogyang", "note": "[어걍]", "example": "억양이 자연스러우면 듣기 좋아요.", "exampleVi": "Ngữ điệu tự nhiên thì nghe hay."},
+  {"ko": "성적", "vi": "thành tích, điểm số", "roman": "seongjeok", "note": "성적 = thành tích (từ Hán Hàn).", "example": "이번 학기 성적이 좋아서 기뻐요.", "exampleVi": "Điểm học kỳ này tốt nên tôi vui."},
+  {"ko": "시험 범위", "vi": "phạm vi ôn thi, phạm vi đề thi", "roman": "siheom beomwi", "note": "범위 = phạm vi (từ Hán Hàn).", "example": "시험 범위가 너무 넓어요.", "exampleVi": "Phạm vi ôn thi rộng quá."},
+  {"ko": "모의시험", "vi": "kỳ thi thử", "roman": "mouisiheom", "example": "토픽 시험 전에 모의시험을 세 번 봤어요.", "exampleVi": "Trước kỳ thi TOPIK tôi đã làm ba lần thi thử."},
+  {"ko": "벼락치기", "vi": "học nhồi sát ngày thi", "roman": "byeorakchigi", "note": "벼락 = sấm sét. 벼락치기를 하다 = nước đến chân mới nhảy.", "example": "시험 전날에 벼락치기를 하면 금방 잊어버려요.", "exampleVi": "Học nhồi vào hôm trước ngày thi thì quên ngay."},
+  {"ko": "정답", "vi": "đáp án đúng", "roman": "jeongdap", "note": "Trái nghĩa: 오답 (câu trả lời sai).", "example": "정답을 보지 말고 먼저 풀어 보세요.", "exampleVi": "Đừng xem đáp án, hãy thử giải trước."},
+  {"ko": "오답 노트", "vi": "sổ ghi lại câu sai", "roman": "odap noteu", "example": "틀린 문제는 오답 노트에 써요.", "exampleVi": "Câu làm sai thì tôi ghi vào sổ câu sai."},
+  {"ko": "암기하다", "vi": "học thuộc lòng, ghi nhớ", "roman": "amgihada", "note": "Trang trọng hơn 외우다.", "example": "단어를 암기할 때 큰 소리로 읽어요.", "exampleVi": "Khi học thuộc từ, tôi đọc to thành tiếng."},
+  {"ko": "집중력", "vi": "khả năng tập trung", "roman": "jipjungnyeok", "note": "[집쭝녁]", "example": "잠을 못 자면 집중력이 떨어져요.", "exampleVi": "Nếu thiếu ngủ thì khả năng tập trung giảm."},
+  {"ko": "헷갈리다", "vi": "bị lẫn, nhầm lẫn", "roman": "hetgallida", "note": "[헫깔리다]", "example": "두 문법이 비슷해서 자꾸 헷갈려요.", "exampleVi": "Hai ngữ pháp giống nhau nên tôi cứ bị lẫn."},
+  {"ko": "풀다", "vi": "giải (bài), làm (đề)", "roman": "pulda", "note": "문제를 풀다 = giải bài. Thân từ có ㄹ: 푸는, 풉니다. Còn có nghĩa “tháo, gỡ”.", "example": "매일 시험 문제를 열 개씩 풀어요.", "exampleVi": "Mỗi ngày tôi giải mười câu hỏi thi."},
+  {"ko": "채점하다", "vi": "chấm điểm, chấm bài", "roman": "chaejeomhada", "note": "[채쩜하다]", "example": "시험을 보고 나서 직접 채점해 봤어요.", "exampleVi": "Làm bài thi xong, tôi đã tự chấm thử."},
+  {"ko": "요령", "vi": "mẹo, bí quyết (làm gì)", "roman": "yoryeong", "example": "선배가 문제를 푸는 요령을 가르쳐 줬어요.", "exampleVi": "Đàn anh đã chỉ cho tôi mẹo giải bài."},
+  {"ko": "완벽하다", "vi": "hoàn hảo", "roman": "wanbyeokada", "note": "[완벼카다]", "example": "처음부터 완벽한 사람은 없어요.", "exampleVi": "Không ai hoàn hảo ngay từ đầu."}
+ ],
+ "grammar": [
+  {
+   "pattern": "Ôn câu gián tiếp: -다고 / -냐고 / -(으)라고 / -자고 하다",
+   "meaning": "Nói rằng ... / hỏi ... / bảo ... / rủ ...",
+   "explanation": "Muốn chọn đúng đuôi, hãy xem câu gốc thuộc loại nào: câu kể dùng -다고, câu hỏi dùng -냐고, câu yêu cầu dùng -(으)라고, câu rủ dùng -자고. Câu kể với danh từ dùng (이)라고. Phủ định của yêu cầu và rủ rê là -지 말라고, -지 말자고. Khi người nói nhờ làm cho chính mình thì 주세요 đổi thành 달라고. Trong khẩu ngữ, bốn dạng này rút gọn thành -대요, -냬요, -(으)래요, -재요.",
+   "rules": [
+    {"condition": "Câu kể", "form": "V-ㄴ/는다고, A-다고, N(이)라고", "sample": "“바빠요” → 바쁘다고 해요 (= 바쁘대요); “매일 복습해요” → 매일 복습한다고 해요"},
+    {"condition": "Câu hỏi", "form": "-냐고", "sample": "“언제 와요?” → 언제 오냐고 했어요 (= 언제 오냬요)"},
+    {"condition": "Câu mệnh lệnh, yêu cầu", "form": "-(으)라고, -지 말라고, 달라고", "sample": "“외우세요” → 외우라고 했어요; “빌려주세요” → 빌려 달라고 했어요"},
+    {"condition": "Câu rủ rê", "form": "-자고, -지 말자고", "sample": "“같이 공부합시다” → 같이 공부하자고 했어요 (= 공부하재요)"}
+   ],
+   "mistakes": [
+    "❌ 선생님이 단어를 외운다고 하셨어요. (muốn nói “bảo học thuộc”) → ✅ 선생님이 단어를 외우라고 하셨어요. (Lời yêu cầu dùng -(으)라고.)",
+    "❌ 친구가 시험이 어렵는다고 했어요. → ✅ 친구가 시험이 어렵다고 했어요. (Tính từ chỉ dùng -다고.)",
+    "❌ 친구가 어디 가다고 물었어요. → ✅ 친구가 어디 가냐고 물었어요. (Câu hỏi dùng -냐고.)"
+   ],
+   "examples": [
+    {"ko": "친구가 시험 범위가 어디까지냐고 했어요.", "vi": "Bạn hỏi phạm vi ôn thi đến đâu."},
+    {"ko": "선생님이 벼락치기를 하지 말라고 하셨어요.", "vi": "Thầy bảo đừng học nhồi sát ngày thi."},
+    {"ko": "동생이 주말에 같이 도서관에 가자고 했어요.", "vi": "Em tôi rủ cuối tuần cùng đến thư viện."}
+   ]
+  },
+  {
+   "pattern": "Ôn nguyên nhân: -는 바람에 / -(으)ㄴ 덕분에 / -(으)ㄹ까 봐",
+   "meaning": "Tại ... (nên hỏng việc) / nhờ ... / vì sợ ...",
+   "explanation": "Cả ba đều nêu lý do nhưng khác nhau về sắc thái. -는 바람에: nguyên nhân bất ngờ, ngoài ý muốn, dẫn đến kết quả xấu đã xảy ra. -(으)ㄴ 덕분에: nguyên nhân tốt, dẫn đến kết quả tốt, kèm ý biết ơn. -(으)ㄹ까 봐: lo một việc xấu có thể xảy ra nên làm gì đó để tránh. Cả ba đều không dùng với câu mệnh lệnh hay rủ rê ở vế sau. Với nguyên nhân bình thường, không có sắc thái gì thì dùng -아/어서.",
+   "rules": [
+    {"condition": "Kết quả xấu, bất ngờ (chỉ động từ)", "form": "V + 는 바람에 + quá khứ", "sample": "늦잠을 자는 바람에 시험에 늦었어요."},
+    {"condition": "Kết quả tốt, biết ơn", "form": "V + (으)ㄴ 덕분에, N 덕분에", "sample": "친구가 도와준 덕분에 합격했어요."},
+    {"condition": "Lo sợ việc chưa chắc xảy ra", "form": "V/A + (으)ㄹ까 봐", "sample": "시험에 떨어질까 봐 밤늦게까지 공부했어요."}
+   ],
+   "mistakes": [
+    "❌ 선생님이 도와주시는 바람에 합격했어요. → ✅ 선생님이 도와주신 덕분에 합격했어요. (Kết quả tốt dùng 덕분에.)",
+    "❌ 버스를 놓친 바람에 늦었어요. → ✅ 버스를 놓치는 바람에 늦었어요. (Trước 바람에 luôn là -는.)",
+    "❌ 잊어버릴까 봐 공책에 쓰세요. → ✅ 잊어버릴 수 있으니까 공책에 쓰세요. (Câu mệnh lệnh không đi với -(으)ㄹ까 봐.)"
+   ],
+   "examples": [
+    {"ko": "컴퓨터가 고장 나는 바람에 숙제를 못 냈어요.", "vi": "Tại máy tính hỏng nên tôi không nộp được bài tập."},
+    {"ko": "매일 복습한 덕분에 성적이 올랐어요.", "vi": "Nhờ ôn bài mỗi ngày mà điểm số của tôi đã tăng."},
+    {"ko": "단어를 잊어버릴까 봐 여러 번 반복해서 외웠어요.", "vi": "Vì sợ quên từ nên tôi đã học đi học lại nhiều lần."}
+   ]
+  },
+  {
+   "pattern": "Ôn hồi tưởng: -던 / -았/었더니 / -던데요",
+   "meaning": "... từng ... / (tôi) đã ... thì ... / tôi thấy ... đấy",
+   "explanation": "Ba dạng đều có 더 (nhớ lại quá khứ) nhưng vị trí và vai trò khác nhau. -던 đứng trước danh từ, chỉ việc ngày trước hay làm hoặc còn dở. -았/었더니 nối hai vế: chính mình đã làm, rồi thấy kết quả hoặc phát hiện điều gì. -던데요 đứng cuối câu: kể lại điều mình đã tận mắt, tận tai biết được, chủ ngữ thường không phải “tôi”. Nếu chỉ nghe người khác kể thì không dùng -던데요 mà dùng -대요 hoặc -다고 들었다.",
+   "rules": [
+    {"condition": "Trước danh từ", "form": "V + 던 N (việc một lần, đã xong: -았/었던 N)", "sample": "쓰던 공책, 작년에 봤던 시험"},
+    {"condition": "Nối hai vế câu", "form": "V + 았/었더니", "sample": "매일 읽었더니 실력이 늘었어요."},
+    {"condition": "Cuối câu", "form": "V/A + 던데요", "sample": "시험이 생각보다 쉽던데요."}
+   ],
+   "mistakes": [
+    "❌ 매일 연습하더니 제 실력이 늘었어요. → ✅ 매일 연습했더니 제 실력이 늘었어요. (Việc của chính mình dùng -았/었더니.)",
+    "❌ 저는 어제 모의시험을 보던데요. → ✅ 저는 어제 모의시험을 봤어요. (-던데요 không kể hành động của mình.)",
+    "❌ 제가 어릴 때 공부하는 책상 → ✅ 제가 어릴 때 공부하던 책상. (Chuyện ngày trước dùng -던.)"
+   ],
+   "examples": [
+    {"ko": "이건 제가 고등학교 때 쓰던 사전이에요.", "vi": "Đây là quyển từ điển tôi hay dùng hồi cấp ba."},
+    {"ko": "오답 노트를 만들었더니 같은 문제를 안 틀려요.", "vi": "Tôi làm sổ câu sai thì không còn sai lại câu cũ nữa."},
+    {"ko": "어제 보니까 란 씨는 발음이 정말 좋던데요.", "vi": "Hôm qua tôi thấy phát âm của Lan thật sự tốt đấy."}
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Bí quyết ôn thi",
+  "context": "Kỳ thi TOPIK sắp đến. Ye-rin và Việt, hai người bạn cùng lớp tiếng, nói chuyện về bài thi thử hôm qua và cách ôn tập.",
+  "speakers": {"A": {"name": "Ye-rin", "nameKo": "예린", "gender": "female"}, "B": {"name": "Việt", "nameKo": "비엣", "gender": "male"}},
+  "lines": [
+   {"speaker": "A", "ko": "비엣 씨, 어제 모의시험 잘 봤어요? 저는 듣기가 좀 어렵던데요.", "vi": "Việt ơi, hôm qua thi thử tốt không? Tôi thấy phần nghe hơi khó đấy."},
+   {"speaker": "B", "ko": "저는 늦잠을 자는 바람에 듣기 시험을 못 봤어요.", "vi": "Tại ngủ quên nên tôi lỡ mất phần thi nghe."},
+   {"speaker": "A", "ko": "정말요? 그럼 읽기는 어땠어요?", "vi": "Thật à? Thế phần đọc thì sao?"},
+   {"speaker": "B", "ko": "읽기는 괜찮았어요. 매일 기사를 읽었더니 실력이 많이 늘었어요.", "vi": "Phần đọc thì ổn. Ngày nào tôi cũng đọc báo nên trình độ tiến bộ nhiều."},
+   {"speaker": "A", "ko": "부럽네요. 저는 비슷한 문법이 자꾸 헷갈려요. 시험에 떨어질까 봐 걱정이에요.", "vi": "Ghen tị quá. Tôi cứ bị lẫn những ngữ pháp giống nhau. Tôi lo sẽ thi trượt."},
+   {"speaker": "B", "ko": "선생님이 틀린 문제를 오답 노트에 정리하라고 하셨잖아요. 저는 그 덕분에 문법이 쉬워졌어요.", "vi": "Thầy đã bảo ghi lại những câu sai vào sổ câu sai mà. Nhờ vậy mà tôi thấy ngữ pháp dễ hơn."},
+   {"speaker": "A", "ko": "그래요? 그 노트 좀 보여 줄 수 있어요?", "vi": "Thế à? Bạn cho tôi xem quyển sổ đó được không?"},
+   {"speaker": "B", "ko": "그럼요. 이건 제가 지난 학기에 쓰던 노트인데 빌려줄게요.", "vi": "Tất nhiên rồi. Đây là quyển sổ tôi dùng học kỳ trước, tôi cho bạn mượn nhé."},
+   {"speaker": "A", "ko": "고마워요! 참, 란 씨가 토요일에 같이 공부하자고 했는데 비엣 씨도 올래요?", "vi": "Cảm ơn bạn! À, Lan rủ thứ Bảy cùng học, Việt cũng đến chứ?"},
+   {"speaker": "B", "ko": "좋아요. 우리 다 같이 합격해요!", "vi": "Được chứ. Chúng mình cùng nhau thi đỗ nhé!"}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u20-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng câu gián tiếp đúng.", "sentence": "친구: “시험이 언제예요?” → 친구가 시험이 ___ 했어요.", "sentenceVi": "Bạn: “Bao giờ thi?” → Bạn hỏi bao giờ thi.", "options": ["언제라고", "언제냐고", "언제자고", "언제다고"], "answer": 1, "explanation": "Câu gốc là câu hỏi → -냐고 하다: 언제냐고 했어요."},
+  {"id": "s3u20-e2", "type": "fill", "skill": "reading", "prompt": "Chọn cách nói nguyên nhân phù hợp.", "sentence": "지하철이 갑자기 ___ 시험에 늦었어요.", "sentenceVi": "Tại tàu điện ngầm đột nhiên bị hỏng nên tôi bị muộn giờ thi.", "options": ["고장 난 덕분에", "고장 날까 봐", "고장 나는 바람에", "고장 나려면"], "answer": 2, "explanation": "Sự việc bất ngờ dẫn đến kết quả xấu → -는 바람에. 덕분에 chỉ dùng cho kết quả tốt."},
+  {"id": "s3u20-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "제가 매일 한 시간씩 ___ 듣기 성적이 올랐어요.", "sentenceVi": "Ngày nào tôi cũng luyện tập một tiếng nên điểm nghe đã tăng.", "options": ["연습했더니", "연습하던", "연습하던데요", "연습하자고"], "answer": 0, "explanation": "Chính mình đã làm rồi thấy kết quả → -았/었더니. -던 dùng để bổ nghĩa cho danh từ, còn -던데요 chỉ đứng cuối câu."},
+  {"id": "s3u20-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "암기하다", "vi": "học thuộc lòng"}, {"ko": "채점하다", "vi": "chấm điểm"}, {"ko": "향상되다", "vi": "tiến bộ"}, {"ko": "요령", "vi": "mẹo"}, {"ko": "벼락치기", "vi": "học nhồi sát ngày thi"}], "explanation": "Cụm hay dùng: 단어를 암기하다 (học thuộc từ), 시험지를 채점하다 (chấm bài thi), 실력이 향상되다 (trình độ tiến bộ)."},
+  {"id": "s3u20-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 시험 전날에 벼락치기를 하곤 했어요. 그런데 시험이 끝나면 다 잊어버렸어요. 선배는 저에게 매일 조금씩 복습하라고 했어요. 그래서 하루에 30분씩 배운 것을 공책에 정리했어요. 그렇게 했더니 어휘도 늘고 성적도 올랐어요. 선배의 조언 덕분에 이번 시험에 합격했어요.", "passageVi": "Trước đây tôi thường học nhồi vào đêm trước ngày thi. Nhưng thi xong là tôi quên hết. Một đàn anh bảo tôi mỗi ngày ôn lại một chút. Vì vậy mỗi ngày tôi dành 30 phút hệ thống lại những gì đã học vào vở. Làm như vậy thì vốn từ tăng lên và điểm số cũng cao hơn. Nhờ lời khuyên của đàn anh mà tôi đã đỗ kỳ thi lần này.", "question": "Đàn anh đã khuyên điều gì?", "options": ["Học thuộc hết sách", "Học nhồi vào đêm trước ngày thi", "Thi thử nhiều lần", "Mỗi ngày ôn lại một chút"], "answer": 3, "explanation": "“선배는 저에게 매일 조금씩 복습하라고 했어요” → khuyên mỗi ngày ôn một chút. Học nhồi là thói quen cũ của người viết."},
+  {"id": "s3u20-e6", "type": "reading", "skill": "reading", "prompt": "Đọc tin nhắn và trả lời câu hỏi.", "passage": "예린 씨, 저 비엣이에요. 어제 제가 빌려준 오답 노트는 다 봤어요? 선생님이 이번 시험 범위가 넓다고 하셨어요. 란 씨가 토요일 오후 두 시에 도서관 앞에서 만나자고 했어요. 저는 길이 막힐까 봐 지하철을 타고 가려고 해요. 올 때 제 노트를 꼭 가져와 주세요.", "passageVi": "Ye-rin ơi, Việt đây. Quyển sổ câu sai tôi cho mượn hôm qua bạn xem hết chưa? Thầy nói phạm vi thi lần này rộng. Lan rủ gặp nhau trước thư viện lúc hai giờ chiều thứ Bảy. Tôi sợ tắc đường nên định đi tàu điện ngầm. Khi đến bạn nhớ mang sổ của tôi theo nhé.", "question": "Việt nhờ Ye-rin làm gì?", "options": ["Mang trả quyển sổ", "Đi cùng tàu điện ngầm", "Hỏi thầy phạm vi thi", "Đổi giờ hẹn với Lan"], "answer": 0, "explanation": "“올 때 제 노트를 꼭 가져와 주세요” → nhờ mang quyển sổ đến. Đi tàu điện ngầm chỉ là dự định của Việt."},
+  {"id": "s3u20-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nội dung đúng.", "audio": "친구가 저한테 사전을 빌려 달라고 했어요.", "voice": "female", "options": ["Tôi hỏi mượn từ điển của bạn", "Bạn rủ tôi mua từ điển", "Bạn hỏi mượn từ điển của tôi", "Bạn bảo tôi trả từ điển"], "answer": 2, "explanation": "빌려 달라고 했어요: câu gốc là “빌려주세요”; người nhờ (bạn) là người nhận → bạn hỏi mượn tôi."},
+  {"id": "s3u20-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nhận xét của người nói về kỳ thi.", "audio": "어제 모의시험을 봤는데 문법 문제가 생각보다 쉽던데요.", "voice": "male", "options": ["Chưa biết đề ngữ pháp thế nào", "Phần ngữ pháp dễ hơn anh ấy nghĩ", "Phần ngữ pháp khó hơn anh ấy nghĩ", "Nghe bạn kể phần ngữ pháp dễ"], "answer": 1, "explanation": "생각보다 쉽던데요 = tôi thấy dễ hơn tôi nghĩ; -던데요 cho biết người nói tự mình trải qua, không phải nghe kể."},
+  {"id": "s3u20-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "친구가 도와준 덕분에 시험에 합격했어요.", "voice": "female", "words": ["친구가", "도와준", "덕분에", "시험에", "합격했어요."], "translation": "Nhờ bạn giúp mà tôi đã thi đỗ.", "explanation": "Lý do tốt: V + (으)ㄴ 덕분에 → 도와준 덕분에, sau đó là kết quả tốt."},
+  {"id": "s3u20-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "이건 제가 옛날에 쓰던 한국어 책이에요.", "voice": "male", "words": ["이건", "제가", "옛날에", "쓰던", "한국어", "책이에요."], "translation": "Đây là quyển sách tiếng Hàn tôi hay dùng ngày trước.", "explanation": "Cụm 제가 옛날에 쓰던 bổ nghĩa cho 한국어 책: V + 던 N."}
+ ]
+}

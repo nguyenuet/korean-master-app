@@ -1,17 +1,18 @@
 import { useEffect, useState } from 'react';
 import { Flame, Cloud, GraduationCap } from 'lucide-react';
-import { UNITS } from './data/curriculum';
+import { hasUnit, loadUnit } from './data/curriculum';
 import { Dashboard } from './components/Dashboard';
 import { UnitView } from './components/UnitView';
 import { SyncModal } from './components/SyncModal';
 import { AudioSpeedPill } from './components/SpeakButton';
 import { useProgress } from './services/progress';
+import type { Unit } from './types';
 import { AudioService } from './services/audio';
 
 export function App() {
   const [unitId, setUnitId] = useState<string | null>(() => {
     const h = window.location.hash.replace('#', '');
-    return UNITS[h] ? h : null;
+    return hasUnit(h) ? h : null;
   });
   const [showSync, setShowSync] = useState(false);
   const { progress, sync } = useProgress();
@@ -19,7 +20,7 @@ export function App() {
   useEffect(() => {
     const onHash = () => {
       const h = window.location.hash.replace('#', '');
-      setUnitId(UNITS[h] ? h : null);
+      setUnitId(hasUnit(h) ? h : null);
     };
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
@@ -33,7 +34,21 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const unit = unitId ? UNITS[unitId] : null;
+  const [unit, setUnit] = useState<Unit | null>(null);
+  const [loadError, setLoadError] = useState(false);
+  useEffect(() => {
+    setUnit(null);
+    setLoadError(false);
+    if (!unitId) return;
+    let stale = false;
+    loadUnit(unitId).then(
+      (u) => !stale && setUnit(u),
+      () => !stale && setLoadError(true),
+    );
+    return () => {
+      stale = true;
+    };
+  }, [unitId]);
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -90,7 +105,21 @@ export function App() {
       {/* Main content */}
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 py-6 sm:py-8">
         {unit ? (
-          <UnitView unit={unit} onBack={() => openUnit(null)} />
+          <UnitView key={unit.id} unit={unit} onBack={() => openUnit(null)} />
+        ) : unitId ? (
+          <div className="py-24 text-center text-sm font-semibold text-slate-500">
+            {loadError ? (
+              <>
+                Không tải được bài học. Hãy kiểm tra mạng rồi{' '}
+                <button onClick={() => window.location.reload()} className="text-brand-700 underline">
+                  thử lại
+                </button>
+                .
+              </>
+            ) : (
+              'Đang tải bài học…'
+            )}
+          </div>
         ) : (
           <Dashboard onSelectUnit={(id) => openUnit(id)} onOpenSync={() => setShowSync(true)} />
         )}

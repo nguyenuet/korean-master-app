@@ -1,0 +1,84 @@
+{
+ "vocab": [
+  {"ko":"생활 습관","vi":"thói quen sinh hoạt, lối sống","roman":"saenghwal seupgwan","note":"습관 = tập quán. Phát âm [습꽌].","example":"건강하려면 생활 습관부터 바꿔야 해요.","exampleVi":"Muốn khỏe mạnh thì phải thay đổi từ thói quen sinh hoạt."},
+  {"ko":"면역력","vi":"sức đề kháng, khả năng miễn dịch","roman":"myeonyeongnyeok","note":"면역 = miễn dịch; phát âm [며녕녁].","example":"잠이 부족하면 면역력이 떨어진다.","exampleVi":"Thiếu ngủ thì sức đề kháng sẽ giảm."},
+  {"ko":"증상","vi":"triệu chứng","roman":"jeungsang","note":"증상 = chứng trạng.","example":"기침과 열은 감기의 증상이다.","exampleVi":"Ho và sốt là triệu chứng của cảm."},
+  {"ko":"진단하다","vi":"chẩn đoán","roman":"jindanhada","note":"진단 = chẩn đoán. Hay dùng: 진단을 받다.","example":"의사는 환자를 고혈압으로 진단했다.","exampleVi":"Bác sĩ chẩn đoán bệnh nhân bị cao huyết áp."},
+  {"ko":"치료법","vi":"phương pháp điều trị","roman":"chiryobeop","note":"Phát âm [치료뻡].","example":"새로운 치료법이 개발되었다.","exampleVi":"Một phương pháp điều trị mới đã được phát triển."},
+  {"ko":"부작용","vi":"tác dụng phụ","roman":"bujagyong","note":"Phát âm [부자굥].","example":"이 약은 부작용이 거의 없다.","exampleVi":"Thuốc này hầu như không có tác dụng phụ."},
+  {"ko":"비만","vi":"béo phì","roman":"biman","note":"비만 = phì mãn.","example":"운동 부족은 비만의 원인이 된다.","exampleVi":"Thiếu vận động là nguyên nhân gây béo phì."},
+  {"ko":"고혈압","vi":"cao huyết áp","roman":"gohyeorap","note":"고혈압 = cao huyết áp; phát âm [고혀랍].","example":"아버지는 고혈압 때문에 짠 음식을 안 드세요.","exampleVi":"Bố tôi không ăn đồ mặn vì cao huyết áp."},
+  {"ko":"만성 피로","vi":"mệt mỏi mãn tính","roman":"manseong piro","note":"만성 = mạn tính.","example":"만성 피로에 시달리는 직장인이 많다.","exampleVi":"Có nhiều nhân viên văn phòng khổ sở vì mệt mỏi mãn tính."},
+  {"ko":"수면","vi":"giấc ngủ, việc ngủ (trang trọng)","roman":"sumyeon","note":"Trang trọng hơn 잠; hay dùng: 수면 시간, 수면 부족.","example":"저녁에 마시는 커피는 수면을 방해한다.","exampleVi":"Cà phê uống vào buổi tối cản trở giấc ngủ."},
+  {"ko":"영양소","vi":"chất dinh dưỡng","roman":"yeongyangso","note":"영양 = dinh dưỡng.","example":"채소에는 여러 가지 영양소가 들어 있다.","exampleVi":"Trong rau có nhiều chất dinh dưỡng."},
+  {"ko":"섭취하다","vi":"hấp thụ, nạp vào (thức ăn, dinh dưỡng)","roman":"seopchwihada","example":"소금을 너무 많이 섭취하면 몸에 안 좋다.","exampleVi":"Nạp quá nhiều muối thì không tốt cho cơ thể."},
+  {"ko":"예방하다","vi":"phòng ngừa","roman":"yebanghada","note":"예방 = dự phòng.","example":"손을 자주 씻으면 감기를 예방할 수 있다.","exampleVi":"Rửa tay thường xuyên có thể phòng cảm cúm."},
+  {"ko":"유지하다","vi":"duy trì","roman":"yujihada","note":"유지 = duy trì.","example":"건강을 유지하려고 매일 걸어요.","exampleVi":"Tôi đi bộ mỗi ngày để duy trì sức khỏe."},
+  {"ko":"과식하다","vi":"ăn quá no, ăn quá nhiều","roman":"gwasikada","note":"과식 = quá thực; phát âm [과시카다].","example":"어제 과식해서 배탈이 났어요.","exampleVi":"Hôm qua tôi ăn quá nhiều nên bị đau bụng."},
+  {"ko":"금연하다","vi":"cai thuốc lá","roman":"geumyeonhada","note":"금연 = cấm yên (cấm thuốc lá).","example":"형은 올해부터 금연하기로 했다.","exampleVi":"Anh tôi quyết định cai thuốc lá từ năm nay."},
+  {"ko":"규칙적이다","vi":"đều đặn, điều độ","roman":"gyuchikjeogida","note":"규칙 = quy tắc; phát âm [규칙쩌기다]. Trạng từ: 규칙적으로.","example":"할머니는 규칙적인 생활을 하신다.","exampleVi":"Bà tôi sinh hoạt rất điều độ."},
+  {"ko":"해롭다","vi":"có hại","roman":"haeropda","note":"Bất quy tắc ㅂ: 해로워요, 해로운. Dùng với 에: 건강에 해롭다.","example":"담배는 건강에 해로워요.","exampleVi":"Thuốc lá có hại cho sức khỏe."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄹ 정도로","meaning":"Đến mức..., đến nỗi...","explanation":"Vế trước nêu mức độ cụ thể để người nghe hình dung trạng thái hay hành động ở vế sau lớn đến đâu. Có thể nói ngược lại thứ tự: vế chính trước, rồi kết câu bằng -(으)ㄹ 정도이다. Hình ảnh ở vế trước thường là cách nói nhấn mạnh, không nhất thiết đã xảy ra thật. Nghĩa gần với -도록 chỉ mức độ, nhưng -(으)ㄹ 정도로 dùng rộng hơn và tự nhiên hơn trong lời nói hằng ngày.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 정도로","sample":"나다 → 날 정도로, 울다 → 울 정도로"},
+    {"condition":"Thân từ có patchim","form":"V/A + 을 정도로","sample":"없다 → 없을 정도로, 듣다 → 들을 정도로"},
+    {"condition":"Đứng cuối câu","form":"V/A + (으)ㄹ 정도이다","sample":"못 자다 → 못 잘 정도예요"}
+   ],"mistakes":[
+    "Dùng định ngữ -는: ❌ 말을 못 하는 정도로 목이 아파요. → ✅ 말을 못 할 정도로 목이 아파요.",
+    "Đảo hai vế khiến sai ý: ❌ 머리가 아플 정도로 일어날 수 없어요. → ✅ 일어날 수 없을 정도로 머리가 아파요. (Vế trước 정도로 là thước đo mức độ, vế sau là trạng thái chính.)"
+   ],"examples":[
+    {"ko":"걸을 수 없을 정도로 다리가 아파요.","vi":"Chân tôi đau đến mức không thể đi được."},
+    {"ko":"그 이야기는 눈물이 날 정도로 감동적이었다.","vi":"Câu chuyện đó cảm động đến mức rơi nước mắt."},
+    {"ko":"요즘 너무 바빠서 밥 먹을 시간도 없을 정도예요.","vi":"Dạo này tôi bận quá, đến mức không có cả thời gian ăn cơm."}
+   ]},
+  {"pattern":"V-는 한","meaning":"Chừng nào (còn)..., miễn là...","explanation":"Vế trước là điều kiện, tiền đề còn được giữ nguyên thì kết quả ở vế sau cũng giữ nguyên. Hay gặp ở dạng phủ định -지 않는 한 (chừng nào còn chưa..., trừ khi...). So với -(으)면, mẫu này mạnh và trang trọng hơn: nhấn mạnh rằng vế sau hoàn toàn phụ thuộc vào vế trước. Đừng nhầm với -는 이상 (một khi đã...): -는 이상 nói về việc đã thành sự thật và vế sau là nghĩa vụ. Không dùng vế sau ở thì quá khứ để kể một việc đã xong.","rules":[
+    {"condition":"Động từ; 있다/없다","form":"V + 는 한","sample":"살다 → 사는 한, 있다 → 있는 한"},
+    {"condition":"Tính từ","form":"A + (으)ㄴ 한","sample":"가능하다 → 가능한 한 (hết mức có thể), 건강하다 → 건강한 한"},
+    {"condition":"Phủ định","form":"V + 지 않는 한","sample":"바꾸다 → 바꾸지 않는 한, 끊다 → 끊지 않는 한"},
+    {"condition":"Danh từ","form":"N + 인 한 / N + 이/가 아닌 한","sample":"학생 → 학생인 한, 바보 → 바보가 아닌 한"}
+   ],"mistakes":[
+    "Dùng định ngữ tương lai: ❌ 담배를 끊지 않을 한 → ✅ 담배를 끊지 않는 한.",
+    "Vế sau là chuyện đã xong: ❌ 노력하는 한 작년에 합격했어요. → ✅ 노력하는 한 꼭 합격할 거예요."
+   ],"examples":[
+    {"ko":"제가 여기 있는 한 걱정하지 마세요.","vi":"Chừng nào tôi còn ở đây thì anh đừng lo."},
+    {"ko":"운동을 하지 않는 한 살을 빼기 어렵다.","vi":"Chừng nào còn chưa vận động thì khó mà giảm cân."},
+    {"ko":"포기하지 않는 한 기회는 다시 온다.","vi":"Miễn là không bỏ cuộc thì cơ hội sẽ lại đến."}
+   ]},
+  {"pattern":"V-다가는","meaning":"Cứ... (như thế) thì sẽ (có kết quả xấu)","explanation":"Cảnh báo rằng nếu hành động ở vế trước cứ tiếp diễn thì sẽ dẫn đến kết quả xấu. Thường đi với 이렇게, 그렇게, 계속 và vế sau là phỏng đoán: -(으)ㄹ 거예요, -(으)ㄹ지도 모르다, -(으)ㄹ 수 있다. Khác với -다(가) 보면 (kết quả có thể tốt hoặc xấu), -다가는 chỉ dùng cho kết quả xấu. Dạng -았/었다가는 cảnh báo rằng chỉ cần làm một lần thôi là đã có chuyện.","rules":[
+    {"condition":"Hành động đang tiếp diễn","form":"V + 다가는","sample":"먹다 → 먹다가는, 놀다 → 놀다가는, 무리하다 → 무리하다가는"},
+    {"condition":"Chỉ cần làm (một lần) là có kết quả xấu","form":"V + 았/었다가는","sample":"늦다 → 늦었다가는, 만지다 → 만졌다가는"}
+   ],"mistakes":[
+    "Dùng cho kết quả tốt: ❌ 매일 연습하다가는 잘하게 될 거예요. → ✅ 매일 연습하다 보면 잘하게 될 거예요.",
+    "Vế sau kể việc đã xảy ra: ❌ 계속 과식하다가는 배탈이 났어요. → ✅ 계속 과식하다가는 배탈이 날 거예요. (Đây là lời cảnh báo nên vế sau là phỏng đoán.)"
+   ],"examples":[
+    {"ko":"그렇게 매일 술을 마시다가는 건강을 잃을 거예요.","vi":"Cứ uống rượu mỗi ngày như thế thì sẽ mất sức khỏe đấy."},
+    {"ko":"이렇게 놀기만 하다가는 시험에 떨어질지도 몰라요.","vi":"Cứ chỉ chơi thế này thì có khi trượt mất."},
+    {"ko":"약을 마음대로 먹었다가는 큰일 나요.","vi":"Cứ tự ý uống thuốc là có chuyện lớn đấy."}
+   ]}
+ ],
+ "dialogue": {"title":"Ở phòng khám","context":"Minh đi khám vì quá mệt mỏi. Bác sĩ Ji-yeon xem kết quả xét nghiệm và tư vấn cho anh.","speakers":{"A":{"name":"Bác sĩ Ji-yeon","nameKo":"지연","gender":"female"},"B":{"name":"Minh","nameKo":"민","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"민 씨, 어디가 불편하세요?","vi":"Anh Minh, anh thấy khó chịu ở đâu?"},
+  {"speaker":"B","ko":"요즘 아침에 일어날 수 없을 정도로 피곤해요.","vi":"Dạo này tôi mệt đến mức sáng không dậy nổi."},
+  {"speaker":"A","ko":"수면 시간은 어떠세요? 식사는 규칙적으로 하세요?","vi":"Thời gian ngủ của anh thế nào? Anh có ăn uống đều đặn không?"},
+  {"speaker":"B","ko":"일이 많아서 하루에 네 시간밖에 못 자요. 점심은 자주 굶고 저녁에 과식해요.","vi":"Nhiều việc nên mỗi ngày tôi chỉ ngủ được bốn tiếng. Trưa tôi hay nhịn rồi tối lại ăn quá nhiều."},
+  {"speaker":"A","ko":"만성 피로예요. 혈압도 조금 높네요. 이렇게 무리하다가는 고혈압이 생길 수 있어요.","vi":"Anh bị mệt mỏi mãn tính. Huyết áp cũng hơi cao. Cứ làm việc quá sức thế này thì có thể bị cao huyết áp đấy."},
+  {"speaker":"B","ko":"약을 먹으면 좋아지나요?","vi":"Uống thuốc thì có đỡ không ạ?"},
+  {"speaker":"A","ko":"약도 도움이 되지만 생활 습관을 바꾸지 않는 한 같은 증상이 다시 나타날 거예요.","vi":"Thuốc cũng có ích, nhưng chừng nào chưa thay đổi thói quen sinh hoạt thì triệu chứng này sẽ lại xuất hiện."},
+  {"speaker":"B","ko":"그럼 무엇부터 바꿔야 하나요?","vi":"Vậy tôi phải thay đổi từ điều gì trước ạ?"},
+  {"speaker":"A","ko":"일곱 시간 이상 주무시고 영양소를 골고루 섭취하세요. 그리고 땀이 조금 날 정도로 매일 걸으세요.","vi":"Anh hãy ngủ trên bảy tiếng và ăn đủ các chất dinh dưỡng. Và mỗi ngày hãy đi bộ đến mức ra mồ hôi nhẹ."},
+  {"speaker":"B","ko":"네, 오늘부터 규칙적으로 생활하겠습니다.","vi":"Vâng, từ hôm nay tôi sẽ sinh hoạt điều độ."}
+ ]},
+ "exercises": [
+  {"id":"s4u15-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"밥을 먹을 수 ___ 이가 아파요.","sentenceVi":"Tôi đau răng đến mức không ăn cơm được.","options":["없는 한","없는 김에","없을 정도로","없다가는"],"answer":2,"explanation":"Nêu mức độ đau (đến mức không ăn được) → -(으)ㄹ 정도로: 없을 정도로."},
+  {"id":"s4u15-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"담배를 ___ 건강이 좋아지기 어렵습니다.","sentenceVi":"Chừng nào còn chưa bỏ thuốc lá thì sức khỏe khó mà tốt lên.","options":["끊지 않는 한","끊자마자","끊은 덕분에","끊는 김에"],"answer":0,"explanation":"Điều kiện còn giữ nguyên thì kết quả không đổi → -지 않는 한 (chừng nào còn chưa...)."},
+  {"id":"s4u15-e3","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"그렇게 매일 ___ 비만이 될지도 몰라요.","sentenceVi":"Cứ ăn quá nhiều mỗi ngày như thế thì có khi bị béo phì đấy.","options":["과식하려면","과식하다가는","과식하는 대신","과식하느라고"],"answer":1,"explanation":"Cảnh báo hành động tiếp diễn sẽ dẫn đến kết quả xấu → V-다가는: 과식하다가는."},
+  {"id":"s4u15-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"부작용","vi":"tác dụng phụ"},{"ko":"증상","vi":"triệu chứng"},{"ko":"면역력","vi":"sức đề kháng"},{"ko":"예방하다","vi":"phòng ngừa"},{"ko":"해롭다","vi":"có hại"}],"explanation":"부작용 = tác dụng phụ, 증상 = triệu chứng, 면역력 = sức đề kháng, 예방하다 = phòng ngừa, 해롭다 = có hại."},
+  {"id":"s4u15-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"잠이 부족하면 피곤할 뿐만 아니라 건강에도 해롭다. 수면 부족이 계속되면 면역력이 떨어져서 감기에 자주 걸린다. 그런데 침대에 누워서 늦게까지 휴대 전화를 보는 사람이 많다. 휴대 전화의 밝은 빛은 잠을 방해한다. 이 습관을 고치지 않는 한 잘 자기 어렵다. 따라서 자기 한 시간 전에는 휴대 전화를 끄는 것이 좋다. 또한 매일 같은 시간에 자고 일어나는 것도 중요하다.","passageVi":"Thiếu ngủ không chỉ gây mệt mỏi mà còn có hại cho sức khỏe. Nếu tình trạng thiếu ngủ kéo dài, sức đề kháng sẽ giảm nên hay bị cảm. Vậy mà nhiều người nằm trên giường xem điện thoại đến khuya. Ánh sáng mạnh của điện thoại cản trở giấc ngủ. Chừng nào chưa sửa thói quen này thì khó ngủ ngon. Vì vậy nên tắt điện thoại một tiếng trước khi ngủ. Ngoài ra, ngủ và dậy vào cùng một giờ mỗi ngày cũng quan trọng.","question":"이 글에서 잠을 잘 자는 방법으로 소개한 것은 무엇입니까?","options":["자기 전에 밝은 빛을 보는 것","침대에서 휴대 전화를 보는 것","주말에 늦게까지 자는 것","매일 같은 시간에 자고 일어나는 것"],"answer":3,"explanation":"Bài khuyên tắt điện thoại trước khi ngủ một tiếng và “매일 같은 시간에 자고 일어나는 것”. Ánh sáng mạnh và điện thoại lại cản trở giấc ngủ."},
+  {"id":"s4u15-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"우리 아버지는 오랫동안 담배를 피우셨다. 가족이 아무리 말해도 듣지 않으셨다. 그런데 작년에 의사 선생님이 이렇게 담배를 피우다가는 큰 병에 걸릴 수 있다고 하셨다. 그 말에 놀란 아버지는 그날부터 금연을 시작하셨다. 처음에는 잠을 못 주무실 정도로 힘들어하셨다. 하지만 담배 생각이 날 때마다 산책을 하며 참으셨다. 지금은 기침도 안 하시고 전보다 훨씬 건강해지셨다.","passageVi":"Bố tôi hút thuốc suốt thời gian dài. Gia đình có nói thế nào ông cũng không nghe. Nhưng năm ngoái bác sĩ nói cứ hút thuốc thế này thì có thể mắc bệnh nặng. Giật mình vì lời đó, bố tôi cai thuốc ngay từ hôm ấy. Lúc đầu ông khổ sở đến mức không ngủ được. Nhưng mỗi khi thèm thuốc, ông lại đi dạo để kiềm chế. Bây giờ ông không còn ho và khỏe hơn trước nhiều.","question":"Điều gì khiến bố của người viết bắt đầu cai thuốc?","options":["Lời khuyên nhủ của gia đình","Lời cảnh báo của bác sĩ","Giá thuốc lá quá đắt","Vì ông không ngủ được"],"answer":1,"explanation":"Bác sĩ cảnh báo có thể mắc bệnh nặng và “그 말에 놀란 아버지는 그날부터 금연을 시작하셨다”. Lời gia đình thì ông không nghe; mất ngủ là chuyện sau khi cai."},
+  {"id":"s4u15-e7","type":"listen-choice","skill":"listening","prompt":"Nghe lời dược sĩ và cho biết điều không được làm.","audio":"이 약은 하루에 세 번, 식사 후에 드세요. 졸릴 수 있으니까 약을 드시고 운전하지 마세요.","voice":"female","options":["Uống thuốc sau bữa ăn","Uống ba lần một ngày","Lái xe sau khi uống thuốc"],"answer":2,"explanation":"“약을 드시고 운전하지 마세요” = uống thuốc xong đừng lái xe, vì có thể buồn ngủ."},
+  {"id":"s4u15-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói đã thay đổi thói quen gì.","audio":"예전에는 밤늦게 라면을 자주 먹었는데 요즘은 저녁 여덟 시 이후에 아무것도 안 먹어요. 그랬더니 몸이 가벼워졌어요.","voice":"male","options":["Không ăn gì sau 8 giờ tối","Ăn tối lúc 8 giờ","Bỏ bữa sáng","Ăn mì gói vào buổi tối"],"answer":0,"explanation":"“저녁 여덟 시 이후에 아무것도 안 먹어요” = sau 8 giờ tối không ăn gì. Ăn mì khuya là thói quen trước đây (예전에는)."},
+  {"id":"s4u15-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"이렇게 무리하다가는 병이 날 거예요.","voice":"female","words":["이렇게","무리하다가는","병이","날","거예요."],"translation":"Cứ làm quá sức thế này thì sẽ đổ bệnh đấy.","explanation":"이렇게 V-다가는 (cứ... thế này thì) đứng trước, kết quả xấu 병이 날 거예요 đứng sau."},
+  {"id":"s4u15-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"어젯밤에는 눈물이 날 정도로 머리가 아팠어요.","voice":"male","words":["어젯밤에는","눈물이","날","정도로","머리가","아팠어요."],"translation":"Đêm qua tôi đau đầu đến mức chảy nước mắt.","explanation":"눈물이 날 정도로 (đến mức chảy nước mắt) là thước đo mức độ, đứng trước trạng thái chính 머리가 아팠어요."}
+ ]
+}

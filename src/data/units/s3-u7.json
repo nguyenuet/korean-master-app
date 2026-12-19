@@ -1,0 +1,90 @@
+{
+ "vocab": [
+  {"ko": "활발하다", "vi": "hoạt bát, sôi nổi", "roman": "hwalbalhada", "note": "Hán Việt: hoạt bát.", "example": "제 동생은 성격이 활발해요.", "exampleVi": "Em tôi tính hoạt bát."},
+  {"ko": "내성적이다", "vi": "hướng nội, kín đáo", "roman": "naeseongjeogida", "example": "저는 어렸을 때 아주 내성적이었어요.", "exampleVi": "Hồi nhỏ tôi rất hướng nội."},
+  {"ko": "적극적이다", "vi": "tích cực, chủ động", "roman": "jeokgeukjeogida", "note": "[적끅쩌기다]. Trái nghĩa: 소극적이다 (thụ động).", "example": "수업 시간에 적극적인 학생이 많아요.", "exampleVi": "Trong giờ học có nhiều sinh viên tích cực."},
+  {"ko": "사교적이다", "vi": "hòa đồng, giỏi giao tiếp", "roman": "sagyojeogida", "example": "언니는 사교적이어서 친구가 많아요.", "exampleVi": "Chị tôi hòa đồng nên có nhiều bạn."},
+  {"ko": "긍정적이다", "vi": "lạc quan, tích cực (cách nghĩ)", "roman": "geungjeongjeogida", "note": "Trái nghĩa: 부정적이다.", "example": "긍정적인 사람과 같이 있으면 즐거워요.", "exampleVi": "Ở cạnh người lạc quan thì rất vui."},
+  {"ko": "이기적이다", "vi": "ích kỷ", "roman": "igijeogida", "example": "이기적인 사람은 친구를 사귀기 어려워요.", "exampleVi": "Người ích kỷ khó kết bạn."},
+  {"ko": "꼼꼼하다", "vi": "cẩn thận, tỉ mỉ", "roman": "kkomkkomhada", "example": "지민 씨는 꼼꼼해서 실수가 없어요.", "exampleVi": "Ji-min tỉ mỉ nên không mắc lỗi."},
+  {"ko": "성실하다", "vi": "chăm chỉ, nghiêm túc, trung thực", "roman": "seongsilhada", "note": "Hán Việt: thành thực.", "example": "뚜언 씨는 회사에서 제일 성실해요.", "exampleVi": "Tuấn là người chăm chỉ nhất công ty."},
+  {"ko": "부지런하다", "vi": "siêng năng", "roman": "bujireonhada", "example": "할머니는 아주 부지런하세요.", "exampleVi": "Bà tôi rất siêng năng."},
+  {"ko": "게으르다", "vi": "lười biếng", "roman": "geeureuda", "note": "Bất quy tắc 르: 게을러요.", "example": "저는 주말에 좀 게을러요.", "exampleVi": "Cuối tuần tôi hơi lười."},
+  {"ko": "성격이 급하다", "vi": "nóng vội, thiếu kiên nhẫn", "roman": "seonggyeogi geupada", "note": "성격 [성껵], 급하다 [그파다].", "example": "아버지는 성격이 급하셔서 기다리는 것을 싫어하세요.", "exampleVi": "Bố tôi nóng vội nên ghét phải chờ đợi."},
+  {"ko": "느긋하다", "vi": "thong thả, điềm tĩnh", "roman": "neugeutada", "note": "[느그타다].", "example": "남편은 느긋해서 화를 잘 안 내요.", "exampleVi": "Chồng tôi điềm tĩnh nên ít khi nổi giận."},
+  {"ko": "다정하다", "vi": "tình cảm, ân cần", "roman": "dajeonghada", "note": "Hán Việt: đa tình, nhưng nghĩa là ân cần.", "example": "그 선생님은 학생들에게 다정하세요.", "exampleVi": "Thầy giáo ấy rất ân cần với học sinh."},
+  {"ko": "고집이 세다", "vi": "bướng bỉnh, cố chấp", "roman": "gojibi seda", "note": "Hán Việt: cố chấp. 세다: mạnh.", "example": "동생은 고집이 세서 다른 사람 말을 안 들어요.", "exampleVi": "Em tôi bướng nên không nghe lời ai."},
+  {"ko": "낯을 가리다", "vi": "ngại người lạ", "roman": "nacheul garida", "note": "낯을 [나츨].", "example": "저는 낯을 가려서 처음에는 말을 잘 못해요.", "exampleVi": "Tôi ngại người lạ nên lúc đầu không nói chuyện được nhiều."},
+  {"ko": "책임감", "vi": "tinh thần trách nhiệm", "roman": "chaegimgam", "note": "[채김감]. Hán Việt: trách nhiệm cảm.", "example": "그 직원은 책임감이 강해요.", "exampleVi": "Nhân viên ấy có tinh thần trách nhiệm cao."},
+  {"ko": "닮다", "vi": "giống (về ngoại hình, tính cách)", "roman": "damda", "note": "[담따]. Nói hiện tại vẫn dùng dạng quá khứ: 닮았어요 [달마써요].", "example": "저는 어머니를 많이 닮았어요.", "exampleVi": "Tôi rất giống mẹ."},
+  {"ko": "장점", "vi": "ưu điểm", "roman": "jangjeom", "note": "[장쩜]. Trái nghĩa: 단점 [단쩜] (nhược điểm).", "example": "제 장점은 성실한 것이에요.", "exampleVi": "Ưu điểm của tôi là chăm chỉ."}
+ ],
+ "grammar": [
+  {"pattern": "N처럼", "meaning": "như …, giống như …", "explanation": "Gắn sau danh từ để so sánh rằng hành động hay trạng thái giống với danh từ đó. N처럼 đứng trước động từ hoặc tính từ để bổ nghĩa cho chúng. Muốn bổ nghĩa cho danh từ, dùng N 같은 + N: 천사 같은 사람. Muốn kết thúc câu, dùng N 같다: 천사 같아요. Khác với N보다 (hơn), N처럼 nói hai bên giống nhau.", "rules": [
+   {"condition": "Danh từ có hay không có patchim", "form": "N + 처럼 + V/A", "sample": "가수처럼 노래해요, 동생처럼 귀여워요"},
+   {"condition": "Bổ nghĩa cho danh từ", "form": "N + 같은 + N", "sample": "친구 같은 선생님"},
+   {"condition": "Phủ định", "form": "N처럼 + 안 / -지 않다", "sample": "저는 언니처럼 활발하지 않아요"}
+  ], "mistakes": [
+   "❌ 민수는 가수 같은 노래해요. → ✅ 민수는 가수처럼 노래해요. (trước động từ dùng 처럼)",
+   "❌ 친구처럼 선생님 → ✅ 친구 같은 선생님 (trước danh từ dùng 같은)"
+  ], "examples": [
+   {"ko": "란 씨는 한국 사람처럼 한국어를 잘해요.", "vi": "Lan nói tiếng Hàn giỏi như người Hàn."},
+   {"ko": "저도 언니처럼 사교적인 사람이 되고 싶어요.", "vi": "Tôi cũng muốn trở thành người hòa đồng như chị."},
+   {"ko": "오늘은 봄처럼 따뜻해요.", "vi": "Hôm nay ấm như mùa xuân."}
+  ]},
+  {"pattern": "V/A-군요, -구나", "meaning": "thì ra là …, … nhỉ, … quá!", "explanation": "Diễn tả người nói vừa nhận ra hoặc vừa biết một điều, thường do nghe người khác nói hoặc tận mắt thấy. -군요 là dạng lịch sự, -구나 là dạng thân mật hoặc khi tự nói với mình. Gần nghĩa với -네요, nhưng -군요 hợp hơn khi đáp lại thông tin vừa nghe được. Động từ ở hiện tại thêm 는, tính từ thì không. Không dùng để hỏi hay nói về điều mình đã biết từ lâu.", "rules": [
+   {"condition": "Động từ, hiện tại", "form": "V + 는군요 / 는구나", "sample": "먹다 → 먹는군요, 살다 → 사는군요, 가다 → 가는구나"},
+   {"condition": "Tính từ, 있다/없다", "form": "A + 군요 / 구나", "sample": "급하다 → 급하군요, 예쁘다 → 예쁘구나, 있다 → 있군요"},
+   {"condition": "Danh từ", "form": "N + (이)군요 / (이)구나", "sample": "학생 → 학생이군요, 친구 → 친구군요"},
+   {"condition": "Quá khứ", "form": "V/A + 았/었군요 / 았/었구나", "sample": "닮다 → 닮았군요, 먹다 → 먹었구나"}
+  ], "mistakes": [
+   "❌ 한국어를 잘하군요. → ✅ 한국어를 잘하는군요. (잘하다 là động từ, cần 는)",
+   "❌ 성격이 다정하는군요. → ✅ 성격이 다정하군요. (tính từ không thêm 는)"
+  ], "examples": [
+   {"ko": "아, 두 분이 자매군요. 정말 많이 닮았어요.", "vi": "À, thì ra hai chị là chị em. Giống nhau thật đấy."},
+   {"ko": "매일 여섯 시에 일어나시는군요. 정말 부지런하세요.", "vi": "Thì ra ngày nào chị cũng dậy lúc sáu giờ. Chị siêng năng quá."},
+   {"ko": "너는 낯을 많이 가리는구나.", "vi": "Thì ra cậu ngại người lạ lắm nhỉ."}
+  ]},
+  {"pattern": "V-는 편이다, A-(으)ㄴ 편이다", "meaning": "thuộc loại …, khá là …", "explanation": "Dùng khi nói một cách tương đối, không khẳng định tuyệt đối: so với mức bình thường thì nghiêng về phía đó. Thường dùng để tả tính cách, thói quen, ngoại hình. Phủ định: -지 않는 편이다 (động từ), -지 않은 편이다 (tính từ). Vì là cách nói tương đối nên không dùng cùng 제일, 가장. Với động từ, trong câu nên có từ chỉ mức độ như 많이, 자주, 잘, 빨리.", "rules": [
+   {"condition": "Động từ, 있다/없다", "form": "V + 는 편이다", "sample": "먹다 → 많이 먹는 편이다, 있다 → 인기가 있는 편이다"},
+   {"condition": "Tính từ không có patchim", "form": "A + ㄴ 편이다", "sample": "급하다 → 급한 편이다, 크다 → 큰 편이다"},
+   {"condition": "Tính từ có patchim", "form": "A + 은 편이다", "sample": "많다 → 많은 편이다, 작다 → 작은 편이다"},
+   {"condition": "Thân từ ㄹ", "form": "rụng ㄹ", "sample": "길다 → 긴 편이다, 만들다 → 잘 만드는 편이다"}
+  ], "mistakes": [
+   "❌ 저는 밥을 먹는 편이에요. → ✅ 저는 밥을 많이 먹는 편이에요. (động từ cần từ chỉ mức độ)",
+   "❌ 우리 반에서 제일 조용한 편이에요. → ✅ 우리 반에서 제일 조용해요. (제일 không đi với 편이다)"
+  ], "examples": [
+   {"ko": "저는 성격이 급한 편이에요.", "vi": "Tôi thuộc loại nóng vội."},
+   {"ko": "민호 씨는 말을 잘 안 하는 편이에요.", "vi": "Min-ho thuộc loại ít nói."},
+   {"ko": "저는 친구가 많지 않은 편이에요.", "vi": "Tôi không có nhiều bạn cho lắm."}
+  ]}
+ ],
+ "dialogue": {
+  "title": "Tấm ảnh gia đình",
+  "context": "Hải đến chơi nhà Ji-eun, nhìn thấy tấm ảnh hai chị em Ji-eun trên bàn.",
+  "speakers": {"A": {"name": "Ji-eun", "nameKo": "지은", "gender": "female"}, "B": {"name": "Hải", "nameKo": "하이", "gender": "male"}},
+  "lines": [
+   {"speaker": "B", "ko": "이 사진에 있는 분은 누구예요? 지은 씨하고 많이 닮았네요.", "vi": "Người trong ảnh này là ai vậy? Giống Ji-eun ghê."},
+   {"speaker": "A", "ko": "우리 언니예요. 얼굴은 닮았지만 성격은 아주 달라요.", "vi": "Chị gái tôi đấy. Mặt thì giống nhưng tính cách khác hẳn."},
+   {"speaker": "B", "ko": "아, 언니군요. 언니는 성격이 어떤데요?", "vi": "À, thì ra là chị gái. Tính chị ấy thế nào?"},
+   {"speaker": "A", "ko": "활발하고 사교적인 편이에요. 처음 만난 사람하고도 친구처럼 이야기해요.", "vi": "Chị ấy khá hoạt bát và hòa đồng. Với người mới gặp cũng nói chuyện như bạn bè."},
+   {"speaker": "B", "ko": "그렇군요. 지은 씨는요?", "vi": "Ra vậy. Còn Ji-eun thì sao?"},
+   {"speaker": "A", "ko": "저는 언니처럼 활발하지 않아요. 낯을 좀 가리는 편이에요.", "vi": "Tôi không hoạt bát như chị. Tôi thuộc loại hơi ngại người lạ."},
+   {"speaker": "B", "ko": "그래요? 저는 전혀 몰랐어요. 지은 씨는 항상 다정하게 이야기해 주잖아요.", "vi": "Thế à? Tôi không hề biết đấy. Ji-eun lúc nào nói chuyện cũng ân cần mà."},
+   {"speaker": "A", "ko": "고마워요. 하이 씨는 정말 긍정적인 사람이군요.", "vi": "Cảm ơn anh. Anh Hải đúng là người lạc quan nhỉ."},
+   {"speaker": "B", "ko": "하하, 그게 제 장점이에요. 하지만 좀 게으른 편이에요.", "vi": "Ha ha, đó là ưu điểm của tôi. Nhưng tôi cũng hơi lười."}
+  ]
+ },
+ "exercises": [
+  {"id": "s3u7-e1", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng để điền vào chỗ trống.", "sentence": "제 친구는 가수___ 노래를 잘해요.", "sentenceVi": "Bạn tôi hát hay như ca sĩ.", "options": ["처럼", "같은", "에게", "밖에"], "answer": 0, "explanation": "“Như …” đứng trước cụm động từ nên dùng 처럼. 같은 chỉ đứng trước danh từ (가수 같은 사람)."},
+  {"id": "s3u7-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "가: 저는 매운 음식을 아주 좋아해요. 나: 아, 매운 음식을 잘 ___.", "sentenceVi": "A: Tôi rất thích đồ cay. B: À, thì ra anh ăn cay giỏi.", "options": ["드시는군요", "드시군요", "드신군요", "드실군요"], "answer": 0, "explanation": "드시다 là động từ nên ở hiện tại phải thêm 는 trước 군요 → 드시는군요."},
+  {"id": "s3u7-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "저는 다른 사람보다 성격이 좀 ___ 편이에요.", "sentenceVi": "Tôi thuộc loại hơi nóng vội so với người khác.", "options": ["급한", "급하는", "급하게", "급하고"], "answer": 0, "explanation": "급하다 là tính từ → A-(으)ㄴ 편이다: 급한 편이에요. Dạng -는 chỉ dùng cho động từ."},
+  {"id": "s3u7-e4", "type": "match", "skill": "reading", "prompt": "Nối từ chỉ tính cách với nghĩa tiếng Việt.", "pairs": [{"ko": "꼼꼼하다", "vi": "tỉ mỉ"}, {"ko": "느긋하다", "vi": "thong thả, điềm tĩnh"}, {"ko": "게으르다", "vi": "lười biếng"}, {"ko": "고집이 세다", "vi": "bướng bỉnh"}, {"ko": "이기적이다", "vi": "ích kỷ"}], "explanation": "꼼꼼하다 là tỉ mỉ, 느긋하다 là thong thả, 게으르다 là lười biếng, 고집이 세다 là bướng bỉnh, 이기적이다 là ích kỷ."},
+  {"id": "s3u7-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저와 남편은 성격이 많이 다릅니다. 저는 성격이 급한 편이라서 모든 일을 빨리 끝냅니다. 남편은 저처럼 급하지 않습니다. 느긋하지만 아주 꼼꼼한 사람입니다. 그래서 실수를 잘 하지 않습니다. 우리는 성격이 다르기 때문에 가끔 다투지만, 남편에게 배우는 것도 많습니다.", "passageVi": "Tôi và chồng tính cách khác nhau nhiều. Tôi thuộc loại nóng vội nên việc gì cũng làm xong nhanh. Chồng tôi không nóng vội như tôi. Anh ấy thong thả nhưng rất tỉ mỉ. Vì vậy anh ấy ít khi mắc lỗi. Vì tính cách khác nhau nên thỉnh thoảng chúng tôi cãi nhau, nhưng tôi cũng học được nhiều điều từ chồng.", "question": "Người chồng là người thế nào?", "options": ["Thong thả và tỉ mỉ", "Nóng vội và hay mắc lỗi", "Hoạt bát và hòa đồng", "Nhanh nhẹn nhưng bướng bỉnh"], "answer": 0, "explanation": "느긋하지만 아주 꼼꼼한 사람입니다 → thong thả nhưng rất tỉ mỉ. Người nóng vội là người vợ."},
+  {"id": "s3u7-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và chọn ý đúng.", "passage": "저는 어렸을 때 내성적이고 낯을 많이 가리는 편이었습니다. 그래서 친구가 두 명밖에 없었습니다. 고등학교 때 활발한 친구를 만나서 같이 춤 동아리에 가입했습니다. 동아리 활동을 하면서 성격이 많이 활발해졌습니다. 지금은 처음 만난 사람에게도 먼저 인사합니다. 요즘 친구들은 저에게 “정말 사교적인 사람이군요.”라고 말합니다.", "passageVi": "Hồi nhỏ tôi hướng nội và khá ngại người lạ. Vì vậy tôi chỉ có hai người bạn. Thời cấp ba, tôi gặp một người bạn hoạt bát và cùng vào câu lạc bộ nhảy. Nhờ sinh hoạt câu lạc bộ, tính tôi trở nên hoạt bát hơn nhiều. Bây giờ tôi chủ động chào cả người mới gặp. Dạo này bạn bè nói với tôi: “Bạn đúng là người hòa đồng nhỉ”.", "question": "Tính cách người viết thay đổi nhờ điều gì?", "options": ["Nhờ tham gia câu lạc bộ", "Nhờ chuyển trường", "Nhờ lời khuyên của giáo viên", "Nhờ đi làm thêm"], "answer": 0, "explanation": "동아리 활동을 하면서 성격이 많이 활발해졌습니다 → tính cách hoạt bát hơn nhờ sinh hoạt câu lạc bộ."},
+  {"id": "s3u7-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn ý đúng về Su-ho.", "audio": "수호 씨는 조용한 편이지만 책임감이 강해요. 그래서 모두 수호 씨를 믿어요.", "voice": "female", "options": ["Ít nói nhưng có trách nhiệm", "Nói nhiều và vui tính", "Hay quên việc được giao", "Không được mọi người tin tưởng"], "answer": 0, "explanation": "조용한 편이지만 책임감이 강해요 = khá trầm lặng nhưng có tinh thần trách nhiệm cao, nên mọi người tin tưởng."},
+  {"id": "s3u7-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe lời nói và chọn câu đáp phù hợp.", "audio": "저는 매일 아침 다섯 시에 일어나서 운동을 해요.", "voice": "male", "options": ["정말 부지런하시군요.", "정말 게으르시군요.", "정말 고집이 세시군요.", "정말 이기적이시군요."], "answer": 0, "explanation": "Ngày nào cũng dậy lúc 5 giờ để tập thể dục → 정말 부지런하시군요 (anh siêng năng quá)."},
+  {"id": "s3u7-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "제 동생은 저처럼 말이 많은 편이에요.", "voice": "female", "words": ["제", "동생은", "저처럼", "말이", "많은", "편이에요."], "translation": "Em tôi cũng thuộc loại nói nhiều như tôi.", "explanation": "저처럼 đứng trước cụm 말이 많다. Tính từ 많다 + -(으)ㄴ 편이다 → 많은 편이에요."},
+  {"id": "s3u7-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "두 사람은 얼굴도 성격도 정말 닮았군요.", "voice": "male", "words": ["두", "사람은", "얼굴도", "성격도", "정말", "닮았군요."], "translation": "Thì ra hai người giống nhau cả khuôn mặt lẫn tính cách.", "explanation": "닮다 dùng dạng quá khứ để nói hiện trạng: 닮았군요. 얼굴도 성격도 = cả khuôn mặt lẫn tính cách."}
+ ]
+}
