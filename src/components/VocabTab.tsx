@@ -21,7 +21,7 @@ export function VocabTab({ vocab, unitId }: { vocab: Vocab[]; unitId: string }) 
     <div>
       <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
         <div>
-          <h3 className="font-bold text-slate-900 text-lg">Từ vựng trọng tâm ({vocab.length} từ)</h3>
+          <h3 className="font-bold text-slate-900 text-lg">Từ vựng trọng tâm</h3>
           <p className="text-xs text-slate-500">Bấm vào nút loa 🔊 để nghe phát âm chuẩn Seoul, hoặc chuyển sang chế độ Thẻ lật để ôn nhanh.</p>
         </div>
         <div className="inline-flex bg-slate-100 p-1 rounded-2xl text-xs font-semibold">

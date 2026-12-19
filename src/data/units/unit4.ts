@@ -304,7 +304,7 @@ export const unit4: Unit = {
       passageVi:
         'Trong trường có thư viện. Bên cạnh thư viện có nhà ăn. Phía sau nhà ăn có ngân hàng. Trong trường không có cửa hàng tiện lợi.',
       question: '식당은 어디에 있어요?',
-      options: ['도서관 옆', '은행 뒤', '도서관 안', '은행 앞'],
+      options: ['도서관 옆', '은행 뒤', '도서관 안', '도서관 뒤'],
       answer: 0,
       explanation: 'Câu "도서관 옆에 식당이 있어요" cho biết nhà ăn ở bên cạnh thư viện (도서관 옆).',
     },

@@ -56,6 +56,14 @@ function cleanDates(arr: unknown): string[] {
   return arr.filter((d): d is string => typeof d === 'string' && DATE_RE.test(d));
 }
 
+/** Consecutive study days ending at `last` */
+function streakEndingAt(activity: string[], last: string | null): number {
+  const days = new Set(activity);
+  let n = 0;
+  for (let t = last ? Date.parse(last) : NaN; !isNaN(t) && days.has(new Date(t).toISOString().slice(0, 10)); t -= 86_400_000) n++;
+  return n;
+}
+
 export const onRequestGet: PagesFunction<Env> = async ({ env }) => {
   if (!env.DB) return json({ ok: false, error: 'D1 binding "DB" not configured' }, 503);
   try {
@@ -119,7 +127,9 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     } catch { /* ignore */ }
     activity = [...new Set([...srvActivity, ...activity])];
   }
-  activity = activity.sort().slice(-120);
+  activity = activity.sort().slice(-4000); // full multi-year history (~10 years)
+  // The merged history can join days studied on different devices into one longer streak
+  streak = Math.max(streak, streakEndingAt(activity, lastActive));
 
   const stmts: D1PreparedStatement[] = [];
   if (existing) {

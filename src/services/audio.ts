@@ -4,7 +4,7 @@ import type { Voice } from '../types';
  * AudioService – real-time Korean pronunciation, no static mp3 files.
  *
  * Engine order:
- *  1. Cloudflare Pages Function `/api/tts` (Edge Neural TTS: SunHi / InJoon, Google fallback)
+ *  1. Cloudflare Pages Function `/api/tts` (Azure neural voices if configured, else Google)
  *     streamed as audio/mpeg into an HTML5 Audio() element.
  *  2. Browser Web Speech API (window.speechSynthesis, lang ko-KR) – used automatically when
  *     the network API fails, or when the user chooses "Giọng trình duyệt".
@@ -37,8 +37,14 @@ class AudioServiceImpl {
   private token = 0;
   private apiDownUntil = 0;
   private koVoices: SpeechSynthesisVoice[] = [];
+  /** Google has a single female voice, so male lines are pitched down on the client */
+  private singleVoice = true;
 
   constructor() {
+    fetch('/api/tts?info=1')
+      .then((r) => r.json())
+      .then((d) => (this.singleVoice = d.engine !== 'azure'))
+      .catch(() => {});
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       const load = () => {
         this.koVoices = window.speechSynthesis
@@ -143,6 +149,10 @@ class AudioServiceImpl {
       const url = `/api/tts?text=${encodeURIComponent(text)}&voice=${voice}&rate=${speed === 1 ? '1.0' : '0.75'}`;
       const a = new Audio();
       a.preload = 'auto';
+      if (voice === 'male' && this.singleVoice) {
+        a.preservesPitch = false;
+        a.defaultPlaybackRate = a.playbackRate = 0.84;
+      }
       this.audio = a;
       let started = false;
       const timeout = setTimeout(() => {

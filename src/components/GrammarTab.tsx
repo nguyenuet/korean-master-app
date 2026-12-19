@@ -49,7 +49,7 @@ export function GrammarTab({ grammar, unitId }: { grammar: GrammarPoint[]; unitI
             {/* Examples */}
             <div>
               <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5">
-                💬 Ví dụ thực tế (Phong cách giáo trình Seoul & Sejong)
+                💬 Ví dụ thực tế
               </h4>
               <div className="space-y-2">
                 {g.examples.map((ex, ei) => (

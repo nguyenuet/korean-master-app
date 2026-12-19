@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Flame, Zap, Cloud, GraduationCap } from 'lucide-react';
+import { Flame, Cloud, GraduationCap } from 'lucide-react';
 import { UNITS } from './data/curriculum';
 import { Dashboard } from './components/Dashboard';
 import { UnitView } from './components/UnitView';
@@ -50,12 +50,9 @@ export function App() {
             <div>
               <div className="font-extrabold text-base sm:text-lg text-slate-900 leading-none flex items-center gap-1.5">
                 <span>Korean Master</span>
-                <span className="font-ko text-xs font-bold text-brand-600 bg-brand-50 px-2 py-0.5 rounded-full">
+                <span className="hidden sm:inline font-ko text-xs font-bold text-brand-600 bg-brand-50 px-2 py-0.5 rounded-full">
                   한국어
                 </span>
-              </div>
-              <div className="text-[11px] text-slate-500 hidden sm:block">
-                Tiếng Hàn Tổng Hợp • Sejong • SNU
               </div>
             </div>
           </button>
@@ -71,14 +68,6 @@ export function App() {
             >
               <Flame className="w-4 h-4 fill-orange-500 text-orange-500" />
               <span>{progress.streak}</span>
-            </div>
-
-            <div
-              title="Điểm kinh nghiệm (XP)"
-              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-amber-50 text-amber-800 font-bold text-xs sm:text-sm border border-amber-200/70"
-            >
-              <Zap className="w-4 h-4 fill-amber-500 text-amber-500" />
-              <span>{progress.xp} XP</span>
             </div>
 
             <button
@@ -111,10 +100,10 @@ export function App() {
       <footer className="border-t border-slate-200/80 bg-white py-5 text-center text-xs text-slate-500">
         <div className="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
           <div>
-            <b>Korean Master</b> – Ứng dụng luyện tiếng Hàn cho người Việt (Tổng hợp • Sejong • SNU)
+            <b>Korean Master</b> – Ứng dụng luyện tiếng Hàn cho người Việt
           </div>
           <div>
-            Phát âm Neural TTS thời gian thực (SunHi & InJoon) • Lưu trữ kép LocalStorage + Cloudflare D1
+            Tiến độ lưu trên máy và đồng bộ đám mây
           </div>
         </div>
       </footer>

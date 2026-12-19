@@ -74,7 +74,7 @@ export function DialogueTab({ dialogue, unitId }: { dialogue: Dialogue; unitId: 
               <span className="font-semibold text-slate-800">
                 {sp.name} ({sp.nameKo})
               </span>
-              <span className="text-slate-400">• Giọng {sp.gender === 'female' ? 'Nữ (SunHi)' : 'Nam (InJoon)'}</span>
+              <span className="text-slate-400">• Giọng {sp.gender === 'female' ? 'Nữ' : 'Nam'}</span>
             </div>
           );
         })}

@@ -125,6 +125,14 @@ export const unit1: Unit = {
       example: '네, 감사합니다.',
       exampleVi: 'Vâng, cảm ơn.',
     },
+    {
+      ko: '씨',
+      vi: 'anh, chị, bạn (gọi lịch sự)',
+      roman: 'ssi',
+      note: 'Đặt sau tên người khác: 민수 씨. Không dùng cho chính mình',
+      example: '란 씨는 학생입니다.',
+      exampleVi: 'Bạn Lan là sinh viên.',
+    },
   ],
   grammar: [
     {

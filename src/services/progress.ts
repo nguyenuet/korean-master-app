@@ -10,6 +10,7 @@ import type { ProgressState, UnitProgress } from '../types';
 
 const LS_KEY = 'km_progress_v1';
 const LS_PIN = 'km_pin_v1';
+const MAX_ACTIVITY = 4000; // ~10 years of daily history
 
 export function todayStr(d = new Date()): string {
   const y = d.getFullYear();
@@ -30,10 +31,6 @@ const defaultState: ProgressState = {
   pinHash: null,
   streak: 0,
   last_active_date: null,
-  xp: 0,
-  dailyGoal: 50,
-  todayXp: 0,
-  todayDate: null,
   activity: [],
   units: {},
   lastSyncedAt: null,
@@ -50,7 +47,16 @@ function load(): ProgressState {
   try {
     const raw = localStorage.getItem(LS_KEY);
     if (!raw) return { ...defaultState };
-    return { ...defaultState, ...JSON.parse(raw) };
+    const parsed = JSON.parse(raw);
+    return {
+      username: parsed.username ?? null,
+      pinHash: parsed.pinHash ?? null,
+      streak: parsed.streak ?? 0,
+      last_active_date: parsed.last_active_date ?? null,
+      activity: Array.isArray(parsed.activity) ? parsed.activity : [],
+      units: parsed.units ?? {},
+      lastSyncedAt: parsed.lastSyncedAt ?? null,
+    };
   } catch {
     return { ...defaultState };
   }
@@ -60,14 +66,10 @@ let store: Store = { progress: normalize(load()), sync: { status: 'idle', messag
 const listeners = new Set<() => void>();
 let syncTimer: ReturnType<typeof setTimeout> | null = null;
 
-/** Recompute derived values (streak broken? new day?) */
+/** Recompute derived values (streak broken?) */
 function normalize(p: ProgressState): ProgressState {
   const today = todayStr();
   const next = { ...p };
-  if (next.todayDate !== today) {
-    next.todayDate = today;
-    next.todayXp = 0;
-  }
   if (next.last_active_date && next.last_active_date < addDays(today, -1)) {
     next.streak = 0; // streak broken
   }
@@ -100,10 +102,25 @@ function scheduleSync() {
 
 function markActive(p: ProgressState): ProgressState {
   const today = todayStr();
-  if (p.last_active_date === today) return p;
-  const streak = p.last_active_date === addDays(today, -1) ? p.streak + 1 : 1;
-  const activity = [...new Set([...p.activity, today])].sort().slice(-120);
+  if (p.last_active_date === today && p.activity.includes(today)) return p;
+  const streak =
+    p.last_active_date === today ? p.streak : p.last_active_date === addDays(today, -1) ? p.streak + 1 : 1;
+  const activity = [...new Set([...p.activity, today])].sort().slice(-MAX_ACTIVITY);
   return { ...p, streak, last_active_date: today, activity };
+}
+
+/** Longest consecutive-day streak in the full history */
+export function longestStreak(activity: string[]): number {
+  const sorted = [...new Set(activity)].sort();
+  let best = 0;
+  let cur = 0;
+  let prev: string | null = null;
+  for (const d of sorted) {
+    cur = prev && addDays(prev, 1) === d ? cur + 1 : 1;
+    best = Math.max(best, cur);
+    prev = d;
+  }
+  return best;
 }
 
 // ---------------- Public API ----------------
@@ -118,11 +135,9 @@ export const progressStore = {
     };
   },
 
-  addXp(amount: number) {
-    setProgress((p) => {
-      const base = normalize(p);
-      return markActive({ ...base, xp: base.xp + amount, todayXp: base.todayXp + amount });
-    });
+  /** Count today as a study day (keeps the streak alive) */
+  markStudied() {
+    setProgress((p) => markActive(p));
   },
 
   completeUnit(unitId: string, score: number) {
@@ -143,16 +158,18 @@ export const progressStore = {
     });
   },
 
-  setDailyGoal(goal: number) {
-    setProgress((p) => ({ ...p, dailyGoal: goal }));
-  },
-
   /** Link (or create) a cloud account and merge progress */
   async login(username: string, pin: string): Promise<{ ok: boolean; message: string; created?: boolean }> {
     const r = await callApi(username, pin);
     if (r.ok) {
       localStorage.setItem(LS_PIN, pin);
-      return { ok: true, created: r.created, message: r.created ? 'Đã tạo tài khoản mới và lưu tiến độ lên đám mây!' : 'Đã khôi phục & đồng bộ tiến độ thành công!' };
+      return {
+        ok: true,
+        created: r.created,
+        message: r.created
+          ? 'Đã tạo tài khoản mới và lưu tiến độ lên đám mây!'
+          : 'Đã khôi phục & đồng bộ tiến độ thành công!',
+      };
     }
     return { ok: false, message: r.message };
   },
@@ -161,14 +178,6 @@ export const progressStore = {
     localStorage.removeItem(LS_PIN);
     setProgress((p) => ({ ...p, username: null, pinHash: null, lastSyncedAt: null }), false);
     setSync('idle');
-  },
-
-  /** Reset everything on this device */
-  resetLocal() {
-    localStorage.removeItem(LS_PIN);
-    store = { progress: normalize({ ...defaultState }), sync: { status: 'idle', message: '' } };
-    localStorage.setItem(LS_KEY, JSON.stringify(store.progress));
-    emit();
   },
 
   syncNow: () => syncNow(),
@@ -201,8 +210,6 @@ async function callApi(
         data: {
           streak: p.streak,
           last_active_date: p.last_active_date,
-          xp: p.xp,
-          daily_goal: p.dailyGoal,
           activity: p.activity,
           units: Object.values(p.units),
         },
@@ -214,22 +221,28 @@ async function callApi(
       setSync('error', msg);
       return { ok: false, message: msg };
     }
-    const units: Record<string, UnitProgress> = {};
-    for (const u of body.units as UnitProgress[]) units[u.unit_id] = u;
-    setProgress(
-      (cur) => ({
+    // Merge instead of overwrite: the learner may have finished something while the request was in flight
+    setProgress((cur) => {
+      const units = { ...cur.units };
+      for (const u of body.units as UnitProgress[]) {
+        const mine = units[u.unit_id];
+        units[u.unit_id] = {
+          unit_id: u.unit_id,
+          completed: u.completed || !!mine?.completed,
+          best_score: Math.max(u.best_score, mine?.best_score ?? 0),
+        };
+      }
+      const next = {
         ...cur,
         username: body.user.username,
         streak: body.user.streak,
         last_active_date: body.user.last_active_date,
-        xp: body.user.xp,
-        dailyGoal: body.user.daily_goal,
-        activity: body.user.activity,
-        units: { ...cur.units, ...units },
+        activity: body.user.activity as string[],
+        units,
         lastSyncedAt: body.syncedAt,
-      }),
-      false,
-    );
+      };
+      return cur.activity.includes(todayStr()) ? markActive(next) : next;
+    }, false);
     setSync('ok', 'Đã đồng bộ với Cloudflare D1');
     return { ok: true, message: 'OK', created: body.created };
   } catch {
@@ -246,12 +259,4 @@ if (typeof window !== 'undefined') {
 
 export function useProgress() {
   return useSyncExternalStore(progressStore.subscribe, progressStore.get);
-}
-
-/** Level labels by XP */
-export function xpLevel(xp: number) {
-  const level = Math.floor(Math.sqrt(xp / 50)) + 1;
-  const cur = 50 * (level - 1) ** 2;
-  const next = 50 * level ** 2;
-  return { level, cur, next, pct: Math.round(((xp - cur) / (next - cur)) * 100) };
 }

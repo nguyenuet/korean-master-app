@@ -8,6 +8,7 @@ import { GrammarTab } from './GrammarTab';
 import { DialogueTab } from './DialogueTab';
 import { PracticeTab } from './PracticeTab';
 import { useProgress } from '../services/progress';
+import { LEVELS } from '../data/curriculum';
 
 type Tab = 'vocab' | 'grammar' | 'dialogue' | 'practice';
 
@@ -21,12 +22,13 @@ export function UnitView({ unit, onBack }: { unit: Unit; onBack: () => void }) {
     setTab(t);
   };
 
-  const tabs: { id: Tab; label: string; count: string; icon: typeof BookA }[] = [
-    { id: 'vocab', label: '1. Từ vựng', count: `${unit.vocab.length} từ`, icon: BookA },
-    { id: 'grammar', label: '2. Ngữ pháp', count: `${unit.grammar.length} mẫu`, icon: Scale },
-    { id: 'dialogue', label: '3. Hội thoại', count: `${unit.dialogue.lines.length} câu`, icon: MessageSquare },
-    { id: 'practice', label: '4. Luyện tập', count: `${unit.exercises.length} câu`, icon: Dumbbell },
+  const tabs: { id: Tab; label: string; icon: typeof BookA }[] = [
+    { id: 'vocab', label: '1. Từ vựng', icon: BookA },
+    { id: 'grammar', label: '2. Ngữ pháp', icon: Scale },
+    { id: 'dialogue', label: '3. Hội thoại', icon: MessageSquare },
+    { id: 'practice', label: '4. Luyện tập', icon: Dumbbell },
   ];
+  const levelName = LEVELS.find((l) => l.id === unit.level)?.name ?? `Cấp ${unit.level}`;
 
   return (
     <div className="space-y-6">
@@ -53,11 +55,11 @@ export function UnitView({ unit, onBack }: { unit: Unit; onBack: () => void }) {
             <div>
               <div className="flex items-center gap-2 flex-wrap">
                 <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-brand-100 text-brand-800">
-                  Sơ cấp {unit.level} • Bài {unit.number}
+                  {levelName} • Bài {unit.number}
                 </span>
                 {up?.completed && (
                   <span className="inline-flex items-center gap-1 text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
-                    <CheckCircle2 className="w-3.5 h-3.5" /> Đã hoàn thành ({up.best_score}%)
+                    <CheckCircle2 className="w-3.5 h-3.5" /> Đã hoàn thành
                   </span>
                 )}
               </div>
@@ -88,7 +90,6 @@ export function UnitView({ unit, onBack }: { unit: Unit; onBack: () => void }) {
                 <Icon className="w-5 h-5 shrink-0" />
                 <div className="min-w-0">
                   <div className="text-xs sm:text-sm font-bold truncate">{t.label}</div>
-                  <div className={`text-[11px] ${active ? 'text-brand-100' : 'text-slate-400'}`}>{t.count}</div>
                 </div>
               </button>
             );

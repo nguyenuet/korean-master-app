@@ -169,11 +169,7 @@ export interface ProgressState {
   pinHash: string | null;
   streak: number;
   last_active_date: string | null; // YYYY-MM-DD
-  xp: number;
-  dailyGoal: number; // XP per day
-  todayXp: number;
-  todayDate: string | null;
-  activity: string[]; // list of YYYY-MM-DD active dates (last ~60)
+  activity: string[]; // all YYYY-MM-DD active dates (full multi-year history)
   units: Record<string, UnitProgress>;
   lastSyncedAt: string | null;
 }

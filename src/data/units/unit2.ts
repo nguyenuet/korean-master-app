@@ -128,6 +128,14 @@ export const unit2: Unit = {
       example: '이것은 제 우산이에요.',
       exampleVi: 'Đây là ô của tôi.',
     },
+    {
+      ko: '학교',
+      vi: 'trường học',
+      roman: 'hakgyo',
+      note: 'Đọc là [학꾜] – căng âm hóa: ㄱ sau patchim ㄱ đọc thành ㄲ.',
+      example: '저것은 학교예요.',
+      exampleVi: 'Kia là trường học.',
+    },
   ],
   grammar: [
     {

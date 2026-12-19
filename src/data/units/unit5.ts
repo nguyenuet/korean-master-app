@@ -128,6 +128,14 @@ export const unit5: Unit = {
       example: '여기 있어요.',
       exampleVi: 'Đây ạ (của bạn đây).',
     },
+    {
+      ko: '아저씨',
+      vi: 'chú, bác (gọi người đàn ông trung niên)',
+      roman: 'ajeossi',
+      note: 'Cách gọi quen thuộc với chú bán hàng, chú tài xế',
+      example: '아저씨, 물 있어요?',
+      exampleVi: 'Chú ơi, có nước không ạ?',
+    },
   ],
   grammar: [
     {
