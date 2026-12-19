@@ -1,113 +1,110 @@
 {
  "vocab": [
-  {"ko": "사건", "vi": "vụ việc, vụ án", "roman": "sageon", "note": "[사껀]. Hanja 事件 = sự kiện. Phân biệt với 사고 (tai nạn).", "example": "경찰이 그 사건을 조사하고 있어요.", "exampleVi": "Cảnh sát đang điều tra vụ việc đó."},
-  {"ko": "화재", "vi": "hỏa hoạn", "roman": "hwajae", "note": "Hanja 火災 = hỏa tai. Văn nói: 불이 나다.", "example": "어젯밤 시장에서 화재가 났습니다.", "exampleVi": "Tối qua đã xảy ra hỏa hoạn ở chợ."},
-  {"ko": "발생하다", "vi": "xảy ra, phát sinh", "roman": "balsaenghada", "note": "[발쌩하다]. Hanja 發生 = phát sinh.", "example": "고속 도로에서 교통사고가 발생했습니다.", "exampleVi": "Đã xảy ra tai nạn giao thông trên đường cao tốc."},
-  {"ko": "원인", "vi": "nguyên nhân", "roman": "wonin", "note": "[워닌]. Hanja 原因 = nguyên nhân.", "example": "사고의 원인은 아직 모릅니다.", "exampleVi": "Vẫn chưa biết nguyên nhân tai nạn."},
-  {"ko": "부주의", "vi": "sự bất cẩn", "roman": "bujuui", "note": "Hanja 不注意 = bất chú ý. Trái nghĩa: 주의.", "example": "작은 부주의가 큰 사고가 될 수 있어요.", "exampleVi": "Bất cẩn nhỏ có thể thành tai nạn lớn."},
-  {"ko": "과속", "vi": "việc chạy quá tốc độ", "roman": "gwasok", "note": "Hanja 過速 = quá tốc.", "example": "비가 오는 날에 과속을 하면 위험해요.", "exampleVi": "Chạy quá tốc độ vào ngày mưa rất nguy hiểm."},
-  {"ko": "음주 운전", "vi": "lái xe sau khi uống rượu", "roman": "eumju unjeon", "note": "Hanja 飮酒 = ẩm tửu. Lái xe khi buồn ngủ: 졸음운전.", "example": "음주 운전은 절대로 하면 안 됩니다.", "exampleVi": "Tuyệt đối không được lái xe sau khi uống rượu."},
-  {"ko": "충돌하다", "vi": "va chạm, đâm vào nhau", "roman": "chungdolhada", "note": "Đi với 와/과 hoặc 이/가.", "example": "버스와 택시가 충돌했어요.", "exampleVi": "Xe buýt và taxi đã đâm vào nhau."},
-  {"ko": "신고하다", "vi": "trình báo, khai báo", "roman": "singohada", "note": "Ở Hàn Quốc: 112 (cảnh sát), 119 (cứu hỏa, cấp cứu).", "example": "불이 나면 119에 신고하세요.", "exampleVi": "Nếu có cháy hãy gọi báo 119."},
-  {"ko": "목격자", "vi": "nhân chứng", "roman": "mokgyeokja", "note": "[목껵짜]. 목격하다: chứng kiến.", "example": "경찰은 사고 목격자를 찾고 있습니다.", "exampleVi": "Cảnh sát đang tìm nhân chứng vụ tai nạn."},
-  {"ko": "구급차", "vi": "xe cấp cứu", "roman": "gugeupcha", "note": "Hanja 救急車 = cứu cấp xa.", "example": "구급차가 5분 만에 도착했어요.", "exampleVi": "Xe cấp cứu đến nơi sau 5 phút."},
-  {"ko": "소방관", "vi": "lính cứu hỏa", "roman": "sobanggwan", "note": "소방서: trạm cứu hỏa.", "example": "소방관들이 불을 껐어요.", "exampleVi": "Lính cứu hỏa đã dập lửa."},
-  {"ko": "구조하다", "vi": "cứu hộ, cứu", "roman": "gujohada", "note": "Hanja 救助 = cứu trợ.", "example": "소방관이 아이를 구조했습니다.", "exampleVi": "Lính cứu hỏa đã cứu đứa bé."},
-  {"ko": "대피하다", "vi": "sơ tán, lánh nạn", "roman": "daepihada", "example": "젖은 수건으로 코와 입을 막고 대피하세요.", "exampleVi": "Hãy bịt mũi và miệng bằng khăn ướt rồi sơ tán."},
-  {"ko": "부상을 입다", "vi": "bị thương", "roman": "busangeul ipda", "note": "[부상을 입따]. Trang trọng hơn 다치다. Tử vong: 사망하다.", "example": "운전자가 가벼운 부상을 입었습니다.", "exampleVi": "Người lái xe bị thương nhẹ."},
-  {"ko": "피해", "vi": "thiệt hại", "roman": "pihae", "note": "Hanja 被害 = bị hại. 피해를 입다: chịu thiệt hại.", "example": "이번 태풍으로 피해가 컸어요.", "exampleVi": "Cơn bão lần này gây thiệt hại lớn."},
-  {"ko": "정전", "vi": "sự mất điện", "roman": "jeongjeon", "note": "Hanja 停電 = đình điện. 정전이 되다: bị mất điện. 멈추다: dừng lại.", "example": "갑자기 정전이 돼서 엘리베이터가 멈췄어요.", "exampleVi": "Bỗng dưng mất điện nên thang máy dừng lại."},
-  {"ko": "조사하다", "vi": "điều tra", "roman": "josahada", "example": "경찰이 화재의 원인을 조사했습니다.", "exampleVi": "Cảnh sát đã điều tra nguyên nhân vụ cháy."}
+  {"ko": "여가 생활", "vi": "hoạt động giải trí, cách dùng thời gian rảnh", "roman": "yeoga saenghwal", "note": "여가 = thời gian rảnh. 여가 생활을 즐기다: tận hưởng thời gian rảnh.", "example": "일이 많아서 여가 생활을 즐길 시간이 없어요.", "exampleVi": "Nhiều việc quá nên tôi không có thời gian giải trí."},
+  {"ko": "공연", "vi": "buổi biểu diễn", "roman": "gongyeon", "note": "Hanja 公演 = công diễn.", "example": "토요일 저녁에 공연을 보러 가요.", "exampleVi": "Tối thứ Bảy tôi đi xem biểu diễn."},
+  {"ko": "연주회", "vi": "buổi hòa nhạc", "roman": "yeonjuhoe", "note": "Hanja 演奏會 = diễn tấu hội.", "example": "친구의 피아노 연주회에 갔다 왔어요.", "exampleVi": "Tôi đã đi xem buổi biểu diễn piano của bạn."},
+  {"ko": "축제", "vi": "lễ hội", "roman": "chukje", "note": "[축쩨]", "example": "가을에는 여러 도시에서 축제가 열려요.", "exampleVi": "Mùa thu, lễ hội được tổ chức ở nhiều thành phố."},
+  {"ko": "관람하다", "vi": "xem, tham quan (biểu diễn, triển lãm, trận đấu)", "roman": "gwallamhada", "note": "[괄람하다]. Hanja 觀覽 = quan lãm. Trang trọng hơn 보다.", "example": "공연을 관람할 때는 휴대폰을 꺼 주세요.", "exampleVi": "Khi xem biểu diễn xin hãy tắt điện thoại."},
+  {"ko": "관객", "vi": "khán giả", "roman": "gwangaek", "note": "Hanja 觀客 = quan khách.", "example": "공연이 끝나자마자 관객들이 일어나서 박수를 쳤어요.", "exampleVi": "Buổi diễn vừa kết thúc, khán giả liền đứng dậy vỗ tay."},
+  {"ko": "입장료", "vi": "tiền vé vào cửa", "roman": "ipjangnyo", "note": "[입짱뇨]", "example": "이 박물관은 입장료가 무료예요.", "exampleVi": "Bảo tàng này vào cửa miễn phí."},
+  {"ko": "매진되다", "vi": "bán hết (vé)", "roman": "maejindoeda", "example": "공연 표가 벌써 매진됐어요.", "exampleVi": "Vé xem biểu diễn đã bán hết rồi."},
+  {"ko": "야외", "vi": "ngoài trời", "roman": "yaoe", "note": "Hanja 野外 = dã ngoại.", "example": "날씨가 좋아서 야외에서 점심을 먹었어요.", "exampleVi": "Trời đẹp nên chúng tôi ăn trưa ngoài trời."},
+  {"ko": "실내", "vi": "trong nhà", "roman": "sillae", "note": "[실래]. Trái nghĩa: 실외, 야외.", "example": "비가 오는 날에는 실내에서 운동해요.", "exampleVi": "Ngày mưa tôi tập thể dục trong nhà."},
+  {"ko": "체험하다", "vi": "trải nghiệm, tự mình làm thử", "roman": "cheheomhada", "note": "Hanja 體驗 = thể nghiệm.", "example": "축제에서 한국 전통문화를 체험했어요.", "exampleVi": "Tôi đã trải nghiệm văn hóa truyền thống Hàn Quốc ở lễ hội."},
+  {"ko": "동호회", "vi": "hội những người cùng sở thích", "roman": "donghohoe", "note": "Hanja 同好會 = đồng hiếu hội.", "example": "저는 회사 테니스 동호회에 가입했어요.", "exampleVi": "Tôi đã tham gia hội tennis của công ty."},
+  {"ko": "볼거리", "vi": "thứ đáng xem, cảnh để ngắm", "roman": "bolgeori", "note": "[볼꺼리]. Tương tự: 먹을거리 (đồ ăn).", "example": "이 시장은 볼거리가 많아요.", "exampleVi": "Khu chợ này có nhiều thứ để xem."},
+  {"ko": "감동적이다", "vi": "cảm động", "roman": "gamdongjeogida", "note": "감동적인 N: 감동적인 이야기.", "example": "영화의 마지막 장면이 감동적이었어요.", "exampleVi": "Cảnh cuối của bộ phim rất cảm động."},
+  {"ko": "인상적이다", "vi": "gây ấn tượng", "roman": "insangjeogida", "note": "Hanja 印象 = ấn tượng.", "example": "그 배우의 목소리가 인상적이었어요.", "exampleVi": "Giọng nói của diễn viên đó rất ấn tượng."},
+  {"ko": "기대하다", "vi": "mong chờ, kỳ vọng", "roman": "gidaehada", "example": "이번 공연을 많이 기대하고 있어요.", "exampleVi": "Tôi đang rất mong chờ buổi biểu diễn lần này."},
+  {"ko": "빠지다", "vi": "mê, say mê (cái gì)", "roman": "ppajida", "note": "N에 빠지다 = mê N. Nghĩa gốc: rơi vào, chìm vào.", "example": "동생은 요즘 기타에 빠졌어요.", "exampleVi": "Em tôi dạo này mê chơi ghi-ta."},
+  {"ko": "재충전하다", "vi": "nạp lại năng lượng, nghỉ ngơi lấy sức", "roman": "jaechungjeonhada", "note": "재 (再) = lại, 충전하다 = sạc.", "example": "주말에는 푹 쉬면서 재충전해요.", "exampleVi": "Cuối tuần tôi nghỉ ngơi thoải mái để nạp lại năng lượng."}
  ],
  "grammar": [
   {
-   "pattern": "V-(으)ㄴ 채(로)",
-   "meaning": "Trong khi vẫn (để nguyên) ..., vẫn ... mà ...",
-   "explanation": "Diễn tả việc giữ nguyên một trạng thái rồi làm hành động ở vế sau. Trạng thái đó thường là điều bất thường, không nên có trong tình huống ấy: 신발을 신은 채 방에 들어가다. Hai vế cùng chủ ngữ, có thể bỏ 로. Trước 채 luôn dùng -(으)ㄴ vì trạng thái là kết quả của hành động đã xong, kể cả khi nói về hiện tại. Khác -(으)면서: -(으)면서 là hai hành động cùng diễn ra, còn -(으)ㄴ 채 là trạng thái giữ nguyên.",
+   "pattern": "V/A-더라고(요)",
+   "meaning": "(Tôi thấy) ... đấy; hóa ra ...",
+   "explanation": "Kể lại cho người nghe điều chính mình đã trực tiếp thấy, nghe, trải qua trong quá khứ và lúc đó mới biết. Chỉ dùng trong văn nói. Vì là điều quan sát được nên chủ ngữ thường không phải 나/저; chỉ dùng 나/저 khi nói cảm giác của mình (저는 그 영화가 좋더라고요). Nếu sự việc đã hoàn thành khi mình nhìn thấy thì dùng -았/었더라고요. Gần với -던데요 đã học, nhưng -던데요 còn gợi người nghe phản hồi, còn -더라고요 chỉ đơn giản là kể lại. Nếu chỉ nghe người khác nói thì dùng -대요.",
    "rules": [
-    {"condition": "Động từ có patchim", "form": "V + -은 채(로)", "sample": "입다 → 입은 채로, 신다 → 신은 채로"},
-    {"condition": "Động từ không có patchim hoặc có patchim ㄹ", "form": "V + -ㄴ 채(로)", "sample": "켜다 → 켠 채로, 열다 → 연 채로"},
-    {"condition": "Trạng thái “chưa, không ...”", "form": "V + -지 않은 채 / 못한 채", "sample": "먹지 못한 채, 알지 못한 채"}
+    {"condition": "Động từ, tính từ (đang diễn ra lúc mình thấy)", "form": "V/A + 더라고요", "sample": "잘하다 → 잘하더라고요, 좋다 → 좋더라고요"},
+    {"condition": "Việc đã xong lúc mình thấy", "form": "V/A + 았/었더라고요", "sample": "끝나다 → 끝났더라고요"},
+    {"condition": "Danh từ có / không có patchim", "form": "N + 이더라고요 / 더라고요", "sample": "학생 → 학생이더라고요, 배우 → 배우더라고요"}
    ],
    "mistakes": [
-    "Dùng -는 trước 채: ❌ 텔레비전을 켜는 채로 잤어요 → ✅ 텔레비전을 켠 채로 잤어요.",
-    "Dùng cho hai hành động cùng lúc: ❌ 음악을 들은 채로 운전했어요 → ✅ 음악을 들으면서 운전했어요. Nghe nhạc là hành động, không phải trạng thái giữ nguyên."
+    "❌ 저는 어제 공연을 보더라고요. → ✅ 저는 어제 공연을 봤어요. (Không dùng để kể hành động của chính mình.)",
+    "❌ (nghe bạn kể) 그 공연이 재미있더라고요. → ✅ 그 공연이 재미있대요. (-더라고요 cần trải nghiệm trực tiếp.)",
+    "❌ 영화관에 갔는데 표가 벌써 매진되더라고요. → ✅ 표가 벌써 매진됐더라고요. (Lúc mình thấy thì vé đã hết rồi nên dùng -았/었더라고요.)"
    ],
    "examples": [
-    {"ko": "너무 피곤해서 불을 켠 채로 잠이 들었어요.", "vi": "Mệt quá nên tôi ngủ thiếp đi khi đèn vẫn bật."},
-    {"ko": "사람들은 신발도 신지 못한 채 밖으로 대피했어요.", "vi": "Mọi người chạy ra ngoài lánh nạn khi còn chưa kịp đi giày."},
-    {"ko": "창문을 연 채로 외출하면 위험해요.", "vi": "Ra ngoài mà vẫn để cửa sổ mở thì nguy hiểm."}
+    {"ko": "그 가수는 노래도 잘하고 춤도 잘 추더라고요.", "vi": "Tôi thấy ca sĩ đó hát cũng hay mà nhảy cũng giỏi."},
+    {"ko": "주말에 박물관에 갔는데 사람이 정말 많더라고요.", "vi": "Cuối tuần tôi đến bảo tàng thì thấy đông người lắm."},
+    {"ko": "공연장에 갔더니 공연이 벌써 시작했더라고요.", "vi": "Tôi đến chỗ biểu diễn thì thấy buổi diễn đã bắt đầu rồi."}
    ]
   },
   {
-   "pattern": "N(으)로 인해(서)",
-   "meaning": "Do ..., vì ... (trang trọng)",
-   "explanation": "Nêu nguyên nhân bằng danh từ, dùng trong tin tức, báo cáo, văn viết trang trọng. Nghĩa giống N 때문에 nhưng khách quan hơn. Thường nói về kết quả xấu như 사고, 피해, nhưng vẫn dùng được cho kết quả trung tính. Vì trang trọng nên không hợp với chuyện riêng hằng ngày và không dùng với mệnh lệnh, rủ rê. Đứng trước danh từ thì dùng (으)로 인한 N.",
+   "pattern": "N(이)야말로",
+   "meaning": "Chính ... mới thật sự là ...",
+   "explanation": "Nhấn mạnh danh từ đứng trước, khẳng định rằng chính đối tượng đó chứ không phải cái khác mới đúng với điều nói ở sau. Thường dùng trong câu khen ngợi, khẳng định, nêu ý kiến. Tiểu từ này thay cho 이/가 và 은/는, nên không dùng kèm chúng. Không dùng cho việc kể lại một sự kiện bình thường. Khi đáp lời cảm ơn hay xin lỗi, người Hàn hay nói 저야말로 (chính tôi mới ...).",
    "rules": [
-    {"condition": "Danh từ có patchim (trừ ㄹ)", "form": "N + 으로 인해(서)", "sample": "태풍 → 태풍으로 인해, 과속 → 과속으로 인해"},
-    {"condition": "Danh từ không có patchim hoặc có patchim ㄹ", "form": "N + 로 인해(서)", "sample": "화재 → 화재로 인해, 폭설 → 폭설로 인해"},
-    {"condition": "Bổ nghĩa cho danh từ", "form": "N + (으)로 인한 + N", "sample": "부주의로 인한 사고 (tai nạn do bất cẩn)"}
+    {"condition": "Danh từ có patchim", "form": "N + 이야말로", "sample": "건강 → 건강이야말로, 책 → 책이야말로"},
+    {"condition": "Danh từ không có patchim", "form": "N + 야말로", "sample": "축제 → 축제야말로, 친구 → 친구야말로"}
    ],
    "mistakes": [
-    "Dùng sau động từ mà không đổi thành danh từ: ❌ 비가 와서 인해 → ✅ 비로 인해.",
-    "Dùng trong lời rủ, sai khiến: ❌ 비로 인해 집에 계세요 → ✅ 비가 오니까 집에 계세요."
+    "❌ 건강은이야말로 → ✅ 건강이야말로 (Không giữ lại 은/는, 이/가.)",
+    "❌ 저야말로 어제 밥을 먹었어요. → ✅ 저는 어제 밥을 먹었어요. (Câu kể bình thường không dùng 야말로.)"
    ],
    "examples": [
-    {"ko": "태풍으로 인해 비행기가 뜨지 못했습니다.", "vi": "Do bão, máy bay không cất cánh được."},
-    {"ko": "화재로 인해서 두 명이 부상을 입었습니다.", "vi": "Do hỏa hoạn, hai người bị thương."},
-    {"ko": "음주 운전으로 인한 사고를 줄여야 합니다.", "vi": "Phải giảm tai nạn do lái xe khi say rượu."}
+    {"ko": "독서야말로 가장 좋은 취미예요.", "vi": "Chính đọc sách mới là sở thích tốt nhất."},
+    {"ko": "가족이야말로 가장 소중한 선물이에요.", "vi": "Gia đình mới chính là món quà quý giá nhất."},
+    {"ko": "아니에요. 저야말로 감사합니다.", "vi": "Không đâu ạ. Chính tôi mới là người phải cảm ơn."}
    ]
   },
   {
-   "pattern": "V-는 탓에, N 탓에",
-   "meaning": "Tại vì ... (dẫn đến kết quả xấu)",
-   "explanation": "Nêu nguyên nhân dẫn đến kết quả tiêu cực, có ý đổ lỗi cho nguyên nhân đó. Đây là cặp trái nghĩa với 덕분에 đã học (nhờ có ... nên kết quả tốt). Vế sau không dùng mệnh lệnh, rủ rê. Cuối câu có thể nói N 탓이다: 제 탓이에요 (lỗi tại tôi). So với -는 바람에 (việc bất ngờ), -는 탓에 dùng được với cả tính từ và tình trạng kéo dài.",
+   "pattern": "V-(으)ㄹ 만하다",
+   "meaning": "đáng để …, cũng đáng …",
+   "explanation": "Đánh giá rằng một việc có giá trị, xứng đáng để làm, hoặc ở mức chấp nhận được. Rất hay dùng để giới thiệu nơi nên đến, món nên ăn, sách nên đọc. Thường đi cùng -아/어 보다: 가 볼 만하다 (đáng đi thử). Đứng trước danh từ thì thành -(으)ㄹ 만한 N. Chỉ gắn với động từ. Khác với -(으)ㄹ 수 있다 (có thể làm), cấu trúc này nói lên giá trị của việc đó.",
    "rules": [
-    {"condition": "Động từ hiện tại, 있다/없다", "form": "V + -는 탓에", "sample": "서두르다 → 서두르는 탓에, 없다 → 없는 탓에"},
-    {"condition": "Động từ quá khứ", "form": "V + -(으)ㄴ 탓에", "sample": "마시다 → 마신 탓에, 늦다 → 늦은 탓에"},
-    {"condition": "Tính từ", "form": "A + -(으)ㄴ 탓에", "sample": "어둡다 → 어두운 탓에, 급하다 → 급한 탓에"},
-    {"condition": "Danh từ", "form": "N + 탓에", "sample": "부주의 탓에, 날씨 탓에"}
+    {"condition": "Không có patchim", "form": "V + ㄹ 만하다", "sample": "보다 → 볼 만하다, 가 보다 → 가 볼 만하다"},
+    {"condition": "Có patchim", "form": "V + 을 만하다", "sample": "먹다 → 먹을 만하다, 읽다 → 읽을 만하다"},
+    {"condition": "Thân từ ㄹ; bất quy tắc ㄷ", "form": "V + 만하다; ㄷ → ㄹ + 을 만하다", "sample": "살다 → 살 만하다, 듣다 → 들을 만하다"},
+    {"condition": "Trước danh từ", "form": "V + (으)ㄹ 만한 N", "sample": "가 볼 만한 곳, 읽을 만한 책"}
    ],
    "mistakes": [
-    "Dùng cho kết quả tốt: ❌ 친구가 도와준 탓에 시험을 잘 봤어요 → ✅ 친구가 도와준 덕분에 시험을 잘 봤어요.",
-    "Dùng -는 với tính từ: ❌ 길이 어둡는 탓에 → ✅ 길이 어두운 탓에."
+    "❌ 이 영화는 보는 만해요. → ✅ 이 영화는 볼 만해요. (Trước 만하다 luôn dùng -(으)ㄹ.)",
+    "❌ 부산에 가 볼 만하는 곳이 많아요. → ✅ 부산에 가 볼 만한 곳이 많아요. (만하다 chia như tính từ.)"
    ],
    "examples": [
-    {"ko": "길이 미끄러운 탓에 사고가 많이 났어요.", "vi": "Tại đường trơn nên xảy ra nhiều tai nạn."},
-    {"ko": "휴대폰을 보면서 걸은 탓에 넘어졌어요.", "vi": "Tại vừa đi vừa nhìn điện thoại nên tôi bị ngã."},
-    {"ko": "작은 부주의 탓에 큰 피해를 입었습니다.", "vi": "Chỉ tại một chút bất cẩn mà chịu thiệt hại lớn."}
+    {"ko": "이 축제는 볼거리가 많아서 가 볼 만해요.", "vi": "Lễ hội này có nhiều thứ để xem nên đáng đi lắm."},
+    {"ko": "요즘 읽을 만한 책이 있으면 알려 주세요.", "vi": "Nếu dạo này có cuốn sách nào đáng đọc thì cho tôi biết nhé."},
+    {"ko": "시장 음식이 싸고 먹을 만했어요.", "vi": "Đồ ăn ở chợ rẻ và cũng đáng ăn."}
    ]
   }
  ],
  "dialogue": {
-  "title": "Cháy ở chung cư bên cạnh",
-  "context": "Sáng thứ Hai, Thu và Sangho nói chuyện về vụ cháy tối qua gần nhà Sangho.",
-  "speakers": {
-   "A": {"name": "Thu", "nameKo": "투", "gender": "female"},
-   "B": {"name": "Sangho", "nameKo": "상호", "gender": "male"}
-  },
+  "title": "Cuối tuần ở lễ hội âm nhạc",
+  "context": "Sáng thứ Hai, Mai và Minjae nói chuyện về cuối tuần.",
+  "speakers": {"A": {"name": "Mai", "nameKo": "마이", "gender": "female"}, "B": {"name": "Minjae", "nameKo": "민재", "gender": "male"}},
   "lines": [
-   {"speaker": "A", "ko": "상호 씨, 어젯밤에 집 근처에서 불이 났다면서요? 괜찮아요?", "vi": "Anh Sangho, nghe nói tối qua gần nhà anh có cháy phải không? Anh có sao không?"},
-   {"speaker": "B", "ko": "네, 저는 괜찮아요. 옆 아파트에서 화재가 발생했는데 정말 무섭더라고요.", "vi": "Vâng, tôi không sao. Chung cư bên cạnh xảy ra cháy, đáng sợ lắm."},
-   {"speaker": "A", "ko": "사람들은 모두 대피했어요?", "vi": "Mọi người sơ tán hết được chứ?"},
-   {"speaker": "B", "ko": "네, 다들 잠옷을 입은 채로 뛰어나왔어요. 다행히 소방차가 빨리 왔어요.", "vi": "Vâng, ai cũng chạy ra khi vẫn mặc đồ ngủ. May mà xe cứu hỏa đến nhanh."},
-   {"speaker": "A", "ko": "다친 사람은 없었어요?", "vi": "Không có ai bị thương chứ?"},
-   {"speaker": "B", "ko": "한 명이 가벼운 부상을 입어서 구급차로 병원에 갔대요.", "vi": "Nghe nói một người bị thương nhẹ, được xe cấp cứu đưa đến bệnh viện."},
-   {"speaker": "A", "ko": "화재 원인은 뭐예요?", "vi": "Nguyên nhân cháy là gì?"},
-   {"speaker": "B", "ko": "가스불을 끄지 않은 채 외출한 탓에 불이 났다고 해요.", "vi": "Nghe nói cháy là tại có người ra ngoài mà chưa tắt bếp ga."},
-   {"speaker": "A", "ko": "뉴스에서도 부주의로 인한 화재가 많다고 하더라고요. 우리도 조심해야겠어요.", "vi": "Tôi thấy thời sự cũng nói nhiều vụ cháy là do bất cẩn. Chúng ta cũng phải cẩn thận mới được."}
+   {"speaker": "A", "ko": "민재 씨, 주말 잘 보냈어요?", "vi": "Anh Minjae, cuối tuần vui không?"},
+   {"speaker": "B", "ko": "네, 야외 음악 축제에 다녀왔어요. 관객이 정말 많더라고요.", "vi": "Vui, tôi đi lễ hội âm nhạc ngoài trời. Tôi thấy khán giả đông lắm."},
+   {"speaker": "A", "ko": "입장료가 비싸지 않았어요?", "vi": "Vé vào cửa không đắt à?"},
+   {"speaker": "B", "ko": "조금 비쌌지만 볼 만했어요. 마지막 공연이 특히 감동적이더라고요.", "vi": "Hơi đắt nhưng đáng xem. Tiết mục cuối đặc biệt cảm động."},
+   {"speaker": "A", "ko": "부럽네요. 저는 요즘 여가 생활을 거의 못 즐겨요. 주말에도 집에만 있거든요.", "vi": "Thích thật đấy. Dạo này tôi hầu như chẳng có hoạt động giải trí gì. Cuối tuần tôi cũng chỉ ở nhà thôi."},
+   {"speaker": "B", "ko": "그럼 이번 토요일에 같이 연주회에 갈래요? 시청 앞에서 무료로 열려요.", "vi": "Vậy thứ Bảy này đi nghe hòa nhạc với tôi không? Tổ chức miễn phí trước tòa thị chính."},
+   {"speaker": "A", "ko": "좋아요. 그런데 클래식을 잘 모르는 사람도 들을 만할까요?", "vi": "Hay đấy. Nhưng người không rành nhạc cổ điển có nghe được không?"},
+   {"speaker": "B", "ko": "그럼요. 이런 무료 연주회야말로 클래식을 처음 듣는 사람에게 좋은 기회예요.", "vi": "Được chứ. Chính những buổi hòa nhạc miễn phí thế này mới là cơ hội tốt cho người lần đầu nghe nhạc cổ điển."},
+   {"speaker": "A", "ko": "그럼 기대할게요. 덕분에 저도 재충전할 수 있겠네요!", "vi": "Vậy tôi sẽ mong chờ. Nhờ anh mà tôi cũng được nạp lại năng lượng!"}
   ]
  },
  "exercises": [
-  {"id": "s4u8-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "어제 너무 피곤해서 옷을 ___ 채로 잠이 들었어요.", "sentenceVi": "Hôm qua mệt quá nên tôi ngủ thiếp đi khi vẫn mặc nguyên quần áo.", "options": ["입는", "입을", "입은", "입고"], "answer": 2, "explanation": "Trước 채(로) luôn dùng V-(으)ㄴ: 입다 → 입은 채로 (vẫn mặc nguyên)."},
-  {"id": "s4u8-e2", "type": "fill", "skill": "reading", "prompt": "Chọn cụm từ đúng để hoàn thành câu tin tức.", "sentence": "태풍___ 학교가 문을 닫았습니다.", "sentenceVi": "Do bão, trường học đã đóng cửa.", "options": ["으로 인해", "을 위해", "에 비해", "을 비롯해"], "answer": 0, "explanation": "Nêu nguyên nhân trang trọng → N(으)로 인해. 을 위해 = vì, để cho; 에 비해 = so với; 을 비롯해 = tiêu biểu là."},
-  {"id": "s4u8-e3", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng để điền vào chỗ trống.", "sentence": "운전자가 과속을 한 ___ 사고가 났습니다.", "sentenceVi": "Tại người lái xe chạy quá tốc độ nên đã xảy ra tai nạn.", "options": ["덕분에", "반면에", "채로", "탓에"], "answer": 3, "explanation": "Nguyên nhân dẫn đến kết quả xấu → -(으)ㄴ 탓에. 덕분에 chỉ dùng cho kết quả tốt."},
-  {"id": "s4u8-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "화재", "vi": "hỏa hoạn"}, {"ko": "정전", "vi": "mất điện"}, {"ko": "목격자", "vi": "nhân chứng"}, {"ko": "구급차", "vi": "xe cấp cứu"}, {"ko": "과속", "vi": "chạy quá tốc độ"}], "explanation": "화재 (hỏa tai), 정전 (đình điện), 목격자 (nhân chứng), 구급차 (xe cấp cứu), 과속 (quá tốc độ)."},
-  {"id": "s4u8-e5", "type": "reading", "skill": "reading", "prompt": "Đọc bản tin và trả lời câu hỏi.", "passage": "오늘 아침 7시쯤 시청 앞 도로에서 버스와 트럭이 충돌했습니다. 이 사고로 인해 버스에 탄 사람 세 명이 부상을 입었습니다. 사망한 사람은 없습니다. 경찰은 트럭 운전자의 졸음운전 탓에 사고가 난 것으로 보고 있습니다. 사고 때문에 이 길은 두 시간 동안 막혔습니다. 경찰은 목격자를 찾고 있습니다.", "passageVi": "Khoảng 7 giờ sáng nay, xe buýt và xe tải đã đâm nhau trên đường trước tòa thị chính. Do tai nạn này, ba người đi xe buýt bị thương. Không có người tử vong. Cảnh sát cho rằng tai nạn xảy ra tại tài xế xe tải lái xe trong tình trạng buồn ngủ. Vì tai nạn, con đường này bị tắc suốt hai tiếng. Cảnh sát đang tìm nhân chứng.", "question": "Theo cảnh sát, nguyên nhân tai nạn là gì?", "options": ["Đường trơn do mưa", "Tài xế xe tải buồn ngủ khi lái xe", "Xe buýt chạy quá tốc độ", "Tài xế xe tải đã uống rượu"], "answer": 1, "explanation": "“트럭 운전자의 졸음운전 탓에 사고가 난 것으로 보고 있습니다” → do tài xế xe tải buồn ngủ."},
-  {"id": "s4u8-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài hướng dẫn và trả lời câu hỏi.", "passage": "건물에 불이 났을 때는 이렇게 하십시오. 먼저 큰 소리로 “불이야!”라고 말해서 사람들에게 알리십시오. 엘리베이터는 정전으로 인해 멈출 수 있으니까 타면 안 됩니다. 계단으로 대피하십시오. 연기가 많으면 젖은 수건으로 코와 입을 막은 채 낮은 자세로 나가야 합니다. 안전한 곳에 도착하면 119에 신고하십시오.", "passageVi": "Khi tòa nhà bị cháy, hãy làm như sau. Trước hết hãy hô to “Cháy!” để báo cho mọi người. Không được đi thang máy vì thang có thể dừng do mất điện. Hãy sơ tán bằng cầu thang bộ. Nếu nhiều khói, phải đi ra trong tư thế thấp, bịt mũi và miệng bằng khăn ướt. Khi đến nơi an toàn, hãy gọi báo 119.", "question": "Vì sao không được đi thang máy khi có cháy?", "options": ["Vì thang máy có thể dừng do mất điện", "Vì thang máy quá chậm", "Vì thang máy chỉ dành cho lính cứu hỏa", "Vì trong thang máy không gọi điện được"], "answer": 0, "explanation": "“엘리베이터는 정전으로 인해 멈출 수 있으니까 타면 안 됩니다” → có thể dừng vì mất điện."},
-  {"id": "s4u8-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "아이가 신발을 신은 채로 방에 들어왔어요.", "voice": "female", "options": ["Đứa bé cởi giày rồi vào phòng.", "Đứa bé vào phòng để lấy giày.", "Đứa bé vào phòng mà vẫn đi giày.", "Đứa bé đi giày rồi ra khỏi phòng."], "answer": 2, "explanation": "신발을 신은 채로 = vẫn đi nguyên giày; 방에 들어왔어요 = đã vào phòng."},
-  {"id": "s4u8-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe bản tin ngắn và chọn nội dung đúng.", "audio": "어젯밤 정전으로 인해 지하철이 30분 동안 멈췄습니다.", "voice": "male", "options": ["Tàu điện ngầm dừng 30 phút vì hỏa hoạn.", "Tàu điện ngầm dừng 30 phút vì mất điện.", "Khu phố mất điện suốt đêm qua.", "Tàu điện ngầm đến muộn 13 phút."], "answer": 1, "explanation": "정전으로 인해 = do mất điện; 30분 동안 멈췄습니다 = dừng trong 30 phút."},
-  {"id": "s4u8-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "길이 어두운 탓에 사고가 자주 나요.", "voice": "female", "words": ["길이", "어두운", "탓에", "사고가", "자주", "나요."], "translation": "Tại đường tối nên hay xảy ra tai nạn.", "explanation": "Tính từ 어둡다 → 어두운 탓에; 사고가 나다 = xảy ra tai nạn."},
-  {"id": "s4u8-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "화재로 인해 사람들이 밖으로 대피했습니다.", "voice": "male", "words": ["화재로", "인해", "사람들이", "밖으로", "대피했습니다."], "translation": "Do hỏa hoạn, mọi người đã sơ tán ra ngoài.", "explanation": "화재 không có patchim → 화재로 인해; 밖으로 대피하다 = sơ tán ra ngoài."}
+  {"id": "s4u8-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để kể lại điều mình đã trực tiếp thấy.", "sentence": "어제 축제에 갔는데 볼거리가 아주 ___.", "sentenceVi": "Hôm qua tôi đi lễ hội, thấy có rất nhiều thứ để xem.", "options": ["많을까요", "많더라고요", "많으려고요", "많으세요"], "answer": 1, "explanation": "Kể lại điều chính mình thấy trong quá khứ → V/A-더라고요: 많더라고요."},
+  {"id": "s4u8-e2", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "친구___ 저에게 가장 소중한 사람이에요.", "sentenceVi": "Chính bạn bè mới là người quý giá nhất đối với tôi.", "options": ["이야말로", "에게", "야말로", "밖에"], "answer": 2, "explanation": "Nhấn mạnh “chính ... mới” → N(이)야말로. 친구 không có patchim nên dùng 야말로."},
+  {"id": "s4u8-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "그 공연은 표가 비싸지만 한번 ___ 만해요.", "sentenceVi": "Buổi biểu diễn đó vé đắt nhưng đáng xem một lần.", "options": ["볼", "보는", "본", "보기"], "answer": 0, "explanation": "“Đáng để xem” = V-(으)ㄹ 만하다: 보다 → 볼 만해요."},
+  {"id": "s4u8-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "입장료", "vi": "tiền vé vào cửa"}, {"ko": "야외", "vi": "ngoài trời"}, {"ko": "매진되다", "vi": "bán hết vé"}, {"ko": "관객", "vi": "khán giả"}, {"ko": "동호회", "vi": "hội cùng sở thích"}], "explanation": "입장료 (tiền vào cửa), 야외 (ngoài trời) ↔ 실내 (trong nhà), 매진되다 (bán hết), 관객 (khán giả), 동호회 (hội cùng sở thích)."},
+  {"id": "s4u8-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "나는 지난달에 사진 동호회에 가입했다. 우리는 토요일마다 야외에서 사진을 찍는다. 처음에는 카메라를 잘 몰라서 걱정했는데 모두 친절하게 가르쳐 주었다. 지난주에는 한강에 가서 저녁 하늘을 찍었다. 사람들이 내 사진을 칭찬해 줘서 기분이 좋았다. 사진이야말로 나에게 가장 잘 맞는 취미인 것 같다. 다음 달에는 우리가 찍은 사진으로 작은 전시회를 열 것이다.", "passageVi": "Tháng trước tôi tham gia một hội nhiếp ảnh. Thứ Bảy nào chúng tôi cũng chụp ảnh ngoài trời. Lúc đầu tôi lo vì không rành máy ảnh nhưng mọi người đều tận tình chỉ cho. Tuần trước chúng tôi ra sông Hàn chụp bầu trời buổi tối. Mọi người khen ảnh của tôi nên tôi rất vui. Có lẽ chính nhiếp ảnh mới là sở thích hợp với tôi nhất. Tháng sau chúng tôi sẽ mở một triển lãm nhỏ với những bức ảnh tự chụp.", "question": "Nội dung nào đúng với đoạn văn?", "options": ["Người viết đã giỏi chụp ảnh từ trước", "Triển lãm đã diễn ra vào tuần trước", "Hội chụp ảnh vào thứ Bảy hằng tuần", "Hội chỉ chụp ảnh trong nhà"], "answer": 2, "explanation": "“토요일마다 야외에서 사진을 찍는다” → thứ Bảy nào cũng chụp ngoài trời. Triển lãm là tháng sau; lúc đầu người viết không rành máy ảnh."},
+  {"id": "s4u8-e6", "type": "reading", "skill": "reading", "prompt": "Đọc thông báo và trả lời câu hỏi.", "passage": "한빛시에서 봄 축제를 엽니다. 축제는 4월 10일부터 12일까지 시민 공원에서 열립니다. 낮에는 전통 음식을 만드는 체험을 할 수 있습니다. 저녁 7시에는 유명한 가수들의 야외 공연이 있습니다. 입장료는 없지만 음식 체험은 인터넷으로 미리 예약해야 합니다. 비가 오면 공연은 실내에서 합니다. 많은 관람 바랍니다.", "passageVi": "Thành phố Hanbit tổ chức lễ hội mùa xuân. Lễ hội diễn ra từ ngày 10 đến ngày 12 tháng 4 tại công viên Thị dân. Ban ngày quý vị có thể trải nghiệm làm món ăn truyền thống. 7 giờ tối có buổi biểu diễn ngoài trời của các ca sĩ nổi tiếng. Vào cửa miễn phí nhưng muốn trải nghiệm nấu ăn phải đặt trước qua mạng. Nếu trời mưa, buổi diễn sẽ được tổ chức trong nhà. Mong quý vị đến xem đông đủ.", "question": "Nội dung nào đúng với thông báo?", "options": ["Muốn trải nghiệm làm món ăn phải đặt trước", "Phải mua vé mới được vào lễ hội", "Trời mưa thì không có biểu diễn", "Ca sĩ biểu diễn vào ban ngày"], "answer": 0, "explanation": "“음식 체험은 인터넷으로 미리 예약해야 합니다” → phải đặt trước. Vào cửa miễn phí, trời mưa thì diễn trong nhà, biểu diễn lúc 7 giờ tối."},
+  {"id": "s4u8-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn ý đúng với câu nói.", "audio": "영화관에 갔더니 표가 벌써 매진됐더라고요.", "voice": "female", "options": ["Người nói đã đặt vé từ trước.", "Người nói nghe bạn kể là phim rất hay.", "Người nói mua được tấm vé cuối cùng.", "Khi người nói đến rạp thì vé đã bán hết."], "answer": 3, "explanation": "-았/었더라고요: chính người nói đến nơi và thấy việc đã xong rồi. 매진되다 = bán hết vé."},
+  {"id": "s4u8-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "이 근처에 구경할 만한 곳이 있어요?", "voice": "male", "options": ["아니요, 어제는 집에서 쉬었어요.", "네, 시장에 볼거리가 많더라고요.", "네, 입장료를 벌써 냈어요.", "연주회가 여덟 시에 끝났어요."], "answer": 1, "explanation": "구경할 만한 곳 = chỗ đáng tham quan → giới thiệu khu chợ có nhiều thứ để xem, theo điều mình đã thấy (-더라고요)."},
+  {"id": "s4u8-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "건강이야말로 우리에게 가장 중요한 것이에요.", "voice": "female", "words": ["건강이야말로", "우리에게", "가장", "중요한", "것이에요."], "translation": "Chính sức khỏe mới là điều quan trọng nhất với chúng ta.", "explanation": "건강 có patchim → 건강이야말로 (chính sức khỏe mới ...)."},
+  {"id": "s4u8-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "지난주에 본 공연이 정말 감동적이더라고요.", "voice": "male", "words": ["지난주에", "본", "공연이", "정말", "감동적이더라고요."], "translation": "Buổi biểu diễn tôi xem tuần trước thật sự rất cảm động.", "explanation": "감동적이다 → 감동적이더라고요: kể lại cảm nhận trực tiếp của mình."}
  ]
 }

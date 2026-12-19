@@ -155,7 +155,6 @@ export interface Level {
   name: string;
   nameKo: string;
   description: string;
-  color: string;
   units: UnitOutline[];
 }
 

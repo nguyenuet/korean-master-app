@@ -1,84 +1,86 @@
 {
  "vocab": [
-  {"ko":"심리","vi":"tâm lý","roman":"simni","note":"심리 = tâm lý; phát âm [심니].","example":"광고는 소비자의 심리를 이용한다.","exampleVi":"Quảng cáo lợi dụng tâm lý người tiêu dùng."},
-  {"ko":"압박감","vi":"cảm giác áp lực","roman":"apbakgam","note":"압박 = áp bách; phát âm [압빡깜].","example":"시험을 앞두고 압박감을 많이 느꼈다.","exampleVi":"Trước kỳ thi, tôi cảm thấy rất áp lực."},
-  {"ko":"자존감","vi":"lòng tự trọng, sự trân trọng bản thân","roman":"jajongam","note":"Hay dùng: 자존감이 높다/낮다.","example":"자존감이 높은 사람은 남과 자신을 비교하지 않는다.","exampleVi":"Người biết trân trọng bản thân không so sánh mình với người khác."},
-  {"ko":"여유","vi":"sự thong thả, dư dả (thời gian, tâm trí)","roman":"yeoyu","example":"바쁠 때일수록 마음의 여유가 필요해요.","exampleVi":"Càng lúc bận rộn lại càng cần sự thong thả trong lòng."},
-  {"ko":"외로움","vi":"nỗi cô đơn","roman":"oeroum","note":"Danh từ của 외롭다 (cô đơn).","example":"유학 생활을 하면서 외로움을 많이 느꼈다.","exampleVi":"Trong thời gian du học, tôi đã cảm thấy rất cô đơn."},
-  {"ko":"명상","vi":"thiền","roman":"myeongsang","note":"Hay dùng: 명상을 하다.","example":"아침마다 십 분씩 명상을 해요.","exampleVi":"Sáng nào tôi cũng thiền mười phút."},
-  {"ko":"불안하다","vi":"bất an, lo lắng","roman":"buranhada","note":"불안 = bất an; phát âm [부란하다].","example":"면접 결과를 기다리는 동안 마음이 불안했다.","exampleVi":"Trong lúc chờ kết quả phỏng vấn, lòng tôi bất an."},
-  {"ko":"우울하다","vi":"u sầu, buồn chán, trầm uất","roman":"uulhada","note":"우울 = ưu uất.","example":"비가 며칠 동안 계속 와서 기분이 우울해요.","exampleVi":"Mưa liên tục mấy ngày nên tâm trạng tôi buồn chán."},
-  {"ko":"예민하다","vi":"nhạy cảm, dễ cáu","roman":"yeminhada","note":"예민 = nhuệ mẫn.","example":"잠을 못 자면 사람이 예민해진다.","exampleVi":"Không ngủ được thì con người dễ trở nên cáu kỉnh."},
-  {"ko":"무기력하다","vi":"uể oải, không còn sức lực, động lực","roman":"mugiryeokada","note":"Phát âm [무기려카다].","example":"아무것도 하기 싫고 무기력할 때는 잠깐 걸어 보세요.","exampleVi":"Những lúc uể oải, chẳng muốn làm gì, bạn hãy thử đi bộ một chút."},
-  {"ko":"부담스럽다","vi":"thấy nặng nề, thấy áp lực, ngại","roman":"budamseureopda","note":"Bất quy tắc ㅂ: 부담스러워요.","example":"너무 비싼 선물은 받기가 부담스러워요.","exampleVi":"Món quà đắt quá thì tôi ngại nhận."},
-  {"ko":"지치다","vi":"kiệt sức, mệt mỏi rã rời","roman":"jichida","example":"하루 종일 일해서 몸도 마음도 지쳤다.","exampleVi":"Làm việc cả ngày nên cả thể xác lẫn tinh thần tôi đều kiệt sức."},
-  {"ko":"억누르다","vi":"kìm nén, đè nén","roman":"eongnureuda","note":"Bất quy tắc 르: 억눌러요. Phát âm [엉누르다].","example":"화를 계속 억누르면 병이 될 수 있다.","exampleVi":"Cứ kìm nén cơn giận mãi thì có thể thành bệnh."},
-  {"ko":"털어놓다","vi":"giãi bày, thổ lộ","roman":"teoreonota","note":"Phát âm [터러노타].","example":"친한 친구에게 고민을 털어놓았다.","exampleVi":"Tôi đã giãi bày nỗi lo với người bạn thân."},
-  {"ko":"공감하다","vi":"đồng cảm","roman":"gonggamhada","note":"공감 = cộng cảm. Dùng với 에: N에 공감하다.","example":"많은 사람이 그 이야기에 공감했다.","exampleVi":"Nhiều người đã đồng cảm với câu chuyện đó."},
-  {"ko":"위로하다","vi":"an ủi","roman":"wirohada","note":"위로 = úy lạo.","example":"시험에 떨어진 친구를 위로해 주었다.","exampleVi":"Tôi đã an ủi người bạn thi trượt."},
-  {"ko":"극복하다","vi":"khắc phục, vượt qua","roman":"geukbokada","note":"극복 = khắc phục; phát âm [극뽀카다].","example":"그는 어려움을 극복하고 꿈을 이루었다.","exampleVi":"Anh ấy đã vượt qua khó khăn và thực hiện được ước mơ."},
-  {"ko":"스트레스를 풀다","vi":"giải tỏa căng thẳng, xả stress","roman":"seuteureseureul pulda","note":"Ngược lại: 스트레스를 받다 (bị căng thẳng).","example":"저는 노래를 부르면서 스트레스를 풀어요.","exampleVi":"Tôi giải tỏa căng thẳng bằng cách ca hát."}
+  {"ko":"인공지능","vi":"trí tuệ nhân tạo (AI)","roman":"ingongjineung","note":"Gốc Hán: 인공 = nhân công (do người làm ra), 지능 = trí năng.","example":"인공지능이 외국어를 바로 번역해 준다.","exampleVi":"Trí tuệ nhân tạo dịch ngoại ngữ ngay lập tức cho ta."},
+  {"ko":"첨단 기술","vi":"công nghệ tiên tiến, công nghệ cao","roman":"cheomdan gisul","note":"기술 = kỹ thuật.","example":"이 병원은 첨단 기술로 환자를 치료한다.","exampleVi":"Bệnh viện này điều trị bệnh nhân bằng công nghệ tiên tiến."},
+  {"ko":"개발하다","vi":"phát triển, nghiên cứu tạo ra (sản phẩm, công nghệ)","roman":"gaebalhada","note":"Gốc Hán: 개발 = khai phát.","example":"우리 회사는 새로운 앱을 개발하고 있다.","exampleVi":"Công ty chúng tôi đang phát triển một ứng dụng mới."},
+  {"ko":"발명하다","vi":"phát minh","roman":"balmyeonghada","note":"발명 = phát minh.","example":"그는 새로운 기계를 발명해서 상을 받았다.","exampleVi":"Anh ấy phát minh ra một loại máy mới và được nhận giải thưởng."},
+  {"ko":"기능","vi":"chức năng, tính năng","roman":"gineung","example":"이 시계에는 잠을 확인하는 기능도 있다.","exampleVi":"Chiếc đồng hồ này có cả tính năng theo dõi giấc ngủ."},
+  {"ko":"로봇","vi":"rô-bốt","roman":"robot","example":"이 식당에서는 로봇이 음식을 가져다준다.","exampleVi":"Ở nhà hàng này, rô-bốt mang đồ ăn ra cho khách."},
+  {"ko":"자율 주행","vi":"tự lái, lái tự động","roman":"jayul juhaeng","note":"Hay dùng: 자율 주행 자동차 (ô tô tự lái).","example":"자율 주행 자동차가 도로를 달리고 있다.","exampleVi":"Ô tô tự lái đang chạy trên đường."},
+  {"ko":"자동화하다","vi":"tự động hóa","roman":"jadonghwahada","note":"자동화 = tự động hóa.","example":"이 공장은 모든 과정을 자동화했다.","exampleVi":"Nhà máy này đã tự động hóa toàn bộ quy trình."},
+  {"ko":"실험","vi":"thí nghiệm","roman":"silheom","note":"Gốc Hán: thực nghiệm. Hay dùng: 실험을 하다.","example":"학생들이 과학 시간에 실험을 하고 있다.","exampleVi":"Học sinh đang làm thí nghiệm trong giờ khoa học."},
+  {"ko":"연구원","vi":"nhà nghiên cứu, nghiên cứu viên","roman":"yeonguwon","note":"연구원 = nghiên cứu viên.","example":"제 꿈은 로봇을 만드는 연구원이 되는 거예요.","exampleVi":"Ước mơ của tôi là trở thành nhà nghiên cứu chế tạo rô-bốt."},
+  {"ko":"원리","vi":"nguyên lý","roman":"wolli","note":"Phát âm [월리]: ㄴ + ㄹ → ㄹㄹ.","example":"선생님이 비행기가 나는 원리를 설명해 주셨다.","exampleVi":"Thầy giáo đã giải thích nguyên lý bay của máy bay."},
+  {"ko":"우주","vi":"vũ trụ","roman":"uju","example":"언젠가 우주를 여행해 보고 싶다.","exampleVi":"Tôi muốn một ngày nào đó được du lịch vũ trụ."},
+  {"ko":"대체하다","vi":"thay thế","roman":"daechehada","note":"Hay dùng: N을/를 대체하다.","example":"기계가 사람의 일을 모두 대체할 수는 없다.","exampleVi":"Máy móc không thể thay thế toàn bộ công việc của con người."},
+  {"ko":"의존하다","vi":"phụ thuộc, dựa dẫm","roman":"uijonhada","note":"Dùng với 에/에게: N에 의존하다.","example":"현대인은 휴대 전화에 너무 의존한다.","exampleVi":"Con người hiện đại quá phụ thuộc vào điện thoại di động."},
+  {"ko":"효율적이다","vi":"hiệu quả, có hiệu suất cao","roman":"hyoyuljeogida","note":"Phát âm [효율쩌기다].","example":"이 방법이 시간을 아낄 수 있어서 더 효율적이다.","exampleVi":"Cách này tiết kiệm được thời gian nên hiệu quả hơn."},
+  {"ko":"한계","vi":"giới hạn, hạn chế","roman":"hangye","note":"한계 = hạn giới.","example":"기술이 발전했지만 아직 한계가 있다.","exampleVi":"Công nghệ đã phát triển nhưng vẫn còn hạn chế."},
+  {"ko":"악용되다","vi":"bị lợi dụng vào việc xấu","roman":"agyongdoeda","note":"악용 = ác dụng; phát âm [아굥되다].","example":"개인 정보가 범죄에 악용되었다.","exampleVi":"Thông tin cá nhân đã bị lợi dụng để phạm tội."},
+  {"ko":"상상하다","vi":"tưởng tượng","roman":"sangsanghada","note":"상상 = tưởng tượng.","example":"백 년 후의 세계를 상상해 보세요.","exampleVi":"Bạn hãy thử tưởng tượng thế giới một trăm năm sau."}
  ],
  "grammar": [
-  {"pattern":"V-(으)려다가","meaning":"Định... nhưng rồi (lại thôi/làm khác)","explanation":"Là dạng rút gọn của -(으)려고 하다가. Diễn tả chủ ngữ vốn định làm việc ở vế trước nhưng dừng lại hoặc chuyển sang việc khác ở vế sau. Chỉ đi với động từ và hai vế phải cùng chủ ngữ. Có thể rút gọn tiếp thành -(으)려다. Khác với -다가: -다가 nói việc đang làm dở thì chuyển, còn -(으)려다가 nói việc mới chỉ có ý định, chưa làm. Vế sau thường ở quá khứ, không dùng câu mệnh lệnh hay rủ rê.","rules":[
-    {"condition":"Thân động từ không có patchim hoặc có patchim ㄹ","form":"V + 려다가","sample":"가다 → 가려다가, 만들다 → 만들려다가"},
-    {"condition":"Thân động từ có patchim","form":"V + 으려다가","sample":"먹다 → 먹으려다가, 참다 → 참으려다가"},
-    {"condition":"Bất quy tắc ㄷ, ㅂ, ㅅ","form":"Biến đổi rồi + (으)려다가","sample":"듣다 → 들으려다가, 돕다 → 도우려다가, 짓다 → 지으려다가"}
+  {"pattern":"V-(으)ㅁ으로써, N(으)로써","meaning":"Bằng việc..., bằng cách...; bằng N","explanation":"Diễn tả phương pháp, phương tiện hoặc công cụ để đạt được kết quả ở vế sau. Đây là cách nói trang trọng, thường gặp trong bài viết, bài phát biểu, tin tức. Vế trước là hành động cụ thể, vế sau là kết quả hay mục đích đạt được nhờ hành động đó. Trước -(으)ㅁ으로써 không chia thì quá khứ khi chỉ nói về cách làm. Cần phân biệt với N(으)로서 (với tư cách là): (으)로써 nói về phương tiện, còn (으)로서 nói về tư cách, vai trò của người.","rules":[
+    {"condition":"Thân động từ kết thúc bằng nguyên âm","form":"V + ㅁ으로써","sample":"개발하다 → 개발함으로써, 줄이다 → 줄임으로써"},
+    {"condition":"Thân động từ có patchim (trừ ㄹ)","form":"V + 음으로써","sample":"읽다 → 읽음으로써, 듣다 → 들음으로써, 돕다 → 도움으로써"},
+    {"condition":"Thân động từ có patchim ㄹ (giữ nguyên ㄹ)","form":"V + ㅁ으로써","sample":"만들다 → 만듦으로써"},
+    {"condition":"Danh từ: có patchim (trừ ㄹ) / không có patchim hoặc patchim ㄹ","form":"N + 으로써 / N + 로써","sample":"노력 → 노력으로써, 대화 → 대화로써, 말 → 말로써"}
    ],"mistakes":[
-    "Hai chủ ngữ khác nhau: ❌ 내가 전화하려다가 친구가 왔어요. → ✅ 내가 전화하려고 했는데 친구가 왔어요.",
-    "Thêm 으 sau patchim ㄹ: ❌ 만들으려다가 → ✅ 만들려다가.",
-    "Dùng cho việc đã làm dở: ❌ 책을 읽으려다가 잠이 들었어요. (ý: đang đọc thì ngủ mất) → ✅ 책을 읽다가 잠이 들었어요."
+    "Nhầm với (으)로서: ❌ 대화로서 문제를 해결했다. → ✅ 대화로써 문제를 해결했다. (Đối thoại là phương tiện, không phải tư cách.)",
+    "Quên danh từ hóa động từ: ❌ 로봇을 개발하로써 → ✅ 로봇을 개발함으로써.",
+    "Bỏ mất ㄹ của thân từ: ❌ 앱을 만듬으로써 → ✅ 앱을 만듦으로써. (Thân từ có ㄹ thì giữ ㄹ và thêm ㅁ.)"
    ],"examples":[
-    {"ko":"운동하러 가려다가 피곤해서 그냥 집에 있었어요.","vi":"Tôi định đi tập nhưng mệt nên thôi cứ ở nhà."},
-    {"ko":"친구에게 화를 내려다가 참았다.","vi":"Tôi định nổi giận với bạn nhưng rồi nhịn."},
-    {"ko":"택시를 타려다가 길이 막혀서 지하철을 탔어요.","vi":"Tôi định đi taxi nhưng tắc đường nên đã đi tàu điện ngầm."}
+    {"ko":"그 회사는 공장을 자동화함으로써 생산 비용을 줄였다.","vi":"Công ty đó đã giảm chi phí sản xuất bằng việc tự động hóa nhà máy."},
+    {"ko":"매일 신문을 읽음으로써 어휘력을 키울 수 있다.","vi":"Có thể nâng cao vốn từ bằng cách đọc báo mỗi ngày."},
+    {"ko":"두 나라는 대화로써 문제를 해결하기로 했다.","vi":"Hai nước đã quyết định giải quyết vấn đề bằng đối thoại."}
    ]},
-  {"pattern":"V-기 십상이다","meaning":"Rất dễ (bị)..., kiểu gì cũng...","explanation":"Diễn tả rằng trong hoàn cảnh đó, khả năng xảy ra kết quả không tốt là rất cao. 십상 là rút gọn của 십상팔구 (mười phần thì tám, chín). Vế trước thường là điều kiện với -(으)면, -다가는. So với -기 마련이다 (đương nhiên sẽ, dùng cho quy luật tự nhiên cả tốt lẫn xấu), -기 십상이다 chỉ dùng cho việc không mong muốn và mang tính cảnh báo. Không dùng để kể lại một việc cụ thể đã xảy ra.","rules":[
-    {"condition":"Mọi động từ (có hay không có patchim)","form":"V + 기 십상이다","sample":"실수하다 → 실수하기 십상이다, 걸리다 → 걸리기 십상이다, 늦다 → 늦기 십상이다"},
-    {"condition":"Đuôi câu: chia ở 십상이다","form":"V + 기 십상이에요 / 십상입니다","sample":"다치다 → 다치기 십상이에요"}
+  {"pattern":"V/A-(으)ㄹ지도 모르다","meaning":"Có thể là..., biết đâu lại...","explanation":"Diễn tả phỏng đoán về một khả năng không chắc chắn: người nói nghĩ việc đó có thể xảy ra dù khả năng không cao. Mức độ chắc chắn thấp hơn -(으)ㄹ 것 같다. Khi nói thường dùng ở dạng -(으)ㄹ지도 몰라요, khi viết là -(으)ㄹ지도 모른다. Chuyện đã xảy ra thì dùng -았/었을지도 모르다. Khác với -(으)ㄹ지 모르겠다 (không biết liệu... có... không), mẫu này nhấn mạnh rằng khả năng đó có tồn tại.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ지도 모르다","sample":"오다 → 올지도 몰라요, 살다 → 살지도 몰라요"},
+    {"condition":"Thân từ có patchim","form":"V/A + 을지도 모르다","sample":"없다 → 없을지도 몰라요, 어렵다 → 어려울지도 몰라요"},
+    {"condition":"Phỏng đoán về quá khứ","form":"V/A + 았/었을지도 모르다","sample":"도착하다 → 도착했을지도 몰라요"},
+    {"condition":"Danh từ","form":"N + 일지도 모르다","sample":"거짓말 → 거짓말일지도 몰라요"}
    ],"mistakes":[
-    "Dùng cho kết quả tốt: ❌ 열심히 하면 성공하기 십상이에요. → ✅ 열심히 하면 성공할 수 있어요.",
-    "Kể việc đã xảy ra: ❌ 어제 넘어지기 십상이었어요. (ý: hôm qua suýt ngã) → ✅ 어제 넘어질 뻔했어요."
+    "Dùng cho việc chắc chắn: ❌ 내일은 토요일일지도 몰라요. (khi đã biết rõ) → ✅ 내일은 토요일이에요. Mẫu này chỉ dùng khi không chắc.",
+    "Chia thì quá khứ sai chỗ: ❌ 벌써 갈지도 몰랐어요. → ✅ 벌써 갔을지도 몰라요. (Biết đâu đã đi rồi: phần quá khứ nằm trước -을지도.)"
    ],"examples":[
-    {"ko":"아침을 굶으면 점심에 과식하기 십상이다.","vi":"Nhịn bữa sáng thì trưa rất dễ ăn quá nhiều."},
-    {"ko":"서두르면 실수하기 십상이에요.","vi":"Vội vàng thì rất dễ mắc lỗi."},
-    {"ko":"그렇게 얇게 입고 나가면 감기에 걸리기 십상이에요.","vi":"Mặc mỏng thế mà ra ngoài thì kiểu gì cũng bị cảm."}
+    {"ko":"미래에는 로봇이 요리를 다 해 줄지도 몰라요.","vi":"Trong tương lai, biết đâu rô-bốt sẽ nấu nướng hết cho chúng ta."},
+    {"ko":"길이 막혀서 늦을지도 모르니까 일찍 출발하세요.","vi":"Đường tắc nên có thể sẽ muộn, anh hãy xuất phát sớm."},
+    {"ko":"그 소문은 사실이 아닐지도 모른다.","vi":"Tin đồn đó có thể không phải là sự thật."}
    ]},
-  {"pattern":"V/A-(으)ㄹ 따름이다","meaning":"Chỉ... mà thôi, chỉ biết...","explanation":"Nhấn mạnh rằng ngoài điều đó ra không còn gì khác. Với tính từ cảm xúc như 고맙다, 미안하다, 기쁘다, nó diễn tả tình cảm chân thành: chỉ biết cảm ơn, chỉ thấy có lỗi. Với động từ, nó nói rằng người nói chỉ làm đúng việc đó, thường để tỏ ý khiêm tốn. Sắc thái trang trọng, hay dùng trong bài phát biểu, thư từ. So với -기만 하다 (chỉ làm một hành động), -(으)ㄹ 따름이다 thiên về bày tỏ thái độ, cảm xúc của người nói.","rules":[
-    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 따름이다","sample":"기쁘다 → 기쁠 따름이다, 감사하다 → 감사할 따름이다"},
-    {"condition":"Thân từ có patchim","form":"V/A + 을 따름이다","sample":"고맙다 → 고마울 따름이다, 믿다 → 믿을 따름이다"},
-    {"condition":"Quá khứ","form":"V/A + 았/었을 따름이다","sample":"하다 → 했을 따름이다"},
-    {"condition":"Danh từ","form":"N + 일 따름이다","sample":"학생 → 학생일 따름이다"}
+  {"pattern":"V-는 이상","meaning":"Một khi đã..., đã... thì","explanation":"Diễn tả rằng vì vế trước đã là sự thật hoặc điều đã quyết định nên đương nhiên phải làm, phải chấp nhận vế sau. Vế sau thường là nghĩa vụ, quyết tâm hay điều tất yếu: -아/어야 하다, -(으)ㄹ 수밖에 없다, -(으)ㄹ 수 없다, -겠다. Không dùng vế sau để kể một việc đơn thuần đã xảy ra. So với -(으)니까 chỉ nêu lý do bình thường, -는 이상 có sắc thái mạnh: “đã đến mức ấy thì không thể khác được”.","rules":[
+    {"condition":"Động từ, việc đang diễn ra hoặc mang tính lặp lại","form":"V + 는 이상","sample":"살다 → 사는 이상, 사용하다 → 사용하는 이상"},
+    {"condition":"Động từ, việc đã xảy ra hoặc đã quyết định","form":"V + (으)ㄴ 이상","sample":"시작하다 → 시작한 이상, 먹다 → 먹은 이상"},
+    {"condition":"Danh từ","form":"N + 인 이상","sample":"학생 → 학생인 이상"}
    ],"mistakes":[
-    "Dùng định ngữ -는: ❌ 할 일을 하는 따름입니다. → ✅ 할 일을 할 따름입니다.",
-    "Quên biến đổi ㅂ: ❌ 고맙을 따름이에요. → ✅ 고마울 따름이에요."
+    "Vế sau chỉ kể lại sự việc: ❌ 약속한 이상 어제 만났어요. → ✅ 약속한 이상 꼭 만나야 해요. (Vế sau phải là nghĩa vụ, quyết tâm hoặc điều tất yếu.)",
+    "Chọn sai định ngữ cho việc đã xảy ra: ❌ 일을 시작하는 이상 끝까지 하겠습니다. (việc đã bắt đầu rồi) → ✅ 일을 시작한 이상 끝까지 하겠습니다."
    ],"examples":[
-    {"ko":"이렇게 도와주셔서 감사할 따름입니다.","vi":"Được anh chị giúp đỡ thế này, tôi chỉ biết cảm ơn."},
-    {"ko":"저는 제 일을 했을 따름이에요.","vi":"Tôi chỉ làm việc của mình thôi."},
-    {"ko":"약속을 지키지 못해서 죄송할 따름입니다.","vi":"Tôi không giữ được lời hứa, chỉ biết xin lỗi."}
+    {"ko":"약속을 한 이상 꼭 지켜야 한다.","vi":"Một khi đã hứa thì nhất định phải giữ lời."},
+    {"ko":"한국에서 사는 이상 한국 문화를 이해해야 해요.","vi":"Đã sống ở Hàn Quốc thì phải hiểu văn hóa Hàn Quốc."},
+    {"ko":"이 일을 맡은 이상 최선을 다하겠습니다.","vi":"Một khi đã nhận việc này, tôi sẽ cố gắng hết sức."}
    ]}
  ],
- "dialogue": {"title":"Đừng chịu đựng một mình","context":"Ha-young dạo này trông mệt mỏi. Huy, đồng nghiệp của cô, hỏi thăm trong giờ nghỉ.","speakers":{"A":{"name":"Ha-young","nameKo":"하영","gender":"female"},"B":{"name":"Huy","nameKo":"후이","gender":"male"}},"lines":[
-  {"speaker":"B","ko":"하영 씨, 요즘 많이 지쳐 보여요. 무슨 일 있어요?","vi":"Ha-young, dạo này trông chị mệt mỏi lắm. Có chuyện gì à?"},
-  {"speaker":"A","ko":"회사 일 때문에 압박감이 커요. 어제도 팀장님께 말씀드리려다가 그만뒀어요.","vi":"Tôi bị áp lực lớn vì việc công ty. Hôm qua tôi cũng định nói với trưởng nhóm nhưng rồi lại thôi."},
-  {"speaker":"B","ko":"왜요? 혼자 참다가는 병이 나기 십상이에요.","vi":"Sao thế? Cứ chịu đựng một mình thì rất dễ đổ bệnh đấy."},
-  {"speaker":"A","ko":"다들 바쁜데 제 고민을 털어놓기가 부담스러웠어요.","vi":"Mọi người đều bận nên tôi ngại giãi bày nỗi lo của mình."},
-  {"speaker":"B","ko":"저도 작년에 그랬어요. 괜찮은 척하다가 나중에는 아주 우울해졌어요.","vi":"Năm ngoái tôi cũng thế. Cứ giả vờ ổn rồi về sau trở nên rất u uất."},
-  {"speaker":"A","ko":"정말요? 어떻게 극복했어요?","vi":"Thật à? Anh đã vượt qua bằng cách nào?"},
-  {"speaker":"B","ko":"심리 상담을 받았어요. 주말마다 명상을 하면서 마음의 여유도 찾았어요.","vi":"Tôi đã đi tư vấn tâm lý. Cuối tuần nào tôi cũng thiền và tìm lại được sự thong thả trong lòng."},
-  {"speaker":"A","ko":"저도 상담을 받아 봐야겠어요. 제 이야기를 들어 주셔서 고마울 따름이에요.","vi":"Tôi cũng phải thử đi tư vấn mới được. Anh lắng nghe chuyện của tôi, tôi chỉ biết cảm ơn."},
-  {"speaker":"B","ko":"별말씀을요. 힘들 때는 꼭 연락하세요.","vi":"Có gì đâu. Những lúc khó khăn chị nhất định phải liên lạc nhé."}
+ "dialogue": {"title":"Ở triển lãm khoa học công nghệ","context":"Hương và Jun-ho đi xem triển lãm khoa học công nghệ. Hai người nói chuyện về những thứ vừa xem.","speakers":{"A":{"name":"Hương","nameKo":"흐엉","gender":"female"},"B":{"name":"Jun-ho","nameKo":"준호","gender":"male"}},"lines":[
+  {"speaker":"B","ko":"흐엉 씨, 오늘 본 것 중에서 뭐가 제일 기억에 남아요?","vi":"Hương này, trong những thứ xem hôm nay, bạn nhớ nhất cái gì?"},
+  {"speaker":"A","ko":"자율 주행 버스요. 운전기사 없이 달리는 버스는 상상도 못 했어요.","vi":"Xe buýt tự lái. Tôi chưa từng tưởng tượng ra xe buýt chạy mà không có tài xế."},
+  {"speaker":"B","ko":"연구원이 그러는데 인공지능이 도로 상황을 빨리 파악함으로써 사고를 줄일 수 있대요.","vi":"Nhà nghiên cứu bảo rằng trí tuệ nhân tạo có thể giảm tai nạn bằng việc nắm bắt nhanh tình hình trên đường."},
+  {"speaker":"A","ko":"좋은 기술이지만 앞으로 로봇이 사람의 일을 많이 대체할지도 몰라요.","vi":"Công nghệ thì tốt nhưng biết đâu sau này rô-bốt sẽ thay thế nhiều công việc của con người."},
+  {"speaker":"B","ko":"그럴지도 모르지요. 하지만 새로운 직업도 많이 생길 거예요.","vi":"Cũng có thể lắm. Nhưng cũng sẽ có nhiều nghề mới xuất hiện."},
+  {"speaker":"A","ko":"저는 개인 정보가 악용될까 봐 걱정도 돼요.","vi":"Tôi còn lo thông tin cá nhân bị lợi dụng nữa."},
+  {"speaker":"B","ko":"맞아요. 첨단 기술을 사용하는 이상 위험도 함께 생각해야 해요.","vi":"Đúng thế. Đã dùng công nghệ tiên tiến thì cũng phải nghĩ đến cả rủi ro."},
+  {"speaker":"A","ko":"결국 기술보다 그것을 쓰는 사람이 더 중요하네요.","vi":"Rốt cuộc người sử dụng còn quan trọng hơn cả công nghệ nhỉ."},
+  {"speaker":"B","ko":"네. 여기까지 온 김에 로봇 요리사도 보고 갈까요?","vi":"Vâng. Nhân tiện đã đến đây, mình xem cả rô-bốt đầu bếp rồi về nhé?"}
  ]},
  "exercises": [
-  {"id":"s4u16-e1","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"친구에게 전화를 ___ 시간이 너무 늦어서 문자를 보냈어요.","sentenceVi":"Tôi định gọi điện cho bạn nhưng muộn quá nên đã nhắn tin.","options":["할수록","하려다가","하느라고","할 정도로"],"answer":1,"explanation":"Định gọi nhưng chuyển sang nhắn tin → V-(으)려다가: 하려다가."},
-  {"id":"s4u16-e2","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"스트레스를 억누르기만 하면 병이 나기 ___.","sentenceVi":"Nếu chỉ biết đè nén căng thẳng thì rất dễ đổ bệnh.","options":["바라요","그지없어요","위해서예요","십상이에요"],"answer":3,"explanation":"Khả năng cao xảy ra kết quả xấu → V-기 십상이다: 병이 나기 십상이에요."},
-  {"id":"s4u16-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"힘들 때 옆에 있어 준 친구들에게 ___.","sentenceVi":"Tôi chỉ biết cảm ơn những người bạn đã ở bên khi tôi khó khăn.","options":["고마울 따름이에요","고맙기는요","고마울 뻔했어요"],"answer":0,"explanation":"Bày tỏ tình cảm chân thành “chỉ biết cảm ơn” → -(으)ㄹ 따름이다. 고맙다 bất quy tắc ㅂ: 고마울 따름이에요."},
-  {"id":"s4u16-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"털어놓다","vi":"giãi bày"},{"ko":"극복하다","vi":"vượt qua"},{"ko":"위로하다","vi":"an ủi"},{"ko":"억누르다","vi":"kìm nén"},{"ko":"불안하다","vi":"bất an"}],"explanation":"털어놓다 = giãi bày, 극복하다 = vượt qua (khắc phục), 위로하다 = an ủi, 억누르다 = kìm nén, 불안하다 = bất an."},
-  {"id":"s4u16-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"인터넷에서 다른 사람의 사진을 자주 보면 자신의 생활과 비교하기 쉽다. 사진 속의 사람들은 모두 행복하고 여유가 있어 보이기 때문이다. 그러나 사람들은 보통 좋은 순간의 사진만 올린다. 이것을 잊고 자신을 남과 비교하면 자존감이 낮아지기 십상이다. 그럴 때는 휴대 전화를 잠깐 끄고 오늘 잘한 일을 세 가지 써 보는 것이 좋다. 아주 작은 일도 괜찮다. 이렇게 하다 보면 남이 아니라 자신의 생활에 집중하게 될 것이다.","passageVi":"Nếu thường xuyên xem ảnh của người khác trên mạng, ta dễ so sánh với cuộc sống của mình. Bởi những người trong ảnh trông ai cũng hạnh phúc và thong thả. Nhưng mọi người thường chỉ đăng ảnh những khoảnh khắc đẹp. Nếu quên điều đó mà so sánh mình với người khác thì rất dễ đánh giá thấp bản thân. Những lúc ấy, nên tắt điện thoại một lát và thử viết ra ba việc mình làm tốt hôm nay. Việc rất nhỏ cũng được. Cứ làm như vậy, ta sẽ tập trung vào cuộc sống của chính mình chứ không phải của người khác.","question":"이 글의 중심 생각은 무엇입니까?","options":["사진을 많이 올리면 자존감이 높아진다.","인터넷을 하면 친구를 많이 사귈 수 있다.","남과 비교하지 말고 자신의 생활에 집중해야 한다.","행복한 순간은 꼭 사진으로 찍어야 한다."],"answer":2,"explanation":"Bài nói so sánh với người khác thì dễ mất tự tin (자존감이 낮아지기 십상이다) và khuyên tập trung vào cuộc sống của mình (자신의 생활에 집중하게 될 것이다)."},
-  {"id":"s4u16-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"시험을 앞두고 나는 작은 소리에도 화를 낼 정도로 예민해졌다. 어느 날 저녁 공부를 하다가 답답해서 집을 나왔다. 버스를 타려다가 그냥 강 옆을 걷기 시작했다. 한 시간쯤 걸으니까 불안하던 마음이 편해졌다. 그날부터 나는 저녁마다 삼십 분씩 걷는다. 성적이 갑자기 오르지는 않았다. 그러나 압박감을 극복할 힘이 생겨서 기쁠 따름이다.","passageVi":"Trước kỳ thi, tôi trở nên nhạy cảm đến mức nổi giận cả với tiếng động nhỏ. Một buổi tối nọ, đang học thì thấy ngột ngạt nên tôi ra khỏi nhà. Tôi định đi xe buýt nhưng rồi cứ thế đi bộ dọc bờ sông. Đi được khoảng một tiếng, tâm trạng bất an trở nên nhẹ nhõm. Từ hôm đó, tối nào tôi cũng đi bộ ba mươi phút. Điểm số không tăng ngay. Nhưng tôi có được sức mạnh để vượt qua áp lực nên chỉ thấy vui thôi.","question":"Đi bộ mỗi tối đã giúp gì cho người viết?","options":["Điểm thi tăng vọt","Có sức mạnh để vượt qua áp lực","Giảm cân nhanh chóng","Kết thêm nhiều bạn mới"],"answer":1,"explanation":"“압박감을 극복할 힘이 생겨서 기쁠 따름이다.” Còn điểm số thì “갑자기 오르지는 않았다” (không tăng ngay)."},
-  {"id":"s4u16-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết dạo này người nói giải tỏa căng thẳng bằng cách nào.","audio":"예전에는 스트레스를 받으면 매운 음식을 먹었어요. 그런데 배가 자주 아파서 요즘은 노래를 부르면서 스트레스를 풀어요.","voice":"female","options":["Ăn đồ cay","Đi bộ","Ngủ thật nhiều","Ca hát"],"answer":3,"explanation":"“요즘은 노래를 부르면서 스트레스를 풀어요.” Ăn đồ cay là cách trước đây (예전에는)."},
-  {"id":"s4u16-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn lời khuyên của người nói.","audio":"고민을 말하려다가 참은 적이 많지요? 혼자 참지 말고 믿을 수 있는 친구에게 털어놓으세요.","voice":"male","options":["Hãy giãi bày với người bạn đáng tin.","Hãy tự mình chịu đựng nỗi lo.","Hãy viết nỗi lo vào nhật ký.","Hãy giữ bí mật giúp bạn bè."],"answer":0,"explanation":"“믿을 수 있는 친구에게 털어놓으세요” = hãy giãi bày với người bạn đáng tin; 혼자 참지 말고 = đừng chịu đựng một mình."},
-  {"id":"s4u16-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"친구에게 화를 내려다가 그냥 참았어요.","voice":"female","words":["친구에게","화를","내려다가","그냥","참았어요."],"translation":"Tôi định nổi giận với bạn nhưng rồi cứ thế nhịn.","explanation":"화를 내다 (nổi giận) + 려다가 = định nổi giận nhưng; vế sau cho biết đã nhịn: 그냥 참았어요."},
-  {"id":"s4u16-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"이렇게 무리하면 금방 지치기 십상입니다.","voice":"male","words":["이렇게","무리하면","금방","지치기","십상입니다."],"translation":"Cứ làm quá sức thế này thì rất dễ nhanh chóng kiệt sức.","explanation":"Điều kiện (이렇게 무리하면) + kết quả xấu dễ xảy ra (금방 지치기 십상입니다)."}
+  {"id":"s4u16-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이 회사는 생산 과정을 ___ 비용을 크게 줄였다.","sentenceVi":"Công ty này đã giảm mạnh chi phí bằng việc tự động hóa quy trình sản xuất.","options":["자동화하느라고","자동화함으로써","자동화하는 반면에","자동화할까 봐"],"answer":1,"explanation":"“Bằng việc tự động hóa” là phương pháp để đạt kết quả giảm chi phí → -(으)ㅁ으로써: 자동화함으로써."},
+  {"id":"s4u16-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"지금은 어렵지만 먼 미래에는 사람들이 우주에서 ___.","sentenceVi":"Bây giờ thì khó, nhưng trong tương lai xa biết đâu con người sẽ sống ở ngoài vũ trụ.","options":["살 뻔했어요","산 적이 있어요","살기는요","살지도 몰라요"],"answer":3,"explanation":"Phỏng đoán một khả năng không chắc trong tương lai → -(으)ㄹ지도 모르다. 살다 bỏ ㄹ rồi thêm ㄹ지도: 살지도 몰라요."},
+  {"id":"s4u16-e3","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"실험을 시작한 ___ 끝까지 해야 합니다.","sentenceVi":"Một khi đã bắt đầu thí nghiệm thì phải làm đến cùng.","options":["이상","바람에","반면에","적이"],"answer":0,"explanation":"Vế sau là nghĩa vụ (해야 합니다) phát sinh từ việc đã bắt đầu → V-(으)ㄴ 이상 (một khi đã...)."},
+  {"id":"s4u16-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"대체하다","vi":"thay thế"},{"ko":"의존하다","vi":"phụ thuộc"},{"ko":"발명하다","vi":"phát minh"},{"ko":"한계","vi":"giới hạn"},{"ko":"원리","vi":"nguyên lý"}],"explanation":"대체하다 = thay thế, 의존하다 = phụ thuộc (N에 의존하다), 발명하다 = phát minh, 한계 = giới hạn, 원리 = nguyên lý."},
+  {"id":"s4u16-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"요즘 많은 회사가 고객 상담에 인공지능을 이용한다. 인공지능 상담은 밤이나 주말에도 이용할 수 있어서 편리하다. 그리고 쉬운 질문에 빨리 대답함으로써 고객이 기다리는 시간을 줄여 준다. 그러나 인공지능에는 아직 한계가 있다. 고객의 마음을 잘 이해하지 못하고 복잡한 문제를 해결하지 못한다. 그래서 이런 문제는 아직도 사람이 직접 상담한다. 앞으로 인공지능이 더 많은 일을 하게 될지도 모르지만 사람의 역할은 계속 필요할 것이다.","passageVi":"Gần đây nhiều công ty dùng trí tuệ nhân tạo để tư vấn khách hàng. Tư vấn bằng AI tiện lợi vì có thể dùng cả ban đêm hay cuối tuần. Ngoài ra, bằng việc trả lời nhanh các câu hỏi dễ, nó giúp giảm thời gian chờ của khách. Tuy nhiên AI vẫn còn hạn chế. Nó chưa hiểu rõ tâm trạng của khách và không giải quyết được vấn đề phức tạp. Vì vậy những vấn đề này vẫn do con người trực tiếp tư vấn. Sau này có thể AI sẽ làm nhiều việc hơn, nhưng vai trò của con người sẽ vẫn cần thiết.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["인공지능은 고객의 마음을 잘 이해한다.","복잡한 문제는 아직 사람이 상담한다.","인공지능 상담은 주말에 이용할 수 없다.","앞으로 사람의 역할은 필요 없을 것이다."],"answer":1,"explanation":"“복잡한 문제를 해결하지 못한다. 그래서 이런 문제는 아직도 사람이 직접 상담한다.” → vấn đề phức tạp vẫn do con người tư vấn. Ba ý còn lại trái với bài."},
+  {"id":"s4u16-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"우리 할머니는 작년부터 로봇과 함께 사신다. 로봇은 할머니께 약 드실 시간을 알려 드리고 날씨도 말해 준다. 처음에 할머니는 기계와 이야기하는 것이 이상하다고 하셨다. 그러나 이제는 아침마다 로봇에게 먼저 인사하신다. 물론 로봇이 가족을 대체할 수는 없다. 그래서 나는 로봇이 있어도 주말마다 할머니 댁에 간다. 가족인 이상 서로 얼굴을 보면서 이야기하는 시간이 꼭 필요하기 때문이다.","passageVi":"Bà tôi sống cùng một con rô-bốt từ năm ngoái. Rô-bốt báo giờ uống thuốc cho bà và nói cả thời tiết. Lúc đầu bà bảo nói chuyện với máy móc thật kỳ lạ. Nhưng bây giờ sáng nào bà cũng chào rô-bốt trước. Tất nhiên rô-bốt không thể thay thế gia đình. Vì vậy dù có rô-bốt, cuối tuần nào tôi cũng đến nhà bà. Bởi đã là gia đình thì nhất định cần có thời gian nhìn thấy nhau và trò chuyện.","question":"Vì sao cuối tuần nào người viết cũng đến nhà bà?","options":["Vì phải sửa rô-bốt cho bà","Vì bà không thích nói chuyện với rô-bốt","Vì phải mang thuốc đến cho bà","Vì nghĩ rằng gia đình cần gặp mặt và trò chuyện với nhau"],"answer":3,"explanation":"Câu cuối nêu lý do: “가족인 이상 서로 얼굴을 보면서 이야기하는 시간이 꼭 필요하기 때문이다.”"},
+  {"id":"s4u16-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao người nói còn đắn đo.","audio":"새로 나온 로봇 청소기는 기능이 많아서 아주 편리해요. 하지만 값이 너무 비싸서 아직 고민하고 있어요.","voice":"female","options":["Vì giá quá đắt","Vì có quá ít tính năng","Vì dùng bất tiện","Vì nhà đã có rô-bốt hút bụi"],"answer":0,"explanation":"“값이 너무 비싸서 아직 고민하고 있어요” = giá quá đắt nên vẫn đang cân nhắc."},
+  {"id":"s4u16-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng với lời người nói.","audio":"이번 연구를 맡은 이상 좋은 결과가 나올 때까지 포기하지 않겠습니다.","voice":"male","options":["Anh ấy muốn từ chối nghiên cứu này.","Anh ấy quyết tâm làm đến khi có kết quả tốt.","Anh ấy đã có kết quả tốt rồi.","Anh ấy đã bỏ cuộc giữa chừng."],"answer":1,"explanation":"맡은 이상 = một khi đã nhận; 포기하지 않겠습니다 = sẽ không bỏ cuộc → quyết tâm làm đến khi có kết quả tốt."},
+  {"id":"s4u16-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"새로운 기술을 개발함으로써 환경 문제를 해결할 수 있습니다.","voice":"male","words":["새로운","기술을","개발함으로써","환경","문제를","해결할","수","있습니다."],"translation":"Có thể giải quyết vấn đề môi trường bằng việc phát triển công nghệ mới.","explanation":"Phương pháp (기술을 개발함으로써) đứng trước, kết quả (문제를 해결할 수 있습니다) đứng sau."},
+  {"id":"s4u16-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"로봇이 사람의 일을 대체할지도 몰라요.","voice":"female","words":["로봇이","사람의","일을","대체할지도","몰라요."],"translation":"Biết đâu rô-bốt sẽ thay thế công việc của con người.","explanation":"Chủ ngữ (로봇이) + tân ngữ (사람의 일을) + động từ với -(으)ㄹ지도 모르다 (대체할지도 몰라요)."}
  ]
 }

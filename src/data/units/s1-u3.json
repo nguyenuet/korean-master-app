@@ -1,471 +1,97 @@
 {
  "vocab": [
-  {
-   "ko": "일어나다",
-   "vi": "thức dậy",
-   "roman": "ireonada",
-   "note": "Dạng 아요: 일어나요 [이러나요] – nối âm ㄹ sang nguyên âm sau.",
-   "example": "저는 아침에 일어나요.",
-   "exampleVi": "Tôi thức dậy vào buổi sáng."
-  },
-  {
-   "ko": "자다",
-   "vi": "ngủ",
-   "roman": "jada",
-   "note": "Dạng 아요: 자요 (자 + 아요 → 자요, rút gọn ㅏ trùng).",
-   "example": "저는 저녁에 자요.",
-   "exampleVi": "Tôi ngủ vào buổi tối."
-  },
-  {
-   "ko": "먹다",
-   "vi": "ăn",
-   "roman": "meokda",
-   "note": "[먹따] – căng âm hóa. Dạng 어요: 먹어요 [머거요].",
-   "example": "저는 밥을 먹어요.",
-   "exampleVi": "Tôi ăn cơm."
-  },
-  {
-   "ko": "마시다",
-   "vi": "uống",
-   "roman": "masida",
-   "note": "Dạng 어요: 마셔요 (시 + 어요 → 셔요, nguyên âm ㅣ + ㅓ → ㅕ).",
-   "example": "저는 커피를 마셔요.",
-   "exampleVi": "Tôi uống cà phê."
-  },
-  {
-   "ko": "공부하다",
-   "vi": "học, học bài",
-   "roman": "gongbuhada",
-   "note": "Dạng 해요: 공부해요 (하다 → 해요).",
-   "example": "저는 저녁에 공부해요.",
-   "exampleVi": "Tôi học bài vào buổi tối."
-  },
-  {
-   "ko": "운동하다",
-   "vi": "tập thể dục, chơi thể thao",
-   "roman": "undonghada",
-   "note": "Dạng 해요: 운동해요.",
-   "example": "저는 아침에 운동해요.",
-   "exampleVi": "Tôi tập thể dục vào buổi sáng."
-  },
-  {
-   "ko": "보다",
-   "vi": "xem, nhìn",
-   "roman": "boda",
-   "note": "Dạng 아요: 봐요 (보 + 아요 → 봐요, ㅗ + ㅏ → ㅘ).",
-   "example": "저는 책을 봐요.",
-   "exampleVi": "Tôi xem sách."
-  },
-  {
-   "ko": "읽다",
-   "vi": "đọc",
-   "roman": "ikda",
-   "note": "[익따] – patchim kép ㄺ đọc là ㄱ, căng âm hóa. Dạng 어요: 읽어요 [일거요].",
-   "example": "저는 책을 읽어요.",
-   "exampleVi": "Tôi đọc sách."
-  },
-  {
-   "ko": "만나다",
-   "vi": "gặp",
-   "roman": "mannada",
-   "note": "Dạng 아요: 만나요 (나 + 아요 → 나요). Lưu ý: \"gặp ai\" dùng 을/를: 친구를 만나요.",
-   "example": "저는 친구를 만나요.",
-   "exampleVi": "Tôi gặp bạn."
-  },
-  {
-   "ko": "밥",
-   "vi": "cơm, bữa ăn",
-   "roman": "bap",
-   "note": "밥을 [바블] – nối âm.",
-   "example": "밥을 먹어요.",
-   "exampleVi": "Ăn cơm."
-  },
-  {
-   "ko": "커피",
-   "vi": "cà phê",
-   "roman": "keopi",
-   "example": "커피를 마셔요.",
-   "exampleVi": "Uống cà phê."
-  },
-  {
-   "ko": "책",
-   "vi": "sách",
-   "roman": "chaek",
-   "note": "책을 [채글] – nối âm.",
-   "example": "책을 읽어요.",
-   "exampleVi": "Đọc sách."
-  },
-  {
-   "ko": "친구",
-   "vi": "bạn, bạn bè",
-   "roman": "chingu",
-   "example": "친구를 만나요.",
-   "exampleVi": "Gặp bạn."
-  },
-  {
-   "ko": "아침",
-   "vi": "buổi sáng; bữa sáng",
-   "roman": "achim",
-   "note": "아침에 [아치메] – nối âm. 아침을 먹어요 = ăn sáng.",
-   "example": "아침에 커피를 마셔요.",
-   "exampleVi": "Buổi sáng tôi uống cà phê."
-  },
-  {
-   "ko": "저녁",
-   "vi": "buổi tối; bữa tối",
-   "roman": "jeonyeok",
-   "note": "저녁에 [저녀게] – nối âm. 저녁을 먹어요 = ăn tối.",
-   "example": "저녁에 친구를 만나요.",
-   "exampleVi": "Buổi tối tôi gặp bạn."
-  }
+  {"ko": "밥", "vi": "cơm; bữa ăn", "roman": "bap", "note": "밥을 đọc nối âm thành [바블].", "example": "저는 밥을 먹습니다.", "exampleVi": "Tôi ăn cơm."},
+  {"ko": "커피", "vi": "cà phê", "roman": "keopi", "example": "커피를 마십니다.", "exampleVi": "Tôi uống cà phê."},
+  {"ko": "친구", "vi": "bạn bè", "roman": "chingu", "example": "학교에서 친구를 만납니다.", "exampleVi": "Tôi gặp bạn ở trường."},
+  {"ko": "집", "vi": "nhà", "roman": "jip", "note": "집에서 đọc nối âm thành [지베서].", "example": "저는 집에서 책을 읽습니다.", "exampleVi": "Tôi đọc sách ở nhà."},
+  {"ko": "회사", "vi": "công ty", "roman": "hoesa", "note": "Gốc Hán: 會社 (hội xã). 회사원 = nhân viên công ty.", "example": "민수 씨는 회사에서 일합니다.", "exampleVi": "Minsu làm việc ở công ty."},
+  {"ko": "한국어", "vi": "tiếng Hàn", "roman": "hangugeo", "note": "[한구거] – nối âm.", "example": "저는 한국어를 공부합니다.", "exampleVi": "Tôi học tiếng Hàn."},
+  {"ko": "영화", "vi": "phim (điện ảnh)", "roman": "yeonghwa", "note": "영화를 보다 = xem phim.", "example": "저는 한국 영화를 봅니다.", "exampleVi": "Tôi xem phim Hàn Quốc."},
+  {"ko": "먹다", "vi": "ăn", "roman": "meokda", "note": "[먹따] – 먹습니다 đọc là [먹씀니다].", "example": "식당에서 밥을 먹습니다.", "exampleVi": "Tôi ăn cơm ở nhà ăn."},
+  {"ko": "마시다", "vi": "uống", "roman": "masida", "note": "마시다 → 마십니다.", "example": "무엇을 마십니까?", "exampleVi": "Bạn uống gì?"},
+  {"ko": "자다", "vi": "ngủ", "roman": "jada", "note": "자다 → 잡니다 [잠니다].", "example": "저는 집에서 잡니다.", "exampleVi": "Tôi ngủ ở nhà."},
+  {"ko": "읽다", "vi": "đọc", "roman": "ikda", "note": "[익따] – 읽습니다 đọc là [익씀니다].", "example": "란 씨는 책을 읽습니다.", "exampleVi": "Lan đọc sách."},
+  {"ko": "보다", "vi": "xem, nhìn", "roman": "boda", "note": "보다 → 봅니다 [봄니다].", "example": "집에서 영화를 봅니다.", "exampleVi": "Tôi xem phim ở nhà."},
+  {"ko": "만나다", "vi": "gặp", "roman": "mannada", "note": "만나다 → 만납니다. Người được gặp gắn 을/를.", "example": "저는 친구를 만납니다.", "exampleVi": "Tôi gặp bạn."},
+  {"ko": "공부하다", "vi": "học (bài)", "roman": "gongbuhada", "note": "공부하다 → 공부합니다.", "example": "도서관에서 공부합니다.", "exampleVi": "Tôi học ở thư viện."},
+  {"ko": "일하다", "vi": "làm việc", "roman": "ilhada", "note": "일하다 → 일합니다.", "example": "어디에서 일합니까?", "exampleVi": "Bạn làm việc ở đâu?"},
+  {"ko": "재미있다", "vi": "thú vị, hay", "roman": "jaemiitda", "note": "재미있다 → 재미있습니다 [재미이씀니다].", "example": "한국어가 재미있습니다.", "exampleVi": "Tiếng Hàn thú vị."}
  ],
  "grammar": [
   {
-   "pattern": "V/A + 아요/어요/해요",
-   "meaning": "Đuôi câu hiện tại thân mật lịch sự",
-   "explanation": "Đuôi câu 아요/어요/해요 gắn vào thân động từ/tính từ (bỏ 다 ở dạng nguyên thể) để diễn tả hành động, trạng thái ở hiện tại. Đây là đuôi câu lịch sự nhưng mềm mại, dùng rất nhiều trong giao tiếp hằng ngày. Cùng một câu, lên giọng ở cuối sẽ thành câu hỏi: 먹어요? (Ăn không?). Việc chọn 아요, 어요 hay 해요 phụ thuộc vào nguyên âm cuối của thân từ. Khi thân từ kết thúc bằng nguyên âm (không có patchim), nguyên âm thường được rút gọn.",
+   "pattern": "V/A-ㅂ니다/습니다, -ㅂ니까/습니까?",
+   "meaning": "Đuôi câu trang trọng (câu kể / câu hỏi)",
+   "explanation": "Trong từ điển, động từ và tính từ tiếng Hàn luôn kết thúc bằng 다, ví dụ 먹다 (ăn), 보다 (xem). Khi nói, ta bỏ 다, phần còn lại gọi là thân từ, rồi gắn đuôi câu vào thân từ. -ㅂ니다/습니다 dùng cho câu kể, -ㅂ니까/습니까? dùng cho câu hỏi, với sắc thái trang trọng, lịch sự. Đuôi này diễn tả hành động hoặc trạng thái ở hiện tại, và không thay đổi theo chủ ngữ. 입니다 và 있습니다 đã học cũng thuộc kiểu nói này. Động từ 하다 nghĩa là “làm”: 무엇을 합니까? = Bạn làm gì?",
    "rules": [
-    {
-     "condition": "Nguyên âm cuối của thân từ là ㅏ hoặc ㅗ",
-     "form": "V + 아요",
-     "sample": "만나다 → 만나요, 보다 → 봐요, 일어나다 → 일어나요"
-    },
-    {
-     "condition": "Nguyên âm cuối là các nguyên âm khác (ㅓ, ㅜ, ㅡ, ㅣ...)",
-     "form": "V + 어요",
-     "sample": "먹다 → 먹어요, 읽다 → 읽어요, 마시다 → 마셔요"
-    },
-    {
-     "condition": "Động từ/tính từ có đuôi 하다",
-     "form": "하다 → 해요",
-     "sample": "공부하다 → 공부해요, 운동하다 → 운동해요"
-    },
-    {
-     "condition": "Rút gọn nguyên âm (thân từ không có patchim)",
-     "form": "ㅏ+아 → ㅏ, ㅗ+아 → ㅘ, ㅣ+어 → ㅕ",
-     "sample": "가다 → 가요, 자다 → 자요, 보다 → 봐요, 마시다 → 마셔요"
-    }
+    {"condition": "Thân từ không có patchim", "form": "thân từ + ㅂ니다 / ㅂ니까?", "sample": "보다 → 봅니다, 마시다 → 마십니까?"},
+    {"condition": "Thân từ có patchim (trừ patchim ㄹ, sẽ học ở bài 10)", "form": "thân từ + 습니다 / 습니까?", "sample": "먹다 → 먹습니다, 재미있다 → 재미있습니까?"},
+    {"condition": "Từ có đuôi 하다", "form": "합니다 / 합니까?", "sample": "공부하다 → 공부합니다, 일하다 → 일합니까?"}
    ],
-   "mistakes": [
-    "Quên bỏ 다 trước khi chia: ❌ 먹다요 → ✅ 먹어요.",
-    "Chọn sai 아요/어요: ❌ 먹아요, ❌ 만나어요 → ✅ 먹어요, ✅ 만나요.",
-    "Không rút gọn nguyên âm: ❌ 가아요, ❌ 마시어요 → ✅ 가요, ✅ 마셔요; và ❌ 공부하아요 → ✅ 공부해요."
-   ],
+   "mistakes": ["❌ 보습니다 → ✅ 봅니다 (thân 보 không có patchim nên gắn ㅂ니다).", "❌ 먹다습니다 → ✅ 먹습니다 (phải bỏ 다 trước khi gắn đuôi).", "❌ 무엇을 먹습니다? → ✅ 무엇을 먹습니까? (câu hỏi dùng 까)."],
    "examples": [
-    {
-     "ko": "저는 아침에 일어나요.",
-     "vi": "Tôi thức dậy vào buổi sáng."
-    },
-    {
-     "ko": "저는 커피를 마셔요.",
-     "vi": "Tôi uống cà phê."
-    },
-    {
-     "ko": "저녁에 공부해요?",
-     "vi": "Buổi tối bạn học bài à?"
-    }
+    {"ko": "저는 책을 읽습니다.", "vi": "Tôi đọc sách."},
+    {"ko": "무엇을 합니까?", "vi": "Bạn làm gì?"},
+    {"ko": "영화가 재미있습니다.", "vi": "Bộ phim hay."}
    ]
   },
   {
-   "pattern": "N + 을/를",
-   "meaning": "Tiểu từ tân ngữ (đánh dấu đối tượng của hành động)",
-   "explanation": "Tiểu từ 을/를 gắn sau danh từ để cho biết danh từ đó là tân ngữ – đối tượng chịu tác động của động từ (ăn cái gì, uống cái gì, đọc cái gì...). Trong tiếng Hàn, động từ đứng cuối câu, nên trật tự câu là: Chủ ngữ + Tân ngữ + Động từ (저는 밥을 먹어요). Chọn 을 hay 를 tùy theo danh từ có patchim hay không.",
+   "pattern": "N을/를",
+   "meaning": "Tiểu từ tân ngữ (ăn gì, uống gì, gặp ai…)",
+   "explanation": "을/를 gắn sau danh từ chịu tác động của động từ: ăn cái gì, uống cái gì, gặp ai. Danh từ đó gọi là tân ngữ. Trong tiếng Hàn, động từ luôn đứng cuối câu, nên trật tự là chủ ngữ + tân ngữ + động từ: 저는 밥을 먹습니다 (tôi + cơm + ăn). Danh từ có patchim dùng 을, không có patchim dùng 를. Với 있습니다/없습니다 và tính từ như 재미있다, ta dùng 이/가 chứ không dùng 을/를.",
    "rules": [
-    {
-     "condition": "Danh từ có patchim (phụ âm cuối)",
-     "form": "N + 을",
-     "sample": "밥 → 밥을, 책 → 책을, 아침 → 아침을"
-    },
-    {
-     "condition": "Danh từ không có patchim",
-     "form": "N + 를",
-     "sample": "커피 → 커피를, 친구 → 친구를"
-    }
+    {"condition": "Danh từ có patchim", "form": "N + 을", "sample": "밥 → 밥을, 책 → 책을"},
+    {"condition": "Danh từ không có patchim", "form": "N + 를", "sample": "커피 → 커피를, 친구 → 친구를"}
    ],
-   "mistakes": [
-    "Dùng ngược 을/를: ❌ 밥를, ❌ 커피을 → ✅ 밥을, ✅ 커피를.",
-    "Đặt động từ trước tân ngữ theo trật tự tiếng Việt: ❌ 저는 먹어요 밥을 → ✅ 저는 밥을 먹어요.",
-    "Động từ 만나다 (gặp) dùng 을/를, không dùng 에: ❌ 친구에 만나요 → ✅ 친구를 만나요."
-   ],
+   "mistakes": ["❌ 커피을 마십니다 → ✅ 커피를 마십니다 (커피 không có patchim).", "❌ 저는 먹습니다 밥을 → ✅ 저는 밥을 먹습니다 (động từ đứng cuối câu).", "❌ 영화를 재미있습니다 → ✅ 영화가 재미있습니다 (tính từ không có tân ngữ)."],
    "examples": [
-    {
-     "ko": "저는 밥을 먹어요.",
-     "vi": "Tôi ăn cơm."
-    },
-    {
-     "ko": "저는 책을 읽어요.",
-     "vi": "Tôi đọc sách."
-    },
-    {
-     "ko": "친구를 만나요.",
-     "vi": "Tôi gặp bạn."
-    }
+    {"ko": "저는 커피를 마십니다.", "vi": "Tôi uống cà phê."},
+    {"ko": "란 씨는 한국어를 공부합니다.", "vi": "Lan học tiếng Hàn."},
+    {"ko": "누구를 만납니까?", "vi": "Bạn gặp ai?"}
    ]
   },
   {
-   "pattern": "N + 에 (thời gian)",
-   "meaning": "Vào (lúc) ... – chỉ thời điểm diễn ra hành động",
-   "explanation": "Tiểu từ 에 gắn sau danh từ chỉ thời gian để cho biết hành động xảy ra vào lúc nào, tương đương \"vào, lúc\" trong tiếng Việt. 에 không thay đổi dù danh từ có patchim hay không. Cụm thời gian thường đứng đầu câu hoặc ngay sau chủ ngữ.",
+   "pattern": "N에서",
+   "meaning": "Ở, tại N (nơi diễn ra hành động)",
+   "explanation": "에서 gắn sau danh từ chỉ nơi chốn, cho biết hành động diễn ra ở đó. Dạng này không đổi theo patchim. Tiếng Việt đều nói “ở”, nhưng tiếng Hàn phân biệt hai tiểu từ: 에 đi với 있습니다/없습니다 (chỉ vị trí), còn 에서 đi với động từ hành động như ăn, học, làm việc. Vì vậy hãy nhìn động từ ở cuối câu để chọn. Hỏi nơi diễn ra hành động dùng 어디에서.",
    "rules": [
-    {
-     "condition": "Danh từ chỉ thời gian (có hoặc không có patchim)",
-     "form": "N + 에",
-     "sample": "아침 → 아침에, 저녁 → 저녁에"
-    },
-    {
-     "condition": "Một số từ thời gian KHÔNG đi với 에",
-     "form": "오늘, 어제, 내일, 지금 + (không có 에)",
-     "sample": "오늘 공부해요. (❌ 오늘에)"
-    }
+    {"condition": "Nơi chốn + động từ hành động", "form": "N + 에서", "sample": "식당에서 밥을 먹습니다."},
+    {"condition": "Nơi chốn + 있다/없다", "form": "N + 에", "sample": "란 씨는 식당에 있습니다."},
+    {"condition": "Hỏi nơi diễn ra hành động", "form": "어디에서 …?", "sample": "어디에서 공부합니까?"}
    ],
-   "mistakes": [
-    "Dùng 을/를 thay cho 에 khi nói thời gian: ❌ 아침을 운동해요 → ✅ 아침에 운동해요.",
-    "Gắn 에 sau 오늘/내일/지금: ❌ 오늘에 → ✅ 오늘.",
-    "Nhầm \"아침에\" (vào buổi sáng) với \"아침을 먹어요\" (ăn bữa sáng) – hai nghĩa khác nhau."
-   ],
+   "mistakes": ["❌ 도서관에 공부합니다 → ✅ 도서관에서 공부합니다 (học là hành động).", "❌ 친구가 집에서 있습니다 → ✅ 친구가 집에 있습니다 (있습니다 đi với 에).", "❌ 에서 집 잡니다 → ✅ 집에서 잡니다 (tiểu từ đứng sau danh từ, không đứng trước như “ở” trong tiếng Việt)."],
    "examples": [
-    {
-     "ko": "아침에 커피를 마셔요.",
-     "vi": "Buổi sáng tôi uống cà phê."
-    },
-    {
-     "ko": "저녁에 친구를 만나요.",
-     "vi": "Buổi tối tôi gặp bạn."
-    },
-    {
-     "ko": "저는 저녁에 자요.",
-     "vi": "Tôi ngủ vào buổi tối."
-    }
+    {"ko": "저는 도서관에서 책을 읽습니다.", "vi": "Tôi đọc sách ở thư viện."},
+    {"ko": "민수 씨는 어디에서 일합니까?", "vi": "Minsu làm việc ở đâu?"},
+    {"ko": "집에서 한국 영화를 봅니다.", "vi": "Tôi xem phim Hàn Quốc ở nhà."}
    ]
   }
  ],
  "dialogue": {
-  "title": "Buổi sáng và buổi tối của bạn",
-  "context": "Mina và Tuấn là bạn cùng lớp tiếng Hàn. Giờ giải lao, hai người hỏi nhau về sinh hoạt buổi sáng và buổi tối.",
-  "speakers": {
-   "A": {
-    "name": "Mina",
-    "nameKo": "미나",
-    "gender": "female"
-   },
-   "B": {
-    "name": "Tuấn",
-    "nameKo": "뚜언",
-    "gender": "male"
-   }
-  },
+  "title": "Một ngày của anh Nam",
+  "context": "Yuna gặp Nam tại một lớp giao lưu ngôn ngữ và hỏi về cuộc sống hằng ngày của anh.",
+  "speakers": {"A": {"name": "Yuna", "nameKo": "유나", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
   "lines": [
-   {
-    "speaker": "A",
-    "ko": "뚜언 씨, 아침에 뭐 해요?",
-    "vi": "Anh Tuấn, buổi sáng anh làm gì?"
-   },
-   {
-    "speaker": "B",
-    "ko": "저는 아침에 운동해요.",
-    "vi": "Buổi sáng tôi tập thể dục."
-   },
-   {
-    "speaker": "A",
-    "ko": "아침을 먹어요?",
-    "vi": "Anh có ăn sáng không?"
-   },
-   {
-    "speaker": "B",
-    "ko": "아니요, 커피를 마셔요. 미나 씨는 아침에 뭐 해요?",
-    "vi": "Không, tôi uống cà phê. Còn Mina, buổi sáng chị làm gì?"
-   },
-   {
-    "speaker": "A",
-    "ko": "저는 아침에 책을 읽어요.",
-    "vi": "Buổi sáng tôi đọc sách."
-   },
-   {
-    "speaker": "B",
-    "ko": "저녁에 뭐 해요?",
-    "vi": "Buổi tối chị làm gì?"
-   },
-   {
-    "speaker": "A",
-    "ko": "저녁에 친구를 만나요. 뚜언 씨는 저녁에 뭐 해요?",
-    "vi": "Buổi tối tôi gặp bạn. Anh Tuấn buổi tối làm gì?"
-   },
-   {
-    "speaker": "B",
-    "ko": "저는 저녁에 공부해요.",
-    "vi": "Buổi tối tôi học bài."
-   }
+   {"speaker": "A", "ko": "남 씨는 학생입니까?", "vi": "Anh Nam là sinh viên à?"},
+   {"speaker": "B", "ko": "아니요, 저는 회사원입니다. 한국 회사에서 일합니다.", "vi": "Không, tôi là nhân viên công ty. Tôi làm việc ở một công ty Hàn Quốc."},
+   {"speaker": "A", "ko": "어디에서 한국어를 공부합니까?", "vi": "Anh học tiếng Hàn ở đâu?"},
+   {"speaker": "B", "ko": "집에서 공부합니다. 한국어가 재미있습니다.", "vi": "Tôi học ở nhà. Tiếng Hàn rất thú vị."},
+   {"speaker": "A", "ko": "한국 영화를 봅니까?", "vi": "Anh có xem phim Hàn Quốc không?"},
+   {"speaker": "B", "ko": "네, 집에서 한국 영화를 봅니다. 유나 씨는 무엇을 합니까?", "vi": "Có, tôi xem phim Hàn Quốc ở nhà. Còn Yuna thì làm gì?"},
+   {"speaker": "A", "ko": "저는 도서관에서 책을 읽습니다. 학교 식당에서 친구를 만납니다.", "vi": "Tôi đọc sách ở thư viện. Tôi gặp bạn ở nhà ăn của trường."},
+   {"speaker": "B", "ko": "식당에서 커피를 마십니까?", "vi": "Bạn uống cà phê ở nhà ăn à?"},
+   {"speaker": "A", "ko": "아니요, 밥을 먹습니다.", "vi": "Không, tôi ăn cơm."}
   ]
  },
  "exercises": [
-  {
-   "id": "u3-e1",
-   "type": "fill",
-   "skill": "reading",
-   "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.",
-   "sentence": "저는 커피___ 마셔요.",
-   "sentenceVi": "Tôi uống cà phê.",
-   "options": [
-    "을",
-    "를",
-    "에"
-   ],
-   "answer": 1,
-   "explanation": "커피 không có patchim nên dùng tiểu từ tân ngữ 를 → 커피를 마셔요."
-  },
-  {
-   "id": "u3-e2",
-   "type": "fill",
-   "skill": "reading",
-   "prompt": "Chọn dạng đúng của động từ 읽다.",
-   "sentence": "저는 책을 ___.",
-   "sentenceVi": "Tôi đọc sách.",
-   "options": [
-    "읽어요",
-    "읽아요",
-    "읽해요"
-   ],
-   "answer": 0,
-   "explanation": "Nguyên âm cuối của 읽 là ㅣ (không phải ㅏ/ㅗ) nên dùng 어요 → 읽어요 [일거요]."
-  },
-  {
-   "id": "u3-e3",
-   "type": "fill",
-   "skill": "reading",
-   "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.",
-   "sentence": "저는 아침___ 운동해요.",
-   "sentenceVi": "Tôi tập thể dục vào buổi sáng.",
-   "options": [
-    "에",
-    "을",
-    "를"
-   ],
-   "answer": 0,
-   "explanation": "아침 là danh từ chỉ thời gian, dùng tiểu từ 에 để chỉ \"vào lúc\" → 아침에 운동해요."
-  },
-  {
-   "id": "u3-e4",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Nối động từ tiếng Hàn với nghĩa tiếng Việt.",
-   "pairs": [
-    {
-     "ko": "일어나요",
-     "vi": "thức dậy"
-    },
-    {
-     "ko": "자요",
-     "vi": "ngủ"
-    },
-    {
-     "ko": "마셔요",
-     "vi": "uống"
-    },
-    {
-     "ko": "공부해요",
-     "vi": "học bài"
-    },
-    {
-     "ko": "만나요",
-     "vi": "gặp"
-    }
-   ],
-   "explanation": "일어나다 → 일어나요 (thức dậy), 자다 → 자요 (ngủ), 마시다 → 마셔요 (uống), 공부하다 → 공부해요 (học bài), 만나다 → 만나요 (gặp)."
-  },
-  {
-   "id": "u3-e5",
-   "type": "reading",
-   "skill": "reading",
-   "prompt": "Đọc đoạn nhật ký và trả lời câu hỏi.",
-   "passage": "저는 미나예요. 아침에 커피를 마셔요. 아침에 책을 읽어요. 저녁에 친구를 만나요. 저녁에 밥을 먹어요.",
-   "passageVi": "Tôi là Mina. Buổi sáng tôi uống cà phê. Buổi sáng tôi đọc sách. Buổi tối tôi gặp bạn. Buổi tối tôi ăn cơm.",
-   "question": "Buổi sáng Mina làm gì?",
-   "options": [
-    "Uống cà phê và đọc sách",
-    "Gặp bạn",
-    "Ăn cơm và ngủ",
-    "Tập thể dục"
-   ],
-   "answer": 0,
-   "explanation": "\"아침에 커피를 마셔요. 아침에 책을 읽어요.\" → Buổi sáng Mina uống cà phê và đọc sách."
-  },
-  {
-   "id": "u3-e6",
-   "type": "reading",
-   "skill": "reading",
-   "prompt": "Đọc tin nhắn và trả lời câu hỏi.",
-   "passage": "뚜언 씨, 안녕하세요? 저는 아침에 공부해요. 저녁에 운동해요. 뚜언 씨는 저녁에 뭐 해요?",
-   "passageVi": "Anh Tuấn, xin chào! Buổi sáng tôi học bài. Buổi tối tôi tập thể dục. Buổi tối anh Tuấn làm gì?",
-   "question": "Người gửi tin nhắn tập thể dục khi nào?",
-   "options": [
-    "Buổi sáng",
-    "Buổi tối",
-    "Không tập thể dục"
-   ],
-   "answer": 1,
-   "explanation": "\"저녁에 운동해요.\" → Người gửi tập thể dục vào buổi tối. Buổi sáng người đó học bài (공부해요)."
-  },
-  {
-   "id": "u3-e7",
-   "type": "listen-choice",
-   "skill": "listening",
-   "prompt": "Nghe và chọn nghĩa đúng.",
-   "audio": "저녁에 친구를 만나요.",
-   "voice": "female",
-   "options": [
-    "Buổi tối tôi gặp bạn.",
-    "Buổi sáng tôi gặp bạn.",
-    "Buổi tối tôi ăn cơm."
-   ],
-   "answer": 0,
-   "explanation": "저녁에 = vào buổi tối, 친구를 만나요 = gặp bạn."
-  },
-  {
-   "id": "u3-e8",
-   "type": "listen-choice",
-   "skill": "listening",
-   "prompt": "Nghe và chọn từ bạn nghe được.",
-   "audio": "마셔요",
-   "voice": "male",
-   "options": [
-    "먹어요",
-    "마셔요",
-    "만나요",
-    "봐요"
-   ],
-   "answer": 1,
-   "explanation": "마셔요 (uống) là dạng 어요 của 마시다: 시 + 어요 → 셔요."
-  },
-  {
-   "id": "u3-e9",
-   "type": "listen-order",
-   "skill": "listening",
-   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
-   "audio": "저는 아침에 커피를 마셔요.",
-   "voice": "female",
-   "words": [
-    "저는",
-    "아침에",
-    "커피를",
-    "마셔요."
-   ],
-   "translation": "Buổi sáng tôi uống cà phê.",
-   "explanation": "Trật tự câu: Chủ ngữ (저는) + Thời gian (아침에) + Tân ngữ (커피를) + Động từ (마셔요)."
-  },
-  {
-   "id": "u3-e10",
-   "type": "listen-order",
-   "skill": "listening",
-   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
-   "audio": "저녁에 책을 읽어요.",
-   "voice": "male",
-   "words": [
-    "저녁에",
-    "책을",
-    "읽어요."
-   ],
-   "translation": "Buổi tối tôi đọc sách.",
-   "explanation": "Thời gian (저녁에) + Tân ngữ (책을) + Động từ (읽어요). Động từ luôn đứng cuối câu."
-  }
+  {"id": "s1u3-e1", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "저는 밥___ 먹습니다.", "sentenceVi": "Tôi ăn cơm.", "options": ["을", "를", "에서"], "answer": 0, "explanation": "밥 là tân ngữ của 먹다 và có patchim ㅂ nên dùng 을: 밥을."},
+  {"id": "s1u3-e2", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "저는 도서관___ 책을 읽습니다.", "sentenceVi": "Tôi đọc sách ở thư viện.", "options": ["에", "에서", "를"], "answer": 1, "explanation": "Đọc sách là hành động nên nơi chốn gắn 에서. 에 đi với 있습니다/없습니다."},
+  {"id": "s1u3-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng của động từ 마시다.", "sentence": "란 씨는 커피를 ___.", "sentenceVi": "Lan uống cà phê.", "options": ["마시습니다", "마십니까", "마십니다"], "answer": 2, "explanation": "Thân 마시 không có patchim nên gắn ㅂ니다: 마십니다. 마십니까 là đuôi câu hỏi."},
+  {"id": "s1u3-e4", "type": "match", "skill": "reading", "prompt": "Nối động từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "먹다", "vi": "ăn"}, {"ko": "자다", "vi": "ngủ"}, {"ko": "읽다", "vi": "đọc"}, {"ko": "만나다", "vi": "gặp"}, {"ko": "일하다", "vi": "làm việc"}], "explanation": "먹다 = ăn, 자다 = ngủ, 읽다 = đọc, 만나다 = gặp, 일하다 = làm việc."},
+  {"id": "s1u3-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 란입니다. 저는 한국 회사에서 일합니다. 회사 식당에서 밥을 먹습니다. 집에서 한국어를 공부합니다. 한국어가 재미있습니다.", "passageVi": "Tôi là Lan. Tôi làm việc ở một công ty Hàn Quốc. Tôi ăn cơm ở nhà ăn công ty. Tôi học tiếng Hàn ở nhà. Tiếng Hàn rất thú vị.", "question": "Lan học tiếng Hàn ở đâu?", "options": ["회사", "식당", "집", "학교"], "answer": 2, "explanation": "집에서 한국어를 공부합니다 = học tiếng Hàn ở nhà. Công ty là nơi Lan làm việc, nhà ăn là nơi ăn cơm."},
+  {"id": "s1u3-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.", "passage": "민수 씨는 학생입니다. 민수 씨는 도서관에서 책을 읽습니다. 학교 식당에서 친구를 만납니다. 식당에서 커피를 마십니다. 집에서 영화를 봅니다.", "passageVi": "Minsu là sinh viên. Minsu đọc sách ở thư viện. Anh ấy gặp bạn ở nhà ăn của trường. Anh ấy uống cà phê ở nhà ăn. Anh ấy xem phim ở nhà.", "question": "Câu nào đúng với đoạn văn?", "options": ["민수 씨는 식당에서 책을 읽습니다.", "민수 씨는 집에서 친구를 만납니다.", "민수 씨는 도서관에서 영화를 봅니다.", "민수 씨는 식당에서 커피를 마십니다."], "answer": 3, "explanation": "Minsu uống cà phê ở nhà ăn. Anh ấy đọc sách ở thư viện, gặp bạn ở nhà ăn và xem phim ở nhà."},
+  {"id": "s1u3-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết người nói làm gì ở nhà.", "audio": "저는 집에서 영화를 봅니다. 영화가 재미있습니다.", "voice": "male", "options": ["Đọc sách", "Xem phim", "Học tiếng Hàn", "Uống cà phê"], "answer": 1, "explanation": "영화를 봅니다 = xem phim; 영화가 재미있습니다 = phim hay."},
+  {"id": "s1u3-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "어디에서 친구를 만납니까?", "voice": "female", "options": ["식당에서 만납니다.", "책을 읽습니다.", "네, 친구입니다.", "친구가 없습니다."], "answer": 0, "explanation": "어디에서 hỏi nơi diễn ra hành động, nên trả lời bằng nơi chốn + 에서: 식당에서 만납니다."},
+  {"id": "s1u3-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ thành câu đúng.", "audio": "저는 회사에서 커피를 마십니다.", "voice": "female", "words": ["저는", "회사에서", "커피를", "마십니다."], "translation": "Tôi uống cà phê ở công ty.", "explanation": "Trật tự: chủ đề + nơi chốn (에서) + tân ngữ (을/를) + động từ."},
+  {"id": "s1u3-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ thành câu đúng.", "audio": "민수 씨는 무엇을 읽습니까?", "voice": "female", "words": ["민수", "씨는", "무엇을", "읽습니까?"], "translation": "Minsu đọc gì?", "explanation": "무엇 có patchim nên gắn 을. Thân 읽 có patchim nên câu hỏi dùng 습니까?"}
  ]
 }

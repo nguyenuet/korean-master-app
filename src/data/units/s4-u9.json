@@ -1,110 +1,113 @@
 {
  "vocab": [
-  {"ko": "환경 오염", "vi": "ô nhiễm môi trường", "roman": "hwangyeong oyeom", "note": "Hanja 環境汚染 = hoàn cảnh ô nhiễm.", "example": "환경 오염은 모두의 문제예요.", "exampleVi": "Ô nhiễm môi trường là vấn đề của tất cả mọi người."},
-  {"ko": "지구 온난화", "vi": "sự nóng lên toàn cầu", "roman": "jigu onnanhwa", "note": "지구: Trái Đất; 온난화 = ôn noãn hóa.", "example": "지구 온난화 때문에 여름이 더 더워졌어요.", "exampleVi": "Vì Trái Đất nóng lên nên mùa hè nóng hơn."},
-  {"ko": "기후 변화", "vi": "biến đổi khí hậu", "roman": "gihu byeonhwa", "note": "Hanja 氣候變化 = khí hậu biến hóa.", "example": "기후 변화로 인해 농사가 어려워졌습니다.", "exampleVi": "Do biến đổi khí hậu, việc đồng áng trở nên khó khăn."},
-  {"ko": "온실가스", "vi": "khí nhà kính", "roman": "onsilgaseu", "note": "Sinh ra nhiều khi đốt 석유 (dầu mỏ), 석탄 (than đá).", "example": "자동차에서 온실가스가 나와요.", "exampleVi": "Khí nhà kính thải ra từ ô tô."},
-  {"ko": "미세 먼지", "vi": "bụi mịn", "roman": "mise meonji", "example": "오늘은 미세 먼지가 심하니까 마스크를 쓰세요.", "exampleVi": "Hôm nay bụi mịn nhiều, hãy đeo khẩu trang."},
-  {"ko": "매연", "vi": "khói thải, khói bụi", "roman": "maeyeon", "example": "오토바이 매연 때문에 목이 아파요.", "exampleVi": "Vì khói xe máy nên tôi bị đau họng."},
-  {"ko": "폐수", "vi": "nước thải", "roman": "pyesu", "note": "Hanja 廢水 = phế thủy.", "example": "공장 폐수가 강을 더럽혔어요.", "exampleVi": "Nước thải nhà máy đã làm bẩn con sông."},
-  {"ko": "일회용품", "vi": "đồ dùng một lần", "roman": "ilhoeyongpum", "note": "일회용 컵: cốc dùng một lần.", "example": "요즘은 일회용품을 쓰지 않으려고 해요.", "exampleVi": "Dạo này tôi cố gắng không dùng đồ dùng một lần."},
-  {"ko": "재활용하다", "vi": "tái chế, tái sử dụng", "roman": "jaehwaryonghada", "note": "[재화룡하다]", "example": "유리병은 재활용할 수 있어요.", "exampleVi": "Chai thủy tinh có thể tái chế."},
-  {"ko": "자원", "vi": "tài nguyên", "roman": "jawon", "note": "Hanja 資源 = tư nguyên.", "example": "지구의 자원은 많지 않아요.", "exampleVi": "Tài nguyên của Trái Đất không nhiều."},
-  {"ko": "생태계", "vi": "hệ sinh thái", "roman": "saengtaegye", "note": "Hanja 生態系 = sinh thái hệ.", "example": "쓰레기는 바다 생태계를 위험하게 해요.", "exampleVi": "Rác khiến hệ sinh thái biển gặp nguy hiểm."},
-  {"ko": "멸종", "vi": "tuyệt chủng", "roman": "myeoljong", "note": "[멸쫑]. Hanja 滅種 = diệt chủng (loài).", "example": "멸종 위기의 동물을 보호해야 해요.", "exampleVi": "Phải bảo vệ các loài vật có nguy cơ tuyệt chủng."},
-  {"ko": "빙하", "vi": "sông băng", "roman": "bingha", "note": "Hanja 氷河 = băng hà. 북극곰: gấu Bắc Cực; 해수면: mực nước biển; 얼음: băng, đá.", "example": "빙하가 녹으면 해수면이 높아져요.", "exampleVi": "Nếu sông băng tan thì mực nước biển dâng cao."},
-  {"ko": "배출하다", "vi": "thải ra", "roman": "baechulhada", "example": "공장은 연기를 많이 배출해요.", "exampleVi": "Nhà máy thải ra nhiều khói."},
-  {"ko": "낭비하다", "vi": "lãng phí", "roman": "nangbihada", "note": "Hanja 浪費 = lãng phí. Trái nghĩa: 절약하다.", "example": "물을 낭비하지 맙시다.", "exampleVi": "Chúng ta đừng lãng phí nước."},
-  {"ko": "보호하다", "vi": "bảo vệ", "roman": "bohohada", "note": "Hanja 保護 = bảo hộ.", "example": "자연을 보호하는 방법을 배웠어요.", "exampleVi": "Tôi đã học cách bảo vệ thiên nhiên."},
-  {"ko": "실천하다", "vi": "thực hiện, biến thành hành động", "roman": "silcheonhada", "note": "Hanja 實踐 = thực tiễn.", "example": "작은 일부터 실천해 봅시다.", "exampleVi": "Hãy bắt tay thực hiện từ việc nhỏ."},
-  {"ko": "심각하다", "vi": "nghiêm trọng", "roman": "simgakada", "note": "[심가카다]. Hanja 深刻 = thâm khắc.", "example": "이 강은 오염이 심각해요.", "exampleVi": "Con sông này ô nhiễm nghiêm trọng."}
+  {"ko": "상사", "vi": "cấp trên", "roman": "sangsa", "note": "Hanja 上司 = thượng ti. Trái nghĩa: 부하 직원 (cấp dưới).", "example": "상사에게 먼저 보고해야 해요.", "exampleVi": "Phải báo cáo với cấp trên trước."},
+  {"ko": "부서", "vi": "phòng ban, bộ phận", "roman": "buseo", "note": "Tên phòng ban thường có 부: 영업부 (phòng kinh doanh).", "example": "저는 다음 달에 다른 부서로 옮겨요.", "exampleVi": "Tháng sau tôi chuyển sang bộ phận khác."},
+  {"ko": "거래처", "vi": "đối tác, khách hàng làm ăn", "roman": "georaecheo", "example": "오후에 거래처 사람을 만나기로 했어요.", "exampleVi": "Buổi chiều tôi có hẹn gặp người bên đối tác."},
+  {"ko": "회식", "vi": "bữa liên hoan của công ty", "roman": "hoesik", "note": "Hanja 會食 = hội thực.", "example": "오늘 저녁에 부서 회식이 있어요.", "exampleVi": "Tối nay bộ phận tôi có bữa liên hoan."},
+  {"ko": "야근", "vi": "làm thêm buổi tối", "roman": "yageun", "note": "Hanja 夜勤 = dạ cần. 야근하다: làm thêm buổi tối.", "example": "이번 주에는 매일 야근을 했어요.", "exampleVi": "Tuần này ngày nào tôi cũng làm thêm buổi tối."},
+  {"ko": "출장", "vi": "chuyến công tác", "roman": "chuljang", "note": "[출짱]. 출장을 가다: đi công tác.", "example": "과장님은 하노이로 출장을 가셨어요.", "exampleVi": "Trưởng phòng đã đi công tác Hà Nội."},
+  {"ko": "보고서", "vi": "bản báo cáo", "roman": "bogoseo", "note": "Hanja 報告書 = báo cáo thư.", "example": "보고서를 금요일까지 내야 해요.", "exampleVi": "Phải nộp báo cáo chậm nhất là thứ Sáu."},
+  {"ko": "결재", "vi": "sự phê duyệt, ký duyệt", "roman": "gyeoljae", "note": "[결째]. Đừng nhầm với 결제 (thanh toán).", "example": "부장님 결재를 받아야 일을 시작할 수 있어요.", "exampleVi": "Phải được trưởng bộ phận duyệt mới bắt đầu việc được."},
+  {"ko": "마감", "vi": "hạn chót, việc hết hạn nhận", "roman": "magam", "note": "마감일: ngày hết hạn.", "example": "마감이 내일이라서 마음이 급해요.", "exampleVi": "Mai là hạn chót nên tôi thấy sốt ruột."},
+  {"ko": "근무하다", "vi": "làm việc (ở một nơi)", "roman": "geunmuhada", "note": "Hanja 勤務 = cần vụ. Trang trọng hơn 일하다.", "example": "언니는 무역 회사에서 근무하고 있어요.", "exampleVi": "Chị tôi đang làm ở công ty thương mại."},
+  {"ko": "맡다", "vi": "đảm nhận, phụ trách", "roman": "matda", "note": "[맏따]; 맡아요 [마타요]", "example": "제가 이번 행사 준비를 맡았어요.", "exampleVi": "Tôi phụ trách việc chuẩn bị sự kiện lần này."},
+  {"ko": "처리하다", "vi": "xử lý, giải quyết", "roman": "cheorihada", "note": "Hanja 處理 = xử lý.", "example": "급한 일부터 처리하세요.", "exampleVi": "Hãy xử lý việc gấp trước."},
+  {"ko": "참석하다", "vi": "tham dự, dự họp", "roman": "chamseokada", "note": "[참서카다]. Đi với 에: 회의에 참석하다.", "example": "오늘 회의에는 모두 참석해야 합니다.", "exampleVi": "Cuộc họp hôm nay mọi người đều phải dự."},
+  {"ko": "승진하다", "vi": "thăng chức", "roman": "seungjinhada", "note": "Hanja 昇進 = thăng tiến.", "example": "선배가 과장으로 승진했어요.", "exampleVi": "Anh đồng nghiệp đi trước đã được thăng chức trưởng phòng."},
+  {"ko": "휴가를 내다", "vi": "xin nghỉ phép", "roman": "hyugareul naeda", "example": "부모님이 오셔서 이틀 휴가를 냈어요.", "exampleVi": "Bố mẹ sang chơi nên tôi xin nghỉ phép hai ngày."},
+  {"ko": "눈치를 보다", "vi": "để ý thái độ người khác, dè chừng", "roman": "nunchireul boda", "note": "눈치가 보이다: cảm thấy ngại, phải dè chừng.", "example": "퇴근할 때 상사의 눈치를 보는 사람이 많아요.", "exampleVi": "Nhiều người dè chừng cấp trên khi tan làm."},
+  {"ko": "밀리다", "vi": "bị dồn, ùn lại", "roman": "millida", "note": "일이 밀리다: việc dồn lại; 차가 밀리다: xe ùn tắc.", "example": "휴가를 다녀왔더니 일이 많이 밀렸어요.", "exampleVi": "Đi nghỉ phép về thì việc dồn lại rất nhiều."},
+  {"ko": "퇴사하다", "vi": "nghỉ việc, thôi việc", "roman": "toesahada", "note": "Trái nghĩa: 입사하다 (vào công ty).", "example": "그 직원은 지난달에 퇴사했어요.", "exampleVi": "Nhân viên đó đã nghỉ việc tháng trước."}
  ],
  "grammar": [
   {
-   "pattern": "V-지 않을 수 없다",
-   "meaning": "Không thể không ..., buộc phải ...",
-   "explanation": "Hai lần phủ định để khẳng định mạnh: vì hoàn cảnh hay cảm xúc, người nói nhất định phải làm hoặc tự nhiên làm điều đó. Thường dùng trong văn viết và lời nói nghiêm túc. So với -(으)ㄹ 수밖에 없다 đã học: nghĩa gần như nhau, nhưng -(으)ㄹ 수밖에 없다 nhấn rằng không còn cách nào khác, còn -지 않을 수 없다 nhấn sự cần thiết hoặc cảm xúc không kìm được. Thì quá khứ chia ở cuối: -지 않을 수 없었다.",
+   "pattern": "V/A-(으)ㄹ 뿐만 아니라",
+   "meaning": "Không những ... mà còn ...",
+   "explanation": "Nêu một điều rồi thêm điều khác cùng hướng ở vế sau; vế sau thường có 도 hoặc 까지. Dùng được với cả động từ, tính từ và danh từ. So với -고 chỉ nối hai ý ngang nhau, mẫu này nhấn mạnh rằng không chỉ dừng ở điều thứ nhất. Hai vế phải cùng tốt hoặc cùng xấu. Dùng được cả khi nói và khi viết.",
    "rules": [
-    {"condition": "Động từ (có hoặc không có patchim)", "form": "V + -지 않을 수 없다", "sample": "걱정하다 → 걱정하지 않을 수 없다, 웃다 → 웃지 않을 수 없다"},
-    {"condition": "Quá khứ", "form": "V + -지 않을 수 없었다", "sample": "놀라다 → 놀라지 않을 수 없었다"},
-    {"condition": "Dạng rút gọn khi nói", "form": "안 V + -(으)ㄹ 수 없다", "sample": "안 갈 수 없다 = 가지 않을 수 없다"}
+    {"condition": "Động từ, tính từ có patchim", "form": "V/A + 을 뿐만 아니라", "sample": "많다 → 많을 뿐만 아니라, 읽다 → 읽을 뿐만 아니라"},
+    {"condition": "Không có patchim hoặc có patchim ㄹ", "form": "V/A + ㄹ 뿐만 아니라 (bỏ ㄹ của thân từ)", "sample": "친절하다 → 친절할 뿐만 아니라, 만들다 → 만들 뿐만 아니라"},
+    {"condition": "Quá khứ", "form": "V/A + 았/었을 뿐만 아니라", "sample": "일하다 → 일했을 뿐만 아니라"},
+    {"condition": "Danh từ", "form": "N + 뿐만 아니라 (viết liền)", "sample": "영어 → 영어뿐만 아니라"}
    ],
    "mistakes": [
-    "Bỏ sót một phủ định khi muốn nói “phải giảm rác”: ❌ 쓰레기를 줄일 수 없어요 (= không thể giảm) → ✅ 쓰레기를 줄이지 않을 수 없어요.",
-    "Chia quá khứ sai chỗ: ❌ 놀라지 않았을 수 없다 → ✅ 놀라지 않을 수 없었다."
+    "❌ 월급이 적을 뿐만 아니라 일이 재미있어요. → ✅ 월급이 적지만 일이 재미있어요. (Hai ý trái hướng thì không nối bằng -(으)ㄹ 뿐만 아니라.)",
+    "❌ 영어 뿐만 아니라 → ✅ 영어뿐만 아니라 (Sau danh từ, 뿐 là tiểu từ nên viết liền; sau -(으)ㄹ thì viết cách.)"
    ],
    "examples": [
-    {"ko": "미세 먼지가 심해서 마스크를 쓰지 않을 수 없어요.", "vi": "Bụi mịn nhiều quá nên không thể không đeo khẩu trang."},
-    {"ko": "쓰레기로 가득한 바다를 보고 놀라지 않을 수 없었어요.", "vi": "Nhìn biển đầy rác, tôi không thể không sửng sốt."},
-    {"ko": "기후 변화는 우리 모두의 문제라고 하지 않을 수 없습니다.", "vi": "Không thể không nói rằng biến đổi khí hậu là vấn đề của tất cả chúng ta."}
+    {"ko": "새로 온 직원은 성실할 뿐만 아니라 일도 빨라요.", "vi": "Nhân viên mới không những chăm chỉ mà còn làm nhanh."},
+    {"ko": "흐엉 씨는 한국어뿐만 아니라 중국어도 할 줄 알아요.", "vi": "Hương không chỉ biết tiếng Hàn mà còn biết cả tiếng Trung."},
+    {"ko": "어제는 늦게까지 야근했을 뿐만 아니라 저녁도 못 먹었어요.", "vi": "Hôm qua tôi không những làm thêm đến khuya mà còn chưa được ăn tối."}
    ]
   },
   {
-   "pattern": "N에 의해(서)",
-   "meaning": "Bởi ..., do ... (gây ra, thực hiện); theo ...",
-   "explanation": "Chỉ người, lực hay phương tiện tạo ra hành động, thường đi với câu bị động (-아/어지다, -되다, 이/히/리/기). Dùng trong văn viết trang trọng. Còn có nghĩa “căn cứ theo”: 법에 의해. Phân biệt với (으)로 인해 (bài 8): (으)로 인해 nêu nguyên nhân của kết quả, còn 에 의해 nêu chủ thể hoặc lực làm ra hành động. Đứng trước danh từ dùng 에 의한 N.",
+   "pattern": "V-든지 V-든지",
+   "meaning": "Dù ... hay ...; ... hoặc ... (cái nào cũng được)",
+   "explanation": "Đưa ra hai hay nhiều khả năng và cho biết chọn cái nào cũng được, kết quả không thay đổi. Hay gặp dạng V-든지 V-든지 하다 để gợi ý (전화를 하든지 이메일을 보내든지 하세요) và dạng đối lập V-든지 안 V-든지 (가든지 안 가든지 = dù đi hay không). So với -거나 chỉ liệt kê lựa chọn, -든지 nhấn mạnh chọn gì cũng như nhau. Đi với từ để hỏi thì có nghĩa “bất cứ”: 언제든지 (bất cứ lúc nào), 누구든지 (bất cứ ai). Không nhầm với -던-: 던 nói về quá khứ.",
    "rules": [
-    {"condition": "Danh từ bất kỳ", "form": "N + 에 의해(서)", "sample": "사람 → 사람에 의해, 바람 → 바람에 의해서"},
-    {"condition": "Bổ nghĩa cho danh từ", "form": "N + 에 의한 + N", "sample": "인간에 의한 오염 (ô nhiễm do con người gây ra)"}
+    {"condition": "Mọi động từ, tính từ (có hay không có patchim)", "form": "V/A + 든지", "sample": "가다 → 가든지, 먹다 → 먹든지, 좋다 → 좋든지"},
+    {"condition": "Danh từ có / không có patchim", "form": "N + 이든지 / 든지", "sample": "빵 → 빵이든지, 커피 → 커피든지"},
+    {"condition": "Từ để hỏi", "form": "Từ để hỏi + (이)든지", "sample": "언제든지, 누구든지, 무엇이든지"}
    ],
    "mistakes": [
-    "Dùng với câu chủ động có tân ngữ: ❌ 사람들에 의해 숲을 파괴했다 → ✅ 사람들에 의해 숲이 파괴되었다. Vế sau nên là bị động.",
-    "Dùng trong chuyện thường ngày: ❌ 엄마에 의해 밥이 만들어졌어요 → ✅ 엄마가 밥을 만들었어요."
+    "❌ 가던지 안 가던지 → ✅ 가든지 안 가든지 (Nói về lựa chọn thì viết 든, không viết 던.)",
+    "❌ 빵든지 밥든지 괜찮아요. → ✅ 빵이든지 밥이든지 괜찮아요. (Danh từ có patchim cần thêm 이.)",
+    "❌ 무엇을든지 물어보세요. → ✅ 무엇이든지 물어보세요. (Không giữ tiểu từ 을/를.)"
    ],
    "examples": [
-    {"ko": "숲이 사람들에 의해 파괴되고 있습니다.", "vi": "Rừng đang bị con người tàn phá."},
-    {"ko": "작은 씨앗은 바람에 의해 멀리 옮겨집니다.", "vi": "Những hạt giống nhỏ được gió đưa đi xa."},
-    {"ko": "폐수를 강에 버리면 법에 의해 벌을 받습니다.", "vi": "Nếu xả nước thải ra sông sẽ bị phạt theo luật."}
+    {"ko": "버스를 타든지 지하철을 타든지 시간은 비슷해요.", "vi": "Dù đi xe buýt hay tàu điện ngầm thì thời gian cũng như nhau."},
+    {"ko": "회의에 못 오면 전화를 하든지 이메일을 보내든지 하세요.", "vi": "Nếu không đến họp được thì hãy gọi điện hoặc gửi email."},
+    {"ko": "궁금한 것이 있으면 언제든지 질문하세요.", "vi": "Nếu có điều gì thắc mắc, hãy hỏi bất cứ lúc nào."}
    ]
   },
   {
-   "pattern": "V-(으)ㄹ 게 아니라",
-   "meaning": "Đừng ..., thay vào đó hãy ...; không nên ... mà nên ...",
-   "explanation": "Cho rằng việc ở vế trước không phải cách hay, rồi đề nghị cách khác ở vế sau. Là dạng nói của -(으)ㄹ 것이 아니라. Vế sau thường là lời khuyên, rủ rê, đề nghị, sự cần thiết: -(으)세요, -(으)ㅂ시다, -는 게 어때요?, -아/어야 하다. Giống -지 말고 đã học, nhưng -지 말고 đơn giản là “đừng ... mà ...”, còn -(으)ㄹ 게 아니라 có ý nhận xét rằng cách kia không phù hợp.",
+   "pattern": "V/A-아/어 가지고",
+   "meaning": "Vì ... nên ...; ... rồi (đem theo kết quả đó) ...",
+   "explanation": "Là cách nói thân mật, đời thường của -아/어서, gần như chỉ dùng khi nói. Có hai nghĩa: (1) nguyên nhân, dùng được với động từ và tính từ: 늦어 가지고 혼났어요; (2) làm xong việc trước rồi dùng kết quả đó cho việc sau, chỉ dùng với động từ: 자료를 복사해 가지고 오세요. Giống -아/어서, trước 가지고 không chia quá khứ. Khi mang nghĩa nguyên nhân thì vế sau không dùng mệnh lệnh hay rủ rê. Trong báo cáo, bài viết hay khi nói trang trọng thì dùng -아/어서.",
    "rules": [
-    {"condition": "Động từ có patchim", "form": "V + -을 게 아니라", "sample": "앉아 있다 → 앉아 있을 게 아니라, 먹다 → 먹을 게 아니라"},
-    {"condition": "Động từ không có patchim hoặc có patchim ㄹ", "form": "V + -ㄹ 게 아니라", "sample": "버리다 → 버릴 게 아니라, 만들다 → 만들 게 아니라"}
+    {"condition": "Nguyên âm cuối của thân từ là ㅏ, ㅗ", "form": "V/A + 아 가지고", "sample": "많다 → 많아 가지고, 사다 → 사 가지고"},
+    {"condition": "Các nguyên âm khác", "form": "V/A + 어 가지고", "sample": "늦다 → 늦어 가지고, 밀리다 → 밀려 가지고"},
+    {"condition": "하다", "form": "해 가지고", "sample": "피곤하다 → 피곤해 가지고"},
+    {"condition": "Bất quy tắc ㅂ, ㅡ", "form": "ㅂ → 우; bỏ ㅡ", "sample": "어렵다 → 어려워 가지고, 바쁘다 → 바빠 가지고"}
    ],
    "mistakes": [
-    "Dùng -는 thay cho -(으)ㄹ khi khuyên nhủ: ❌ 걱정만 하는 게 아니라 실천합시다 → ✅ 걱정만 할 게 아니라 실천합시다.",
-    "Vế sau chỉ kể một sự thật đã qua: ❌ 버스를 탈 게 아니라 걸었어요 → ✅ 버스를 타지 않고 걸었어요."
+    "❌ 길이 막혔어 가지고 늦었어요. → ✅ 길이 막혀 가지고 늦었어요. (Không chia quá khứ trước 가지고.)",
+    "❌ 바빠 가지고 다음에 만납시다. → ✅ 바쁘니까 다음에 만납시다. (Nêu lý do cho lời rủ, mệnh lệnh thì dùng -(으)니까.)",
+    "❌ (trong báo cáo) 비가 와 가지고 행사를 취소했습니다. → ✅ 비가 와서 행사를 취소했습니다. (-아/어 가지고 là văn nói, không dùng khi viết trang trọng.)"
    ],
    "examples": [
-    {"ko": "걱정만 할 게 아니라 작은 일부터 실천합시다.", "vi": "Đừng chỉ lo lắng suông mà hãy cùng hành động từ việc nhỏ."},
-    {"ko": "헌 옷은 버릴 게 아니라 필요한 사람에게 주는 게 어때요?", "vi": "Quần áo cũ đừng vứt đi, hay là tặng cho người cần?"},
-    {"ko": "매번 새로 살 게 아니라 고쳐서 써 보세요.", "vi": "Đừng lần nào cũng mua mới, hãy thử sửa lại mà dùng."}
+    {"ko": "일이 많아 가지고 점심도 못 먹었어요.", "vi": "Nhiều việc quá nên tôi còn chưa ăn trưa nữa."},
+    {"ko": "회의 자료를 복사해 가지고 오세요.", "vi": "Hãy phô tô tài liệu họp rồi mang đến đây."},
+    {"ko": "커피를 너무 많이 마셔 가지고 잠이 안 와요.", "vi": "Uống nhiều cà phê quá nên tôi không ngủ được."}
    ]
   }
  ],
  "dialogue": {
-  "title": "Dọn rác ở bờ biển",
-  "context": "Minh và Yuna là thành viên câu lạc bộ môi trường ở trường đại học. Hai người vừa dọn rác ở bờ biển xong.",
-  "speakers": {
-   "A": {"name": "Yuna", "nameKo": "유나", "gender": "female"},
-   "B": {"name": "Minh", "nameKo": "민", "gender": "male"}
-  },
+  "title": "Việc dồn lại sau chuyến công tác",
+  "context": "Jimin và Huy làm cùng bộ phận. Huy vừa đi công tác về. Buổi tối, Jimin thấy Huy vẫn ngồi ở văn phòng.",
+  "speakers": {"A": {"name": "Jimin", "nameKo": "지민", "gender": "female"}, "B": {"name": "Huy", "nameKo": "후이", "gender": "male"}},
   "lines": [
-   {"speaker": "A", "ko": "민 씨, 오늘 정말 수고했어요. 쓰레기가 이렇게 많을 줄 몰랐지요?", "vi": "Minh ơi, hôm nay vất vả rồi. Bạn không ngờ rác nhiều thế này nhỉ?"},
-   {"speaker": "B", "ko": "네, 바닷가를 보고 놀라지 않을 수 없었어요. 일회용품이 제일 많더라고요.", "vi": "Vâng, nhìn bờ biển mà mình không thể không sửng sốt. Mình thấy đồ dùng một lần là nhiều nhất."},
-   {"speaker": "A", "ko": "맞아요. 사람들에 의해 버려진 쓰레기가 바다 생태계를 위험하게 해요.", "vi": "Đúng vậy. Rác do con người vứt ra khiến hệ sinh thái biển gặp nguy hiểm."},
-   {"speaker": "B", "ko": "작은 플라스틱을 먹이인 줄 알고 먹는 물고기도 있다면서요?", "vi": "Nghe nói có cả loài cá tưởng mảnh nhựa nhỏ là thức ăn nên ăn vào phải không?"},
-   {"speaker": "A", "ko": "네, 정말 심각한 문제예요. 그런데 이렇게 가끔 치우는 것만으로는 부족한 것 같아요.", "vi": "Vâng, vấn đề thật sự nghiêm trọng. Nhưng mình nghĩ chỉ thỉnh thoảng dọn thế này thì không đủ."},
-   {"speaker": "B", "ko": "그럼 우리끼리만 할 게 아니라 다른 학생들에게도 알리는 게 어때요?", "vi": "Vậy đừng chỉ làm với nhau, hay là mình cho các sinh viên khác cùng biết?"},
-   {"speaker": "A", "ko": "좋은 생각이에요! 먼저 학교에서 일회용 컵을 쓰지 말자고 합시다.", "vi": "Ý hay đấy! Trước hết mình kêu gọi không dùng cốc dùng một lần ở trường đi."},
-   {"speaker": "B", "ko": "저도 내일부터 개인 컵을 가지고 다닐게요.", "vi": "Từ ngày mai mình cũng sẽ mang theo cốc cá nhân."},
-   {"speaker": "A", "ko": "좋아요. 환경을 보호하려면 작은 일부터 실천해야지요.", "vi": "Tuyệt. Muốn bảo vệ môi trường thì phải hành động từ việc nhỏ chứ."}
+   {"speaker": "A", "ko": "후이 씨, 아직 퇴근 안 했어요? 어제 출장에서 돌아왔잖아요.", "vi": "Anh Huy, vẫn chưa về à? Hôm qua anh mới đi công tác về mà."},
+   {"speaker": "B", "ko": "네, 그런데 일이 많이 밀려 가지고 오늘도 야근해야 해요.", "vi": "Vâng, nhưng việc dồn lại nhiều quá nên hôm nay tôi cũng phải làm thêm."},
+   {"speaker": "A", "ko": "보고서 마감이 언제예요?", "vi": "Hạn nộp báo cáo là khi nào?"},
+   {"speaker": "B", "ko": "내일이에요. 보고서뿐만 아니라 거래처에 보낼 자료도 만들어야 해요.", "vi": "Ngày mai. Không chỉ báo cáo mà tôi còn phải làm cả tài liệu gửi cho đối tác."},
+   {"speaker": "A", "ko": "정말 바쁘겠네요. 저녁은 먹었어요?", "vi": "Bận thật đấy. Anh ăn tối chưa?"},
+   {"speaker": "B", "ko": "아직요. 이따가 빵을 사 먹든지 라면을 끓여 먹든지 하려고요.", "vi": "Chưa. Lát nữa tôi định mua bánh mì hoặc nấu mì ăn."},
+   {"speaker": "A", "ko": "그럼 제가 편의점에서 김밥을 사 올게요. 자료 만드는 것도 도와줄게요.", "vi": "Vậy để tôi ra cửa hàng tiện lợi mua kimbap về cho. Tôi cũng sẽ giúp anh làm tài liệu."},
+   {"speaker": "B", "ko": "정말요? 지민 씨는 일을 잘할 뿐만 아니라 마음도 따뜻하네요. 고마워요.", "vi": "Thật à? Jimin không những làm việc giỏi mà còn tốt bụng nữa. Cảm ơn nhé."},
+   {"speaker": "A", "ko": "아니에요. 빨리 처리하고 같이 퇴근해요!", "vi": "Có gì đâu. Mình xử lý nhanh rồi cùng về nhé!"}
   ]
  },
  "exercises": [
-  {"id": "s4u9-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "강이 너무 더러워서 ___ 않을 수 없어요.", "sentenceVi": "Con sông bẩn quá nên tôi không thể không lo lắng.", "options": ["걱정하기", "걱정하지", "걱정할", "걱정해서"], "answer": 1, "explanation": "Cấu trúc V-지 않을 수 없다 = không thể không ... → 걱정하지 않을 수 없어요."},
-  {"id": "s4u9-e2", "type": "fill", "skill": "reading", "prompt": "Chọn cụm từ đúng để điền vào chỗ trống.", "sentence": "숲이 사람들___ 파괴되고 있습니다.", "sentenceVi": "Rừng đang bị con người tàn phá.", "options": ["에 비해", "을 위해", "에 의해", "을 비롯해"], "answer": 2, "explanation": "Câu bị động (파괴되다), nêu chủ thể gây ra → N에 의해. 에 비해 = so với, 을 위해 = vì, 을 비롯해 = tiêu biểu là."},
-  {"id": "s4u9-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "빈 병을 ___ 재활용합시다.", "sentenceVi": "Đừng vứt chai rỗng đi mà hãy tái chế.", "options": ["버릴 게 아니라", "버리느라고", "버리자마자", "버린 채로"], "answer": 0, "explanation": "Nói cách kia không hay rồi đề nghị cách khác → V-(으)ㄹ 게 아니라 + -(으)ㅂ시다."},
-  {"id": "s4u9-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "미세 먼지", "vi": "bụi mịn"}, {"ko": "폐수", "vi": "nước thải"}, {"ko": "온실가스", "vi": "khí nhà kính"}, {"ko": "빙하", "vi": "sông băng"}, {"ko": "생태계", "vi": "hệ sinh thái"}], "explanation": "미세 먼지 (bụi mịn), 폐수 (nước thải), 온실가스 (khí nhà kính), 빙하 (băng hà), 생태계 (hệ sinh thái)."},
-  {"id": "s4u9-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "지구가 점점 더워지고 있다. 사람들이 석유와 석탄을 많이 써서 온실가스가 늘었기 때문이다. 지구 온난화로 인해 빙하가 녹고 해수면도 높아진다. 얼음 위에서 사는 북극곰은 살 곳을 잃고 있다. 바다와 가까운 낮은 땅도 점점 위험해진다. 이제 우리는 생활 습관을 바꾸지 않을 수 없다.", "passageVi": "Trái Đất đang nóng dần lên. Đó là vì con người dùng nhiều dầu mỏ và than đá khiến khí nhà kính tăng lên. Do Trái Đất nóng lên, sông băng tan ra và mực nước biển cũng dâng cao. Gấu Bắc Cực sống trên băng đang mất nơi sinh sống. Những vùng đất thấp gần biển cũng ngày càng nguy hiểm. Giờ đây chúng ta không thể không thay đổi thói quen sinh hoạt.", "question": "Theo đoạn văn, vì sao khí nhà kính tăng lên?", "options": ["Vì băng tan", "Vì mực nước biển dâng", "Vì gấu Bắc Cực mất nơi ở", "Vì con người dùng nhiều dầu mỏ và than đá"], "answer": 3, "explanation": "“사람들이 석유와 석탄을 많이 써서 온실가스가 늘었기 때문이다”. Băng tan và nước biển dâng là kết quả, không phải nguyên nhân."},
-  {"id": "s4u9-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "우리 학교 앞 카페는 개인 컵을 가지고 오는 손님에게 커피를 조금 싸게 판다. 처음에는 개인 컵을 쓰는 사람이 별로 없었다. 무겁고 씻기도 귀찮기 때문이다. 그런데 카페 주인이 학생들에게 예쁜 컵을 선물하는 행사를 했다. 그 후로 개인 컵을 쓰는 학생이 많이 늘었다. 카페에서 나오는 쓰레기도 반으로 줄었다고 한다.", "passageVi": "Quán cà phê trước trường tôi bán cà phê rẻ hơn một chút cho khách mang cốc cá nhân. Lúc đầu ít người dùng cốc cá nhân, vì vừa nặng vừa ngại rửa. Nhưng rồi chủ quán tổ chức sự kiện tặng cốc đẹp cho sinh viên. Từ đó, số sinh viên dùng cốc cá nhân tăng lên nhiều. Nghe nói rác thải từ quán cũng giảm còn một nửa.", "question": "Điều gì khiến nhiều sinh viên bắt đầu dùng cốc cá nhân?", "options": ["Nhà trường cấm cốc dùng một lần", "Quán tặng cốc đẹp cho sinh viên", "Quán tăng giá cà phê", "Quán nhận rửa cốc miễn phí"], "answer": 1, "explanation": "“예쁜 컵을 선물하는 행사를 했다. 그 후로 개인 컵을 쓰는 학생이 많이 늘었다” → nhờ sự kiện tặng cốc."},
-  {"id": "s4u9-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "쓰레기를 줄이지 않을 수 없어요.", "voice": "male", "options": ["Không thể giảm rác được.", "Không cần phải giảm rác.", "Nhất định phải giảm rác.", "Rác đã giảm rồi."], "answer": 2, "explanation": "Hai lần phủ định = khẳng định: 줄이지 않을 수 없다 = không thể không giảm, tức là phải giảm."},
-  {"id": "s4u9-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu nói và chọn lời khuyên phù hợp.", "audio": "새 가방을 샀는데 헌 가방은 그냥 버리려고 해요.", "voice": "female", "options": ["버릴 게 아니라 필요한 친구에게 주세요.", "미세 먼지가 심하니까 마스크를 쓰세요.", "물을 낭비하지 마세요.", "빙하가 녹고 있어요."], "answer": 0, "explanation": "Người nói định vứt túi cũ → khuyên “đừng vứt mà hãy cho người bạn cần” (버릴 게 아니라)."},
-  {"id": "s4u9-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "말만 할 게 아니라 오늘부터 실천해 봅시다.", "voice": "female", "words": ["말만", "할", "게", "아니라", "오늘부터", "실천해", "봅시다."], "translation": "Đừng chỉ nói suông, hãy cùng hành động từ hôm nay.", "explanation": "말만 할 게 아니라 = đừng chỉ nói; vế sau là lời rủ -(으)ㅂ시다."},
-  {"id": "s4u9-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "이 강은 공장 폐수에 의해 오염되었습니다.", "voice": "male", "words": ["이", "강은", "공장", "폐수에", "의해", "오염되었습니다."], "translation": "Con sông này đã bị ô nhiễm bởi nước thải nhà máy.", "explanation": "폐수에 의해 + 오염되다 (bị ô nhiễm): câu bị động nêu tác nhân."}
+  {"id": "s4u9-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "우리 회사는 월급이 ___ 뿐만 아니라 휴가도 길어요.", "sentenceVi": "Công ty tôi không những lương cao mà kỳ nghỉ cũng dài.", "options": ["많은", "많는", "많을", "많다"], "answer": 2, "explanation": "Trước 뿐만 아니라, động từ và tính từ chia dạng -(으)ㄹ: 많다 → 많을 뿐만 아니라."},
+  {"id": "s4u9-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "질문이 있으면 저한테 전화를 ___ 이메일을 보내든지 하세요.", "sentenceVi": "Nếu có câu hỏi, hãy gọi điện hoặc gửi email cho tôi.", "options": ["하든지", "하던지", "하지만", "하니까"], "answer": 0, "explanation": "Đưa ra hai cách, chọn cái nào cũng được → V-든지 V-든지 하다. Viết 든, không viết 던 (던 nói về quá khứ)."},
+  {"id": "s4u9-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "아침에 길이 너무 ___ 가지고 회의에 늦었어요.", "sentenceVi": "Sáng nay đường tắc quá nên tôi đến họp muộn.", "options": ["막혔어", "막히고", "막힌", "막혀"], "answer": 3, "explanation": "V/A-아/어 가지고, không chia quá khứ trước 가지고: 막히다 → 막혀 가지고."},
+  {"id": "s4u9-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "야근", "vi": "làm thêm buổi tối"}, {"ko": "회식", "vi": "liên hoan công ty"}, {"ko": "출장", "vi": "chuyến công tác"}, {"ko": "결재", "vi": "sự phê duyệt"}, {"ko": "마감", "vi": "hạn chót"}], "explanation": "야근 (làm thêm buổi tối), 회식 (liên hoan), 출장 (công tác), 결재 (phê duyệt), 마감 (hạn chót)."},
+  {"id": "s4u9-e5", "type": "reading", "skill": "reading", "prompt": "Đọc thư điện tử và trả lời câu hỏi.", "passage": "안녕하세요, 김 과장님. 영업부 후이입니다. 바쁘신데 갑자기 연락드려서 죄송합니다. 다음 주 화요일 회의를 수요일로 바꿀 수 있을까요? 화요일에 거래처 손님이 오셔서 제가 공항에 나가야 합니다. 회의 자료는 월요일까지 보내 드리겠습니다. 확인하시고 답장 부탁드립니다.", "passageVi": "Chào trưởng phòng Kim. Tôi là Huy, phòng kinh doanh. Chị đang bận mà tôi lại đột ngột liên lạc, mong chị thông cảm. Cuộc họp thứ Ba tuần sau có thể đổi sang thứ Tư được không ạ? Thứ Ba có khách bên đối tác đến nên tôi phải ra sân bay. Tài liệu họp tôi sẽ gửi chậm nhất là thứ Hai. Mong chị xem và phản hồi giúp.", "question": "Huy viết thư này để làm gì?", "options": ["Xin nghỉ phép", "Mời trưởng phòng đi liên hoan", "Xin đổi ngày họp", "Báo tin thôi việc"], "answer": 2, "explanation": "“화요일 회의를 수요일로 바꿀 수 있을까요?” → xin đổi lịch họp từ thứ Ba sang thứ Tư."},
+  {"id": "s4u9-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "나는 올해 한국 회사에 입사했다. 처음에는 상사의 눈치가 보여서 일이 끝나도 퇴근하지 못했다. 그런데 어느 날 부장님이 나를 부르셨다. 나는 내가 실수한 줄 알고 걱정했다. 부장님은 일이 끝나면 먼저 가도 된다고 하셨다. 부장님은 일을 잘하실 뿐만 아니라 마음도 넓은 분이다. 그날부터 나는 마음 편하게 근무하고 있다.", "passageVi": "Năm nay tôi vào làm ở một công ty Hàn Quốc. Lúc đầu, vì dè chừng cấp trên nên xong việc rồi tôi cũng không về được. Nhưng một hôm, trưởng bộ phận gọi tôi. Tôi lo vì tưởng mình mắc lỗi. Ông bảo xong việc thì cứ về trước cũng được. Ông không những làm việc giỏi mà còn rộng lượng. Từ hôm đó tôi làm việc rất thoải mái.", "question": "Trưởng bộ phận gọi người viết để nói gì?", "options": ["Xong việc thì có thể về trước", "Hôm nay phải làm thêm", "Báo cáo có lỗi", "Được thăng chức"], "answer": 0, "explanation": "“일이 끝나면 먼저 가도 된다고 하셨다” → xong việc thì về trước được."},
+  {"id": "s4u9-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "그 직원은 일을 빨리 처리할 뿐만 아니라 실수도 거의 없어요.", "voice": "female", "options": ["Nhân viên đó làm nhanh nhưng hay mắc lỗi.", "Nhân viên đó làm chậm nhưng cẩn thận.", "Nhân viên đó vừa chậm vừa hay mắc lỗi.", "Nhân viên đó không những làm nhanh mà còn hầu như không mắc lỗi."], "answer": 3, "explanation": "빨리 처리할 뿐만 아니라 = không những xử lý nhanh; 실수도 거의 없어요 = mà còn hầu như không có lỗi."},
+  {"id": "s4u9-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "어제 회식에 왜 안 왔어요?", "voice": "male", "options": ["회식은 일곱 시에 시작해요.", "몸이 안 좋아 가지고 일찍 집에 갔어요.", "네, 보고서를 벌써 냈어요.", "다음 달에 출장을 가요."], "answer": 1, "explanation": "Hỏi lý do vắng mặt → nêu nguyên nhân bằng -아/어 가지고: 몸이 안 좋아 가지고 (vì người không khỏe)."},
+  {"id": "s4u9-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "전화를 하든지 이메일을 보내든지 빨리 연락하세요.", "voice": "female", "words": ["전화를", "하든지", "이메일을", "보내든지", "빨리", "연락하세요."], "translation": "Dù gọi điện hay gửi email, hãy liên lạc nhanh lên.", "explanation": "V-든지 V-든지: cách nào cũng được, miễn là liên lạc nhanh."},
+  {"id": "s4u9-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "일이 많이 밀려 가지고 주말에도 근무했어요.", "voice": "male", "words": ["일이", "많이", "밀려", "가지고", "주말에도", "근무했어요."], "translation": "Việc dồn lại nhiều quá nên cuối tuần tôi cũng phải đi làm.", "explanation": "밀리다 → 밀려 가지고 nêu nguyên nhân trong văn nói."}
  ]
 }

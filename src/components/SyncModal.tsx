@@ -1,6 +1,9 @@
-import { useState } from 'react';
-import { Cloud, CheckCircle2, AlertCircle, RefreshCw, LogOut, User, KeyRound, X } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { LogOut, RefreshCw, X } from 'lucide-react';
 import { progressStore, useProgress } from '../services/progress';
+
+const FIELD =
+  'mt-1.5 h-12 w-full rounded-xl border border-line bg-white px-4 text-base outline-none transition-colors focus:border-brand-500 focus:ring-2 focus:ring-brand-100';
 
 export function SyncModal({ onClose }: { onClose: () => void }) {
   const { progress, sync } = useProgress();
@@ -8,6 +11,12 @@ export function SyncModal({ onClose }: { onClose: () => void }) {
   const [pin, setPin] = useState('');
   const [busy, setBusy] = useState(false);
   const [feedback, setFeedback] = useState<{ ok: boolean; text: string } | null>(null);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -20,115 +29,108 @@ export function SyncModal({ onClose }: { onClose: () => void }) {
   };
 
   return (
-    <div
-      className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4"
-      onClick={onClose}
-    >
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/40 sm:items-center sm:p-4" onClick={onClose}>
       <div
-        className="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-100 animate-pop"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="sync-title"
+        className="max-h-full w-full animate-pop overflow-y-auto rounded-t-3xl bg-white p-6 sm:max-w-md sm:rounded-3xl sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-start justify-between mb-4">
-          <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center">
-              <Cloud className="w-6 h-6" />
-            </div>
-            <div>
-              <h3 className="font-bold text-lg text-slate-900">Đồng bộ tài khoản nhanh</h3>
-              <p className="text-xs text-slate-500">Cloudflare D1 + LocalStorage (0ms)</p>
-            </div>
-          </div>
-          <button onClick={onClose} className="p-1.5 rounded-full hover:bg-slate-100 text-slate-400">
-            <X className="w-5 h-5" />
+        <div className="flex items-start justify-between gap-3">
+          <h2 id="sync-title" className="text-xl font-bold tracking-tight">
+            Đồng bộ tiến độ
+          </h2>
+          <button
+            onClick={onClose}
+            aria-label="Đóng"
+            className="-mr-2 -mt-2 grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-brand-50"
+          >
+            <X className="h-5 w-5" />
           </button>
         </div>
 
-        <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-          Chỉ cần nhập <b>Tên học viên</b> và <b>Mã PIN 4 số</b> để lưu hoặc khôi phục chuỗi Streak 🔥 và tiến độ bài học trên mọi thiết bị. Nếu tên chưa tồn tại, hệ thống sẽ tự tạo mới.
-        </p>
-
-        {progress.username && (
-          <div className="mb-4 p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-between">
-            <div className="text-sm">
-              <div className="font-semibold text-emerald-900">Đang kết nối: @{progress.username}</div>
-              <div className="text-xs text-emerald-700">
-                {sync.message || (progress.lastSyncedAt ? `Đồng bộ lúc ${new Date(progress.lastSyncedAt).toLocaleTimeString('vi-VN')}` : 'Đã liên kết')}
+        {progress.username ? (
+          <div className="mt-3 flex items-center justify-between gap-3 rounded-xl bg-brand-50 py-3 pl-4 pr-2">
+            <div className="min-w-0 text-sm">
+              <div className="truncate font-semibold">{progress.username}</div>
+              <div className="text-ink-mute">
+                {sync.message ||
+                  (progress.lastSyncedAt
+                    ? `Đồng bộ lúc ${new Date(progress.lastSyncedAt).toLocaleTimeString('vi-VN')}`
+                    : 'Đã liên kết')}
               </div>
             </div>
-            <div className="flex items-center gap-1.5">
+            <div className="flex shrink-0">
               <button
                 type="button"
                 onClick={() => void progressStore.syncNow()}
                 title="Đồng bộ ngay"
-                className="p-2 rounded-xl bg-white text-emerald-700 hover:bg-emerald-100 border border-emerald-200"
+                aria-label="Đồng bộ ngay"
+                className="grid h-11 w-11 place-items-center rounded-full text-brand-700 hover:bg-white"
               >
-                <RefreshCw className={`w-4 h-4 ${sync.status === 'syncing' ? 'animate-spin' : ''}`} />
+                <RefreshCw className={`h-5 w-5 ${sync.status === 'syncing' ? 'animate-spin' : ''}`} />
               </button>
               <button
                 type="button"
                 onClick={() => progressStore.logout()}
-                title="Ngắt kết nối tài khoản trên thiết bị này"
-                className="p-2 rounded-xl bg-white text-rose-600 hover:bg-rose-50 border border-rose-200"
+                title="Thoát tài khoản trên máy này"
+                aria-label="Thoát tài khoản trên máy này"
+                className="grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-white hover:text-rose-700"
               >
-                <LogOut className="w-4 h-4" />
+                <LogOut className="h-5 w-5" />
               </button>
             </div>
           </div>
+        ) : (
+          <p className="mt-2 text-base leading-relaxed text-ink-soft">
+            Nhập cùng tên và mã PIN trên máy nào thì máy đó có đủ tiến độ. Tên chưa có sẽ được tạo mới.
+          </p>
         )}
 
-        <form onSubmit={submit} className="space-y-3">
-          <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Tên học viên (Username)</label>
-            <div className="relative">
-              <User className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
-              <input
-                required
-                value={username}
-                onChange={(e) => setUsername(e.target.value)}
-                placeholder="vd: minh_anh"
-                minLength={2}
-                maxLength={30}
-                className="w-full pl-10 pr-3 py-2.5 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 outline-none text-sm"
-              />
-            </div>
-          </div>
-
-          <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Mã PIN (4 chữ số)</label>
-            <div className="relative">
-              <KeyRound className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
-              <input
-                required
-                type="password"
-                inputMode="numeric"
-                pattern="\d{4}"
-                maxLength={4}
-                value={pin}
-                onChange={(e) => setPin(e.target.value.replace(/\D/g, '').slice(0, 4))}
-                placeholder="••••"
-                className="w-full pl-10 pr-3 py-2.5 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 outline-none text-sm tracking-widest font-mono"
-              />
-            </div>
-          </div>
+        <form onSubmit={submit} className="mt-5 space-y-4">
+          <label className="block text-sm font-medium">
+            Tên của bạn
+            <input
+              required
+              value={username}
+              onChange={(e) => setUsername(e.target.value)}
+              placeholder="minh_anh"
+              autoComplete="username"
+              minLength={2}
+              maxLength={30}
+              className={FIELD}
+            />
+          </label>
+          <label className="block text-sm font-medium">
+            Mã PIN 4 số
+            <input
+              required
+              type="password"
+              inputMode="numeric"
+              pattern="\d{4}"
+              maxLength={4}
+              value={pin}
+              onChange={(e) => setPin(e.target.value.replace(/\D/g, '').slice(0, 4))}
+              placeholder="••••"
+              className={`${FIELD} tracking-[0.4em]`}
+            />
+          </label>
 
           {feedback && (
-            <div
-              className={`p-3 rounded-xl text-xs font-medium flex items-center gap-2 ${
-                feedback.ok ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-rose-50 text-rose-700 border border-rose-200'
-              }`}
-            >
-              {feedback.ok ? <CheckCircle2 className="w-4 h-4 shrink-0" /> : <AlertCircle className="w-4 h-4 shrink-0" />}
-              <span>{feedback.text}</span>
-            </div>
+            <p role="status" className={`text-sm font-medium ${feedback.ok ? 'text-brand-700' : 'text-rose-700'}`}>
+              {feedback.text}
+            </p>
           )}
 
-          <button
-            type="submit"
-            disabled={busy || pin.length !== 4 || username.trim().length < 2}
-            className="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 disabled:bg-slate-200 disabled:text-slate-400 text-white font-semibold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-brand-500/20"
-          >
-            {busy ? <RefreshCw className="w-4 h-4 animate-spin" /> : <Cloud className="w-4 h-4" />}
-            <span>{progress.username ? 'Đồng bộ / Đổi tài khoản' : 'Lưu & Đồng bộ đám mây'}</span>
+          <button type="submit" disabled={busy || pin.length !== 4 || username.trim().length < 2} className="btn-primary w-full">
+            {busy ? (
+              <RefreshCw className="h-4 w-4 animate-spin" />
+            ) : progress.username ? (
+              'Đồng bộ hoặc đổi tài khoản'
+            ) : (
+              'Lưu và đồng bộ'
+            )}
           </button>
         </form>
       </div>

@@ -32,7 +32,7 @@
    {"ko": "에어컨을 설치할 줄 아세요?", "vi": "Anh có biết lắp điều hòa không ạ?"},
    {"ko": "동생은 김치찌개를 끓일 줄 알아요.", "vi": "Em tôi biết nấu canh kim chi."}
   ]},
-  {"pattern": "V-기 바라다", "meaning": "mong (ai đó) …, xin hãy …", "explanation": "Diễn tả mong muốn một việc sẽ xảy ra, thường là mong cho người khác. Dạng -기 바랍니다 rất hay gặp trong thông báo, thư từ, lời chúc trang trọng và mang nghĩa “xin hãy …”. So với -았/었으면 좋겠다 (ước, mong, dùng nhiều khi nói chuyện), -기 바라다 trang trọng hơn. Có thể thêm 를: -기를 바랍니다. Dạng chuẩn khi chia là 바라요, không phải 바래요, dù người Hàn hay nói sai như vậy.", "rules": [
+  {"pattern": "V-기 바라다", "meaning": "mong (ai đó) …, xin hãy …", "explanation": "Diễn tả mong muốn một việc sẽ xảy ra, thường là mong cho người khác. Dạng -기 바랍니다 rất hay gặp trong thông báo, thư từ, lời chúc trang trọng và mang nghĩa “xin hãy …”. So với -(으)면 좋겠다 (ước, mong, dùng nhiều khi nói chuyện), -기 바라다 trang trọng hơn. Có thể thêm 를: -기를 바랍니다. Dạng chuẩn khi chia là 바라요, không phải 바래요, dù người Hàn hay nói sai như vậy.", "rules": [
    {"condition": "Động từ có hay không có patchim", "form": "V + 기 바라다", "sample": "오다 → 오기 바랍니다, 찾다 → 찾기 바랍니다"},
    {"condition": "Kính ngữ", "form": "V + (으)시기 바라다", "sample": "확인하다 → 확인하시기 바랍니다, 앉다 → 앉으시기 바랍니다"},
    {"condition": "Phủ định", "form": "V + 지 않기 바라다", "sample": "늦다 → 늦지 않기 바랍니다"}

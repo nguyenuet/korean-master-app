@@ -89,14 +89,14 @@
   "speakers": {"A": {"name": "Su-jin", "nameKo": "수진", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
   "lines": [
    {"speaker": "A", "ko": "남 씨, 사진 동아리 게시판 봤어요?", "vi": "Nam ơi, bạn xem bảng tin của câu lạc bộ ảnh chưa?"},
-   {"speaker": "B", "ko": "아니요, 아직 못 봤어요. 뭐라고 쓰여 있어요?", "vi": "Chưa, tôi vẫn chưa xem. Trên đó viết gì thế?"},
-   {"speaker": "A", "ko": "‘이번 주 토요일 모임 없음’이라고 쓰여 있어요.", "vi": "Trên đó viết “Thứ Bảy tuần này không có buổi họp”."},
+   {"speaker": "B", "ko": "아니요, 아직 못 봤어요. 새 글이 있어요?", "vi": "Chưa, tôi vẫn chưa xem. Có bài mới à?"},
+   {"speaker": "A", "ko": "네, 회장님이 ‘이번 주 토요일 모임 없음’이라고 쓰셨어요.", "vi": "Ừ, chủ tịch câu lạc bộ viết là “Thứ Bảy tuần này không có buổi họp”."},
    {"speaker": "B", "ko": "그래요? 그럼 사진 파일은 언제 줘야 해요?", "vi": "Thế à? Vậy bao giờ phải đưa tệp ảnh?"},
-   {"speaker": "A", "ko": "회장님이 금요일까지 홈페이지에 올리라고 하셨어요.", "vi": "Chủ tịch câu lạc bộ bảo đăng lên trang chủ trước hết thứ Sáu."},
+   {"speaker": "A", "ko": "금요일까지 홈페이지에 올리라고 하셨어요.", "vi": "Anh ấy bảo đăng lên trang chủ trước hết thứ Sáu."},
    {"speaker": "B", "ko": "큰일 났네요. 비밀번호를 잊어버려서 홈페이지에 접속할 수 없어요.", "vi": "Gay rồi. Tôi quên mật khẩu nên không truy cập vào trang chủ được."},
    {"speaker": "A", "ko": "그럼 이메일 주소를 입력하고 새 비밀번호를 만들면 돼요.", "vi": "Thế thì nhập địa chỉ email rồi tạo mật khẩu mới là được."},
    {"speaker": "B", "ko": "고마워요. 참, 지우 씨가 토요일에 다 같이 영화를 보자고 했어요. 수진 씨도 갈래요?", "vi": "Cảm ơn bạn. À, Ji-u rủ mọi người thứ Bảy cùng đi xem phim. Su-jin cũng đi chứ?"},
-   {"speaker": "A", "ko": "좋아요. 재미있는 영화가 있는지 제가 검색해 볼게요.", "vi": "Được đấy. Để tôi tìm thử xem có phim nào hay không."}
+   {"speaker": "A", "ko": "좋아요. 재미있는 영화를 제가 검색해 볼게요.", "vi": "Được đấy. Để tôi tìm thử phim nào hay trên mạng."}
   ]
  },
  "exercises": [

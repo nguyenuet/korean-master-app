@@ -4,6 +4,63 @@
 
 @layer base {
   html {
-    font-family: 'Be Vietnam Pro', 'Noto Sans KR', system-ui, sans-serif;
+    font-family: 'Be Vietnam Pro', 'Pretendard Variable', system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    /* Korean wraps between words, not inside them */
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-brand-500;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-line bg-white shadow-card;
+  }
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-5 text-sm font-semibold transition-colors disabled:pointer-events-none disabled:opacity-40;
+  }
+  .btn-primary {
+    @apply btn bg-brand-600 text-white hover:bg-brand-700;
+  }
+  .btn-quiet {
+    @apply btn border border-line bg-white text-ink hover:border-brand-300 hover:bg-brand-50;
+  }
+  .seg {
+    @apply inline-flex rounded-xl bg-ink/5 p-1 text-sm font-medium;
+  }
+  .seg button {
+    @apply inline-flex min-h-[36px] items-center gap-1.5 rounded-lg px-3 text-ink-soft transition-colors hover:text-ink;
+  }
+  .seg button[aria-pressed='true'] {
+    @apply bg-white text-brand-700 shadow-sm;
+  }
+  /* Flashcard */
+  .flip {
+    perspective: 1400px;
+  }
+  .flip-inner {
+    @apply relative grid transition-transform duration-500;
+    transform-style: preserve-3d;
+  }
+  .flip-inner > * {
+    grid-area: 1 / 1;
+    backface-visibility: hidden;
+  }
+  .flip-inner > :last-child,
+  .flipped {
+    transform: rotateY(180deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

@@ -1,110 +1,38 @@
 {
  "vocab": [
-  {"ko":"날씨","vi":"thời tiết","roman":"nalssi","note":"Hỏi thời tiết: 날씨가 어때요?","example":"오늘 날씨가 좋아요.","exampleVi":"Hôm nay thời tiết đẹp."},
-  {"ko":"계절","vi":"mùa","roman":"gyejeol","note":"Gốc Hán: 季節 (quý tiết). 사계절 = bốn mùa.","example":"무슨 계절을 좋아해요?","exampleVi":"Bạn thích mùa nào?"},
-  {"ko":"봄","vi":"mùa xuân","roman":"bom","example":"봄에 공원에서 산책해요.","exampleVi":"Mùa xuân tôi đi dạo ở công viên."},
-  {"ko":"여름","vi":"mùa hè","roman":"yeoreum","example":"여름에 냉면을 많이 먹어요.","exampleVi":"Mùa hè tôi ăn nhiều mì lạnh."},
-  {"ko":"가을","vi":"mùa thu","roman":"gaeul","example":"저는 가을을 좋아해요.","exampleVi":"Tôi thích mùa thu."},
-  {"ko":"겨울","vi":"mùa đông","roman":"gyeoul","example":"한국은 겨울에 눈이 와요.","exampleVi":"Hàn Quốc có tuyết rơi vào mùa đông."},
-  {"ko":"비","vi":"mưa","roman":"bi","note":"Mưa rơi: 비가 오다.","example":"지금 비가 와요.","exampleVi":"Bây giờ trời đang mưa."},
-  {"ko":"눈","vi":"tuyết","roman":"nun","note":"Tuyết rơi: 눈이 오다. 눈 còn có nghĩa là “mắt”.","example":"어제 눈이 왔어요.","exampleVi":"Hôm qua tuyết đã rơi."},
-  {"ko":"바람","vi":"gió","roman":"baram","example":"오늘은 바람이 많이 불어요.","exampleVi":"Hôm nay gió thổi nhiều."},
-  {"ko":"불다","vi":"thổi (gió)","roman":"bulda","note":"Dạng 어요: 불어요 [부러요]. Có gió: 바람이 불다.","example":"밤에 바람이 불었어요.","exampleVi":"Ban đêm gió đã thổi."},
-  {"ko":"덥다","vi":"nóng (thời tiết)","roman":"deopda","note":"[덥따]. Bất quy tắc ㅂ: 더워요.","example":"여름은 아주 더워요.","exampleVi":"Mùa hè rất nóng."},
-  {"ko":"춥다","vi":"lạnh (thời tiết)","roman":"chupda","note":"[춥따]. Bất quy tắc ㅂ: 추워요.","example":"오늘은 추워요.","exampleVi":"Hôm nay trời lạnh."},
-  {"ko":"따뜻하다","vi":"ấm áp","roman":"ttatteutada","note":"[따뜨타다] – ㅅ (đọc ㄷ) + ㅎ bật hơi thành ㅌ.","example":"봄은 따뜻해요.","exampleVi":"Mùa xuân ấm áp."},
-  {"ko":"시원하다","vi":"mát mẻ","roman":"siwonhada","example":"바람이 시원해요.","exampleVi":"Gió mát."},
-  {"ko":"맑다","vi":"trong xanh, quang đãng","roman":"makda","note":"[막따]. Dạng 아요: 맑아요 [말가요].","example":"오늘은 날씨가 맑아요.","exampleVi":"Hôm nay trời quang đãng."},
-  {"ko":"흐리다","vi":"âm u, nhiều mây","roman":"heurida","note":"Dạng 어요: 흐려요.","example":"오전에 흐렸어요.","exampleVi":"Buổi sáng trời đã âm u."}
+  {"ko": "가족", "vi": "gia đình", "roman": "gajok", "note": "Gốc Hán: 家族 (gia tộc). 가족이 [가조기].", "example": "우리 가족은 다섯 명이에요.", "exampleVi": "Gia đình tôi có năm người."},
+  {"ko": "할아버지", "vi": "ông", "roman": "harabeoji", "note": "[하라버지] – nối âm.", "example": "할아버지께서는 공원에서 산책하세요.", "exampleVi": "Ông tôi đi dạo ở công viên."},
+  {"ko": "할머니", "vi": "bà", "roman": "halmeoni", "example": "할머니께서는 요리를 좋아하세요.", "exampleVi": "Bà tôi thích nấu ăn."},
+  {"ko": "부모님", "vi": "bố mẹ", "roman": "bumonim", "note": "부모 = phụ mẫu (父母), 님 là tiếng tôn kính.", "example": "부모님께서는 하노이에 계세요.", "exampleVi": "Bố mẹ tôi ở Hà Nội."},
+  {"ko": "아버지", "vi": "bố, cha", "roman": "abeoji", "note": "Trong nhà, gọi thân mật là 아빠.", "example": "아버지께서는 의사세요.", "exampleVi": "Bố tôi là bác sĩ."},
+  {"ko": "어머니", "vi": "mẹ", "roman": "eomeoni", "note": "Trong nhà, gọi thân mật là 엄마.", "example": "어머니께서 시장에 가셨어요.", "exampleVi": "Mẹ tôi đã đi chợ."},
+  {"ko": "형", "vi": "anh trai (em trai gọi)", "roman": "hyeong", "note": "Chỉ nam giới dùng để gọi anh trai.", "example": "형은 회사에서 일해요.", "exampleVi": "Anh trai tôi làm việc ở công ty."},
+  {"ko": "오빠", "vi": "anh trai (em gái gọi)", "roman": "oppa", "note": "Chỉ nữ giới dùng để gọi anh trai.", "example": "오빠는 영화를 좋아해요.", "exampleVi": "Anh trai tôi thích phim."},
+  {"ko": "누나", "vi": "chị gái (em trai gọi)", "roman": "nuna", "note": "Chỉ nam giới dùng để gọi chị gái.", "example": "누나는 선생님이에요.", "exampleVi": "Chị gái tôi là giáo viên."},
+  {"ko": "언니", "vi": "chị gái (em gái gọi)", "roman": "eonni", "note": "Chỉ nữ giới dùng để gọi chị gái.", "example": "언니하고 같이 쇼핑했어요.", "exampleVi": "Tôi đã đi mua sắm cùng chị gái."},
+  {"ko": "동생", "vi": "em (trai hoặc gái)", "roman": "dongsaeng", "note": "Em trai: 남동생, em gái: 여동생.", "example": "동생은 학생이에요.", "exampleVi": "Em tôi là học sinh."},
+  {"ko": "연세", "vi": "tuổi (kính ngữ)", "roman": "yeonse", "note": "Kính ngữ của 나이. Số tuổi: 예순 (60), 일흔 (70), 여든 (80).", "example": "할머니께서는 연세가 많으세요.", "exampleVi": "Bà tôi nhiều tuổi rồi."},
+  {"ko": "성함", "vi": "tên, quý danh (kính ngữ)", "roman": "seongham", "note": "Kính ngữ của 이름. Gốc Hán: 姓銜 (tính hàm).", "example": "성함이 어떻게 되세요?", "exampleVi": "Xin hỏi quý danh của ông/bà là gì ạ?"},
+  {"ko": "계시다", "vi": "ở, có mặt (kính ngữ)", "roman": "gyesida", "note": "Kính ngữ của 있다. Thường đọc [게시다]. Dạng 어요: 계세요.", "example": "선생님은 지금 교실에 계세요.", "exampleVi": "Bây giờ thầy giáo đang ở lớp học."},
+  {"ko": "드시다", "vi": "ăn, uống (kính ngữ)", "roman": "deusida", "note": "Kính ngữ của 먹다, 마시다. Dạng 어요: 드세요.", "example": "아버지께서는 아침에 커피를 드세요.", "exampleVi": "Buổi sáng bố tôi uống cà phê."},
+  {"ko": "주무시다", "vi": "ngủ (kính ngữ)", "roman": "jumusida", "note": "Kính ngữ của 자다. Dạng 어요: 주무세요.", "example": "할아버지께서 방에서 주무세요.", "exampleVi": "Ông tôi đang ngủ trong phòng."}
  ],
  "grammar": [
-  {
-   "pattern":"Bất quy tắc ㅂ",
-   "meaning":"Thân từ có patchim ㅂ đổi ㅂ thành 우",
-   "explanation":"Nhiều tính từ và một số động từ có thân kết thúc bằng ㅂ biến đổi khi gặp đuôi bắt đầu bằng nguyên âm: ㅂ thành 우. Vì vậy 덥 + 어요 → 더우 + 어요 → 더워요. Trước đuôi bắt đầu bằng phụ âm như -고, -지만, -습니다, ㅂ giữ nguyên: 덥고, 덥습니다. Riêng 돕다 (giúp) đổi thành 오 trước 아요: 도와요. Không phải từ nào có ㅂ cũng bất quy tắc: 입다 (mặc), 좁다 (chật) chia bình thường là 입어요, 좁아요.",
-   "rules":[
-    {"condition":"ㅂ + đuôi bắt đầu bằng 아/어","form":"ㅂ → 우 + 어요 = 워요","sample":"춥다 → 추워요, 맵다 (cay) → 매워요, 어렵다 (khó) → 어려웠어요"},
-    {"condition":"ㅂ + đuôi bắt đầu bằng 으","form":"ㅂ → 우, 으 mất","sample":"춥다 + (으)ㄹ까요? → 추울까요?"},
-    {"condition":"ㅂ + đuôi bắt đầu bằng phụ âm","form":"giữ nguyên ㅂ","sample":"덥다 → 덥고, 덥지만, 덥습니다"},
-    {"condition":"Từ có ㅂ nhưng chia bình thường","form":"입다, 좁다...","sample":"입다 → 입어요, 좁다 → 좁아요"}
-   ],
-   "mistakes":[
-    "Không đổi ㅂ: ❌ 덥어요 → ✅ 더워요.",
-    "Đổi ㅂ trước phụ âm: ❌ 더우고 → ✅ 덥고 (ㅂ chỉ đổi trước nguyên âm).",
-    "Áp dụng cho từ có quy tắc: ❌ 방이 조워요 → ✅ 방이 좁아요 (phòng chật)."
-   ],
-   "examples":[
-    {"ko":"오늘은 안 추워요.","vi":"Hôm nay trời không lạnh."},
-    {"ko":"김치찌개가 매워요.","vi":"Canh kim chi cay."},
-    {"ko":"시험이 어려웠어요.","vi":"Bài thi đã khó."}
-   ]
-  },
-  {
-   "pattern":"V/A-고",
-   "meaning":"Và, rồi (nối hai vế câu)",
-   "explanation":"-고 nối hai động từ, tính từ hoặc hai câu, nghĩa là “và”. Nó dùng để liệt kê đặc điểm, sự việc ngang hàng (싸고 맛있어요) hoặc kể việc làm lần lượt (숙제를 하고 자요). -고 gắn thẳng vào thân từ, không phụ thuộc patchim. Thì thường chỉ chia ở vế cuối: 밥을 먹고 커피를 마셨어요. So với 와/과, 하고 đã học ở bài 7: các tiểu từ đó nối danh từ, còn -고 nối động từ, tính từ. Danh từ + 이다 dùng N(이)고.",
-   "rules":[
-    {"condition":"Động từ, tính từ (có hay không có patchim)","form":"V/A + 고","sample":"맑다 → 맑고, 시원하다 → 시원하고, 먹다 → 먹고"},
-    {"condition":"Danh từ + 이다","form":"N이고 / N고","sample":"학생 → 학생이고, 의사 → 의사고"},
-    {"condition":"Câu ở quá khứ","form":"V고 ... V-았/었어요","sample":"청소하고 쉬었어요."}
-   ],
-   "mistakes":[
-    "Chia đuôi 아요/어요 rồi mới thêm 고: ❌ 싸요고 맛있어요 → ✅ 싸고 맛있어요.",
-    "Dùng 하고 (nối danh từ) cho tính từ: ❌ 덥하고 비가 와요 → ✅ 덥고 비가 와요.",
-    "Dùng -고 để nối hai danh từ: ❌ 빵고 우유 → ✅ 빵하고 우유."
-   ],
-   "examples":[
-    {"ko":"가을은 맑고 시원해요.","vi":"Mùa thu quang đãng và mát mẻ."},
-    {"ko":"어제는 비가 오고 바람이 불었어요.","vi":"Hôm qua trời mưa và có gió."},
-    {"ko":"저는 저녁을 먹고 산책해요.","vi":"Tôi ăn tối rồi đi dạo."}
-   ]
-  },
-  {
-   "pattern":"V/A-지만",
-   "meaning":"Nhưng, tuy ... nhưng",
-   "explanation":"-지만 nối hai vế có ý trái ngược hoặc đối chiếu: vế trước thừa nhận một điều, vế sau nói điều ngược lại. Nó gắn thẳng vào thân từ, không phụ thuộc patchim. Khác với -고 (chỉ liệt kê), -지만 nhấn mạnh sự tương phản. Nếu việc ở vế trước đã xảy ra, vế trước cũng chia quá khứ: -았/었지만. Khi đối chiếu hai chủ thể, thường dùng 은/는 cho cả hai: 여름은 덥지만 겨울은 추워요.",
-   "rules":[
-    {"condition":"Động từ, tính từ (hiện tại)","form":"V/A + 지만","sample":"비싸다 → 비싸지만, 춥다 → 춥지만, 먹다 → 먹지만"},
-    {"condition":"Vế trước ở quá khứ","form":"V/A + 았/었지만","sample":"공부하다 → 공부했지만, 춥다 → 추웠지만"},
-    {"condition":"Danh từ + 이다","form":"N이지만 / N지만","sample":"봄 → 봄이지만, 친구 → 친구지만"}
-   ],
-   "mistakes":[
-    "Thêm 지만 sau 아요/어요: ❌ 비싸요지만 → ✅ 비싸지만.",
-    "Đổi ㅂ trước 지만: ❌ 추워지만 → ✅ 춥지만.",
-    "Dùng -고 cho ý trái ngược: ❌ 공부를 많이 했고 시험이 어려웠어요 (muốn nói “nhưng”) → ✅ 공부를 많이 했지만 시험이 어려웠어요."
-   ],
-   "examples":[
-    {"ko":"김치는 맵지만 맛있어요.","vi":"Kim chi cay nhưng ngon."},
-    {"ko":"여름은 덥지만 겨울은 추워요.","vi":"Mùa hè nóng nhưng mùa đông lạnh."},
-    {"ko":"어제는 흐렸지만 오늘은 맑아요.","vi":"Hôm qua trời âm u nhưng hôm nay quang đãng."}
-   ]
-  }
+  {"pattern": "N께서, từ kính ngữ (계시다, 드시다, 주무시다)", "meaning": "Tiểu từ và từ ngữ dùng khi nói về người đáng kính", "explanation": "Khi người đáng kính (ông bà, bố mẹ, thầy cô) làm chủ ngữ, 이/가 đổi thành 께서, 은/는 đổi thành 께서는: 할머니께서, 할머니께서는. 께서 không đổi theo patchim. Một số động từ cũng đổi sang từ khác: 있다 (ở) → 계시다, 먹다/마시다 → 드시다, 자다 → 주무시다; chia là 계세요, 드세요, 주무세요, quá khứ 계셨어요, 드셨어요, 주무셨어요. Danh từ cũng vậy: 이름 → 성함, 나이 (tuổi) → 연세. Hỏi tên và tuổi người lớn bằng cụm cố định: 성함이 어떻게 되세요? 연세가 어떻게 되세요? Lưu ý 계시다 chỉ nói người đó ở đâu; nói người đó có vật hay có việc gì thì dùng 있으시다.", "rules": [{"condition": "Người đáng kính là chủ ngữ", "form": "N + 께서 / 께서는", "sample": "아버지께서, 부모님께서는"}, {"condition": "Động từ đổi hẳn", "form": "있다 → 계시다, 먹다/마시다 → 드시다, 자다 → 주무시다", "sample": "집에 계세요, 밥을 드세요, 방에서 주무세요"}, {"condition": "Danh từ đổi hẳn", "form": "이름 → 성함, 나이 → 연세", "sample": "성함이 어떻게 되세요?"}, {"condition": "“Có” vật, việc gì", "form": "있다 → 있으시다", "sample": "아버지께서는 오늘 회의가 있으세요. (Hôm nay bố tôi có cuộc họp.)"}], "mistakes": ["Dùng 께서 cho em, bạn bè: ❌ 동생께서 와요 → ✅ 동생이 와요.", "Dùng 계시다 cho đồ vật, việc: ❌ 회의가 계세요 → ✅ 회의가 있으세요.", "Dùng từ kính ngữ cho mình: ❌ 제 성함은 란이에요 → ✅ 제 이름은 란이에요."], "examples": [{"ko": "할아버지께서는 지금 거실에 계세요.", "vi": "Bây giờ ông tôi ở phòng khách."}, {"ko": "부모님께서는 저녁을 드셨어요.", "vi": "Bố mẹ tôi đã ăn tối."}, {"ko": "할머니께서는 보통 아홉 시에 주무세요.", "vi": "Bà tôi thường ngủ lúc 9 giờ."}]},
+  {"pattern": "V/A-(으)시-", "meaning": "Kính ngữ dành cho chủ ngữ", "explanation": "Khi nói về hành động hay trạng thái của người cần kính trọng (ông bà, bố mẹ, thầy cô, khách, người lớn tuổi), thêm -(으)시- vào sau thân từ rồi mới chia đuôi câu. Với đuôi -아요/어요, (으)시 + 어요 rút gọn thành -(으)세요; quá khứ là -(으)셨어요; trang trọng là -(으)십니다. Người được tôn kính là chủ ngữ của câu, nên không dùng -(으)시- khi nói về chính mình. Đuôi này trông giống -(으)세요 (hãy ...) ở bài 8; nhìn chủ ngữ và ngữ cảnh để phân biệt: 아버지께서 책을 읽으세요 là “bố đọc sách”, còn 책을 읽으세요 khi nói với người nghe là “hãy đọc sách”.", "rules": [{"condition": "Thân từ không có patchim", "form": "V/A + 세요 / 셨어요 / 십니다", "sample": "가다 → 가세요, 가셨어요, 가십니다"}, {"condition": "Thân từ có patchim", "form": "V/A + 으세요 / 으셨어요 / 으십니다", "sample": "읽다 → 읽으세요, 읽으셨어요, 읽으십니다"}, {"condition": "Patchim ㄹ (bỏ ㄹ, xem điểm ngữ pháp tiếp theo)", "form": "ㄹ rụng + 세요 / 셨어요", "sample": "살다 → 사세요, 만들다 → 만드셨어요"}, {"condition": "Danh từ + 이다", "form": "N이세요 / N세요", "sample": "선생님 → 선생님이세요, 의사 → 의사세요"}], "mistakes": ["Dùng kính ngữ cho chính mình: ❌ 저는 회사에 가세요 → ✅ 저는 회사에 가요.", "Thiếu 으 sau patchim: ❌ 할머니께서 읽세요 → ✅ 할머니께서 읽으세요.", "Chia quá khứ sai: ❌ 아버지께서 가세었어요 → ✅ 아버지께서 가셨어요."], "examples": [{"ko": "어머니께서는 한국어를 가르치세요.", "vi": "Mẹ tôi dạy tiếng Hàn."}, {"ko": "할아버지께서 책을 읽으세요.", "vi": "Ông tôi đọc sách."}, {"ko": "선생님께서 어제 베트남에 오셨어요.", "vi": "Hôm qua thầy giáo đã đến Việt Nam."}]},
+  {"pattern": "Lược bỏ ㄹ (살다, 만들다)", "meaning": "Patchim ㄹ biến mất trước ㄴ, ㅂ, ㅅ", "explanation": "Thân từ kết thúc bằng ㄹ như 살다 (sống), 만들다 (làm), 알다 (biết), 놀다 (chơi) mất ㄹ khi đuôi theo sau bắt đầu bằng ㄴ, ㅂ, ㅅ. Trong các đuôi đã học, đó là -ㅂ니다, -(으)ㅂ시다 và -(으)세요. Những từ này có patchim nhưng không thêm 으: 사세요, không phải 살으세요. Trước nguyên âm (-아요/어요, -았/었어요) và trước -고 싶다, -지 않다, -겠- thì ㄹ giữ nguyên. Quy tắc này đúng với mọi động từ, tính từ có patchim ㄹ.", "rules": [{"condition": "Trước -(으)세요, -(으)셨어요", "form": "bỏ ㄹ + 세요 / 셨어요", "sample": "살다 → 사세요, 만들다 → 만드셨어요"}, {"condition": "Trước -ㅂ니다, -(으)ㅂ시다", "form": "bỏ ㄹ + ㅂ니다 / ㅂ시다", "sample": "살다 → 삽니다, 만들다 → 만듭시다"}, {"condition": "Trước -아요/어요, -고 싶다, -지 않다, -겠-", "form": "giữ ㄹ", "sample": "살다 → 살아요, 살고 싶어요; 만들다 → 만들겠어요"}], "mistakes": ["Thêm 으: ❌ 어디에 살으세요? → ✅ 어디에 사세요?", "Dùng 습니다 sau ㄹ: ❌ 저는 하노이에 살습니다 → ✅ 저는 하노이에 삽니다.", "Bỏ ㄹ trước nguyên âm: ❌ 김치를 만드어요 → ✅ 김치를 만들어요."], "examples": [{"ko": "선생님께서는 어디에 사세요?", "vi": "Thầy sống ở đâu ạ?"}, {"ko": "저는 가족하고 하노이에 삽니다.", "vi": "Tôi sống với gia đình ở Hà Nội."}, {"ko": "우리 같이 비빔밥을 만듭시다.", "vi": "Chúng ta cùng làm cơm trộn đi."}]}
  ],
- "dialogue": {
-  "title":"Thời tiết ở Việt Nam và Hàn Quốc",
-  "context":"Giờ nghỉ trưa, Linh và Minho nói chuyện về thời tiết quê hương mình.",
-  "speakers":{"A":{"name":"Linh","nameKo":"린","gender":"female"},"B":{"name":"Minho","nameKo":"민호","gender":"male"}},
-  "lines":[
-   {"speaker":"B","ko":"린 씨, 하노이는 여름 날씨가 어때요?","vi":"Linh ơi, thời tiết mùa hè ở Hà Nội thế nào?"},
-   {"speaker":"A","ko":"아주 덥고 비가 많이 와요.","vi":"Rất nóng và mưa nhiều."},
-   {"speaker":"B","ko":"겨울에도 더워요?","vi":"Mùa đông cũng nóng à?"},
-   {"speaker":"A","ko":"아니요, 겨울은 춥지만 눈이 안 와요. 한국 겨울은 어때요?","vi":"Không, mùa đông lạnh nhưng không có tuyết. Mùa đông Hàn Quốc thì sao?"},
-   {"speaker":"B","ko":"한국은 겨울에 아주 추워요. 바람도 불고 눈도 와요.","vi":"Hàn Quốc mùa đông rất lạnh. Vừa có gió vừa có tuyết."},
-   {"speaker":"A","ko":"저는 눈을 보고 싶어요! 민호 씨는 무슨 계절을 좋아해요?","vi":"Mình muốn ngắm tuyết quá! Minho thích mùa nào?"},
-   {"speaker":"B","ko":"저는 봄을 좋아해요. 따뜻하고 맑아요.","vi":"Mình thích mùa xuân. Ấm áp và trời quang."},
-   {"speaker":"A","ko":"저도 봄을 좋아하지만 가을도 좋아해요. 가을은 시원해요.","vi":"Mình cũng thích mùa xuân, nhưng cũng thích cả mùa thu. Mùa thu mát mẻ."}
-  ]
- },
+ "dialogue": {"title": "Bức ảnh gia đình", "context": "Buổi tối, Thu đến nhà Jiho ở Seoul và nhìn thấy một bức ảnh gia đình.", "speakers": {"A": {"name": "Thu", "nameKo": "투", "gender": "female"}, "B": {"name": "Jiho", "nameKo": "지호", "gender": "male"}}, "lines": [{"speaker": "A", "ko": "지호 씨, 이것은 가족사진이에요?", "vi": "Jiho ơi, đây là ảnh gia đình à?"}, {"speaker": "B", "ko": "네, 할머니, 부모님, 누나, 저예요.", "vi": "Ừ, có bà, bố mẹ, chị gái và tớ."}, {"speaker": "A", "ko": "할머니께서는 연세가 어떻게 되세요?", "vi": "Bà cậu bao nhiêu tuổi rồi?"}, {"speaker": "B", "ko": "일흔다섯이세요. 부모님하고 같이 부산에 사세요.", "vi": "Bà 75 tuổi. Bà sống cùng bố mẹ tớ ở Busan."}, {"speaker": "A", "ko": "부모님께서는 회사에 가세요?", "vi": "Bố mẹ cậu có đi làm ở công ty không?"}, {"speaker": "B", "ko": "아버지께서는 회사원이세요. 어머니께서는 학교에서 영어를 가르치세요.", "vi": "Bố tớ là nhân viên công ty. Mẹ tớ thì dạy tiếng Anh ở trường."}, {"speaker": "A", "ko": "할머니께서는 지금 집에 계세요?", "vi": "Bây giờ bà có ở nhà không?"}, {"speaker": "B", "ko": "네, 집에 계세요. 일곱 시에 저녁을 드셨어요. 그리고 지금 주무세요.", "vi": "Có, bà ở nhà. Bà đã ăn tối lúc 7 giờ. Và bây giờ bà đang ngủ."}]},
  "exercises": [
-  {"id":"s1u10-e1","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của tính từ 덥다.","sentence":"오늘은 날씨가 아주 ___.","sentenceVi":"Hôm nay trời rất nóng.","options":["덥어요","더워요","더와요","더우요"],"answer":1,"explanation":"덥다 là bất quy tắc ㅂ: ㅂ → 우, rồi 우 + 어요 → 워요 → 더워요."},
-  {"id":"s1u10-e2","type":"fill","skill":"reading","prompt":"Chọn dạng đúng để nối hai vế câu.","sentence":"이 식당은 ___ 맛있어요.","sentenceVi":"Nhà hàng này đắt nhưng ngon.","options":["비싸요지만","비싸하고","비싸지만"],"answer":2,"explanation":"Ý trái ngược “nhưng” dùng -지만, gắn thẳng vào thân 비싸 → 비싸지만."},
-  {"id":"s1u10-e3","type":"fill","skill":"reading","prompt":"Chọn dạng đúng để nối hai vế câu.","sentence":"어제는 ___ 바람이 많이 불었어요.","sentenceVi":"Hôm qua trời lạnh và gió thổi nhiều.","options":["춥고","추워고","추우고","춥하고"],"answer":0,"explanation":"-고 bắt đầu bằng phụ âm nên ㅂ giữ nguyên: 춥다 → 춥고."},
-  {"id":"s1u10-e4","type":"match","skill":"reading","prompt":"Nối các câu về thời tiết với nghĩa tiếng Việt.","pairs":[{"ko":"비가 와요","vi":"trời mưa"},{"ko":"눈이 와요","vi":"tuyết rơi"},{"ko":"바람이 불어요","vi":"gió thổi"},{"ko":"맑아요","vi":"trời quang đãng"},{"ko":"흐려요","vi":"trời âm u"}],"explanation":"Mưa và tuyết đi với 오다 (비가 오다, 눈이 오다), gió đi với 불다 (바람이 불다); 맑다 ngược với 흐리다."},
-  {"id":"s1u10-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"저는 호찌민 사람이에요. 호찌민은 일월에도 덥고 눈이 안 와요. 지금 저는 한국에 있어요. 한국은 겨울에 춥고 눈이 와요. 춥지만 저는 눈을 좋아해요.","passageVi":"Tôi là người Thành phố Hồ Chí Minh. Ở Thành phố Hồ Chí Minh, cả tháng 1 trời cũng nóng và không có tuyết. Bây giờ tôi ở Hàn Quốc. Mùa đông Hàn Quốc lạnh và có tuyết rơi. Tuy lạnh nhưng tôi thích tuyết.","question":"Người viết nói gì về mùa đông Hàn Quốc?","options":["Ấm áp và không có tuyết","Lạnh và không có tuyết","Nóng giống Thành phố Hồ Chí Minh","Lạnh, nhưng người viết thích tuyết"],"answer":3,"explanation":"“한국은 겨울에 춥고 눈이 와요. 춥지만 저는 눈을 좋아해요.” → Lạnh, nhưng người viết thích tuyết."},
-  {"id":"s1u10-e6","type":"reading","skill":"reading","prompt":"Đọc nhật ký và trả lời câu hỏi.","passage":"오늘 오전에 비가 왔어요. 저는 집에서 청소하고 빨래했어요. 오후에는 맑고 따뜻했어요. 친구하고 공원에서 산책했어요. 사진도 많이 찍었어요.","passageVi":"Sáng nay trời mưa. Tôi dọn dẹp và giặt đồ ở nhà. Buổi chiều trời quang và ấm áp. Tôi đi dạo ở công viên với bạn. Tôi còn chụp nhiều ảnh.","question":"Thời tiết buổi chiều thế nào?","options":["Trời mưa","Trời quang và ấm","Trời âm u và lạnh","Trời nhiều gió"],"answer":1,"explanation":"“오후에는 맑고 따뜻했어요.” → Buổi chiều trời quang và ấm. Trời mưa là vào buổi sáng."},
-  {"id":"s1u10-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn câu đúng: Thời tiết hôm nay thế nào?","audio":"오늘은 흐리고 추워요. 바람도 많이 불어요.","voice":"female","options":["Âm u, lạnh và nhiều gió","Âm u, nóng và có mưa","Quang đãng, lạnh và nhiều gió","Âm u, mát mẻ và có tuyết"],"answer":0,"explanation":"흐리고 = âm u, 추워요 = lạnh, 바람도 많이 불어요 = gió cũng thổi nhiều."},
-  {"id":"s1u10-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi và chọn câu trả lời phù hợp.","audio":"무슨 계절을 좋아해요?","voice":"male","options":["오늘은 시원해요.","네, 날씨가 좋아요.","저는 가을을 좋아해요.","어제 비가 왔어요."],"answer":2,"explanation":"무슨 계절 = mùa nào, nên câu trả lời phải nêu tên mùa: 가을 (mùa thu)."},
-  {"id":"s1u10-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"한국은 겨울에 춥고 눈이 와요","voice":"male","words":["한국은","겨울에","춥고","눈이","와요"],"translation":"Hàn Quốc mùa đông lạnh và có tuyết rơi.","explanation":"-고 gắn vào thân 춥 (giữ ㅂ trước phụ âm) và nối với vế 눈이 와요."},
-  {"id":"s1u10-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"이 김치찌개는 맵지만 아주 맛있어요","voice":"female","words":["이","김치찌개는","맵지만","아주","맛있어요"],"translation":"Canh kim chi này cay nhưng rất ngon.","explanation":"맵다 + 지만 → 맵지만 (ㅂ giữ nguyên); 아주 đứng trước tính từ 맛있어요."}
+  {"id": "s1u10-e1", "type": "fill", "skill": "reading", "prompt": "Chọn từ kính ngữ đúng.", "sentence": "할아버지께서는 지금 방에서 ___.", "sentenceVi": "Bây giờ ông tôi đang ngủ trong phòng.", "options": ["드세요", "계세요", "주무세요", "자요"], "answer": 2, "explanation": "“Ngủ” ở dạng kính ngữ là 주무시다 → 주무세요. 자요 không có kính ngữ; 드세요 là ăn/uống."},
+  {"id": "s1u10-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng kính ngữ đúng.", "sentence": "아버지께서는 저녁에 책을 ___.", "sentenceVi": "Buổi tối bố tôi đọc sách.", "options": ["읽세요", "읽으세요", "읽어세요"], "answer": 1, "explanation": "읽다 có patchim nên thêm 으세요 (으시 + 어요) → 읽으세요."},
+  {"id": "s1u10-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng của động từ 살다.", "sentence": "선생님, 어디에 ___?", "sentenceVi": "Thầy ơi, thầy sống ở đâu ạ?", "options": ["살으세요", "살세요", "사세요"], "answer": 2, "explanation": "살다 bỏ ㄹ trước ㅅ và không thêm 으 → 사세요."},
+  {"id": "s1u10-e4", "type": "match", "skill": "reading", "prompt": "Nối từ kính ngữ với nghĩa tiếng Việt.", "pairs": [{"ko": "성함", "vi": "tên"}, {"ko": "연세", "vi": "tuổi"}, {"ko": "계시다", "vi": "ở, có mặt"}, {"ko": "드시다", "vi": "ăn, uống"}, {"ko": "주무시다", "vi": "ngủ"}], "explanation": "이름 → 성함, 나이 → 연세, 있다 → 계시다, 먹다/마시다 → 드시다, 자다 → 주무시다."},
+  {"id": "s1u10-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "우리 가족은 네 명이에요. 아버지, 어머니, 언니 그리고 저예요. 아버지께서는 의사세요. 어머니께서는 학교에서 영어를 가르치세요. 언니는 회사원이에요.", "passageVi": "Gia đình tôi có bốn người. Bố, mẹ, chị gái và tôi. Bố tôi là bác sĩ. Mẹ tôi dạy tiếng Anh ở trường. Chị tôi là nhân viên công ty.", "question": "Điều nào đúng với đoạn văn?", "options": ["Bố dạy tiếng Anh", "Mẹ là bác sĩ", "Gia đình có năm người", "Mẹ là giáo viên"], "answer": 3, "explanation": "“어머니께서는 학교에서 영어를 가르치세요.” → Mẹ dạy tiếng Anh ở trường, tức là giáo viên."},
+  {"id": "s1u10-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "할머니께서는 아침 다섯 시에 일어나세요. 그리고 공원에서 산책하세요. 오후에는 집에 계세요. 보통 부엌에서 반찬을 만드세요. 저녁 아홉 시에 주무세요.", "passageVi": "Bà tôi thức dậy lúc 5 giờ sáng. Rồi bà đi dạo ở công viên. Buổi chiều bà ở nhà. Bà thường làm món ăn kèm trong bếp. 9 giờ tối bà đi ngủ.", "question": "Buổi chiều bà ở đâu?", "options": ["Ở nhà", "Ở công viên", "Ở nhà hàng", "Ở chợ"], "answer": 0, "explanation": "“오후에는 집에 계세요.” → Buổi chiều bà ở nhà. Đi dạo ở công viên là vào buổi sáng."},
+  {"id": "s1u10-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn câu đúng: Bố của người nói đang làm gì?", "audio": "아버지께서는 지금 부엌에서 커피를 드세요.", "voice": "female", "options": ["Ngủ trong phòng", "Uống cà phê ở bếp", "Nấu ăn ở bếp", "Uống cà phê ở quán"], "answer": 1, "explanation": "부엌에서 = ở bếp, 커피를 드세요 = uống cà phê (kính ngữ của 마셔요)."},
+  {"id": "s1u10-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "성함이 어떻게 되세요?", "voice": "male", "options": ["일흔다섯이세요.", "집에 계세요.", "김수진입니다.", "네, 선생님이세요."], "answer": 2, "explanation": "성함이 어떻게 되세요? là câu hỏi tên lịch sự, nên trả lời bằng tên: 김수진입니다."},
+  {"id": "s1u10-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "어머니께서는 지금 거실에 계세요", "voice": "male", "words": ["어머니께서는", "지금", "거실에", "계세요"], "translation": "Bây giờ mẹ tôi ở phòng khách.", "explanation": "께서는 là kính ngữ của 은/는; 계세요 là kính ngữ của 있어요 (ở)."},
+  {"id": "s1u10-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "할머니께서 어제 김치를 만드셨어요", "voice": "female", "words": ["할머니께서", "어제", "김치를", "만드셨어요"], "translation": "Hôm qua bà tôi đã làm kim chi.", "explanation": "만들다 bỏ ㄹ trước ㅅ: 만드시 + 었어요 → 만드셨어요."}
  ]
 }

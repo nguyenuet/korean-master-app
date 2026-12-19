@@ -1,112 +1,136 @@
 {
  "vocab": [
-  {"ko": "취업", "vi": "xin được việc, đi làm", "roman": "chwieop", "note": "Hanja 就業 = tựu nghiệp. 취업하다: có việc làm.", "example": "형은 대학교를 졸업하자마자 취업했어요.", "exampleVi": "Anh tôi vừa tốt nghiệp đại học là có việc làm ngay."},
-  {"ko": "채용", "vi": "tuyển dụng", "roman": "chaeyong", "note": "채용하다: tuyển dụng; 채용 공고: thông báo tuyển dụng.", "example": "홈페이지에서 채용 공고를 봤어요.", "exampleVi": "Tôi thấy thông báo tuyển dụng trên trang web."},
-  {"ko": "지원하다", "vi": "ứng tuyển, đăng ký xin vào", "roman": "jiwonhada", "note": "Hanja 志願 = chí nguyện. Đi với 에: 회사에 지원하다.", "example": "이번에 무역 회사 세 곳에 지원했어요.", "exampleVi": "Lần này tôi ứng tuyển vào ba công ty thương mại."},
-  {"ko": "이력서", "vi": "sơ yếu lý lịch, CV", "roman": "iryeokseo", "note": "[이력써]. Hanja 履歷書 = lý lịch thư. Hồ sơ, giấy tờ nói chung: 서류.", "example": "이력서에 사진을 붙여야 해요?", "exampleVi": "Có phải dán ảnh vào sơ yếu lý lịch không?"},
-  {"ko": "자기소개서", "vi": "thư giới thiệu bản thân khi xin việc", "roman": "jagisogaeseo", "note": "Nói tắt: 자소서.", "example": "자기소개서는 솔직하게 쓰는 게 좋아요.", "exampleVi": "Thư giới thiệu bản thân nên viết thành thật."},
-  {"ko": "면접관", "vi": "người phỏng vấn", "roman": "myeonjeopgwan", "note": "[면접꽌]. 면접: phỏng vấn.", "example": "면접관이 어려운 질문을 했어요.", "exampleVi": "Người phỏng vấn đã hỏi câu khó."},
-  {"ko": "지원자", "vi": "ứng viên", "roman": "jiwonja", "example": "지원자가 백 명이 넘는다고 해요.", "exampleVi": "Nghe nói có hơn một trăm ứng viên."},
-  {"ko": "동기", "vi": "động cơ, lý do", "roman": "donggi", "note": "지원 동기: lý do ứng tuyển. Từ đồng âm 동기 còn nghĩa “người vào cùng đợt”.", "example": "우리 회사에 지원한 동기가 무엇입니까?", "exampleVi": "Lý do bạn ứng tuyển vào công ty chúng tôi là gì?"},
-  {"ko": "경력", "vi": "kinh nghiệm làm việc", "roman": "gyeongnyeok", "note": "[경녁]. Hanja 經歷 = kinh lịch.", "example": "저는 은행에서 일한 경력이 있습니다.", "exampleVi": "Tôi có kinh nghiệm làm việc ở ngân hàng."},
-  {"ko": "자격증", "vi": "chứng chỉ, bằng cấp nghề", "roman": "jagyeokjeung", "note": "[자격쯩]. 자격증을 따다: lấy chứng chỉ.", "example": "컴퓨터 자격증을 따려고 학원에 다녀요.", "exampleVi": "Tôi đi học thêm để lấy chứng chỉ tin học."},
-  {"ko": "적성", "vi": "năng khiếu, sự phù hợp của bản thân", "roman": "jeokseong", "note": "[적썽]. 적성에 맞다: hợp với mình (nói về nghề, ngành).", "example": "이 일은 제 적성에 잘 맞아요.", "exampleVi": "Công việc này rất hợp với tôi."},
-  {"ko": "역량", "vi": "năng lực", "roman": "yeongnyang", "note": "[영냥]. Hanja 力量 = lực lượng, nhưng nghĩa là năng lực.", "example": "회사는 역량 있는 사람을 찾고 있어요.", "exampleVi": "Công ty đang tìm người có năng lực."},
-  {"ko": "업무", "vi": "công việc, nghiệp vụ", "roman": "eommu", "note": "[엄무]", "example": "입사하면 어떤 업무를 하게 됩니까?", "exampleVi": "Nếu vào công ty, tôi sẽ làm công việc gì?"},
-  {"ko": "연봉", "vi": "lương năm", "roman": "yeonbong", "note": "Ở Hàn Quốc, lương thường được nói theo năm.", "example": "연봉보다 적성이 더 중요해요.", "exampleVi": "Sự phù hợp quan trọng hơn lương năm."},
-  {"ko": "갖추다", "vi": "có đủ, trang bị", "roman": "gatchuda", "note": "[갇추다]. 경험을 갖추다, 자격을 갖추다.", "example": "외국어 실력을 갖춘 사람이 필요합니다.", "exampleVi": "Chúng tôi cần người có khả năng ngoại ngữ."},
-  {"ko": "발휘하다", "vi": "phát huy", "roman": "balhwihada", "note": "Hanja 發揮 = phát huy.", "example": "시험 날 실력을 제대로 발휘하지 못했어요.", "exampleVi": "Ngày thi tôi đã không phát huy được đúng thực lực."},
-  {"ko": "기여하다", "vi": "đóng góp", "roman": "giyeohada", "note": "Đi với 에: 발전에 기여하다.", "example": "회사의 발전에 기여하고 싶습니다.", "exampleVi": "Tôi muốn đóng góp vào sự phát triển của công ty."},
-  {"ko": "포부", "vi": "hoài bão, dự định lớn", "roman": "pobu", "note": "Hanja 抱負 = bão phụ. 포부를 밝히다: nói rõ hoài bão.", "example": "입사 후의 포부를 말씀해 주세요.", "exampleVi": "Xin hãy nói về hoài bão của bạn sau khi vào công ty."}
+  {"ko": "감정", "vi": "tình cảm, cảm xúc", "roman": "gamjeong", "note": "Hanja 感情 = cảm tình. 감정이 풍부하다: giàu cảm xúc.", "example": "그 배우는 슬픈 감정을 잘 보여 줘요.", "exampleVi": "Diễn viên đó thể hiện rất tốt cảm xúc buồn."},
+  {"ko": "표현하다", "vi": "biểu hiện, bày tỏ", "roman": "pyohyeonhada", "note": "Hanja 表現 = biểu hiện.", "example": "우리 아버지는 마음을 잘 표현하지 않으세요.", "exampleVi": "Bố tôi ít khi bày tỏ tình cảm."},
+  {"ko": "추억", "vi": "kỷ niệm, ký ức đẹp", "roman": "chueok", "note": "추억 là kỷ niệm có cảm xúc, 기억 là trí nhớ, ký ức nói chung.", "example": "친구들과 좋은 추억을 많이 만들었어요.", "exampleVi": "Tôi đã có nhiều kỷ niệm đẹp với bạn bè."},
+  {"ko": "첫사랑", "vi": "mối tình đầu", "roman": "cheotsarang", "note": "[첟싸랑]", "example": "길에서 첫사랑을 우연히 만났어요.", "exampleVi": "Tôi tình cờ gặp lại mối tình đầu trên đường."},
+  {"ko": "설레다", "vi": "xốn xang, rung động, háo hức", "roman": "seolleda", "note": "Danh từ: 설렘. Viết 설레다, không viết 설레이다.", "example": "내일 여행을 가서 마음이 설레요.", "exampleVi": "Mai được đi du lịch nên lòng tôi háo hức."},
+  {"ko": "감동하다", "vi": "cảm động, xúc động", "roman": "gamdonghada", "note": "Hanja 感動 = cảm động. Đi với 에: N에 감동하다. 감동을 받다 cũng rất hay dùng.", "example": "친구의 편지에 감동했어요.", "exampleVi": "Tôi cảm động vì bức thư của bạn."},
+  {"ko": "신나다", "vi": "hào hứng, phấn khích", "roman": "sinnada", "note": "Quá khứ 신났어요; định ngữ 신나는 음악 (nhạc sôi động).", "example": "아이들은 방학이 시작되어서 신났어요.", "exampleVi": "Bọn trẻ hào hứng vì kỳ nghỉ đã bắt đầu."},
+  {"ko": "부럽다", "vi": "ghen tị (ước được như thế)", "roman": "bureopda", "note": "[부럽따]. Bất quy tắc ㅂ: 부러워요. N이/가 부럽다.", "example": "한국어를 잘하는 친구가 부러워요.", "exampleVi": "Tôi ghen tị với người bạn giỏi tiếng Hàn."},
+  {"ko": "질투하다", "vi": "ghen, ghen ghét", "roman": "jiltuhada", "note": "Hanja 嫉妬 = tật đố. Mạnh và tiêu cực hơn 부러워하다.", "example": "제 동생은 저만 칭찬을 받으면 질투해요.", "exampleVi": "Cứ mình tôi được khen là em tôi ghen."},
+  {"ko": "부끄럽다", "vi": "xấu hổ, ngượng", "roman": "bukkeureopda", "note": "[부끄럽따]. Bất quy tắc ㅂ: 부끄러워요.", "example": "사람들 앞에서 노래하는 게 부끄러워요.", "exampleVi": "Tôi ngượng khi hát trước mọi người."},
+  {"ko": "서운하다", "vi": "tủi, chạnh lòng, buồn vì bị hụt hẫng", "roman": "seounhada", "note": "Dùng khi người thân, bạn bè không như mình mong đợi.", "example": "친구가 제 생일을 잊어버려서 서운했어요.", "exampleVi": "Bạn quên sinh nhật tôi nên tôi thấy tủi."},
+  {"ko": "속상하다", "vi": "buồn bực, xót xa trong lòng", "roman": "soksanghada", "note": "[속쌍하다]", "example": "새 휴대폰을 잃어버려서 속상해요.", "exampleVi": "Tôi làm mất điện thoại mới nên buồn bực lắm."},
+  {"ko": "억울하다", "vi": "oan ức, ấm ức", "roman": "eogulhada", "note": "[어굴하다]", "example": "제가 안 했는데 혼나서 억울했어요.", "exampleVi": "Tôi không làm mà bị mắng nên thấy oan ức."},
+  {"ko": "실망하다", "vi": "thất vọng", "roman": "silmanghada", "note": "Hanja 失望 = thất vọng. Đi với 에/에게.", "example": "영화가 재미없어서 실망했어요.", "exampleVi": "Phim dở nên tôi thất vọng."},
+  {"ko": "낯설다", "vi": "lạ, lạ lẫm", "roman": "natseolda", "note": "[낟썰다]. Lược bỏ ㄹ: 낯선 사람 (người lạ).", "example": "처음에는 한국 생활이 낯설었어요.", "exampleVi": "Lúc đầu tôi thấy cuộc sống ở Hàn Quốc lạ lẫm."},
+  {"ko": "소중하다", "vi": "quý giá, trân quý", "roman": "sojunghada", "example": "가족은 저에게 가장 소중해요.", "exampleVi": "Gia đình là điều quý giá nhất với tôi."},
+  {"ko": "눈물이 나다", "vi": "chảy nước mắt, rơi nước mắt", "roman": "nunmuri nada", "note": "[눈무리 나다]", "example": "영화가 너무 슬퍼서 눈물이 났어요.", "exampleVi": "Phim buồn quá nên tôi rơi nước mắt."},
+  {"ko": "기억나다", "vi": "nhớ ra, còn nhớ", "roman": "gieongnada", "note": "[기엉나다]. N이/가 기억나다; N을/를 기억하다 = ghi nhớ.", "example": "그 친구의 이름이 기억나지 않아요.", "exampleVi": "Tôi không nhớ ra tên người bạn đó."}
  ],
  "grammar": [
   {
-   "pattern": "N(으)로서",
-   "meaning": "Với tư cách là ..., là một ...",
-   "explanation": "Gắn sau danh từ chỉ người, thân phận, chức vụ để nêu tư cách, vai trò của chủ thể khi làm một việc hay chịu trách nhiệm về việc đó. Thường dùng trong văn viết và lời nói trang trọng. Vế sau hay có -아/어야 하다, 책임, 자랑스럽다, 생각하다. Phân biệt với (으)로 đã học: (으)로 có thể chỉ phương tiện, nguyên liệu, hướng; còn (으)로서 chỉ dùng cho tư cách.",
+   "pattern": "V/A-았/었었-",
+   "meaning": "Đã từng ... (nay không còn thế nữa)",
+   "explanation": "Nói về một việc hay trạng thái trong quá khứ đã khép lại, tách hẳn khỏi hiện tại, nên hàm ý “bây giờ khác rồi”. Câu thường có 예전에, 전에, 어릴 때. So với -았/었-: 부산에 갔어요 chỉ nói là đã đi, người đó có thể vẫn đang ở Busan; 부산에 갔었어요 cho biết đã đi và đã trở về. Nếu kết quả vẫn còn đến nay thì không dùng -았/었었-. Trong lời nói hằng ngày, nhiều trường hợp chỉ cần -았/었- là đủ, nên đừng dùng liên tục ở mọi câu.",
    "rules": [
-    {"condition": "Danh từ có patchim (trừ ㄹ)", "form": "N + 으로서", "sample": "학생 → 학생으로서, 팀장 → 팀장으로서"},
-    {"condition": "Danh từ không có patchim hoặc có patchim ㄹ", "form": "N + 로서", "sample": "교사 → 교사로서, 딸 → 딸로서"}
+    {"condition": "Nguyên âm cuối của thân từ là ㅏ, ㅗ", "form": "V/A + -았었-", "sample": "살다 → 살았었어요, 가다 → 갔었어요"},
+    {"condition": "Các nguyên âm khác", "form": "V/A + -었었-", "sample": "먹다 → 먹었었어요, 예쁘다 → 예뻤었어요"},
+    {"condition": "Từ có 하다", "form": "했었-", "sample": "좋아하다 → 좋아했었어요, 친하다 → 친했었어요"},
+    {"condition": "Danh từ có patchim / không có patchim", "form": "N + 이었었- / 였었-", "sample": "학생 → 학생이었었어요, 가수 → 가수였었어요"}
    ],
    "mistakes": [
-    "Dùng cho công cụ: ❌ 컴퓨터로서 이력서를 썼어요 → ✅ 컴퓨터로 이력서를 썼어요. Công cụ, phương tiện dùng (으)로.",
-    "Thêm 으 sau patchim ㄹ: ❌ 딸으로서 → ✅ 딸로서."
+    "Dùng cho việc kết quả vẫn còn: ❌ 언니는 작년에 결혼했었어요. 지금 행복해요 → ✅ 언니는 작년에 결혼했어요. 지금 행복해요. Chị vẫn đang có gia đình nên chỉ dùng -았/었-.",
+    "Dùng cho việc đang tiếp diễn: ❌ 저는 지금도 서울에 살았었어요 → ✅ 저는 지금도 서울에 살고 있어요."
    ],
    "examples": [
-    {"ko": "지원자로서 회사에 대해 미리 알아봐야 해요.", "vi": "Là ứng viên thì phải tìm hiểu trước về công ty."},
-    {"ko": "팀장으로서 이 일에 책임을 느낍니다.", "vi": "Với tư cách trưởng nhóm, tôi thấy mình có trách nhiệm về việc này."},
-    {"ko": "부모로서 아이를 믿어 주는 것이 중요해요.", "vi": "Là cha mẹ, điều quan trọng là tin tưởng con."}
+    {"ko": "저는 예전에 부산에 살았었어요.", "vi": "Trước đây tôi từng sống ở Busan."},
+    {"ko": "어릴 때는 그 친구와 아주 친했었어요.", "vi": "Hồi nhỏ tôi từng rất thân với người bạn đó."},
+    {"ko": "작년에 제주도에 갔었는데 정말 좋았어요.", "vi": "Năm ngoái tôi có đi đảo Jeju, tuyệt lắm."}
    ]
   },
   {
-   "pattern": "V/A-(으)ㄹ 뿐만 아니라",
-   "meaning": "Không những ... mà còn ...",
-   "explanation": "Nêu một điều rồi thêm điều khác cùng hướng ở vế sau; vế sau thường có 도 hoặc 까지. Dùng được với cả động từ, tính từ và danh từ. Giống -(으)ㄴ/는 데다가 (bài 1) ở nghĩa “thêm vào đó”, nhưng -(으)ㄹ 뿐만 아니라 trang trọng hơn, hay gặp khi viết và phỏng vấn, và nhấn mạnh rằng không chỉ dừng ở điều thứ nhất. Hai vế phải cùng tốt hoặc cùng xấu.",
+   "pattern": "V/A-던",
+   "meaning": "N (trước đây hay) ..., N (đang) ... dở",
+   "explanation": "Đứng trước danh từ để gợi lại chuyện đã qua. -던 chỉ việc trước đây lặp đi lặp lại hoặc kéo dài (자주 가던 식당), hoặc việc đang làm dở, chưa xong (마시던 커피). Câu thường có 자주, 항상, 어릴 때, 아까. So với -(으)ㄴ chỉ nói là việc đã xảy ra, -던 có thêm sắc thái người nói nhớ lại. Việc chỉ xảy ra đúng một lần rồi xong thì không dùng -던.",
    "rules": [
-    {"condition": "Động từ/tính từ có patchim", "form": "V/A + -을 뿐만 아니라", "sample": "많다 → 많을 뿐만 아니라, 읽다 → 읽을 뿐만 아니라"},
-    {"condition": "Động từ/tính từ không có patchim hoặc có patchim ㄹ", "form": "V/A + -ㄹ 뿐만 아니라", "sample": "성실하다 → 성실할 뿐만 아니라, 만들다 → 만들 뿐만 아니라"},
-    {"condition": "Quá khứ", "form": "V/A + -았/었을 뿐만 아니라", "sample": "일하다 → 일했을 뿐만 아니라"},
-    {"condition": "Danh từ", "form": "N + 뿐만 아니라", "sample": "영어뿐만 아니라 (viết liền)"}
+    {"condition": "Động từ: thói quen cũ, việc kéo dài", "form": "V + -던 N", "sample": "살다 → 살던 집, 듣다 → 자주 듣던 노래"},
+    {"condition": "Động từ: việc còn dở dang", "form": "V + -던 N", "sample": "마시다 → 마시던 물, 읽다 → 읽던 책"},
+    {"condition": "Tính từ: trạng thái trước đây", "form": "A + -던 N", "sample": "조용하다 → 조용하던 동네"}
    ],
    "mistakes": [
-    "Nối hai ý trái hướng: ❌ 월급이 적을 뿐만 아니라 일이 재미있어요 → ✅ 월급이 적지만 일이 재미있어요.",
-    "Viết tách danh từ và 뿐: ❌ 영어 뿐만 아니라 → ✅ 영어뿐만 아니라. Sau danh từ, 뿐 là tiểu từ nên viết liền; sau -(으)ㄹ thì viết cách."
+    "Dùng định ngữ hiện tại cho chuyện đã qua: ❌ 어릴 때 사는 집 → ✅ 어릴 때 살던 집.",
+    "Dùng cho việc chỉ xảy ra một lần: ❌ 제가 2년 전에 졸업하던 학교 → ✅ 제가 2년 전에 졸업한 학교. Tốt nghiệp là việc xong hẳn một lần."
    ],
    "examples": [
-    {"ko": "그 지원자는 성실할 뿐만 아니라 경력도 많아요.", "vi": "Ứng viên đó không những chăm chỉ mà còn nhiều kinh nghiệm."},
-    {"ko": "흐엉 씨는 한국어뿐만 아니라 중국어도 할 줄 알아요.", "vi": "Hương không chỉ biết tiếng Hàn mà còn biết cả tiếng Trung."},
-    {"ko": "이 회사는 연봉이 높을 뿐만 아니라 분위기도 좋습니다.", "vi": "Công ty này không những lương cao mà không khí làm việc cũng tốt."}
+    {"ko": "여기가 제가 어릴 때 살던 집이에요.", "vi": "Đây là ngôi nhà tôi từng sống hồi nhỏ."},
+    {"ko": "이건 할머니가 자주 부르시던 노래예요.", "vi": "Đây là bài hát bà tôi hay hát."},
+    {"ko": "제가 아까 마시던 커피가 어디 있어요?", "vi": "Cốc cà phê tôi đang uống dở lúc nãy đâu rồi?"}
    ]
   },
   {
-   "pattern": "V-고자 하다",
-   "meaning": "Muốn, có ý định ... (trang trọng)",
-   "explanation": "Diễn tả ý định, mục đích của người nói một cách trang trọng, dùng trong phỏng vấn, phát biểu, thư xin việc, bài viết. Nghĩa gần với -(으)려고 하다 nhưng trang trọng hơn nhiều, nên không dùng khi nói chuyện thân mật hằng ngày. Dạng -고자 cũng có thể nối hai vế: “nhằm, để”. Chỉ dùng với động từ, không chia quá khứ trước -고자. Sau -고자 không dùng câu mệnh lệnh hay rủ rê.",
+   "pattern": "V/A-았/었던",
+   "meaning": "N (đã từng) ... (hồi tưởng, việc đã xong)",
+   "explanation": "Cũng đứng trước danh từ và gợi lại quá khứ, nhưng nhấn mạnh việc hay trạng thái đó đã hoàn tất và nay không còn nữa. Khác với -던, mẫu này dùng được cho việc chỉ xảy ra một lần: 작년에 갔던 식당 (quán đã đến một lần năm ngoái), 자주 가던 식당 (quán trước đây hay đến). Với tính từ thường dùng -았/었던 để nói trạng thái trước đây đối lập với bây giờ: 작았던 아이. Với các động từ như 살다, 다니다, hai mẫu nhiều khi thay được cho nhau.",
    "rules": [
-    {"condition": "Động từ (có hoặc không có patchim)", "form": "V + -고자 하다", "sample": "일하다 → 일하고자 하다, 돕다 → 돕고자 하다"},
-    {"condition": "Nối hai vế, chỉ mục đích", "form": "V + -고자 + vế sau", "sample": "배우고자 지원했습니다."},
-    {"condition": "Ý định trong quá khứ", "form": "V + -고자 했다", "sample": "설명하고자 했습니다."}
+    {"condition": "Động từ, tính từ có ㅏ, ㅗ", "form": "V/A + -았던 N", "sample": "만나다 → 만났던 사람, 작다 → 작았던 나무"},
+    {"condition": "Các nguyên âm khác", "form": "V/A + -었던 N", "sample": "먹다 → 먹었던 음식, 예쁘다 → 예뻤던 옷"},
+    {"condition": "Từ có 하다", "form": "했던 N", "sample": "친하다 → 친했던 친구, 말하다 → 말했던 것"},
+    {"condition": "Danh từ có patchim / không có patchim", "form": "N + 이었던 / 였던 N", "sample": "학생이었던 동생, 가수였던 친구"}
    ],
    "mistakes": [
-    "Dùng trong câu thân mật: ❌ 나 커피 마시고자 해 → ✅ 나 커피 마시려고 해. -고자 하다 chỉ hợp với văn viết, lời nói trang trọng.",
-    "Dùng với mệnh lệnh: ❌ 취업하고자 열심히 공부하세요 → ✅ 취업하려면 열심히 공부하세요."
+    "Dùng -던 cho lần gặp duy nhất: ❌ 어제 처음 만나던 사람 → ✅ 어제 처음 만났던 사람.",
+    "Dùng cho việc đang làm dở: ❌ 이거 제가 지금 마셨던 커피예요. 버리지 마세요 → ✅ 이거 제가 마시던 커피예요. 버리지 마세요. Chưa uống xong thì dùng -던."
    ],
    "examples": [
-    {"ko": "저는 이 회사에서 제 역량을 발휘하고자 합니다.", "vi": "Tôi mong muốn được phát huy năng lực của mình tại công ty này."},
-    {"ko": "한국의 기술을 배우고자 유학을 왔습니다.", "vi": "Tôi đi du học nhằm học hỏi kỹ thuật của Hàn Quốc."},
-    {"ko": "오늘은 새로운 계획을 설명하고자 합니다.", "vi": "Hôm nay tôi xin trình bày về kế hoạch mới."}
+    {"ko": "지난번에 같이 먹었던 떡볶이가 또 먹고 싶어요.", "vi": "Tôi lại muốn ăn món tteokbokki chúng ta cùng ăn lần trước."},
+    {"ko": "작았던 아이가 벌써 대학생이 되었어요.", "vi": "Đứa bé nhỏ xíu ngày nào giờ đã là sinh viên đại học."},
+    {"ko": "힘들었던 일도 지금은 소중한 추억이에요.", "vi": "Cả những chuyện từng vất vả giờ cũng là kỷ niệm quý giá."}
+   ]
+  },
+  {
+   "pattern": "A-아/어하다",
+   "meaning": "(ai đó) tỏ ra, cảm thấy ... (cảm xúc của người khác)",
+   "explanation": "Biến tính từ chỉ cảm xúc thành động từ. Cảm xúc của chính mình thì dùng thẳng tính từ: 저는 슬퍼요; còn cảm xúc của người thứ ba mà ta nhìn thấy qua lời nói, nét mặt thì dùng -아/어하다: 동생이 슬퍼해요. Vì đã thành động từ nên đối tượng đi với 을/를, không đi với 이/가: 개가 무섭다 → 개를 무서워하다. -고 싶다 cũng đổi thành -고 싶어 하다 khi nói về người khác. Khi khuyên ai đừng cảm thấy thế, dùng -아/어하지 마세요.",
+   "rules": [
+    {"condition": "Tính từ cảm xúc có ㅏ, ㅗ / nguyên âm khác", "form": "A + -아하다 / -어하다", "sample": "아프다 → 아파하다, 슬프다 → 슬퍼하다, 기쁘다 → 기뻐하다, 예쁘다 → 예뻐하다 (yêu quý)"},
+    {"condition": "Bất quy tắc ㅂ", "form": "A + -워하다", "sample": "부럽다 → 부러워하다, 무섭다 → 무서워하다"},
+    {"condition": "Tính từ có 하다", "form": "-해하다", "sample": "서운하다 → 서운해하다, 속상하다 → 속상해하다"},
+    {"condition": "Mong muốn của người khác", "form": "V + -고 싶어 하다", "sample": "가고 싶다 → 가고 싶어 해요"}
+   ],
+   "mistakes": [
+    "Dùng tính từ với 을/를: ❌ 동생이 저를 부러워요 → ✅ 동생이 저를 부러워해요. Có 을/를 thì phải là động từ.",
+    "Giữ 이/가 sau khi đổi thành động từ: ❌ 민수 씨는 개가 무서워해요 → ✅ 민수 씨는 개를 무서워해요. Câu sai sẽ bị hiểu là con chó đang sợ.",
+    "Nói mong muốn của người khác: ❌ 친구가 집에 가고 싶어요 → ✅ 친구가 집에 가고 싶어 해요."
+   ],
+   "examples": [
+    {"ko": "제 동생은 큰 개를 무서워해요.", "vi": "Em tôi sợ chó to."},
+    {"ko": "민지 씨가 시험에 떨어져서 많이 속상해해요.", "vi": "Minji thi trượt nên buồn lắm."},
+    {"ko": "부끄러워하지 말고 크게 말해 보세요.", "vi": "Đừng ngượng, bạn hãy nói to lên xem."}
    ]
   }
  ],
  "dialogue": {
-  "title": "Buổi phỏng vấn xin việc",
-  "context": "Đức đang phỏng vấn vào một công ty Hàn Quốc có nhà máy ở Việt Nam. Người phỏng vấn là trưởng phòng nhân sự Kim Eunju.",
+  "title": "Quyển nhật ký cũ",
+  "context": "Mai và Jihun là đồng nghiệp thân. Giờ nghỉ trưa, Mai thấy Jihun đang đọc một quyển nhật ký cũ.",
   "speakers": {
-   "A": {"name": "Kim Eunju", "nameKo": "김은주", "gender": "female"},
-   "B": {"name": "Đức", "nameKo": "득", "gender": "male"}
+   "A": {"name": "Mai", "nameKo": "마이", "gender": "female"},
+   "B": {"name": "Jihun", "nameKo": "지훈", "gender": "male"}
   },
   "lines": [
-   {"speaker": "A", "ko": "안녕하세요? 이력서를 잘 봤습니다. 먼저 우리 회사에 지원한 동기를 말씀해 주세요.", "vi": "Chào anh. Chúng tôi đã xem kỹ sơ yếu lý lịch. Trước tiên anh hãy cho biết lý do ứng tuyển vào công ty chúng tôi."},
-   {"speaker": "B", "ko": "저는 한국과 베트남을 잇는 일을 하고자 지원했습니다.", "vi": "Tôi ứng tuyển vì muốn làm công việc kết nối Hàn Quốc và Việt Nam."},
-   {"speaker": "A", "ko": "관련된 경력이 있습니까?", "vi": "Anh có kinh nghiệm liên quan không?"},
-   {"speaker": "B", "ko": "네, 무역 회사에서 2년 동안 일했을 뿐만 아니라 통역 자격증도 땄습니다.", "vi": "Vâng, tôi không những đã làm ở công ty thương mại hai năm mà còn lấy được chứng chỉ phiên dịch."},
-   {"speaker": "A", "ko": "좋습니다. 본인의 장점은 무엇이라고 생각합니까?", "vi": "Tốt. Anh nghĩ điểm mạnh của mình là gì?"},
-   {"speaker": "B", "ko": "책임감이 강하다는 말을 자주 듣습니다. 팀장으로서 어려운 업무를 끝까지 해 본 경험도 있습니다.", "vi": "Tôi thường được nhận xét là có tinh thần trách nhiệm cao. Tôi cũng từng hoàn thành đến cùng những công việc khó với tư cách trưởng nhóm."},
-   {"speaker": "A", "ko": "마지막으로 입사 후의 포부를 말씀해 주시겠습니까?", "vi": "Cuối cùng, anh có thể cho biết hoài bão sau khi vào công ty không?"},
-   {"speaker": "B", "ko": "제 역량을 발휘해서 회사의 발전에 기여하고자 합니다.", "vi": "Tôi mong muốn phát huy năng lực của mình để đóng góp vào sự phát triển của công ty."},
-   {"speaker": "A", "ko": "네, 잘 들었습니다. 결과는 다음 주에 이메일로 알려 드리겠습니다.", "vi": "Vâng, cảm ơn phần trả lời của anh. Chúng tôi sẽ thông báo kết quả qua email vào tuần sau."}
+   {"speaker": "A", "ko": "지훈 씨, 뭘 그렇게 보고 있어요?", "vi": "Anh Jihun, anh xem gì mà chăm chú thế?"},
+   {"speaker": "B", "ko": "제가 고등학교 때 쓰던 일기예요. 어제 방을 치우다가 찾았어요.", "vi": "Nhật ký tôi hay viết hồi cấp ba đấy. Hôm qua đang dọn phòng thì tôi tìm thấy."},
+   {"speaker": "A", "ko": "와, 재미있겠네요! 무슨 이야기를 썼어요?", "vi": "Oa, chắc là thú vị lắm! Anh viết chuyện gì thế?"},
+   {"speaker": "B", "ko": "첫사랑 이야기가 많아요. 같은 반 친구를 좋아했었는데 부끄러워서 말도 못 했어요.", "vi": "Nhiều chuyện về mối tình đầu lắm. Tôi từng thích một bạn cùng lớp mà ngượng nên không dám nói."},
+   {"speaker": "A", "ko": "그랬군요. 지금은 그 친구하고 연락해요?", "vi": "Ra vậy. Bây giờ anh còn liên lạc với bạn ấy không?"},
+   {"speaker": "B", "ko": "아니요, 졸업하자마자 이사를 갔어요. 그때는 정말 속상했었어요.", "vi": "Không, vừa tốt nghiệp là bạn ấy chuyển nhà đi. Hồi đó tôi buồn lắm."},
+   {"speaker": "A", "ko": "저도 어릴 때 친했던 친구가 그리워요. 그 친구는 저랑 헤어지는 걸 많이 슬퍼했어요.", "vi": "Tôi cũng nhớ người bạn từng thân hồi nhỏ. Bạn ấy đã rất buồn khi phải chia tay tôi."},
+   {"speaker": "B", "ko": "그 친구 얼굴이 지금도 기억나요?", "vi": "Giờ chị còn nhớ mặt bạn ấy không?"},
+   {"speaker": "A", "ko": "그럼요. 같이 놀던 공원도 다 기억나요.", "vi": "Nhớ chứ. Cả công viên chúng tôi hay chơi cùng nhau tôi cũng nhớ hết."},
+   {"speaker": "B", "ko": "소중한 추억이네요. 저도 이 일기를 잘 가지고 있어야겠어요.", "vi": "Kỷ niệm quý giá nhỉ. Tôi cũng phải giữ kỹ quyển nhật ký này mới được."}
   ]
  },
  "exercises": [
-  {"id": "s4u3-e1", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "교사___ 학생들의 질문에 친절하게 대답해야 합니다.", "sentenceVi": "Với tư cách là giáo viên, tôi phải trả lời tận tình câu hỏi của học sinh.", "options": ["으로서", "로서", "처럼", "마다"], "answer": 1, "explanation": "교사 không có patchim → 교사로서 (với tư cách là giáo viên). 처럼 = giống như, 마다 = mỗi."},
-  {"id": "s4u3-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "그 회사는 연봉이 ___ 뿐만 아니라 휴가도 길어요.", "sentenceVi": "Công ty đó không những lương cao mà kỳ nghỉ cũng dài.", "options": ["높은", "높는", "높을", "높다"], "answer": 2, "explanation": "Trước 뿐만 아니라, động từ và tính từ chia dạng -(으)ㄹ: 높다 → 높을 뿐만 아니라."},
-  {"id": "s4u3-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống trong bài phát biểu.", "sentence": "오늘은 우리 회사의 채용 계획을 ___ 합니다.", "sentenceVi": "Hôm nay tôi xin được giới thiệu kế hoạch tuyển dụng của công ty chúng tôi.", "options": ["소개하고자", "소개했고자", "소개하느라고", "소개하기는"], "answer": 0, "explanation": "Nêu ý định một cách trang trọng → V-고자 하다. Không chia quá khứ trước -고자."},
-  {"id": "s4u3-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "이력서", "vi": "sơ yếu lý lịch"}, {"ko": "자격증", "vi": "chứng chỉ"}, {"ko": "경력", "vi": "kinh nghiệm làm việc"}, {"ko": "연봉", "vi": "lương năm"}, {"ko": "포부", "vi": "hoài bão"}], "explanation": "이력서 (lý lịch thư), 자격증 (chứng chỉ), 경력 (kinh nghiệm làm việc), 연봉 (lương năm), 포부 (hoài bão)."},
-  {"id": "s4u3-e5", "type": "reading", "skill": "reading", "prompt": "Đọc thông báo tuyển dụng và trả lời câu hỏi.", "passage": "한빛무역에서 함께 일할 직원을 채용합니다. 한국어뿐만 아니라 베트남어도 할 줄 아는 분이면 됩니다. 경력이 없는 분도 지원하실 수 있습니다. 지원하실 분은 이력서와 자기소개서를 이메일로 보내 주십시오. 서류는 5월 20일까지 받습니다. 면접 날짜는 서류에 합격한 분에게만 알려 드리겠습니다.", "passageVi": "Công ty Thương mại Hanbit tuyển nhân viên cùng làm việc. Chỉ cần là người biết cả tiếng Hàn lẫn tiếng Việt. Người chưa có kinh nghiệm cũng có thể ứng tuyển. Ứng viên vui lòng gửi sơ yếu lý lịch và thư giới thiệu bản thân qua email. Hồ sơ được nhận đến ngày 20 tháng 5. Ngày phỏng vấn chỉ thông báo cho những người qua vòng hồ sơ.", "question": "Nội dung nào đúng với thông báo?", "options": ["Phải có kinh nghiệm làm việc mới được ứng tuyển", "Chỉ cần biết tiếng Hàn là đủ", "Phải mang hồ sơ đến tận công ty", "Không phải ai nộp hồ sơ cũng được báo ngày phỏng vấn"], "answer": 3, "explanation": "“면접 날짜는 서류에 합격한 분에게만 알려 드리겠습니다” → chỉ người qua vòng hồ sơ mới được báo. Người chưa có kinh nghiệm vẫn nộp được, hồ sơ gửi qua email, cần biết cả hai thứ tiếng."},
-  {"id": "s4u3-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "나는 작년에 큰 회사에 취업했다. 연봉도 높고 회사 이름도 유명해서 부모님이 아주 기뻐하셨다. 그런데 일을 하다 보니 하루 종일 숫자만 보는 업무가 나와 맞지 않았다. 나는 사람들을 만나는 일을 더 좋아한다. 고민하다가 여행사에 다시 지원했다. 지금은 월급이 줄었지만 매일 즐겁게 일하고 있다.", "passageVi": "Năm ngoái tôi vào làm ở một công ty lớn. Lương cao, tên công ty lại nổi tiếng nên bố mẹ tôi rất vui. Nhưng làm rồi tôi mới thấy công việc cả ngày chỉ nhìn con số không hợp với mình. Tôi thích công việc gặp gỡ mọi người hơn. Sau một thời gian đắn đo, tôi ứng tuyển lại vào một công ty du lịch. Giờ lương tôi giảm nhưng ngày nào cũng làm việc vui vẻ.", "question": "Vì sao người viết đổi việc?", "options": ["Vì lương ở công ty cũ thấp", "Vì công việc cũ không hợp với mình", "Vì bố mẹ không thích công ty cũ", "Vì công ty cũ quá xa nhà"], "answer": 1, "explanation": "“하루 종일 숫자만 보는 업무가 나와 맞지 않았다” → công việc không hợp. Lương công ty cũ cao và bố mẹ rất vui."},
-  {"id": "s4u3-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi của người phỏng vấn và chọn câu trả lời phù hợp.", "audio": "우리 회사에 지원한 동기가 무엇입니까?", "voice": "female", "options": ["제 전공을 살려서 일하고자 지원했습니다.", "이력서는 어제 이메일로 보냈습니다.", "결과는 다음 주에 알려 드리겠습니다.", "네, 자격증이 두 개 있습니다."], "answer": 0, "explanation": "지원한 동기 = lý do ứng tuyển → “Tôi ứng tuyển vì muốn làm việc đúng chuyên ngành của mình” (V-고자)."},
-  {"id": "s4u3-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "그분은 경력이 많을 뿐만 아니라 영어도 잘합니다.", "voice": "male", "options": ["Người đó nhiều kinh nghiệm nhưng không giỏi tiếng Anh.", "Người đó không có kinh nghiệm nhưng giỏi tiếng Anh.", "Người đó không những nhiều kinh nghiệm mà còn giỏi tiếng Anh.", "Người đó có nhiều kinh nghiệm dạy tiếng Anh."], "answer": 2, "explanation": "경력이 많을 뿐만 아니라 = không những nhiều kinh nghiệm; 영어도 잘합니다 = còn giỏi cả tiếng Anh."},
-  {"id": "s4u3-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "저는 회사 발전에 기여하고자 합니다.", "voice": "male", "words": ["저는", "회사", "발전에", "기여하고자", "합니다."], "translation": "Tôi mong muốn đóng góp vào sự phát triển của công ty.", "explanation": "N에 기여하다 = đóng góp vào N; -고자 합니다 nêu ý định trang trọng."},
-  {"id": "s4u3-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "면접관으로서 모든 지원자에게 같은 질문을 했어요.", "voice": "female", "words": ["면접관으로서", "모든", "지원자에게", "같은", "질문을", "했어요."], "translation": "Với tư cách người phỏng vấn, tôi đã hỏi mọi ứng viên cùng một câu hỏi.", "explanation": "면접관으로서 = với tư cách người phỏng vấn; 모든 지원자에게 = cho mọi ứng viên; 같은 질문 = cùng câu hỏi."}
+  {"id": "s4u3-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "예전에는 부산에 ___. 지금은 서울에 살아요.", "sentenceVi": "Trước đây tôi từng sống ở Busan. Bây giờ tôi sống ở Seoul.", "options": ["살고 있어요", "살 거예요", "살았었어요", "살겠어요"], "answer": 2, "explanation": "Việc trước đây, nay đã khác → V-았/었었어요: 살았었어요. Các dạng còn lại chỉ hiện tại hoặc tương lai."},
+  {"id": "s4u3-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "작년에 딱 한 번 ___ 사람인데 이름이 기억나지 않아요.", "sentenceVi": "Đó là người tôi chỉ gặp đúng một lần hồi năm ngoái, tôi không nhớ ra tên.", "options": ["만나던", "만났던", "만날", "만나는"], "answer": 1, "explanation": "Việc chỉ xảy ra một lần (딱 한 번) và đã xong → V-았/었던: 만났던. -던 dùng cho việc lặp lại hoặc dở dang."},
+  {"id": "s4u3-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "동생이 제 새 자전거를 많이 ___.", "sentenceVi": "Em tôi rất ghen tị với chiếc xe đạp mới của tôi.", "options": ["부러워해요", "부러워요", "부럽해요", "부러웠어요"], "answer": 0, "explanation": "Cảm xúc của người khác và có tân ngữ 자전거를 → động từ 부러워하다. 부럽다 là tính từ, không đi với 을/를."},
+  {"id": "s4u3-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "서운하다", "vi": "tủi, chạnh lòng"}, {"ko": "억울하다", "vi": "oan ức"}, {"ko": "설레다", "vi": "xốn xang, háo hức"}, {"ko": "실망하다", "vi": "thất vọng"}, {"ko": "부끄럽다", "vi": "xấu hổ, ngượng"}], "explanation": "서운하다 dùng với người gần gũi không như mình mong; 억울하다 dùng khi bị trách oan."},
+  {"id": "s4u3-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "내가 어릴 때 살던 동네에는 작은 빵집이 있었다. 학교가 끝나면 나는 친구와 그 빵집에 자주 갔었다. 주인아주머니는 우리를 아주 예뻐하셨다. 가끔 돈을 안 받고 빵을 하나 더 주셨다. 지난주에 오랜만에 그 동네에 갔는데 빵집이 없었다. 그 자리에는 카페가 있었다. 나는 아주머니께 고맙다고 말하지 못한 것을 후회했다.", "passageVi": "Ở khu phố tôi sống hồi nhỏ có một tiệm bánh nhỏ. Tan học, tôi thường cùng bạn đến tiệm bánh đó. Cô chủ tiệm rất quý chúng tôi. Thỉnh thoảng cô cho thêm một cái bánh mà không lấy tiền. Tuần trước, lâu lắm tôi mới về lại khu phố ấy nhưng tiệm bánh không còn. Ở chỗ đó là một quán cà phê. Tôi hối hận vì đã không nói được lời cảm ơn cô.", "question": "Người viết hối hận về điều gì?", "options": ["Đã ăn bánh mà không trả tiền", "Đã chuyển đi khỏi khu phố cũ", "Đã không đến quán cà phê mới", "Đã không nói được lời cảm ơn cô chủ tiệm bánh"], "answer": 3, "explanation": "“고맙다고 말하지 못한 것을 후회했다” → hối hận vì chưa nói lời cảm ơn. Bánh không lấy tiền là do cô chủ cho."},
+  {"id": "s4u3-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và trả lời câu hỏi.", "passage": "감정을 표현하는 일은 쉽지 않습니다. 저도 예전에는 서운한 일이 있으면 아무 말도 안 했었습니다. 그러면 친구는 제 마음을 알 수 없었습니다. 그래서 작은 일로 헤어진 친구도 있었습니다. 이제는 속상한 일이 있으면 솔직하게 이야기합니다. 말을 하고 나면 마음도 편해지고 친구와 더 가까워집니다. 여러분도 부끄러워하지 말고 마음을 표현해 보세요.", "passageVi": "Bày tỏ cảm xúc không phải việc dễ. Trước đây, khi có chuyện chạnh lòng tôi cũng không nói gì cả. Như vậy thì bạn không thể biết được lòng tôi. Vì thế cũng có người bạn đã chia tay chỉ vì chuyện nhỏ. Bây giờ, khi có chuyện buồn bực tôi nói ra thành thật. Nói xong thì lòng nhẹ nhõm hơn và tôi cũng gần gũi với bạn hơn. Các bạn cũng đừng ngượng, hãy thử bày tỏ lòng mình.", "question": "Nội dung nào đúng với bài viết?", "options": ["Trước đây người viết hay im lặng khi thấy chạnh lòng", "Nói ra cảm xúc thì bạn bè sẽ giận", "Bây giờ người viết vẫn giấu chuyện buồn", "Người viết chưa từng mất người bạn nào"], "answer": 0, "explanation": "“예전에는 서운한 일이 있으면 아무 말도 안 했었습니다” → trước đây im lặng. Bây giờ người viết nói thật lòng và thấy gần bạn hơn; trước kia từng mất bạn vì chuyện nhỏ."},
+  {"id": "s4u3-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "여기는 제가 대학생 때 자주 오던 식당이에요.", "voice": "female", "options": ["Đây là quán ăn dạo này tôi hay đến.", "Đây là quán ăn tôi chỉ đến một lần hồi sinh viên.", "Đây là quán ăn tôi hay đến hồi sinh viên.", "Đây là quán ăn tôi làm thêm hồi sinh viên."], "answer": 2, "explanation": "대학생 때 자주 오던 = hồi sinh viên hay đến (việc lặp lại trong quá khứ → -던)."},
+  {"id": "s4u3-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "민수 씨가 왜 저렇게 속상해해요?", "voice": "male", "options": ["작년에 부산에 갔었어요.", "시험에 떨어졌거든요.", "민수 씨는 제 친구예요.", "네, 노래가 아주 신나요."], "answer": 1, "explanation": "Câu hỏi vì sao Minsu buồn bực như thế → lý do: “Vì anh ấy thi trượt mà” (떨어졌거든요)."},
+  {"id": "s4u3-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "어릴 때 친했던 친구가 그리워요.", "voice": "female", "words": ["어릴", "때", "친했던", "친구가", "그리워요."], "translation": "Tôi nhớ người bạn từng thân hồi nhỏ.", "explanation": "친했던 bổ nghĩa cho 친구; 친구가 그립다 = nhớ bạn."},
+  {"id": "s4u3-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "우리 아이는 낯선 사람을 무서워해요.", "voice": "male", "words": ["우리", "아이는", "낯선", "사람을", "무서워해요."], "translation": "Con tôi sợ người lạ.", "explanation": "Cảm xúc của người khác → 무서워하다, đối tượng đi với 을/를: 낯선 사람을."}
  ]
 }

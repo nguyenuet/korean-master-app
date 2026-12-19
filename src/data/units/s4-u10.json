@@ -1,112 +1,112 @@
 {
  "vocab": [
-  {"ko": "소비", "vi": "tiêu dùng, chi tiêu", "roman": "sobi", "note": "Hanja 消費 = tiêu phí. 소비하다: tiêu dùng.", "example": "젊은 사람들의 소비 습관이 바뀌고 있어요.", "exampleVi": "Thói quen tiêu dùng của người trẻ đang thay đổi."},
-  {"ko": "소비자", "vi": "người tiêu dùng", "roman": "sobija", "example": "소비자는 싸고 좋은 물건을 찾아요.", "exampleVi": "Người tiêu dùng tìm hàng vừa rẻ vừa tốt."},
-  {"ko": "소득", "vi": "thu nhập", "roman": "sodeuk", "note": "Hanja 所得 = sở đắc.", "example": "소득이 늘면 소비도 늘어요.", "exampleVi": "Thu nhập tăng thì tiêu dùng cũng tăng."},
-  {"ko": "지출", "vi": "khoản chi, chi tiêu", "roman": "jichul", "note": "Trái nghĩa: 수입 (khoản thu). 식비: tiền ăn; 교통비: tiền đi lại.", "example": "이번 달에는 지출이 너무 많았어요.", "exampleVi": "Tháng này chi tiêu nhiều quá."},
-  {"ko": "저축하다", "vi": "tiết kiệm, gửi tiết kiệm", "roman": "jeochukada", "note": "[저추카다]. Hanja 貯蓄 = trữ súc.", "example": "매달 월급의 일부를 저축해요.", "exampleVi": "Mỗi tháng tôi để dành một phần lương."},
+  {"ko": "절약하다", "vi": "tiết kiệm", "roman": "jeoryakada", "note": "[저랴카다]. Hanja 節約 = tiết ước.", "example": "물을 절약하는 습관이 필요해요.", "exampleVi": "Cần có thói quen tiết kiệm nước."},
+  {"ko": "아끼다", "vi": "dùng dè sẻn, tiết kiệm; quý trọng", "roman": "akkida", "note": "돈/시간/물을 아끼다. Với người thì nghĩa là yêu quý.", "example": "교통비를 아끼려고 걸어서 다녀요.", "exampleVi": "Tôi đi bộ để tiết kiệm tiền đi lại."},
+  {"ko": "낭비하다", "vi": "lãng phí", "roman": "nangbihada", "note": "Hanja 浪費 = lãng phí.", "example": "필요 없는 일에 시간을 낭비하지 마세요.", "exampleVi": "Đừng lãng phí thời gian vào việc không cần thiết."},
+  {"ko": "저축하다", "vi": "gửi tiết kiệm, để dành tiền", "roman": "jeochukada", "note": "[저추카다]. Hanja 貯蓄 = trữ súc.", "example": "매달 월급의 일부를 저축해요.", "exampleVi": "Mỗi tháng tôi để dành một phần lương."},
+  {"ko": "모으다", "vi": "gom góp, tích góp", "roman": "moeuda", "note": "Bỏ ㅡ: 모아요. 돈을 모으다: tích góp tiền.", "example": "여행을 가려고 돈을 모으고 있어요.", "exampleVi": "Tôi đang tích tiền để đi du lịch."},
+  {"ko": "지출", "vi": "khoản chi, chi tiêu", "roman": "jichul", "note": "Trái nghĩa: 수입 (khoản thu).", "example": "이번 달에는 지출이 너무 많았어요.", "exampleVi": "Tháng này chi tiêu nhiều quá."},
+  {"ko": "생활비", "vi": "sinh hoạt phí", "roman": "saenghwalbi", "note": "Hanja 生活費 = sinh hoạt phí.", "example": "도시에서는 생활비가 많이 들어요.", "exampleVi": "Ở thành phố tốn nhiều sinh hoạt phí."},
+  {"ko": "용돈", "vi": "tiền tiêu vặt", "roman": "yongdon", "note": "[용똔]", "example": "부모님께 매달 용돈을 받아요.", "exampleVi": "Mỗi tháng tôi nhận tiền tiêu vặt từ bố mẹ."},
   {"ko": "물가", "vi": "vật giá, giá cả", "roman": "mulga", "note": "[물까]. Hanja 物價 = vật giá.", "example": "서울은 물가가 비싼 도시예요.", "exampleVi": "Seoul là thành phố có giá cả đắt đỏ."},
-  {"ko": "경기", "vi": "tình hình kinh tế, làm ăn", "roman": "gyeonggi", "note": "Hanja 景氣 = cảnh khí. Từ đồng âm 경기 còn nghĩa “trận đấu”.", "example": "요즘 경기가 안 좋아서 장사가 힘들어요.", "exampleVi": "Dạo này kinh tế không tốt nên buôn bán khó khăn."},
-  {"ko": "불황", "vi": "suy thoái, kinh tế đình trệ", "roman": "bulhwang", "note": "Trái nghĩa: 호황.", "example": "불황이 오면 사람들은 돈을 아껴요.", "exampleVi": "Khi kinh tế suy thoái, mọi người tiết kiệm tiền."},
-  {"ko": "인상", "vi": "sự tăng (giá, lương)", "roman": "insang", "note": "Hanja 引上. Từ đồng âm 인상 (印象) = ấn tượng.", "example": "버스 요금 인상 소식을 들었어요?", "exampleVi": "Bạn nghe tin tăng giá vé xe buýt chưa?"},
-  {"ko": "할부", "vi": "trả góp", "roman": "halbu", "note": "Trái nghĩa: 일시불 (trả một lần).", "example": "노트북을 6개월 할부로 샀어요.", "exampleVi": "Tôi mua máy tính xách tay trả góp 6 tháng."},
-  {"ko": "충동구매", "vi": "mua sắm bốc đồng", "roman": "chungdonggumae", "note": "Hanja 衝動 = xung động.", "example": "세일할 때 충동구매를 하기 쉬워요.", "exampleVi": "Lúc giảm giá rất dễ mua sắm bốc đồng."},
-  {"ko": "과소비", "vi": "tiêu xài quá mức", "roman": "gwasobi", "note": "과 (過) = quá.", "example": "신용 카드를 쓰면 과소비하기 쉬워요.", "exampleVi": "Dùng thẻ tín dụng dễ tiêu quá tay."},
+  {"ko": "전기 요금", "vi": "tiền điện", "roman": "jeongi yogeum", "note": "Tương tự: 수도 요금 (tiền nước), 가스 요금 (tiền ga).", "example": "여름에는 전기 요금이 많이 나와요.", "exampleVi": "Mùa hè tiền điện lên cao."},
   {"ko": "가계부", "vi": "sổ chi tiêu gia đình", "roman": "gagyebu", "note": "가계부를 쓰다: ghi sổ chi tiêu.", "example": "저는 매일 가계부를 써요.", "exampleVi": "Ngày nào tôi cũng ghi sổ chi tiêu."},
-  {"ko": "수요", "vi": "nhu cầu (thị trường)", "roman": "suyo", "note": "Hanja 需要 = nhu yếu. Trái nghĩa: 공급 (nguồn cung).", "example": "여름에는 에어컨 수요가 늘어요.", "exampleVi": "Mùa hè nhu cầu mua điều hòa tăng."},
-  {"ko": "합리적", "vi": "hợp lý", "roman": "hamnijeok", "note": "[함니적]. 합리적이다, 합리적인 N.", "example": "이 가게는 가격이 합리적이에요.", "exampleVi": "Cửa hàng này giá cả hợp lý."},
-  {"ko": "알뜰하다", "vi": "tằn tiện, biết vun vén", "roman": "altteulhada", "example": "어머니는 알뜰하게 생활하세요.", "exampleVi": "Mẹ tôi sống rất tằn tiện."},
+  {"ko": "충동구매", "vi": "mua sắm bốc đồng", "roman": "chungdonggumae", "note": "Hanja 衝動 = xung động.", "example": "세일할 때 충동구매를 하기 쉬워요.", "exampleVi": "Lúc giảm giá rất dễ mua sắm bốc đồng."},
+  {"ko": "과소비", "vi": "tiêu xài quá mức", "roman": "gwasobi", "note": "과 (過) = quá, 소비 (消費) = tiêu dùng.", "example": "신용 카드를 쓰면 과소비하기 쉬워요.", "exampleVi": "Dùng thẻ tín dụng dễ tiêu quá tay."},
+  {"ko": "할부", "vi": "trả góp", "roman": "halbu", "note": "Trái nghĩa: 일시불 (trả một lần).", "example": "노트북을 6개월 할부로 샀어요.", "exampleVi": "Tôi mua máy tính xách tay trả góp 6 tháng."},
+  {"ko": "중고품", "vi": "đồ cũ, hàng đã qua sử dụng", "roman": "junggopum", "note": "중고 + N: 중고 책, 중고 휴대폰.", "example": "책상을 중고품으로 사서 돈을 아꼈어요.", "exampleVi": "Tôi mua bàn cũ nên tiết kiệm được tiền."},
+  {"ko": "품질", "vi": "chất lượng", "roman": "pumjil", "note": "Hanja 品質 = phẩm chất.", "example": "이 옷은 싸지만 품질이 좋아요.", "exampleVi": "Chiếc áo này rẻ nhưng chất lượng tốt."},
   {"ko": "따지다", "vi": "cân nhắc, xét kỹ", "roman": "ttajida", "example": "물건을 살 때 가격과 품질을 따져요.", "exampleVi": "Khi mua đồ tôi cân nhắc giá cả và chất lượng."},
-  {"ko": "이익", "vi": "lợi nhuận, lãi", "roman": "iik", "note": "Hanja 利益 = lợi ích. Trái nghĩa: 손해 (lỗ, thiệt hại).", "example": "이 가게는 손님이 많아서 이익이 커요.", "exampleVi": "Cửa hàng này đông khách nên lãi nhiều."}
+  {"ko": "알뜰하다", "vi": "tằn tiện, biết vun vén", "roman": "altteulhada", "example": "어머니는 알뜰하게 생활하세요.", "exampleVi": "Mẹ tôi sống rất tằn tiện."}
  ],
  "grammar": [
   {
-   "pattern": "N에 불과하다",
-   "meaning": "Chỉ là ..., không quá ...",
-   "explanation": "Cho biết một con số, mức độ hay giá trị là nhỏ, không đáng kể. Thường đi sau số lượng (10명, 5%) hoặc danh từ như 핑계, 시작, 숫자, 소문. Dùng nhiều trong bài viết, tin tức, thuyết trình. So với N밖에 đã học: 밖에 phải đi với câu phủ định (없다, 안, 못), còn 에 불과하다 tự nó đứng cuối câu ở dạng khẳng định. Đứng trước danh từ thì dùng 에 불과한 N.",
+   "pattern": "V/A-(으)ㄹ수록",
+   "meaning": "càng … càng …",
+   "explanation": "Diễn tả khi mức độ của vế trước tăng thì kết quả ở vế sau cũng thay đổi theo. Để nhấn mạnh, thường lặp lại cùng một động từ hay tính từ: -(으)면 -(으)ㄹ수록 (하면 할수록). Có thể lược phần -(으)면 mà nghĩa không đổi: 할수록 재미있어요. Vế sau thường là tính từ hoặc -아/어지다. Với danh từ dùng N일수록 (좋은 물건일수록 = càng là đồ tốt).",
    "rules": [
-    {"condition": "Số lượng, danh từ bất kỳ", "form": "N + 에 불과하다", "sample": "두 명 → 두 명에 불과하다, 핑계 → 핑계에 불과하다"},
-    {"condition": "Quá khứ", "form": "N + 에 불과했다", "sample": "열 개에 불과했다"}
+    {"condition": "Không có patchim", "form": "V/A + ㄹ수록", "sample": "보다 → 보면 볼수록, 크다 → 크면 클수록"},
+    {"condition": "Có patchim", "form": "V/A + 을수록", "sample": "많다 → 많으면 많을수록, 먹다 → 먹으면 먹을수록"},
+    {"condition": "Thân từ ㄹ", "form": "Thân từ + 수록", "sample": "살다 → 살면 살수록"},
+    {"condition": "Bất quy tắc ㅂ, ㄷ", "form": "ㅂ → 우, ㄷ → ㄹ", "sample": "어렵다 → 어려우면 어려울수록, 듣다 → 들으면 들을수록"}
    ],
    "mistakes": [
-    "Thêm phủ định như 밖에: ❌ 다섯 명에 불과하지 않아요 (muốn nói “chỉ có năm người”) → ✅ 다섯 명에 불과해요.",
-    "Dùng sai tiểu từ: ❌ 다섯 명이 불과해요 → ✅ 다섯 명에 불과해요."
+    "❌ 운동을 하면 먹을수록 건강해져요. → ✅ 운동을 하면 할수록 건강해져요. (Phải lặp lại cùng một động từ.)",
+    "❌ 많으면 많는수록 좋아요. → ✅ 많으면 많을수록 좋아요. (Luôn dùng -(으)ㄹ수록, không dùng -는수록.)"
    ],
    "examples": [
-    {"ko": "우리 반에서 가계부를 쓰는 사람은 두 명에 불과해요.", "vi": "Trong lớp tôi, số người ghi sổ chi tiêu chỉ có hai người."},
-    {"ko": "바쁘다는 말은 핑계에 불과합니다.", "vi": "Nói bận chỉ là cái cớ mà thôi."},
-    {"ko": "작년에는 손님이 하루에 열 명에 불과했습니다.", "vi": "Năm ngoái mỗi ngày chỉ có vẻn vẹn mười khách."}
+    {"ko": "물건이 좋을수록 값이 비싸요.", "vi": "Đồ càng tốt thì giá càng đắt."},
+    {"ko": "한국어는 공부하면 할수록 재미있어요.", "vi": "Tiếng Hàn càng học càng thấy hay."},
+    {"ko": "저축은 빨리 시작할수록 좋아요.", "vi": "Tiết kiệm tiền càng bắt đầu sớm càng tốt."}
    ]
   },
   {
-   "pattern": "V-는 만큼, N만큼",
-   "meaning": "Bằng ..., tương xứng với ..., bao nhiêu thì bấy nhiêu",
-   "explanation": "Cho biết hai vế tương đương về mức độ hoặc số lượng. N만큼 so sánh ngang bằng: 형만큼 키가 크다. V-는 만큼 nghĩa là “làm bao nhiêu thì được bấy nhiêu”. Ngoài ra -(으)ㄴ/는 만큼 còn nêu căn cứ: “vì ... nên tương xứng là ...”. So với N보다 (hơn), 만큼 là ngang bằng; trong câu phủ định nghĩa là không bằng. Sau danh từ viết liền, sau định ngữ viết cách.",
+   "pattern": "V-는 모양이다, A-(으)ㄴ 모양이다",
+   "meaning": "có vẻ như …, hình như …",
+   "explanation": "Phỏng đoán dựa vào điều mình nhìn thấy, nghe thấy ở bên ngoài: thấy mọi người mặc áo dày thì nói 밖이 추운 모양이에요. Nghĩa gần như -나 보다, -(으)ㄴ가 보다 (bài 1) nhưng nghe trang trọng hơn một chút, dùng được cả khi viết. Vì là suy đoán từ dấu hiệu nên không dùng cho cảm giác, suy nghĩ của chính mình, cũng không dùng cho điều mình đã trực tiếp trải nghiệm; khi đó dùng -는 것 같다. Phần đứng trước 모양 chia giống định ngữ.",
    "rules": [
-    {"condition": "Danh từ (viết liền)", "form": "N + 만큼", "sample": "작년 → 작년만큼, 월급 → 월급만큼"},
-    {"condition": "Động từ hiện tại / quá khứ", "form": "V + -는 만큼 / -(으)ㄴ 만큼", "sample": "노력하다 → 노력하는 만큼, 벌다 → 번 만큼"},
-    {"condition": "Tính từ", "form": "A + -(으)ㄴ 만큼", "sample": "비싸다 → 비싼 만큼, 중요하다 → 중요한 만큼"}
+    {"condition": "Động từ hiện tại; 있다, 없다", "form": "V + 는 모양이다", "sample": "자다 → 자는 모양이다, 재미있다 → 재미있는 모양이다"},
+    {"condition": "Tính từ không có / có patchim", "form": "A + ㄴ / 은 모양이다", "sample": "바쁘다 → 바쁜 모양이다, 좋다 → 좋은 모양이다"},
+    {"condition": "Động từ quá khứ / tương lai", "form": "V + (으)ㄴ / (으)ㄹ 모양이다", "sample": "가다 → 간 모양이다 / 갈 모양이다"},
+    {"condition": "Danh từ", "form": "N + 인 모양이다", "sample": "학생 → 학생인 모양이다"}
    ],
    "mistakes": [
-    "Viết cách sau danh từ: ❌ 형 만큼 → ✅ 형만큼; viết liền sau động từ: ❌ 노력한만큼 → ✅ 노력한 만큼.",
-    "Dùng -기 trước 만큼: ❌ 노력하기 만큼 → ✅ 노력하는 만큼. Trước 만큼, động từ phải ở dạng định ngữ."
+    "❌ 저는 피곤한 모양이에요. → ✅ 저는 피곤한 것 같아요. (Không dùng để đoán về chính mình.)",
+    "❌ 요즘 바쁘는 모양이에요. → ✅ 요즘 바쁜 모양이에요. (바쁘다 là tính từ nên dùng -(으)ㄴ.)",
+    "❌ 땅이 젖었네요. 어젯밤에 비가 오는 모양이에요. → ✅ 어젯밤에 비가 온 모양이에요. (Việc đã xảy ra thì dùng -(으)ㄴ.)"
    ],
    "examples": [
-    {"ko": "이 식당은 호텔만큼 비싸요.", "vi": "Nhà hàng này đắt ngang khách sạn."},
-    {"ko": "알뜰하게 사는 만큼 돈이 모여요.", "vi": "Sống tằn tiện bao nhiêu thì tích được tiền bấy nhiêu."},
-    {"ko": "가격이 비싼 만큼 품질이 좋아요.", "vi": "Giá đắt nên chất lượng cũng tốt tương xứng."}
+    {"ko": "가게에 사람이 많네요. 할인을 하는 모양이에요.", "vi": "Cửa hàng đông người nhỉ. Có vẻ đang giảm giá."},
+    {"ko": "란 씨가 전화를 안 받아요. 많이 바쁜 모양이에요.", "vi": "Lan không nghe máy. Hình như chị ấy bận lắm."},
+    {"ko": "동생이 웃고 있어요. 용돈을 받은 모양이에요.", "vi": "Em tôi đang cười. Chắc là vừa được cho tiền tiêu vặt."}
    ]
   },
   {
-   "pattern": "V/A-(으)나",
-   "meaning": "... nhưng ... (văn viết)",
-   "explanation": "Nối hai vế trái ngược nhau, nghĩa giống -지만 nhưng trang trọng hơn. Dùng trong bài viết, tin tức, báo cáo, phát biểu; ít dùng khi trò chuyện. Có thể chia quá khứ trước -(으)나: -았/었으나. Từ nối đầu câu 그러나 cũng từ đây mà ra. So với -(으)ㄴ/는 반면에 (bài 4) dùng để đối chiếu hai mặt, -(으)나 chỉ đơn giản nối hai ý trái nhau.",
+   "pattern": "V-느라고",
+   "meaning": "Vì mải, vì bận ... nên (không làm được, bị ảnh hưởng)",
+   "explanation": "Nêu việc chiếm thời gian, công sức, tiền bạc ở vế trước làm nguyên nhân, dẫn đến kết quả không tốt hoặc không làm được việc khác ở vế sau. Hai vế phải cùng chủ ngữ. Chỉ dùng với động từ chỉ hành động có ý chí, kéo dài, không dùng với tính từ. Không chia quá khứ trước -느라고, và vế sau không dùng mệnh lệnh hay rủ rê. So với -아/어서 dùng cho mọi lý do, -느라고 chỉ dùng khi vế trước là việc làm mất thời gian, công sức. Khi nói thường rút gọn thành -느라.",
    "rules": [
-    {"condition": "Động từ/tính từ có patchim", "form": "V/A + -으나", "sample": "많다 → 많으나, 작다 → 작으나"},
-    {"condition": "Không có patchim hoặc có patchim ㄹ", "form": "V/A + -나", "sample": "비싸다 → 비싸나, 늘다 → 느나 (bỏ ㄹ)"},
-    {"condition": "Quá khứ", "form": "V/A + -았/었으나", "sample": "오르다 → 올랐으나, 노력하다 → 노력했으나"},
-    {"condition": "Danh từ", "form": "N + (이)나", "sample": "학생 → 학생이나 (tuy là học sinh nhưng)"}
+    {"condition": "Động từ (có hoặc không có patchim)", "form": "V + 느라고", "sample": "쓰다 → 쓰느라고, 찾다 → 찾느라고"},
+    {"condition": "Động từ có patchim ㄹ", "form": "Bỏ ㄹ + 느라고", "sample": "만들다 → 만드느라고, 놀다 → 노느라고"}
    ],
    "mistakes": [
-    "Dùng trong lời nói thân mật: ❌ 나는 가고 싶으나 시간이 없어 → ✅ 나는 가고 싶지만 시간이 없어.",
-    "Nhầm với -거나 (hoặc): 비싸나 좋다 = đắt nhưng tốt; 비싸거나 좋다 = đắt hoặc tốt."
+    "❌ 아이가 우느라고 제가 못 잤어요. → ✅ 아이가 울어서 제가 못 잤어요. (Hai vế khác chủ ngữ thì dùng -아/어서.)",
+    "❌ 청소했느라고 전화를 못 받았어요. → ✅ 청소하느라고 전화를 못 받았어요. (Không chia quá khứ trước -느라고.)",
+    "❌ 바쁘느라고 못 갔어요. → ✅ 바빠서 못 갔어요. (Không dùng với tính từ.)"
    ],
    "examples": [
-    {"ko": "물가는 올랐으나 월급은 오르지 않았다.", "vi": "Giá cả tăng nhưng lương không tăng."},
-    {"ko": "이 제품은 가격은 비싸나 오래 쓸 수 있다.", "vi": "Sản phẩm này giá đắt nhưng dùng được lâu."},
-    {"ko": "손님은 많으나 이익은 적다.", "vi": "Khách thì đông nhưng lãi ít."}
+    {"ko": "새 컴퓨터를 사느라고 돈을 다 썼어요.", "vi": "Vì mua máy tính mới nên tôi tiêu hết tiền."},
+    {"ko": "아르바이트를 하느라고 공부할 시간이 없어요.", "vi": "Vì bận làm thêm nên tôi không có thời gian học."},
+    {"ko": "손님 음식을 만드느라 하루 종일 못 쉬었어요.", "vi": "Vì mải nấu đồ ăn đãi khách nên cả ngày tôi không được nghỉ."}
    ]
   }
  ],
  "dialogue": {
   "title": "Tiền lương đi đâu hết?",
-  "context": "Mai và Dongha là đồng nghiệp ở một công ty nghiên cứu thị trường. Hai người vừa xem bản khảo sát của công ty vừa nói chuyện tiền nong.",
-  "speakers": {
-   "A": {"name": "Mai", "nameKo": "마이", "gender": "female"},
-   "B": {"name": "Dongha", "nameKo": "동하", "gender": "male"}
-  },
+  "context": "Giờ nghỉ trưa, Mai và đồng nghiệp Dongha vừa ăn vừa nói chuyện tiền nong.",
+  "speakers": {"A": {"name": "Mai", "nameKo": "마이", "gender": "female"}, "B": {"name": "Dongha", "nameKo": "동하", "gender": "male"}},
   "lines": [
-   {"speaker": "A", "ko": "동하 씨, 요즘 물가가 너무 올라서 장을 보기가 무서워요.", "vi": "Anh Dongha, dạo này giá cả tăng quá, tôi sợ cả đi chợ."},
-   {"speaker": "B", "ko": "맞아요. 우리 조사에도 ‘소득은 늘었으나 생활은 더 어려워졌다’는 답이 많아요.", "vi": "Đúng thế. Trong khảo sát của mình cũng nhiều câu trả lời là “thu nhập tăng nhưng cuộc sống khó khăn hơn”."},
-   {"speaker": "A", "ko": "저도 월급날이 지나면 돈이 다 없어져요. 저축하는 돈은 5만 원에 불과해요.", "vi": "Tôi cũng vậy, qua ngày lĩnh lương là hết sạch tiền. Tiền để dành chỉ vỏn vẹn 50 nghìn won."},
-   {"speaker": "B", "ko": "가계부를 써 봤어요? 쓰다 보면 어디에서 과소비를 하는지 알 수 있어요.", "vi": "Cô thử ghi sổ chi tiêu chưa? Ghi một thời gian sẽ biết mình tiêu quá tay ở đâu."},
-   {"speaker": "A", "ko": "사실 인터넷에서 충동구매를 자주 해요. 지난주에도 할부로 가방을 샀어요.", "vi": "Thật ra tôi hay mua sắm bốc đồng trên mạng. Tuần trước tôi còn mua túi trả góp."},
-   {"speaker": "B", "ko": "물건을 사기 전에 꼭 필요한지 하루만 더 생각해 보세요.", "vi": "Trước khi mua, cô thử nghĩ thêm một ngày xem có thật sự cần không."},
-   {"speaker": "A", "ko": "동하 씨는 정말 알뜰하네요. 저도 동하 씨만큼 저축하고 싶어요.", "vi": "Anh Dongha biết vun vén thật đấy. Tôi cũng muốn tiết kiệm được như anh."},
-   {"speaker": "B", "ko": "할 수 있어요. 아끼는 만큼 돈이 모이니까요.", "vi": "Cô làm được mà. Vì tiết kiệm bao nhiêu thì tiền tích lại bấy nhiêu."},
-   {"speaker": "A", "ko": "좋아요. 오늘부터 가계부를 써야겠어요!", "vi": "Được rồi. Từ hôm nay tôi phải ghi sổ chi tiêu mới được!"}
+   {"speaker": "A", "ko": "동하 씨, 요즘 매일 도시락을 싸 오네요. 돈을 모으는 모양이에요.", "vi": "Anh Dongha, dạo này ngày nào anh cũng mang cơm hộp nhỉ. Có vẻ anh đang để dành tiền."},
+   {"speaker": "B", "ko": "네, 내년에 이사하려고 저축하고 있어요. 점심값을 아끼니까 생활비가 많이 줄었어요.", "vi": "Vâng, tôi đang tiết kiệm để sang năm chuyển nhà. Bớt tiền ăn trưa nên sinh hoạt phí giảm nhiều."},
+   {"speaker": "A", "ko": "알뜰하네요. 저는 지난달에 노트북을 사느라고 저축을 하나도 못 했어요.", "vi": "Anh biết vun vén thật. Tháng trước tôi mua máy tính xách tay nên chẳng để dành được đồng nào."},
+   {"speaker": "B", "ko": "요즘 물가도 많이 올랐잖아요. 혹시 가계부를 써 봤어요?", "vi": "Dạo này giá cả cũng tăng nhiều mà. Cô đã thử ghi sổ chi tiêu chưa?"},
+   {"speaker": "A", "ko": "아니요. 가계부를 쓰면 정말 도움이 돼요?", "vi": "Chưa. Ghi sổ chi tiêu có thật sự giúp ích không?"},
+   {"speaker": "B", "ko": "그럼요. 쓰면 쓸수록 돈을 어디에 낭비하는지 잘 알게 돼요.", "vi": "Có chứ. Càng ghi càng biết rõ mình lãng phí tiền vào đâu."},
+   {"speaker": "A", "ko": "사실 저는 인터넷에서 충동구매를 자주 해요. 싼 물건을 보면 참기가 힘들어요.", "vi": "Thật ra tôi hay mua sắm bốc đồng trên mạng. Thấy đồ rẻ là khó nhịn được."},
+   {"speaker": "B", "ko": "사기 전에 하루만 더 생각해 보세요. 오래 생각할수록 필요 없는 물건을 안 사게 돼요.", "vi": "Trước khi mua cô thử nghĩ thêm một ngày xem. Nghĩ càng lâu thì càng không mua những thứ không cần."},
+   {"speaker": "A", "ko": "좋은 방법이네요. 오늘부터 가계부를 써야겠어요!", "vi": "Cách hay đấy. Từ hôm nay tôi phải ghi sổ chi tiêu mới được!"}
   ]
  },
  "exercises": [
-  {"id": "s4u10-e1", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "저축을 하는 직원은 열 명 중에서 세 명___ 불과합니다.", "sentenceVi": "Trong mười nhân viên, số người tiết kiệm chỉ có ba người.", "options": ["이", "을", "에", "으로"], "answer": 2, "explanation": "Cấu trúc cố định N에 불과하다 = chỉ là, không quá."},
-  {"id": "s4u10-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "돈은 ___ 만큼 모여요.", "sentenceVi": "Tiết kiệm bao nhiêu thì tiền tích lại bấy nhiêu.", "options": ["아끼는", "아끼기", "아껴서", "아끼고"], "answer": 0, "explanation": "Trước 만큼, động từ ở dạng định ngữ: 아끼다 → 아끼는 만큼."},
-  {"id": "s4u10-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để hoàn thành câu trong bài báo.", "sentence": "채소 가격은 많이 ___ 과일 가격은 오르지 않았다.", "sentenceVi": "Giá rau tăng nhiều nhưng giá hoa quả không tăng.", "options": ["오르느라고", "올랐으나", "오르려면", "오르도록"], "answer": 1, "explanation": "Hai ý trái nhau trong văn viết → -았/었으나: 오르다 → 올랐으나."},
-  {"id": "s4u10-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "소득", "vi": "thu nhập"}, {"ko": "지출", "vi": "khoản chi"}, {"ko": "물가", "vi": "giá cả"}, {"ko": "할부", "vi": "trả góp"}, {"ko": "불황", "vi": "suy thoái kinh tế"}], "explanation": "소득 (thu nhập) ↔ 지출 (khoản chi); 물가 (vật giá), 할부 (trả góp), 불황 (suy thoái)."},
-  {"id": "s4u10-e5", "type": "reading", "skill": "reading", "prompt": "Đọc bản tin nội bộ của một công ty và trả lời câu hỏi.", "passage": "우리 회사가 직원 백 명에게 소비 습관에 대해 물었다. 매달 저축을 하는 직원은 예순 명이었다. 그러나 가계부를 쓰는 직원은 열다섯 명에 불과했다. 가장 지출이 많은 것은 식비였고, 그다음은 교통비였다. 물건을 살 때 무엇을 가장 먼저 보는지도 물었다. 디자인을 보는 사람도 있었으나 가격을 본다는 대답이 가장 많았다.", "passageVi": "Công ty chúng tôi đã hỏi một trăm nhân viên về thói quen chi tiêu. Có sáu mươi nhân viên tiết kiệm hằng tháng. Nhưng số nhân viên ghi sổ chi tiêu chỉ có mười lăm người. Khoản chi nhiều nhất là tiền ăn, tiếp theo là tiền đi lại. Chúng tôi cũng hỏi khi mua đồ thì xem gì trước tiên. Có người xem thiết kế, nhưng câu trả lời “xem giá” là nhiều nhất.", "question": "Nội dung nào đúng với bản tin?", "options": ["Đa số nhân viên ghi sổ chi tiêu", "Khoản chi lớn nhất là tiền đi lại", "Nhiều người xem thiết kế trước tiên nhất", "Số người tiết kiệm hằng tháng nhiều hơn số người ghi sổ chi tiêu"], "answer": 3, "explanation": "60 người tiết kiệm (예순 명) so với 15 người ghi sổ chi tiêu (열다섯 명에 불과했다). Chi nhiều nhất là tiền ăn và câu trả lời nhiều nhất là xem giá trước."},
-  {"id": "s4u10-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "싼 물건을 사는 것이 항상 합리적인 소비는 아니다. 나는 작년에 싼 우산을 다섯 개나 샀다. 가격은 쌌으나 금방 고장이 났다. 그래서 좋은 우산을 하나 샀는데 지금까지 잘 쓰고 있다. 계산해 보니 싼 우산 다섯 개의 값이 좋은 우산 하나만큼 비쌌다. 물건을 살 때는 가격뿐만 아니라 품질도 따져야 한다.", "passageVi": "Mua đồ rẻ không phải lúc nào cũng là tiêu dùng hợp lý. Năm ngoái tôi mua tới năm chiếc ô rẻ tiền. Giá thì rẻ nhưng hỏng rất nhanh. Vì vậy tôi mua một chiếc ô tốt và đến giờ vẫn dùng tốt. Tính ra thì tiền năm chiếc ô rẻ đắt bằng một chiếc ô tốt. Khi mua đồ phải cân nhắc không chỉ giá mà cả chất lượng.", "question": "Người viết muốn nói điều gì?", "options": ["Nên cân nhắc cả chất lượng khi mua đồ", "Đồ rẻ luôn là lựa chọn hợp lý", "Nên mua nhiều ô để dự phòng", "Đồ đắt thường nhanh hỏng"], "answer": 0, "explanation": "Câu kết: “가격뿐만 아니라 품질도 따져야 한다” → xét cả giá lẫn chất lượng."},
-  {"id": "s4u10-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "이 가방은 비싼 만큼 오래 쓸 수 있어요.", "voice": "female", "options": ["Chiếc túi này đắt nhưng nhanh hỏng.", "Chiếc túi này đắt và cũng dùng được lâu tương xứng.", "Chiếc túi này vừa rẻ vừa bền.", "Chiếc túi này không đắt bằng chiếc kia."], "answer": 1, "explanation": "비싼 만큼 = đắt nên tương xứng; 오래 쓸 수 있어요 = dùng được lâu."},
-  {"id": "s4u10-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe bản tin ngắn và chọn nội dung đúng.", "audio": "작년보다 손님은 늘었으나 이익은 줄었습니다.", "voice": "male", "options": ["Khách và lãi đều tăng.", "Khách và lãi đều giảm.", "Khách giảm nhưng lãi tăng.", "Khách tăng nhưng lãi giảm."], "answer": 3, "explanation": "손님은 늘었으나 = khách tăng nhưng; 이익은 줄었습니다 = lãi giảm."},
-  {"id": "s4u10-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "이번 달에 저축한 돈은 만 원에 불과해요.", "voice": "female", "words": ["이번", "달에", "저축한", "돈은", "만", "원에", "불과해요."], "translation": "Số tiền tiết kiệm được tháng này chỉ vẻn vẹn mười nghìn won.", "explanation": "만 원에 불과하다 = chỉ có mười nghìn won."},
-  {"id": "s4u10-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "올해는 작년만큼 경기가 나쁘지 않아요.", "voice": "male", "words": ["올해는", "작년만큼", "경기가", "나쁘지", "않아요."], "translation": "Năm nay kinh tế không xấu như năm ngoái.", "explanation": "N만큼 + phủ định = không bằng, không đến mức như N."}
+  {"id": "s4u10-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "돈은 쓰면 ___ 더 쓰고 싶어져요.", "sentenceVi": "Tiền càng tiêu càng muốn tiêu thêm.", "options": ["쓰는수록", "쓸수록", "쓰자마자", "쓰려고"], "answer": 1, "explanation": "“Càng ... càng ...” → -(으)면 -(으)ㄹ수록: 쓰면 쓸수록. Không có dạng -는수록."},
+  {"id": "s4u10-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "마이 씨가 요즘 택시를 안 타네요. 교통비를 ___ 모양이에요.", "sentenceVi": "Dạo này Mai không đi taxi nhỉ. Có vẻ cô ấy đang tiết kiệm tiền đi lại.", "options": ["아끼는", "아끼고", "아껴서", "아끼기"], "answer": 0, "explanation": "Đoán từ điều nhìn thấy → V-는 모양이다: 아끼다 → 아끼는 모양이에요."},
+  {"id": "s4u10-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "어제 아르바이트를 ___ 친구 생일 파티에 못 갔어요.", "sentenceVi": "Hôm qua vì bận làm thêm nên tôi không đi dự tiệc sinh nhật bạn được.", "options": ["했느라고", "하려면", "하자마자", "하느라고"], "answer": 3, "explanation": "Việc chiếm thời gian khiến không làm được việc khác, cùng chủ ngữ → V-느라고. Không chia quá khứ trước -느라고."},
+  {"id": "s4u10-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "지출", "vi": "khoản chi"}, {"ko": "물가", "vi": "giá cả"}, {"ko": "할부", "vi": "trả góp"}, {"ko": "용돈", "vi": "tiền tiêu vặt"}, {"ko": "중고품", "vi": "đồ cũ"}], "explanation": "지출 (khoản chi), 물가 (vật giá), 할부 (trả góp), 용돈 (tiền tiêu vặt), 중고품 (hàng đã qua sử dụng)."},
+  {"id": "s4u10-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "싼 물건을 사는 것이 항상 돈을 아끼는 방법은 아니다. 나는 작년에 싼 우산을 다섯 개나 샀다. 가격은 쌌지만 모두 금방 고장이 났다. 그래서 이번에는 좋은 우산을 하나 샀는데 지금까지 잘 쓰고 있다. 싼 우산 다섯 개의 값을 계산했더니 좋은 우산 하나보다 더 비쌌다. 물건을 살 때는 가격뿐만 아니라 품질도 따져야 한다.", "passageVi": "Mua đồ rẻ không phải lúc nào cũng là cách tiết kiệm tiền. Năm ngoái tôi mua tới năm chiếc ô rẻ tiền. Giá thì rẻ nhưng tất cả đều nhanh hỏng. Vì vậy lần này tôi mua một chiếc ô tốt và đến giờ vẫn dùng tốt. Tính tiền năm chiếc ô rẻ thì còn đắt hơn một chiếc ô tốt. Khi mua đồ phải cân nhắc không chỉ giá mà cả chất lượng.", "question": "Người viết muốn nói điều gì?", "options": ["Nên mua nhiều ô để dự phòng", "Đồ rẻ luôn là lựa chọn tốt nhất", "Nên cân nhắc cả chất lượng khi mua đồ", "Đồ đắt thường nhanh hỏng"], "answer": 2, "explanation": "Câu kết: “가격뿐만 아니라 품질도 따져야 한다” → xét cả giá lẫn chất lượng."},
+  {"id": "s4u10-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "작년 여름에 우리 집은 전기 요금이 아주 많이 나왔다. 에어컨을 하루 종일 켰기 때문이다. 그래서 올해는 온 가족이 전기를 절약하기로 했다. 우리는 쓰지 않는 플러그를 뽑아 놓았다. 방에서 나갈 때는 불을 꼭 껐다. 에어컨도 정말 더울 때만 켰다. 그랬더니 전기 요금이 작년의 반으로 줄었다. 작은 습관이 쌓일수록 돈도 많이 모인다.", "passageVi": "Mùa hè năm ngoái, tiền điện nhà tôi lên rất cao. Đó là vì chúng tôi bật điều hòa cả ngày. Vì vậy năm nay cả nhà quyết định tiết kiệm điện. Chúng tôi rút sẵn các phích cắm không dùng. Khi ra khỏi phòng nhất định tắt đèn. Điều hòa cũng chỉ bật khi thật sự nóng. Làm vậy thì tiền điện giảm còn một nửa so với năm ngoái. Thói quen nhỏ càng tích lại thì tiền cũng càng nhiều.", "question": "Năm nay gia đình này đã làm gì để tiết kiệm điện?", "options": ["Mua máy điều hòa mới", "Bật điều hòa cả ngày", "Cả nhà ở chung một phòng", "Rút phích cắm không dùng"], "answer": 3, "explanation": "“쓰지 않는 플러그를 뽑아 놓았다” → rút phích cắm không dùng. Bật điều hòa cả ngày là chuyện năm ngoái."},
+  {"id": "s4u10-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "민수 씨가 새 차를 샀네요. 그동안 돈을 많이 모은 모양이에요.", "voice": "female", "options": ["Người nói đoán Minsu đã để dành được nhiều tiền.", "Người nói khuyên Minsu nên để dành tiền.", "Người nói đã mua xe mới.", "Minsu muốn mua xe nhưng không có tiền."], "answer": 0, "explanation": "Thấy Minsu mua xe mới nên đoán: 돈을 많이 모은 모양이에요 = có vẻ đã tích góp được nhiều tiền."},
+  {"id": "s4u10-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "이번 달에는 왜 저축을 못 했어요?", "voice": "male", "options": ["매달 십만 원씩 저축하세요.", "이사하느라고 돈을 다 썼어요.", "네, 가계부를 쓰면 좋아요.", "은행은 네 시에 문을 닫아요."], "answer": 1, "explanation": "Hỏi lý do không để dành được → “Vì chuyển nhà nên tiêu hết tiền” (V-느라고)."},
+  {"id": "s4u10-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "물가가 오를수록 생활비가 더 많이 들어요.", "voice": "female", "words": ["물가가", "오를수록", "생활비가", "더", "많이", "들어요."], "translation": "Giá cả càng tăng thì sinh hoạt phí càng tốn nhiều hơn.", "explanation": "오르다 → 오를수록 = càng tăng; 생활비가 들다 = tốn sinh hoạt phí."},
+  {"id": "s4u10-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "휴대폰을 새로 사느라고 용돈을 다 썼어요.", "voice": "male", "words": ["휴대폰을", "새로", "사느라고", "용돈을", "다", "썼어요."], "translation": "Vì mua điện thoại mới nên tôi tiêu hết tiền tiêu vặt.", "explanation": "Việc mua điện thoại tốn tiền dẫn đến hết tiền tiêu vặt → 사느라고."}
  ]
 }

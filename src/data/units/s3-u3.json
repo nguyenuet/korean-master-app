@@ -20,7 +20,7 @@
   {"ko": "효과", "vi": "hiệu quả, tác dụng", "roman": "hyogwa", "note": "Cũng đọc [효꽈]. Hán Việt: hiệu quả.", "example": "이 운동은 효과가 좋아요.", "exampleVi": "Bài tập này có hiệu quả tốt."}
  ],
  "grammar": [
-  {"pattern": "V-는 게 좋다", "meaning": "nên …, tốt hơn là …", "explanation": "Dùng để khuyên nhẹ nhàng rằng nên làm việc gì. 게 là dạng rút gọn của 것이, nên dạng đầy đủ là -는 것이 좋다. Lời khuyên này mềm hơn -아/어야 하다 (bắt buộc) và chắc chắn hơn -는 게 어때요? (gợi ý, hỏi ý). Khuyên không nên làm thì dùng -지 않는 게 좋다. Chỉ gắn với động từ và 있다.", "rules": [
+  {"pattern": "V-는 게 좋다", "meaning": "nên …, tốt hơn là …", "explanation": "Dùng để khuyên nhẹ nhàng rằng nên làm việc gì. 게 là dạng rút gọn của 것이, nên dạng đầy đủ là -는 것이 좋다. Lời khuyên này mềm hơn -아/어야 하다 (bắt buộc) và chắc chắn hơn -는 게 어때요? (gợi ý, hỏi ý). Khuyên không nên làm thì dùng -지 않는 게 좋다. Chỉ gắn với động từ và 있다 (ở lại).", "rules": [
    {"condition": "Thân động từ có hay không có patchim", "form": "V + 는 게 좋다", "sample": "쉬다 → 쉬는 게 좋아요, 먹다 → 먹는 게 좋아요"},
    {"condition": "Thân từ kết thúc bằng ㄹ", "form": "rụng ㄹ + 는 게 좋다", "sample": "만들다 → 만드는 게 좋아요, 열다 → 여는 게 좋아요"},
    {"condition": "Khuyên không nên", "form": "V + 지 않는 게 좋다", "sample": "마시다 → 마시지 않는 게 좋아요"}
@@ -32,30 +32,33 @@
    {"ko": "낮잠은 너무 오래 자지 않는 게 좋아요.", "vi": "Không nên ngủ trưa quá lâu."},
    {"ko": "건강 검진을 받아 보는 게 좋겠어요.", "vi": "Có lẽ bạn nên đi khám sức khỏe."}
   ]},
-  {"pattern": "V/A-(으)면 V/A-(으)ㄹ수록", "meaning": "càng … càng …", "explanation": "Diễn tả khi mức độ của vế trước tăng thì kết quả ở vế sau cũng thay đổi theo. Cùng một động từ hay tính từ được lặp lại hai lần: -(으)면 rồi -(으)ㄹ수록. Có thể lược phần -(으)면 mà nghĩa không đổi: 할수록 재미있어요. Vế sau thường là tính từ hoặc -아/어지다. Với danh từ chỉ người, vật dùng N일수록.", "rules": [
-   {"condition": "Không có patchim", "form": "V/A + 면 V/A + ㄹ수록", "sample": "보다 → 보면 볼수록, 크다 → 크면 클수록"},
-   {"condition": "Có patchim", "form": "V/A + 으면 V/A + 을수록", "sample": "많다 → 많으면 많을수록, 먹다 → 먹으면 먹을수록"},
-   {"condition": "Thân từ ㄹ", "form": "ㄹ + 면 / 수록", "sample": "살다 → 살면 살수록"},
-   {"condition": "Bất quy tắc ㅂ, ㄷ", "form": "ㅂ → 우, ㄷ → ㄹ", "sample": "어렵다 → 어려우면 어려울수록, 듣다 → 들으면 들을수록"}
+  {"pattern": "A-아/어 보이다", "meaning": "trông (có vẻ) …", "explanation": "Nêu nhận xét dựa trên vẻ ngoài mà mình nhìn thấy: trông mệt, trông khỏe, trông ngon. Chỉ gắn với tính từ. Thì chia ở 보이다: 보여요 (hiện tại), 보였어요 (quá khứ). Với người cần tôn trọng thì nói 보이세요. Khác với câu tả thẳng 피곤해요 (mệt), 피곤해 보여요 chỉ là điều người nói nhìn thấy, sự thật có thể khác.", "rules": [
+   {"condition": "Nguyên âm cuối ㅏ, ㅗ", "form": "A + 아 보이다", "sample": "좋다 → 좋아 보여요, 비싸다 → 비싸 보여요"},
+   {"condition": "Nguyên âm khác", "form": "A + 어 보이다", "sample": "맛있다 → 맛있어 보여요, 젊다 → 젊어 보여요"},
+   {"condition": "하다", "form": "해 보이다", "sample": "피곤하다 → 피곤해 보여요, 건강하다 → 건강해 보여요"},
+   {"condition": "Lược ㅡ và bất quy tắc ㅂ", "form": "ㅡ → ㅏ/ㅓ; ㅂ → 워", "sample": "아프다 → 아파 보여요, 무겁다 → 무거워 보여요"}
   ], "mistakes": [
-   "❌ 운동을 하면 먹을수록 건강해져요. → ✅ 운동을 하면 할수록 건강해져요. (phải lặp lại cùng một động từ)",
-   "❌ 많으면 많는수록 좋아요. → ✅ 많으면 많을수록 좋아요. (dùng -(으)ㄹ수록, không dùng -는수록)"
+   "❌ 피곤하 보여요. → ✅ 피곤해 보여요. (phải chia 아/어 trước 보이다)",
+   "❌ 아파요 보여요. → ✅ 아파 보여요. (bỏ 요 ở giữa)",
+   "❌ 밖에 비가 와 보여요. → ✅ 밖에 비가 오는 것 같아요. (không dùng với động từ)"
   ], "examples": [
-   {"ko": "운동은 하면 할수록 재미있어요.", "vi": "Thể dục càng tập càng thấy thích."},
-   {"ko": "물은 많이 마시면 마실수록 좋은가요?", "vi": "Nước càng uống nhiều càng tốt phải không ạ?"},
-   {"ko": "나이가 많을수록 건강을 잘 챙겨야 해요.", "vi": "Càng lớn tuổi càng phải chú ý giữ sức khỏe."}
+   {"ko": "오늘 많이 피곤해 보여요. 좀 쉬세요.", "vi": "Hôm nay trông bạn mệt lắm. Bạn nghỉ một chút đi."},
+   {"ko": "할머니가 아주 건강해 보이세요.", "vi": "Bà trông rất khỏe mạnh."},
+   {"ko": "이 비빔밥은 영양도 많고 맛있어 보여요.", "vi": "Món cơm trộn này trông vừa nhiều dinh dưỡng vừa ngon."}
   ]},
-  {"pattern": "V-아/어야지요", "meaning": "phải … chứ", "explanation": "Dùng khi nhắc nhở hoặc khuyên người nghe làm điều đương nhiên phải làm; dạng nói rút gọn là -아/어야죠. Sắc thái thân mật và hơi trách nhẹ, nên tránh dùng với người trên khi góp ý; khi đó -는 게 좋다 hoặc -(으)시는 게 좋겠어요 lịch sự hơn. Trong lời nói thân mật hoặc khi tự nhủ, bỏ 요 thành -아/어야지. Khác với -아/어야 해요 chỉ nêu nghĩa vụ, -아/어야지요 nhấn rằng điều đó ai cũng thấy là đúng. Nhắc không được làm thì dùng -지 말아야지요.", "rules": [
-   {"condition": "Nguyên âm cuối ㅏ, ㅗ", "form": "V + 아야지요", "sample": "가다 → 가야지요, 놀다 → 놀아야지요"},
-   {"condition": "Nguyên âm khác", "form": "V + 어야지요", "sample": "먹다 → 먹어야지요, 끊다 → 끊어야지요, 줄이다 → 줄여야지요"},
-   {"condition": "하다", "form": "해야지요", "sample": "운동하다 → 운동해야지요"}
+  {"pattern": "V-는 것 같다, V/A-(으)ㄴ 것 같다", "meaning": "hình như …, có vẻ …", "explanation": "Dùng để đoán, hoặc nói ý kiến một cách mềm mỏng: thay vì khẳng định 비싸요 (đắt), nói 비싼 것 같아요 (tôi thấy hơi đắt) nghe lịch sự hơn. Ở Sơ cấp 2 bạn đã học -(으)ㄹ 것 같다 để đoán việc sắp xảy ra; bài này là việc đang diễn ra (-는), việc đã xảy ra (động từ + -(으)ㄴ) và trạng thái hiện tại (tính từ + -(으)ㄴ). So với -아/어 보이다, vốn chỉ dựa vào điều mắt thấy và chỉ đi với tính từ, -것 같다 dùng được với mọi căn cứ và cả động từ.", "rules": [
+   {"condition": "Động từ, việc đang diễn ra; 있다/없다", "form": "V + 는 것 같다", "sample": "오다 → 오는 것 같아요, 재미있다 → 재미있는 것 같아요"},
+   {"condition": "Động từ, việc đã xảy ra", "form": "V + (으)ㄴ 것 같다", "sample": "가다 → 간 것 같아요, 먹다 → 먹은 것 같아요"},
+   {"condition": "Tính từ, hiện tại", "form": "A + (으)ㄴ 것 같다", "sample": "크다 → 큰 것 같아요, 많다 → 많은 것 같아요"},
+   {"condition": "Danh từ", "form": "N + 인 것 같다", "sample": "학생 → 학생인 것 같아요"}
   ], "mistakes": [
-   "❌ 약을 먹아야지요. → ✅ 약을 먹어야지요. (먹 có nguyên âm ㅓ nên dùng 어)",
-   "❌ 교수님, 좀 쉬어야지요. → ✅ 교수님, 좀 쉬시는 게 좋겠어요. (góp ý với người trên nên dùng cách mềm hơn)"
+   "❌ 영화가 재미있은 것 같아요. → ✅ 영화가 재미있는 것 같아요. (있다/없다 đi với -는)",
+   "❌ 이 운동이 힘드는 것 같아요. → ✅ 이 운동이 힘든 것 같아요. (tính từ hiện tại dùng -(으)ㄴ)",
+   "❌ 내일 비가 온 것 같아요. → ✅ 내일 비가 올 것 같아요. (việc ngày mai dùng -(으)ㄹ)"
   ], "examples": [
-   {"ko": "아프면 병원에 가야지요.", "vi": "Ốm thì phải đi bệnh viện chứ."},
-   {"ko": "건강하게 살고 싶으면 담배를 끊어야지요.", "vi": "Muốn sống khỏe thì phải bỏ thuốc lá chứ."},
-   {"ko": "내일부터는 일찍 일어나야지.", "vi": "Từ mai mình phải dậy sớm mới được."}
+   {"ko": "요즘 체중이 좀 는 것 같아요.", "vi": "Dạo này hình như tôi hơi tăng cân."},
+   {"ko": "동생이 방에서 자는 것 같아요.", "vi": "Hình như em tôi đang ngủ trong phòng."},
+   {"ko": "이 운동은 효과가 좋은 것 같아요.", "vi": "Tôi thấy bài tập này có hiệu quả tốt."}
   ]}
  ],
  "dialogue": {
@@ -66,24 +69,24 @@
    {"speaker": "A", "ko": "도윤 씨, 얼굴이 피곤해 보여요. 어디 아파요?", "vi": "Anh Do-yun trông mệt thế. Anh ốm ở đâu à?"},
    {"speaker": "B", "ko": "아픈 건 아닌데 요즘 스트레스를 많이 받아서 잠을 잘 못 자요.", "vi": "Không phải ốm, nhưng dạo này tôi căng thẳng nhiều nên ngủ không ngon."},
    {"speaker": "A", "ko": "커피를 자주 마시지요? 커피는 좀 줄이는 게 좋아요.", "vi": "Anh hay uống cà phê đúng không? Anh nên giảm cà phê đi."},
-   {"speaker": "B", "ko": "저도 알아요. 그런데 피곤하면 피곤할수록 커피를 더 마시게 돼요.", "vi": "Tôi cũng biết. Nhưng càng mệt tôi lại càng uống nhiều cà phê."},
-   {"speaker": "A", "ko": "그럼 안 돼요. 건강을 먼저 챙겨야지요. 운동은 하세요?", "vi": "Thế thì không được. Phải lo cho sức khỏe trước chứ. Anh có tập thể dục không?"},
+   {"speaker": "B", "ko": "저도 알아요. 그런데 아침에는 너무 피곤해서 꼭 마시게 돼요.", "vi": "Tôi cũng biết. Nhưng buổi sáng mệt quá nên thế nào tôi cũng uống."},
+   {"speaker": "A", "ko": "커피 때문에 잠을 못 자는 것 같아요. 운동은 하세요?", "vi": "Hình như vì cà phê nên anh mới không ngủ được. Anh có tập thể dục không?"},
    {"speaker": "B", "ko": "아니요, 시간이 조금밖에 없어서 못 해요.", "vi": "Không, tôi chỉ có ít thời gian nên không tập được."},
-   {"speaker": "A", "ko": "하루에 이십 분만 걸어 보세요. 꾸준히 하면 할수록 몸이 좋아질 거예요.", "vi": "Anh thử đi bộ mỗi ngày hai mươi phút thôi. Càng tập đều đặn thì người càng khỏe ra."},
-   {"speaker": "B", "ko": "이십 분이면 저도 할 수 있겠네요. 오늘 저녁부터 시작할게요.", "vi": "Hai mươi phút thì chắc tôi cũng làm được. Tôi sẽ bắt đầu từ tối nay."},
+   {"speaker": "A", "ko": "하루에 이십 분만 걸어 보세요. 꾸준히 걸으면 몸이 좋아질 거예요.", "vi": "Anh thử đi bộ mỗi ngày hai mươi phút thôi. Đi đều đặn thì người sẽ khỏe ra."},
+   {"speaker": "B", "ko": "그동안 제가 건강을 잘 못 챙긴 것 같아요. 오늘 저녁부터 시작할게요.", "vi": "Có lẽ thời gian qua tôi đã không chú ý giữ sức khỏe. Tôi sẽ bắt đầu từ tối nay."},
    {"speaker": "A", "ko": "좋아요. 그리고 건강 검진도 한번 받아 보는 게 좋겠어요.", "vi": "Tốt. Và có lẽ anh cũng nên đi khám sức khỏe một lần."}
   ]
  },
  "exercises": [
   {"id": "s3u3-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "눈이 아플 때는 컴퓨터를 오래 ___ 게 좋아요.", "sentenceVi": "Khi đau mắt thì không nên dùng máy tính lâu.", "options": ["하지 않는", "하지 않을", "하는", "하지 말고"], "answer": 0, "explanation": "Khuyên không nên làm: -지 않는 게 좋다 → 하지 않는 게 좋아요."},
-  {"id": "s3u3-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "한국어는 배우면 ___ 재미있어요.", "sentenceVi": "Tiếng Hàn càng học càng thú vị.", "options": ["배울수록", "배우는수록", "배운수록", "배워수록"], "answer": 0, "explanation": "“Càng … càng …” là -(으)면 -(으)ㄹ수록. 배우다 không có patchim → 배우면 배울수록."},
-  {"id": "s3u3-e3", "type": "fill", "skill": "reading", "prompt": "Chọn câu đáp phù hợp để điền vào chỗ trống.", "sentence": "가: 감기에 걸렸는데 약을 안 먹었어요. 나: 아프면 약을 ___.", "sentenceVi": "A: Tôi bị cảm mà chưa uống thuốc. B: Ốm thì phải uống thuốc chứ.", "options": ["먹어야지요", "먹은 적이 있어요", "먹을 뻔했어요", "먹고 있네요"], "answer": 0, "explanation": "Nhắc điều đương nhiên phải làm: -아/어야지요 → 먹어야지요 (phải uống chứ)."},
+  {"id": "s3u3-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "마이 씨는 요즘 운동을 해서 아주 ___ 보여요.", "sentenceVi": "Dạo này Mai tập thể dục nên trông rất khỏe.", "options": ["건강해", "건강한", "건강하고", "건강해서"], "answer": 0, "explanation": "“Trông có vẻ …” là A-아/어 보이다. 건강하다 → 건강해 보여요."},
+  {"id": "s3u3-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "가: 도윤 씨가 전화를 안 받아요. 나: 어제 늦게까지 일해서 지금 ___ 것 같아요.", "sentenceVi": "A: Anh Do-yun không nghe máy. B: Hôm qua anh ấy làm đến khuya nên chắc bây giờ đang ngủ.", "options": ["자는", "잔", "자서", "자기"], "answer": 0, "explanation": "Đoán việc đang diễn ra ngay bây giờ (지금): V-는 것 같다 → 자는 것 같아요. 잔 것 같아요 là đoán việc đã xảy ra."},
   {"id": "s3u3-e4", "type": "match", "skill": "reading", "prompt": "Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "담배를 끊다", "vi": "bỏ thuốc lá"}, {"ko": "스트레스를 받다", "vi": "bị căng thẳng"}, {"ko": "땀이 나다", "vi": "đổ mồ hôi"}, {"ko": "건강 검진", "vi": "khám sức khỏe tổng quát"}, {"ko": "과식하다", "vi": "ăn quá nhiều"}], "explanation": "끊다 là cắt, bỏ hẳn (담배, 술). 과식하다 có 과 (quá) và 식 (ăn) nên nghĩa là ăn quá nhiều."},
-  {"id": "s3u3-e5", "type": "reading", "skill": "reading", "prompt": "Đọc lời khuyên và trả lời câu hỏi.", "passage": "밤에 잠이 안 오는 사람이 많습니다. 이런 사람은 매일 같은 시간에 자고 같은 시간에 일어나는 게 좋습니다. 낮잠은 길게 자지 않는 게 좋습니다. 낮에 많이 자면 잘수록 밤에 자기 힘들어집니다. 자기 전에는 휴대폰을 보지 말고 조용한 음악을 들어 보세요. 작은 습관을 바꾸면 푹 잘 수 있습니다.", "passageVi": "Có nhiều người ban đêm khó ngủ. Những người này nên ngủ và dậy vào cùng một giờ mỗi ngày. Không nên ngủ trưa quá lâu. Ban ngày càng ngủ nhiều thì ban đêm càng khó ngủ. Trước khi ngủ đừng xem điện thoại mà hãy thử nghe nhạc nhẹ. Thay đổi những thói quen nhỏ thì có thể ngủ ngon.", "question": "Bài viết khuyên người khó ngủ làm gì?", "options": ["Đi ngủ và thức dậy vào giờ cố định", "Ngủ trưa thật lâu", "Xem điện thoại trước khi ngủ", "Uống thuốc mỗi tối"], "answer": 0, "explanation": "매일 같은 시간에 자고 같은 시간에 일어나는 게 좋습니다 → ngủ và dậy đúng giờ. Bài khuyên tránh ngủ trưa lâu và tránh xem điện thoại, không nhắc đến thuốc."},
-  {"id": "s3u3-e6", "type": "reading", "skill": "reading", "prompt": "Đọc nhật ký và chọn ý đúng.", "passage": "저는 작년에 건강 검진을 받고 걱정을 많이 했어요. 체중이 많이 늘었기 때문이에요. 그때부터 규칙적으로 운동하고 채소를 많이 먹기로 했어요. 처음에는 운동이 너무 힘들어서 하기 싫었어요. 그런데 하면 할수록 재미있어서 지금은 매일 아침 공원에서 뛰어요. 운동을 시작한 지 여섯 달이 됐는데 체중도 줄고 잠도 잘 자요.", "passageVi": "Năm ngoái tôi đi khám sức khỏe và đã rất lo lắng. Đó là vì cân nặng tăng lên nhiều. Từ lúc đó tôi quyết định tập thể dục đều đặn và ăn nhiều rau. Lúc đầu tập mệt quá nên tôi không thích tập. Nhưng càng tập càng thấy thích nên giờ sáng nào tôi cũng chạy ở công viên. Tôi bắt đầu tập được sáu tháng rồi, cân nặng giảm và ngủ cũng ngon.", "question": "Bây giờ người viết thế nào?", "options": ["Sáng nào cũng chạy bộ ở công viên", "Đã bỏ tập vì quá mệt", "Cân nặng vẫn tiếp tục tăng", "Mới bắt đầu tập từ tuần trước"], "answer": 0, "explanation": "지금은 매일 아침 공원에서 뛰어요 → sáng nào cũng chạy ở công viên. Người viết đã tập được sáu tháng và cân nặng đã giảm."},
+  {"id": "s3u3-e5", "type": "reading", "skill": "reading", "prompt": "Đọc lời khuyên và trả lời câu hỏi.", "passage": "밤에 잠이 안 오는 사람이 많습니다. 이런 사람은 매일 같은 시간에 자고 같은 시간에 일어나는 게 좋습니다. 낮잠은 오래 자지 않는 게 좋습니다. 낮에 많이 자면 밤에 자기 힘들어집니다. 자기 전에는 휴대폰을 보지 말고 조용한 음악을 들어 보세요. 작은 습관을 바꾸면 푹 잘 수 있습니다.", "passageVi": "Có nhiều người ban đêm khó ngủ. Những người này nên ngủ và dậy vào cùng một giờ mỗi ngày. Không nên ngủ trưa quá lâu. Ban ngày ngủ nhiều thì ban đêm sẽ khó ngủ. Trước khi ngủ đừng xem điện thoại mà hãy thử nghe nhạc nhẹ. Thay đổi những thói quen nhỏ thì có thể ngủ ngon.", "question": "Bài viết khuyên người khó ngủ làm gì?", "options": ["Đi ngủ và thức dậy vào giờ cố định", "Ngủ trưa thật lâu", "Xem điện thoại trước khi ngủ", "Uống thuốc mỗi tối"], "answer": 0, "explanation": "매일 같은 시간에 자고 같은 시간에 일어나는 게 좋습니다 → ngủ và dậy đúng giờ. Bài khuyên tránh ngủ trưa lâu và tránh xem điện thoại, không nhắc đến thuốc."},
+  {"id": "s3u3-e6", "type": "reading", "skill": "reading", "prompt": "Đọc nhật ký và chọn ý đúng.", "passage": "저는 작년에 건강 검진을 받고 걱정을 많이 했어요. 체중이 많이 늘었기 때문이에요. 그때부터 규칙적으로 운동하고 채소를 많이 먹기로 했어요. 처음에는 운동이 너무 힘들어서 하기 싫었어요. 그런데 한 달 후에는 운동이 재미있어져서 지금은 매일 아침 공원에서 뛰어요. 운동을 시작한 지 여섯 달이 됐는데 체중도 줄고 잠도 잘 자요.", "passageVi": "Năm ngoái tôi đi khám sức khỏe và đã rất lo lắng. Đó là vì cân nặng tăng lên nhiều. Từ lúc đó tôi quyết định tập thể dục đều đặn và ăn nhiều rau. Lúc đầu tập mệt quá nên tôi không thích tập. Nhưng một tháng sau tôi thấy thích tập nên giờ sáng nào tôi cũng chạy ở công viên. Tôi bắt đầu tập được sáu tháng rồi, cân nặng giảm và ngủ cũng ngon.", "question": "Bây giờ người viết thế nào?", "options": ["Sáng nào cũng chạy bộ ở công viên", "Đã bỏ tập vì quá mệt", "Cân nặng vẫn tiếp tục tăng", "Mới bắt đầu tập từ tuần trước"], "answer": 0, "explanation": "지금은 매일 아침 공원에서 뛰어요 → sáng nào cũng chạy ở công viên. Người viết đã tập được sáu tháng và cân nặng đã giảm."},
   {"id": "s3u3-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn lời khuyên đúng với nội dung.", "audio": "요즘 많이 피곤하지요? 이번 주말에는 일하지 말고 집에서 푹 쉬는 게 좋아요.", "voice": "female", "options": ["Cuối tuần nên nghỉ ngơi ở nhà", "Cuối tuần nên đi du lịch", "Cuối tuần nên đi bệnh viện", "Cuối tuần nên làm cho xong việc"], "answer": 0, "explanation": "집에서 푹 쉬는 게 좋아요 = nên nghỉ ngơi kỹ ở nhà; 일하지 말고 = đừng làm việc."},
-  {"id": "s3u3-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe lời nói và chọn câu đáp phù hợp.", "audio": "내일 아침에 건강 검진이 있는데 지금 빵을 먹고 싶어요.", "voice": "male", "options": ["그럼 먹지 말아야지요.", "네, 빵이 아주 맛있었어요.", "어제 검진을 받았네요.", "빵을 먹은 지 오래됐어요."], "answer": 0, "explanation": "Sáng mai khám sức khỏe thì tối nay không nên ăn. 먹지 말아야지요 = không được ăn chứ."},
-  {"id": "s3u3-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "건강 검진은 일찍 받으면 받을수록 좋아요.", "voice": "female", "words": ["건강", "검진은", "일찍", "받으면", "받을수록", "좋아요."], "translation": "Khám sức khỏe càng sớm càng tốt.", "explanation": "Cấu trúc -(으)면 -(으)ㄹ수록 lặp lại động từ 받다: 받으면 받을수록."},
+  {"id": "s3u3-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe lời nói và chọn câu đáp phù hợp.", "audio": "어젯밤에 잠을 잘 못 잤어요. 그래서 몸이 좀 안 좋아요.", "voice": "male", "options": ["네, 피곤해 보여요. 오늘은 무리하지 마세요.", "네, 푹 자서 건강해 보여요.", "어제 건강 검진을 받은 것 같아요.", "빵이 아주 맛있어 보여요."], "answer": 0, "explanation": "Người nói ngủ không ngon và thấy không khỏe → 피곤해 보여요 (trông bạn mệt), 무리하지 마세요 (đừng làm quá sức)."},
+  {"id": "s3u3-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "아침부터 열이 나서 감기에 걸린 것 같아요.", "voice": "female", "words": ["아침부터", "열이", "나서", "감기에", "걸린", "것", "같아요."], "translation": "Tôi bị sốt từ sáng nên hình như bị cảm rồi.", "explanation": "Đoán việc đã xảy ra: V-(으)ㄴ 것 같다 → 걸린 것 같아요. Lý do (열이 나서) đứng trước."},
   {"id": "s3u3-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp thành câu.", "audio": "아침마다 규칙적으로 운동하는 게 좋아요.", "voice": "male", "words": ["아침마다", "규칙적으로", "운동하는", "게", "좋아요."], "translation": "Nên tập thể dục đều đặn mỗi sáng.", "explanation": "Lời khuyên -는 게 좋아요 đứng cuối câu: 운동하는 게 좋아요."}
  ]
 }

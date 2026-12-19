@@ -4,59 +4,62 @@
   {"ko": "옷차림", "vi": "cách ăn mặc, trang phục trên người", "roman": "otcharim", "note": "[옫차림]", "example": "면접을 볼 때는 옷차림이 중요해요.", "exampleVi": "Khi đi phỏng vấn, cách ăn mặc rất quan trọng."},
   {"ko": "개성", "vi": "cá tính", "roman": "gaeseong", "note": "Hanja 個性 = cá tính. Hay dùng: 개성이 강하다, 개성을 살리다.", "example": "민수 씨는 개성이 강한 옷을 좋아해요.", "exampleVi": "Minsu thích quần áo có cá tính mạnh."},
   {"ko": "취향", "vi": "gu, sở thích riêng", "roman": "chwihyang", "note": "취향에 맞다: hợp gu.", "example": "이 가방은 제 취향에 딱 맞아요.", "exampleVi": "Chiếc túi này rất hợp gu của tôi."},
+  {"ko": "인기를 끌다", "vi": "được ưa chuộng, thu hút sự yêu thích", "roman": "ingireul kkeulda", "note": "[인끼를 끌다]. 인기 = nhân khí. 끌다 lược bỏ ㄹ: 끄니까, 끕니다.", "example": "이 노래가 젊은 사람들에게 인기를 끌고 있어요.", "exampleVi": "Bài hát này đang được giới trẻ ưa chuộng."},
+  {"ko": "따라 하다", "vi": "bắt chước, làm theo", "roman": "ttara hada", "example": "동생은 제 옷차림을 자주 따라 해요.", "exampleVi": "Em tôi hay bắt chước cách ăn mặc của tôi."},
+  {"ko": "신제품", "vi": "sản phẩm mới", "roman": "sinjepum", "note": "Hanja 新製品 = tân chế phẩm.", "example": "이 회사는 봄마다 신제품을 소개해요.", "exampleVi": "Mùa xuân nào công ty này cũng giới thiệu sản phẩm mới."},
   {"ko": "세련되다", "vi": "sành điệu, tinh tế", "roman": "seryeondoeda", "note": "Nói về trạng thái thường dùng 세련됐다 hoặc 세련된 N.", "example": "언니는 항상 세련된 옷을 입어요.", "exampleVi": "Chị tôi lúc nào cũng mặc đồ sành điệu."},
   {"ko": "촌스럽다", "vi": "quê mùa, lỗi thời", "roman": "chonseureopda", "note": "[촌쓰럽따]. Bất quy tắc ㅂ: 촌스러워요. Trái nghĩa với 세련되다.", "example": "이 색은 좀 촌스러워 보여요.", "exampleVi": "Màu này trông hơi quê."},
   {"ko": "단정하다", "vi": "gọn gàng, chỉnh tề", "roman": "danjeonghada", "example": "회사에 갈 때는 단정하게 입어야 해요.", "exampleVi": "Khi đi làm phải ăn mặc chỉnh tề."},
   {"ko": "화려하다", "vi": "lộng lẫy, sặc sỡ", "roman": "hwaryeohada", "note": "Hanja 華麗 = hoa lệ.", "example": "파티에 화려한 드레스를 입고 갔어요.", "exampleVi": "Tôi đã mặc chiếc váy lộng lẫy đến bữa tiệc."},
   {"ko": "수수하다", "vi": "giản dị, không cầu kỳ", "roman": "susuhada", "note": "Trái nghĩa với 화려하다.", "example": "저는 화려한 옷보다 수수한 옷이 편해요.", "exampleVi": "Tôi thấy đồ giản dị thoải mái hơn đồ sặc sỡ."},
   {"ko": "무늬", "vi": "hoa văn, họa tiết", "roman": "muni", "note": "[무니]. 꽃무늬: họa tiết hoa; 줄무늬: kẻ sọc.", "example": "무늬가 없는 셔츠를 찾고 있어요.", "exampleVi": "Tôi đang tìm áo sơ mi không có họa tiết."},
-  {"ko": "소재", "vi": "chất liệu", "roman": "sojae", "note": "Hanja 素材 = tố tài.", "example": "여름에는 시원한 소재의 옷이 좋아요.", "exampleVi": "Mùa hè nên mặc quần áo chất liệu mát."},
   {"ko": "체형", "vi": "vóc dáng", "roman": "chehyeong", "note": "Hanja 體型 = thể hình.", "example": "자기 체형에 맞는 옷을 골라야 해요.", "exampleVi": "Phải chọn quần áo hợp với vóc dáng của mình."},
-  {"ko": "장식", "vi": "đồ trang trí, chi tiết trang trí", "roman": "jangsik", "example": "이 모자는 리본 장식이 예뻐요.", "exampleVi": "Chiếc mũ này có chi tiết nơ rất đẹp."},
-  {"ko": "걸치다", "vi": "khoác (áo)", "roman": "geolchida", "example": "추우니까 겉옷을 하나 걸치세요.", "exampleVi": "Trời lạnh nên hãy khoác thêm một chiếc áo ngoài."},
-  {"ko": "멋을 부리다", "vi": "chưng diện, ăn diện", "roman": "meoseul burida", "note": "[머슬 부리다]", "example": "동생은 데이트가 있어서 한껏 멋을 부렸어요.", "exampleVi": "Em tôi có hẹn hò nên đã diện hết cỡ."},
+  {"ko": "멋을 부리다", "vi": "chưng diện, ăn diện", "roman": "meoseul burida", "note": "[머슬 부리다]", "example": "동생은 데이트가 있어서 멋을 부렸어요.", "exampleVi": "Em tôi có hẹn hò nên đã ăn diện."},
   {"ko": "신경을 쓰다", "vi": "để ý, quan tâm, chăm chút", "roman": "singyeongeul sseuda", "note": "Đi với 에: N에 신경을 쓰다.", "example": "저는 구두에 신경을 많이 써요.", "exampleVi": "Tôi rất chăm chút cho giày dép."},
   {"ko": "상황", "vi": "tình huống, hoàn cảnh", "roman": "sanghwang", "note": "Hanja 狀況 = trạng huống.", "example": "상황에 맞는 옷을 입는 것이 좋아요.", "exampleVi": "Nên mặc quần áo hợp với hoàn cảnh."},
   {"ko": "복고풍", "vi": "phong cách hoài cổ, retro", "roman": "bokgopung", "note": "[복꼬풍]. Hanja 復古風 = phục cổ phong.", "example": "복고풍 원피스가 다시 인기를 얻고 있어요.", "exampleVi": "Váy liền phong cách retro đang được ưa chuộng trở lại."}
  ],
  "grammar": [
   {
-   "pattern": "V/A-다 보니(까)",
-   "meaning": "Cứ ... rồi thì (nhận ra, thành ra) ...",
-   "explanation": "Diễn tả việc người nói làm một hành động nhiều lần hoặc ở trong một trạng thái kéo dài, rồi nhận ra một kết quả hay thay đổi. Với tính từ và 이다, nghĩa gần với nguyên nhân: “vì cứ ... nên thành ra ...”. Vế sau là kết quả đã xảy ra, nên thường ở quá khứ hoặc hiện tại, không dùng mệnh lệnh, rủ rê hay tương lai. So với -다(가) 보면 đã học: -다 보면 nói về kết quả sẽ có nếu cứ tiếp tục, còn -다 보니 nói về kết quả đã có thật.",
+   "pattern": "V-나 보다, A-(으)ㄴ가 보다",
+   "meaning": "Hình như ..., chắc là ... (đoán từ dấu hiệu)",
+   "explanation": "Người nói nhìn thấy hoặc nghe thấy một dấu hiệu rồi suy ra một việc mà mình không trực tiếp biết. Câu thường có hai phần: dấu hiệu trước, phỏng đoán sau, ví dụ thấy hàng dài thì đoán là quán ngon. Vì là suy đoán nên thường không dùng cho hành động, cảm xúc của chính mình, trừ khi chính mình lúc đó không nhận ra: 제가 잘못 들었나 봐요 (chắc là tôi nghe nhầm). So với -는 것 같다 đã học: -는 것 같다 dùng được cả khi nói nhẹ ý kiến hay điều mình đã tự trải nghiệm, còn -나 보다 thì không. Thì quá khứ đặt trước -나: 갔나 봐요; bản thân 보다 luôn để ở hiện tại (봐요, 봅니다).",
    "rules": [
-    {"condition": "Động từ (có hoặc không có patchim)", "form": "V + -다 보니(까)", "sample": "입다 → 입다 보니, 사다 → 사다 보니"},
-    {"condition": "Tính từ", "form": "A + -다 보니(까)", "sample": "바쁘다 → 바쁘다 보니, 싸다 → 싸다 보니"},
-    {"condition": "Danh từ", "form": "N + (이)다 보니(까)", "sample": "학생 → 학생이다 보니, 가수 → 가수다 보니"}
+    {"condition": "Động từ, 있다/없다 ở hiện tại", "form": "V + -나 보다", "sample": "가다 → 가나 봐요, 있다 → 있나 봐요, 만들다 → 만드나 봐요"},
+    {"condition": "Tính từ có patchim / không có patchim", "form": "A + -은가 보다 / -ㄴ가 보다", "sample": "많다 → 많은가 봐요, 비싸다 → 비싼가 봐요, 춥다 → 추운가 봐요"},
+    {"condition": "Quá khứ của động từ và tính từ", "form": "V/A + -았/었나 보다", "sample": "오다 → 왔나 봐요, 비싸다 → 비쌌나 봐요"},
+    {"condition": "Danh từ", "form": "N + 인가 보다", "sample": "유행 → 유행인가 봐요, 가수 → 가수인가 봐요"}
    ],
    "mistakes": [
-    "Chia quá khứ trước -다 보니: ❌ 매일 입었다 보니 편해졌어요 → ✅ 매일 입다 보니 편해졌어요. Thì quá khứ chỉ thể hiện ở vế sau.",
-    "Dùng cho kết quả ở tương lai: ❌ 자꾸 입다 보니 익숙해질 거예요 → ✅ 자꾸 입다 보면 익숙해질 거예요. Kết quả chưa xảy ra thì dùng -다 보면."
+    "Nói về chính mình: ❌ 저는 배가 고픈가 봐요. 밥 먹을래요 → ✅ 저는 배가 고파요. 밥 먹을래요. Cảm giác của mình thì mình biết rõ, không cần đoán.",
+    "Chia quá khứ ở 보다: ❌ 어제 비가 오나 봤어요 → ✅ 어제 비가 왔나 봐요. Quá khứ đặt ở động từ chính.",
+    "Dùng sai đuôi với tính từ: ❌ 요즘 바쁘는가 봐요 → ✅ 요즘 바쁜가 봐요. Tính từ dùng -(으)ㄴ가."
    ],
    "examples": [
-    {"ko": "편한 옷만 입다 보니 구두를 안 신게 됐어요.", "vi": "Cứ mặc toàn đồ thoải mái nên thành ra tôi không còn đi giày da nữa."},
-    {"ko": "패션 잡지를 자주 보다 보니까 옷에 관심이 생겼어요.", "vi": "Xem tạp chí thời trang thường xuyên, tôi đâm ra quan tâm đến quần áo."},
-    {"ko": "요즘 바쁘다 보니 옷차림에 신경을 못 써요.", "vi": "Dạo này bận quá nên tôi không để ý được đến cách ăn mặc."}
+    {"ko": "사람들이 다 저 가방을 드네요. 요즘 유행인가 봐요.", "vi": "Ai cũng xách chiếc túi kia nhỉ. Hình như dạo này đang mốt."},
+    {"ko": "줄이 아주 길어요. 신제품이 나왔나 봐요.", "vi": "Hàng dài quá. Chắc là có sản phẩm mới ra."},
+    {"ko": "지민 씨가 전화를 안 받아요. 많이 바쁜가 봐요.", "vi": "Jimin không nghe máy. Chắc là bận lắm."}
    ]
   },
   {
-   "pattern": "V-는 데다가, A-(으)ㄴ 데다가",
-   "meaning": "Đã ... lại còn ...; không những ... mà thêm vào đó ...",
-   "explanation": "Dùng để cộng thêm một sự việc, tính chất nữa vào điều vừa nói. Hai vế thường nói về cùng một chủ thể và phải cùng hướng: tốt với tốt hoặc xấu với xấu. Có thể bỏ 가, chỉ nói -는 데다. Vế sau không dùng câu mệnh lệnh hay rủ rê. Cẩn thận: 데 ở đây viết cách với định ngữ phía trước.",
+   "pattern": "V/A-다고요?",
+   "meaning": "Cơ? Bạn nói là ... á? (hỏi lại cho chắc, ngạc nhiên)",
+   "explanation": "Dùng để nhắc lại lời người kia vừa nói, khi nghe chưa rõ, muốn xác nhận hoặc thấy bất ngờ. Đuôi này lấy từ câu gián tiếp -다고 하다 đã học, bỏ 하다 và thêm 요, đọc lên giọng ở cuối. Lời được nhắc lại là câu kể thì dùng -다고요, danh từ dùng (이)라고요, câu hỏi dùng -냐고요, câu bảo làm dùng -(으)라고요, câu rủ dùng -자고요. Trong lời nói thân mật, bỏ 요: -다고? Khi xuống giọng, -다고요 lại có nghĩa nhấn mạnh điều mình đã nói: “tôi đã bảo là ... mà”.",
    "rules": [
-    {"condition": "Động từ, 있다/없다 ở hiện tại", "form": "V + -는 데다가", "sample": "어울리다 → 어울리는 데다가, 맛있다 → 맛있는 데다가"},
-    {"condition": "Động từ ở quá khứ", "form": "V + -(으)ㄴ 데다가", "sample": "늦다 → 늦은 데다가, 오다 → 온 데다가"},
-    {"condition": "Tính từ có patchim / không có patchim", "form": "A + -은 데다가 / -ㄴ 데다가", "sample": "작다 → 작은 데다가, 싸다 → 싼 데다가, 가볍다 → 가벼운 데다가"},
-    {"condition": "Danh từ", "form": "N + 인 데다가", "sample": "휴일 → 휴일인 데다가"}
+    {"condition": "Động từ ở hiện tại có patchim / không có patchim", "form": "V + -는다고요? / -ㄴ다고요?", "sample": "입다 → 입는다고요?, 사다 → 산다고요?"},
+    {"condition": "Tính từ, 있다/없다; mọi từ ở quá khứ", "form": "A + -다고요?, -았/었다고요?", "sample": "비싸다 → 비싸다고요?, 사다 → 샀다고요?"},
+    {"condition": "Danh từ có patchim / không có patchim", "form": "N + 이라고요? / 라고요?", "sample": "유행 → 유행이라고요?, 가수 → 가수라고요?"},
+    {"condition": "Nhắc lại câu hỏi / câu bảo làm / câu rủ", "form": "-냐고요? / -(으)라고요? / -자고요?", "sample": "어디 가냐고요?, 입으라고요?, 같이 가자고요?"}
    ],
    "mistakes": [
-    "Nối hai ý trái hướng: ❌ 이 옷은 비싼 데다가 예뻐요 → ✅ 이 옷은 비싸지만 예뻐요. Một ý chê, một ý khen thì phải dùng -지만.",
-    "Dùng -는 với tính từ: ❌ 가볍는 데다가 따뜻해요 → ✅ 가벼운 데다가 따뜻해요. Tính từ dùng -(으)ㄴ."
+    "Động từ hiện tại thiếu -ㄴ/는: ❌ 매일 이 옷을 입다고요? → ✅ 매일 이 옷을 입는다고요?",
+    "Danh từ dùng sai đuôi: ❌ 이게 신제품다고요? → ✅ 이게 신제품이라고요? Danh từ đi với (이)라고요.",
+    "Nhắc lại lời rủ bằng dạng câu kể: ❌ (“같이 가요.”) 같이 간다고요? → ✅ 같이 가자고요? Lời rủ dùng -자고요."
    ],
    "examples": [
-    {"ko": "이 코트는 가벼운 데다가 따뜻해요.", "vi": "Chiếc áo khoác này đã nhẹ lại còn ấm."},
-    {"ko": "색이 잘 어울리는 데다가 가격도 싸서 바로 샀어요.", "vi": "Màu đã hợp mà giá lại rẻ nên tôi mua ngay."},
-    {"ko": "늦게 일어난 데다가 입을 옷도 없어서 지각했어요.", "vi": "Đã dậy muộn lại còn không có đồ để mặc nên tôi đến trễ."}
+    {"ko": "이 바지가 벌써 유행이 지났다고요? 지난달에 샀는데요.", "vi": "Cái quần này đã hết mốt rồi á? Tôi mới mua tháng trước mà."},
+    {"ko": "이 작은 가방이 오십만 원이라고요?", "vi": "Chiếc túi bé tí này mà năm trăm nghìn won cơ á?"},
+    {"ko": "네? 이 옷이 저한테 어울린다고요?", "vi": "Dạ? Bạn bảo bộ này hợp với tôi á?"}
    ]
   },
   {
@@ -68,45 +71,45 @@
     {"condition": "Bổ nghĩa cho danh từ phía sau", "form": "N + 에 따른 + N", "sample": "체형에 따른 옷차림 (cách ăn mặc theo vóc dáng)"}
    ],
    "mistakes": [
-    "Dùng 을/를 thay cho 에: ❌ 계절을 따라 옷이 달라져요 → ✅ 계절에 따라 옷이 달라져요. Nghĩa “tùy theo” luôn đi với 에.",
+    "Dùng 을/를 thay cho 에: ❌ 계절을 따라 옷이 달라져요 → ✅ 계절에 따라 옷이 달라져요. Nghĩa “tùy theo” đi với 에.",
     "Dùng khi không có gì thay đổi: ❌ 저에 따라 이 옷이 좋아요 → ✅ 저는 이 옷이 좋아요. Muốn nói “theo tôi thấy” thì không dùng 에 따라."
    ],
    "examples": [
     {"ko": "사람에 따라 취향이 달라요.", "vi": "Mỗi người một gu khác nhau."},
-    {"ko": "계절에 따라서 유행하는 색이 바뀌어요.", "vi": "Màu thịnh hành thay đổi theo mùa."},
+    {"ko": "계절에 따라서 유행하는 색이 달라져요.", "vi": "Màu thịnh hành thay đổi theo mùa."},
     {"ko": "모임의 분위기에 따라 옷을 다르게 입어요.", "vi": "Tôi ăn mặc khác nhau tùy theo không khí của buổi gặp mặt."}
    ]
   }
  ],
  "dialogue": {
-  "title": "Đi mua áo khoác",
-  "context": "Linh và Junho là bạn thân. Hai người đang xem áo khoác trong một trung tâm thương mại.",
+  "title": "Hàng dài trước cửa hàng giày",
+  "context": "Linh và Junho là đồng nghiệp. Giờ nghỉ trưa, hai người đi ngang qua một cửa hàng đang có rất đông người xếp hàng.",
   "speakers": {
    "A": {"name": "Linh", "nameKo": "린", "gender": "female"},
    "B": {"name": "Junho", "nameKo": "준호", "gender": "male"}
   },
   "lines": [
-   {"speaker": "A", "ko": "준호야, 이 재킷 어때? 요즘 복고풍이 유행이잖아.", "vi": "Junho ơi, cái áo khoác này thế nào? Dạo này phong cách retro đang mốt mà."},
-   {"speaker": "B", "ko": "글쎄, 무늬가 화려한 데다가 장식도 많아서 좀 촌스러워 보여.", "vi": "Ừm, họa tiết đã sặc sỡ lại còn nhiều chi tiết trang trí nên trông hơi quê."},
-   {"speaker": "A", "ko": "그래? 나는 개성이 있어서 마음에 드는데.", "vi": "Thế à? Tớ lại thích vì thấy có cá tính."},
-   {"speaker": "B", "ko": "하긴, 사람에 따라 취향이 다르니까. 그런데 회사에도 입고 갈 거야?", "vi": "Cũng phải, mỗi người một gu mà. Nhưng cậu định mặc đi làm luôn à?"},
-   {"speaker": "A", "ko": "응. 우리 회사는 옷차림이 자유로워. 너는 요즘 양복만 입지?", "vi": "Ừ. Công ty tớ ăn mặc tự do. Còn cậu dạo này toàn mặc vest nhỉ?"},
-   {"speaker": "B", "ko": "응, 매일 단정하게 입다 보니까 이제 양복이 더 편해.", "vi": "Ừ, ngày nào cũng ăn mặc chỉnh tề nên giờ tớ lại thấy vest thoải mái hơn."},
-   {"speaker": "A", "ko": "그럼 이 까만색 코트를 한번 걸쳐 봐. 소재도 좋고 아주 세련됐어.", "vi": "Vậy cậu khoác thử cái áo măng tô đen này đi. Chất liệu tốt mà lại rất sành điệu."},
-   {"speaker": "B", "ko": "와, 가벼운 데다가 따뜻하네! 나한테 잘 어울려?", "vi": "Oa, đã nhẹ lại còn ấm! Có hợp với tớ không?"},
-   {"speaker": "A", "ko": "응, 네 체형에 딱 맞아. 오늘은 네가 나보다 더 멋을 부리네.", "vi": "Có, vừa khít với dáng cậu. Hôm nay cậu còn diện hơn cả tớ đấy."}
+   {"speaker": "A", "ko": "준호 씨, 저 가게 앞에 줄이 아주 기네요. 무슨 행사를 하나 봐요.", "vi": "Anh Junho, trước cửa hàng kia xếp hàng dài quá. Hình như có sự kiện gì đó."},
+   {"speaker": "B", "ko": "아, 오늘 신제품이 나왔어요. 요즘 저 운동화가 인기를 끌고 있거든요.", "vi": "À, hôm nay có sản phẩm mới ra. Dạo này đôi giày thể thao kia đang được ưa chuộng mà."},
+   {"speaker": "A", "ko": "저 운동화가요? 좀 촌스러워 보이는데 인기가 많은가 봐요.", "vi": "Đôi kia á? Trông hơi quê mà chắc được nhiều người thích nhỉ."},
+   {"speaker": "B", "ko": "요즘 복고풍이 유행이라서 그래요. 그런데 한 켤레에 삼십만 원이에요.", "vi": "Tại vì dạo này phong cách retro đang mốt. Nhưng mà một đôi ba trăm nghìn won đấy."},
+   {"speaker": "A", "ko": "네? 삼십만 원이라고요? 그렇게 비싼 신발을 줄까지 서서 산다고요?", "vi": "Dạ? Ba trăm nghìn won á? Giày đắt thế mà người ta còn xếp hàng để mua cơ á?"},
+   {"speaker": "B", "ko": "유명한 가수가 텔레비전에 신고 나왔어요. 팬들이 따라 하고 싶은가 봐요.", "vi": "Có ca sĩ nổi tiếng đi đôi đó lên tivi. Chắc là người hâm mộ muốn bắt chước."},
+   {"speaker": "A", "ko": "저는 유행보다 제 취향에 맞는 걸 골라요. 화려한 것보다 수수한 게 편해요.", "vi": "Tôi thì chọn thứ hợp gu của mình hơn là chạy theo mốt. Đồ giản dị thoải mái hơn đồ sặc sỡ."},
+   {"speaker": "B", "ko": "사람에 따라 취향이 다르니까요. 저는 유행에 신경을 좀 쓰는 편이에요.", "vi": "Mỗi người một gu mà. Tôi thì thuộc kiểu cũng hơi để ý đến mốt."},
+   {"speaker": "A", "ko": "그래서 준호 씨 옷차림이 항상 세련됐군요!", "vi": "Thảo nào anh Junho lúc nào cũng ăn mặc sành điệu!"}
   ]
  },
  "exercises": [
-  {"id": "s4u1-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "매일 운동화만 ___ 구두가 불편해졌어요.", "sentenceVi": "Ngày nào cũng chỉ đi giày thể thao nên tôi đâm ra thấy giày da không thoải mái.", "options": ["신다 보니", "신었다 보니", "신다 보면", "신기 전에"], "answer": 0, "explanation": "Kết quả đã xảy ra (불편해졌어요) sau một việc lặp đi lặp lại → V-다 보니. -다 보면 dùng cho kết quả chưa xảy ra, và không chia quá khứ trước -다 보니."},
-  {"id": "s4u1-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "이 가방은 ___ 데다가 튼튼해서 여행할 때 좋아요.", "sentenceVi": "Chiếc túi này đã nhẹ lại còn bền nên rất hợp khi đi du lịch.", "options": ["가볍는", "가벼운", "가벼울", "가볍다"], "answer": 1, "explanation": "Cộng thêm hai ưu điểm cùng hướng → A-(으)ㄴ 데다가. 가볍다 là tính từ bất quy tắc ㅂ: 가벼운. -는 데다가 chỉ dùng với động từ và 있다/없다."},
+  {"id": "s4u1-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "손님들이 가격만 보고 그냥 가네요. 옷이 많이 ___ 봐요.", "sentenceVi": "Khách chỉ xem giá rồi bỏ đi. Chắc là quần áo đắt lắm.", "options": ["비싼가", "비싸는가", "비싸게", "비싸지만"], "answer": 0, "explanation": "Đoán từ dấu hiệu “khách xem giá rồi đi”: tính từ 비싸다 không có patchim → 비싼가 봐요. -는가 không dùng với tính từ."},
+  {"id": "s4u1-e2", "type": "fill", "skill": "reading", "prompt": "Chọn đuôi đúng để hỏi lại với vẻ ngạc nhiên.", "sentence": "네? 이 셔츠가 이십만 원___?", "sentenceVi": "Dạ? Chiếc áo sơ mi này mà hai trăm nghìn won á?", "options": ["자고요", "는다고요", "이라고요", "다고요"], "answer": 2, "explanation": "Nhắc lại một danh từ có patchim (원) → N이라고요? -다고요 đi với tính từ và quá khứ, -는다고요 với động từ, -자고요 với lời rủ."},
   {"id": "s4u1-e3", "type": "fill", "skill": "reading", "prompt": "Chọn cụm từ đúng để điền vào chỗ trống.", "sentence": "나라___ 좋아하는 색이 달라요.", "sentenceVi": "Màu được yêu thích khác nhau tùy theo từng nước.", "options": ["에 비해서", "를 위해서", "에 따라서", "밖에"], "answer": 2, "explanation": "“Tùy theo” = N에 따라(서), thường đi với 다르다, 달라지다. 에 비해서 = so với, 을/를 위해서 = vì, để cho."},
   {"id": "s4u1-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "수수하다", "vi": "giản dị"}, {"ko": "화려하다", "vi": "lộng lẫy, sặc sỡ"}, {"ko": "촌스럽다", "vi": "quê mùa"}, {"ko": "세련되다", "vi": "sành điệu"}, {"ko": "단정하다", "vi": "gọn gàng, chỉnh tề"}], "explanation": "Hai cặp trái nghĩa nên nhớ: 화려하다 ↔ 수수하다, 세련되다 ↔ 촌스럽다."},
-  {"id": "s4u1-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "나는 대학생 때 유행하는 옷을 많이 샀다. 화려한 무늬의 옷도 좋아했다. 그런데 회사에 다니다 보니 취향이 바뀌었다. 요즘은 무늬가 없고 단정한 옷을 자주 입는다. 그런 옷은 유행이 빨리 지나지 않는 데다가 다른 옷과도 잘 어울린다. 옷을 덜 사게 되어서 돈도 적게 쓴다.", "passageVi": "Hồi sinh viên, tôi mua rất nhiều đồ hợp mốt. Tôi cũng thích quần áo có họa tiết sặc sỡ. Nhưng đi làm rồi thì gu của tôi thay đổi. Dạo này tôi hay mặc đồ trơn, gọn gàng. Những bộ đồ như thế đã không nhanh lỗi mốt lại còn dễ phối với đồ khác. Vì mua ít quần áo hơn nên tôi cũng tiêu ít tiền hơn.", "question": "Vì sao dạo này người viết thích mặc đồ trơn, gọn gàng?", "options": ["Vì lâu lỗi mốt và dễ phối với đồ khác", "Vì công ty bắt phải mặc như vậy", "Vì kiểu đồ đó đang là mốt", "Vì được bạn bè khen"], "answer": 0, "explanation": "“유행이 빨리 지나지 않는 데다가 다른 옷과도 잘 어울린다” → lâu lỗi mốt và hợp với đồ khác. Đoạn văn không nói công ty bắt buộc hay được khen."},
+  {"id": "s4u1-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "나는 대학생 때 유행하는 옷을 많이 샀다. 화려한 무늬의 옷도 좋아했다. 그런데 회사에 다니면서 취향이 바뀌었다. 요즘은 무늬가 없고 단정한 옷을 자주 입는다. 그런 옷은 유행이 빨리 지나지 않고 다른 옷과도 잘 어울린다. 옷을 덜 사게 되어서 돈도 적게 쓴다.", "passageVi": "Hồi sinh viên, tôi mua rất nhiều đồ hợp mốt. Tôi cũng thích quần áo có họa tiết sặc sỡ. Nhưng từ khi đi làm, gu của tôi thay đổi. Dạo này tôi hay mặc đồ trơn, gọn gàng. Những bộ đồ như thế không nhanh lỗi mốt và cũng dễ phối với đồ khác. Vì mua ít quần áo hơn nên tôi cũng tiêu ít tiền hơn.", "question": "Theo người viết, đồ trơn, gọn gàng có ưu điểm gì?", "options": ["Lâu lỗi mốt và dễ phối với đồ khác", "Làm cho vóc dáng đẹp hơn", "Đang là mốt của giới trẻ", "Được đồng nghiệp khen nhiều"], "answer": 0, "explanation": "“유행이 빨리 지나지 않고 다른 옷과도 잘 어울린다” → lâu lỗi mốt và hợp với đồ khác. Các ý còn lại không có trong đoạn văn."},
   {"id": "s4u1-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và trả lời câu hỏi.", "passage": "옷을 잘 입고 싶은 분들께 말씀드립니다. 먼저 자기 체형을 잘 알아야 합니다. 체형에 따라 어울리는 옷이 다르기 때문입니다. 다음으로 장소와 상황을 생각해 보세요. 결혼식에 갈 때와 산에 갈 때의 옷차림은 달라야 합니다. 비싼 옷을 많이 살 필요는 없습니다. 자기에게 잘 맞는 옷을 고르는 것이 가장 중요합니다.", "passageVi": "Xin gửi đến những ai muốn mặc đẹp. Trước hết phải hiểu rõ vóc dáng của mình, vì quần áo hợp sẽ khác nhau tùy theo vóc dáng. Tiếp theo, hãy nghĩ đến địa điểm và hoàn cảnh. Cách ăn mặc khi đi đám cưới và khi đi leo núi phải khác nhau. Không cần mua nhiều quần áo đắt tiền. Quan trọng nhất là chọn được quần áo hợp với mình.", "question": "Nội dung nào đúng với bài viết?", "options": ["Nên mua nhiều quần áo đắt tiền", "Trang phục nên thay đổi theo địa điểm và hoàn cảnh", "Ai cũng hợp với cùng một kiểu quần áo", "Chạy theo mốt là điều quan trọng nhất"], "answer": 1, "explanation": "Bài viết khuyên nghĩ đến 장소와 상황 và nói trang phục đi đám cưới, đi núi phải khác nhau (달라야 합니다). Các ý còn lại trái với bài hoặc không được nhắc đến."},
-  {"id": "s4u1-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "이 셔츠는 소재가 좋은 데다가 색도 예뻐요.", "voice": "female", "options": ["Áo sơ mi này chất liệu tốt nhưng màu không đẹp.", "Áo sơ mi này đã có chất liệu tốt, màu lại còn đẹp.", "Áo sơ mi này màu đẹp nhưng chất liệu không tốt.", "Áo sơ mi này đã rẻ lại còn có màu đẹp."], "answer": 1, "explanation": "소재가 좋은 데다가 = chất liệu đã tốt lại còn; 색도 예뻐요 = màu cũng đẹp."},
-  {"id": "s4u1-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "요즘 왜 옷차림에 신경을 안 써요?", "voice": "male", "options": ["네, 옷이 아주 세련됐어요.", "아니요, 무늬가 없는 게 좋아요.", "일이 바쁘다 보니 그렇게 됐어요.", "계절에 따라 색이 달라요."], "answer": 2, "explanation": "Câu hỏi “Sao dạo này không để ý ăn mặc?” cần lý do: “Công việc bận quá nên thành ra như vậy” (바쁘다 보니)."},
+  {"id": "s4u1-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "지민 씨가 오늘 멋을 부렸네요. 데이트가 있나 봐요.", "voice": "female", "options": ["Hôm nay Jimin ăn diện vì tôi đã hẹn cô ấy.", "Hôm nay Jimin ăn diện quá. Chắc là có hẹn hò.", "Hôm nay Jimin không ăn diện. Chắc là hủy hẹn rồi.", "Hôm nay Jimin ăn diện rồi đi mua sắm."], "answer": 1, "explanation": "멋을 부리다 = ăn diện; 데이트가 있나 봐요 = đoán rằng có hẹn hò."},
+  {"id": "s4u1-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu nói và chọn lời đáp phù hợp.", "audio": "그 바지는 벌써 유행이 지났어요.", "voice": "male", "options": ["네, 산에 같이 가자고요.", "바지를 한 벌 더 주세요.", "유행이 지났다고요? 지난달에 샀는데요.", "나라에 따라 음식이 달라요."], "answer": 2, "explanation": "Nghe tin bất ngờ “quần đó hết mốt rồi” thì hỏi lại bằng -다고요?: “Hết mốt rồi á? Tháng trước tôi mới mua mà.”"},
   {"id": "s4u1-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "날씨에 따라서 옷을 다르게 입어야 해요.", "voice": "female", "words": ["날씨에", "따라서", "옷을", "다르게", "입어야", "해요."], "translation": "Phải ăn mặc khác nhau tùy theo thời tiết.", "explanation": "날씨에 따라서 (tùy theo thời tiết) + 옷을 다르게 입다 (mặc khác đi) + -아/어야 해요 (phải)."},
-  {"id": "s4u1-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "자주 입다 보니까 이 옷이 제일 편해졌어요.", "voice": "male", "words": ["자주", "입다", "보니까", "이", "옷이", "제일", "편해졌어요."], "translation": "Mặc thường xuyên nên bộ đồ này đã trở nên thoải mái nhất với tôi.", "explanation": "입다 보니까 nêu việc lặp lại, 편해졌어요 là kết quả đã có."}
+  {"id": "s4u1-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "요즘 이런 무늬가 인기를 끌고 있나 봐요.", "voice": "male", "words": ["요즘", "이런", "무늬가", "인기를", "끌고", "있나", "봐요."], "translation": "Hình như dạo này họa tiết kiểu này đang được ưa chuộng.", "explanation": "인기를 끌고 있다 (đang được ưa chuộng) + -나 봐요 (hình như): 있다 dùng -나 보다."}
  ]
 }

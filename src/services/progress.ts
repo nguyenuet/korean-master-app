@@ -243,7 +243,7 @@ async function callApi(
       };
       return cur.activity.includes(todayStr()) ? markActive(next) : next;
     }, false);
-    setSync('ok', 'Đã đồng bộ với Cloudflare D1');
+    setSync('ok', 'Đã đồng bộ');
     return { ok: true, message: 'OK', created: body.created };
   } catch {
     setSync('error', 'Không kết nối được máy chủ – dữ liệu vẫn an toàn trên máy.');

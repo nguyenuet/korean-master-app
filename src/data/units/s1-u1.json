@@ -1,465 +1,94 @@
 {
  "vocab": [
-  {
-   "ko": "안녕하세요",
-   "vi": "Xin chào",
-   "roman": "annyeonghaseyo",
-   "note": "[안녕하세요] – ㅎ đọc nhẹ, nối âm tự nhiên",
-   "example": "안녕하세요. 저는 란입니다.",
-   "exampleVi": "Xin chào. Tôi là Lan."
-  },
-  {
-   "ko": "저",
-   "vi": "Tôi (khiêm tốn)",
-   "roman": "jeo",
-   "note": "Dạng khiêm nhường của 나, dùng khi nói lịch sự",
-   "example": "저는 학생입니다.",
-   "exampleVi": "Tôi là học sinh."
-  },
-  {
-   "ko": "이름",
-   "vi": "Tên",
-   "roman": "ireum",
-   "example": "제 이름은 민수입니다.",
-   "exampleVi": "Tên tôi là Minsu."
-  },
-  {
-   "ko": "학생",
-   "vi": "Học sinh, sinh viên",
-   "roman": "haksaeng",
-   "note": "[학쌩] – căng âm hóa: ㄱ + ㅅ → ㅆ",
-   "example": "저는 베트남 학생입니다.",
-   "exampleVi": "Tôi là sinh viên Việt Nam."
-  },
-  {
-   "ko": "선생님",
-   "vi": "Giáo viên, thầy/cô",
-   "roman": "seonsaengnim",
-   "note": "님 là hậu tố kính trọng",
-   "example": "민수 씨는 선생님입니다.",
-   "exampleVi": "Anh Minsu là giáo viên."
-  },
-  {
-   "ko": "회사원",
-   "vi": "Nhân viên công ty",
-   "roman": "hoesawon",
-   "example": "저는 회사원입니다.",
-   "exampleVi": "Tôi là nhân viên công ty."
-  },
-  {
-   "ko": "의사",
-   "vi": "Bác sĩ",
-   "roman": "uisa",
-   "note": "의 ở đầu từ đọc là [의] (ư-i lướt nhanh)",
-   "example": "저는 의사가 아닙니다.",
-   "exampleVi": "Tôi không phải là bác sĩ."
-  },
-  {
-   "ko": "베트남",
-   "vi": "Việt Nam",
-   "roman": "beteunam",
-   "example": "저는 베트남 사람입니다.",
-   "exampleVi": "Tôi là người Việt Nam."
-  },
-  {
-   "ko": "한국",
-   "vi": "Hàn Quốc",
-   "roman": "hanguk",
-   "note": "한국 사람 [한국 싸람] – thường đọc căng âm hóa",
-   "example": "민수 씨는 한국 사람입니다.",
-   "exampleVi": "Anh Minsu là người Hàn Quốc."
-  },
-  {
-   "ko": "사람",
-   "vi": "Người",
-   "roman": "saram",
-   "note": "사람입니다 [사라밈니다] – nối âm + mũi hóa ㅂ → ㅁ",
-   "example": "저는 한국 사람이 아닙니다.",
-   "exampleVi": "Tôi không phải là người Hàn Quốc."
-  },
-  {
-   "ko": "나라",
-   "vi": "Đất nước, quốc gia",
-   "roman": "nara",
-   "example": "베트남은 좋은 나라입니다.",
-   "exampleVi": "Việt Nam là một đất nước tốt."
-  },
-  {
-   "ko": "네",
-   "vi": "Vâng, dạ, có",
-   "roman": "ne",
-   "note": "Cũng có thể nói 예 (trang trọng hơn)",
-   "example": "네, 저는 학생입니다.",
-   "exampleVi": "Vâng, tôi là học sinh."
-  },
-  {
-   "ko": "아니요",
-   "vi": "Không",
-   "roman": "aniyo",
-   "example": "아니요, 저는 의사가 아닙니다.",
-   "exampleVi": "Không, tôi không phải là bác sĩ."
-  },
-  {
-   "ko": "반갑습니다",
-   "vi": "Rất vui được gặp",
-   "roman": "bangapseumnida",
-   "note": "[반갑씀니다] – căng âm hóa ㅂ + ㅅ → ㅆ, mũi hóa ㅂ + ㄴ → ㅁ",
-   "example": "안녕하세요. 반갑습니다.",
-   "exampleVi": "Xin chào. Rất vui được gặp bạn."
-  },
-  {
-   "ko": "감사합니다",
-   "vi": "Cảm ơn",
-   "roman": "gamsahamnida",
-   "note": "[감사함니다] – mũi hóa: ㅂ + ㄴ → ㅁ",
-   "example": "네, 감사합니다.",
-   "exampleVi": "Vâng, cảm ơn."
-  },
-  {
-   "ko": "씨",
-   "vi": "anh, chị, bạn (gọi lịch sự)",
-   "roman": "ssi",
-   "note": "Đặt sau tên người khác: 민수 씨. Không dùng cho chính mình",
-   "example": "란 씨는 학생입니다.",
-   "exampleVi": "Bạn Lan là sinh viên."
-  }
+  {"ko": "안녕하세요", "vi": "xin chào", "roman": "annyeonghaseyo", "note": "Lời chào lịch sự, dùng được vào mọi lúc trong ngày.", "example": "안녕하세요. 저는 란입니다.", "exampleVi": "Xin chào. Tôi là Lan."},
+  {"ko": "저", "vi": "tôi (khiêm tốn, lịch sự)", "roman": "jeo", "note": "Dùng khi nói với người lớn tuổi hơn hoặc người chưa thân.", "example": "저는 학생입니다.", "exampleVi": "Tôi là học sinh."},
+  {"ko": "제", "vi": "của tôi", "roman": "je", "note": "Đứng ngay trước danh từ: 제 이름 = tên của tôi.", "example": "제 이름은 유나입니다.", "exampleVi": "Tên tôi là Yuna."},
+  {"ko": "이름", "vi": "tên", "roman": "ireum", "note": "이름은 đọc nối âm thành [이르믄].", "example": "제 이름은 민수입니다.", "exampleVi": "Tên tôi là Minsu."},
+  {"ko": "씨", "vi": "anh, chị, bạn (đặt sau tên người khác)", "roman": "ssi", "note": "Viết cách sau tên: 민수 씨. Không dùng cho tên của chính mình.", "example": "민수 씨는 회사원입니다.", "exampleVi": "Anh Minsu là nhân viên công ty."},
+  {"ko": "사람", "vi": "người", "roman": "saram", "note": "Tên nước + 사람 = người nước đó.", "example": "저는 베트남 사람입니다.", "exampleVi": "Tôi là người Việt Nam."},
+  {"ko": "한국", "vi": "Hàn Quốc", "roman": "hanguk", "note": "Gốc Hán: 韓國 (Hàn Quốc).", "example": "유나 씨는 한국 사람입니다.", "exampleVi": "Yuna là người Hàn Quốc."},
+  {"ko": "베트남", "vi": "Việt Nam", "roman": "beteunam", "example": "란 씨는 베트남 사람입니다.", "exampleVi": "Lan là người Việt Nam."},
+  {"ko": "중국", "vi": "Trung Quốc", "roman": "jungguk", "note": "Gốc Hán: 中國 (Trung Quốc).", "example": "왕밍 씨는 중국 사람입니다.", "exampleVi": "Wang Ming là người Trung Quốc."},
+  {"ko": "학생", "vi": "học sinh, sinh viên", "roman": "haksaeng", "note": "[학쌩] – Gốc Hán: 學生 (học sinh).", "example": "란 씨는 학생입니까?", "exampleVi": "Lan có phải là học sinh không?"},
+  {"ko": "선생님", "vi": "giáo viên, thầy, cô", "roman": "seonsaengnim", "note": "Cũng dùng để gọi thầy cô: 선생님!", "example": "유나 씨는 선생님입니다.", "exampleVi": "Yuna là giáo viên."},
+  {"ko": "회사원", "vi": "nhân viên công ty", "roman": "hoesawon", "note": "Gốc Hán: 會社員 (hội xã viên).", "example": "저는 회사원입니다.", "exampleVi": "Tôi là nhân viên công ty."},
+  {"ko": "의사", "vi": "bác sĩ", "roman": "uisa", "note": "Gốc Hán: 醫師 (y sư).", "example": "저는 의사가 아닙니다.", "exampleVi": "Tôi không phải là bác sĩ."},
+  {"ko": "네", "vi": "vâng, đúng vậy", "roman": "ne", "example": "네, 저는 학생입니다.", "exampleVi": "Vâng, tôi là học sinh."},
+  {"ko": "아니요", "vi": "không (trả lời phủ định)", "roman": "aniyo", "example": "아니요, 저는 학생이 아닙니다.", "exampleVi": "Không, tôi không phải là học sinh."},
+  {"ko": "만나서 반갑습니다", "vi": "rất vui được gặp bạn", "roman": "mannaseo bangapseumnida", "note": "[만나서 반갑씀니다] – Câu cố định khi gặp lần đầu, hãy học thuộc cả câu.", "example": "저는 민수입니다. 만나서 반갑습니다.", "exampleVi": "Tôi là Minsu. Rất vui được gặp bạn."}
  ],
  "grammar": [
   {
-   "pattern": "N + 입니다 / 입니까?",
-   "meaning": "Là ... / Có phải là ... không? (trang trọng)",
-   "explanation": "입니다 gắn sau danh từ, mang nghĩa \"là\", dùng trong câu trần thuật ở dạng trang trọng, lịch sự (khi giới thiệu, phát biểu, nói với người lạ). Dạng nghi vấn là 입니까? (có phải là ... không?). Danh từ có patchim hay không đều dùng chung một dạng, gắn liền vào danh từ không có khoảng cách.",
+   "pattern": "N입니다, N입니까?",
+   "meaning": "Là N. / Có phải là N không?",
+   "explanation": "입니다 gắn ngay sau danh từ và có nghĩa là “là”. Đây là cách nói trang trọng, lịch sự, dùng khi giới thiệu, phát biểu hoặc nói với người mới gặp. Khi hỏi, đổi 입니다 thành 입니까? Khác với tiếng Việt, “là” trong tiếng Hàn đứng ở cuối câu, sau danh từ: 학생입니다 = “học sinh + là”. Patchim là phụ âm nằm dưới cùng của một chữ, ví dụ ㅇ trong 생; với 입니다, danh từ có patchim hay không đều dùng chung một dạng.",
    "rules": [
-    {
-     "condition": "Danh từ có patchim",
-     "form": "N + 입니다 / 입니까?",
-     "sample": "학생 → 학생입니다 / 학생입니까?"
-    },
-    {
-     "condition": "Danh từ không có patchim",
-     "form": "N + 입니다 / 입니까?",
-     "sample": "의사 → 의사입니다 / 의사입니까?"
-    }
+    {"condition": "Danh từ có patchim", "form": "N + 입니다 / 입니까?", "sample": "학생 → 학생입니다 / 학생입니까?"},
+    {"condition": "Danh từ không có patchim", "form": "N + 입니다 / 입니까?", "sample": "의사 → 의사입니다 / 의사입니까?"}
    ],
-   "mistakes": [
-    "Viết cách danh từ và 입니다: ❌ 학생 입니다 → ✅ 학생입니다.",
-    "Câu hỏi vẫn dùng 입니다 kèm dấu chấm hỏi: ❌ 학생입니다? → ✅ 학생입니까?",
-    "Phát âm sai: 입니다 phải đọc là [임니다] (mũi hóa), không đọc [입니다]."
-   ],
+   "mistakes": ["❌ 학생 입니다 → ✅ 학생입니다 (입니다 viết liền với danh từ).", "❌ 학생입니다? → ✅ 학생입니까? (câu hỏi phải đổi đuôi thành 입니까).", "Đọc ❌ [입니다] → ✅ [임니다] (ㅂ đứng trước ㄴ đọc thành ㅁ)."],
    "examples": [
-    {
-     "ko": "저는 란입니다.",
-     "vi": "Tôi là Lan."
-    },
-    {
-     "ko": "민수 씨는 의사입니까?",
-     "vi": "Anh Minsu có phải là bác sĩ không?"
-    },
-    {
-     "ko": "네, 저는 회사원입니다.",
-     "vi": "Vâng, tôi là nhân viên công ty."
-    }
+    {"ko": "저는 란입니다.", "vi": "Tôi là Lan."},
+    {"ko": "민수 씨는 의사입니까?", "vi": "Anh Minsu có phải là bác sĩ không?"},
+    {"ko": "네, 의사입니다.", "vi": "Vâng, tôi là bác sĩ."}
    ]
   },
   {
-   "pattern": "N + 은/는",
-   "meaning": "Trợ từ chủ đề (thì, là, về ...)",
-   "explanation": "은/는 gắn sau danh từ để chỉ chủ đề của câu – điều mà người nói muốn nói đến. Khi giới thiệu bản thân, ta thường bắt đầu bằng 저는 (Tôi thì...). Danh từ có patchim dùng 은, không có patchim dùng 는.",
+   "pattern": "N은/는",
+   "meaning": "Tiểu từ chủ đề (N thì…, nói về N)",
+   "explanation": "Tiểu từ là những chữ ngắn gắn sau danh từ để cho biết vai trò của danh từ đó trong câu. 은/는 đánh dấu chủ đề, tức là người hay vật mà ta đang nói đến. Khi giới thiệu bản thân, câu thường bắt đầu bằng 저는 hoặc 제 이름은. Tiếng Việt không có từ tương đương nên khi dịch thường bỏ qua. Danh từ có patchim dùng 은, không có patchim dùng 는.",
    "rules": [
-    {
-     "condition": "Danh từ có patchim",
-     "form": "N + 은",
-     "sample": "선생님 → 선생님은"
-    },
-    {
-     "condition": "Danh từ không có patchim",
-     "form": "N + 는",
-     "sample": "저 → 저는"
-    }
+    {"condition": "Danh từ có patchim", "form": "N + 은", "sample": "이름 → 이름은, 선생님 → 선생님은"},
+    {"condition": "Danh từ không có patchim", "form": "N + 는", "sample": "저 → 저는, 민수 씨 → 민수 씨는"}
    ],
-   "mistakes": [
-    "Nhầm 은 và 는: ❌ 저은 → ✅ 저는; ❌ 이름는 → ✅ 이름은.",
-    "Quên trợ từ khi giới thiệu: ❌ 저 학생입니다 → ✅ 저는 학생입니다 (trong văn viết chuẩn nên có trợ từ).",
-    "Viết cách trợ từ: ❌ 저 는 → ✅ 저는."
-   ],
+   "mistakes": ["❌ 저은 → ✅ 저는 (저 không có patchim).", "❌ 이름는 → ✅ 이름은 (이름 có patchim ㅁ).", "❌ 저 는 → ✅ 저는 (tiểu từ viết liền với danh từ)."],
    "examples": [
-    {
-     "ko": "저는 베트남 사람입니다.",
-     "vi": "Tôi là người Việt Nam."
-    },
-    {
-     "ko": "제 이름은 민수입니다.",
-     "vi": "Tên tôi là Minsu."
-    },
-    {
-     "ko": "선생님은 한국 사람입니다.",
-     "vi": "Thầy giáo là người Hàn Quốc."
-    }
+    {"ko": "저는 베트남 사람입니다.", "vi": "Tôi là người Việt Nam."},
+    {"ko": "제 이름은 민수입니다.", "vi": "Tên tôi là Minsu."},
+    {"ko": "선생님은 한국 사람입니다.", "vi": "Cô giáo là người Hàn Quốc."}
    ]
   },
   {
-   "pattern": "N + 이/가 아닙니다",
-   "meaning": "Không phải là ... (trang trọng)",
-   "explanation": "이/가 아닙니다 là dạng phủ định của 입니다, nghĩa là \"không phải là ...\". Danh từ có patchim dùng 이 아닙니다, không có patchim dùng 가 아닙니다. Dạng câu hỏi là 이/가 아닙니까? Thường dùng sau 아니요 để trả lời phủ định.",
+   "pattern": "N이/가 아닙니다",
+   "meaning": "Không phải là N",
+   "explanation": "Đây là dạng phủ định của N입니다. Danh từ bị phủ định gắn 이 (có patchim) hoặc 가 (không có patchim), sau đó cách ra rồi mới viết 아닙니다. Câu hỏi là N이/가 아닙니까? Mẫu câu này hay đi sau 아니요 khi trả lời. Trong một câu đầy đủ, chủ đề vẫn gắn 은/는: 저는 의사가 아닙니다.",
    "rules": [
-    {
-     "condition": "Danh từ có patchim",
-     "form": "N + 이 아닙니다",
-     "sample": "학생 → 학생이 아닙니다"
-    },
-    {
-     "condition": "Danh từ không có patchim",
-     "form": "N + 가 아닙니다",
-     "sample": "의사 → 의사가 아닙니다"
-    }
+    {"condition": "Danh từ có patchim", "form": "N + 이 아닙니다", "sample": "학생 → 학생이 아닙니다"},
+    {"condition": "Danh từ không có patchim", "form": "N + 가 아닙니다", "sample": "의사 → 의사가 아닙니다"}
    ],
-   "mistakes": [
-    "Nhầm 이 và 가: ❌ 의사이 아닙니다 → ✅ 의사가 아닙니다.",
-    "Ghép sai với 입니다: ❌ 학생 아닙입니다 / 학생입니다 아니요 → ✅ 학생이 아닙니다.",
-    "Viết liền 아닙니다 vào trợ từ: ❌ 학생이아닙니다 → ✅ 학생이 아닙니다 (có khoảng cách trước 아닙니다)."
-   ],
+   "mistakes": ["❌ 의사이 아닙니다 → ✅ 의사가 아닙니다 (의사 không có patchim).", "❌ 학생이아닙니다 → ✅ 학생이 아닙니다 (phải viết cách trước 아닙니다).", "❌ 아니요, 학생입니다 (muốn nói “không phải học sinh”) → ✅ 아니요, 학생이 아닙니다."],
    "examples": [
-    {
-     "ko": "저는 의사가 아닙니다.",
-     "vi": "Tôi không phải là bác sĩ."
-    },
-    {
-     "ko": "란 씨는 한국 사람이 아닙니다.",
-     "vi": "Lan không phải là người Hàn Quốc."
-    },
-    {
-     "ko": "아니요, 저는 선생님이 아닙니다.",
-     "vi": "Không, tôi không phải là giáo viên."
-    }
+    {"ko": "저는 의사가 아닙니다.", "vi": "Tôi không phải là bác sĩ."},
+    {"ko": "란 씨는 한국 사람이 아닙니다.", "vi": "Lan không phải là người Hàn Quốc."},
+    {"ko": "아니요, 저는 선생님이 아닙니다.", "vi": "Không, tôi không phải là giáo viên."}
    ]
   }
  ],
  "dialogue": {
-  "title": "처음 뵙겠습니다 – Lần đầu gặp mặt",
-  "context": "Lan, một sinh viên Việt Nam, lần đầu gặp Minsu, một người Hàn Quốc, tại buổi giao lưu. Hai người chào hỏi và giới thiệu về quốc tịch, nghề nghiệp.",
-  "speakers": {
-   "A": {
-    "name": "Lan",
-    "nameKo": "란",
-    "gender": "female"
-   },
-   "B": {
-    "name": "Minsu",
-    "nameKo": "민수",
-    "gender": "male"
-   }
-  },
+  "title": "Lần đầu gặp mặt",
+  "context": "Lan và Minsu gặp nhau lần đầu tại một buổi giao lưu Việt – Hàn.",
+  "speakers": {"A": {"name": "Lan", "nameKo": "란", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
   "lines": [
-   {
-    "speaker": "A",
-    "ko": "안녕하세요. 저는 란입니다.",
-    "vi": "Xin chào. Tôi là Lan."
-   },
-   {
-    "speaker": "B",
-    "ko": "안녕하세요. 저는 민수입니다. 반갑습니다.",
-    "vi": "Xin chào. Tôi là Minsu. Rất vui được gặp bạn."
-   },
-   {
-    "speaker": "A",
-    "ko": "반갑습니다. 한국 사람입니까?",
-    "vi": "Rất vui được gặp anh. Anh là người Hàn Quốc phải không?"
-   },
-   {
-    "speaker": "B",
-    "ko": "네, 한국 사람입니다. 베트남 사람입니까?",
-    "vi": "Vâng, tôi là người Hàn Quốc. Bạn là người Việt Nam phải không?"
-   },
-   {
-    "speaker": "A",
-    "ko": "네, 저는 베트남 사람입니다. 회사원입니까?",
-    "vi": "Vâng, tôi là người Việt Nam. Anh là nhân viên công ty phải không?"
-   },
-   {
-    "speaker": "B",
-    "ko": "아니요, 저는 회사원이 아닙니다. 의사입니다. 학생입니까?",
-    "vi": "Không, tôi không phải là nhân viên công ty. Tôi là bác sĩ. Bạn là sinh viên phải không?"
-   },
-   {
-    "speaker": "A",
-    "ko": "네, 저는 학생입니다.",
-    "vi": "Vâng, tôi là sinh viên."
-   },
-   {
-    "speaker": "B",
-    "ko": "네, 반갑습니다.",
-    "vi": "Vâng, rất vui được gặp bạn."
-   }
+   {"speaker": "A", "ko": "안녕하세요. 제 이름은 란입니다.", "vi": "Xin chào. Tên tôi là Lan."},
+   {"speaker": "B", "ko": "안녕하세요. 저는 민수입니다. 만나서 반갑습니다.", "vi": "Xin chào. Tôi là Minsu. Rất vui được gặp bạn."},
+   {"speaker": "A", "ko": "만나서 반갑습니다. 민수 씨는 한국 사람입니까?", "vi": "Rất vui được gặp anh. Anh Minsu là người Hàn Quốc phải không?"},
+   {"speaker": "B", "ko": "네, 저는 한국 사람입니다. 란 씨는 중국 사람입니까?", "vi": "Vâng, tôi là người Hàn Quốc. Lan là người Trung Quốc à?"},
+   {"speaker": "A", "ko": "아니요, 저는 중국 사람이 아닙니다. 베트남 사람입니다.", "vi": "Không, tôi không phải người Trung Quốc. Tôi là người Việt Nam."},
+   {"speaker": "B", "ko": "란 씨는 학생입니까?", "vi": "Lan là sinh viên phải không?"},
+   {"speaker": "A", "ko": "네, 학생입니다. 민수 씨는 의사입니까?", "vi": "Vâng, tôi là sinh viên. Anh Minsu là bác sĩ à?"},
+   {"speaker": "B", "ko": "아니요, 저는 의사가 아닙니다. 회사원입니다.", "vi": "Không, tôi không phải là bác sĩ. Tôi là nhân viên công ty."}
   ]
  },
  "exercises": [
-  {
-   "id": "u1-e1",
-   "type": "fill",
-   "skill": "reading",
-   "prompt": "Chọn trợ từ đúng để điền vào chỗ trống.",
-   "sentence": "저___ 학생입니다.",
-   "sentenceVi": "Tôi là học sinh.",
-   "options": [
-    "은",
-    "는",
-    "이"
-   ],
-   "answer": 1,
-   "explanation": "저 không có patchim nên dùng trợ từ chủ đề 는 → 저는."
-  },
-  {
-   "id": "u1-e2",
-   "type": "fill",
-   "skill": "reading",
-   "prompt": "Chọn từ đúng để điền vào chỗ trống.",
-   "sentence": "저는 의사___ 아닙니다.",
-   "sentenceVi": "Tôi không phải là bác sĩ.",
-   "options": [
-    "이",
-    "가",
-    "는"
-   ],
-   "answer": 1,
-   "explanation": "의사 không có patchim nên dùng 가 아닙니다 → 의사가 아닙니다."
-  },
-  {
-   "id": "u1-e3",
-   "type": "fill",
-   "skill": "reading",
-   "prompt": "Chọn đuôi câu đúng cho câu hỏi.",
-   "sentence": "민수 씨는 선생님___?",
-   "sentenceVi": "Anh Minsu có phải là giáo viên không?",
-   "options": [
-    "입니다",
-    "입니까",
-    "아닙니다"
-   ],
-   "answer": 1,
-   "explanation": "Câu hỏi trang trọng dùng 입니까? → 선생님입니까?"
-  },
-  {
-   "id": "u1-e4",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
-   "pairs": [
-    {
-     "ko": "학생",
-     "vi": "Học sinh"
-    },
-    {
-     "ko": "회사원",
-     "vi": "Nhân viên công ty"
-    },
-    {
-     "ko": "의사",
-     "vi": "Bác sĩ"
-    },
-    {
-     "ko": "나라",
-     "vi": "Đất nước"
-    },
-    {
-     "ko": "감사합니다",
-     "vi": "Cảm ơn"
-    }
-   ],
-   "explanation": "학생 = học sinh, 회사원 = nhân viên công ty, 의사 = bác sĩ, 나라 = đất nước, 감사합니다 = cảm ơn."
-  },
-  {
-   "id": "u1-e5",
-   "type": "reading",
-   "skill": "reading",
-   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
-   "passage": "안녕하세요. 제 이름은 란입니다. 저는 베트남 사람입니다. 저는 학생입니다. 반갑습니다.",
-   "passageVi": "Xin chào. Tên tôi là Lan. Tôi là người Việt Nam. Tôi là sinh viên. Rất vui được gặp các bạn.",
-   "question": "란 씨는 어느 나라 사람입니까? (Lan là người nước nào?)",
-   "options": [
-    "한국 사람",
-    "베트남 사람",
-    "선생님"
-   ],
-   "answer": 1,
-   "explanation": "Câu \"저는 베트남 사람입니다\" cho biết Lan là người Việt Nam."
-  },
-  {
-   "id": "u1-e6",
-   "type": "reading",
-   "skill": "reading",
-   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
-   "passage": "안녕하세요. 저는 민수입니다. 저는 한국 사람입니다. 저는 회사원이 아닙니다. 저는 의사입니다.",
-   "passageVi": "Xin chào. Tôi là Minsu. Tôi là người Hàn Quốc. Tôi không phải là nhân viên công ty. Tôi là bác sĩ.",
-   "question": "Minsu làm nghề gì?",
-   "options": [
-    "회사원",
-    "학생",
-    "의사",
-    "선생님"
-   ],
-   "answer": 2,
-   "explanation": "\"저는 회사원이 아닙니다. 저는 의사입니다.\" → Minsu là bác sĩ (의사)."
-  },
-  {
-   "id": "u1-e7",
-   "type": "listen-choice",
-   "skill": "listening",
-   "prompt": "Nghe và chọn nghĩa đúng.",
-   "audio": "반갑습니다.",
-   "voice": "female",
-   "options": [
-    "Cảm ơn",
-    "Rất vui được gặp",
-    "Xin chào"
-   ],
-   "answer": 1,
-   "explanation": "반갑습니다 [반갑씀니다] nghĩa là \"Rất vui được gặp\"."
-  },
-  {
-   "id": "u1-e8",
-   "type": "listen-choice",
-   "skill": "listening",
-   "prompt": "Nghe câu và chọn nghĩa đúng.",
-   "audio": "저는 한국 사람이 아닙니다.",
-   "voice": "male",
-   "options": [
-    "Tôi là người Hàn Quốc.",
-    "Tôi không phải là người Hàn Quốc.",
-    "Tôi là người Việt Nam."
-   ],
-   "answer": 1,
-   "explanation": "이 아닙니다 là phủ định \"không phải là\" → Tôi không phải là người Hàn Quốc."
-  },
-  {
-   "id": "u1-e9",
-   "type": "listen-order",
-   "skill": "listening",
-   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
-   "audio": "저는 베트남 사람입니다.",
-   "voice": "female",
-   "words": [
-    "저는",
-    "베트남",
-    "사람입니다."
-   ],
-   "translation": "Tôi là người Việt Nam.",
-   "explanation": "Cấu trúc: 저는 (chủ đề) + 베트남 사람 + 입니다."
-  },
-  {
-   "id": "u1-e10",
-   "type": "listen-order",
-   "skill": "listening",
-   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
-   "audio": "아니요, 저는 의사가 아닙니다.",
-   "voice": "male",
-   "words": [
-    "아니요,",
-    "저는",
-    "의사가",
-    "아닙니다."
-   ],
-   "translation": "Không, tôi không phải là bác sĩ.",
-   "explanation": "아니요 (không) + 저는 (tôi) + 의사가 아닙니다 (không phải là bác sĩ)."
-  }
+  {"id": "s1u1-e1", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "제 이름___ 란입니다.", "sentenceVi": "Tên tôi là Lan.", "options": ["은", "는", "가"], "answer": 0, "explanation": "이름 có patchim ㅁ nên dùng 은: 제 이름은."},
+  {"id": "s1u1-e2", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "저는 의사___ 아닙니다.", "sentenceVi": "Tôi không phải là bác sĩ.", "options": ["이", "가", "은"], "answer": 1, "explanation": "의사 không có patchim nên dùng 가 아닙니다: 의사가 아닙니다."},
+  {"id": "s1u1-e3", "type": "fill", "skill": "reading", "prompt": "Chọn đuôi đúng cho câu hỏi.", "sentence": "민수 씨는 선생님___?", "sentenceVi": "Anh Minsu có phải là giáo viên không?", "options": ["입니다", "입니까", "아닙니다"], "answer": 1, "explanation": "Câu hỏi “có phải là … không?” dùng 입니까: 선생님입니까?"},
+  {"id": "s1u1-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "학생", "vi": "học sinh"}, {"ko": "의사", "vi": "bác sĩ"}, {"ko": "회사원", "vi": "nhân viên công ty"}, {"ko": "이름", "vi": "tên"}, {"ko": "한국", "vi": "Hàn Quốc"}], "explanation": "학생 = học sinh, 의사 = bác sĩ, 회사원 = nhân viên công ty, 이름 = tên, 한국 = Hàn Quốc."},
+  {"id": "s1u1-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "안녕하세요. 제 이름은 흐엉입니다. 저는 베트남 사람입니다. 저는 학생이 아닙니다. 회사원입니다.", "passageVi": "Xin chào. Tên tôi là Hương. Tôi là người Việt Nam. Tôi không phải là học sinh. Tôi là nhân viên công ty.", "question": "Hương làm nghề gì?", "options": ["Học sinh", "Nhân viên công ty", "Bác sĩ", "Giáo viên"], "answer": 1, "explanation": "Hương nói 회사원입니다 (tôi là nhân viên công ty), còn 학생이 아닙니다 là “không phải học sinh”."},
+  {"id": "s1u1-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.", "passage": "유나 씨는 한국 사람입니다. 유나 씨는 선생님입니다. 왕밍 씨는 한국 사람이 아닙니다. 중국 사람입니다. 왕밍 씨는 의사입니다.", "passageVi": "Yuna là người Hàn Quốc. Yuna là giáo viên. Wang Ming không phải là người Hàn Quốc. Anh ấy là người Trung Quốc. Wang Ming là bác sĩ.", "question": "Câu nào đúng với đoạn văn?", "options": ["유나 씨는 의사입니다.", "유나 씨는 중국 사람입니다.", "왕밍 씨는 선생님이 아닙니다.", "왕밍 씨는 한국 사람입니다."], "answer": 2, "explanation": "Wang Ming là bác sĩ (의사), vậy anh ấy không phải là giáo viên: 선생님이 아닙니다. Yuna mới là giáo viên và là người Hàn Quốc."},
+  {"id": "s1u1-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết người nói là người nước nào.", "audio": "저는 한국 사람이 아닙니다. 베트남 사람입니다.", "voice": "female", "options": ["Người Hàn Quốc", "Người Việt Nam", "Người Trung Quốc"], "answer": 1, "explanation": "한국 사람이 아닙니다 = không phải người Hàn Quốc; 베트남 사람입니다 = là người Việt Nam."},
+  {"id": "s1u1-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "민수 씨는 회사원입니까?", "voice": "female", "options": ["네, 회사원이 아닙니다.", "아니요, 회사원입니다.", "네, 저는 회사원입니다.", "네, 제 이름은 민수입니다."], "answer": 2, "explanation": "Câu hỏi là “Anh Minsu có phải nhân viên công ty không?”. 네 phải đi với câu khẳng định: 네, 저는 회사원입니다."},
+  {"id": "s1u1-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ thành câu đúng.", "audio": "저는 베트남 사람입니다.", "voice": "male", "words": ["저는", "베트남", "사람입니다."], "translation": "Tôi là người Việt Nam.", "explanation": "Chủ đề 저는 đứng đầu, 입니다 đứng cuối câu. Tên nước đứng trước 사람: 베트남 사람."},
+  {"id": "s1u1-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ thành câu đúng.", "audio": "란 씨는 선생님이 아닙니다.", "voice": "female", "words": ["란", "씨는", "선생님이", "아닙니다."], "translation": "Lan không phải là giáo viên.", "explanation": "씨 đứng sau tên người: 란 씨. 선생님 có patchim ㅁ nên dùng 이 아닙니다."}
  ]
 }

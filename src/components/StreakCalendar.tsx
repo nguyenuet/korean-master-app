@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Flame, Trophy, CalendarDays, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Flame, ChevronLeft, ChevronRight } from 'lucide-react';
 import { longestStreak, todayStr } from '../services/progress';
 
 const MONTHS = ['Th1', 'Th2', 'Th3', 'Th4', 'Th5', 'Th6', 'Th7', 'Th8', 'Th9', 'Th10', 'Th11', 'Th12'];
 const ROW_LABELS = ['T2', '', 'T4', '', 'T6', '', 'CN']; // Monday-first rows
+const CELL = 16; // 13px square + 3px gap
 
 function fmt(d: Date) {
   return todayStr(d);
@@ -58,84 +59,58 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
     const el = scroller.current;
     if (!el) return;
     const col = weeks.findIndex((w) => w.some((d) => d.inYear && d.date === today));
-    el.scrollLeft = col < 0 ? 0 : 28 + (col + 3) * 15 - el.clientWidth;
+    el.scrollLeft = col < 0 ? 0 : 28 + (col + 3) * CELL - el.clientWidth;
   }, [weeks, today]);
 
   return (
-    <div className="bg-white rounded-3xl border border-slate-200/90 p-5 sm:p-6 shadow-sm">
-      <div className="flex flex-wrap items-start justify-between gap-4 mb-5">
-        <div className="flex items-center gap-4">
-          <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-orange-500 to-rose-600 text-white flex items-center justify-center shadow-lg shadow-orange-500/20">
-            <Flame className="w-8 h-8" />
-          </div>
+    <section className="card p-5 sm:p-6">
+      <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
+        <div className="flex items-center gap-3">
+          <Flame className={`h-9 w-9 ${streak > 0 ? 'fill-ember-500 text-ember-500' : 'text-ink/20'}`} />
           <div>
-            <div className="text-xs font-bold uppercase tracking-wider text-slate-400">Chuỗi ngày học</div>
-            <div className="flex items-baseline gap-2">
-              <span className="text-4xl font-black text-slate-900">{streak}</span>
-              <span className="text-sm font-semibold text-slate-500">ngày liên tiếp</span>
-            </div>
+            <h2 className="text-xl font-bold tracking-tight">{streak > 0 ? `${streak} ngày liên tiếp` : 'Bắt đầu chuỗi ngày học'}</h2>
+            <p className="text-sm text-ink-mute">
+              {best > 0 ? `Dài nhất ${best} ngày. Năm ${year} đã học ${daysInYearActive} ngày.` : 'Nộp một bài luyện tập là tính một ngày.'}
+            </p>
           </div>
         </div>
 
-        <div className="flex flex-wrap gap-2 text-xs">
-          <div className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-50 border border-amber-200/70 text-amber-900 font-semibold">
-            <Trophy className="w-4 h-4 text-amber-500" /> Kỷ lục: {best} ngày
-          </div>
-          <div className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-orange-50 border border-orange-200/70 text-orange-900 font-semibold">
-            <CalendarDays className="w-4 h-4 text-orange-500" /> Năm {year}: {daysInYearActive} ngày học
-          </div>
-        </div>
-      </div>
-
-      {/* Year switcher */}
-      <div className="flex items-center justify-between gap-2 mb-3">
-        <div className="flex items-center gap-1 overflow-x-auto">
-          {years.map((y) => (
-            <button
-              key={y}
-              onClick={() => setYear(y)}
-              className={`px-3 py-1.5 rounded-lg text-xs font-bold transition shrink-0 ${
-                y === year ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
-              }`}
-            >
-              {y}
-            </button>
-          ))}
-        </div>
-        <div className="flex items-center gap-1 shrink-0">
+        <div className="flex items-center gap-1">
           <button
             disabled={yearIdx >= years.length - 1}
             onClick={() => setYear(years[yearIdx + 1])}
-            className="p-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 disabled:opacity-40"
-            title="Năm trước"
+            className="grid h-10 w-10 place-items-center rounded-lg text-ink-soft hover:bg-brand-50 disabled:opacity-30"
+            aria-label="Năm trước"
           >
-            <ChevronLeft className="w-4 h-4" />
+            <ChevronLeft className="h-5 w-5" />
           </button>
+          <span className="w-12 text-center text-sm font-semibold tabular-nums" aria-live="polite">
+            {year}
+          </span>
           <button
             disabled={yearIdx <= 0}
             onClick={() => setYear(years[yearIdx - 1])}
-            className="p-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 disabled:opacity-40"
-            title="Năm sau"
+            className="grid h-10 w-10 place-items-center rounded-lg text-ink-soft hover:bg-brand-50 disabled:opacity-30"
+            aria-label="Năm sau"
           >
-            <ChevronRight className="w-4 h-4" />
+            <ChevronRight className="h-5 w-5" />
           </button>
         </div>
       </div>
 
-      {/* Heatmap */}
-      <div ref={scroller} className="overflow-x-auto pb-1">
-        <div className="inline-block min-w-max">
-          <div className="relative h-4 ml-7 text-[10px] font-semibold text-slate-400">
+      <div ref={scroller} className="mt-5 overflow-x-auto pb-1">
+        <div className="min-w-max">
+          <div className="relative ml-7 h-5 text-[11px] text-ink-mute">
             {monthCols.map((m) => (
-              <span key={m.label} className="absolute" style={{ left: m.col * 15 }}>
+              <span key={m.label} className="absolute" style={{ left: m.col * CELL }}>
                 {m.label}
               </span>
             ))}
           </div>
           <div className="flex gap-[3px]">
-            <div className="flex flex-col gap-[3px] w-6 mr-1 text-[10px] font-semibold text-slate-400">
+            <div className="mr-1 flex w-6 flex-col gap-[3px] text-[11px] text-ink-mute">
               {ROW_LABELS.map((l, i) => (
-                <div key={i} className="h-3 leading-3">
+                <div key={i} className="h-[13px] leading-[13px]">
                   {l}
                 </div>
               ))}
@@ -143,21 +118,15 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
             {weeks.map((week, wi) => (
               <div key={wi} className="flex flex-col gap-[3px]">
                 {week.map((d) => {
-                  if (!d.inYear) return <div key={d.date} className="w-3 h-3" />;
+                  if (!d.inYear) return <div key={d.date} className="h-[13px] w-[13px]" />;
                   const active = activeSet.has(d.date);
-                  const future = d.date > today;
-                  const isToday = d.date === today;
                   return (
                     <div
                       key={d.date}
-                      title={`${d.date.split('-').reverse().join('/')}${active ? ' – Đã học 🔥' : ''}`}
-                      className={`w-3 h-3 rounded-[3px] ${
-                        active
-                          ? 'bg-orange-500'
-                          : future
-                            ? 'bg-slate-50 border border-slate-100'
-                            : 'bg-slate-200/70'
-                      } ${isToday ? 'ring-2 ring-offset-1 ring-brand-500' : ''}`}
+                      title={`${d.date.split('-').reverse().join('/')}${active ? ': đã học' : ''}`}
+                      className={`h-[13px] w-[13px] rounded-[4px] ${
+                        active ? 'bg-ember-500' : d.date > today ? 'bg-ink/[0.03]' : 'bg-ink/[0.08]'
+                      } ${d.date === today ? 'ring-2 ring-inset ring-ink/60' : ''}`}
                     />
                   );
                 })}
@@ -166,18 +135,6 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
           </div>
         </div>
       </div>
-
-      <div className="flex items-center justify-end gap-3 mt-3 text-[11px] text-slate-500">
-        <span className="inline-flex items-center gap-1">
-          <span className="w-3 h-3 rounded-[3px] bg-slate-200/70" /> Chưa học
-        </span>
-        <span className="inline-flex items-center gap-1">
-          <span className="w-3 h-3 rounded-[3px] bg-orange-500" /> Đã học
-        </span>
-        <span className="inline-flex items-center gap-1">
-          <span className="w-3 h-3 rounded-[3px] ring-2 ring-offset-1 ring-brand-500 bg-slate-200/70" /> Hôm nay
-        </span>
-      </div>
-    </div>
+    </section>
   );
 }

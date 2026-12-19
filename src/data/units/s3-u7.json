@@ -43,7 +43,7 @@
   ], "examples": [
    {"ko": "아, 두 분이 자매군요. 정말 많이 닮았어요.", "vi": "À, thì ra hai chị là chị em. Giống nhau thật đấy."},
    {"ko": "매일 여섯 시에 일어나시는군요. 정말 부지런하세요.", "vi": "Thì ra ngày nào chị cũng dậy lúc sáu giờ. Chị siêng năng quá."},
-   {"ko": "너는 낯을 많이 가리는구나.", "vi": "Thì ra cậu ngại người lạ lắm nhỉ."}
+   {"ko": "민지는 낯을 많이 가리는구나.", "vi": "Thì ra Min-ji ngại người lạ lắm nhỉ."}
   ]},
   {"pattern": "V-는 편이다, A-(으)ㄴ 편이다", "meaning": "thuộc loại …, khá là …", "explanation": "Dùng khi nói một cách tương đối, không khẳng định tuyệt đối: so với mức bình thường thì nghiêng về phía đó. Thường dùng để tả tính cách, thói quen, ngoại hình. Phủ định: -지 않는 편이다 (động từ), -지 않은 편이다 (tính từ). Vì là cách nói tương đối nên không dùng cùng 제일, 가장. Với động từ, trong câu nên có từ chỉ mức độ như 많이, 자주, 잘, 빨리.", "rules": [
    {"condition": "Động từ, 있다/없다", "form": "V + 는 편이다", "sample": "먹다 → 많이 먹는 편이다, 있다 → 인기가 있는 편이다"},
@@ -70,7 +70,7 @@
    {"speaker": "A", "ko": "활발하고 사교적인 편이에요. 처음 만난 사람하고도 친구처럼 이야기해요.", "vi": "Chị ấy khá hoạt bát và hòa đồng. Với người mới gặp cũng nói chuyện như bạn bè."},
    {"speaker": "B", "ko": "그렇군요. 지은 씨는요?", "vi": "Ra vậy. Còn Ji-eun thì sao?"},
    {"speaker": "A", "ko": "저는 언니처럼 활발하지 않아요. 낯을 좀 가리는 편이에요.", "vi": "Tôi không hoạt bát như chị. Tôi thuộc loại hơi ngại người lạ."},
-   {"speaker": "B", "ko": "그래요? 저는 전혀 몰랐어요. 지은 씨는 항상 다정하게 이야기해 주잖아요.", "vi": "Thế à? Tôi không hề biết đấy. Ji-eun lúc nào nói chuyện cũng ân cần mà."},
+   {"speaker": "B", "ko": "그래요? 지은 씨는 항상 다정하게 이야기해 줘서 전혀 몰랐어요.", "vi": "Thế à? Ji-eun lúc nào nói chuyện cũng ân cần nên tôi không hề biết."},
    {"speaker": "A", "ko": "고마워요. 하이 씨는 정말 긍정적인 사람이군요.", "vi": "Cảm ơn anh. Anh Hải đúng là người lạc quan nhỉ."},
    {"speaker": "B", "ko": "하하, 그게 제 장점이에요. 하지만 좀 게으른 편이에요.", "vi": "Ha ha, đó là ưu điểm của tôi. Nhưng tôi cũng hơi lười."}
   ]

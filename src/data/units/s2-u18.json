@@ -1,52 +1,497 @@
 {
  "vocab": [
-  {"ko": "통장", "vi": "sổ tài khoản ngân hàng", "roman": "tongjang", "note": "通帳. 통장을 만들다 = mở tài khoản.", "example": "은행에서 통장을 만들었어요.", "exampleVi": "Tôi đã mở tài khoản ở ngân hàng."},
-  {"ko": "신분증", "vi": "giấy tờ tùy thân", "roman": "sinbunjeung", "note": "[신분쯩]. 身分證 = thân phận chứng.", "example": "통장을 만들 때 신분증이 필요해요.", "exampleVi": "Khi mở tài khoản cần có giấy tờ tùy thân."},
-  {"ko": "비밀번호", "vi": "mật khẩu, mã số bí mật", "roman": "bimilbeonho", "note": "비밀 = bí mật, 번호 = phiên hiệu (số).", "example": "비밀번호 네 자리를 눌러 주세요.", "exampleVi": "Xin bấm bốn số mật khẩu."},
-  {"ko": "번호표", "vi": "phiếu số thứ tự", "roman": "beonhopyo", "example": "먼저 번호표를 뽑으세요.", "exampleVi": "Trước tiên hãy lấy phiếu số thứ tự."},
-  {"ko": "돈을 찾다", "vi": "rút tiền", "roman": "doneul chatda", "note": "찾다 [찯따] vốn nghĩa là “tìm”; với tiền ở ngân hàng thì là “rút”.", "example": "은행에서 돈을 찾았어요.", "exampleVi": "Tôi đã rút tiền ở ngân hàng."},
-  {"ko": "입금하다", "vi": "nộp tiền vào tài khoản", "roman": "ipgeumhada", "note": "[입끔하다]. 入金 = nhập kim.", "example": "월급을 통장에 입금했어요.", "exampleVi": "Tôi đã nộp tiền lương vào tài khoản."},
-  {"ko": "송금하다", "vi": "chuyển tiền", "roman": "songgeumhada", "note": "送金 = tống kim.", "example": "매달 고향에 송금해요.", "exampleVi": "Tháng nào tôi cũng chuyển tiền về quê."},
-  {"ko": "환전하다", "vi": "đổi ngoại tệ", "roman": "hwanjeonhada", "note": "換錢 = hoán tiền.", "example": "여행을 가기 전에 환전하세요.", "exampleVi": "Hãy đổi tiền trước khi đi du lịch."},
-  {"ko": "환율", "vi": "tỷ giá", "roman": "hwanyul", "note": "[화뉼].", "example": "오늘 환율이 어떻게 돼요?", "exampleVi": "Tỷ giá hôm nay thế nào?"},
-  {"ko": "수수료", "vi": "phí dịch vụ, lệ phí", "roman": "susuryo", "note": "手數料 = thủ số liệu.", "example": "수수료는 천 원입니다.", "exampleVi": "Phí dịch vụ là 1.000 won."},
-  {"ko": "현금", "vi": "tiền mặt", "roman": "hyeongeum", "note": "現金 = hiện kim.", "example": "저는 현금이 없어서 카드로 계산했어요.", "exampleVi": "Tôi không có tiền mặt nên đã trả bằng thẻ."},
-  {"ko": "동전", "vi": "tiền xu", "roman": "dongjeon", "note": "銅錢 = đồng tiền.", "example": "주머니에 동전이 많아요.", "exampleVi": "Trong túi có nhiều tiền xu."},
-  {"ko": "지폐", "vi": "tiền giấy", "roman": "jipye", "note": "Thường đọc [지폐] hoặc [지페].", "example": "만 원짜리 지폐 두 장이 있어요.", "exampleVi": "Tôi có hai tờ 10.000 won."},
-  {"ko": "계좌", "vi": "tài khoản (ngân hàng)", "roman": "gyejwa", "note": "Cũng thường đọc [게좌]. 계좌 번호 = số tài khoản.", "example": "계좌 번호를 가르쳐 주세요.", "exampleVi": "Cho tôi biết số tài khoản."},
-  {"ko": "택배", "vi": "chuyển phát tận nhà", "roman": "taekbae", "note": "[택빼].", "example": "휴대폰으로 택배를 신청했어요.", "exampleVi": "Tôi đã đăng ký gửi chuyển phát bằng điện thoại."},
-  {"ko": "월급", "vi": "tiền lương tháng", "roman": "wolgeup", "note": "月給 = nguyệt cấp.", "example": "월급을 받으면 선물을 살 거예요.", "exampleVi": "Nhận lương tháng xong tôi sẽ mua quà."}
+  {
+   "ko": "집들이",
+   "vi": "tiệc tân gia",
+   "roman": "jipdeuri",
+   "note": "[집뜨리]. Tiệc mời bạn bè, người thân đến nhà mới.",
+   "example": "이번 주말에 집들이를 할 거예요.",
+   "exampleVi": "Cuối tuần này tôi sẽ làm tiệc tân gia."
+  },
+  {
+   "ko": "초대장",
+   "vi": "thiệp mời",
+   "roman": "chodaejang",
+   "note": "[초대짱]. 招待狀.",
+   "example": "친구에게 초대장을 보냈어요.",
+   "exampleVi": "Tôi đã gửi thiệp mời cho bạn."
+  },
+  {
+   "ko": "초대받다",
+   "vi": "được mời",
+   "roman": "chodaebatda",
+   "note": "[초대받따]. Mời ai = 초대하다, được mời = 초대받다.",
+   "example": "친구의 생일 파티에 초대받았어요.",
+   "exampleVi": "Tôi được mời đến tiệc sinh nhật của bạn."
+  },
+  {
+   "ko": "참석하다",
+   "vi": "tham dự",
+   "roman": "chamseokada",
+   "note": "[참서카다]. N에 참석하다 = tham dự N. 參席.",
+   "example": "바빠서 모임에 참석하지 못했어요.",
+   "exampleVi": "Vì bận nên tôi không tham dự buổi gặp mặt được."
+  },
+  {
+   "ko": "결혼식",
+   "vi": "lễ cưới",
+   "roman": "gyeolhonsik",
+   "note": "結婚式 = kết hôn thức.",
+   "example": "내일 선배 결혼식에 가요.",
+   "exampleVi": "Ngày mai tôi đi dự lễ cưới của đàn anh."
+  },
+  {
+   "ko": "돌잔치",
+   "vi": "tiệc thôi nôi",
+   "roman": "doljanchi",
+   "note": "돌 = tròn một tuổi, 잔치 = tiệc.",
+   "example": "어제 조카의 돌잔치에 갔어요.",
+   "exampleVi": "Hôm qua tôi đã đi dự tiệc thôi nôi của cháu."
+  },
+  {
+   "ko": "휴지",
+   "vi": "giấy vệ sinh, khăn giấy",
+   "roman": "hyuji",
+   "note": "Quà tân gia quen thuộc: cuộn giấy dễ tháo ra, ngụ ý mọi việc suôn sẻ.",
+   "example": "마트에서 휴지를 샀어요.",
+   "exampleVi": "Tôi đã mua giấy vệ sinh ở siêu thị."
+  },
+  {
+   "ko": "세제",
+   "vi": "bột giặt, nước giặt, nước rửa",
+   "roman": "seje",
+   "note": "洗劑 = tẩy tễ. Quà tân gia quen thuộc: bọt nhiều, ngụ ý làm ăn phát đạt.",
+   "example": "세제가 없어서 빨래를 못 했어요.",
+   "exampleVi": "Hết bột giặt nên tôi không giặt đồ được."
+  },
+  {
+   "ko": "꽃다발",
+   "vi": "bó hoa",
+   "roman": "kkotdabal",
+   "note": "[꼳따발].",
+   "example": "졸업식에서 꽃다발을 받았어요.",
+   "exampleVi": "Tôi được tặng bó hoa ở lễ tốt nghiệp."
+  },
+  {
+   "ko": "화장품",
+   "vi": "mỹ phẩm",
+   "roman": "hwajangpum",
+   "note": "化粧品 = hóa trang phẩm.",
+   "example": "어머니께 화장품을 선물했어요.",
+   "exampleVi": "Tôi đã tặng mẹ mỹ phẩm."
+  },
+  {
+   "ko": "상품권",
+   "vi": "phiếu quà tặng",
+   "roman": "sangpumgwon",
+   "note": "[상품꿘]. 商品券 = thương phẩm khoán.",
+   "example": "생일에 백화점 상품권을 받았어요.",
+   "exampleVi": "Sinh nhật tôi được tặng phiếu mua hàng của trung tâm thương mại."
+  },
+  {
+   "ko": "포장지",
+   "vi": "giấy gói quà",
+   "roman": "pojangji",
+   "note": "包裝紙. 포장하다 = đóng gói, gói quà.",
+   "example": "포장지 색깔이 정말 예뻐요.",
+   "exampleVi": "Màu giấy gói quà đẹp thật."
+  },
+  {
+   "ko": "고민하다",
+   "vi": "băn khoăn, đắn đo",
+   "roman": "gominhada",
+   "note": "Đắn đo chuyện gì: N을/를 고민하다.",
+   "example": "생일 선물을 오래 고민했어요.",
+   "exampleVi": "Tôi đã đắn đo rất lâu về món quà sinh nhật."
+  },
+  {
+   "ko": "가져오다",
+   "vi": "mang đến, đem đến (đồ vật)",
+   "roman": "gajyeooda",
+   "note": "[가저오다]. Viết liền.",
+   "example": "내일 사진을 가져올게요.",
+   "exampleVi": "Ngày mai tôi sẽ mang ảnh đến."
+  },
+  {
+   "ko": "가져가다",
+   "vi": "mang đi, đem đi (đồ vật)",
+   "roman": "gajyeogada",
+   "note": "[가저가다]. Viết liền.",
+   "example": "비가 오니까 우산을 가져가세요.",
+   "exampleVi": "Trời đang mưa nên hãy mang ô đi."
+  },
+  {
+   "ko": "데려오다",
+   "vi": "dẫn đến, đưa đến (người)",
+   "roman": "deryeooda",
+   "note": "Chỉ dùng với người hoặc con vật; người trên thì nói 모셔 오다.",
+   "example": "파티에 동생을 데려와도 돼요.",
+   "exampleVi": "Bạn đưa em đến bữa tiệc cũng được."
+  }
  ],
  "grammar": [
-  {"pattern": "V-아/어 버리다", "meaning": "... mất rồi, ... hết, ... cho xong", "explanation": "Nhấn mạnh rằng hành động đã kết thúc hoàn toàn, không thể quay lại như trước. Tùy ngữ cảnh, câu mang một trong hai cảm giác: tiếc nuối vì kết quả không mong muốn (돈을 다 써 버렸어요: tiêu hết sạch mất rồi) hoặc nhẹ nhõm vì đã xong việc phiền (숙제를 다 해 버렸어요: làm quách cho xong rồi). Chỉ gắn với động từ, thường đi với 다 và ở thì quá khứ. Khác với -아/어 놓다 (làm sẵn và giữ nguyên kết quả để dùng), -아/어 버리다 tập trung vào sự chấm dứt. 잃어버리다, 잊어버리다 đã thành từ cố định nên viết liền.", "rules": [{"condition": "Nguyên âm cuối là ㅏ, ㅗ", "form": "V + 아 버리다", "sample": "가다 → 가 버리다, 팔다 → 팔아 버리다"}, {"condition": "Nguyên âm cuối là âm khác", "form": "V + 어 버리다", "sample": "먹다 → 먹어 버리다, 쓰다 → 써 버리다"}, {"condition": "Động từ 하다", "form": "V + 해 버리다", "sample": "말하다 → 말해 버리다"}, {"condition": "Từ cố định (viết liền)", "form": "잊어버리다, 잃어버리다", "sample": "비밀번호를 잊어버렸어요"}], "mistakes": ["❌ 돈을 다 쓰고 버렸어요. → ✅ 돈을 다 써 버렸어요. (Phải dùng -아/어; 쓰고 버리다 nghĩa là “dùng rồi vứt đi”.)", "❌ 버스가 떠났어 버렸어요. → ✅ 버스가 떠나 버렸어요. (Chỉ chia quá khứ ở 버리다.)"], "examples": [{"ko": "월급을 벌써 다 써 버렸어요.", "vi": "Tôi đã tiêu hết sạch tiền lương mất rồi."}, {"ko": "제가 늦어서 친구가 가 버렸어요.", "vi": "Vì tôi đến muộn nên bạn tôi bỏ đi mất."}, {"ko": "카드 비밀번호를 잊어버렸어요.", "vi": "Tôi quên mất mật khẩu thẻ rồi."}]},
-  {"pattern": "N(으)로 바꾸다", "meaning": "Đổi sang N, đổi thành N", "explanation": "Dùng khi đổi một vật, tiền tệ, thời gian, phương án... sang cái khác. Cái ban đầu đi với 을/를, cái mới đi với (으)로: 달러를 원으로 바꾸다 (đổi đô la sang won). Khi đổi hàng ở cửa hàng cũng dùng mẫu này: 큰 옷으로 바꿔 주세요. 바꾸다 chia thành 바꿔요, 바꿨어요. Khác với tiểu từ (으)로 đã học để chỉ hướng hoặc phương tiện, ở đây (으)로 chỉ kết quả của sự thay đổi.", "rules": [{"condition": "Danh từ không có patchim", "form": "N + 로 바꾸다", "sample": "달러 → 달러로 바꾸다, 카드 → 카드로 바꾸다"}, {"condition": "Danh từ có patchim ㄹ", "form": "N + 로 바꾸다", "sample": "내일 → 내일로 바꾸다"}, {"condition": "Danh từ có patchim khác", "form": "N + 으로 바꾸다", "sample": "원 → 원으로 바꾸다, 동전 → 동전으로 바꾸다"}], "mistakes": ["❌ 달러로 원을 바꿔 주세요. (ý: đổi đô la lấy won) → ✅ 달러를 원으로 바꿔 주세요. (Cái mới nhận đi với (으)로.)", "❌ 약속을 내일으로 바꿨어요. → ✅ 약속을 내일로 바꿨어요. (Patchim ㄹ dùng 로.)"], "examples": [{"ko": "달러를 원으로 바꿔 주세요.", "vi": "Đổi đô la sang won giúp tôi."}, {"ko": "이 지폐를 동전으로 바꿀 수 있어요?", "vi": "Tôi đổi tờ tiền này sang tiền xu được không?"}, {"ko": "비밀번호를 새 번호로 바꿨어요.", "vi": "Tôi đã đổi mật khẩu sang số mới."}]},
-  {"pattern": "V-기(가) 편하다/힘들다", "meaning": "... thì tiện / ... thì vất vả, khó", "explanation": "-기 biến động từ thành danh từ, rồi đi với tính từ để nhận xét làm việc đó thế nào. 편하다 là tiện, thoải mái; 힘들다 là vất vả, khó nhọc. Cũng dùng với 좋다 (tốt để...), 싫다 (ghét...), 불편하다 (bất tiện). Tiểu từ 가 có thể bỏ khi nói. Vật được nhận xét là chủ ngữ hoặc chủ đề của câu: 이 가방은 들기 편해요 (cái túi này xách tiện). Không thêm thì trước 기; thì chia ở tính từ phía sau.", "rules": [{"condition": "Mọi động từ, có hay không có patchim", "form": "V + 기(가) 편하다", "sample": "쓰다 → 쓰기(가) 편해요, 걷다 → 걷기(가) 편해요"}, {"condition": "Nhận xét việc vất vả", "form": "V + 기(가) 힘들다", "sample": "일어나다 → 일어나기(가) 힘들어요"}, {"condition": "Tính từ khác: 좋다, 싫다, 불편하다", "form": "V + 기(가) 좋다/싫다/불편하다", "sample": "살기 좋아요, 기다리기 싫어요"}], "mistakes": ["❌ 아침에 일어나는 힘들어요. → ✅ 아침에 일어나기가 힘들어요. (Cần -기 để biến động từ thành danh từ.)", "❌ 어제는 걸었기 힘들었어요. → ✅ 어제는 걷기 힘들었어요. (Không thêm quá khứ và không biến đổi ㄷ trước 기.)"], "examples": [{"ko": "이 카드는 쓰기가 아주 편해요.", "vi": "Thẻ này dùng rất tiện."}, {"ko": "상자가 무거워서 들기 힘들어요.", "vi": "Cái hộp nặng nên khó xách."}, {"ko": "우리 동네는 은행이 가까워서 살기 좋아요.", "vi": "Khu tôi gần ngân hàng nên sống rất tiện."}]}
+  {
+   "pattern": "V-아/어 오다/가다 (사 오다, 가져가다)",
+   "meaning": "Làm xong rồi mang đến / mang đi",
+   "explanation": "Diễn tả việc làm gì xong rồi đem kết quả theo khi đi đến một nơi. Chọn 오다 khi hướng về phía người nói hoặc nơi đang nói đến, chọn 가다 khi hướng ra xa: 사 오다 (mua mang về đây), 사 가다 (mua mang đi đến đó). 가져오다, 가져가다 (mang đến, mang đi) là từ viết liền, dùng cho đồ vật; với người thì dùng 데려오다, 데려가다. Trước 오다/가다 không chia thì; thì chỉ chia ở 오다/가다: 사 왔어요, 사 갈 거예요.",
+   "rules": [
+    {
+     "condition": "Nguyên âm cuối là ㅏ, ㅗ",
+     "form": "V + 아 오다/가다",
+     "sample": "사다 → 사 오다, 사 가다"
+    },
+    {
+     "condition": "Nguyên âm cuối là âm khác",
+     "form": "V + 어 오다/가다",
+     "sample": "만들다 → 만들어 오다, 만들어 가다"
+    },
+    {
+     "condition": "Từ viết liền (đồ vật)",
+     "form": "가져오다, 가져가다",
+     "sample": "음식을 가져왔어요, 선물을 가져갈게요"
+    },
+    {
+     "condition": "Từ viết liền (người)",
+     "form": "데려오다, 데려가다",
+     "sample": "동생을 데려왔어요"
+    }
+   ],
+   "mistakes": [
+    "❌ 우리 집에 올 때 과일을 사 가세요. → ✅ 우리 집에 올 때 과일을 사 오세요. (Hướng về phía người nói thì dùng 오다.)",
+    "❌ 친구를 파티에 가져왔어요. → ✅ 친구를 파티에 데려왔어요. (Với người dùng 데려오다.)"
+   ],
+   "examples": [
+    {
+     "ko": "친구가 케이크를 만들어 왔어요.",
+     "vi": "Bạn tôi đã làm bánh kem mang đến."
+    },
+    {
+     "ko": "할머니 댁에 갈 때 과일을 사 갔어요.",
+     "vi": "Khi đến nhà bà, tôi đã mua hoa quả mang đi."
+    },
+    {
+     "ko": "집들이에 휴지를 가져갈 거예요.",
+     "vi": "Tôi sẽ mang giấy vệ sinh đến tiệc tân gia."
+    }
+   ]
+  },
+  {
+   "pattern": "N 중에서 제일/가장",
+   "meaning": "... nhất trong số N",
+   "explanation": "Đây là cách so sánh nhất. N 중에서 nêu phạm vi (trong số...), còn 제일 hoặc 가장 đứng ngay trước tính từ, trạng từ hoặc động từ như 좋아하다. 제일 thường dùng khi nói, 가장 dùng được cả khi nói và viết; nghĩa như nhau. Nếu phạm vi là một nơi chốn hay tập thể thì dùng 에서: 한국에서, 우리 반에서. 중에서 có thể rút gọn thành 중에. So sánh hai đối tượng thì dùng N보다, không dùng 제일.",
+   "rules": [
+    {
+     "condition": "Phạm vi là một nhóm sự vật, người",
+     "form": "N 중에서 제일/가장 + A",
+     "sample": "선물 중에서 제일 비싸요, 과일 중에서 가장 좋아해요"
+    },
+    {
+     "condition": "Phạm vi là nơi chốn, tập thể",
+     "form": "N에서 제일/가장 + A",
+     "sample": "한국에서 가장 높아요, 우리 반에서 제일 커요"
+    },
+    {
+     "condition": "Chọn giữa vài đối tượng được kể tên",
+     "form": "N하고 N 중에서",
+     "sample": "산하고 바다 중에서 어디가 더 좋아요?"
+    }
+   ],
+   "mistakes": [
+    "❌ 베트남 음식 중에서 쌀국수를 좋아해 제일요. → ✅ 베트남 음식 중에서 쌀국수를 제일 좋아해요. (제일 đứng trước từ nó bổ nghĩa.)",
+    "❌ 서울이 부산보다 제일 커요. → ✅ 서울이 부산보다 더 커요. (So sánh hai nơi thì dùng 보다 더.)"
+   ],
+   "examples": [
+    {
+     "ko": "베트남 음식 중에서 쌀국수를 제일 좋아해요.",
+     "vi": "Trong các món ăn Việt Nam, tôi thích phở nhất."
+    },
+    {
+     "ko": "받은 선물 중에서 이 시계가 가장 마음에 들어요.",
+     "vi": "Trong những món quà đã nhận, tôi ưng chiếc đồng hồ này nhất."
+    },
+    {
+     "ko": "롯데월드타워는 한국에서 제일 높은 건물이에요.",
+     "vi": "Lotte World Tower là tòa nhà cao nhất Hàn Quốc."
+    }
+   ]
+  },
+  {
+   "pattern": "N(이)라서",
+   "meaning": "Vì là N nên",
+   "explanation": "Là dạng của 이다 + -아/어서, dùng khi lý do là “vì là N”: vì là chủ nhật, vì là sinh viên. Dạng phủ định là N이/가 아니라서 (vì không phải là N). Giống -아/어서, vế sau không dùng mệnh lệnh hay rủ rê; khi đó phải đổi thành N(이)니까. So với N 때문에 (tại N, do N gây ra), N(이)라서 nói về thân phận, tính chất hay thời điểm.",
+   "rules": [
+    {
+     "condition": "Danh từ không có patchim",
+     "form": "N + 라서",
+     "sample": "의사 → 의사라서, 휴가 → 휴가라서"
+    },
+    {
+     "condition": "Danh từ có patchim",
+     "form": "N + 이라서",
+     "sample": "학생 → 학생이라서, 주말 → 주말이라서"
+    },
+    {
+     "condition": "Phủ định: vì không phải là N",
+     "form": "N이/가 아니라서",
+     "sample": "학생이 아니라서, 휴일이 아니라서"
+    }
+   ],
+   "mistakes": [
+    "❌ 저는 의사이라서 바빠요. → ✅ 저는 의사라서 바빠요. (Không có patchim thì bỏ 이.)",
+    "❌ 일요일이라서 집에서 쉬세요. → ✅ 일요일이니까 집에서 쉬세요. (Vế sau là mệnh lệnh thì dùng (이)니까.)",
+    "❌ 저는 외국인 때문에 한국어가 어려워요. → ✅ 저는 외국인이라서 한국어가 어려워요. (“Vì là người nước ngoài”, không phải “tại người nước ngoài”.)"
+   ],
+   "examples": [
+    {
+     "ko": "주말이라서 사람이 많아요.",
+     "vi": "Vì là cuối tuần nên đông người."
+    },
+    {
+     "ko": "제 친구는 요리사라서 요리를 잘해요.",
+     "vi": "Bạn tôi là đầu bếp nên nấu ăn giỏi."
+    },
+    {
+     "ko": "학생이 아니라서 할인을 못 받았어요.",
+     "vi": "Vì không phải là học sinh nên tôi không được giảm giá."
+    }
+   ]
+  }
  ],
  "dialogue": {
-  "title": "Ở ngân hàng",
-  "context": "Hương đến ngân hàng đổi tiền. Nhân viên quầy là Kyungsoo.",
-  "speakers": {"A": {"name": "Hương", "nameKo": "흐엉", "gender": "female"}, "B": {"name": "Kyungsoo", "nameKo": "경수", "gender": "male"}},
+  "title": "Đi tân gia mang gì?",
+  "context": "Linh và Minjun được chị Jieun mời đến tiệc tân gia, hai người bàn chuyện quà.",
+  "speakers": {
+   "A": {
+    "name": "Linh",
+    "nameKo": "린",
+    "gender": "female"
+   },
+   "B": {
+    "name": "Minjun",
+    "nameKo": "민준",
+    "gender": "male"
+   }
+  },
   "lines": [
-   {"speaker": "B", "ko": "15번 손님, 무엇을 도와드릴까요?", "vi": "Mời khách số 15. Tôi có thể giúp gì ạ?"},
-   {"speaker": "A", "ko": "달러를 원으로 바꾸고 싶어요. 오늘 환율이 어떻게 돼요?", "vi": "Tôi muốn đổi đô la sang won. Tỷ giá hôm nay thế nào ạ?"},
-   {"speaker": "B", "ko": "여기 있습니다. 신분증을 보여 주시겠어요?", "vi": "Đây ạ. Chị cho tôi xem giấy tờ tùy thân được không?"},
-   {"speaker": "A", "ko": "네, 여권 여기 있어요. 그리고 카드 비밀번호를 잊어버렸어요.", "vi": "Vâng, hộ chiếu của tôi đây. Với lại tôi quên mất mật khẩu thẻ rồi."},
-   {"speaker": "B", "ko": "괜찮습니다. 지금 새 번호로 바꿔 드릴게요. 여기에 새 번호를 눌러 주세요.", "vi": "Không sao ạ. Tôi sẽ đổi sang số mới cho chị ngay. Chị bấm số mới vào đây giúp tôi nhé."},
-   {"speaker": "A", "ko": "네, 다 눌렀어요. 그런데 이 은행에서 베트남으로 송금할 수 있어요?", "vi": "Vâng, tôi bấm xong rồi. À, ở ngân hàng này tôi có chuyển tiền về Việt Nam được không ạ?"},
-   {"speaker": "B", "ko": "네, 휴대폰으로도 할 수 있습니다. 은행에 오기 힘들 때 쓰기 편해요.", "vi": "Được ạ, làm bằng điện thoại cũng được. Khi nào khó đến ngân hàng thì dùng rất tiện."},
-   {"speaker": "A", "ko": "좋네요. 저는 현금이 있으면 빨리 다 써 버려요. 그래서 오늘 조금 송금할게요.", "vi": "Hay quá. Hễ có tiền mặt là tôi tiêu hết veo. Vậy hôm nay tôi sẽ chuyển một ít."}
+   {
+    "speaker": "A",
+    "ko": "민준 씨, 지은 씨 집들이에 초대받았어요?",
+    "vi": "Anh Minjun, anh có được mời đến tiệc tân gia của chị Jieun không?"
+   },
+   {
+    "speaker": "B",
+    "ko": "네, 저도 초대받았어요. 이번 토요일이지요?",
+    "vi": "Có, tôi cũng được mời. Thứ Bảy này phải không?"
+   },
+   {
+    "speaker": "A",
+    "ko": "맞아요. 그런데 저는 외국인이라서 한국의 집들이를 잘 몰라요. 보통 뭘 가져가요?",
+    "vi": "Đúng rồi. Nhưng tôi là người nước ngoài nên không rành tiệc tân gia Hàn Quốc. Thường thì mang gì đi ạ?"
+   },
+   {
+    "speaker": "B",
+    "ko": "휴지나 세제를 많이 가져가요. 집들이 선물 중에서 휴지가 제일 인기가 많아요.",
+    "vi": "Người ta hay mang giấy vệ sinh hoặc bột giặt. Trong các món quà tân gia, giấy vệ sinh được chuộng nhất."
+   },
+   {
+    "speaker": "A",
+    "ko": "그래요? 재미있네요. 그럼 저는 휴지를 사 갈게요.",
+    "vi": "Thế à? Thú vị nhỉ. Vậy tôi sẽ mua giấy vệ sinh mang đi."
+   },
+   {
+    "speaker": "B",
+    "ko": "저는 꽃다발을 살 거예요. 지은 씨는 꽃 중에서 장미를 가장 좋아해요.",
+    "vi": "Tôi sẽ mua bó hoa. Trong các loài hoa, chị Jieun thích hoa hồng nhất."
+   },
+   {
+    "speaker": "A",
+    "ko": "좋아요. 저는 베트남 음식도 조금 만들어 가고 싶어요.",
+    "vi": "Hay đấy. Tôi cũng muốn làm ít món Việt Nam mang theo."
+   },
+   {
+    "speaker": "B",
+    "ko": "와, 맛있겠네요! 주말이라서 길이 복잡할 것 같아요. 좀 일찍 만납시다.",
+    "vi": "Ôi, chắc là ngon lắm! Cuối tuần nên có lẽ đường sẽ đông. Mình gặp nhau sớm một chút nhé."
+   }
   ]
  },
  "exercises": [
-  {"id": "s2u18-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "지갑에 돈이 없어요. 어제 다 ___ 버렸어요.", "sentenceVi": "Trong ví không còn tiền. Hôm qua tôi tiêu hết sạch mất rồi.", "options": ["쓰고", "썼어", "써", "쓰어"], "answer": 2, "explanation": "쓰다 + 어 → 써; V-아/어 버리다 → 써 버렸어요 (tiêu hết sạch). Chỉ chia quá khứ ở 버리다."},
-  {"id": "s2u18-e2", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "베트남 돈을 한국 돈___ 바꿔 주세요.", "sentenceVi": "Đổi tiền Việt Nam sang tiền Hàn Quốc giúp tôi.", "options": ["으로", "로", "에서", "마다"], "answer": 0, "explanation": "Cái mới nhận được đi với (으)로. 돈 có patchim ㄴ nên dùng 으로."},
-  {"id": "s2u18-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "상자가 너무 무거워서 혼자 ___ 힘들어요.", "sentenceVi": "Cái hộp nặng quá nên một mình khó xách.", "options": ["드는", "들기", "들었기", "들면서"], "answer": 1, "explanation": "Nhận xét làm việc gì vất vả: V-기(가) 힘들다 → 들기 힘들어요. Không thêm quá khứ trước 기."},
-  {"id": "s2u18-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "돈을 찾다", "vi": "rút tiền"}, {"ko": "입금하다", "vi": "nộp tiền vào tài khoản"}, {"ko": "송금하다", "vi": "chuyển tiền"}, {"ko": "환전하다", "vi": "đổi ngoại tệ"}, {"ko": "수수료", "vi": "phí dịch vụ"}], "explanation": "돈을 찾다 (rút tiền), 입금하다 (nộp tiền), 송금하다 (chuyển tiền), 환전하다 (đổi ngoại tệ), 수수료 (phí)."},
-  {"id": "s2u18-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 오늘 통장을 만들러 은행에 갔어요. 번호표를 뽑고 삼십 분 기다렸어요. 그런데 신분증이 없었어요. 그래서 통장을 만들 수 없었어요. 내일 다시 가야 해요.", "passageVi": "Hôm nay tôi đến ngân hàng để mở tài khoản. Tôi lấy phiếu số rồi đợi 30 phút. Nhưng tôi không có giấy tờ tùy thân. Vì thế tôi không mở được tài khoản. Ngày mai tôi phải đến lại.", "question": "Vì sao hôm nay người này không mở được tài khoản?", "options": ["Vì ngân hàng đóng cửa", "Vì không có giấy tờ tùy thân", "Vì không lấy phiếu số", "Vì không đủ tiền"], "answer": 1, "explanation": "“신분증이 없었어요. 그래서 통장을 만들 수 없었어요.” → vì không có giấy tờ."},
-  {"id": "s2u18-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "우체국은 우리 집에서 멀어요. 무거운 소포를 들고 가기가 힘들어요. 그래서 요즘은 집에서 택배를 신청해요. 휴대폰으로 신청할 수 있어서 쓰기 편해요. 상자가 무거우면 조금 더 비싸요.", "passageVi": "Bưu điện xa nhà tôi. Xách bưu kiện nặng đi rất vất vả. Vì thế dạo này tôi đăng ký chuyển phát tại nhà. Có thể đăng ký bằng điện thoại nên dùng rất tiện. Nếu hàng nặng thì đắt hơn một chút.", "question": "Vì sao dạo này người viết dùng dịch vụ chuyển phát tận nhà?", "options": ["Vì bưu điện xa và bưu kiện nặng", "Vì chuyển phát luôn rẻ hơn bưu điện", "Vì không có điện thoại", "Vì bưu điện hay đóng cửa"], "answer": 0, "explanation": "Bưu điện xa (멀어요), xách bưu kiện nặng đến đó vất vả (들고 가기가 힘들어요). 그래서 → nên dùng chuyển phát."},
-  {"id": "s2u18-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "비밀번호를 잊어버려서 돈을 못 찾았어요.", "voice": "female", "options": ["Tôi quên mật khẩu nên không rút được tiền.", "Tôi làm mất thẻ nên không rút được tiền.", "Tôi đã đổi mật khẩu rồi rút tiền."], "answer": 0, "explanation": "잊어버리다 = quên mất; 돈을 못 찾았어요 = không rút được tiền."},
-  {"id": "s2u18-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi của nhân viên và chọn câu trả lời phù hợp.", "audio": "어떻게 바꿔 드릴까요?", "voice": "male", "options": ["달러를 원으로 바꿔 주세요.", "네, 우체국이 멀어요.", "번호표를 뽑았어요."], "answer": 0, "explanation": "Nhân viên hỏi muốn đổi thế nào, nên trả lời 달러를 원으로 바꿔 주세요 (đổi đô la sang won)."},
-  {"id": "s2u18-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "이 지폐를 동전으로 바꿔 주세요.", "voice": "male", "words": ["이", "지폐를", "동전으로", "바꿔", "주세요."], "translation": "Đổi tờ tiền này sang tiền xu giúp tôi.", "explanation": "Vật ban đầu + 을/를, vật mới + (으)로, rồi 바꿔 주세요."},
-  {"id": "s2u18-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "동생이 제 빵을 다 먹어 버렸어요.", "voice": "female", "words": ["동생이", "제", "빵을", "다", "먹어", "버렸어요."], "translation": "Em tôi ăn hết sạch bánh mì của tôi mất rồi.", "explanation": "다 먹어 버리다 = ăn hết sạch, thể hiện sự tiếc nuối của người nói."}
+  {
+   "id": "s2u18-e1",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+   "sentence": "우리 집에 올 때 음료수를 좀 ___ 오세요.",
+   "sentenceVi": "Khi đến nhà tôi, bạn mua ít đồ uống mang tới nhé.",
+   "options": [
+    "사",
+    "살",
+    "샀어",
+    "사는"
+   ],
+   "answer": 0,
+   "explanation": "Mua rồi mang đến: 사다 + 아 오다 → 사 오다. Trước 오다 không chia thì."
+  },
+  {
+   "id": "s2u18-e2",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống.",
+   "sentence": "제가 받은 선물 ___ 이 시계가 제일 마음에 들어요.",
+   "sentenceVi": "Trong số những món quà tôi nhận được, tôi ưng chiếc đồng hồ này nhất.",
+   "options": [
+    "중에서",
+    "마다",
+    "보다",
+    "에게"
+   ],
+   "answer": 0,
+   "explanation": "Nêu phạm vi của so sánh nhất: N 중에서 제일. 보다 chỉ dùng khi so sánh hai đối tượng với 더."
+  },
+  {
+   "id": "s2u18-e3",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+   "sentence": "제 친구는 요리사___ 음식을 아주 잘 만들어요.",
+   "sentenceVi": "Bạn tôi là đầu bếp nên nấu ăn rất giỏi.",
+   "options": [
+    "라서",
+    "이라서",
+    "보다",
+    "에게"
+   ],
+   "answer": 0,
+   "explanation": "“Vì là N” = N(이)라서; 요리사 không có patchim nên dùng 라서."
+  },
+  {
+   "id": "s2u18-e4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
+   "pairs": [
+    {
+     "ko": "집들이",
+     "vi": "tiệc tân gia"
+    },
+    {
+     "ko": "결혼식",
+     "vi": "lễ cưới"
+    },
+    {
+     "ko": "꽃다발",
+     "vi": "bó hoa"
+    },
+    {
+     "ko": "상품권",
+     "vi": "phiếu quà tặng"
+    },
+    {
+     "ko": "포장지",
+     "vi": "giấy gói quà"
+    }
+   ],
+   "explanation": "집들이 (tiệc tân gia), 결혼식 (lễ cưới), 꽃다발 (bó hoa), 상품권 (phiếu quà tặng), 포장지 (giấy gói quà)."
+  },
+  {
+   "id": "s2u18-e5",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc lời mời và trả lời câu hỏi.",
+   "passage": "이번 일요일 열두 시에 우리 집에서 집들이를 합니다. 점심은 제가 준비하니까 밥을 먹지 말고 오세요. 선물은 가져올 필요가 없습니다. 아이가 있으면 같이 데려오세요. 우리 집은 학교 바로 앞에 있습니다.",
+   "passageVi": "Chủ nhật này lúc 12 giờ, tôi làm tiệc tân gia tại nhà. Bữa trưa tôi chuẩn bị nên mọi người đừng ăn cơm trước khi đến. Không cần mang quà. Ai có con nhỏ thì hãy đưa các bé đến cùng. Nhà tôi ở ngay trước trường.",
+   "question": "Theo lời mời, khách nên làm gì?",
+   "options": [
+    "Không ăn trưa trước khi đến",
+    "Mua quà mang đến",
+    "Để con ở nhà",
+    "Gặp nhau ở trường"
+   ],
+   "answer": 0,
+   "explanation": "“밥을 먹지 말고 오세요” = đừng ăn cơm trước khi đến. Quà thì không cần, trẻ em thì được đưa đến cùng."
+  },
+  {
+   "id": "s2u18-e6",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
+   "passage": "다음 주는 제 룸메이트의 생일이에요. 저는 선물을 오래 고민했어요. 룸메이트는 화장품을 거의 안 써요. 꽃도 안 좋아해요. 룸메이트가 제일 좋아하는 것은 커피라서 예쁜 커피 잔을 사기로 했어요.",
+   "passageVi": "Tuần sau là sinh nhật bạn cùng phòng của tôi. Tôi đã đắn đo rất lâu về món quà. Bạn ấy hầu như không dùng mỹ phẩm. Hoa bạn ấy cũng không thích. Thứ bạn ấy thích nhất là cà phê nên tôi đã quyết định mua một chiếc cốc cà phê đẹp.",
+   "question": "Người viết sẽ mua quà gì?",
+   "options": [
+    "Mỹ phẩm",
+    "Bó hoa",
+    "Cốc uống cà phê",
+    "Phiếu quà tặng"
+   ],
+   "answer": 2,
+   "explanation": "“예쁜 커피 잔을 사기로 했어요” = đã quyết định mua chiếc cốc cà phê đẹp."
+  },
+  {
+   "id": "s2u18-e7",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và chọn nghĩa đúng.",
+   "audio": "파티에 동생을 데려왔어요.",
+   "voice": "female",
+   "options": [
+    "Tôi đã đưa em đến bữa tiệc.",
+    "Tôi đã mang quà của em đến bữa tiệc.",
+    "Em tôi đã không đến bữa tiệc."
+   ],
+   "answer": 0,
+   "explanation": "데려오다 = đưa người đến; với đồ vật mới dùng 가져오다."
+  },
+  {
+   "id": "s2u18-e8",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
+   "audio": "집들이에 뭘 가져갈까요?",
+   "voice": "male",
+   "options": [
+    "휴지하고 세제를 사 갑시다.",
+    "네, 집들이가 재미있었어요.",
+    "토요일이라서 사람이 많았어요."
+   ],
+   "answer": 0,
+   "explanation": "Hỏi nên mang gì đến tiệc tân gia → đề nghị mua giấy vệ sinh và bột giặt mang đi (사 갑시다)."
+  },
+  {
+   "id": "s2u18-e9",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "우리 가족 중에서 제가 키가 제일 커요.",
+   "voice": "male",
+   "words": [
+    "우리",
+    "가족",
+    "중에서",
+    "제가",
+    "키가",
+    "제일",
+    "커요."
+   ],
+   "translation": "Trong gia đình tôi, tôi cao nhất.",
+   "explanation": "Phạm vi (우리 가족 중에서) đứng trước, 제일 đứng ngay trước tính từ 커요."
+  },
+  {
+   "id": "s2u18-e10",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "오늘은 휴일이라서 꽃집이 문을 닫았어요.",
+   "voice": "female",
+   "words": [
+    "오늘은",
+    "휴일이라서",
+    "꽃집이",
+    "문을",
+    "닫았어요."
+   ],
+   "translation": "Hôm nay là ngày nghỉ nên tiệm hoa đóng cửa.",
+   "explanation": "휴일 có patchim nên dùng 이라서; lý do đứng trước kết quả."
+  }
  ]
 }

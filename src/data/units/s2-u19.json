@@ -1,107 +1,494 @@
 {
  "vocab": [
-  {"ko": "명절", "vi": "ngày lễ tết truyền thống", "roman": "myeongjeol", "note": "名節 = danh tiết.", "example": "명절에는 가족이 모두 모여요.", "exampleVi": "Vào dịp lễ tết cả gia đình tụ họp."},
-  {"ko": "설날", "vi": "Tết Nguyên đán", "roman": "seollal", "note": "[설랄] – ㄹ + ㄴ thành ㄹㄹ.", "example": "설날에 떡국을 먹어요.", "exampleVi": "Ngày Tết người ta ăn canh bánh gạo."},
-  {"ko": "추석", "vi": "Tết Trung thu", "roman": "chuseok", "note": "秋夕 = thu tịch. Rằm tháng 8 âm lịch, một trong hai ngày lễ lớn nhất ở Hàn Quốc.", "example": "추석에 고향에 갈 거예요.", "exampleVi": "Trung thu tôi sẽ về quê."},
-  {"ko": "음력", "vi": "âm lịch", "roman": "eumnyeok", "note": "[음녁]. 陰曆 = âm lịch.", "example": "설날은 음력 1월 1일이에요.", "exampleVi": "Tết là ngày 1 tháng 1 âm lịch."},
-  {"ko": "떡국", "vi": "canh bánh gạo", "roman": "tteokguk", "note": "[떡꾹]. Món ăn ngày Tết; người Hàn nói ăn 떡국 là thêm một tuổi.", "example": "어머니가 떡국을 끓이셨어요.", "exampleVi": "Mẹ tôi đã nấu canh bánh gạo."},
-  {"ko": "송편", "vi": "bánh songpyeon (bánh gạo Trung thu)", "roman": "songpyeon", "example": "추석에는 송편을 만들어요.", "exampleVi": "Vào Trung thu người ta làm bánh songpyeon."},
-  {"ko": "한복", "vi": "hanbok, trang phục truyền thống Hàn Quốc", "roman": "hanbok", "note": "韓服 = Hàn phục.", "example": "아이들이 예쁜 한복을 입었어요.", "exampleVi": "Bọn trẻ mặc hanbok rất đẹp."},
-  {"ko": "세배하다", "vi": "lạy chào chúc Tết người lớn", "roman": "sebaehada", "note": "歲拜 = tuế bái.", "example": "설날 아침에 할아버지께 세배했어요.", "exampleVi": "Sáng mùng một tôi đã lạy chúc Tết ông."},
-  {"ko": "세뱃돈", "vi": "tiền mừng tuổi", "roman": "sebaetdon", "note": "[세밷똔].", "example": "할머니께서 세뱃돈을 주셨어요.", "exampleVi": "Bà đã cho tôi tiền mừng tuổi."},
-  {"ko": "차례를 지내다", "vi": "làm lễ cúng tổ tiên dịp lễ tết", "roman": "charyereul jinaeda", "note": "차례 ở đây là lễ cúng; từ đồng âm 차례 còn nghĩa là “lượt, thứ tự”.", "example": "추석 아침에 차례를 지내요.", "exampleVi": "Sáng Trung thu nhà tôi làm lễ cúng tổ tiên."},
-  {"ko": "친척", "vi": "họ hàng", "roman": "chincheok", "note": "親戚 = thân thích.", "example": "친척들이 우리 집에 왔어요.", "exampleVi": "Họ hàng đã đến nhà tôi."},
-  {"ko": "모이다", "vi": "tụ họp, tập trung", "roman": "moida", "example": "설날에 친척들이 모두 모였어요.", "exampleVi": "Ngày Tết họ hàng đã tụ họp đông đủ."},
-  {"ko": "윷놀이", "vi": "trò chơi yut (gieo que gỗ)", "roman": "yunnori", "note": "[윤노리]. Trò chơi dân gian ngày Tết.", "example": "가족들과 윷놀이를 했어요.", "exampleVi": "Tôi đã chơi yut với gia đình."},
-  {"ko": "보름달", "vi": "trăng rằm", "roman": "boreumdal", "note": "[보름딸].", "example": "오늘 밤에 보름달이 떴어요.", "exampleVi": "Đêm nay trăng rằm đã lên."},
-  {"ko": "소원을 빌다", "vi": "ước nguyện, cầu ước", "roman": "sowoneul bilda", "note": "소원 = sở nguyện.", "example": "달을 보고 소원을 빌었어요.", "exampleVi": "Tôi ngắm trăng và ước nguyện."},
-  {"ko": "연휴", "vi": "kỳ nghỉ dài ngày", "roman": "yeonhyu", "note": "連休 = liên hưu.", "example": "이번 설날 연휴는 오 일이에요.", "exampleVi": "Kỳ nghỉ Tết lần này là năm ngày."}
+  {
+   "ko": "시급",
+   "vi": "tiền công theo giờ",
+   "roman": "sigeup",
+   "note": "時給 = thời cấp.",
+   "example": "이 가게는 시급이 높아요.",
+   "exampleVi": "Cửa hàng này trả công theo giờ cao."
+  },
+  {
+   "ko": "이력서",
+   "vi": "sơ yếu lý lịch, hồ sơ xin việc",
+   "roman": "iryeokseo",
+   "note": "[이력써]. 履歷書 = lý lịch thư.",
+   "example": "이메일로 이력서를 보냈어요.",
+   "exampleVi": "Tôi đã gửi sơ yếu lý lịch qua email."
+  },
+  {
+   "ko": "면접",
+   "vi": "phỏng vấn (xin việc)",
+   "roman": "myeonjeop",
+   "note": "面接. 면접을 보다 = đi phỏng vấn.",
+   "example": "내일 카페에서 면접을 봐요.",
+   "exampleVi": "Ngày mai tôi phỏng vấn ở quán cà phê."
+  },
+  {
+   "ko": "사장님",
+   "vi": "ông chủ, bà chủ, giám đốc",
+   "roman": "sajangnim",
+   "note": "社長 = xã trưởng, thêm 님 để kính trọng.",
+   "example": "우리 사장님은 친절하세요.",
+   "exampleVi": "Ông chủ của chúng tôi thân thiện."
+  },
+  {
+   "ko": "직원",
+   "vi": "nhân viên",
+   "roman": "jigwon",
+   "note": "[지권]. 職員 = chức viên.",
+   "example": "이 식당에는 직원이 세 명 있어요.",
+   "exampleVi": "Quán ăn này có ba nhân viên."
+  },
+  {
+   "ko": "경험",
+   "vi": "kinh nghiệm, trải nghiệm",
+   "roman": "gyeongheom",
+   "note": "經驗 = kinh nghiệm.",
+   "example": "저는 아르바이트 경험이 없어요.",
+   "exampleVi": "Tôi chưa có kinh nghiệm làm thêm."
+  },
+  {
+   "ko": "모집하다",
+   "vi": "tuyển, chiêu mộ",
+   "roman": "mojipada",
+   "note": "[모지파다]. 募集 = mộ tập.",
+   "example": "편의점에서 직원을 모집하고 있어요.",
+   "exampleVi": "Cửa hàng tiện lợi đang tuyển nhân viên."
+  },
+  {
+   "ko": "지원하다",
+   "vi": "ứng tuyển, đăng ký xin vào",
+   "roman": "jiwonhada",
+   "note": "志願 = chí nguyện. N에 지원하다.",
+   "example": "저는 서점 아르바이트에 지원했어요.",
+   "exampleVi": "Tôi đã ứng tuyển việc làm thêm ở hiệu sách."
+  },
+  {
+   "ko": "근무 시간",
+   "vi": "giờ làm việc",
+   "roman": "geunmu sigan",
+   "note": "勤務 = cần vụ, 時間 = thời gian.",
+   "example": "근무 시간이 어떻게 돼요?",
+   "exampleVi": "Giờ làm việc thế nào ạ?"
+  },
+  {
+   "ko": "출근하다",
+   "vi": "đi làm, đến chỗ làm",
+   "roman": "chulgeunhada",
+   "note": "出勤 = xuất cần.",
+   "example": "저는 아홉 시까지 출근해야 해요.",
+   "exampleVi": "Tôi phải có mặt ở chỗ làm trước 9 giờ."
+  },
+  {
+   "ko": "퇴근하다",
+   "vi": "tan làm",
+   "roman": "toegeunhada",
+   "note": "退勤. Trái nghĩa: 출근하다.",
+   "example": "어제는 일이 많아서 열 시에 퇴근했어요.",
+   "exampleVi": "Hôm qua nhiều việc nên 10 giờ tôi mới tan làm."
+  },
+  {
+   "ko": "그만두다",
+   "vi": "nghỉ việc, thôi không làm nữa",
+   "roman": "geumanduda",
+   "example": "지난달에 아르바이트를 그만뒀어요.",
+   "exampleVi": "Tháng trước tôi đã nghỉ việc làm thêm."
+  },
+  {
+   "ko": "돈을 벌다",
+   "vi": "kiếm tiền",
+   "roman": "doneul beolda",
+   "note": "벌다 → 벌어요, 버는 (rụng ㄹ).",
+   "example": "방학 때 일해서 돈을 벌었어요.",
+   "exampleVi": "Kỳ nghỉ tôi đã đi làm và kiếm được tiền."
+  },
+  {
+   "ko": "배달하다",
+   "vi": "giao hàng",
+   "roman": "baedalhada",
+   "note": "配達.",
+   "example": "저녁에 음식을 배달하는 일을 해요.",
+   "exampleVi": "Buổi tối tôi làm việc giao đồ ăn."
+  },
+  {
+   "ko": "설거지하다",
+   "vi": "rửa bát",
+   "roman": "seolgeojihada",
+   "example": "손님이 많아서 설거지할 그릇이 많아요.",
+   "exampleVi": "Đông khách nên có nhiều bát phải rửa."
+  },
+  {
+   "ko": "성실하다",
+   "vi": "chăm chỉ, có trách nhiệm",
+   "roman": "seongsilhada",
+   "note": "誠實 = thành thật.",
+   "example": "마이 씨는 성실한 학생이에요.",
+   "exampleVi": "Mai là một sinh viên chăm chỉ."
+  }
  ],
  "grammar": [
   {
-   "pattern": "V-(으)려고",
-   "meaning": "Để..., định... nên",
-   "explanation": "-(으)려고 nối hai vế: vế trước là ý định, vế sau là việc làm để thực hiện ý định đó. Hai vế có cùng chủ ngữ. Bạn đã học -(으)려고 하다 (định làm) ở cuối câu; ở đây bỏ 하다 và nói tiếp hành động. So với -(으)러 chỉ dùng trước 가다, 오다, -(으)려고 dùng được với mọi động từ. So với -기 위해서, -(으)려고 nhẹ và thông dụng hơn khi nói. Vế sau không dùng câu mệnh lệnh hay rủ rê; muốn vậy thì dùng -(으)러 hoặc -기 위해서.",
+   "pattern": "V-는 게 어때요?",
+   "meaning": "Hay là ... đi? / ... thì sao?",
+   "explanation": "Dùng để gợi ý hoặc khuyên nhẹ nhàng. 게 là dạng rút gọn của 것이, nên nghĩa gốc là “việc làm ... thì thế nào?”. Người được khuyên thường là người nghe, đôi khi cả hai cùng làm nếu có 같이, 우리. So với -(으)세요 (bảo làm), mẫu này mềm hơn vì để người nghe tự quyết định. Chỉ dùng với động từ, và luôn dùng -는 dù nói việc sắp tới. Với người trên: -는 게 어떠세요?",
    "rules": [
-    {"condition": "Thân từ không có patchim hoặc có patchim ㄹ", "form": "V + 려고", "sample": "사다 → 사려고, 만들다 → 만들려고"},
-    {"condition": "Thân từ có patchim", "form": "V + 으려고", "sample": "입다 → 입으려고, 찾다 → 찾으려고"},
-    {"condition": "Bất quy tắc ㄷ, ㅂ", "form": "ㄷ → ㄹ + 으려고, ㅂ → 우 + 려고", "sample": "듣다 → 들으려고, 돕다 → 도우려고"}
+    {
+     "condition": "Mọi động từ, có hay không có patchim",
+     "form": "V + 는 게 어때요?",
+     "sample": "지원하다 → 지원하는 게 어때요?, 먹다 → 먹는 게 어때요?"
+    },
+    {
+     "condition": "Patchim ㄹ: bỏ ㄹ",
+     "form": "ㄹ → 는 게 어때요?",
+     "sample": "만들다 → 만드는 게 어때요?"
+    },
+    {
+     "condition": "Lịch sự hơn với người trên",
+     "form": "V-(으)시는 게 어떠세요?",
+     "sample": "쉬다 → 쉬시는 게 어떠세요?"
+    }
    ],
    "mistakes": [
-    "❌ 떡국을 만들으려고 떡을 샀어요. → ✅ 떡국을 만들려고 떡을 샀어요. (Patchim ㄹ gắn thẳng 려고.)",
-    "❌ 한복을 사려고 시장에 가세요. → ✅ 한복을 사러 시장에 가세요. (Câu mệnh lệnh không đi với -(으)려고.)"
+    "❌ 내일 지원할 게 어때요? → ✅ 내일 지원하는 게 어때요? (Gợi ý cho tương lai vẫn dùng -는.)",
+    "❌ 같이 만들는 게 어때요? → ✅ 같이 만드는 게 어때요? (Bỏ ㄹ trước 는.)",
+    "❌ 사장님께 전화한 게 어때요? → ✅ 사장님께 전화하는 게 어때요? (-(으)ㄴ là việc đã xảy ra, không dùng để gợi ý.)"
    ],
    "examples": [
-    {"ko": "부모님께 드리려고 선물을 샀어요.", "vi": "Tôi mua quà để biếu bố mẹ."},
-    {"ko": "설날에 입으려고 한복을 빌렸어요.", "vi": "Tôi thuê hanbok để mặc vào ngày Tết."},
-    {"ko": "사진을 찍으려고 일찍 일어났어요.", "vi": "Tôi dậy sớm để chụp ảnh."}
+    {
+     "ko": "이 카페에 지원하는 게 어때요?",
+     "vi": "Hay là bạn ứng tuyển vào quán cà phê này đi?"
+    },
+    {
+     "ko": "피곤하면 좀 쉬는 게 어때요?",
+     "vi": "Nếu mệt thì bạn nghỉ một chút đi?"
+    },
+    {
+     "ko": "우리 같이 이력서를 쓰는 게 어때요?",
+     "vi": "Hay mình cùng viết sơ yếu lý lịch nhé?"
+    }
    ]
   },
   {
-   "pattern": "V-아/어 오다/가다",
-   "meaning": "Làm xong rồi mang đến / mang đi",
-   "explanation": "Diễn tả việc làm gì xong rồi đem kết quả theo khi đi đến một nơi. Chọn 오다 khi hướng về phía người nói hoặc nơi đang nói đến, chọn 가다 khi hướng ra xa: 사 오다 (mua mang về đây), 사 가다 (mua mang đi đến đó). 가져오다, 가져가다 (mang đến, mang đi) là từ viết liền, dùng cho đồ vật; với người thì dùng 데려오다, 데려가다. So với V-아/어다 주다 (làm rồi đem đến cho ai), mẫu này chỉ nói về việc mang theo. Với quần áo mặc trên người thì dùng -고: 한복을 입고 가요.",
+   "pattern": "V-(으)ㄹ지 모르겠다",
+   "meaning": "Không biết có... hay không / không biết sẽ...",
+   "explanation": "Dùng khi người nói không chắc về một việc chưa xảy ra, thường kèm chút lo lắng. Nếu có từ để hỏi (뭐, 언제, 어디, 누가...) thì nghĩa là “không biết sẽ...”: 뭘 먹을지 모르겠어요. Nếu không có từ để hỏi thì nghĩa là “không biết có... không”: 합격할지 모르겠어요. So với -(으)ㄹ 것 같다 (đoán là sẽ...), mẫu này nói rằng mình không đoán được. Có thể đặt hai khả năng cạnh nhau: 갈지 안 갈지 모르겠어요.",
    "rules": [
-    {"condition": "Nguyên âm cuối là ㅏ, ㅗ", "form": "V + 아 오다/가다", "sample": "사다 → 사 오다, 사 가다"},
-    {"condition": "Nguyên âm cuối là âm khác", "form": "V + 어 오다/가다", "sample": "만들다 → 만들어 오다, 만들어 가다"},
-    {"condition": "Từ viết liền (đồ vật)", "form": "가져오다, 가져가다", "sample": "음식을 가져왔어요, 선물을 가져갈게요"},
-    {"condition": "Từ viết liền (người)", "form": "데려오다, 데려가다", "sample": "동생을 데려왔어요"}
+    {
+     "condition": "Thân từ không có patchim hoặc có patchim ㄹ",
+     "form": "V + ㄹ지 모르겠다",
+     "sample": "가다 → 갈지 모르겠어요, 살다 → 살지 모르겠어요"
+    },
+    {
+     "condition": "Thân từ có patchim",
+     "form": "V + 을지 모르겠다",
+     "sample": "먹다 → 먹을지 모르겠어요"
+    },
+    {
+     "condition": "Bất quy tắc ㄷ, ㅅ",
+     "form": "ㄷ → ㄹ + 을지, ㅅ rụng + 을지",
+     "sample": "듣다 → 들을지 모르겠어요, 낫다 → 나을지 모르겠어요"
+    }
    ],
    "mistakes": [
-    "❌ 우리 집에 올 때 과일을 사 가세요. → ✅ 우리 집에 올 때 과일을 사 오세요. (Hướng về phía người nói thì dùng 오다.)",
-    "❌ 친구를 파티에 가져왔어요. → ✅ 친구를 파티에 데려왔어요. (Với người dùng 데려오다.)"
+    "❌ 면접을 잘 보는지 모르겠어요. (ý: buổi phỏng vấn ngày mai) → ✅ 면접을 잘 볼지 모르겠어요. (Việc chưa xảy ra thì dùng -(으)ㄹ지.)",
+    "❌ 뭘 먹을 지 모르겠어요. → ✅ 뭘 먹을지 모르겠어요. (ㄹ지 viết liền; 지 viết cách chỉ khi nói khoảng thời gian: 먹은 지.)"
    ],
    "examples": [
-    {"ko": "친구가 송편을 만들어 왔어요.", "vi": "Bạn tôi đã làm bánh songpyeon mang đến."},
-    {"ko": "할머니 댁에 갈 때 과일을 사 갔어요.", "vi": "Khi đến nhà bà, tôi đã mua hoa quả mang đi."},
-    {"ko": "내일 윷을 가져올게요.", "vi": "Ngày mai tôi sẽ mang bộ que yut đến."}
+    {
+     "ko": "언제까지 이 일을 할지 모르겠어요.",
+     "vi": "Tôi không biết sẽ làm việc này đến bao giờ."
+    },
+    {
+     "ko": "제가 잘할 수 있을지 모르겠어요.",
+     "vi": "Không biết tôi có làm tốt được không."
+    },
+    {
+     "ko": "사장님이 제 이력서를 보실지 모르겠어요.",
+     "vi": "Không biết ông chủ có xem sơ yếu lý lịch của tôi không."
+    }
    ]
   },
   {
-   "pattern": "N(이)랑",
-   "meaning": "với, và (khẩu ngữ)",
-   "explanation": "(이)랑 có nghĩa giống 하고 và 와/과: nối hai danh từ (và) hoặc chỉ người cùng làm (với). Đây là dạng thân mật nhất, rất hay dùng khi nói với bạn bè, gia đình. 하고 trung tính, còn 와/과 hợp với văn viết và phát biểu. Có thể thêm 같이, 함께: 친구랑 같이. Cũng dùng khi so sánh giống, khác: 우리 설날이랑 비슷해요. Không dùng để nối động từ; nối động từ thì dùng -고.",
+   "pattern": "V/A-(으)ㄹ 테니까",
+   "meaning": "Vì (tôi) sẽ... / vì chắc là... nên (hãy)...",
+   "explanation": "Mẫu này nêu lý do để đưa ra lời khuyên, đề nghị hoặc yêu cầu ở vế sau. Khi chủ ngữ là “tôi” và đi với động từ, nó thể hiện ý định của người nói: 제가 할 테니까... (tôi sẽ làm, nên...). Khi chủ ngữ là người khác, sự vật hoặc thời tiết, nó thể hiện phỏng đoán: 비가 올 테니까... (chắc trời sẽ mưa, nên...). Vế sau thường là -(으)세요, -(으)ㄹ까요?, -지 마세요. So với -(으)니까 chỉ nêu lý do đã biết, -(으)ㄹ 테니까 có thêm nghĩa “sẽ” hoặc “chắc là”. Không dùng vế sau ở thì quá khứ.",
    "rules": [
-    {"condition": "Danh từ không có patchim", "form": "N + 랑", "sample": "친구 → 친구랑, 언니 → 언니랑"},
-    {"condition": "Danh từ có patchim", "form": "N + 이랑", "sample": "동생 → 동생이랑, 가족 → 가족이랑"},
-    {"condition": "Nối nhiều danh từ", "form": "N(이)랑 N", "sample": "떡국이랑 송편, 과자랑 과일"}
+    {
+     "condition": "Thân từ không có patchim hoặc có patchim ㄹ",
+     "form": "V/A + ㄹ 테니까",
+     "sample": "기다리다 → 기다릴 테니까, 만들다 → 만들 테니까"
+    },
+    {
+     "condition": "Thân từ có patchim",
+     "form": "V/A + 을 테니까",
+     "sample": "찾다 → 찾을 테니까, 많다 → 많을 테니까"
+    },
+    {
+     "condition": "Bất quy tắc ㅂ, ㄷ",
+     "form": "ㅂ → 우 + ㄹ 테니까, ㄷ → ㄹ + 을 테니까",
+     "sample": "덥다 → 더울 테니까, 걷다 → 걸을 테니까"
+    },
+    {
+     "condition": "Phỏng đoán việc đã xảy ra",
+     "form": "V/A + 았/었을 테니까",
+     "sample": "도착하다 → 도착했을 테니까"
+    }
    ],
    "mistakes": [
-    "❌ 동생랑 윷놀이를 했어요. → ✅ 동생이랑 윷놀이를 했어요. (Có patchim thì thêm 이.)",
-    "❌ 노래해랑 춤춰요. → ✅ 노래하고 춤춰요. ((이)랑 chỉ đi với danh từ.)"
+    "❌ 비가 올 테니까 우산을 샀어요. → ✅ 비가 올 것 같아서 우산을 샀어요. (Vế sau là đề nghị, yêu cầu, không kể chuyện quá khứ.)",
+    "❌ 제가 예약하는 테니까 걱정하지 마세요. → ✅ 제가 예약할 테니까 걱정하지 마세요. (Trước 테니까 phải là -(으)ㄹ.)"
    ],
    "examples": [
-    {"ko": "추석에 사촌이랑 송편을 만들었어요.", "vi": "Trung thu tôi làm bánh songpyeon với anh em họ."},
-    {"ko": "시장에서 떡이랑 고기를 샀어요.", "vi": "Tôi mua bánh gạo và thịt ở chợ."},
-    {"ko": "베트남 설날은 한국 설날이랑 비슷해요.", "vi": "Tết Việt Nam giống Tết Hàn Quốc."}
+    {
+     "ko": "제가 설거지할 테니까 먼저 퇴근하세요.",
+     "vi": "Tôi sẽ rửa bát, nên bạn cứ tan làm trước đi."
+    },
+    {
+     "ko": "주말에는 손님이 많을 테니까 일찍 출근합시다.",
+     "vi": "Cuối tuần chắc sẽ đông khách nên chúng ta hãy đi làm sớm."
+    },
+    {
+     "ko": "밖은 추울 테니까 따뜻한 옷을 입으세요.",
+     "vi": "Bên ngoài chắc sẽ lạnh nên hãy mặc áo ấm."
+    }
    ]
   }
  ],
  "dialogue": {
-  "title": "Tết ở Hàn Quốc",
-  "context": "Trước kỳ nghỉ Tết, Yuna rủ Đức, bạn người Việt cùng lớp, đến nhà mình.",
-  "speakers": {"A": {"name": "Yuna", "nameKo": "유나", "gender": "female"}, "B": {"name": "Đức", "nameKo": "득", "gender": "male"}},
+  "title": "Tìm việc làm thêm",
+  "context": "Mai muốn tìm việc làm thêm. Junho đang làm ở một cửa hàng tiện lợi.",
+  "speakers": {
+   "A": {
+    "name": "Mai",
+    "nameKo": "마이",
+    "gender": "female"
+   },
+   "B": {
+    "name": "Junho",
+    "nameKo": "준호",
+    "gender": "male"
+   }
+  },
   "lines": [
-   {"speaker": "A", "ko": "득 씨, 설날 연휴에 뭐 할 거예요?", "vi": "Anh Đức, kỳ nghỉ Tết anh sẽ làm gì?"},
-   {"speaker": "B", "ko": "고향에 못 가서 그냥 친구랑 집에 있을까 해요.", "vi": "Tôi không về quê được nên định ở nhà với bạn thôi."},
-   {"speaker": "A", "ko": "그럼 우리 집에 오세요. 가족들이 모여서 떡국이랑 전을 먹고 윷놀이도 해요.", "vi": "Vậy đến nhà tôi đi. Gia đình tôi tụ họp, ăn canh bánh gạo với bánh rán rồi chơi yut nữa."},
-   {"speaker": "B", "ko": "정말 가도 돼요? 그럼 제가 뭘 사 갈까요?", "vi": "Tôi đến được thật à? Vậy tôi mua gì mang đến nhé?"},
-   {"speaker": "A", "ko": "괜찮아요. 그냥 오세요. 어머니가 손님들께 드리려고 음식을 많이 준비하세요.", "vi": "Không cần đâu. Anh cứ đến thôi. Mẹ tôi chuẩn bị nhiều món để đãi khách lắm."},
-   {"speaker": "B", "ko": "그래도 베트남 설날 음식을 조금 만들어 갈게요. 우리도 설날에 어른들께 인사하고 돈을 받아요.", "vi": "Dù vậy tôi vẫn sẽ làm một ít món Tết Việt Nam mang đến. Ngày Tết chúng tôi cũng chào người lớn và nhận tiền mừng tuổi."},
-   {"speaker": "A", "ko": "와, 한국 설날이랑 비슷하네요. 우리는 세배하고 세뱃돈을 받아요.", "vi": "Ồ, giống Tết Hàn Quốc nhỉ. Chúng tôi thì lạy chúc Tết rồi nhận tiền mừng tuổi."},
-   {"speaker": "B", "ko": "세배하는 방법을 좀 가르쳐 주세요. 잘하고 싶어요.", "vi": "Chị chỉ tôi cách lạy chúc Tết với. Tôi muốn làm cho đúng."}
+   {
+    "speaker": "A",
+    "ko": "준호 씨, 저 요즘 아르바이트를 구하고 있어요. 그런데 일할 곳을 찾을 수 있을지 모르겠어요.",
+    "vi": "Anh Junho, dạo này tôi đang tìm việc làm thêm. Nhưng không biết có tìm được chỗ làm không."
+   },
+   {
+    "speaker": "B",
+    "ko": "우리 편의점에서 지금 직원을 모집하고 있어요. 한번 지원해 보는 게 어때요?",
+    "vi": "Cửa hàng tiện lợi chỗ tôi đang tuyển nhân viên đấy. Hay là chị thử ứng tuyển đi?"
+   },
+   {
+    "speaker": "A",
+    "ko": "정말요? 그런데 저는 경험이 없어요. 잘할 수 있을지 모르겠어요.",
+    "vi": "Thật ạ? Nhưng tôi chưa có kinh nghiệm. Không biết tôi có làm tốt được không."
+   },
+   {
+    "speaker": "B",
+    "ko": "일은 제가 가르쳐 줄 테니까 걱정하지 마세요. 이력서만 준비하면 돼요.",
+    "vi": "Việc thì tôi sẽ chỉ cho, nên chị đừng lo. Chỉ cần chuẩn bị sơ yếu lý lịch là được."
+   },
+   {
+    "speaker": "A",
+    "ko": "고마워요. 시급하고 근무 시간이 어떻게 돼요?",
+    "vi": "Cảm ơn anh. Tiền công theo giờ và giờ làm thế nào ạ?"
+   },
+   {
+    "speaker": "B",
+    "ko": "시급은 만 이천 원이고 저녁 여섯 시부터 열 시까지 일해요.",
+    "vi": "Mỗi giờ 12.000 won, làm từ 6 giờ đến 10 giờ tối."
+   },
+   {
+    "speaker": "A",
+    "ko": "좋네요. 수업이 네 시에 끝나니까 시간도 괜찮아요. 면접은 언제 볼 수 있어요?",
+    "vi": "Hay quá. 4 giờ tôi tan học nên thời gian cũng ổn. Khi nào tôi phỏng vấn được ạ?"
+   },
+   {
+    "speaker": "B",
+    "ko": "내일 오후에는 사장님이 계실 테니까 그때 오는 게 어때요?",
+    "vi": "Chiều mai chắc ông chủ sẽ có mặt, hay chị đến lúc đó đi?"
+   }
   ]
  },
  "exercises": [
-  {"id": "s2u19-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "떡국을 ___ 떡을 샀어요.", "sentenceVi": "Tôi mua bánh gạo để nấu canh bánh gạo.", "options": ["만들려고", "만들으려고", "만들러", "만들지만"], "answer": 0, "explanation": "Mục đích của hành động 사다 → -(으)려고; patchim ㄹ gắn thẳng 려고: 만들려고. -(으)러 chỉ dùng trước 가다, 오다."},
-  {"id": "s2u19-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "친구가 우리 집에 올 때 케이크를 ___.", "sentenceVi": "Khi đến nhà tôi, bạn tôi đã mua bánh kem mang đến.", "options": ["사 갔어요", "사 왔어요", "샀어 왔어요"], "answer": 1, "explanation": "Mua rồi mang về phía người nói (우리 집에 올 때) nên dùng 사 오다 → 사 왔어요."},
-  {"id": "s2u19-e3", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "저는 설날에 사촌 동생___ 윷놀이를 했어요.", "sentenceVi": "Ngày Tết tôi đã chơi yut với em họ.", "options": ["랑", "이랑", "에다가", "마다"], "answer": 1, "explanation": "동생 có patchim ㅇ nên dùng 이랑: 동생이랑 (với em)."},
-  {"id": "s2u19-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "떡국", "vi": "canh bánh gạo"}, {"ko": "송편", "vi": "bánh gạo Trung thu"}, {"ko": "세뱃돈", "vi": "tiền mừng tuổi"}, {"ko": "보름달", "vi": "trăng rằm"}, {"ko": "친척", "vi": "họ hàng"}], "explanation": "떡국 (canh bánh gạo), 송편 (bánh Trung thu Hàn Quốc), 세뱃돈 (tiền mừng tuổi), 보름달 (trăng rằm), 친척 (họ hàng)."},
-  {"id": "s2u19-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "추석은 음력 8월 15일이에요. 이날 가족들이 모여서 차례를 지내고 송편을 먹어요. 밤에는 보름달을 보고 소원을 빌어요. 회사와 학교도 쉬어서 고향에 가는 사람이 많아요.", "passageVi": "Chuseok là ngày 15 tháng 8 âm lịch. Ngày này gia đình tụ họp, làm lễ cúng tổ tiên và ăn bánh songpyeon. Buổi tối người ta ngắm trăng rằm và ước nguyện. Công ty và trường học cũng nghỉ nên nhiều người về quê.", "question": "Theo đoạn văn, buổi tối Chuseok người ta làm gì?", "options": ["Làm lễ cúng tổ tiên", "Nhận tiền mừng tuổi", "Ngắm trăng rằm và ước nguyện", "Ăn canh bánh gạo"], "answer": 2, "explanation": "“밤에는 보름달을 보고 소원을 빌어요” = buổi tối ngắm trăng rằm và ước nguyện."},
-  {"id": "s2u19-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 이번 설날에 한국 친구 집에 갔어요. 친구 부모님께 드리려고 베트남 커피를 가져갔어요. 친구 가족이랑 떡국도 먹고 윷놀이도 했어요. 친구 할머니께서 저에게도 세뱃돈을 주셨어요. 고향이 조금 그리웠지만 정말 재미있었어요.", "passageVi": "Tết này tôi đã đến nhà bạn người Hàn. Tôi mang cà phê Việt Nam đến để biếu bố mẹ bạn. Tôi ăn canh bánh gạo và chơi yut với gia đình bạn. Bà của bạn cũng mừng tuổi cho tôi. Tôi hơi nhớ quê nhưng thật sự rất vui.", "question": "Người viết mang cà phê đến để làm gì?", "options": ["Để uống khi chơi yut", "Để biếu bố mẹ bạn", "Để tặng bà của bạn", "Để bán cho bạn bè"], "answer": 1, "explanation": "“친구 부모님께 드리려고 베트남 커피를 가져갔어요” = mang cà phê để biếu bố mẹ bạn. Bà là người cho tiền mừng tuổi."},
-  {"id": "s2u19-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "할머니 댁에 갈 때 과일을 사 갈 거예요.", "voice": "male", "options": ["Bà tôi sẽ mua hoa quả mang đến nhà tôi.", "Khi đến nhà bà, tôi sẽ mua hoa quả mang đi.", "Tôi đã ăn hoa quả ở nhà bà."], "answer": 1, "explanation": "사 가다 = mua rồi mang đi; 할머니 댁에 갈 때 = khi đến nhà bà; -(으)ㄹ 거예요 là tương lai."},
-  {"id": "s2u19-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "한복을 왜 빌렸어요?", "voice": "female", "options": ["설날에 입으려고 빌렸어요.", "한복이 아주 예뻤어요.", "시장에서 빌렸어요."], "answer": 0, "explanation": "왜 hỏi lý do, mục đích → 설날에 입으려고 (để mặc vào ngày Tết). 시장에서 trả lời cho câu hỏi “ở đâu”."},
-  {"id": "s2u19-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "부모님께 드리려고 선물을 샀어요.", "voice": "female", "words": ["부모님께", "드리려고", "선물을", "샀어요."], "translation": "Tôi mua quà để biếu bố mẹ.", "explanation": "Vế mục đích (부모님께 드리려고) đứng trước, hành động chính (선물을 샀어요) đứng sau."},
-  {"id": "s2u19-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "친구랑 같이 보름달을 보고 소원을 빌었어요.", "voice": "male", "words": ["친구랑", "같이", "보름달을", "보고", "소원을", "빌었어요."], "translation": "Tôi đã cùng bạn ngắm trăng rằm và ước nguyện.", "explanation": "친구랑 같이 = cùng với bạn; hai hành động nối bằng -고 theo thứ tự xảy ra."}
+  {
+   "id": "s2u19-e1",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+   "sentence": "피곤하면 오늘은 일찍 ___ 게 어때요?",
+   "sentenceVi": "Nếu mệt thì hôm nay bạn tan làm sớm đi?",
+   "options": [
+    "퇴근하는",
+    "퇴근할",
+    "퇴근한",
+    "퇴근하기"
+   ],
+   "answer": 0,
+   "explanation": "Gợi ý: V-는 게 어때요? Luôn dùng -는, kể cả khi nói việc sắp tới."
+  },
+  {
+   "id": "s2u19-e2",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+   "sentence": "내일 면접을 봐요. 질문에 잘 ___ 모르겠어요.",
+   "sentenceVi": "Ngày mai tôi phỏng vấn. Không biết tôi có trả lời tốt các câu hỏi không.",
+   "options": [
+    "대답할지",
+    "대답하려고",
+    "대답하면",
+    "대답해서"
+   ],
+   "answer": 0,
+   "explanation": "Không chắc về việc chưa xảy ra: V-(으)ㄹ지 모르겠다 → 대답할지 모르겠어요."
+  },
+  {
+   "id": "s2u19-e3",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+   "sentence": "설거지는 제가 ___ 먼저 퇴근하세요.",
+   "sentenceVi": "Bát đĩa tôi sẽ rửa, nên bạn cứ tan làm trước đi.",
+   "options": [
+    "할 테니까",
+    "해서",
+    "하려고",
+    "하기 때문에"
+   ],
+   "answer": 0,
+   "explanation": "Nêu ý định của mình làm lý do cho lời đề nghị: V-(으)ㄹ 테니까. -아/어서 và -기 때문에 không đi với -(으)세요."
+  },
+  {
+   "id": "s2u19-e4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
+   "pairs": [
+    {
+     "ko": "시급",
+     "vi": "tiền công theo giờ"
+    },
+    {
+     "ko": "이력서",
+     "vi": "sơ yếu lý lịch"
+    },
+    {
+     "ko": "면접",
+     "vi": "phỏng vấn"
+    },
+    {
+     "ko": "퇴근하다",
+     "vi": "tan làm"
+    },
+    {
+     "ko": "그만두다",
+     "vi": "nghỉ việc"
+    }
+   ],
+   "explanation": "시급 (tiền công theo giờ), 이력서 (sơ yếu lý lịch), 면접 (phỏng vấn), 퇴근하다 (tan làm), 그만두다 (nghỉ việc)."
+  },
+  {
+   "id": "s2u19-e5",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc thông báo tuyển người và trả lời câu hỏi.",
+   "passage": "학교 앞 카페에서 아르바이트 학생을 모집합니다. 근무 시간은 토요일과 일요일 오전 아홉 시부터 오후 두 시까지입니다. 시급은 만 이천 원입니다. 경험이 없는 사람도 지원할 수 있습니다. 이력서를 이메일로 보내 주세요.",
+   "passageVi": "Quán cà phê trước trường tuyển sinh viên làm thêm. Giờ làm là thứ Bảy và Chủ nhật, từ 9 giờ sáng đến 2 giờ chiều. Tiền công mỗi giờ 12.000 won. Người chưa có kinh nghiệm cũng có thể ứng tuyển. Vui lòng gửi sơ yếu lý lịch qua email.",
+   "question": "Câu nào đúng với thông báo?",
+   "options": [
+    "Người chưa có kinh nghiệm cũng ứng tuyển được.",
+    "Phải làm cả các ngày trong tuần.",
+    "Phải mang sơ yếu lý lịch đến quán.",
+    "Giờ làm bắt đầu lúc 2 giờ chiều."
+   ],
+   "answer": 0,
+   "explanation": "“경험이 없는 사람도 지원할 수 있습니다” = người chưa có kinh nghiệm cũng ứng tuyển được. Chỉ làm cuối tuần, hồ sơ gửi qua email."
+  },
+  {
+   "id": "s2u19-e6",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
+   "passage": "저는 세 달 전에 식당에서 아르바이트를 시작했어요. 처음에는 일이 너무 힘들어서 그만두고 싶었어요. 그런데 다른 직원들이 많이 도와줬어요. 이제는 일이 익숙해져서 재미있어요. 다음 달에도 이 식당에서 일할 거예요.",
+   "passageVi": "Ba tháng trước tôi bắt đầu làm thêm ở quán ăn. Lúc đầu công việc vất vả quá nên muốn nghỉ việc. Nhưng các nhân viên khác đã giúp tôi nhiều. Bây giờ tôi đã quen việc nên thấy vui. Tháng sau tôi vẫn sẽ làm ở quán này.",
+   "question": "Vì sao bây giờ người viết thấy công việc vui?",
+   "options": [
+    "Vì đã quen việc",
+    "Vì tiền công tăng",
+    "Vì ít khách hơn",
+    "Vì đã chuyển sang quán khác"
+   ],
+   "answer": 0,
+   "explanation": "“이제는 일이 익숙해져서 재미있어요” = bây giờ đã quen việc nên thấy vui."
+  },
+  {
+   "id": "s2u19-e7",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và chọn nghĩa đúng.",
+   "audio": "오후에 비가 올 테니까 우산을 가져가세요.",
+   "voice": "female",
+   "options": [
+    "Chiều nay chắc trời mưa nên hãy mang ô đi.",
+    "Chiều qua trời mưa nên tôi đã mang ô đi.",
+    "Chiều nay trời không mưa nên không cần mang ô."
+   ],
+   "answer": 0,
+   "explanation": "비가 올 테니까 = chắc trời sẽ mưa nên; 가져가세요 = hãy mang đi."
+  },
+  {
+   "id": "s2u19-e8",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe câu nói và chọn câu trả lời phù hợp.",
+   "audio": "요즘 일이 너무 힘들어요. 어떻게 하면 좋을까요?",
+   "voice": "male",
+   "options": [
+    "사장님께 이야기해 보는 게 어때요?",
+    "지난주에 이력서를 보냈어요.",
+    "시급은 만 이천 원이에요."
+   ],
+   "answer": 0,
+   "explanation": "Người nói xin lời khuyên, nên đáp bằng gợi ý -는 게 어때요?: thử nói với ông chủ xem."
+  },
+  {
+   "id": "s2u19-e9",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "제가 면접에 합격할 수 있을지 모르겠어요.",
+   "voice": "female",
+   "words": [
+    "제가",
+    "면접에",
+    "합격할",
+    "수",
+    "있을지",
+    "모르겠어요."
+   ],
+   "translation": "Không biết tôi có đỗ phỏng vấn được không.",
+   "explanation": "V-(으)ㄹ 수 있다 + -(으)ㄹ지 모르겠다 → 합격할 수 있을지 모르겠어요."
+  },
+  {
+   "id": "s2u19-e10",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "제가 도와줄 테니까 걱정하지 마세요.",
+   "voice": "male",
+   "words": [
+    "제가",
+    "도와줄",
+    "테니까",
+    "걱정하지",
+    "마세요."
+   ],
+   "translation": "Tôi sẽ giúp nên bạn đừng lo.",
+   "explanation": "Ý định của người nói (도와줄 테니까) đứng trước, lời khuyên đứng sau."
+  }
  ]
 }

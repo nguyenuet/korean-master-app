@@ -1,84 +1,113 @@
 {
  "vocab": [
-  {"ko":"생활 습관","vi":"thói quen sinh hoạt, lối sống","roman":"saenghwal seupgwan","note":"습관 = tập quán. Phát âm [습꽌].","example":"건강하려면 생활 습관부터 바꿔야 해요.","exampleVi":"Muốn khỏe mạnh thì phải thay đổi từ thói quen sinh hoạt."},
-  {"ko":"면역력","vi":"sức đề kháng, khả năng miễn dịch","roman":"myeonyeongnyeok","note":"면역 = miễn dịch; phát âm [며녕녁].","example":"잠이 부족하면 면역력이 떨어진다.","exampleVi":"Thiếu ngủ thì sức đề kháng sẽ giảm."},
-  {"ko":"증상","vi":"triệu chứng","roman":"jeungsang","note":"증상 = chứng trạng.","example":"기침과 열은 감기의 증상이다.","exampleVi":"Ho và sốt là triệu chứng của cảm."},
-  {"ko":"진단하다","vi":"chẩn đoán","roman":"jindanhada","note":"진단 = chẩn đoán. Hay dùng: 진단을 받다.","example":"의사는 환자를 고혈압으로 진단했다.","exampleVi":"Bác sĩ chẩn đoán bệnh nhân bị cao huyết áp."},
-  {"ko":"치료법","vi":"phương pháp điều trị","roman":"chiryobeop","note":"Phát âm [치료뻡].","example":"새로운 치료법이 개발되었다.","exampleVi":"Một phương pháp điều trị mới đã được phát triển."},
-  {"ko":"부작용","vi":"tác dụng phụ","roman":"bujagyong","note":"Phát âm [부자굥].","example":"이 약은 부작용이 거의 없다.","exampleVi":"Thuốc này hầu như không có tác dụng phụ."},
-  {"ko":"비만","vi":"béo phì","roman":"biman","note":"비만 = phì mãn.","example":"운동 부족은 비만의 원인이 된다.","exampleVi":"Thiếu vận động là nguyên nhân gây béo phì."},
-  {"ko":"고혈압","vi":"cao huyết áp","roman":"gohyeorap","note":"고혈압 = cao huyết áp; phát âm [고혀랍].","example":"아버지는 고혈압 때문에 짠 음식을 안 드세요.","exampleVi":"Bố tôi không ăn đồ mặn vì cao huyết áp."},
-  {"ko":"만성 피로","vi":"mệt mỏi mãn tính","roman":"manseong piro","note":"만성 = mạn tính.","example":"만성 피로에 시달리는 직장인이 많다.","exampleVi":"Có nhiều nhân viên văn phòng khổ sở vì mệt mỏi mãn tính."},
-  {"ko":"수면","vi":"giấc ngủ, việc ngủ (trang trọng)","roman":"sumyeon","note":"Trang trọng hơn 잠; hay dùng: 수면 시간, 수면 부족.","example":"저녁에 마시는 커피는 수면을 방해한다.","exampleVi":"Cà phê uống vào buổi tối cản trở giấc ngủ."},
-  {"ko":"영양소","vi":"chất dinh dưỡng","roman":"yeongyangso","note":"영양 = dinh dưỡng.","example":"채소에는 여러 가지 영양소가 들어 있다.","exampleVi":"Trong rau có nhiều chất dinh dưỡng."},
-  {"ko":"섭취하다","vi":"hấp thụ, nạp vào (thức ăn, dinh dưỡng)","roman":"seopchwihada","example":"소금을 너무 많이 섭취하면 몸에 안 좋다.","exampleVi":"Nạp quá nhiều muối thì không tốt cho cơ thể."},
-  {"ko":"예방하다","vi":"phòng ngừa","roman":"yebanghada","note":"예방 = dự phòng.","example":"손을 자주 씻으면 감기를 예방할 수 있다.","exampleVi":"Rửa tay thường xuyên có thể phòng cảm cúm."},
-  {"ko":"유지하다","vi":"duy trì","roman":"yujihada","note":"유지 = duy trì.","example":"건강을 유지하려고 매일 걸어요.","exampleVi":"Tôi đi bộ mỗi ngày để duy trì sức khỏe."},
-  {"ko":"과식하다","vi":"ăn quá no, ăn quá nhiều","roman":"gwasikada","note":"과식 = quá thực; phát âm [과시카다].","example":"어제 과식해서 배탈이 났어요.","exampleVi":"Hôm qua tôi ăn quá nhiều nên bị đau bụng."},
-  {"ko":"금연하다","vi":"cai thuốc lá","roman":"geumyeonhada","note":"금연 = cấm yên (cấm thuốc lá).","example":"형은 올해부터 금연하기로 했다.","exampleVi":"Anh tôi quyết định cai thuốc lá từ năm nay."},
-  {"ko":"규칙적이다","vi":"đều đặn, điều độ","roman":"gyuchikjeogida","note":"규칙 = quy tắc; phát âm [규칙쩌기다]. Trạng từ: 규칙적으로.","example":"할머니는 규칙적인 생활을 하신다.","exampleVi":"Bà tôi sinh hoạt rất điều độ."},
-  {"ko":"해롭다","vi":"có hại","roman":"haeropda","note":"Bất quy tắc ㅂ: 해로워요, 해로운. Dùng với 에: 건강에 해롭다.","example":"담배는 건강에 해로워요.","exampleVi":"Thuốc lá có hại cho sức khỏe."}
+  {"ko": "나무꾼", "vi": "tiều phu, người đốn củi", "roman": "namukkun", "note": "Tiều phu hay mang theo 도끼 (cái rìu).", "example": "옛날 어느 마을에 가난하지만 착한 나무꾼이 살았어요.", "exampleVi": "Ngày xưa ở một ngôi làng nọ có chàng tiều phu nghèo nhưng hiền lành."},
+  {"ko": "선녀", "vi": "tiên nữ", "roman": "seonnyeo", "note": "Hanja 仙女 = tiên nữ. Truyện nổi tiếng: ‘선녀와 나무꾼’.", "example": "하늘에서 아름다운 선녀가 내려왔어요.", "exampleVi": "Nàng tiên xinh đẹp từ trên trời bay xuống."},
+  {"ko": "호랑이", "vi": "con hổ", "roman": "horangi", "note": "Con vật hay xuất hiện trong truyện cổ Hàn Quốc, ví dụ ‘호랑이와 곶감’ (Con hổ và quả hồng khô).", "example": "산에서 무서운 호랑이를 만났어요.", "exampleVi": "Tôi gặp một con hổ đáng sợ trên núi."},
+  {"ko": "도깨비", "vi": "yêu tinh (trong truyện cổ Hàn Quốc)", "roman": "dokkaebi", "note": "Thường nghịch ngợm, thích đùa với người.", "example": "도깨비는 밤에만 나와요.", "exampleVi": "Yêu tinh chỉ xuất hiện vào ban đêm."},
+  {"ko": "방망이", "vi": "cái chày, cái gậy gỗ", "roman": "bangmangi", "note": "도깨비방망이: cây gậy thần của yêu tinh, gõ vào là ra của cải.", "example": "도깨비가 방망이를 두고 갔어요.", "exampleVi": "Yêu tinh bỏ quên cây gậy rồi đi mất."},
+  {"ko": "임금", "vi": "vua", "roman": "imgeum", "note": "Gọi kính trọng: 임금님. Từ Hán Hàn cùng nghĩa: 왕.", "example": "임금님은 그 사람에게 상을 주셨어요.", "exampleVi": "Nhà vua đã ban thưởng cho người đó."},
+  {"ko": "제비", "vi": "chim én", "roman": "jebi", "example": "봄이 되면 제비가 돌아와요.", "exampleVi": "Đến mùa xuân chim én lại bay về."},
+  {"ko": "박", "vi": "quả bầu", "roman": "bak", "note": "박씨: hạt bầu.", "example": "지붕 위에 큰 박이 열렸어요.", "exampleVi": "Trên mái nhà kết một quả bầu to."},
+  {"ko": "마음씨", "vi": "tấm lòng, tính nết", "roman": "maeumssi", "note": "Hay đi với 착하다, 곱다.", "example": "그 사람은 마음씨가 아주 착해요.", "exampleVi": "Người đó có tấm lòng rất hiền hậu."},
+  {"ko": "욕심", "vi": "lòng tham", "roman": "yoksim", "note": "[욕씸]. 욕심이 많다: tham lam; 욕심을 부리다: tham.", "example": "욕심이 많으면 행복해지기 어려워요.", "exampleVi": "Tham lam thì khó mà hạnh phúc."},
+  {"ko": "은혜", "vi": "ân huệ, ơn", "roman": "eunhye", "note": "Hanja 恩惠 = ân huệ.", "example": "부모님의 은혜를 잊으면 안 돼요.", "exampleVi": "Không được quên ơn cha mẹ."},
+  {"ko": "갚다", "vi": "trả, đền đáp", "roman": "gapda", "note": "[갑따]. 은혜를 갚다: báo ơn; 돈을 갚다: trả tiền nợ.", "example": "선생님께 은혜를 갚고 싶어요.", "exampleVi": "Tôi muốn đền đáp ơn thầy cô."},
+  {"ko": "속이다", "vi": "lừa, đánh lừa", "roman": "sogida", "note": "[소기다]. Từ gốc: 속다 (bị lừa).", "example": "친구를 속이면 안 돼요.", "exampleVi": "Không được lừa bạn bè."},
+  {"ko": "빼앗다", "vi": "cướp, giành lấy", "roman": "ppaeatda", "note": "[빼앋따]. Dạng rút gọn khi nói: 뺏다.", "example": "형이 동생의 땅을 빼앗았어요.", "exampleVi": "Người anh đã cướp đất của em."},
+  {"ko": "도망치다", "vi": "chạy trốn, bỏ chạy", "roman": "domangchida", "note": "도망 = đào vong (Hanja 逃亡).", "example": "토끼는 호랑이를 보고 도망쳤어요.", "exampleVi": "Con thỏ thấy hổ liền bỏ chạy."},
+  {"ko": "벌을 받다", "vi": "bị phạt, bị trừng phạt", "roman": "beoreul batda", "note": "[버를 받따]. 벌 = phạt. Trái nghĩa: 상을 받다 (được thưởng).", "example": "거짓말을 한 사람은 벌을 받았어요.", "exampleVi": "Kẻ nói dối đã bị trừng phạt."},
+  {"ko": "나타나다", "vi": "xuất hiện, hiện ra", "roman": "natanada", "note": "Trái nghĩa: 사라지다 (biến mất).", "example": "갑자기 산신령이 나타났어요.", "exampleVi": "Bỗng nhiên Sơn thần hiện ra."},
+  {"ko": "교훈", "vi": "bài học, lời răn dạy", "roman": "gyohun", "note": "Hanja 敎訓 = giáo huấn.", "example": "옛날이야기에는 교훈이 있어요.", "exampleVi": "Trong truyện cổ tích có bài học."}
  ],
  "grammar": [
-  {"pattern":"V/A-(으)ㄹ 정도로","meaning":"Đến mức..., đến nỗi...","explanation":"Vế trước nêu mức độ cụ thể để người nghe hình dung trạng thái hay hành động ở vế sau lớn đến đâu. Có thể nói ngược lại thứ tự: vế chính trước, rồi kết câu bằng -(으)ㄹ 정도이다. Hình ảnh ở vế trước thường là cách nói nhấn mạnh, không nhất thiết đã xảy ra thật. Nghĩa gần với -도록 chỉ mức độ, nhưng -(으)ㄹ 정도로 dùng rộng hơn và tự nhiên hơn trong lời nói hằng ngày.","rules":[
-    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 정도로","sample":"나다 → 날 정도로, 울다 → 울 정도로"},
-    {"condition":"Thân từ có patchim","form":"V/A + 을 정도로","sample":"없다 → 없을 정도로, 듣다 → 들을 정도로"},
-    {"condition":"Đứng cuối câu","form":"V/A + (으)ㄹ 정도이다","sample":"못 자다 → 못 잘 정도예요"}
-   ],"mistakes":[
-    "Dùng định ngữ -는: ❌ 말을 못 하는 정도로 목이 아파요. → ✅ 말을 못 할 정도로 목이 아파요.",
-    "Đảo hai vế khiến sai ý: ❌ 머리가 아플 정도로 일어날 수 없어요. → ✅ 일어날 수 없을 정도로 머리가 아파요. (Vế trước 정도로 là thước đo mức độ, vế sau là trạng thái chính.)"
-   ],"examples":[
-    {"ko":"걸을 수 없을 정도로 다리가 아파요.","vi":"Chân tôi đau đến mức không thể đi được."},
-    {"ko":"그 이야기는 눈물이 날 정도로 감동적이었다.","vi":"Câu chuyện đó cảm động đến mức rơi nước mắt."},
-    {"ko":"요즘 너무 바빠서 밥 먹을 시간도 없을 정도예요.","vi":"Dạo này tôi bận quá, đến mức không có cả thời gian ăn cơm."}
-   ]},
-  {"pattern":"V-는 한","meaning":"Chừng nào (còn)..., miễn là...","explanation":"Vế trước là điều kiện, tiền đề còn được giữ nguyên thì kết quả ở vế sau cũng giữ nguyên. Hay gặp ở dạng phủ định -지 않는 한 (chừng nào còn chưa..., trừ khi...). So với -(으)면, mẫu này mạnh và trang trọng hơn: nhấn mạnh rằng vế sau hoàn toàn phụ thuộc vào vế trước. Đừng nhầm với -는 이상 (một khi đã...): -는 이상 nói về việc đã thành sự thật và vế sau là nghĩa vụ. Không dùng vế sau ở thì quá khứ để kể một việc đã xong.","rules":[
-    {"condition":"Động từ; 있다/없다","form":"V + 는 한","sample":"살다 → 사는 한, 있다 → 있는 한"},
-    {"condition":"Tính từ","form":"A + (으)ㄴ 한","sample":"가능하다 → 가능한 한 (hết mức có thể), 건강하다 → 건강한 한"},
-    {"condition":"Phủ định","form":"V + 지 않는 한","sample":"바꾸다 → 바꾸지 않는 한, 끊다 → 끊지 않는 한"},
-    {"condition":"Danh từ","form":"N + 인 한 / N + 이/가 아닌 한","sample":"학생 → 학생인 한, 바보 → 바보가 아닌 한"}
-   ],"mistakes":[
-    "Dùng định ngữ tương lai: ❌ 담배를 끊지 않을 한 → ✅ 담배를 끊지 않는 한.",
-    "Vế sau là chuyện đã xong: ❌ 노력하는 한 작년에 합격했어요. → ✅ 노력하는 한 꼭 합격할 거예요."
-   ],"examples":[
-    {"ko":"제가 여기 있는 한 걱정하지 마세요.","vi":"Chừng nào tôi còn ở đây thì anh đừng lo."},
-    {"ko":"운동을 하지 않는 한 살을 빼기 어렵다.","vi":"Chừng nào còn chưa vận động thì khó mà giảm cân."},
-    {"ko":"포기하지 않는 한 기회는 다시 온다.","vi":"Miễn là không bỏ cuộc thì cơ hội sẽ lại đến."}
-   ]},
-  {"pattern":"V-다가는","meaning":"Cứ... (như thế) thì sẽ (có kết quả xấu)","explanation":"Cảnh báo rằng nếu hành động ở vế trước cứ tiếp diễn thì sẽ dẫn đến kết quả xấu. Thường đi với 이렇게, 그렇게, 계속 và vế sau là phỏng đoán: -(으)ㄹ 거예요, -(으)ㄹ지도 모르다, -(으)ㄹ 수 있다. Khác với -다(가) 보면 (kết quả có thể tốt hoặc xấu), -다가는 chỉ dùng cho kết quả xấu. Dạng -았/었다가는 cảnh báo rằng chỉ cần làm một lần thôi là đã có chuyện.","rules":[
-    {"condition":"Hành động đang tiếp diễn","form":"V + 다가는","sample":"먹다 → 먹다가는, 놀다 → 놀다가는, 무리하다 → 무리하다가는"},
-    {"condition":"Chỉ cần làm (một lần) là có kết quả xấu","form":"V + 았/었다가는","sample":"늦다 → 늦었다가는, 만지다 → 만졌다가는"}
-   ],"mistakes":[
-    "Dùng cho kết quả tốt: ❌ 매일 연습하다가는 잘하게 될 거예요. → ✅ 매일 연습하다 보면 잘하게 될 거예요.",
-    "Vế sau kể việc đã xảy ra: ❌ 계속 과식하다가는 배탈이 났어요. → ✅ 계속 과식하다가는 배탈이 날 거예요. (Đây là lời cảnh báo nên vế sau là phỏng đoán.)"
-   ],"examples":[
-    {"ko":"그렇게 매일 술을 마시다가는 건강을 잃을 거예요.","vi":"Cứ uống rượu mỗi ngày như thế thì sẽ mất sức khỏe đấy."},
-    {"ko":"이렇게 놀기만 하다가는 시험에 떨어질지도 몰라요.","vi":"Cứ chỉ chơi thế này thì có khi trượt mất."},
-    {"ko":"약을 마음대로 먹었다가는 큰일 나요.","vi":"Cứ tự ý uống thuốc là có chuyện lớn đấy."}
-   ]}
+  {
+   "pattern": "V-자",
+   "meaning": "Vừa ... thì ...; khi ... thì liền ...",
+   "explanation": "Diễn tả việc ở vế sau xảy ra ngay sau khi việc ở vế trước kết thúc; nhiều khi vế trước là nguyên nhân hoặc cơ hội dẫn đến vế sau. Dùng chủ yếu trong văn viết, truyện kể, và vế sau thường ở quá khứ. So với -자마자 đã học: -자마자 nhấn mạnh “ngay lập tức”, dùng được với mệnh lệnh, rủ rê và tương lai; còn -자 thì không. Không chia thì trước -자 và không gắn với tính từ. Đừng nhầm với -자 rủ rê ở cuối câu nói thân mật: 같이 가자.",
+   "rules": [
+    {"condition": "Mọi động từ (có hoặc không có patchim)", "form": "V + -자", "sample": "열다 → 열자, 듣다 → 듣자, 나타나다 → 나타나자"},
+    {"condition": "Động từ 하다", "form": "-하자", "sample": "말하다 → 말하자, 도착하다 → 도착하자"},
+    {"condition": "Tính từ: đổi thành động từ trước", "form": "A + -아/어지자", "sample": "어둡다 → 어두워지자, 조용하다 → 조용해지자"}
+   ],
+   "mistakes": [
+    "Dùng với mệnh lệnh: ❌ 집에 도착하자 전화하세요 → ✅ 집에 도착하자마자 전화하세요.",
+    "Chia quá khứ trước -자: ❌ 문을 열었자 고양이가 들어왔다 → ✅ 문을 열자 고양이가 들어왔다."
+   ],
+   "examples": [
+    {"ko": "나무꾼이 도끼를 연못에 빠뜨리자 산신령이 나타났다.", "vi": "Chàng tiều phu vừa làm rơi rìu xuống ao thì Sơn thần hiện ra."},
+    {"ko": "호랑이가 나타나자 사람들은 모두 도망쳤다.", "vi": "Hổ vừa xuất hiện thì mọi người đều bỏ chạy."},
+    {"ko": "날이 어두워지자 도깨비들이 하나둘 나왔다.", "vi": "Trời vừa tối thì lũ yêu tinh lần lượt kéo ra."}
+   ]
+  },
+  {
+   "pattern": "V-다(가) 보니까",
+   "meaning": "Cứ ... rồi thì (nhận ra, thành ra) ...",
+   "explanation": "Diễn tả việc người nói làm một hành động liên tục hoặc nhiều lần, rồi nhận ra một điều mới hay một thay đổi. Vế sau là kết quả đã xảy ra, nên ở quá khứ hoặc hiện tại, không dùng mệnh lệnh, rủ rê hay tương lai. So với -다(가) 보면 đã học: -다 보면 nói về kết quả sẽ có nếu cứ tiếp tục, còn -다 보니까 nói về kết quả đã có thật. So với -아/어 보니까: -아/어 보니까 là thử làm rồi phát hiện, còn -다 보니까 nhấn vào quá trình kéo dài.",
+   "rules": [
+    {"condition": "Động từ (có hoặc không có patchim)", "form": "V + -다(가) 보니까", "sample": "읽다 → 읽다 보니까, 듣다 → 듣다가 보니까"},
+    {"condition": "Động từ có patchim ㄹ (giữ nguyên ㄹ)", "form": "V + -다(가) 보니까", "sample": "살다 → 살다 보니까, 만들다 → 만들다 보니까"},
+    {"condition": "Dạng ngắn, hay dùng khi viết", "form": "V + -다 보니", "sample": "걷다 → 걷다 보니"}
+   ],
+   "mistakes": [
+    "Chia quá khứ trước -다 보니까: ❌ 매일 읽었다 보니까 실력이 늘었어요 → ✅ 매일 읽다 보니까 실력이 늘었어요. Thì quá khứ chỉ thể hiện ở vế sau.",
+    "Dùng cho kết quả ở tương lai: ❌ 자꾸 읽다 보니까 쉬워질 거예요 → ✅ 자꾸 읽다 보면 쉬워질 거예요. Kết quả chưa xảy ra thì dùng -다 보면."
+   ],
+   "examples": [
+    {"ko": "할머니의 이야기를 듣다 보니까 벌써 밤이 됐어요.", "vi": "Mải nghe bà kể chuyện, thoắt cái trời đã tối."},
+    {"ko": "매일 동화책을 읽다가 보니까 한국어 실력이 늘었어요.", "vi": "Ngày nào cũng đọc truyện thiếu nhi nên tiếng Hàn của tôi đã khá lên."},
+    {"ko": "걷다 보니까 어느새 집 앞이었어요.", "vi": "Cứ đi bộ mãi, chẳng mấy chốc đã đến trước nhà."}
+   ]
+  },
+  {
+   "pattern": "V/A-(으)ㄴ/는 척하다",
+   "meaning": "Giả vờ ..., làm ra vẻ ...",
+   "explanation": "Diễn tả việc làm ra vẻ như một điều là thật trong khi sự thật không phải vậy. Phần trước 척하다 chia như định ngữ: động từ dùng -는, tính từ dùng -(으)ㄴ, việc đã xong dùng V-(으)ㄴ. Thì của cả câu thể hiện ở 하다: 척했어요, 척하지 마세요. Trong sách vở còn gặp -(으)ㄴ/는 체하다 cùng nghĩa.",
+   "rules": [
+    {"condition": "Động từ, 있다/없다 (hiện tại)", "form": "V + -는 척하다", "sample": "자다 → 자는 척하다, 모르다 → 모르는 척하다"},
+    {"condition": "Động từ (việc đã xong)", "form": "V + -(으)ㄴ 척하다", "sample": "먹다 → 먹은 척하다, 죽다 → 죽은 척하다"},
+    {"condition": "Tính từ", "form": "A + -(으)ㄴ 척하다", "sample": "바쁘다 → 바쁜 척하다, 아프다 → 아픈 척하다"},
+    {"condition": "Danh từ", "form": "N + 인 척하다", "sample": "엄마 → 엄마인 척하다, 학생 → 학생인 척하다"}
+   ],
+   "mistakes": [
+    "Dùng -는 với tính từ: ❌ 바쁘는 척했어요 → ✅ 바쁜 척했어요.",
+    "Chia sai chỗ thì quá khứ: ❌ 어제 동생이 잤는 척해요 → ✅ 어제 동생이 자는 척했어요. Việc giả vờ ở quá khứ thì chia quá khứ ở 하다."
+   ],
+   "examples": [
+    {"ko": "호랑이는 아이들의 엄마인 척했어요.", "vi": "Con hổ giả làm mẹ của bọn trẻ."},
+    {"ko": "동생은 청소하기 싫어서 자는 척했어요.", "vi": "Em tôi không muốn dọn dẹp nên giả vờ ngủ."},
+    {"ko": "힘들면 괜찮은 척하지 말고 말해 주세요.", "vi": "Nếu mệt thì đừng tỏ ra không sao mà hãy nói với tôi."}
+   ]
+  }
  ],
- "dialogue": {"title":"Ở phòng khám","context":"Minh đi khám vì quá mệt mỏi. Bác sĩ Ji-yeon xem kết quả xét nghiệm và tư vấn cho anh.","speakers":{"A":{"name":"Bác sĩ Ji-yeon","nameKo":"지연","gender":"female"},"B":{"name":"Minh","nameKo":"민","gender":"male"}},"lines":[
-  {"speaker":"A","ko":"민 씨, 어디가 불편하세요?","vi":"Anh Minh, anh thấy khó chịu ở đâu?"},
-  {"speaker":"B","ko":"요즘 아침에 일어날 수 없을 정도로 피곤해요.","vi":"Dạo này tôi mệt đến mức sáng không dậy nổi."},
-  {"speaker":"A","ko":"수면 시간은 어떠세요? 식사는 규칙적으로 하세요?","vi":"Thời gian ngủ của anh thế nào? Anh có ăn uống đều đặn không?"},
-  {"speaker":"B","ko":"일이 많아서 하루에 네 시간밖에 못 자요. 점심은 자주 굶고 저녁에 과식해요.","vi":"Nhiều việc nên mỗi ngày tôi chỉ ngủ được bốn tiếng. Trưa tôi hay nhịn rồi tối lại ăn quá nhiều."},
-  {"speaker":"A","ko":"만성 피로예요. 혈압도 조금 높네요. 이렇게 무리하다가는 고혈압이 생길 수 있어요.","vi":"Anh bị mệt mỏi mãn tính. Huyết áp cũng hơi cao. Cứ làm việc quá sức thế này thì có thể bị cao huyết áp đấy."},
-  {"speaker":"B","ko":"약을 먹으면 좋아지나요?","vi":"Uống thuốc thì có đỡ không ạ?"},
-  {"speaker":"A","ko":"약도 도움이 되지만 생활 습관을 바꾸지 않는 한 같은 증상이 다시 나타날 거예요.","vi":"Thuốc cũng có ích, nhưng chừng nào chưa thay đổi thói quen sinh hoạt thì triệu chứng này sẽ lại xuất hiện."},
-  {"speaker":"B","ko":"그럼 무엇부터 바꿔야 하나요?","vi":"Vậy tôi phải thay đổi từ điều gì trước ạ?"},
-  {"speaker":"A","ko":"일곱 시간 이상 주무시고 영양소를 골고루 섭취하세요. 그리고 땀이 조금 날 정도로 매일 걸으세요.","vi":"Anh hãy ngủ trên bảy tiếng và ăn đủ các chất dinh dưỡng. Và mỗi ngày hãy đi bộ đến mức ra mồ hôi nhẹ."},
-  {"speaker":"B","ko":"네, 오늘부터 규칙적으로 생활하겠습니다.","vi":"Vâng, từ hôm nay tôi sẽ sinh hoạt điều độ."}
- ]},
+ "dialogue": {
+  "title": "Truyện Heungbu và Nolbu",
+  "context": "Linh thấy Junho đang chăm chú đọc sách trong quán cà phê. Đó là truyện cổ tích ‘Heungbu và Nolbu’.",
+  "speakers": {
+   "A": {"name": "Linh", "nameKo": "린", "gender": "female"},
+   "B": {"name": "Junho", "nameKo": "준호", "gender": "male"}
+  },
+  "lines": [
+   {"speaker": "A", "ko": "준호 씨, 무슨 책을 그렇게 재미있게 읽어요?", "vi": "Junho, bạn đọc sách gì mà say sưa thế?"},
+   {"speaker": "B", "ko": "조카에게 읽어 줄 옛날이야기책이에요. 읽다 보니까 제가 더 좋아하게 됐어요.", "vi": "Sách truyện cổ tích để đọc cho cháu mình. Cứ đọc mãi thành ra mình còn thích hơn."},
+   {"speaker": "A", "ko": "어떤 이야기예요?", "vi": "Truyện gì vậy?"},
+   {"speaker": "B", "ko": "‘흥부와 놀부’예요. 마음씨 착한 동생 흥부가 제비의 다리를 고쳐 주자 제비가 은혜를 갚으려고 박씨를 가져왔어요.", "vi": "‘Heungbu và Nolbu’. Người em tốt bụng Heungbu vừa chữa lành chân cho chim én thì én mang hạt bầu đến để trả ơn."},
+   {"speaker": "A", "ko": "그 박에서 뭐가 나왔어요?", "vi": "Từ quả bầu đó có gì hiện ra?"},
+   {"speaker": "B", "ko": "보물이 나와서 흥부는 부자가 됐어요. 그 소식을 들은 형 놀부는 제비의 다리를 일부러 부러뜨린 다음에 걱정하는 척하면서 고쳐 줬어요.", "vi": "Châu báu hiện ra nên Heungbu trở nên giàu có. Nghe tin đó, người anh Nolbu cố tình bẻ gãy chân chim én rồi giả vờ lo lắng mà chữa cho nó."},
+   {"speaker": "A", "ko": "욕심 때문에 벌을 받았겠네요.", "vi": "Chắc anh ta bị trừng phạt vì lòng tham nhỉ."},
+   {"speaker": "B", "ko": "맞아요. 놀부의 박에서는 도깨비들이 나타나서 돈을 다 빼앗아 갔어요.", "vi": "Đúng vậy. Từ quả bầu của Nolbu, lũ yêu tinh hiện ra và cướp hết tiền của."},
+   {"speaker": "A", "ko": "베트남에도 욕심 많은 형이 벌을 받는 이야기가 있어요. 교훈이 비슷하네요.", "vi": "Ở Việt Nam cũng có truyện người anh tham lam bị trừng phạt (truyện Cây khế). Bài học giống nhau nhỉ."}
+  ]
+ },
  "exercises": [
-  {"id":"s4u15-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"밥을 먹을 수 ___ 이가 아파요.","sentenceVi":"Tôi đau răng đến mức không ăn cơm được.","options":["없는 한","없는 김에","없을 정도로","없다가는"],"answer":2,"explanation":"Nêu mức độ đau (đến mức không ăn được) → -(으)ㄹ 정도로: 없을 정도로."},
-  {"id":"s4u15-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"담배를 ___ 건강이 좋아지기 어렵습니다.","sentenceVi":"Chừng nào còn chưa bỏ thuốc lá thì sức khỏe khó mà tốt lên.","options":["끊지 않는 한","끊자마자","끊은 덕분에","끊는 김에"],"answer":0,"explanation":"Điều kiện còn giữ nguyên thì kết quả không đổi → -지 않는 한 (chừng nào còn chưa...)."},
-  {"id":"s4u15-e3","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"그렇게 매일 ___ 비만이 될지도 몰라요.","sentenceVi":"Cứ ăn quá nhiều mỗi ngày như thế thì có khi bị béo phì đấy.","options":["과식하려면","과식하다가는","과식하는 대신","과식하느라고"],"answer":1,"explanation":"Cảnh báo hành động tiếp diễn sẽ dẫn đến kết quả xấu → V-다가는: 과식하다가는."},
-  {"id":"s4u15-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"부작용","vi":"tác dụng phụ"},{"ko":"증상","vi":"triệu chứng"},{"ko":"면역력","vi":"sức đề kháng"},{"ko":"예방하다","vi":"phòng ngừa"},{"ko":"해롭다","vi":"có hại"}],"explanation":"부작용 = tác dụng phụ, 증상 = triệu chứng, 면역력 = sức đề kháng, 예방하다 = phòng ngừa, 해롭다 = có hại."},
-  {"id":"s4u15-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"잠이 부족하면 피곤할 뿐만 아니라 건강에도 해롭다. 수면 부족이 계속되면 면역력이 떨어져서 감기에 자주 걸린다. 그런데 침대에 누워서 늦게까지 휴대 전화를 보는 사람이 많다. 휴대 전화의 밝은 빛은 잠을 방해한다. 이 습관을 고치지 않는 한 잘 자기 어렵다. 따라서 자기 한 시간 전에는 휴대 전화를 끄는 것이 좋다. 또한 매일 같은 시간에 자고 일어나는 것도 중요하다.","passageVi":"Thiếu ngủ không chỉ gây mệt mỏi mà còn có hại cho sức khỏe. Nếu tình trạng thiếu ngủ kéo dài, sức đề kháng sẽ giảm nên hay bị cảm. Vậy mà nhiều người nằm trên giường xem điện thoại đến khuya. Ánh sáng mạnh của điện thoại cản trở giấc ngủ. Chừng nào chưa sửa thói quen này thì khó ngủ ngon. Vì vậy nên tắt điện thoại một tiếng trước khi ngủ. Ngoài ra, ngủ và dậy vào cùng một giờ mỗi ngày cũng quan trọng.","question":"이 글에서 잠을 잘 자는 방법으로 소개한 것은 무엇입니까?","options":["자기 전에 밝은 빛을 보는 것","침대에서 휴대 전화를 보는 것","주말에 늦게까지 자는 것","매일 같은 시간에 자고 일어나는 것"],"answer":3,"explanation":"Bài khuyên tắt điện thoại trước khi ngủ một tiếng và “매일 같은 시간에 자고 일어나는 것”. Ánh sáng mạnh và điện thoại lại cản trở giấc ngủ."},
-  {"id":"s4u15-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"우리 아버지는 오랫동안 담배를 피우셨다. 가족이 아무리 말해도 듣지 않으셨다. 그런데 작년에 의사 선생님이 이렇게 담배를 피우다가는 큰 병에 걸릴 수 있다고 하셨다. 그 말에 놀란 아버지는 그날부터 금연을 시작하셨다. 처음에는 잠을 못 주무실 정도로 힘들어하셨다. 하지만 담배 생각이 날 때마다 산책을 하며 참으셨다. 지금은 기침도 안 하시고 전보다 훨씬 건강해지셨다.","passageVi":"Bố tôi hút thuốc suốt thời gian dài. Gia đình có nói thế nào ông cũng không nghe. Nhưng năm ngoái bác sĩ nói cứ hút thuốc thế này thì có thể mắc bệnh nặng. Giật mình vì lời đó, bố tôi cai thuốc ngay từ hôm ấy. Lúc đầu ông khổ sở đến mức không ngủ được. Nhưng mỗi khi thèm thuốc, ông lại đi dạo để kiềm chế. Bây giờ ông không còn ho và khỏe hơn trước nhiều.","question":"Điều gì khiến bố của người viết bắt đầu cai thuốc?","options":["Lời khuyên nhủ của gia đình","Lời cảnh báo của bác sĩ","Giá thuốc lá quá đắt","Vì ông không ngủ được"],"answer":1,"explanation":"Bác sĩ cảnh báo có thể mắc bệnh nặng và “그 말에 놀란 아버지는 그날부터 금연을 시작하셨다”. Lời gia đình thì ông không nghe; mất ngủ là chuyện sau khi cai."},
-  {"id":"s4u15-e7","type":"listen-choice","skill":"listening","prompt":"Nghe lời dược sĩ và cho biết điều không được làm.","audio":"이 약은 하루에 세 번, 식사 후에 드세요. 졸릴 수 있으니까 약을 드시고 운전하지 마세요.","voice":"female","options":["Uống thuốc sau bữa ăn","Uống ba lần một ngày","Lái xe sau khi uống thuốc"],"answer":2,"explanation":"“약을 드시고 운전하지 마세요” = uống thuốc xong đừng lái xe, vì có thể buồn ngủ."},
-  {"id":"s4u15-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói đã thay đổi thói quen gì.","audio":"예전에는 밤늦게 라면을 자주 먹었는데 요즘은 저녁 여덟 시 이후에 아무것도 안 먹어요. 그랬더니 몸이 가벼워졌어요.","voice":"male","options":["Không ăn gì sau 8 giờ tối","Ăn tối lúc 8 giờ","Bỏ bữa sáng","Ăn mì gói vào buổi tối"],"answer":0,"explanation":"“저녁 여덟 시 이후에 아무것도 안 먹어요” = sau 8 giờ tối không ăn gì. Ăn mì khuya là thói quen trước đây (예전에는)."},
-  {"id":"s4u15-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"이렇게 무리하다가는 병이 날 거예요.","voice":"female","words":["이렇게","무리하다가는","병이","날","거예요."],"translation":"Cứ làm quá sức thế này thì sẽ đổ bệnh đấy.","explanation":"이렇게 V-다가는 (cứ... thế này thì) đứng trước, kết quả xấu 병이 날 거예요 đứng sau."},
-  {"id":"s4u15-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"어젯밤에는 눈물이 날 정도로 머리가 아팠어요.","voice":"male","words":["어젯밤에는","눈물이","날","정도로","머리가","아팠어요."],"translation":"Đêm qua tôi đau đầu đến mức chảy nước mắt.","explanation":"눈물이 날 정도로 (đến mức chảy nước mắt) là thước đo mức độ, đứng trước trạng thái chính 머리가 아팠어요."}
+  {"id": "s4u15-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "나무꾼이 문을 ___ 호랑이가 나타났다.", "sentenceVi": "Tiều phu vừa mở cửa thì con hổ xuất hiện.", "options": ["열었자", "열려고", "열자", "열든지"], "answer": 2, "explanation": "Việc sau xảy ra ngay khi việc trước kết thúc → V-자: 열자. Không chia quá khứ trước -자."},
+  {"id": "s4u15-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "매일 옛날이야기를 ___ 한국 문화를 잘 알게 됐어요.", "sentenceVi": "Ngày nào cũng đọc truyện cổ tích, thành ra tôi đã hiểu rõ văn hóa Hàn Quốc.", "options": ["읽다 보니까", "읽다 보면", "읽었다 보니까", "읽을까 봐"], "answer": 0, "explanation": "Kết quả đã có thật (알게 됐어요) → -다 보니까. -다 보면 chỉ nói về kết quả sẽ có; trước -다 보니까 không chia quá khứ."},
+  {"id": "s4u15-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "토끼는 호랑이를 속이려고 ___ 척했다.", "sentenceVi": "Con thỏ giả vờ ốm để lừa con hổ.", "options": ["아프는", "아픈", "아플", "아프게"], "answer": 1, "explanation": "아프다 là tính từ → A-(으)ㄴ 척하다: 아픈 척했다."},
+  {"id": "s4u15-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "나무꾼", "vi": "tiều phu"}, {"ko": "도깨비", "vi": "yêu tinh"}, {"ko": "제비", "vi": "chim én"}, {"ko": "은혜", "vi": "ân huệ, ơn"}, {"ko": "욕심", "vi": "lòng tham"}], "explanation": "나무꾼 (người đốn củi), 도깨비 (yêu tinh), 제비 (chim én), 은혜 (ân huệ), 욕심 (lòng tham)."},
+  {"id": "s4u15-e5", "type": "reading", "skill": "reading", "prompt": "Đọc truyện và trả lời câu hỏi.", "passage": "옛날에 가난한 나무꾼이 살았다. 어느 날 나무꾼은 도끼를 연못에 빠뜨렸다. 나무꾼이 울자 산신령이 나타나서 금도끼를 보여 줬다. 산신령은 이것이 나무꾼의 도끼냐고 물었다. 나무꾼은 자기 도끼는 오래된 도끼라고 솔직하게 말했다. 산신령은 그 말을 듣고 금도끼까지 선물로 줬다. 이 소식을 들은 이웃 남자도 연못에 가서 금도끼가 자기 것인 척했다. 그러나 산신령은 화를 내고 사라졌다.", "passageVi": "Ngày xưa có một chàng tiều phu nghèo. Một hôm, chàng làm rơi chiếc rìu xuống ao. Chàng vừa khóc thì Sơn thần hiện ra và cho xem một chiếc rìu vàng. Sơn thần hỏi đây có phải rìu của chàng không. Chàng thành thật nói rìu của mình là chiếc rìu cũ. Nghe vậy, Sơn thần tặng luôn cả chiếc rìu vàng. Người đàn ông hàng xóm nghe tin cũng ra ao và giả vờ chiếc rìu vàng là của mình. Nhưng Sơn thần nổi giận rồi biến mất.", "question": "Vì sao tiều phu được tặng rìu vàng?", "options": ["Vì chàng nghèo nhất làng", "Vì chàng đã cứu Sơn thần", "Vì chàng làm việc chăm chỉ", "Vì chàng đã nói thật"], "answer": 3, "explanation": "“솔직하게 말했다. 산신령은 그 말을 듣고 금도끼까지 선물로 줬다” → được thưởng vì thành thật, trái với người hàng xóm giả vờ."},
+  {"id": "s4u15-e6", "type": "reading", "skill": "reading", "prompt": "Đọc truyện và trả lời câu hỏi.", "passage": "어느 겨울밤, 배고픈 호랑이가 마을에 내려왔다. 한 집에서 아이가 큰 소리로 울고 있었다. 엄마가 밖에 호랑이가 왔다고 했지만 아이는 계속 울었다. 그런데 엄마가 곶감을 주겠다고 하자 아이는 바로 조용해졌다. 밖에서 듣고 있던 호랑이는 곶감이 무엇인지 몰랐다. 그래서 곶감이 자기보다 더 무서운 동물인 줄 알았다. 호랑이는 깜짝 놀라서 산으로 도망쳤다.", "passageVi": "Một đêm mùa đông, con hổ đói xuống làng. Trong một ngôi nhà có đứa bé đang khóc to. Người mẹ bảo bên ngoài có hổ đến nhưng đứa bé vẫn khóc. Thế mà mẹ vừa nói sẽ cho hồng khô thì đứa bé im ngay. Con hổ đang nghe ở bên ngoài không biết hồng khô là gì. Vì thế nó tưởng hồng khô là con vật còn đáng sợ hơn mình. Con hổ hoảng hốt chạy trốn lên núi.", "question": "Vì sao con hổ bỏ chạy?", "options": ["Vì tiếng khóc của đứa bé quá to", "Vì nó tưởng hồng khô là con vật đáng sợ hơn mình", "Vì người mẹ cầm gậy chạy ra", "Vì nó không thích ăn hồng khô"], "answer": 1, "explanation": "“곶감이 자기보다 더 무서운 동물인 줄 알았다” → hiểu lầm hồng khô là con vật đáng sợ hơn."},
+  {"id": "s4u15-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "동생은 제가 방에 들어가자 자는 척했어요.", "voice": "female", "options": ["Tôi vừa vào phòng thì em tôi giả vờ ngủ.", "Tôi vừa vào phòng thì em tôi thức dậy.", "Em tôi ngủ say nên không biết tôi vào phòng.", "Tôi giả vờ ngủ khi em tôi vào phòng."], "answer": 0, "explanation": "들어가자 = vừa vào thì; 자는 척했어요 = giả vờ ngủ, chủ ngữ là 동생."},
+  {"id": "s4u15-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "친구와 이야기를 하다 보니까 벌써 열두 시가 됐어요.", "voice": "male", "options": ["Tôi hẹn nói chuyện với bạn lúc 12 giờ.", "Tôi đã nói chuyện với bạn suốt 12 tiếng.", "Đến 12 giờ tôi mới bắt đầu nói chuyện với bạn.", "Mải nói chuyện với bạn, thoắt cái đã 12 giờ."], "answer": 3, "explanation": "이야기를 하다 보니까 = cứ mải nói chuyện rồi; 벌써 열두 시가 됐어요 = đã 12 giờ rồi."},
+  {"id": "s4u15-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "호랑이가 나타나자 아이들은 산으로 도망쳤다.", "voice": "male", "words": ["호랑이가", "나타나자", "아이들은", "산으로", "도망쳤다."], "translation": "Con hổ vừa xuất hiện thì bọn trẻ chạy trốn lên núi.", "explanation": "나타나다 → 나타나자: việc sau xảy ra ngay sau việc trước."},
+  {"id": "s4u15-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "길을 걷다 보니까 어느새 바닷가에 도착했어요.", "voice": "female", "words": ["길을", "걷다", "보니까", "어느새", "바닷가에", "도착했어요."], "translation": "Cứ đi bộ mãi, chẳng mấy chốc tôi đã đến bờ biển.", "explanation": "걷다 → 걷다 보니까 (giữ ㄷ vì -다 bắt đầu bằng phụ âm)."}
  ]
 }

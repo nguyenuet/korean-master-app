@@ -1,86 +1,116 @@
 {
  "vocab": [
-  {"ko":"인공지능","vi":"trí tuệ nhân tạo (AI)","roman":"ingongjineung","note":"Gốc Hán: 인공 = nhân công (do người làm ra), 지능 = trí năng.","example":"인공지능이 외국어를 바로 번역해 준다.","exampleVi":"Trí tuệ nhân tạo dịch ngoại ngữ ngay lập tức cho ta."},
-  {"ko":"첨단 기술","vi":"công nghệ tiên tiến, công nghệ cao","roman":"cheomdan gisul","note":"기술 = kỹ thuật.","example":"이 병원은 첨단 기술로 환자를 치료한다.","exampleVi":"Bệnh viện này điều trị bệnh nhân bằng công nghệ tiên tiến."},
-  {"ko":"개발하다","vi":"phát triển, nghiên cứu tạo ra (sản phẩm, công nghệ)","roman":"gaebalhada","note":"Gốc Hán: 개발 = khai phát.","example":"우리 회사는 새로운 앱을 개발하고 있다.","exampleVi":"Công ty chúng tôi đang phát triển một ứng dụng mới."},
-  {"ko":"발명하다","vi":"phát minh","roman":"balmyeonghada","note":"발명 = phát minh.","example":"그는 새로운 기계를 발명해서 상을 받았다.","exampleVi":"Anh ấy phát minh ra một loại máy mới và được nhận giải thưởng."},
-  {"ko":"기능","vi":"chức năng, tính năng","roman":"gineung","example":"이 시계에는 잠을 확인하는 기능도 있다.","exampleVi":"Chiếc đồng hồ này có cả tính năng theo dõi giấc ngủ."},
-  {"ko":"로봇","vi":"rô-bốt","roman":"robot","example":"이 식당에서는 로봇이 음식을 가져다준다.","exampleVi":"Ở nhà hàng này, rô-bốt mang đồ ăn ra cho khách."},
-  {"ko":"자율 주행","vi":"tự lái, lái tự động","roman":"jayul juhaeng","note":"Hay dùng: 자율 주행 자동차 (ô tô tự lái).","example":"자율 주행 자동차가 도로를 달리고 있다.","exampleVi":"Ô tô tự lái đang chạy trên đường."},
-  {"ko":"자동화하다","vi":"tự động hóa","roman":"jadonghwahada","note":"자동화 = tự động hóa.","example":"이 공장은 모든 과정을 자동화했다.","exampleVi":"Nhà máy này đã tự động hóa toàn bộ quy trình."},
-  {"ko":"실험","vi":"thí nghiệm","roman":"silheom","note":"Gốc Hán: thực nghiệm. Hay dùng: 실험을 하다.","example":"학생들이 과학 시간에 실험을 하고 있다.","exampleVi":"Học sinh đang làm thí nghiệm trong giờ khoa học."},
-  {"ko":"연구원","vi":"nhà nghiên cứu, nghiên cứu viên","roman":"yeonguwon","note":"연구원 = nghiên cứu viên.","example":"제 꿈은 로봇을 만드는 연구원이 되는 거예요.","exampleVi":"Ước mơ của tôi là trở thành nhà nghiên cứu chế tạo rô-bốt."},
-  {"ko":"원리","vi":"nguyên lý","roman":"wolli","note":"Phát âm [월리]: ㄴ + ㄹ → ㄹㄹ.","example":"선생님이 비행기가 나는 원리를 설명해 주셨다.","exampleVi":"Thầy giáo đã giải thích nguyên lý bay của máy bay."},
-  {"ko":"우주","vi":"vũ trụ","roman":"uju","example":"언젠가 우주를 여행해 보고 싶다.","exampleVi":"Tôi muốn một ngày nào đó được du lịch vũ trụ."},
-  {"ko":"대체하다","vi":"thay thế","roman":"daechehada","note":"Hay dùng: N을/를 대체하다.","example":"기계가 사람의 일을 모두 대체할 수는 없다.","exampleVi":"Máy móc không thể thay thế toàn bộ công việc của con người."},
-  {"ko":"의존하다","vi":"phụ thuộc, dựa dẫm","roman":"uijonhada","note":"Dùng với 에/에게: N에 의존하다.","example":"현대인은 휴대 전화에 너무 의존한다.","exampleVi":"Con người hiện đại quá phụ thuộc vào điện thoại di động."},
-  {"ko":"효율적이다","vi":"hiệu quả, có hiệu suất cao","roman":"hyoyuljeogida","note":"Phát âm [효율쩌기다].","example":"이 방법이 시간을 아낄 수 있어서 더 효율적이다.","exampleVi":"Cách này tiết kiệm được thời gian nên hiệu quả hơn."},
-  {"ko":"한계","vi":"giới hạn, hạn chế","roman":"hangye","note":"한계 = hạn giới.","example":"기술이 발전했지만 아직 한계가 있다.","exampleVi":"Công nghệ đã phát triển nhưng vẫn còn hạn chế."},
-  {"ko":"악용되다","vi":"bị lợi dụng vào việc xấu","roman":"agyongdoeda","note":"악용 = ác dụng; phát âm [아굥되다].","example":"개인 정보가 범죄에 악용되었다.","exampleVi":"Thông tin cá nhân đã bị lợi dụng để phạm tội."},
-  {"ko":"상상하다","vi":"tưởng tượng","roman":"sangsanghada","note":"상상 = tưởng tượng.","example":"백 년 후의 세계를 상상해 보세요.","exampleVi":"Bạn hãy thử tưởng tượng thế giới một trăm năm sau."}
+  {"ko": "청혼하다", "vi": "cầu hôn", "roman": "cheonghonhada", "note": "Hanja 請婚 = thỉnh hôn. 프러포즈하다 cũng hay dùng.", "example": "남자 친구가 바닷가에서 청혼했어요.", "exampleVi": "Bạn trai đã cầu hôn tôi ở bờ biển."},
+  {"ko": "상견례", "vi": "buổi gặp mặt hai gia đình trước khi cưới", "roman": "sanggyeonnye", "note": "[상견녜]. Tương tự lễ dạm ngõ ở Việt Nam.", "example": "다음 주에 양쪽 부모님이 만나는 상견례를 해요.", "exampleVi": "Tuần sau có buổi gặp mặt cha mẹ hai bên."},
+  {"ko": "예식장", "vi": "nhà hàng, trung tâm tổ chức lễ cưới", "roman": "yesikjang", "note": "[예식짱]", "example": "봄에는 예식장을 예약하기가 어려워요.", "exampleVi": "Mùa xuân khó đặt được nơi tổ chức cưới."},
+  {"ko": "청첩장", "vi": "thiệp cưới", "roman": "cheongcheopjang", "note": "[청첩짱]", "example": "친구에게 청첩장을 받았어요.", "exampleVi": "Tôi nhận được thiệp cưới của bạn."},
+  {"ko": "신랑", "vi": "chú rể", "roman": "sillang", "note": "[실랑]. Hanja 新郞 = tân lang.", "example": "신랑이 긴장해서 땀을 흘렸어요.", "exampleVi": "Chú rể hồi hộp đến toát mồ hôi."},
+  {"ko": "신부", "vi": "cô dâu", "roman": "sinbu", "note": "Hanja 新婦 = tân phụ.", "example": "하얀 드레스를 입은 신부가 정말 예뻤어요.", "exampleVi": "Cô dâu mặc váy trắng thật đẹp."},
+  {"ko": "하객", "vi": "khách dự cưới", "roman": "hagaek", "note": "Hanja 賀客 = hạ khách (khách đến chúc mừng).", "example": "결혼식에 하객이 많이 왔어요.", "exampleVi": "Có rất nhiều khách đến dự đám cưới."},
+  {"ko": "축의금", "vi": "tiền mừng cưới", "roman": "chuguigeum", "note": "[추긔금], thường nghe [추기금].", "example": "축의금은 봉투에 넣어서 내요.", "exampleVi": "Tiền mừng cưới thì bỏ vào phong bì rồi đưa."},
+  {"ko": "주례", "vi": "việc chủ trì hôn lễ; người chủ hôn", "roman": "jurye", "note": "주례 없는 결혼식: đám cưới không có người chủ hôn.", "example": "대학교 때 교수님이 주례를 해 주셨어요.", "exampleVi": "Giáo sư thời đại học đã chủ trì hôn lễ cho chúng tôi."},
+  {"ko": "신혼여행", "vi": "tuần trăng mật", "roman": "sinhonnyeohaeng", "note": "[신혼녀행] – thêm âm ㄴ.", "example": "신혼여행은 다낭으로 가려고 해요.", "exampleVi": "Chúng tôi định đi trăng mật ở Đà Nẵng."},
+  {"ko": "신혼부부", "vi": "vợ chồng mới cưới", "roman": "sinhonbubu", "note": "Hanja 新婚夫婦 = tân hôn phu phụ.", "example": "옆집에 신혼부부가 이사 왔어요.", "exampleVi": "Vợ chồng mới cưới chuyển đến nhà bên cạnh."},
+  {"ko": "배우자", "vi": "bạn đời, vợ hoặc chồng", "roman": "baeuja", "example": "배우자를 고를 때 성격이 가장 중요해요.", "exampleVi": "Khi chọn bạn đời, tính cách là quan trọng nhất."},
+  {"ko": "조건", "vi": "điều kiện", "roman": "jogeon", "note": "[조껀]. Hanja 條件 = điều kiện.", "example": "결혼할 때 조건만 보면 안 돼요.", "exampleVi": "Khi kết hôn không được chỉ nhìn vào điều kiện."},
+  {"ko": "중매", "vi": "mai mối", "roman": "jungmae", "note": "중매결혼: cưới qua mai mối; 연애결혼: yêu rồi cưới.", "example": "우리 부모님은 중매로 만나셨어요.", "exampleVi": "Bố mẹ tôi gặp nhau qua mai mối."},
+  {"ko": "인연", "vi": "duyên, nhân duyên", "roman": "inyeon", "note": "[이년]. Hanja 因緣 = nhân duyên.", "example": "우리가 만난 것도 인연이에요.", "exampleVi": "Chúng ta gặp nhau cũng là cái duyên."},
+  {"ko": "미혼", "vi": "chưa kết hôn", "roman": "mihon", "note": "Hanja 未婚 = vị hôn. Trái nghĩa: 기혼.", "example": "제 친구들은 아직 다 미혼이에요.", "exampleVi": "Bạn bè tôi vẫn đều chưa kết hôn."},
+  {"ko": "독신", "vi": "sống độc thân", "roman": "doksin", "note": "[독씬]. Hanja 獨身 = độc thân.", "example": "이모는 독신으로 살고 있어요.", "exampleVi": "Dì tôi đang sống độc thân."},
+  {"ko": "맞벌이", "vi": "việc hai vợ chồng cùng đi làm", "roman": "matbeori", "note": "[맏뻐리]. 맞벌이 부부: vợ chồng cùng đi làm.", "example": "우리는 맞벌이를 해서 집안일을 나눠서 해요.", "exampleVi": "Vợ chồng tôi đều đi làm nên chia nhau việc nhà."}
  ],
  "grammar": [
-  {"pattern":"V-(으)ㅁ으로써, N(으)로써","meaning":"Bằng việc..., bằng cách...; bằng N","explanation":"Diễn tả phương pháp, phương tiện hoặc công cụ để đạt được kết quả ở vế sau. Đây là cách nói trang trọng, thường gặp trong bài viết, bài phát biểu, tin tức. Vế trước là hành động cụ thể, vế sau là kết quả hay mục đích đạt được nhờ hành động đó. Trước -(으)ㅁ으로써 không chia thì quá khứ khi chỉ nói về cách làm. Cần phân biệt với N(으)로서 (với tư cách là): (으)로써 nói về phương tiện, còn (으)로서 nói về tư cách, vai trò của người.","rules":[
-    {"condition":"Thân động từ kết thúc bằng nguyên âm","form":"V + ㅁ으로써","sample":"개발하다 → 개발함으로써, 줄이다 → 줄임으로써"},
-    {"condition":"Thân động từ có patchim (trừ ㄹ)","form":"V + 음으로써","sample":"읽다 → 읽음으로써, 듣다 → 들음으로써, 돕다 → 도움으로써"},
-    {"condition":"Thân động từ có patchim ㄹ (giữ nguyên ㄹ)","form":"V + ㅁ으로써","sample":"만들다 → 만듦으로써"},
-    {"condition":"Danh từ: có patchim (trừ ㄹ) / không có patchim hoặc patchim ㄹ","form":"N + 으로써 / N + 로써","sample":"노력 → 노력으로써, 대화 → 대화로써, 말 → 말로써"}
-   ],"mistakes":[
-    "Nhầm với (으)로서: ❌ 대화로서 문제를 해결했다. → ✅ 대화로써 문제를 해결했다. (Đối thoại là phương tiện, không phải tư cách.)",
-    "Quên danh từ hóa động từ: ❌ 로봇을 개발하로써 → ✅ 로봇을 개발함으로써.",
-    "Bỏ mất ㄹ của thân từ: ❌ 앱을 만듬으로써 → ✅ 앱을 만듦으로써. (Thân từ có ㄹ thì giữ ㄹ và thêm ㅁ.)"
-   ],"examples":[
-    {"ko":"그 회사는 공장을 자동화함으로써 생산 비용을 줄였다.","vi":"Công ty đó đã giảm chi phí sản xuất bằng việc tự động hóa nhà máy."},
-    {"ko":"매일 신문을 읽음으로써 어휘력을 키울 수 있다.","vi":"Có thể nâng cao vốn từ bằng cách đọc báo mỗi ngày."},
-    {"ko":"두 나라는 대화로써 문제를 해결하기로 했다.","vi":"Hai nước đã quyết định giải quyết vấn đề bằng đối thoại."}
-   ]},
-  {"pattern":"V/A-(으)ㄹ지도 모르다","meaning":"Có thể là..., biết đâu lại...","explanation":"Diễn tả phỏng đoán về một khả năng không chắc chắn: người nói nghĩ việc đó có thể xảy ra dù khả năng không cao. Mức độ chắc chắn thấp hơn -(으)ㄹ 것 같다. Khi nói thường dùng ở dạng -(으)ㄹ지도 몰라요, khi viết là -(으)ㄹ지도 모른다. Chuyện đã xảy ra thì dùng -았/었을지도 모르다. Khác với -(으)ㄹ지 모르겠다 (không biết liệu... có... không), mẫu này nhấn mạnh rằng khả năng đó có tồn tại.","rules":[
-    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ지도 모르다","sample":"오다 → 올지도 몰라요, 살다 → 살지도 몰라요"},
-    {"condition":"Thân từ có patchim","form":"V/A + 을지도 모르다","sample":"없다 → 없을지도 몰라요, 어렵다 → 어려울지도 몰라요"},
-    {"condition":"Phỏng đoán về quá khứ","form":"V/A + 았/었을지도 모르다","sample":"도착하다 → 도착했을지도 몰라요"},
-    {"condition":"Danh từ","form":"N + 일지도 모르다","sample":"거짓말 → 거짓말일지도 몰라요"}
-   ],"mistakes":[
-    "Dùng cho việc chắc chắn: ❌ 내일은 토요일일지도 몰라요. (khi đã biết rõ) → ✅ 내일은 토요일이에요. Mẫu này chỉ dùng khi không chắc.",
-    "Chia thì quá khứ sai chỗ: ❌ 벌써 갈지도 몰랐어요. → ✅ 벌써 갔을지도 몰라요. (Biết đâu đã đi rồi: phần quá khứ nằm trước -을지도.)"
-   ],"examples":[
-    {"ko":"미래에는 로봇이 요리를 다 해 줄지도 몰라요.","vi":"Trong tương lai, biết đâu rô-bốt sẽ nấu nướng hết cho chúng ta."},
-    {"ko":"길이 막혀서 늦을지도 모르니까 일찍 출발하세요.","vi":"Đường tắc nên có thể sẽ muộn, anh hãy xuất phát sớm."},
-    {"ko":"그 소문은 사실이 아닐지도 모른다.","vi":"Tin đồn đó có thể không phải là sự thật."}
-   ]},
-  {"pattern":"V-는 이상","meaning":"Một khi đã..., đã... thì","explanation":"Diễn tả rằng vì vế trước đã là sự thật hoặc điều đã quyết định nên đương nhiên phải làm, phải chấp nhận vế sau. Vế sau thường là nghĩa vụ, quyết tâm hay điều tất yếu: -아/어야 하다, -(으)ㄹ 수밖에 없다, -(으)ㄹ 수 없다, -겠다. Không dùng vế sau để kể một việc đơn thuần đã xảy ra. So với -(으)니까 chỉ nêu lý do bình thường, -는 이상 có sắc thái mạnh: “đã đến mức ấy thì không thể khác được”.","rules":[
-    {"condition":"Động từ, việc đang diễn ra hoặc mang tính lặp lại","form":"V + 는 이상","sample":"살다 → 사는 이상, 사용하다 → 사용하는 이상"},
-    {"condition":"Động từ, việc đã xảy ra hoặc đã quyết định","form":"V + (으)ㄴ 이상","sample":"시작하다 → 시작한 이상, 먹다 → 먹은 이상"},
-    {"condition":"Danh từ","form":"N + 인 이상","sample":"학생 → 학생인 이상"}
-   ],"mistakes":[
-    "Vế sau chỉ kể lại sự việc: ❌ 약속한 이상 어제 만났어요. → ✅ 약속한 이상 꼭 만나야 해요. (Vế sau phải là nghĩa vụ, quyết tâm hoặc điều tất yếu.)",
-    "Chọn sai định ngữ cho việc đã xảy ra: ❌ 일을 시작하는 이상 끝까지 하겠습니다. (việc đã bắt đầu rồi) → ✅ 일을 시작한 이상 끝까지 하겠습니다."
-   ],"examples":[
-    {"ko":"약속을 한 이상 꼭 지켜야 한다.","vi":"Một khi đã hứa thì nhất định phải giữ lời."},
-    {"ko":"한국에서 사는 이상 한국 문화를 이해해야 해요.","vi":"Đã sống ở Hàn Quốc thì phải hiểu văn hóa Hàn Quốc."},
-    {"ko":"이 일을 맡은 이상 최선을 다하겠습니다.","vi":"Một khi đã nhận việc này, tôi sẽ cố gắng hết sức."}
-   ]}
+  {
+   "pattern": "V/A-다면",
+   "meaning": "Nếu như ..., giả sử ...",
+   "explanation": "Dùng để đặt giả thiết về một việc khó xảy ra, chưa chắc chắn hoặc trái với thực tế. Vế sau hay có -(으)ㄹ 거예요, -고 싶다, -겠-. Với điều kiện bình thường, chắc sẽ xảy ra thì dùng -(으)면: 봄이 오면 꽃이 펴요. Có thể thêm 만약(에) ở đầu câu để nhấn mạnh ý giả định. Cách chia giống câu gián tiếp -다고 하다.",
+   "rules": [
+    {"condition": "Động từ", "form": "V + -ㄴ다면 (không patchim, ㄹ) / -는다면 (có patchim)", "sample": "결혼하다 → 결혼한다면, 살다 → 산다면, 받다 → 받는다면"},
+    {"condition": "Tính từ, 있다/없다", "form": "A + -다면", "sample": "좋다 → 좋다면, 있다 → 있다면"},
+    {"condition": "Quá khứ", "form": "V/A + -았/었다면", "sample": "알다 → 알았다면, 하다 → 했다면"},
+    {"condition": "Danh từ", "form": "N + 이라면 / 라면", "sample": "신랑 → 신랑이라면, 부자 → 부자라면"}
+   ],
+   "mistakes": [
+    "❌ 내년에 결혼하다면 → ✅ 내년에 결혼한다면. (Động từ phải có -ㄴ/는다면.)",
+    "❌ 제가 부자이다면 → ✅ 제가 부자라면. (Danh từ dùng (이)라면.)",
+    "❌ 수업이 끝난다면 전화하세요. → ✅ 수업이 끝나면 전화하세요. (Việc chắc chắn xảy ra thì dùng -(으)면.)"
+   ],
+   "examples": [
+    {"ko": "만약 결혼한다면 바닷가에서 결혼식을 하고 싶어요.", "vi": "Nếu như kết hôn, tôi muốn tổ chức đám cưới ở bờ biển."},
+    {"ko": "제가 신부라면 작은 결혼식을 할 거예요.", "vi": "Nếu tôi là cô dâu, tôi sẽ tổ chức một đám cưới nhỏ."},
+    {"ko": "다시 태어난다면 가수가 되고 싶어요.", "vi": "Nếu được sinh ra lần nữa, tôi muốn làm ca sĩ."}
+   ]
+  },
+  {
+   "pattern": "V/A-(으)ㄹ 텐데",
+   "meaning": "Chắc là ... (nên, vậy mà); có lẽ ... đấy",
+   "explanation": "Nêu phỏng đoán của người nói làm bối cảnh cho vế sau. Vế sau thường là lời khuyên, đề nghị, câu hỏi, lo lắng hoặc điều trái với phỏng đoán. Đứng cuối câu có -(으)ㄹ 텐데요. So với -(으)ㄹ 테니까 đã học: -(으)ㄹ 테니까 đưa phỏng đoán làm lý do chắc chắn cho lời khuyên, và còn có nghĩa ý định “tôi sẽ”; -(으)ㄹ 텐데 nhẹ nhàng hơn, chỉ nêu bối cảnh và có thể nối với ý trái ngược.",
+   "rules": [
+    {"condition": "Động từ/tính từ có patchim", "form": "V/A + -을 텐데", "sample": "많다 → 많을 텐데, 읽다 → 읽을 텐데"},
+    {"condition": "Không có patchim hoặc có patchim ㄹ", "form": "V/A + -ㄹ 텐데", "sample": "바쁘다 → 바쁠 텐데, 힘들다 → 힘들 텐데"},
+    {"condition": "Quá khứ", "form": "V/A + -았/었을 텐데", "sample": "도착하다 → 도착했을 텐데"},
+    {"condition": "Danh từ", "form": "N + 일 텐데", "sample": "휴가 → 휴가일 텐데"}
+   ],
+   "mistakes": [
+    "Viết liền hoặc sai chính tả: ❌ 바쁠텐데, 바쁠 탠데 → ✅ 바쁠 텐데.",
+    "Dùng cho ý định của mình: ❌ 제가 할 텐데 쉬세요 → ✅ 제가 할 테니까 쉬세요. -(으)ㄹ 텐데 chỉ là phỏng đoán."
+   ],
+   "examples": [
+    {"ko": "결혼 준비로 바쁘실 텐데 와 주셔서 감사합니다.", "vi": "Chắc anh đang bận chuẩn bị cưới mà vẫn đến, cảm ơn anh."},
+    {"ko": "지금쯤 결혼식이 끝났을 텐데 왜 연락이 없을까요?", "vi": "Giờ này chắc lễ cưới xong rồi, sao không thấy liên lạc gì nhỉ?"},
+    {"ko": "주말에는 예식장이 복잡할 텐데 일찍 가세요.", "vi": "Cuối tuần chỗ tổ chức cưới chắc sẽ đông đấy, anh đi sớm nhé."}
+   ]
+  },
+  {
+   "pattern": "V/A-(으)ㄹ까 봐(서)",
+   "meaning": "Vì sợ rằng ..., vì lo rằng ...",
+   "explanation": "Người nói lo một việc không mong muốn có thể xảy ra, nên đã làm (hoặc không làm) điều gì đó, hoặc có cảm xúc như 걱정되다, 불안하다. Vế sau thường là việc đã làm hoặc đang làm; không dùng mệnh lệnh, rủ rê. Khi muốn dặn dò người khác thì dùng -(으)ㄹ 테니까: 비가 올 테니까 우산을 가져가세요. Nếu lo về một việc có thể đã xảy ra thì dùng -았/었을까 봐. Trong khẩu ngữ thường bỏ 서.",
+   "rules": [
+    {"condition": "Không có patchim hoặc có patchim ㄹ (bỏ ㄹ)", "form": "V/A + -ㄹ까 봐", "sample": "비싸다 → 비쌀까 봐, 힘들다 → 힘들까 봐"},
+    {"condition": "Có patchim", "form": "V/A + -을까 봐", "sample": "늦다 → 늦을까 봐, 없다 → 없을까 봐"},
+    {"condition": "Bất quy tắc ㅂ, ㄷ", "form": "-울까 봐 / -을까 봐", "sample": "어렵다 → 어려울까 봐, 듣다 → 들을까 봐"},
+    {"condition": "Lo về việc đã xảy ra", "form": "V/A + -았/었을까 봐", "sample": "실수하다 → 실수했을까 봐, 떠나다 → 떠났을까 봐"}
+   ],
+   "mistakes": [
+    "❌ 비가 올까 봐 우산을 가져가세요. → ✅ 비가 올 테니까 우산을 가져가세요. (Vế sau không dùng mệnh lệnh.)",
+    "❌ 준비가 어렵을까 봐 → ✅ 준비가 어려울까 봐. (어렵다 là bất quy tắc ㅂ.)",
+    "❌ 시험에 합격할까 봐 열심히 공부해요. → ✅ 시험에 떨어질까 봐 열심히 공부해요. (Vế trước phải là điều người nói sợ xảy ra.)"
+   ],
+   "examples": [
+    {"ko": "길이 막힐까 봐 일찍 출발했어요.", "vi": "Vì sợ tắc đường nên tôi đã xuất phát sớm."},
+    {"ko": "부모님이 반대하실까 봐서 아직 말씀을 못 드렸어요.", "vi": "Sợ bố mẹ phản đối nên tôi vẫn chưa thưa chuyện được."},
+    {"ko": "결혼식에서 실수했을까 봐 걱정돼요.", "vi": "Tôi lo là mình đã mắc lỗi trong lễ cưới."}
+   ]
+  }
  ],
- "dialogue": {"title":"Ở triển lãm khoa học công nghệ","context":"Hương và Jun-ho đi xem triển lãm khoa học công nghệ. Hai người nói chuyện về những thứ vừa xem.","speakers":{"A":{"name":"Hương","nameKo":"흐엉","gender":"female"},"B":{"name":"Jun-ho","nameKo":"준호","gender":"male"}},"lines":[
-  {"speaker":"B","ko":"흐엉 씨, 오늘 본 것 중에서 뭐가 제일 기억에 남아요?","vi":"Hương này, trong những thứ xem hôm nay, bạn nhớ nhất cái gì?"},
-  {"speaker":"A","ko":"자율 주행 버스요. 운전기사 없이 달리는 버스는 상상도 못 했어요.","vi":"Xe buýt tự lái. Tôi chưa từng tưởng tượng ra xe buýt chạy mà không có tài xế."},
-  {"speaker":"B","ko":"연구원이 그러는데 인공지능이 도로 상황을 빨리 파악함으로써 사고를 줄일 수 있대요.","vi":"Nhà nghiên cứu bảo rằng trí tuệ nhân tạo có thể giảm tai nạn bằng việc nắm bắt nhanh tình hình trên đường."},
-  {"speaker":"A","ko":"좋은 기술이지만 앞으로 로봇이 사람의 일을 많이 대체할지도 몰라요.","vi":"Công nghệ thì tốt nhưng biết đâu sau này rô-bốt sẽ thay thế nhiều công việc của con người."},
-  {"speaker":"B","ko":"그럴지도 모르지요. 하지만 새로운 직업도 많이 생길 거예요.","vi":"Cũng có thể lắm. Nhưng cũng sẽ có nhiều nghề mới xuất hiện."},
-  {"speaker":"A","ko":"저는 개인 정보가 악용될까 봐 걱정도 돼요.","vi":"Tôi còn lo thông tin cá nhân bị lợi dụng nữa."},
-  {"speaker":"B","ko":"맞아요. 첨단 기술을 사용하는 이상 위험도 함께 생각해야 해요.","vi":"Đúng thế. Đã dùng công nghệ tiên tiến thì cũng phải nghĩ đến cả rủi ro."},
-  {"speaker":"A","ko":"결국 기술의 미래는 그것을 쓰는 사람에게 달려 있네요.","vi":"Rốt cuộc tương lai của công nghệ phụ thuộc vào người sử dụng nó nhỉ."},
-  {"speaker":"B","ko":"네. 여기까지 온 김에 로봇 요리사도 보고 갈까요?","vi":"Vâng. Nhân tiện đã đến đây, mình xem cả rô-bốt đầu bếp rồi về nhé?"}
- ]},
+ "dialogue": {
+  "title": "Nếu bạn kết hôn thì sao?",
+  "context": "Trang gặp Hyunwoo, đồng nghiệp sắp kết hôn. Hai người nói chuyện về việc chuẩn bị đám cưới.",
+  "speakers": {
+   "A": {"name": "Trang", "nameKo": "짱", "gender": "female"},
+   "B": {"name": "Hyunwoo", "nameKo": "현우", "gender": "male"}
+  },
+  "lines": [
+   {"speaker": "A", "ko": "현우 씨, 청첩장 잘 받았어요. 축하해요! 준비는 잘되고 있어요?", "vi": "Anh Hyunwoo, tôi nhận được thiệp cưới rồi. Chúc mừng anh! Việc chuẩn bị ổn cả chứ?"},
+   {"speaker": "B", "ko": "고마워요. 그런데 하객이 많아서 예식장 자리가 모자랄까 봐 걱정이에요.", "vi": "Cảm ơn cô. Nhưng khách đông nên tôi đang lo nhà hàng không đủ chỗ."},
+   {"speaker": "A", "ko": "봄이라서 다른 예식장도 예약이 다 찼을 텐데 어떡해요?", "vi": "Đang mùa xuân, chắc các nơi khác cũng kín chỗ hết rồi, làm thế nào đây?"},
+   {"speaker": "B", "ko": "그래서 신부하고 다시 의논하고 있어요. 짱 씨가 결혼한다면 어떤 결혼식을 하고 싶어요?", "vi": "Vì thế tôi đang bàn lại với cô dâu. Nếu Trang kết hôn thì cô muốn đám cưới thế nào?"},
+   {"speaker": "A", "ko": "저라면 가까운 사람만 초대할 거예요. 주례 없이 신랑하고 같이 쓴 편지도 읽고요.", "vi": "Nếu là tôi thì tôi sẽ chỉ mời người thân thiết. Không cần chủ hôn, tôi với chú rể sẽ đọc lá thư cùng viết nữa."},
+   {"speaker": "B", "ko": "좋은 생각이네요. 그런데 부모님이 섭섭해하실 텐데 어떻게 말씀드리면 좋을까요?", "vi": "Ý hay đấy. Nhưng chắc bố mẹ tôi sẽ buồn, nên thưa chuyện thế nào nhỉ?"},
+   {"speaker": "A", "ko": "두 사람의 생각을 솔직하게 말씀드려 보세요. 아마 이해해 주실 거예요.", "vi": "Anh cứ thưa thật suy nghĩ của hai người xem. Chắc là hai bác sẽ hiểu thôi."},
+   {"speaker": "B", "ko": "네, 오늘 저녁에 말씀드려 볼게요. 짱 씨도 결혼식에 꼭 와 주세요.", "vi": "Vâng, tối nay tôi sẽ thử thưa chuyện. Trang nhất định đến dự đám cưới nhé."}
+  ]
+ },
  "exercises": [
-  {"id":"s4u11-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이 회사는 생산 과정을 ___ 비용을 크게 줄였다.","sentenceVi":"Công ty này đã giảm mạnh chi phí bằng việc tự động hóa quy trình sản xuất.","options":["자동화하느라고","자동화함으로써","자동화하는 반면에","자동화할까 봐"],"answer":1,"explanation":"“Bằng việc tự động hóa” là phương pháp để đạt kết quả giảm chi phí → -(으)ㅁ으로써: 자동화함으로써."},
-  {"id":"s4u11-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"지금은 어렵지만 먼 미래에는 사람들이 우주에서 ___.","sentenceVi":"Bây giờ thì khó, nhưng trong tương lai xa biết đâu con người sẽ sống ở ngoài vũ trụ.","options":["살 뻔했어요","산 적이 있어요","살기는요","살지도 몰라요"],"answer":3,"explanation":"Phỏng đoán một khả năng không chắc trong tương lai → -(으)ㄹ지도 모르다. 살다 bỏ ㄹ rồi thêm ㄹ지도: 살지도 몰라요."},
-  {"id":"s4u11-e3","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"실험을 시작한 ___ 끝까지 해야 합니다.","sentenceVi":"Một khi đã bắt đầu thí nghiệm thì phải làm đến cùng.","options":["이상","채로","반면에","적이"],"answer":0,"explanation":"Vế sau là nghĩa vụ (해야 합니다) phát sinh từ việc đã bắt đầu → V-(으)ㄴ 이상 (một khi đã...)."},
-  {"id":"s4u11-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"대체하다","vi":"thay thế"},{"ko":"의존하다","vi":"phụ thuộc"},{"ko":"발명하다","vi":"phát minh"},{"ko":"한계","vi":"giới hạn"},{"ko":"원리","vi":"nguyên lý"}],"explanation":"대체하다 = thay thế, 의존하다 = phụ thuộc (N에 의존하다), 발명하다 = phát minh, 한계 = giới hạn, 원리 = nguyên lý."},
-  {"id":"s4u11-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"요즘 많은 회사가 고객 상담에 인공지능을 이용한다. 인공지능 상담은 밤이나 주말에도 이용할 수 있어서 편리하다. 그리고 쉬운 질문에 빨리 대답함으로써 고객이 기다리는 시간을 줄여 준다. 그러나 인공지능에는 아직 한계가 있다. 고객의 마음을 잘 이해하지 못하고 복잡한 문제를 해결하지 못한다. 그래서 이런 문제는 아직도 사람이 직접 상담한다. 앞으로 인공지능이 더 많은 일을 하게 될지도 모르지만 사람의 역할은 계속 필요할 것이다.","passageVi":"Gần đây nhiều công ty dùng trí tuệ nhân tạo để tư vấn khách hàng. Tư vấn bằng AI tiện lợi vì có thể dùng cả ban đêm hay cuối tuần. Ngoài ra, bằng việc trả lời nhanh các câu hỏi dễ, nó giúp giảm thời gian chờ của khách. Tuy nhiên AI vẫn còn hạn chế. Nó chưa hiểu rõ tâm trạng của khách và không giải quyết được vấn đề phức tạp. Vì vậy những vấn đề này vẫn do con người trực tiếp tư vấn. Sau này có thể AI sẽ làm nhiều việc hơn, nhưng vai trò của con người sẽ vẫn cần thiết.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["인공지능은 고객의 마음을 잘 이해한다.","복잡한 문제는 아직 사람이 상담한다.","인공지능 상담은 주말에 이용할 수 없다.","앞으로 사람의 역할은 필요 없을 것이다."],"answer":1,"explanation":"“복잡한 문제를 해결하지 못한다. 그래서 이런 문제는 아직도 사람이 직접 상담한다.” → vấn đề phức tạp vẫn do con người tư vấn. Ba ý còn lại trái với bài."},
-  {"id":"s4u11-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"우리 할머니는 작년부터 로봇과 함께 사신다. 로봇은 할머니께 약 드실 시간을 알려 드리고 날씨도 말해 준다. 처음에 할머니는 기계와 이야기하는 것이 이상하다고 하셨다. 그러나 이제는 아침마다 로봇에게 먼저 인사하신다. 물론 로봇이 가족을 대체할 수는 없다. 그래서 나는 로봇이 있어도 주말마다 할머니 댁에 간다. 가족인 이상 서로 얼굴을 보면서 이야기하는 시간이 꼭 필요하기 때문이다.","passageVi":"Bà tôi sống cùng một con rô-bốt từ năm ngoái. Rô-bốt báo giờ uống thuốc cho bà và nói cả thời tiết. Lúc đầu bà bảo nói chuyện với máy móc thật kỳ lạ. Nhưng bây giờ sáng nào bà cũng chào rô-bốt trước. Tất nhiên rô-bốt không thể thay thế gia đình. Vì vậy dù có rô-bốt, cuối tuần nào tôi cũng đến nhà bà. Bởi đã là gia đình thì nhất định cần có thời gian nhìn thấy nhau và trò chuyện.","question":"Vì sao cuối tuần nào người viết cũng đến nhà bà?","options":["Vì phải sửa rô-bốt cho bà","Vì bà không thích nói chuyện với rô-bốt","Vì phải mang thuốc đến cho bà","Vì nghĩ rằng gia đình cần gặp mặt và trò chuyện với nhau"],"answer":3,"explanation":"Câu cuối nêu lý do: “가족인 이상 서로 얼굴을 보면서 이야기하는 시간이 꼭 필요하기 때문이다.”"},
-  {"id":"s4u11-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao người nói còn đắn đo.","audio":"새로 나온 로봇 청소기는 기능이 많아서 아주 편리해요. 하지만 값이 너무 비싸서 아직 고민하고 있어요.","voice":"female","options":["Vì giá quá đắt","Vì có quá ít tính năng","Vì dùng bất tiện","Vì nhà đã có rô-bốt hút bụi"],"answer":0,"explanation":"“값이 너무 비싸서 아직 고민하고 있어요” = giá quá đắt nên vẫn đang cân nhắc."},
-  {"id":"s4u11-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng với lời người nói.","audio":"이번 연구를 맡은 이상 좋은 결과가 나올 때까지 포기하지 않겠습니다.","voice":"male","options":["Anh ấy muốn từ chối nghiên cứu này.","Anh ấy quyết tâm làm đến khi có kết quả tốt.","Anh ấy đã có kết quả tốt rồi.","Anh ấy đã bỏ cuộc giữa chừng."],"answer":1,"explanation":"맡은 이상 = một khi đã nhận; 포기하지 않겠습니다 = sẽ không bỏ cuộc → quyết tâm làm đến khi có kết quả tốt."},
-  {"id":"s4u11-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"새로운 기술을 개발함으로써 환경 문제를 해결할 수 있습니다.","voice":"male","words":["새로운","기술을","개발함으로써","환경","문제를","해결할","수","있습니다."],"translation":"Có thể giải quyết vấn đề môi trường bằng việc phát triển công nghệ mới.","explanation":"Phương pháp (기술을 개발함으로써) đứng trước, kết quả (문제를 해결할 수 있습니다) đứng sau."},
-  {"id":"s4u11-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"로봇이 사람의 일을 대체할지도 몰라요.","voice":"female","words":["로봇이","사람의","일을","대체할지도","몰라요."],"translation":"Biết đâu rô-bốt sẽ thay thế công việc của con người.","explanation":"Chủ ngữ (로봇이) + tân ngữ (사람의 일을) + động từ với -(으)ㄹ지도 모르다 (대체할지도 몰라요)."}
+  {"id": "s4u11-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để đặt giả thiết.", "sentence": "만약 내년에 ___ 누구를 제일 먼저 초대하고 싶어요?", "sentenceVi": "Nếu như sang năm kết hôn, bạn muốn mời ai đầu tiên?", "options": ["결혼하다면", "결혼한다면", "결혼이라면", "결혼하느라고"], "answer": 1, "explanation": "결혼하다 là động từ không có patchim → -ㄴ다면: 결혼한다면. -(이)라면 chỉ đi với danh từ chỉ đối tượng được giả định."},
+  {"id": "s4u11-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "토요일이라서 하객이 ___ 음식을 조금 더 준비합시다.", "sentenceVi": "Thứ Bảy nên chắc khách sẽ đông đấy, chúng ta chuẩn bị thêm đồ ăn đi.", "options": ["많을까 봐", "많아서", "많을 텐데", "많느라고"], "answer": 2, "explanation": "Nêu phỏng đoán làm bối cảnh cho lời đề nghị → -(으)ㄹ 텐데. Sau -(으)ㄹ까 봐 và -아서 không dùng câu rủ rê -(으)ㅂ시다."},
+  {"id": "s4u11-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "친구 결혼식에 ___ 택시를 탔어요.", "sentenceVi": "Vì sợ đến muộn đám cưới của bạn nên tôi đã đi taxi.", "options": ["늦을까 봐", "늦는다면", "늦으려고", "늦을 텐데"], "answer": 0, "explanation": "Lo việc không hay xảy ra nên đã làm việc ở vế sau → -(으)ㄹ까 봐: 늦을까 봐."},
+  {"id": "s4u11-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "신랑", "vi": "chú rể"}, {"ko": "하객", "vi": "khách dự cưới"}, {"ko": "청첩장", "vi": "thiệp cưới"}, {"ko": "축의금", "vi": "tiền mừng cưới"}, {"ko": "배우자", "vi": "bạn đời"}], "explanation": "신랑 (tân lang), 하객 (hạ khách), 청첩장 (thiệp cưới), 축의금 (tiền mừng), 배우자 (vợ hoặc chồng)."},
+  {"id": "s4u11-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "지난주에 친구의 결혼식에 갔다. 보통 결혼식에는 하객이 많이 오는데 이번에는 서른 명밖에 없었다. 신랑과 신부가 가까운 사람만 초대했기 때문이다. 주례도 없었고 신랑과 신부가 직접 쓴 편지를 읽었다. 두 사람은 축의금도 받지 않았다. 처음에는 부모님이 섭섭해하실까 봐 걱정했지만 부모님도 기뻐하셨다고 한다. 작지만 마음이 따뜻해지는 결혼식이었다.", "passageVi": "Tuần trước tôi đi dự đám cưới của bạn. Đám cưới bình thường có nhiều khách, nhưng lần này chỉ có ba mươi người. Vì cô dâu chú rể chỉ mời những người thân thiết. Không có người chủ hôn, cô dâu chú rể đọc lá thư tự tay viết. Hai người cũng không nhận tiền mừng. Nghe nói lúc đầu họ lo bố mẹ sẽ buồn, nhưng bố mẹ cũng rất vui. Đó là một đám cưới nhỏ nhưng ấm lòng.", "question": "Điều nào đúng về đám cưới này?", "options": ["Có rất nhiều khách đến dự", "Giáo sư của chú rể làm chủ hôn", "Bố mẹ hai bên đã buồn và phản đối", "Cô dâu chú rể đọc thư do chính mình viết"], "answer": 3, "explanation": "“신랑과 신부가 직접 쓴 편지를 읽었다”. Khách chỉ có 30 người, không có chủ hôn và bố mẹ cũng vui."},
+  {"id": "s4u11-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "우리 회사에서 미혼 직원 서른 명에게 결혼에 대해 물었다. 먼저 결혼한다면 어떤 사람과 하고 싶냐고 물었다. 성격이 잘 맞는 사람이라고 대답한 직원이 제일 많았다. 그다음은 취미가 같은 사람이었다. 외모나 돈이 중요하다고 대답한 직원은 적었다. 그런데 결혼할 생각이 없다고 한 직원도 여섯 명 있었다. 그들은 결혼하면 하고 싶은 일을 못 할까 봐 걱정된다고 했다.", "passageVi": "Công ty tôi đã hỏi ba mươi nhân viên chưa kết hôn về chuyện cưới xin. Trước hết hỏi nếu kết hôn thì muốn lấy người như thế nào. Số người trả lời là người hợp tính cách nhiều nhất. Tiếp theo là người có cùng sở thích. Ít nhân viên trả lời rằng ngoại hình hay tiền bạc là quan trọng. Tuy nhiên cũng có sáu người nói không có ý định kết hôn. Họ nói lo rằng kết hôn rồi sẽ không làm được việc mình muốn.", "question": "Vì sao sáu nhân viên không có ý định kết hôn?", "options": ["Vì chưa gặp được người hợp tính cách", "Vì lo không làm được việc mình muốn", "Vì không đủ tiền tổ chức đám cưới", "Vì bố mẹ họ phản đối"], "answer": 1, "explanation": "“결혼하면 하고 싶은 일을 못 할까 봐 걱정된다고 했다” → lo không làm được việc mình muốn."},
+  {"id": "s4u11-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu nói và chọn câu trả lời phù hợp.", "audio": "혼자 준비하기 힘들 텐데 제가 좀 도와드릴까요?", "voice": "female", "options": ["고마워요. 그럼 청첩장을 같이 만들어 주세요.", "네, 우리 부모님은 중매로 만나셨어요.", "아니요, 신랑은 회사원이에요.", "축하해요. 신혼여행은 어디로 가요?"], "answer": 0, "explanation": "“Chuẩn bị một mình chắc mệt lắm, tôi giúp một tay nhé?” → “Cảm ơn. Vậy làm thiệp cưới cùng tôi nhé.”"},
+  {"id": "s4u11-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "하객들이 길을 못 찾을까 봐 청첩장에 지도를 넣었어요.", "voice": "male", "options": ["Khách không tìm được đường vì thiệp không có bản đồ.", "Khách gọi điện hỏi đường đến lễ cưới.", "Sợ khách không tìm được đường nên đã in bản đồ vào thiệp.", "Sợ khách làm mất thiệp nên đã gửi lại bản đồ."], "answer": 2, "explanation": "못 찾을까 봐 = vì sợ không tìm được; 청첩장에 지도를 넣었어요 = đã cho bản đồ vào thiệp."},
+  {"id": "s4u11-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "다시 태어난다면 지금 배우자와 또 결혼하고 싶어요.", "voice": "female", "words": ["다시", "태어난다면", "지금", "배우자와", "또", "결혼하고", "싶어요."], "translation": "Nếu được sinh ra lần nữa, tôi vẫn muốn kết hôn với người bạn đời bây giờ.", "explanation": "태어나다 → 태어난다면: giả thiết không có thật, vế sau nêu mong muốn."},
+  {"id": "s4u11-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "신랑이 긴장했을 텐데 실수하지 않아서 다행이에요.", "voice": "male", "words": ["신랑이", "긴장했을", "텐데", "실수하지", "않아서", "다행이에요."], "translation": "Chắc chú rể đã hồi hộp lắm, may mà không mắc lỗi.", "explanation": "Phỏng đoán về việc đã qua: 긴장하다 → 긴장했을 텐데."}
  ]
 }

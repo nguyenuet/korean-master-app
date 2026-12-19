@@ -1,52 +1,495 @@
 {
  "vocab": [
-  {"ko": "사거리", "vi": "ngã tư", "roman": "sageori", "note": "사 (bốn) + 거리 (phố). 삼거리 = ngã ba.", "example": "사거리에서 오른쪽으로 가세요.", "exampleVi": "Đến ngã tư thì rẽ phải."},
-  {"ko": "횡단보도", "vi": "vạch sang đường cho người đi bộ", "roman": "hoengdanbodo", "example": "횡단보도 앞에서 만나요.", "exampleVi": "Gặp nhau trước vạch sang đường nhé."},
-  {"ko": "신호등", "vi": "đèn giao thông", "roman": "sinhodeung", "note": "Gốc Hán: 신호등 = tín hiệu đăng.", "example": "신호등 앞에 차가 많아요.", "exampleVi": "Trước đèn giao thông có nhiều xe."},
-  {"ko": "육교", "vi": "cầu vượt cho người đi bộ", "roman": "yukgyo", "note": "[육꾜].", "example": "학교 앞에 육교가 있어요.", "exampleVi": "Trước trường có cầu vượt."},
-  {"ko": "지하도", "vi": "đường hầm đi bộ", "roman": "jihado", "note": "Gốc Hán: 지하도 = địa hạ đạo.", "example": "지하도로 내려가세요.", "exampleVi": "Hãy đi xuống đường hầm."},
-  {"ko": "모퉁이", "vi": "góc phố, góc đường", "roman": "motungi", "example": "모퉁이에 작은 꽃집이 있어요.", "exampleVi": "Ở góc phố có một tiệm hoa nhỏ."},
-  {"ko": "건너편", "vi": "phía đối diện, bên kia đường", "roman": "geonneopyeon", "note": "Cùng gốc với 건너다 (băng qua).", "example": "은행은 학교 건너편에 있어요.", "exampleVi": "Ngân hàng ở đối diện trường học."},
-  {"ko": "출구", "vi": "lối ra, cửa ra", "roman": "chulgu", "note": "Trái nghĩa: 입구 (lối vào).", "example": "3번 출구로 나오세요.", "exampleVi": "Hãy ra ở cửa số 3."},
-  {"ko": "지도", "vi": "bản đồ", "roman": "jido", "note": "Gốc Hán: 지도 = địa đồ.", "example": "휴대폰으로 지도를 봤어요.", "exampleVi": "Tôi đã xem bản đồ bằng điện thoại."},
-  {"ko": "건너다", "vi": "băng qua, sang (đường, cầu)", "roman": "geonneoda", "note": "Mẫu: 길을 건너다. Dạng 어요: 건너요.", "example": "여기에서 길을 건너세요.", "exampleVi": "Hãy sang đường ở đây."},
-  {"ko": "돌다", "vi": "rẽ, quay", "roman": "dolda", "note": "Patchim ㄹ: 도세요, 도는. Mẫu: 왼쪽으로 돌다.", "example": "은행 앞에서 왼쪽으로 도세요.", "exampleVi": "Đến trước ngân hàng thì rẽ trái."},
-  {"ko": "지나다", "vi": "đi qua, qua khỏi", "roman": "jinada", "example": "병원을 지나서 오른쪽으로 가세요.", "exampleVi": "Đi qua bệnh viện rồi rẽ phải."},
-  {"ko": "똑바로", "vi": "thẳng", "roman": "ttokbaro", "note": "[똑빠로]. Nghĩa gần giống 쭉.", "example": "이 길로 똑바로 가세요.", "exampleVi": "Hãy đi thẳng đường này."},
-  {"ko": "쭉", "vi": "(đi) thẳng một mạch", "roman": "jjuk", "note": "Dùng nhiều trong lời nói: 쭉 가세요.", "example": "공원까지 쭉 걸어가세요.", "exampleVi": "Cứ đi bộ thẳng đến công viên."},
-  {"ko": "길을 잃다", "vi": "lạc đường", "roman": "gireul ilta", "note": "잃다 đọc [일타]; 잃었어요 [이러써요].", "example": "명동에서 길을 잃었어요.", "exampleVi": "Tôi bị lạc đường ở Myeong-dong."},
-  {"ko": "물어보다", "vi": "hỏi, hỏi thử", "roman": "mureoboda", "note": "Mẫu: N에게/께 물어보다.", "example": "길을 모르면 저에게 물어보세요.", "exampleVi": "Nếu không biết đường thì hãy hỏi tôi."}
+  {
+   "ko": "사거리",
+   "vi": "ngã tư",
+   "roman": "sageori",
+   "note": "사 (bốn) + 거리 (phố). 삼거리 = ngã ba.",
+   "example": "사거리에서 오른쪽으로 가세요.",
+   "exampleVi": "Đến ngã tư thì rẽ phải."
+  },
+  {
+   "ko": "횡단보도",
+   "vi": "vạch sang đường cho người đi bộ",
+   "roman": "hoengdanbodo",
+   "example": "횡단보도 앞에서 만나요.",
+   "exampleVi": "Gặp nhau trước vạch sang đường nhé."
+  },
+  {
+   "ko": "신호등",
+   "vi": "đèn giao thông",
+   "roman": "sinhodeung",
+   "note": "Gốc Hán: 신호등 = tín hiệu đăng.",
+   "example": "신호등 앞에 차가 많아요.",
+   "exampleVi": "Trước đèn giao thông có nhiều xe."
+  },
+  {
+   "ko": "육교",
+   "vi": "cầu vượt cho người đi bộ",
+   "roman": "yukgyo",
+   "note": "[육꾜].",
+   "example": "학교 앞에 육교가 있어요.",
+   "exampleVi": "Trước trường có cầu vượt."
+  },
+  {
+   "ko": "건너편",
+   "vi": "phía đối diện, bên kia đường",
+   "roman": "geonneopyeon",
+   "note": "Cùng gốc với 건너다 (băng qua).",
+   "example": "은행은 학교 건너편에 있어요.",
+   "exampleVi": "Ngân hàng ở đối diện trường học."
+  },
+  {
+   "ko": "출구",
+   "vi": "lối ra, cửa ra",
+   "roman": "chulgu",
+   "note": "Trái nghĩa: 입구 (lối vào).",
+   "example": "3번 출구로 나오세요.",
+   "exampleVi": "Hãy ra ở cửa số 3."
+  },
+  {
+   "ko": "건너다",
+   "vi": "băng qua, sang (đường, cầu)",
+   "roman": "geonneoda",
+   "note": "Mẫu: 길을 건너다. Dạng 어요: 건너요.",
+   "example": "여기에서 길을 건너세요.",
+   "exampleVi": "Hãy sang đường ở đây."
+  },
+  {
+   "ko": "돌다",
+   "vi": "rẽ, quay",
+   "roman": "dolda",
+   "note": "Patchim ㄹ: 도세요, 도는. Mẫu: 왼쪽으로 돌다.",
+   "example": "은행 앞에서 왼쪽으로 도세요.",
+   "exampleVi": "Đến trước ngân hàng thì rẽ trái."
+  },
+  {
+   "ko": "지나다",
+   "vi": "đi qua, qua khỏi",
+   "roman": "jinada",
+   "example": "병원을 지나서 오른쪽으로 가세요.",
+   "exampleVi": "Đi qua bệnh viện rồi rẽ phải."
+  },
+  {
+   "ko": "똑바로",
+   "vi": "thẳng",
+   "roman": "ttokbaro",
+   "note": "[똑빠로]. Nghĩa gần giống 쭉.",
+   "example": "이 길로 똑바로 가세요.",
+   "exampleVi": "Hãy đi thẳng đường này."
+  },
+  {
+   "ko": "길을 잃다",
+   "vi": "lạc đường",
+   "roman": "gireul ilta",
+   "note": "잃다 đọc [일타]; 잃었어요 [이러써요].",
+   "example": "명동에서 길을 잃었어요.",
+   "exampleVi": "Tôi bị lạc đường ở Myeong-dong."
+  },
+  {
+   "ko": "물어보다",
+   "vi": "hỏi, hỏi thử",
+   "roman": "mureoboda",
+   "note": "Mẫu: N에게/께 물어보다.",
+   "example": "길을 모르면 저에게 물어보세요.",
+   "exampleVi": "Nếu không biết đường thì hãy hỏi tôi."
+  },
+  {
+   "ko": "호선",
+   "vi": "tuyến số ... (tàu điện ngầm)",
+   "roman": "hoseon",
+   "note": "Đứng sau số Hán Hàn: 1호선 [일호선], 2호선 [이호선].",
+   "example": "서울역에서 4호선을 타세요.",
+   "exampleVi": "Hãy đi tuyến số 4 ở ga Seoul."
+  },
+  {
+   "ko": "노선도",
+   "vi": "sơ đồ tuyến (tàu, xe buýt)",
+   "roman": "noseondo",
+   "note": "Gốc Hán: 노선도 = lộ tuyến đồ.",
+   "example": "역에서 지하철 노선도를 봤어요.",
+   "exampleVi": "Tôi đã xem sơ đồ tuyến tàu điện ngầm ở ga."
+  },
+  {
+   "ko": "환승역",
+   "vi": "ga chuyển tuyến",
+   "roman": "hwanseungnyeok",
+   "note": "[환승녁]. 환승하다 = 갈아타다 (đổi tàu, đổi xe).",
+   "example": "시청역은 환승역이에요.",
+   "exampleVi": "Ga Tòa thị chính là ga chuyển tuyến."
+  },
+  {
+   "ko": "고속버스",
+   "vi": "xe buýt cao tốc, xe khách đường dài",
+   "roman": "gosokbeoseu",
+   "note": "고속 (高速) = cao tốc.",
+   "example": "부산까지 고속버스로 갔어요.",
+   "exampleVi": "Tôi đã đi đến Busan bằng xe khách cao tốc."
+  }
  ],
  "grammar": [
-  {"pattern": "V-는지/A-(으)ㄴ지 알다/모르다", "meaning": "Biết / không biết (ai, gì, ở đâu, có ... hay không)", "explanation": "Dùng để gói một câu hỏi vào trong câu khác: “ở đâu?” → “có biết ở đâu không?”. Phần câu hỏi đứng trước, thường có từ để hỏi (어디, 언제, 뭐, 누구, 어떻게, 얼마나), sau đó là 알다, 모르다 hoặc 물어보다. Hỏi lịch sự dùng 아세요?, trả lời không biết dùng 모르겠어요. Chú ý -는지 viết liền, khác với -(으)ㄴ 지 (được bao lâu) viết cách.", "rules": [{"condition": "Động từ; 있다/없다", "form": "V + 는지", "sample": "가다 → 가는지, 있다 → 있는지, 살다 → 사는지"}, {"condition": "Tính từ (không / có patchim)", "form": "A + ㄴ지 / 은지", "sample": "비싸다 → 비싼지, 많다 → 많은지"}, {"condition": "Danh từ + 이다", "form": "N인지", "sample": "누구인지, 몇 시인지, 무엇인지 (= 뭔지)"}, {"condition": "Việc đã xảy ra", "form": "V/A + 았/었는지", "sample": "오다 → 왔는지, 먹다 → 먹었는지"}], "mistakes": ["❌ 은행이 어디에 있어요 알아요? → ✅ 은행이 어디에 있는지 알아요? (Câu hỏi lồng bên trong phải đổi sang -는지.)", "❌ 약국이 어디에 있은지 아세요? → ✅ 약국이 어디에 있는지 아세요? (있다/없다 đi với -는지.)", "❌ 어떻게 가는 지 모르겠어요. → ✅ 어떻게 가는지 모르겠어요. (-는지 viết liền.)"], "examples": [{"ko": "도서관이 어디에 있는지 아세요?", "vi": "Anh/chị có biết thư viện ở đâu không?"}, {"ko": "그 사람이 누구인지 모르겠어요.", "vi": "Tôi không biết người đó là ai."}, {"ko": "친구가 언제 왔는지 물어봤어요.", "vi": "Tôi đã hỏi bạn tôi đến lúc nào."}]},
-  {"pattern": "V-(으)ㄹ N", "meaning": "N sẽ ..., N để ...", "explanation": "Đây là định ngữ tương lai, hoàn thiện bộ ba với V-는 N (đang, thường) và V-(으)ㄴ N (đã). Dùng cho việc chưa xảy ra: người sẽ gặp, món sẽ ăn, việc phải làm. Nhiều cụm rất hay dùng: 할 일 (việc phải làm), 먹을 것 (đồ để ăn), 마실 것 (đồ để uống), 갈 사람 (người sẽ đi). Chủ ngữ bên trong định ngữ vẫn đi với 이/가.", "rules": [{"condition": "Thân động từ không có patchim", "form": "V + ㄹ N", "sample": "만나다 → 만날 사람, 하다 → 할 일"}, {"condition": "Thân động từ có patchim", "form": "V + 을 N", "sample": "먹다 → 먹을 음식, 읽다 → 읽을 책"}, {"condition": "Patchim ㄹ: giữ nguyên", "form": "V + N", "sample": "만들다 → 만들 음식, 살다 → 살 집"}, {"condition": "Bất quy tắc ㄷ", "form": "ㄷ → ㄹ + 을 N", "sample": "듣다 → 들을 노래"}], "mistakes": ["❌ 내일 먹은 빵을 샀어요. → ✅ 내일 먹을 빵을 샀어요. (Ngày mai mới ăn nên dùng -(으)ㄹ.)", "❌ 마시을 물 → ✅ 마실 물 (Không có patchim thì chỉ thêm ㄹ.)", "❌ 만들을 음식 → ✅ 만들 음식 (Patchim ㄹ không thêm 을.)"], "examples": [{"ko": "오늘은 할 일이 많아요.", "vi": "Hôm nay tôi có nhiều việc phải làm."}, {"ko": "기차에서 읽을 책을 샀어요.", "vi": "Tôi đã mua sách để đọc trên tàu."}, {"ko": "같이 갈 사람이 몇 명이에요?", "vi": "Có mấy người sẽ đi cùng?"}]},
-  {"pattern": "V-는데/A-(으)ㄴ데", "meaning": "... mà, ... nhưng (nêu bối cảnh)", "explanation": "Dùng để đưa ra bối cảnh trước khi nói ý chính. Vế trước nêu tình huống, vế sau thường là câu hỏi, lời nhờ, lời rủ hoặc phần kể tiếp: “Tôi muốn đến ga, mà đi thế nào ạ?”. Nhờ vậy lời nói mềm hơn, không đột ngột. Cũng có thể dùng để đối chiếu hai vế như -지만. Khác -(으)니까 ở chỗ vế trước chỉ là bối cảnh, không phải lý do được nhấn mạnh. Quá khứ chia được trước -는데: 갔는데.", "rules": [{"condition": "Động từ; 있다/없다", "form": "V + 는데", "sample": "가다 → 가는데, 찾다 → 찾는데, 있다 → 있는데"}, {"condition": "Tính từ (không / có patchim)", "form": "A + ㄴ데 / 은데", "sample": "비싸다 → 비싼데, 좋다 → 좋은데"}, {"condition": "Danh từ + 이다", "form": "N인데", "sample": "학생인데, 주말인데"}, {"condition": "Quá khứ (V/A)", "form": "V/A + 았/었는데", "sample": "갔는데, 좋았는데"}], "mistakes": ["❌ 날씨가 좋는데 산책할까요? → ✅ 날씨가 좋은데 산책할까요? (좋다 là tính từ: -(으)ㄴ데.)", "❌ 어제 영화를 보는데 재미있었어요. → ✅ 어제 영화를 봤는데 재미있었어요. (Bối cảnh trong quá khứ thì chia quá khứ.)", "❌ 저는 외국인는데 길을 모르겠어요. → ✅ 저는 외국인인데 길을 모르겠어요. (Danh từ + 이다 → 인데.)"], "examples": [{"ko": "서울역에 가고 싶은데 어떻게 가면 돼요?", "vi": "Tôi muốn đến ga Seoul, đi thế nào ạ?"}, {"ko": "날씨가 좋은데 조금 걸을까요?", "vi": "Trời đẹp thế này, mình đi bộ một chút nhé?"}, {"ko": "어제 시장에 갔는데 문을 안 열었어요.", "vi": "Hôm qua tôi ra chợ mà chợ không mở cửa."}]}
+  {
+   "pattern": "V-아/어서 (trình tự)",
+   "meaning": "Rồi (làm tiếp) – hai hành động nối nhau",
+   "explanation": "Ngoài nghĩa lý do đã học, -아/어서 còn nối hai hành động xảy ra lần lượt và gắn chặt với nhau: hành động trước là tiền đề cho hành động sau (đến đó rồi làm việc ở chính nơi đó, gặp bạn rồi cùng làm gì với bạn). Hai vế phải có cùng chủ ngữ. Không chia quá khứ trước -아/어서; thì nằm ở cuối câu. Khác với -고: -고 chỉ kể việc này rồi việc kia, hai việc không cần liên quan. Mẫu này hay gặp với 가다, 오다, 만나다, 일어나다, 앉다, 사다, 만들다.",
+   "rules": [
+    {
+     "condition": "Nguyên âm cuối là ㅏ, ㅗ",
+     "form": "V + 아서",
+     "sample": "가다 → 가서, 만나다 → 만나서, 앉다 → 앉아서"
+    },
+    {
+     "condition": "Nguyên âm cuối là nguyên âm khác",
+     "form": "V + 어서",
+     "sample": "만들다 → 만들어서, 찍다 → 찍어서"
+    },
+    {
+     "condition": "Động từ có 하다",
+     "form": "하다 → 해서",
+     "sample": "요리하다 → 요리해서, 전화하다 → 전화해서"
+    }
+   ],
+   "mistakes": [
+    "❌ 어제 친구를 만났어서 밥을 먹었어요. → ✅ 어제 친구를 만나서 밥을 먹었어요. (Không chia quá khứ trước -아/어서.)",
+    "❌ 제가 도서관에 가서 친구가 책을 읽었어요. → ✅ 제가 도서관에 가서 책을 읽었어요. (Hai vế phải cùng chủ ngữ.)",
+    "❌ 카페에 가고 커피를 마셨어요. (ý: uống ở quán đó) → ✅ 카페에 가서 커피를 마셨어요. (Hai việc gắn với nhau thì dùng -아/어서.)"
+   ],
+   "examples": [
+    {
+     "ko": "카페에 가서 친구를 만났어요.",
+     "vi": "Tôi đến quán cà phê rồi gặp bạn."
+    },
+    {
+     "ko": "우리는 주말에 만나서 같이 운동해요.",
+     "vi": "Cuối tuần chúng tôi gặp nhau rồi cùng tập thể dục."
+    },
+    {
+     "ko": "꽃을 사서 선생님께 드렸어요.",
+     "vi": "Tôi mua hoa rồi tặng cô giáo."
+    }
+   ]
+  },
+  {
+   "pattern": "V/A-지요?",
+   "meaning": "... phải không? ... nhỉ? (xác nhận)",
+   "explanation": "-지요? dùng khi người nói đã biết hoặc khá chắc điều mình nói và muốn người nghe xác nhận, đồng tình. Trong hội thoại thường rút gọn thành -죠?. Nó gắn thẳng vào thân từ, không phụ thuộc patchim. So với câu hỏi -아요/어요? (hỏi vì chưa biết), -지요? chỉ kiểm tra lại: 추워요? (có lạnh không?) khác 춥지요? (lạnh nhỉ?). Trả lời bằng -아요/어요 bình thường: 네, 추워요.",
+   "rules": [
+    {
+     "condition": "Động từ, tính từ (hiện tại)",
+     "form": "V/A + 지요?",
+     "sample": "덥다 → 덥지요?, 알다 → 알지요?"
+    },
+    {
+     "condition": "Quá khứ",
+     "form": "V/A + 았/었지요?",
+     "sample": "보다 → 봤지요?, 먹다 → 먹었지요?"
+    },
+    {
+     "condition": "Danh từ + 이다",
+     "form": "N이지요? / N지요?",
+     "sample": "학생 → 학생이지요?, 의사 → 의사지요?"
+    }
+   ],
+   "mistakes": [
+    "Gắn sau 아요/어요: ❌ 추워요지요? → ✅ 춥지요?",
+    "Dùng -지요? để trả lời về chính mình: ❌ 가: 학생이지요? 나: 네, 학생이지요? → ✅ 나: 네, 학생이에요.",
+    "Thiếu 이 sau danh từ có patchim: ❌ 학생지요? → ✅ 학생이지요?"
+   ],
+   "examples": [
+    {
+     "ko": "민수 씨지요?",
+     "vi": "Anh là Minsu phải không?"
+    },
+    {
+     "ko": "오늘 날씨가 좋지요?",
+     "vi": "Hôm nay thời tiết đẹp nhỉ?"
+    },
+    {
+     "ko": "이 버스가 시청에 가지요?",
+     "vi": "Xe buýt này đi tòa thị chính phải không?"
+    }
+   ]
+  },
+  {
+   "pattern": "Số thứ tự: 첫 번째, 두 번째, 세 번째...",
+   "meaning": "Thứ nhất, thứ hai, thứ ba...",
+   "explanation": "번째 đứng sau số thuần Hàn để chỉ thứ tự. Riêng “thứ nhất” không dùng 한 mà dùng 첫: 첫 번째. Từ hai trở đi dùng dạng số đứng trước danh từ như khi đếm: 두, 세, 네, 다섯... Có thể đặt ngay trước danh từ: 두 번째 역 (ga thứ hai), hoặc dùng như một danh từ: 제 자리는 세 번째예요. Phân biệt với 번 (lần): 두 번 là “hai lần”, còn 두 번째 là “thứ hai” hoặc “lần thứ hai”.",
+   "rules": [
+    {
+     "condition": "Thứ nhất",
+     "form": "첫 번째",
+     "sample": "첫 번째 역, 첫 번째 사거리"
+    },
+    {
+     "condition": "Từ 2 đến 4",
+     "form": "두 / 세 / 네 + 번째",
+     "sample": "두 번째 출구, 네 번째 신호등"
+    },
+    {
+     "condition": "Từ 5 trở lên",
+     "form": "số thuần Hàn + 번째",
+     "sample": "다섯 번째, 열 번째, 열한 번째"
+    },
+    {
+     "condition": "Số 20",
+     "form": "스무 번째",
+     "sample": "스무 번째 생일"
+    }
+   ],
+   "mistakes": [
+    "❌ 한 번째 사거리 → ✅ 첫 번째 사거리 (“Thứ nhất” dùng 첫.)",
+    "❌ 이 번째 역에서 내리세요. → ✅ 두 번째 역에서 내리세요. (Dùng số thuần Hàn, không dùng số Hán Hàn.)",
+    "❌ 서울에 두 번째 갔어요. (ý: đi hai lần) → ✅ 서울에 두 번 갔어요. (Số lần là 번, thứ tự mới là 번째.)"
+   ],
+   "examples": [
+    {
+     "ko": "첫 번째 사거리에서 왼쪽으로 도세요.",
+     "vi": "Đến ngã tư thứ nhất thì rẽ trái."
+    },
+    {
+     "ko": "여기에서 세 번째 역이 서울역이에요.",
+     "vi": "Ga thứ ba tính từ đây là ga Seoul."
+    },
+    {
+     "ko": "두 번째 건물이 우리 학교예요.",
+     "vi": "Tòa nhà thứ hai là trường tôi."
+    }
+   ]
+  }
  ],
  "dialogue": {
-  "title": "Hỏi đường đến thư viện",
-  "context": "Lan bị lạc đường trên phố và hỏi một người đi đường.",
-  "speakers": {"A": {"name": "Lan", "nameKo": "란", "gender": "female"}, "B": {"name": "Người đi đường", "nameKo": "행인", "gender": "male"}},
+  "title": "Đường đến thư viện",
+  "context": "Lan muốn đến thư viện thành phố và hỏi một người đi đường.",
+  "speakers": {
+   "A": {
+    "name": "Lan",
+    "nameKo": "란",
+    "gender": "female"
+   },
+   "B": {
+    "name": "Người đi đường",
+    "nameKo": "행인",
+    "gender": "male"
+   }
+  },
   "lines": [
-   {"speaker": "A", "ko": "저, 실례합니다. 길을 잃었는데 좀 도와주시겠어요?", "vi": "Xin lỗi, tôi bị lạc đường, anh giúp tôi một chút được không ạ?"},
-   {"speaker": "B", "ko": "네, 어디에 가세요?", "vi": "Vâng, chị đi đâu ạ?"},
-   {"speaker": "A", "ko": "시립 도서관에 가고 싶은데 어디에 있는지 아세요?", "vi": "Tôi muốn đến thư viện thành phố, anh có biết nó ở đâu không ạ?"},
-   {"speaker": "B", "ko": "네, 알아요. 이 길로 똑바로 가면 사거리가 있는데 거기에서 오른쪽으로 도세요.", "vi": "Vâng, tôi biết. Chị đi thẳng đường này sẽ có một ngã tư, đến đó chị rẽ phải."},
-   {"speaker": "A", "ko": "길도 건너야 해요?", "vi": "Tôi có phải sang đường không ạ?"},
-   {"speaker": "B", "ko": "네, 횡단보도를 건너면 은행이 있어요. 도서관은 그 은행 옆에 있어요. 걸어서 10분쯤 걸려요.", "vi": "Có, sang vạch cho người đi bộ thì có ngân hàng. Thư viện ở cạnh ngân hàng đó. Đi bộ mất khoảng 10 phút."},
-   {"speaker": "A", "ko": "감사합니다. 오늘 빌릴 책이 많은데 도서관이 몇 시에 문을 닫는지 아세요?", "vi": "Cảm ơn anh. Hôm nay tôi có nhiều sách cần mượn, anh có biết mấy giờ thư viện đóng cửa không ạ?"},
-   {"speaker": "B", "ko": "글쎄요, 그건 잘 모르겠어요. 도서관에 전화해서 물어보세요.", "vi": "Ừm, cái đó thì tôi không rõ. Chị thử gọi điện hỏi thư viện xem."}
+   {
+    "speaker": "A",
+    "ko": "저, 실례합니다. 이 길로 가면 시립 도서관이 있지요?",
+    "vi": "Xin lỗi anh, đi đường này thì có thư viện thành phố phải không ạ?"
+   },
+   {
+    "speaker": "B",
+    "ko": "아니요, 도서관은 여기에서 멀어요. 지하철을 타야 해요.",
+    "vi": "Không, thư viện cách đây xa lắm. Chị phải đi tàu điện ngầm."
+   },
+   {
+    "speaker": "A",
+    "ko": "그래요? 그럼 몇 호선을 타야 해요?",
+    "vi": "Vậy ạ? Thế tôi phải đi tuyến số mấy ạ?"
+   },
+   {
+    "speaker": "B",
+    "ko": "저기 건너편 역에서 2호선을 타세요. 그리고 세 번째 역에서 내려서 4번 출구로 나가세요.",
+    "vi": "Chị đi tuyến số 2 ở ga đối diện đằng kia. Rồi xuống ở ga thứ ba và ra cửa số 4."
+   },
+   {
+    "speaker": "A",
+    "ko": "출구로 나가서 어느 쪽으로 가요?",
+    "vi": "Ra khỏi cửa rồi đi về phía nào ạ?"
+   },
+   {
+    "speaker": "B",
+    "ko": "똑바로 가서 첫 번째 사거리에서 오른쪽으로 도세요. 은행을 지나면 도서관이 있어요.",
+    "vi": "Chị đi thẳng rồi rẽ phải ở ngã tư thứ nhất. Qua ngân hàng là đến thư viện."
+   },
+   {
+    "speaker": "A",
+    "ko": "네, 알겠습니다. 시간이 많이 걸리지요?",
+    "vi": "Vâng, tôi hiểu rồi. Chắc mất nhiều thời gian phải không ạ?"
+   },
+   {
+    "speaker": "B",
+    "ko": "아니요, 이십 분쯤 걸려요. 길을 잃으면 역에서 다시 물어보세요.",
+    "vi": "Không, mất khoảng hai mươi phút thôi. Nếu lạc đường thì chị hỏi lại ở ga nhé."
+   }
   ]
  },
  "exercises": [
-  {"id": "s2u6-e1", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng điền vào chỗ trống.", "sentence": "실례합니다. 은행이 어디에 ___ 아세요?", "sentenceVi": "Xin lỗi, anh có biết ngân hàng ở đâu không ạ?", "options": ["있은지", "있어서", "있는지", "있지만"], "answer": 2, "explanation": "Câu hỏi lồng trong 알다/모르다 dùng -는지. 있다 đi với -는지, không đi với -은지."},
-  {"id": "s2u6-e2", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng điền vào chỗ trống.", "sentence": "내일 비행기에서 ___ 책을 사고 싶어요.", "sentenceVi": "Tôi muốn mua sách để đọc trên máy bay ngày mai.", "options": ["읽을", "읽은", "읽어서", "읽고"], "answer": 0, "explanation": "Ngày mai mới đọc nên dùng V-(으)ㄹ N: 읽다 → 읽을 책."},
-  {"id": "s2u6-e3", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng điền vào chỗ trống.", "sentence": "날씨가 ___ 같이 산책할까요?", "sentenceVi": "Trời đẹp thế này, mình cùng đi dạo nhé?", "options": ["좋는데", "좋은데", "좋지만", "좋아서요"], "answer": 1, "explanation": "좋다 là tính từ có patchim nên dùng -은데: 좋은데. Vế trước nêu bối cảnh, vế sau là lời rủ."},
-  {"id": "s2u6-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "횡단보도", "vi": "vạch sang đường"}, {"ko": "신호등", "vi": "đèn giao thông"}, {"ko": "출구", "vi": "lối ra"}, {"ko": "건너편", "vi": "phía đối diện"}, {"ko": "지도", "vi": "bản đồ"}], "explanation": "출구 (lối ra) trái nghĩa với 입구 (lối vào). 건너편 đi cùng nhóm với động từ 건너다 (băng qua)."},
-  {"id": "s2u6-e5", "type": "reading", "skill": "reading", "prompt": "Đọc lời chỉ đường và trả lời câu hỏi.", "passage": "우리 집은 지하철역에서 가까워요. 2번 출구로 나와서 똑바로 오세요. 조금 걸으면 사거리가 있는데 거기에서 왼쪽으로 도세요. 그리고 편의점을 지나면 꽃집이 있어요. 우리 집은 그 꽃집 건너편이에요.", "passageVi": "Nhà tôi gần ga tàu điện ngầm. Bạn ra cửa số 2 rồi đi thẳng. Đi bộ một chút sẽ có ngã tư, đến đó bạn rẽ trái. Rồi qua cửa hàng tiện lợi thì có tiệm hoa. Nhà tôi ở đối diện tiệm hoa đó.", "question": "이 사람의 집은 어디에 있어요?", "options": ["편의점 옆에 있어요.", "지하철역 안에 있어요.", "사거리 오른쪽에 있어요.", "꽃집 건너편에 있어요."], "answer": 3, "explanation": "Câu cuối: 우리 집은 그 꽃집 건너편이에요 – nhà ở đối diện tiệm hoa. Cửa hàng tiện lợi chỉ là nơi đi ngang qua."},
-  {"id": "s2u6-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.", "passage": "저는 서울에 온 지 한 달 됐어요. 어제 친구를 만나러 명동에 갔는데 길을 잃었어요. 지도를 봤지만 어디로 가야 하는지 알 수 없었어요. 그래서 어떤 아저씨께 길을 물어봤어요. 아저씨는 약속 장소까지 같이 가 주셨어요.", "passageVi": "Tôi đến Seoul được một tháng rồi. Hôm qua tôi đến Myeong-dong gặp bạn thì bị lạc đường. Tôi xem bản đồ nhưng không biết phải đi đâu. Vì vậy tôi đã hỏi đường một chú. Chú ấy đã đi cùng tôi đến tận chỗ hẹn.", "question": "이 글의 내용과 같은 것을 고르세요. (Chọn câu đúng với nội dung bài.)", "options": ["아저씨가 이 사람을 도와주셨어요.", "친구가 명동에서 길을 잃었어요.", "이 사람은 서울에 온 지 1년 됐어요.", "이 사람은 지도를 보고 혼자 길을 찾았어요."], "answer": 0, "explanation": "Chú ấy đã đi cùng đến chỗ hẹn (약속 장소까지 같이 가 주셨어요), tức là đã giúp. Người bị lạc là người viết, mới đến Seoul một tháng."},
-  {"id": "s2u6-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn: hiệu thuốc ở đâu?", "audio": "신호등을 지나서 오른쪽으로 도시면 약국이 있습니다.", "voice": "male", "options": ["Rẽ trái trước đèn giao thông", "Qua đèn giao thông rồi rẽ phải", "Qua đèn giao thông rồi rẽ trái", "Ngay trước đèn giao thông"], "answer": 1, "explanation": "신호등을 지나서 = đi qua đèn giao thông rồi; 오른쪽으로 도시면 = rẽ phải thì."},
-  {"id": "s2u6-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn: người nói định mua gì?", "audio": "지금 마실 물을 사러 편의점에 가는데 같이 갈래요?", "voice": "female", "options": ["Đồ ăn", "Bản đồ", "Nước uống", "Sách"], "answer": 2, "explanation": "마실 물을 사러 = đi mua nước để uống. -는데 nêu bối cảnh trước lời rủ 같이 갈래요?"},
-  {"id": "s2u6-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và xếp các từ thành câu.", "audio": "이 버스가 어디로 가는지 아세요?", "voice": "female", "words": ["이", "버스가", "어디로", "가는지", "아세요?"], "translation": "Anh có biết xe buýt này đi đâu không?", "explanation": "Câu hỏi lồng: 어디로 가요? → 어디로 가는지 아세요?"},
-  {"id": "s2u6-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và xếp các từ thành câu.", "audio": "오늘은 할 일이 많아서 못 나가요.", "voice": "male", "words": ["오늘은", "할", "일이", "많아서", "못", "나가요."], "translation": "Hôm nay tôi có nhiều việc phải làm nên không ra ngoài được.", "explanation": "할 일 = việc phải làm (V-(으)ㄹ N). 못 đứng ngay trước động từ."}
+  {
+   "id": "s2u6-e1",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng điền vào chỗ trống.",
+   "sentence": "지하철역에서 친구를 ___ 같이 박물관에 갔어요.",
+   "sentenceVi": "Tôi gặp bạn ở ga tàu điện ngầm rồi cùng đi bảo tàng.",
+   "options": [
+    "만났어서",
+    "만나서",
+    "만나면",
+    "만나지만"
+   ],
+   "answer": 1,
+   "explanation": "Gặp bạn rồi cùng làm việc tiếp theo: dùng -아/어서. Không chia quá khứ trước -아/어서 nên 만났어서 sai."
+  },
+  {
+   "id": "s2u6-e2",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng điền vào chỗ trống.",
+   "sentence": "가: 타오 씨는 베트남 사람___? 나: 네, 베트남 사람이에요.",
+   "sentenceVi": "A: Thảo là người Việt Nam phải không? B: Vâng, tôi là người Việt Nam.",
+   "options": [
+    "지요",
+    "이지요",
+    "이에요지요"
+   ],
+   "answer": 1,
+   "explanation": "Xác nhận điều mình khá chắc dùng -지요?. Sau danh từ có patchim (사람) phải có 이: 사람이지요?"
+  },
+  {
+   "id": "s2u6-e3",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng điền vào chỗ trống.",
+   "sentence": "도서관은 여기에서 ___ 번째 건물이에요.",
+   "sentenceVi": "Thư viện là tòa nhà thứ hai tính từ đây.",
+   "options": [
+    "둘",
+    "두",
+    "이"
+   ],
+   "answer": 1,
+   "explanation": "번째 đi với số thuần Hàn ở dạng đứng trước danh từ: 둘 → 두 번째."
+  },
+  {
+   "id": "s2u6-e4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
+   "pairs": [
+    {
+     "ko": "횡단보도",
+     "vi": "vạch sang đường"
+    },
+    {
+     "ko": "신호등",
+     "vi": "đèn giao thông"
+    },
+    {
+     "ko": "출구",
+     "vi": "lối ra"
+    },
+    {
+     "ko": "건너편",
+     "vi": "phía đối diện"
+    },
+    {
+     "ko": "환승역",
+     "vi": "ga chuyển tuyến"
+    }
+   ],
+   "explanation": "출구 (lối ra) trái nghĩa với 입구 (lối vào). 건너편 cùng gốc với 건너다 (băng qua)."
+  },
+  {
+   "id": "s2u6-e5",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc lời chỉ đường và trả lời câu hỏi.",
+   "passage": "우리 집은 지하철역에서 가까워요. 2번 출구로 나와서 똑바로 오세요. 그리고 두 번째 사거리에서 왼쪽으로 도세요. 편의점을 지나면 꽃집이 있어요. 우리 집은 그 꽃집 건너편에 있어요.",
+   "passageVi": "Nhà tôi gần ga tàu điện ngầm. Bạn ra cửa số 2 rồi đi thẳng. Sau đó rẽ trái ở ngã tư thứ hai. Qua cửa hàng tiện lợi thì có tiệm hoa. Nhà tôi ở đối diện tiệm hoa đó.",
+   "question": "이 사람의 집은 어디에 있어요?",
+   "options": [
+    "편의점 옆에 있어요.",
+    "꽃집 건너편에 있어요.",
+    "지하철역 안에 있어요.",
+    "첫 번째 사거리에 있어요."
+   ],
+   "answer": 1,
+   "explanation": "Câu cuối: 우리 집은 그 꽃집 건너편에 있어요. Cửa hàng tiện lợi chỉ là nơi đi ngang qua."
+  },
+  {
+   "id": "s2u6-e6",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.",
+   "passage": "저는 어제 친구를 만나러 명동에 갔어요. 하지만 지하철역에서 나와서 길을 잃었어요. 그래서 편의점 아저씨께 길을 물어봤어요. 아저씨는 약속 장소까지 같이 가 주셨어요. 정말 감사했어요.",
+   "passageVi": "Hôm qua tôi đến Myeong-dong để gặp bạn. Nhưng ra khỏi ga tàu điện ngầm thì tôi bị lạc đường. Vì vậy tôi đã hỏi đường chú ở cửa hàng tiện lợi. Chú ấy đã đi cùng tôi đến tận chỗ hẹn. Tôi thật sự rất biết ơn.",
+   "question": "이 글의 내용과 같은 것을 고르세요. (Chọn câu đúng với nội dung bài.)",
+   "options": [
+    "아저씨가 이 사람을 도와주셨어요.",
+    "친구가 명동에서 길을 잃었어요.",
+    "이 사람이 아저씨께 길을 알려 드렸어요.",
+    "이 사람은 혼자 약속 장소에 갔어요."
+   ],
+   "answer": 0,
+   "explanation": "Chú ấy đi cùng đến chỗ hẹn (약속 장소까지 같이 가 주셨어요), tức là đã giúp. Người bị lạc và hỏi đường là người viết."
+  },
+  {
+   "id": "s2u6-e7",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và chọn lời chỉ đường đúng.",
+   "audio": "첫 번째 신호등을 지나서 오른쪽으로 도세요.",
+   "voice": "male",
+   "options": [
+    "Qua đèn giao thông thứ nhất rồi rẽ trái",
+    "Qua đèn giao thông thứ hai rồi rẽ phải",
+    "Rẽ phải trước đèn giao thông thứ nhất",
+    "Qua đèn giao thông thứ nhất rồi rẽ phải"
+   ],
+   "answer": 3,
+   "explanation": "첫 번째 신호등을 지나서 = đi qua đèn giao thông thứ nhất rồi; 오른쪽으로 도세요 = hãy rẽ phải."
+  },
+  {
+   "id": "s2u6-e8",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
+   "audio": "이 버스가 공항에 가지요?",
+   "voice": "female",
+   "options": [
+    "네, 공항에서 왔어요.",
+    "네, 공항에 가요.",
+    "아니요, 삼십 분 걸려요."
+   ],
+   "answer": 1,
+   "explanation": "-지요? hỏi để xác nhận xe có đi sân bay không. Trả lời xác nhận bằng -아요/어요: 네, 공항에 가요."
+  },
+  {
+   "id": "s2u6-e9",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và xếp các từ thành câu.",
+   "audio": "세 번째 역에서 내려서 버스로 갈아타세요.",
+   "voice": "male",
+   "words": [
+    "세",
+    "번째",
+    "역에서",
+    "내려서",
+    "버스로",
+    "갈아타세요."
+   ],
+   "translation": "Hãy xuống ở ga thứ ba rồi đổi sang xe buýt.",
+   "explanation": "세 번째 역 = ga thứ ba; 내려서 = xuống rồi làm việc tiếp theo."
+  },
+  {
+   "id": "s2u6-e10",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và xếp các từ thành câu.",
+   "audio": "편의점에 가서 교통 카드를 샀어요.",
+   "voice": "female",
+   "words": [
+    "편의점에",
+    "가서",
+    "교통",
+    "카드를",
+    "샀어요."
+   ],
+   "translation": "Tôi đã đến cửa hàng tiện lợi rồi mua thẻ giao thông.",
+   "explanation": "가다 → 가서: đến đó rồi mua ở chính nơi đó. Quá khứ chỉ chia ở cuối câu."
+  }
  ]
 }

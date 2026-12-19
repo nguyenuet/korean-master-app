@@ -1,19 +1,8 @@
 import { useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
-import {
-  CheckCircle2,
-  XCircle,
-  ArrowRight,
-  ArrowLeft,
-  RotateCcw,
-  Trophy,
-  Headphones,
-  BookOpenCheck,
-  Send,
-  ListChecks,
-  Undo2,
-} from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronRight, RotateCcw, Undo2 } from 'lucide-react';
 import type { Exercise } from '../types';
+import { Mark, MatchBoard, OptionGrid } from './PracticeParts';
 import { SpeakButton } from './SpeakButton';
 import { AudioService } from '../services/audio';
 import { progressStore } from '../services/progress';
@@ -60,16 +49,19 @@ export function PracticeTab({
   exercises,
   unitId,
   onFinish,
+  onNextUnit,
 }: {
   exercises: Exercise[];
   unitId: string;
-  onFinish?: () => void;
+  onFinish: () => void;
+  onNextUnit?: () => void;
 }) {
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<number, Answer>>({});
   const [submitted, setSubmitted] = useState(false);
   const [view, setView] = useState<'quiz' | 'summary'>('quiz');
   const [matchSel, setMatchSel] = useState<number | null>(null);
+  const [confirming, setConfirming] = useState(false);
 
   // Deterministic shuffles per exercise
   const shuffled = useMemo(
@@ -101,20 +93,24 @@ export function PracticeTab({
   const goTo = (i: number) => {
     AudioService.stop();
     setMatchSel(null);
+    setConfirming(false);
     setIdx(Math.max(0, Math.min(exercises.length - 1, i)));
     setView('quiz');
   };
 
   const submit = () => {
-    const missing = exercises.length - answeredCount;
-    if (missing > 0 && !window.confirm(`Bạn còn ${missing} câu chưa trả lời. Vẫn nộp bài?`)) return;
+    if (answeredCount < exercises.length && !confirming) {
+      setConfirming(true);
+      return;
+    }
+    setConfirming(false);
     AudioService.stop();
     setSubmitted(true);
     setView('summary');
     progressStore.completeUnit(unitId, score);
     if (score >= 60) {
       try {
-        void confetti({ particleCount: 100, spread: 75, origin: { y: 0.6 } });
+        void confetti({ particleCount: 100, spread: 75, origin: { y: 0.6 }, colors: ['#1f6a54', '#86bda9', '#e8682f', '#f5a67e'], disableForReducedMotion: true });
       } catch {
         /* ignore */
       }
@@ -134,198 +130,166 @@ export function PracticeTab({
   if (submitted && view === 'summary') {
     const passed = score >= 60;
     return (
-      <div className="max-w-2xl mx-auto space-y-4">
-        <div className="bg-white rounded-3xl border border-slate-200 p-7 text-center shadow-sm animate-pop">
-          <div
-            className={`w-16 h-16 rounded-3xl mx-auto flex items-center justify-center mb-3 ${
-              passed ? 'bg-amber-100 text-amber-600' : 'bg-slate-100 text-slate-500'
-            }`}
-          >
-            <Trophy className="w-8 h-8" />
-          </div>
-          <h3 className="text-2xl font-extrabold text-slate-900">
-            {passed ? 'Hoàn thành bài học! 🎉' : 'Cố lên! Hãy làm lại để đạt từ 60% nhé'}
-          </h3>
-          <p className="text-sm text-slate-600 mt-1">
-            Đúng <b>{correctCount}</b> / {exercises.length} câu • Điểm: <b className="text-brand-600">{score}%</b>
+      <div className="animate-pop">
+        <div className="py-6 text-center">
+          <p className={`text-6xl font-bold tabular-nums tracking-tight ${passed ? 'text-brand-600' : 'text-ink'}`}>
+            {correctCount}/{exercises.length}
           </p>
-          <div className="flex flex-col sm:flex-row gap-3 justify-center mt-5">
-            <button
-              onClick={restart}
-              className="px-5 py-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 font-semibold text-sm inline-flex items-center justify-center gap-2"
-            >
-              <RotateCcw className="w-4 h-4" /> Làm lại
+          <h2 className="mt-3 text-xl font-bold">{passed ? 'Hoàn thành bài học' : 'Chưa đạt, làm lại nhé'}</h2>
+          <p className="mt-1 text-sm text-ink-mute">
+            {correctCount === exercises.length
+              ? 'Đúng hết cả bài.'
+              : passed
+                ? 'Bấm vào câu sai để xem đáp án và giải thích.'
+                : 'Đúng từ 6 câu là hoàn thành bài.'}
+          </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-2.5">
+            <button onClick={restart} className={passed ? 'btn-quiet' : 'btn-primary'}>
+              <RotateCcw className="h-4 w-4" /> Làm lại
             </button>
-            {onFinish && (
-              <button
-                onClick={onFinish}
-                className="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm"
-              >
-                Về trang chính
+            {passed && onNextUnit ? (
+              <button onClick={onNextUnit} className="btn-primary">
+                Bài tiếp theo <ArrowRight className="h-4 w-4" />
+              </button>
+            ) : (
+              <button onClick={onFinish} className="btn-quiet">
+                Về lộ trình
               </button>
             )}
           </div>
         </div>
 
-        <div className="bg-white rounded-3xl border border-slate-200 p-4 sm:p-5 shadow-sm">
-          <div className="text-sm font-bold text-slate-700 mb-3 flex items-center gap-2">
-            <ListChecks className="w-4 h-4" /> Kết quả từng câu – bấm để xem đáp án & giải thích
-          </div>
-          <div className="space-y-2">
-            {exercises.map((e, i) => (
+        <ul className="card mt-4 divide-y divide-line overflow-hidden">
+          {exercises.map((e, i) => (
+            <li key={e.id}>
               <button
-                key={e.id}
                 onClick={() => goTo(i)}
-                className={`w-full text-left p-3 rounded-2xl border flex items-center gap-3 transition hover:shadow-sm ${
-                  results[i] ? 'bg-emerald-50/60 border-emerald-200' : 'bg-rose-50/60 border-rose-200'
-                }`}
+                className="flex min-h-[56px] w-full items-center gap-3 px-4 text-left transition-colors hover:bg-brand-50"
               >
-                {results[i] ? (
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
-                ) : (
-                  <XCircle className="w-5 h-5 text-rose-500 shrink-0" />
-                )}
-                <span className="text-xs font-bold text-slate-500 w-12 shrink-0">Câu {i + 1}</span>
-                <span className="text-sm text-slate-800 truncate flex-1">{e.prompt}</span>
-                {!isAnswered(e, answers[i]) && (
-                  <span className="text-[11px] font-semibold text-slate-400 shrink-0">Bỏ trống</span>
-                )}
-                <ArrowRight className="w-4 h-4 text-slate-400 shrink-0" />
+                <Mark ok={results[i]} />
+                <span className="w-14 shrink-0 text-sm font-semibold">Câu {i + 1}</span>
+                <span className="flex-1 truncate text-sm text-ink-mute">{isAnswered(e, answers[i]) ? e.prompt : 'Bỏ trống'}</span>
+                <ChevronRight className="h-4 w-4 shrink-0 text-ink-mute" />
               </button>
-            ))}
-          </div>
-        </div>
+            </li>
+          ))}
+        </ul>
       </div>
     );
   }
 
   const correctHere = results[idx];
+  const last = idx === exercises.length - 1;
+  const order = ans.order ?? [];
 
   return (
-    <div className="max-w-2xl mx-auto">
+    <div>
       {/* Question navigator */}
-      <div className="mb-4 flex flex-wrap items-center gap-1.5">
+      <nav className="grid grid-cols-10 gap-1 sm:gap-1.5" aria-label="Chọn câu hỏi">
         {exercises.map((e, i) => {
-          const answered = isAnswered(e, answers[i]);
-          let cls = 'bg-white border-slate-200 text-slate-500 hover:border-brand-300';
-          if (submitted) cls = results[i] ? 'bg-emerald-500 border-emerald-500 text-white' : 'bg-rose-500 border-rose-500 text-white';
-          else if (answered) cls = 'bg-brand-100 border-brand-200 text-brand-800';
+          let bar = 'bg-ink/10';
+          if (submitted) bar = results[i] ? 'bg-brand-500' : 'bg-rose-500';
+          else if (isAnswered(e, answers[i])) bar = 'bg-brand-300';
           return (
             <button
               key={e.id}
               onClick={() => goTo(i)}
-              className={`w-9 h-9 rounded-xl border text-xs font-bold transition ${cls} ${
-                i === idx ? 'ring-2 ring-offset-1 ring-slate-900' : ''
+              aria-label={`Câu ${i + 1}`}
+              aria-current={i === idx ? 'step' : undefined}
+              className={`flex min-h-[44px] flex-col items-center justify-end gap-1.5 rounded-lg pb-1 text-sm tabular-nums ${
+                i === idx ? 'font-bold text-ink' : 'text-ink-mute hover:text-ink'
               }`}
             >
               {i + 1}
+              <span className="flex h-2 w-full items-end">
+                <span className={`w-full rounded-full ${bar} ${i === idx ? 'h-2' : 'h-1'}`} />
+              </span>
             </button>
           );
         })}
-        {submitted && (
-          <button
-            onClick={() => setView('summary')}
-            className="ml-auto px-3 h-9 rounded-xl bg-slate-900 text-white text-xs font-bold inline-flex items-center gap-1.5"
-          >
-            <ListChecks className="w-4 h-4" /> Bảng kết quả
-          </button>
-        )}
-      </div>
+      </nav>
 
-      <div className="bg-white rounded-3xl border border-slate-200/90 p-6 sm:p-7 shadow-sm space-y-5">
-        <div className="flex items-center justify-between gap-2 text-xs font-semibold">
-          {ex.skill === 'listening' ? (
-            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-700">
-              <Headphones className="w-3.5 h-3.5" /> Nghe
-            </span>
-          ) : (
-            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-700">
-              <BookOpenCheck className="w-3.5 h-3.5" /> Đọc
-            </span>
-          )}
-          <span className="text-slate-500">
-            Câu {idx + 1} / {exercises.length}
-          </span>
-        </div>
+      <div className="card mt-4 space-y-5 p-5 sm:p-8">
+        <p className="text-base font-medium text-ink-soft">{ex.prompt}</p>
 
-        <div className="text-sm font-bold text-slate-600">{ex.prompt}</div>
-
-        {/* Fill in the blank */}
         {ex.type === 'fill' && (
           <>
-            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
-              <div className="font-ko text-xl sm:text-2xl font-bold text-slate-900">{ex.sentence}</div>
-              {ex.sentenceVi && <div className="text-xs sm:text-sm text-slate-500 mt-1">{ex.sentenceVi}</div>}
+            <div>
+              <p className="font-ko text-2xl font-semibold leading-relaxed">
+                {ex.sentence.split('___').map((part, i) => (
+                  <span key={i}>
+                    {i > 0 && (
+                      <span
+                        className={`mx-0.5 inline-block min-w-[4rem] border-b-2 px-1 text-center ${
+                          ans.choice === undefined ? 'border-ink/25' : 'border-brand-500 text-brand-700'
+                        }`}
+                      >
+                        {ans.choice === undefined ? '\u00a0' : ex.options[ans.choice]}
+                      </span>
+                    )}
+                    {part}
+                  </span>
+                ))}
+              </p>
+              {ex.sentenceVi && <p className="mt-2 text-base text-ink-mute">{ex.sentenceVi}</p>}
             </div>
             <OptionGrid options={ex.options} choice={ans.choice} answer={ex.answer} submitted={submitted} onSelect={(c) => setAns({ choice: c })} />
           </>
         )}
 
-        {/* Reading comprehension */}
         {ex.type === 'reading' && (
           <>
-            <div className="p-5 rounded-2xl bg-amber-50/60 border border-amber-200/80 space-y-2">
-              <p className="font-ko text-base sm:text-lg font-medium text-slate-900 leading-relaxed whitespace-pre-line">
-                {ex.passage}
-              </p>
+            <div className="rounded-xl bg-paper p-4 sm:p-5">
+              <p className="whitespace-pre-line font-ko text-lg leading-loose">{ex.passage}</p>
               {submitted && ex.passageVi && (
-                <p className="text-xs text-slate-600 pt-2 border-t border-amber-200/70">{ex.passageVi}</p>
+                <p className="mt-3 border-t border-line pt-3 text-sm leading-relaxed text-ink-soft">{ex.passageVi}</p>
               )}
             </div>
-            <div className="font-bold text-slate-900 text-base">❓ {ex.question}</div>
+            <p className="text-lg font-semibold">{ex.question}</p>
             <OptionGrid options={ex.options} choice={ans.choice} answer={ex.answer} submitted={submitted} onSelect={(c) => setAns({ choice: c })} />
           </>
         )}
 
-        {/* Listen & choose */}
         {ex.type === 'listen-choice' && (
           <>
-            <div className="p-6 rounded-2xl bg-gradient-to-br from-brand-50 to-indigo-50 border border-brand-100 flex flex-col items-center text-center gap-3">
-              <SpeakButton text={ex.audio} id={`lc:${ex.id}`} voice={ex.voice} size="lg" label="Bấm để nghe" showSpeedToggle />
-              {submitted && <div className="font-ko text-lg font-bold text-brand-800">{ex.audio}</div>}
+            <div className="flex flex-col items-center gap-3 rounded-xl bg-paper px-4 py-8 text-center">
+              <SpeakButton text={ex.audio} id={`lc:${ex.id}`} voice={ex.voice} label="Nghe" />
+              {submitted && <p className="font-ko text-lg font-semibold">{ex.audio}</p>}
             </div>
             <OptionGrid options={ex.options} choice={ans.choice} answer={ex.answer} submitted={submitted} onSelect={(c) => setAns({ choice: c })} />
           </>
         )}
 
-        {/* Listen & order */}
         {ex.type === 'listen-order' && (
           <>
-            <div className="p-5 rounded-2xl bg-gradient-to-br from-brand-50 to-indigo-50 border border-brand-100 flex flex-col sm:flex-row items-center justify-between gap-3">
-              <div className="text-xs sm:text-sm text-slate-600">
-                Nghĩa gợi ý: <b className="text-slate-900">“{ex.translation}”</b>
-              </div>
-              <SpeakButton text={ex.audio} id={`lo:${ex.id}`} voice={ex.voice} size="md" label="Nghe câu" showSpeedToggle />
+            <div className="flex flex-col items-center gap-3 rounded-xl bg-paper px-4 py-6 text-center">
+              <SpeakButton text={ex.audio} id={`lo:${ex.id}`} voice={ex.voice} label="Nghe" />
+              <p className="text-base text-ink-soft">{ex.translation}</p>
             </div>
 
-            <div
-              className={`min-h-[64px] p-3.5 rounded-2xl border-2 border-dashed flex flex-wrap items-center gap-2 ${
-                submitted ? (correctHere ? 'border-emerald-300 bg-emerald-50/50' : 'border-rose-300 bg-rose-50/50') : 'border-slate-300 bg-slate-50'
-              }`}
-            >
-              {(ans.order ?? []).length === 0 ? (
-                <span className="text-xs text-slate-400">
-                  {submitted ? 'Bạn chưa sắp xếp câu này.' : 'Bấm các từ bên dưới theo đúng thứ tự bạn nghe được…'}
+            <div className="flex min-h-[60px] flex-wrap items-center gap-2 border-b-2 border-ink/15 pb-3">
+              {order.length === 0 && (
+                <span className="text-sm text-ink-mute">
+                  {submitted ? 'Bạn chưa xếp câu này.' : 'Bấm các từ bên dưới theo thứ tự nghe được.'}
                 </span>
-              ) : (
-                (ans.order ?? []).map((sIdx, pos) => (
-                  <button
-                    key={pos}
-                    disabled={submitted}
-                    onClick={() => setAns({ order: (ans.order ?? []).filter((_, i) => i !== pos) })}
-                    className="font-ko px-3.5 py-2 rounded-xl bg-brand-600 text-white font-bold text-base shadow-sm hover:bg-brand-700 transition disabled:hover:bg-brand-600"
-                  >
-                    {sh.words[sIdx].w}
-                  </button>
-                ))
               )}
-              {!submitted && (ans.order ?? []).length > 0 && (
+              {order.map((sIdx, pos) => (
+                <button
+                  key={pos}
+                  disabled={submitted}
+                  onClick={() => setAns({ order: order.filter((_, i) => i !== pos) })}
+                  className="min-h-[44px] rounded-xl bg-brand-600 px-4 font-ko text-lg font-medium text-white"
+                >
+                  {sh.words[sIdx].w}
+                </button>
+              ))}
+              {!submitted && order.length > 0 && (
                 <button
                   onClick={() => setAns({ order: [] })}
-                  className="ml-auto p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-white"
-                  title="Xóa hết"
+                  className="ml-auto grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-brand-50"
+                  aria-label="Xếp lại từ đầu"
                 >
-                  <Undo2 className="w-4 h-4" />
+                  <Undo2 className="h-5 w-5" />
                 </button>
               )}
             </div>
@@ -333,16 +297,14 @@ export function PracticeTab({
             {!submitted && (
               <div className="flex flex-wrap gap-2">
                 {sh.words.map((item, sIdx) => {
-                  const used = (ans.order ?? []).includes(sIdx);
+                  const used = order.includes(sIdx);
                   return (
                     <button
                       key={sIdx}
                       disabled={used}
-                      onClick={() => setAns({ order: [...(ans.order ?? []), sIdx] })}
-                      className={`font-ko px-4 py-2.5 rounded-xl font-bold text-base border transition ${
-                        used
-                          ? 'bg-slate-100 border-slate-200 text-slate-300 cursor-not-allowed'
-                          : 'bg-white border-slate-200 text-slate-900 hover:border-brand-400 hover:bg-brand-50'
+                      onClick={() => setAns({ order: [...order, sIdx] })}
+                      className={`min-h-[44px] rounded-xl border px-4 font-ko text-lg font-medium transition-colors ${
+                        used ? 'border-line bg-paper text-transparent' : 'border-line bg-white hover:border-brand-400 hover:bg-brand-50'
                       }`}
                     >
                       {item.w}
@@ -353,14 +315,13 @@ export function PracticeTab({
             )}
 
             {submitted && !correctHere && (
-              <div className="font-ko text-sm font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-xl px-3.5 py-2.5">
-                Đáp án đúng: {ex.words.join(' ')}
-              </div>
+              <p className="text-base">
+                Đáp án: <span className="font-ko font-semibold text-brand-700">{ex.words.join(' ')}</span>
+              </p>
             )}
           </>
         )}
 
-        {/* Match pairs */}
         {ex.type === 'match' && (
           <MatchBoard
             pairs={ex.pairs}
@@ -368,7 +329,15 @@ export function PracticeTab({
             match={ans.match ?? {}}
             submitted={submitted}
             selected={matchSel}
-            onSelectKo={(i) => setMatchSel((s) => (s === i ? null : i))}
+            onSelectKo={(i) => {
+              // Tapping a joined word again frees it
+              if (ans.match?.[i] !== undefined) {
+                const next = { ...ans.match };
+                delete next[i];
+                setAns({ match: next });
+              }
+              setMatchSel((s) => (s === i ? null : i));
+            }}
             onPick={(koIdx, viOrig) => {
               const next = { ...(ans.match ?? {}) };
               for (const k of Object.keys(next)) if (next[Number(k)] === viOrig) delete next[Number(k)];
@@ -376,252 +345,61 @@ export function PracticeTab({
               setAns({ match: next });
               setMatchSel(null);
             }}
-            onUnpair={(koIdx) => {
-              const next = { ...(ans.match ?? {}) };
-              delete next[koIdx];
-              setAns({ match: next });
-            }}
           />
         )}
 
-        {/* Result + explanation (only after submit) */}
         {submitted && (
-          <div
-            className={`p-4 rounded-2xl border flex items-start gap-3 ${
-              correctHere ? 'bg-emerald-50 border-emerald-200 text-emerald-950' : 'bg-rose-50 border-rose-200 text-rose-950'
-            }`}
-          >
-            {correctHere ? (
-              <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" />
-            ) : (
-              <XCircle className="w-6 h-6 text-rose-600 shrink-0 mt-0.5" />
-            )}
-            <div className="text-sm">
-              <div className="font-bold">
-                {correctHere ? 'Chính xác!' : isAnswered(ex, answers[idx]) ? 'Chưa đúng' : 'Bạn đã bỏ trống câu này'}
-              </div>
-              <div className="text-xs sm:text-sm mt-1 leading-relaxed opacity-90">{ex.explanation}</div>
+          <div className={`flex gap-3 rounded-xl p-4 ${correctHere ? 'bg-brand-50' : 'bg-rose-50'}`}>
+            <Mark ok={correctHere} />
+            <div>
+              <p className="font-semibold">
+                {correctHere ? 'Đúng rồi' : isAnswered(ex, answers[idx]) ? 'Chưa đúng' : 'Bạn bỏ trống câu này'}
+              </p>
+              <p className="mt-1 text-sm leading-relaxed text-ink-soft">{ex.explanation}</p>
             </div>
           </div>
         )}
-
-        {/* Navigation */}
-        <div className="pt-2 flex items-center justify-between gap-3">
-          <button
-            disabled={idx === 0}
-            onClick={() => goTo(idx - 1)}
-            className="px-4 py-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 disabled:opacity-40 font-semibold text-sm inline-flex items-center gap-1.5"
-          >
-            <ArrowLeft className="w-4 h-4" /> Câu trước
-          </button>
-
-          {!submitted && (
-            <span className="hidden sm:inline text-xs text-slate-400">
-              Đã trả lời {answeredCount}/{exercises.length}
-            </span>
-          )}
-
-          {idx < exercises.length - 1 ? (
-            <button
-              onClick={() => goTo(idx + 1)}
-              className="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm inline-flex items-center gap-1.5"
-            >
-              Câu sau <ArrowRight className="w-4 h-4" />
-            </button>
-          ) : submitted ? (
-            <button
-              onClick={() => setView('summary')}
-              className="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm inline-flex items-center gap-1.5"
-            >
-              <ListChecks className="w-4 h-4" /> Bảng kết quả
-            </button>
-          ) : (
-            <button
-              onClick={submit}
-              className="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm inline-flex items-center gap-1.5 shadow-lg shadow-brand-500/20"
-            >
-              <Send className="w-4 h-4" /> Nộp bài
-            </button>
-          )}
-        </div>
       </div>
 
-      {!submitted && idx < exercises.length - 1 && (
-        <div className="mt-4 text-center">
-          <button onClick={submit} className="text-xs font-semibold text-brand-700 hover:underline">
-            Nộp bài ngay ({answeredCount}/{exercises.length} câu đã trả lời)
+      {confirming && (
+        <div role="alert" className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-ember-50 p-4">
+          <p className="text-sm font-medium">Còn {exercises.length - answeredCount} câu chưa trả lời. Vẫn nộp bài?</p>
+          <div className="flex gap-2">
+            <button onClick={() => setConfirming(false)} className="btn-quiet">
+              Làm tiếp
+            </button>
+            <button onClick={submit} className="btn-primary">
+              Vẫn nộp
+            </button>
+          </div>
+        </div>
+      )}
+
+      <div className="mt-5 flex items-center justify-between gap-3">
+        <button disabled={idx === 0} onClick={() => goTo(idx - 1)} className="btn-quiet">
+          <ArrowLeft className="h-4 w-4" /> Câu trước
+        </button>
+        {!last ? (
+          <button onClick={() => goTo(idx + 1)} className="btn-primary">
+            Câu sau <ArrowRight className="h-4 w-4" />
+          </button>
+        ) : (
+          <button onClick={submitted ? () => setView('summary') : submit} className="btn-primary">
+            {submitted ? 'Xem kết quả' : 'Nộp bài'}
+          </button>
+        )}
+      </div>
+
+      {!last && (
+        <div className="mt-3 text-center">
+          <button
+            onClick={submitted ? () => setView('summary') : submit}
+            className="min-h-[44px] px-3 text-sm font-medium text-ink-mute underline-offset-4 hover:text-brand-700 hover:underline"
+          >
+            {submitted ? 'Xem kết quả' : 'Nộp bài luôn'}
           </button>
         </div>
       )}
-    </div>
-  );
-}
-
-function OptionGrid({
-  options,
-  choice,
-  answer,
-  submitted,
-  onSelect,
-}: {
-  options: string[];
-  choice: number | undefined;
-  answer: number;
-  submitted: boolean;
-  onSelect: (i: number) => void;
-}) {
-  return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-      {options.map((opt, i) => {
-        const selected = choice === i;
-        const isAnswer = i === answer;
-        let style = 'bg-white border-slate-200 hover:border-brand-300 text-slate-900';
-        if (!submitted && selected) style = 'bg-brand-50 border-brand-500 text-brand-900 ring-2 ring-brand-200';
-        else if (submitted) {
-          if (isAnswer) style = 'bg-emerald-50 border-emerald-500 text-emerald-950';
-          else if (selected) style = 'bg-rose-50 border-rose-400 text-rose-900';
-          else style = 'bg-slate-50 border-slate-200 text-slate-400';
-        }
-        return (
-          <button
-            key={i}
-            disabled={submitted}
-            onClick={() => onSelect(i)}
-            className={`p-4 rounded-2xl border-2 text-left font-ko font-semibold text-base transition flex items-center justify-between gap-2 ${style}`}
-          >
-            <span>{opt}</span>
-            {submitted && isAnswer && <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />}
-            {submitted && selected && !isAnswer && <XCircle className="w-5 h-5 text-rose-500 shrink-0" />}
-          </button>
-        );
-      })}
-    </div>
-  );
-}
-
-function MatchBoard({
-  pairs,
-  right,
-  match,
-  submitted,
-  selected,
-  onSelectKo,
-  onPick,
-  onUnpair,
-}: {
-  pairs: { ko: string; vi: string }[];
-  right: { vi: string; orig: number }[];
-  match: Record<number, number>;
-  submitted: boolean;
-  selected: number | null;
-  onSelectKo: (i: number) => void;
-  onPick: (koIdx: number, viOrig: number) => void;
-  onUnpair: (koIdx: number) => void;
-}) {
-  const koOfVi = (viOrig: number) => {
-    const k = Object.keys(match).find((key) => match[Number(key)] === viOrig);
-    return k === undefined ? null : Number(k);
-  };
-
-  if (submitted) {
-    return (
-      <div className="space-y-2">
-        {pairs.map((p, i) => {
-          const picked = match[i];
-          const ok = picked === i;
-          return (
-            <div
-              key={i}
-              className={`p-3.5 rounded-2xl border flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 ${
-                ok ? 'bg-emerald-50 border-emerald-200' : 'bg-rose-50 border-rose-200'
-              }`}
-            >
-              <span className="font-ko font-bold text-slate-900 sm:w-2/5">{p.ko}</span>
-              <span className="text-sm flex-1">
-                {picked !== undefined ? (
-                  <span className={ok ? 'text-emerald-800 font-semibold' : 'text-rose-700 line-through'}>{pairs[picked].vi}</span>
-                ) : (
-                  <span className="text-slate-400">(chưa nối)</span>
-                )}
-                {!ok && <span className="block text-emerald-800 font-semibold">✓ {p.vi}</span>}
-              </span>
-              {ok ? <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" /> : <XCircle className="w-5 h-5 text-rose-500 shrink-0" />}
-            </div>
-          );
-        })}
-      </div>
-    );
-  }
-
-  return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-      <div className="space-y-2">
-        <div className="text-xs font-bold uppercase text-slate-400 px-1">Tiếng Hàn – chọn 1 mục</div>
-        {pairs.map((p, i) => {
-          const paired = match[i] !== undefined;
-          const active = selected === i;
-          return (
-            <button
-              key={i}
-              onClick={() => onSelectKo(i)}
-              className={`w-full text-left p-3.5 rounded-2xl border font-ko font-bold text-base transition flex items-center gap-2 ${
-                active
-                  ? 'bg-brand-600 border-brand-600 text-white shadow-md'
-                  : paired
-                    ? 'bg-brand-50 border-brand-200 text-slate-900'
-                    : 'bg-white border-slate-200 hover:border-brand-300 text-slate-900'
-              }`}
-            >
-              <span
-                className={`w-6 h-6 rounded-lg text-xs flex items-center justify-center shrink-0 ${
-                  active ? 'bg-white/25 text-white' : 'bg-slate-100 text-slate-600'
-                }`}
-              >
-                {i + 1}
-              </span>
-              <span className="flex-1">{p.ko}</span>
-              {paired && !active && (
-                <span
-                  role="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onUnpair(i);
-                  }}
-                  className="text-[11px] font-sans font-semibold text-slate-400 hover:text-rose-600"
-                >
-                  Bỏ nối
-                </span>
-              )}
-            </button>
-          );
-        })}
-      </div>
-
-      <div className="space-y-2">
-        <div className="text-xs font-bold uppercase text-slate-400 px-1">Nghĩa tiếng Việt – chọn nghĩa tương ứng</div>
-        {right.map((r) => {
-          const k = koOfVi(r.orig);
-          return (
-            <button
-              key={r.orig}
-              disabled={selected === null}
-              onClick={() => selected !== null && onPick(selected, r.orig)}
-              className={`w-full text-left p-3.5 rounded-2xl border text-sm font-semibold transition flex items-center gap-2 ${
-                k !== null ? 'bg-brand-50 border-brand-200 text-slate-900' : 'bg-white border-slate-200 text-slate-800'
-              } ${selected !== null ? 'hover:border-brand-400 cursor-pointer' : 'cursor-default'}`}
-            >
-              <span
-                className={`w-6 h-6 rounded-lg text-xs flex items-center justify-center shrink-0 ${
-                  k !== null ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-300'
-                }`}
-              >
-                {k !== null ? k + 1 : '–'}
-              </span>
-              <span>{r.vi}</span>
-            </button>
-          );
-        })}
-      </div>
     </div>
   );
 }

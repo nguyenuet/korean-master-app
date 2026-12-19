@@ -20,68 +20,46 @@
   {"ko": "봉사 활동", "vi": "hoạt động tình nguyện", "roman": "bongsa hwaldong", "note": "[봉사 활똥]", "example": "주말마다 병원에서 봉사 활동을 해요.", "exampleVi": "Cuối tuần nào tôi cũng làm tình nguyện ở bệnh viện."}
  ],
  "grammar": [
-  {
-   "pattern": "V + 아/어 가다, V + 아/어 오다",
-   "meaning": "Cứ tiếp tục ... (từ nay về sau) / Đã ... suốt đến nay",
-   "explanation": "Hai mẫu này cho biết một hành động hay thay đổi kéo dài theo thời gian. -아/어 오다 nhìn từ quá khứ đến hiện tại, thường đi với 지금까지, 그동안, N 동안: 해 왔어요. -아/어 가다 nhìn từ hiện tại về phía trước, thường đi với 앞으로: 해 갈 거예요; nó còn diễn tả việc sắp hoàn tất: 다 끝나 가요. Phân biệt với 사 오다, 가져가다 đã học ở Sơ cấp 2, trong đó 오다/가다 là di chuyển thật trong không gian.",
-   "rules": [
-    {"condition": "Nguyên âm ㅏ, ㅗ", "form": "-아 가다/오다", "sample": "참다 → 참아 오다 (riêng 살아가다, 살아오다 là một từ, viết liền)"},
-    {"condition": "Các nguyên âm khác", "form": "-어 가다/오다", "sample": "배우다 → 배워 오다, 만들다 → 만들어 가다"},
-    {"condition": "하다", "form": "해 가다/오다", "sample": "준비하다 → 준비해 왔어요, 노력하다 → 노력해 갈 거예요"}
-   ],
-   "mistakes": [
-    "❌ 지금까지 노력해 갔어요. → ✅ 지금까지 노력해 왔어요. (Từ quá khứ đến nay dùng 오다.)",
-    "❌ 앞으로도 노력해 올 거예요. → ✅ 앞으로도 노력해 갈 거예요. (Hướng về tương lai dùng 가다.)",
-    "❌ 3년 동안 한국어를 배우고 왔어요. → ✅ 3년 동안 한국어를 배워 왔어요. (배우고 왔어요 nghĩa là “học xong rồi đến”.)"
-   ],
-   "examples": [
-    {"ko": "저는 10년 동안 이 일을 해 왔어요.", "vi": "Tôi đã làm công việc này suốt 10 năm nay."},
-    {"ko": "앞으로 우리의 꿈을 함께 이루어 가요.", "vi": "Từ nay chúng ta hãy cùng nhau dần thực hiện ước mơ nhé."},
-    {"ko": "숙제가 거의 다 끝나 가요.", "vi": "Bài tập sắp xong hết rồi."}
-   ]
-  },
-  {
-   "pattern": "V + 아/어야겠다",
-   "meaning": "Phải ... thôi, chắc phải ... (quyết tâm của người nói)",
-   "explanation": "Kết hợp -아/어야 하다 và -겠-, cho biết người nói vừa nhận ra việc cần làm và có ý định làm. Chủ ngữ thường là “tôi”, hay dùng khi tự nhủ (-아/어야겠다) hoặc nói với người khác (-아/어야겠어요). So với -아/어야 해요 (nghĩa vụ nói chung, quy định), mẫu này thể hiện ý chí, suy nghĩ ngay lúc nói. Không dùng để kể việc đã phải làm trong quá khứ.",
-   "rules": [
-    {"condition": "Nguyên âm ㅏ, ㅗ", "form": "-아야겠다", "sample": "가다 → 가야겠어요, 찾다 → 찾아야겠어요"},
-    {"condition": "Các nguyên âm khác", "form": "-어야겠다", "sample": "먹다 → 먹어야겠어요, 쉬다 → 쉬어야겠어요"},
-    {"condition": "하다", "form": "해야겠다", "sample": "운동하다 → 운동해야겠어요"},
-    {"condition": "Phủ định", "form": "-지 말아야겠다", "sample": "포기하다 → 포기하지 말아야겠어요"}
-   ],
-   "mistakes": [
-    "❌ 어제 병원에 가야겠었어요. → ✅ 어제 병원에 가야 했어요. (Việc phải làm trong quá khứ dùng -아/어야 했다.)",
-    "❌ 운동하야겠어요 → ✅ 운동해야겠어요. (하다 → 해야겠다.)",
-    "❌ 이제 공부해야겠다요. → ✅ 이제 공부해야겠어요. (Nói lịch sự dùng -겠어요, không gắn 요 vào -다.)"
-   ],
-   "examples": [
-    {"ko": "감기에 걸린 것 같아요. 병원에 가 봐야겠어요.", "vi": "Hình như tôi bị cảm rồi. Chắc phải đi bệnh viện xem sao."},
-    {"ko": "살이 쪄서 내일부터 운동해야겠어요.", "vi": "Tôi tăng cân rồi nên từ mai phải tập thể dục thôi."},
-    {"ko": "다음에는 실수하지 말아야겠어요.", "vi": "Lần sau tôi phải không mắc lỗi nữa mới được."}
-   ]
-  },
-  {
-   "pattern": "V/A + 다면",
-   "meaning": "Nếu như ..., giả sử ...",
-   "explanation": "Dùng để đặt giả thiết về một việc khó xảy ra, chưa chắc chắn hoặc trái với thực tế. Vế sau hay có -(으)ㄹ 거예요, -고 싶다, -겠-. Với điều kiện bình thường, chắc sẽ xảy ra thì dùng -(으)면: 봄이 오면 꽃이 펴요. Có thể thêm 만약(에) ở đầu câu để nhấn mạnh ý giả định. Cách chia giống -다고 하다.",
-   "rules": [
-    {"condition": "Động từ", "form": "-ㄴ다면 (không patchim, ㄹ) / -는다면 (có patchim)", "sample": "가다 → 간다면, 살다 → 산다면, 먹다 → 먹는다면"},
-    {"condition": "Tính từ, 있다/없다", "form": "-다면", "sample": "좋다 → 좋다면, 있다 → 있다면"},
-    {"condition": "Quá khứ", "form": "-았/었다면", "sample": "알다 → 알았다면, 하다 → 했다면"},
-    {"condition": "Danh từ", "form": "N이라면 / N라면", "sample": "학생 → 학생이라면, 부자 → 부자라면"}
-   ],
-   "mistakes": [
-    "❌ 유학을 가다면 → ✅ 유학을 간다면. (Động từ phải có -ㄴ/는다면.)",
-    "❌ 제가 부자이다면 → ✅ 제가 부자라면. (Danh từ dùng (이)라면.)",
-    "❌ 아침이 온다면 해가 떠요. → ✅ 아침이 오면 해가 떠요. (Việc chắc chắn xảy ra thì dùng -(으)면.)"
-   ],
-   "examples": [
-    {"ko": "만약 시간이 많다면 세계 여행을 하고 싶어요.", "vi": "Nếu như có nhiều thời gian, tôi muốn đi du lịch vòng quanh thế giới."},
-    {"ko": "제가 대통령이라면 학교를 많이 만들 거예요.", "vi": "Nếu tôi là tổng thống, tôi sẽ xây nhiều trường học."},
-    {"ko": "다시 태어난다면 가수가 되고 싶어요.", "vi": "Nếu được sinh ra lần nữa, tôi muốn làm ca sĩ."}
-   ]
-  }
+  {"pattern": "V + 아/어 가다, V + 아/어 오다", "meaning": "Cứ tiếp tục ... (từ nay về sau) / Đã ... suốt đến nay", "explanation": "Hai mẫu này cho biết một hành động hay thay đổi kéo dài theo thời gian. -아/어 오다 nhìn từ quá khứ đến hiện tại, thường đi với 지금까지, 그동안, N 동안: 해 왔어요. -아/어 가다 nhìn từ hiện tại về phía trước, thường đi với 앞으로: 해 갈 거예요; nó còn diễn tả việc sắp hoàn tất: 다 끝나 가요. Phân biệt với 사 오다, 가져가다 đã học ở Sơ cấp 2, trong đó 오다/가다 là di chuyển thật trong không gian.", "rules": [
+   {"condition": "Nguyên âm ㅏ, ㅗ", "form": "-아 가다/오다", "sample": "참다 → 참아 오다 (riêng 살아가다, 살아오다 là một từ, viết liền)"},
+   {"condition": "Các nguyên âm khác", "form": "-어 가다/오다", "sample": "배우다 → 배워 오다, 만들다 → 만들어 가다"},
+   {"condition": "하다", "form": "해 가다/오다", "sample": "준비하다 → 준비해 왔어요, 노력하다 → 노력해 갈 거예요"}
+  ], "mistakes": [
+   "❌ 지금까지 노력해 갔어요. → ✅ 지금까지 노력해 왔어요. (Từ quá khứ đến nay dùng 오다.)",
+   "❌ 앞으로도 노력해 올 거예요. → ✅ 앞으로도 노력해 갈 거예요. (Hướng về tương lai dùng 가다.)",
+   "❌ 3년 동안 한국어를 배우고 왔어요. → ✅ 3년 동안 한국어를 배워 왔어요. (배우고 왔어요 nghĩa là “học xong rồi đến”.)"
+  ], "examples": [
+   {"ko": "저는 10년 동안 이 일을 해 왔어요.", "vi": "Tôi đã làm công việc này suốt 10 năm nay."},
+   {"ko": "앞으로 우리의 꿈을 함께 이루어 가요.", "vi": "Từ nay chúng ta hãy cùng nhau dần thực hiện ước mơ nhé."},
+   {"ko": "숙제가 거의 다 끝나 가요.", "vi": "Bài tập sắp xong hết rồi."}
+  ]},
+  {"pattern": "V + 아/어야겠다", "meaning": "Phải ... thôi, chắc phải ... (quyết tâm của người nói)", "explanation": "Kết hợp -아/어야 하다 và -겠-, cho biết người nói vừa nhận ra việc cần làm và có ý định làm. Chủ ngữ thường là “tôi”, hay dùng khi tự nhủ (-아/어야겠다) hoặc nói với người khác (-아/어야겠어요). So với -아/어야 해요 (nghĩa vụ nói chung, quy định), mẫu này thể hiện ý chí, suy nghĩ ngay lúc nói. Không dùng để kể việc đã phải làm trong quá khứ.", "rules": [
+   {"condition": "Nguyên âm ㅏ, ㅗ", "form": "-아야겠다", "sample": "가다 → 가야겠어요, 찾다 → 찾아야겠어요"},
+   {"condition": "Các nguyên âm khác", "form": "-어야겠다", "sample": "먹다 → 먹어야겠어요, 쉬다 → 쉬어야겠어요"},
+   {"condition": "하다", "form": "해야겠다", "sample": "운동하다 → 운동해야겠어요"},
+   {"condition": "Phủ định", "form": "-지 말아야겠다", "sample": "포기하다 → 포기하지 말아야겠어요"}
+  ], "mistakes": [
+   "❌ 어제 병원에 가야겠었어요. → ✅ 어제 병원에 가야 했어요. (Việc phải làm trong quá khứ dùng -아/어야 했다.)",
+   "❌ 운동하야겠어요 → ✅ 운동해야겠어요. (하다 → 해야겠다.)",
+   "❌ 이제 공부해야겠다요. → ✅ 이제 공부해야겠어요. (Nói lịch sự dùng -겠어요, không gắn 요 vào -다.)"
+  ], "examples": [
+   {"ko": "감기에 걸린 것 같아요. 병원에 가 봐야겠어요.", "vi": "Hình như tôi bị cảm rồi. Chắc phải đi bệnh viện xem sao."},
+   {"ko": "살이 쪄서 내일부터 운동해야겠어요.", "vi": "Tôi tăng cân rồi nên từ mai phải tập thể dục thôi."},
+   {"ko": "다음에는 실수하지 말아야겠어요.", "vi": "Lần sau tôi phải không mắc lỗi nữa mới được."}
+  ]},
+  {"pattern": "V/A + 았/었으면 좋겠다", "meaning": "Ước gì ..., mong là ..., giá mà ... thì tốt", "explanation": "Dùng để nói lên mong muốn, hy vọng về một việc chưa xảy ra hoặc khác với thực tế. Tuy có hình thức quá khứ -았/었- nhưng nghĩa không phải quá khứ. Nghĩa rất gần với -(으)면 좋겠다 đã học ở Sơ cấp 2, nhưng thể hiện niềm mong mỏi mạnh hơn. So với V-고 싶다 (chỉ nói về việc chính mình muốn làm), mẫu này dùng được cho cả người khác, sự vật, thời tiết. Nó cũng là cách nhờ khéo: 일찍 왔으면 좋겠어요 (mong bạn đến sớm).", "rules": [
+   {"condition": "Nguyên âm ㅏ, ㅗ", "form": "-았으면 좋겠다", "sample": "가다 → 갔으면 좋겠어요, 좋다 → 좋았으면 좋겠어요"},
+   {"condition": "Các nguyên âm khác", "form": "-었으면 좋겠다", "sample": "있다 → 있었으면 좋겠어요, 쉬다 → 쉬었으면 좋겠어요"},
+   {"condition": "하다", "form": "했으면 좋겠다", "sample": "합격하다 → 합격했으면 좋겠어요"},
+   {"condition": "Danh từ có / không có patchim", "form": "N이었으면 / N였으면 좋겠다", "sample": "방학 → 방학이었으면, 부자 → 부자였으면"}
+  ], "mistakes": [
+   "❌ 시험에 합격했으면 좋았어요. (ý: mong sẽ đỗ) → ✅ 시험에 합격했으면 좋겠어요. (Mong ước thì cuối câu phải là 좋겠다.)",
+   "❌ 동생이 열심히 공부하고 싶어요. (ý: tôi mong em học chăm) → ✅ 동생이 열심히 공부했으면 좋겠어요. (Mong người khác làm thì không dùng -고 싶다.)"
+  ], "examples": [
+   {"ko": "이번에는 꼭 성공했으면 좋겠어요.", "vi": "Mong là lần này tôi nhất định sẽ thành công."},
+   {"ko": "동생이 꿈을 이루었으면 좋겠어요.", "vi": "Tôi mong em tôi thực hiện được ước mơ."},
+   {"ko": "집이 좀 더 넓었으면 좋겠어요.", "vi": "Ước gì nhà rộng hơn một chút."}
+  ]}
  ],
  "dialogue": {
   "title": "Mục tiêu cuối năm",
@@ -90,24 +68,24 @@
   "lines": [
    {"speaker": "A", "ko": "지훈 씨, 벌써 올해도 다 끝나 가네요. 올해 목표는 이루었어요?", "vi": "Ji-hun này, năm nay cũng sắp hết rồi nhỉ. Bạn đã đạt mục tiêu năm nay chưa?"},
    {"speaker": "B", "ko": "아니요, 자격증 시험에 도전했는데 떨어졌어요.", "vi": "Chưa, tôi thử sức với kỳ thi lấy chứng chỉ nhưng trượt rồi."},
-   {"speaker": "A", "ko": "그동안 꾸준히 준비해 왔잖아요. 포기하지 마세요.", "vi": "Thời gian qua bạn đã chuẩn bị đều đặn mà. Đừng bỏ cuộc nhé."},
+   {"speaker": "A", "ko": "그동안 꾸준히 준비해 왔으니까 포기하지 마세요.", "vi": "Thời gian qua bạn đã chuẩn bị đều đặn rồi nên đừng bỏ cuộc nhé."},
    {"speaker": "B", "ko": "네, 내년에 다시 도전해야겠어요. 란 씨의 꿈은 뭐예요?", "vi": "Vâng, sang năm tôi phải thử lại thôi. Ước mơ của Lan là gì?"},
    {"speaker": "A", "ko": "한국어 선생님이 되는 것이에요. 그래서 삼 년 동안 한국어를 공부해 왔어요.", "vi": "Là trở thành giáo viên tiếng Hàn. Vì thế tôi đã học tiếng Hàn suốt ba năm nay."},
-   {"speaker": "B", "ko": "만약 한국에서 공부할 기회가 생긴다면 유학을 갈 거예요?", "vi": "Nếu như có cơ hội học ở Hàn Quốc, bạn sẽ đi du học chứ?"},
-   {"speaker": "A", "ko": "물론이에요. 유학을 간다면 봉사 활동도 해 보고 싶어요.", "vi": "Tất nhiên rồi. Nếu được đi du học, tôi còn muốn thử làm tình nguyện nữa."},
-   {"speaker": "B", "ko": "란 씨는 꼭 성공할 거예요. 저도 최선을 다해야겠어요.", "vi": "Lan nhất định sẽ thành công. Tôi cũng phải cố gắng hết sức thôi."}
+   {"speaker": "B", "ko": "한국에서 공부할 기회가 생기면 유학을 갈 거예요?", "vi": "Nếu có cơ hội học ở Hàn Quốc, bạn sẽ đi du học chứ?"},
+   {"speaker": "A", "ko": "물론이에요. 좋은 기회가 생겼으면 좋겠어요. 한국에서 봉사 활동도 해 보고 싶어요.", "vi": "Tất nhiên rồi. Ước gì có cơ hội tốt. Tôi còn muốn thử làm tình nguyện ở Hàn Quốc nữa."},
+   {"speaker": "B", "ko": "란 씨가 꼭 꿈을 이루었으면 좋겠어요. 저도 최선을 다해야겠어요.", "vi": "Mong Lan nhất định thực hiện được ước mơ. Tôi cũng phải cố gắng hết sức thôi."}
   ]
  },
  "exercises": [
   {"id": "s3u13-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "저는 지금까지 5년 동안 이 회사에서 ___.", "sentenceVi": "Tôi đã làm việc ở công ty này suốt 5 năm cho đến nay.", "options": ["일해 갈 거예요", "일해야겠어요", "일해 왔어요", "일하려고 해요"], "answer": 2, "explanation": "Việc kéo dài từ quá khứ đến nay (지금까지, 5년 동안) dùng -아/어 오다: 일해 왔어요."},
   {"id": "s3u13-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "요즘 건강이 안 좋아졌어요. 내일부터 매일 ___.", "sentenceVi": "Dạo này sức khỏe tôi kém đi. Từ ngày mai tôi phải tập thể dục mỗi ngày thôi.", "options": ["운동해야겠어요", "운동해 왔어요", "운동했어요", "운동해야 했어요"], "answer": 0, "explanation": "Người nói vừa nhận ra việc cần làm và quyết tâm làm từ ngày mai → -아/어야겠어요. 운동해야 했어요 là quá khứ."},
-  {"id": "s3u13-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "만약 제가 ___ 하늘을 날아 보고 싶어요.", "sentenceVi": "Nếu như tôi là chim, tôi muốn thử bay trên trời.", "options": ["새다면", "새라면", "새여야", "새지만"], "answer": 1, "explanation": "Giả định với danh từ: N(이)라면. 새 không có patchim → 새라면."},
+  {"id": "s3u13-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "내일 친구들과 소풍을 가요. 비가 안 ___ 좋겠어요.", "sentenceVi": "Ngày mai tôi đi dã ngoại với bạn bè. Mong là trời không mưa.", "options": ["와서", "왔으면", "오려면", "오지만"], "answer": 1, "explanation": "Mong ước về thời tiết: -았/었으면 좋겠다. 오다 → 왔으면 좋겠어요."},
   {"id": "s3u13-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "기회", "vi": "cơ hội"}, {"ko": "재능", "vi": "tài năng"}, {"ko": "실천하다", "vi": "thực hiện"}, {"ko": "보람", "vi": "cảm giác đáng công"}, {"ko": "응원하다", "vi": "cổ vũ"}], "explanation": "Cụm hay dùng: 기회가 생기다 (có cơ hội), 재능이 있다 (có năng khiếu), 보람을 느끼다 (thấy việc mình làm đáng công), 꿈을 응원하다 (ủng hộ ước mơ)."},
   {"id": "s3u13-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "제 꿈은 의사가 되는 것이에요. 저는 고등학교 때부터 병원에서 봉사 활동을 해 왔어요. 아픈 사람들을 도와주면서 의사가 되기로 결심했어요. 작년에 대학교 시험에 떨어져서 많이 울었어요. 하지만 가족 덕분에 어려움을 극복할 수 있었어요. 올해는 최선을 다해서 꼭 꿈을 이루어야겠어요.", "passageVi": "Ước mơ của tôi là trở thành bác sĩ. Từ hồi cấp ba đến nay tôi vẫn làm tình nguyện ở bệnh viện. Trong lúc giúp đỡ người bệnh, tôi đã quyết tâm trở thành bác sĩ. Năm ngoái tôi trượt kỳ thi vào đại học nên đã khóc rất nhiều. Nhưng nhờ gia đình, tôi đã vượt qua được khó khăn. Năm nay tôi phải cố gắng hết sức để nhất định thực hiện ước mơ.", "question": "Nội dung nào đúng với đoạn văn?", "options": ["Năm ngoái người viết đã thi đỗ", "Gia đình phản đối ước mơ của người viết", "Người viết đang làm bác sĩ", "Người viết làm tình nguyện từ hồi cấp ba"], "answer": 3, "explanation": "“고등학교 때부터 병원에서 봉사 활동을 해 왔어요” → làm tình nguyện từ hồi cấp ba đến nay. Năm ngoái người viết thi trượt và gia đình là chỗ dựa giúp vượt qua."},
-  {"id": "s3u13-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và trả lời câu hỏi.", "passage": "선생님이 우리 반 학생들에게 소원이 뭐냐고 하셨어요. 미나 씨는 시간이 많다면 세계 여행을 하고 싶다고 했어요. 타오 씨는 돈이 많다면 부모님께 집을 사 드리고 싶다고 했어요. 저는 기회가 생긴다면 한국에서 일해 보고 싶어요. 그래서 한국 회사에 들어가기 위해서 자격증 시험을 준비하고 있어요. 우리 모두 소원을 이루었으면 좋겠어요.", "passageVi": "Thầy giáo hỏi học sinh lớp tôi có điều ước gì. Mina nói nếu có nhiều thời gian thì muốn đi du lịch vòng quanh thế giới. Thảo nói nếu có nhiều tiền thì muốn mua nhà biếu bố mẹ. Tôi thì nếu có cơ hội, tôi muốn thử làm việc ở Hàn Quốc. Vì vậy tôi đang chuẩn bị thi chứng chỉ để vào công ty Hàn Quốc. Mong sao tất cả chúng tôi đều đạt được điều ước.", "question": "Người viết muốn làm gì?", "options": ["Đi du lịch thế giới", "Làm việc ở Hàn Quốc", "Mua nhà cho bố mẹ", "Trở thành giáo viên"], "answer": 1, "explanation": "“저는 기회가 생긴다면 한국에서 일해 보고 싶어요.” Du lịch thế giới là điều ước của Mina, mua nhà là của Thảo."},
+  {"id": "s3u13-e6", "type": "reading", "skill": "reading", "prompt": "Đọc bài viết và trả lời câu hỏi.", "passage": "선생님이 우리 반 학생들에게 소원이 뭐냐고 하셨어요. 미나 씨는 시간이 많으면 세계 여행을 하고 싶다고 했어요. 타오 씨는 돈이 많으면 부모님께 집을 사 드리고 싶다고 했어요. 저는 기회가 생기면 한국에서 일해 보고 싶어요. 그래서 한국 회사에 들어가기 위해서 자격증 시험을 준비하고 있어요. 우리 모두 소원을 이루었으면 좋겠어요.", "passageVi": "Thầy giáo hỏi học sinh lớp tôi có điều ước gì. Mina nói nếu có nhiều thời gian thì muốn đi du lịch vòng quanh thế giới. Thảo nói nếu có nhiều tiền thì muốn mua nhà biếu bố mẹ. Tôi thì nếu có cơ hội, tôi muốn thử làm việc ở Hàn Quốc. Vì vậy tôi đang chuẩn bị thi chứng chỉ để vào công ty Hàn Quốc. Mong sao tất cả chúng tôi đều đạt được điều ước.", "question": "Người viết muốn làm gì?", "options": ["Đi du lịch thế giới", "Làm việc ở Hàn Quốc", "Mua nhà cho bố mẹ", "Trở thành giáo viên"], "answer": 1, "explanation": "“저는 기회가 생기면 한국에서 일해 보고 싶어요.” Du lịch thế giới là điều ước của Mina, mua nhà là của Thảo."},
   {"id": "s3u13-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn việc người nói quyết định làm.", "audio": "시험에 떨어졌지만 포기하지 말고 다시 도전해야겠어요.", "voice": "female", "options": ["Thử sức lại lần nữa", "Bỏ cuộc và nghỉ ngơi", "Chuyển sang kỳ thi khác", "Hỏi lại kết quả thi"], "answer": 0, "explanation": "다시 도전해야겠어요 = phải thử sức lại thôi; 포기하지 말고 = đừng bỏ cuộc."},
-  {"id": "s3u13-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp nhất.", "audio": "만약 한 달 동안 쉴 수 있다면 뭐 하고 싶어요?", "voice": "male", "options": ["네, 한 달 전에 쉬었어요.", "아니요, 아직 안 끝났어요.", "제주도에서 살아 보고 싶어요.", "지금까지 쉬어 왔어요."], "answer": 2, "explanation": "Câu hỏi: “Nếu được nghỉ một tháng, bạn muốn làm gì?” → “Tôi muốn sống thử ở đảo Jeju.”"},
+  {"id": "s3u13-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp nhất.", "audio": "올해 소원이 뭐예요?", "voice": "male", "options": ["네, 소원을 빌었어요.", "아니요, 아직 안 끝났어요.", "가족이 모두 건강했으면 좋겠어요.", "지금까지 노력해 왔어요."], "answer": 2, "explanation": "Câu hỏi: “Điều ước năm nay của bạn là gì?” → “Mong cả gia đình đều khỏe mạnh.” (-았/었으면 좋겠다)"},
   {"id": "s3u13-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "그동안 꿈을 이루기 위해서 노력해 왔어요.", "voice": "male", "words": ["그동안", "꿈을", "이루기", "위해서", "노력해", "왔어요."], "translation": "Thời gian qua tôi đã luôn nỗ lực để thực hiện ước mơ.", "explanation": "그동안 + V-기 위해서 (mục đích) + V-아/어 왔어요 (kéo dài đến nay)."},
-  {"id": "s3u13-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "유학을 간다면 어느 나라로 가고 싶어요?", "voice": "female", "words": ["유학을", "간다면", "어느", "나라로", "가고", "싶어요?"], "translation": "Nếu đi du học, bạn muốn đi nước nào?", "explanation": "Giả định (간다면) đứng trước, câu hỏi chính đứng sau. N(으)로 chỉ hướng đi đến."}
+  {"id": "s3u13-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "이번에는 꼭 시험에 합격했으면 좋겠어요.", "voice": "female", "words": ["이번에는", "꼭", "시험에", "합격했으면", "좋겠어요."], "translation": "Mong là lần này tôi nhất định sẽ đỗ kỳ thi.", "explanation": "Điều mong ước ở dạng -았/었으면 đứng trước 좋겠어요: 합격했으면 좋겠어요."}
  ]
 }

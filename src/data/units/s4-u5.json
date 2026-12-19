@@ -1,114 +1,135 @@
 {
  "vocab": [
-  {"ko": "청혼하다", "vi": "cầu hôn", "roman": "cheonghonhada", "note": "Hanja 請婚 = thỉnh hôn. 프러포즈하다 cũng hay dùng.", "example": "남자 친구가 바닷가에서 청혼했어요.", "exampleVi": "Bạn trai đã cầu hôn tôi ở bờ biển."},
-  {"ko": "상견례", "vi": "buổi gặp mặt hai gia đình trước khi cưới", "roman": "sanggyeonnye", "note": "[상견녜]. Tương tự lễ chạm ngõ ở Việt Nam.", "example": "다음 주에 양쪽 부모님이 만나는 상견례를 해요.", "exampleVi": "Tuần sau có buổi gặp mặt cha mẹ hai bên."},
-  {"ko": "예식장", "vi": "nhà hàng, trung tâm tổ chức lễ cưới", "roman": "yesikjang", "note": "[예식짱]", "example": "봄에는 예식장을 예약하기가 어려워요.", "exampleVi": "Mùa xuân khó đặt được nơi tổ chức cưới."},
-  {"ko": "청첩장", "vi": "thiệp cưới", "roman": "cheongcheopjang", "note": "[청첩짱]", "example": "친구에게 청첩장을 받았어요.", "exampleVi": "Tôi nhận được thiệp cưới của bạn."},
-  {"ko": "신랑", "vi": "chú rể", "roman": "sillang", "note": "[실랑]. Hanja 新郞 = tân lang.", "example": "신랑이 긴장해서 땀을 흘렸어요.", "exampleVi": "Chú rể hồi hộp đến toát mồ hôi."},
-  {"ko": "신부", "vi": "cô dâu", "roman": "sinbu", "note": "Hanja 新婦 = tân phụ.", "example": "하얀 드레스를 입은 신부가 정말 예뻤어요.", "exampleVi": "Cô dâu mặc váy trắng thật đẹp."},
-  {"ko": "하객", "vi": "khách dự cưới", "roman": "hagaek", "note": "Hanja 賀客 = hạ khách (khách đến chúc mừng).", "example": "결혼식에 하객이 많이 왔어요.", "exampleVi": "Có rất nhiều khách đến dự đám cưới."},
-  {"ko": "축의금", "vi": "tiền mừng cưới", "roman": "chuguigeum", "note": "[추긔금], thường nghe [추기금].", "example": "축의금은 봉투에 넣어서 내요.", "exampleVi": "Tiền mừng cưới thì bỏ vào phong bì rồi đưa."},
-  {"ko": "주례", "vi": "việc chủ trì hôn lễ; người chủ hôn", "roman": "jurye", "example": "대학교 때 교수님이 주례를 해 주셨어요.", "exampleVi": "Giáo sư thời đại học đã chủ trì hôn lễ cho chúng tôi."},
-  {"ko": "혼수", "vi": "đồ đạc sắm sửa khi cưới", "roman": "honsu", "note": "Thường là đồ nội thất, đồ điện gia dụng cho nhà mới.", "example": "혼수로 냉장고와 침대를 샀어요.", "exampleVi": "Chúng tôi mua tủ lạnh và giường làm đồ cưới."},
-  {"ko": "신혼여행", "vi": "tuần trăng mật", "roman": "sinhonnyeohaeng", "note": "[신혼녀행] – thêm âm ㄴ.", "example": "신혼여행은 다낭으로 가려고 해요.", "exampleVi": "Chúng tôi định đi trăng mật ở Đà Nẵng."},
-  {"ko": "신혼부부", "vi": "vợ chồng mới cưới", "roman": "sinhonbubu", "note": "Hanja 新婚夫婦 = tân hôn phu phụ.", "example": "옆집에 신혼부부가 이사 왔어요.", "exampleVi": "Vợ chồng mới cưới chuyển đến nhà bên cạnh."},
-  {"ko": "배우자", "vi": "bạn đời, vợ hoặc chồng", "roman": "baeuja", "example": "배우자를 고를 때 성격이 가장 중요해요.", "exampleVi": "Khi chọn bạn đời, tính cách là quan trọng nhất."},
-  {"ko": "연애결혼", "vi": "hôn nhân do yêu đương tự tìm hiểu", "roman": "yeonaegyeolhon", "note": "[여내결혼]", "example": "요즘은 대부분 연애결혼을 해요.", "exampleVi": "Bây giờ đa phần là yêu rồi cưới."},
-  {"ko": "중매", "vi": "mai mối", "roman": "jungmae", "note": "Hanja 仲媒 = trọng môi. 중매결혼: cưới qua mai mối.", "example": "우리 부모님은 중매로 만나셨어요.", "exampleVi": "Bố mẹ tôi gặp nhau qua mai mối."},
-  {"ko": "인연", "vi": "duyên, nhân duyên", "roman": "inyeon", "note": "[이년]. Hanja 因緣 = nhân duyên.", "example": "우리가 만난 것도 인연이에요.", "exampleVi": "Chúng ta gặp nhau cũng là cái duyên."},
-  {"ko": "미혼", "vi": "chưa kết hôn", "roman": "mihon", "note": "Hanja 未婚 = vị hôn. Trái nghĩa: 기혼.", "example": "제 친구들은 아직 다 미혼이에요.", "exampleVi": "Bạn bè tôi vẫn đều chưa kết hôn."},
-  {"ko": "생략하다", "vi": "lược bỏ, bỏ qua", "roman": "saengnyakada", "note": "[생냐카다]. Hanja 省略 = tỉnh lược.", "example": "요즘은 주례를 생략하는 결혼식도 많아요.", "exampleVi": "Dạo này nhiều đám cưới bỏ phần chủ hôn."}
+  {"ko": "취업", "vi": "xin được việc, đi làm", "roman": "chwieop", "note": "Hanja 就業 = tựu nghiệp. 취업하다 gần nghĩa với 취직하다: có việc làm.", "example": "형은 대학교를 졸업하자마자 취업했어요.", "exampleVi": "Anh tôi vừa tốt nghiệp đại học là có việc làm ngay."},
+  {"ko": "채용", "vi": "tuyển dụng", "roman": "chaeyong", "note": "채용하다: tuyển dụng; 채용 공고: thông báo tuyển dụng.", "example": "홈페이지에서 채용 공고를 봤어요.", "exampleVi": "Tôi thấy thông báo tuyển dụng trên trang web."},
+  {"ko": "지원하다", "vi": "ứng tuyển, đăng ký xin vào", "roman": "jiwonhada", "note": "Hanja 志願 = chí nguyện. Đi với 에: 회사에 지원하다.", "example": "이번에 무역 회사 세 곳에 지원했어요.", "exampleVi": "Lần này tôi ứng tuyển vào ba công ty thương mại."},
+  {"ko": "이력서", "vi": "sơ yếu lý lịch, CV", "roman": "iryeokseo", "note": "[이력써]. Hanja 履歷書 = lý lịch thư. Hồ sơ, giấy tờ nói chung: 서류.", "example": "이력서에 사진을 붙여야 해요?", "exampleVi": "Có phải dán ảnh vào sơ yếu lý lịch không?"},
+  {"ko": "자기소개서", "vi": "thư giới thiệu bản thân khi xin việc", "roman": "jagisogaeseo", "note": "Nói tắt: 자소서.", "example": "자기소개서는 솔직하게 쓰는 게 좋아요.", "exampleVi": "Thư giới thiệu bản thân nên viết thành thật."},
+  {"ko": "면접관", "vi": "người phỏng vấn", "roman": "myeonjeopgwan", "note": "[면접꽌]. 면접: phỏng vấn.", "example": "면접관이 어려운 질문을 했어요.", "exampleVi": "Người phỏng vấn đã hỏi câu khó."},
+  {"ko": "지원자", "vi": "ứng viên", "roman": "jiwonja", "example": "지원자가 백 명이 넘는대요.", "exampleVi": "Nghe nói có hơn một trăm ứng viên."},
+  {"ko": "동기", "vi": "động cơ, lý do", "roman": "donggi", "note": "지원 동기: lý do ứng tuyển. Từ đồng âm 동기 còn nghĩa “người vào cùng đợt”.", "example": "우리 회사에 지원한 동기가 무엇입니까?", "exampleVi": "Lý do bạn ứng tuyển vào công ty chúng tôi là gì?"},
+  {"ko": "경력", "vi": "kinh nghiệm làm việc", "roman": "gyeongnyeok", "note": "[경녁]. Hanja 經歷 = kinh lịch.", "example": "저는 은행에서 일한 경력이 있습니다.", "exampleVi": "Tôi có kinh nghiệm làm việc ở ngân hàng."},
+  {"ko": "자격증", "vi": "chứng chỉ, bằng cấp nghề", "roman": "jagyeokjeung", "note": "[자격쯩]. 자격증을 따다: lấy chứng chỉ.", "example": "컴퓨터 자격증을 따려고 학원에 다녀요.", "exampleVi": "Tôi đi học thêm để lấy chứng chỉ tin học."},
+  {"ko": "적성", "vi": "năng khiếu, sự phù hợp của bản thân", "roman": "jeokseong", "note": "[적썽]. 적성에 맞다: hợp với mình (nói về nghề, ngành).", "example": "이 일은 제 적성에 잘 맞아요.", "exampleVi": "Công việc này rất hợp với tôi."},
+  {"ko": "능력", "vi": "năng lực, khả năng", "roman": "neungnyeok", "note": "[능녁]. Hanja 能力 = năng lực.", "example": "회사는 능력 있는 사람을 찾고 있어요.", "exampleVi": "Công ty đang tìm người có năng lực."},
+  {"ko": "업무", "vi": "công việc, nghiệp vụ", "roman": "eommu", "note": "[엄무]", "example": "입사하면 어떤 업무를 하게 됩니까?", "exampleVi": "Nếu vào công ty, tôi sẽ làm công việc gì?"},
+  {"ko": "연봉", "vi": "lương năm", "roman": "yeonbong", "note": "Ở Hàn Quốc, lương thường được nói theo năm.", "example": "연봉보다 적성이 더 중요해요.", "exampleVi": "Sự phù hợp quan trọng hơn lương năm."},
+  {"ko": "신입 사원", "vi": "nhân viên mới", "roman": "sinip sawon", "note": "Hanja 新入社員. 경력 사원: nhân viên đã có kinh nghiệm.", "example": "우리 회사는 봄에 신입 사원을 뽑아요.", "exampleVi": "Công ty tôi tuyển nhân viên mới vào mùa xuân."},
+  {"ko": "갖추다", "vi": "có đủ, trang bị", "roman": "gatchuda", "note": "[갇추다]. 경험을 갖추다, 자격을 갖추다.", "example": "외국어 실력을 갖춘 사람이 필요합니다.", "exampleVi": "Chúng tôi cần người có khả năng ngoại ngữ."},
+  {"ko": "발전", "vi": "sự phát triển", "roman": "baljeon", "note": "[발쩐]. Hanja 發展 = phát triển.", "example": "이 기술은 나라의 발전에 도움이 돼요.", "exampleVi": "Kỹ thuật này giúp ích cho sự phát triển của đất nước."},
+  {"ko": "기여하다", "vi": "đóng góp", "roman": "giyeohada", "note": "Đi với 에: 발전에 기여하다.", "example": "회사의 발전에 기여하고 싶습니다.", "exampleVi": "Tôi muốn đóng góp vào sự phát triển của công ty."}
  ],
  "grammar": [
   {
-   "pattern": "V/A-다면서요?",
-   "meaning": "Nghe nói là ... phải không?",
-   "explanation": "Dùng để hỏi lại, xác nhận với người nghe một điều mình đã nghe được từ người khác hay ở đâu đó. Thường là chuyện liên quan đến người nghe hoặc người nghe biết rõ. Cách chia giống câu gián tiếp -다고 하다. So với -다고 들었어요 chỉ kể lại điều đã nghe, -다면서요? mong người nghe xác nhận. Với bạn bè, người dưới thì nói -다면서?. Với điều chính mắt mình thấy thì không dùng.",
+   "pattern": "V/A-아/어야",
+   "meaning": "Phải ... thì mới ... (điều kiện bắt buộc)",
+   "explanation": "Vế trước là điều kiện nhất định phải có thì việc ở vế sau mới xảy ra được. Vế sau thường dùng hiện tại, tương lai hoặc -(으)ㄹ 수 있다, và không dùng câu mệnh lệnh hay rủ rê. So với -(으)면 (nếu ... thì), mẫu này nhấn mạnh rằng thiếu điều kiện đó là không được: 연습하면 잘해요 (luyện thì giỏi), 연습해야 잘해요 (phải luyện thì mới giỏi). Đừng nhầm với -아/어야 하다 (phải làm gì): ở đây sau -아/어야 còn một vế câu nữa.",
    "rules": [
-    {"condition": "Động từ hiện tại", "form": "V + -ㄴ다면서요? / -는다면서요?", "sample": "결혼하다 → 결혼한다면서요?, 먹다 → 먹는다면서요?"},
-    {"condition": "Tính từ, 있다/없다", "form": "A + -다면서요?", "sample": "바쁘다 → 바쁘다면서요?, 있다 → 있다면서요?"},
-    {"condition": "Quá khứ", "form": "V/A + -았/었다면서요?", "sample": "청혼하다 → 청혼했다면서요?"},
-    {"condition": "Danh từ", "form": "N + (이)라면서요?", "sample": "신랑 → 신랑이라면서요?, 부부 → 부부라면서요?"}
+    {"condition": "Nguyên âm cuối của thân từ là ㅏ, ㅗ", "form": "V/A + -아야", "sample": "가다 → 가야, 오다 → 와야, 좋다 → 좋아야"},
+    {"condition": "Các nguyên âm khác", "form": "V/A + -어야", "sample": "먹다 → 먹어야, 있다 → 있어야, 배우다 → 배워야"},
+    {"condition": "Từ có 하다", "form": "해야", "sample": "공부하다 → 공부해야, 건강하다 → 건강해야"},
+    {"condition": "Danh từ có patchim / không có patchim", "form": "N + 이어야 / 여야", "sample": "학생 → 학생이어야, 친구 → 친구여야"}
    ],
    "mistakes": [
-    "Dùng -다면서요 với động từ hiện tại mà thiếu ㄴ/는: ❌ 다음 달에 결혼하다면서요? → ✅ 다음 달에 결혼한다면서요?",
-    "Dùng với danh từ như tính từ: ❌ 동생이 의사다면서요? → ✅ 동생이 의사라면서요?",
-    "Dùng cho điều tự mình thấy: nhìn thấy tuyết rơi thì không nói ❌ 눈이 온다면서요? mà nói ✅ 눈이 오네요."
+    "Vế sau là mệnh lệnh: ❌ 표가 있어야 들어가세요 → ✅ 표가 있으면 들어가세요.",
+    "Danh từ thiếu 이어: ❌ 학생야 할인을 받을 수 있어요 → ✅ 학생이어야 할인을 받을 수 있어요.",
+    "Nhầm nguyên âm: ❌ 경력이 있아야 해요 → ✅ 경력이 있어야 해요. Nguyên âm của 있다 là ㅣ nên dùng -어야."
    ],
    "examples": [
-    {"ko": "수진 씨, 다음 달에 결혼한다면서요? 축하해요!", "vi": "Sujin, nghe nói tháng sau cô kết hôn phải không? Chúc mừng nhé!"},
-    {"ko": "신랑이 요리사라면서요?", "vi": "Nghe nói chú rể là đầu bếp phải không?"},
-    {"ko": "그 예식장은 음식이 맛있다면서요?", "vi": "Nghe nói nhà hàng cưới đó đồ ăn ngon phải không?"}
+    {"ko": "외국어를 잘해야 그 회사에 들어갈 수 있어요.", "vi": "Phải giỏi ngoại ngữ thì mới vào được công ty đó."},
+    {"ko": "일이 적성에 맞아야 오래 다닐 수 있어요.", "vi": "Công việc phải hợp với mình thì mới làm lâu được."},
+    {"ko": "잠을 잘 자야 면접에서 실수를 안 해요.", "vi": "Phải ngủ ngon thì mới không mắc lỗi khi phỏng vấn."}
    ]
   },
   {
-   "pattern": "V-는 셈이다, A-(으)ㄴ 셈이다",
-   "meaning": "Coi như là ..., gần như là ...",
-   "explanation": "Diễn tả rằng xét tổng thể thì tình huống gần như giống với điều được nói, dù không chính xác hoàn toàn. Thường kèm theo căn cứ ở vế trước: con số, phần lớn, so sánh. Vì vậy nếu sự việc đúng y nguyên thì không dùng. Việc đã hoàn thành dùng V-(으)ㄴ 셈이다: 다 끝난 셈이다 = coi như xong.",
+   "pattern": "V-아/어 놓다",
+   "meaning": "... sẵn, ... rồi để đó",
+   "explanation": "Nói rằng làm xong một việc rồi giữ nguyên kết quả đó, thường là chuẩn bị trước cho việc sau. Câu hay có 미리, 벌써. So với -았/었어요 chỉ nói là đã làm, mẫu này thêm ý “để sẵn, kết quả vẫn còn”. Chủ yếu đi với ngoại động từ, tức động từ có 을/를, và chủ ngữ phải là người làm ra kết quả. Trong khẩu ngữ, 놓아 thường rút thành 놔, 놓았어요 thành 놨어요. -아/어 두다 có nghĩa gần giống và thường thay được.",
    "rules": [
-    {"condition": "Động từ (hiện tại)", "form": "V + -는 셈이다", "sample": "매일 만나다 → 매일 만나는 셈이다"},
-    {"condition": "Động từ (đã xong)", "form": "V + -(으)ㄴ 셈이다", "sample": "끝나다 → 끝난 셈이다, 먹다 → 먹은 셈이다"},
-    {"condition": "Tính từ", "form": "A + -(으)ㄴ 셈이다", "sample": "싸다 → 싼 셈이다"},
-    {"condition": "Danh từ", "form": "N + 인 셈이다", "sample": "가족 → 가족인 셈이다"}
+    {"condition": "Nguyên âm cuối của thân từ là ㅏ, ㅗ", "form": "V + -아 놓다", "sample": "사다 → 사 놓다, 찾다 → 찾아 놓다"},
+    {"condition": "Các nguyên âm khác", "form": "V + -어 놓다", "sample": "쓰다 → 써 놓다, 만들다 → 만들어 놓다"},
+    {"condition": "Từ có 하다", "form": "해 놓다", "sample": "준비하다 → 준비해 놓다, 예약하다 → 예약해 놓다"}
    ],
    "mistakes": [
-    "Dùng cho sự thật hiển nhiên: ❌ 저는 베트남 사람인 셈이에요 (khi đúng là người Việt) → ✅ 저는 베트남 사람이에요.",
-    "Dùng -는 cho việc đã xong: ❌ 준비가 거의 다 끝나는 셈이에요 → ✅ 준비가 거의 다 끝난 셈이에요."
+    "Chia quá khứ ở động từ trước: ❌ 이력서를 썼어 놓았어요 → ✅ 이력서를 써 놓았어요. Quá khứ chỉ chia ở 놓다.",
+    "Dùng với nội động từ: ❌ 저는 어제 회사에 가 놓았어요 → ✅ 저는 어제 회사에 갔어요. 가다 không để lại kết quả giữ sẵn."
    ],
    "examples": [
-    {"ko": "예식장도 예약하고 청첩장도 만들었으니까 준비는 다 한 셈이에요.", "vi": "Đặt nhà hàng rồi, thiệp cũng làm rồi nên coi như đã chuẩn bị xong."},
-    {"ko": "일주일에 여섯 번 만나니까 매일 만나는 셈이에요.", "vi": "Một tuần gặp sáu lần nên coi như ngày nào cũng gặp."},
-    {"ko": "20년 동안 같이 살았으니까 가족인 셈이에요.", "vi": "Sống cùng nhau 20 năm nên coi như là người nhà."}
+    {"ko": "이력서를 미리 써 놓았어요.", "vi": "Tôi đã viết sẵn sơ yếu lý lịch."},
+    {"ko": "면접 때 입을 옷을 사 놓았어요.", "vi": "Tôi đã mua sẵn bộ đồ để mặc hôm phỏng vấn."},
+    {"ko": "예상 질문을 뽑아 놓고 매일 연습해요.", "vi": "Tôi chọn sẵn các câu hỏi dự đoán rồi luyện tập mỗi ngày."}
    ]
   },
   {
-   "pattern": "V/A-기는요",
-   "meaning": "... gì đâu; làm gì có chuyện ...",
-   "explanation": "Dùng trong hội thoại để phủ nhận nhẹ nhàng lời đối phương vừa nói, thường lặp lại chính từ đó. Rất hay dùng để khiêm tốn khi được khen: 잘하기는요. Sau đó thường nói thêm một câu giải thích. Khi nói nhanh rút thành -긴요. Không chia quá khứ trước -기는요. Với bạn bè dùng -기는. Không dùng để trả lời người trên khi cần nghiêm túc, vì nghe hơi suồng sã.",
+   "pattern": "V-는지, A-(으)ㄴ지 알다/모르다",
+   "meaning": "Biết / không biết là ... (ai, gì, khi nào, có ... hay không)",
+   "explanation": "Đưa một câu hỏi vào làm phần phụ của câu có 알다, 모르다, 궁금하다, 물어보다. Phần trước thường có từ để hỏi như 누가, 언제, 어디, 왜, 어떻게. Nếu là câu hỏi có/không thì thường nói hai vế: 오는지 안 오는지. Hỏi lịch sự thì dùng -는지 아세요? thay cho câu hỏi trực tiếp. Đừng nhầm với -(으)ㄹ 줄 알다 (biết cách làm): 운전할 줄 알아요 là “tôi biết lái xe”.",
    "rules": [
-    {"condition": "Động từ, tính từ", "form": "V/A + -기는요", "sample": "잘하다 → 잘하기는요, 예쁘다 → 예쁘기는요"},
-    {"condition": "Danh từ", "form": "N + 은요 / 는요", "sample": "부자 → 부자는요, 미인 → 미인은요"}
+    {"condition": "Động từ, 있다/없다 ở hiện tại", "form": "V + -는지", "sample": "하다 → 뭘 하는지, 있다 → 어디 있는지, 만들다 → 어떻게 만드는지"},
+    {"condition": "Tính từ có patchim / không có patchim", "form": "A + -은지 / -ㄴ지", "sample": "좋다 → 뭐가 좋은지, 비싸다 → 뭐가 비싼지"},
+    {"condition": "Quá khứ / tương lai", "form": "-았/었는지 / -(으)ㄹ지", "sample": "오다 → 누가 왔는지, 하다 → 뭘 할지"},
+    {"condition": "Danh từ", "form": "N + 인지", "sample": "누구 → 누구인지, 언제 → 언제인지"}
    ],
    "mistakes": [
-    "Chia quá khứ: ❌ 잘했기는요 → ✅ 잘하기는요. Kể cả khi nói về việc đã qua.",
-    "Dùng để đồng ý: A: 많이 바빠요? – B: ❌ 바쁘기는요. 정말 바빠요. → ✅ 네, 정말 바빠요. -기는요 là phủ nhận, nên câu sau không thể khẳng định lại."
+    "Dùng dạng hiện tại cho việc đã xảy ra: ❌ 어제 면접에 왜 떨어지는지 모르겠어요 → ✅ 어제 면접에 왜 떨어졌는지 모르겠어요.",
+    "Thiếu 지: ❌ 회사가 어디에 있는 몰라요 → ✅ 회사가 어디에 있는지 몰라요.",
+    "Dùng -는지 với tính từ: ❌ 연봉이 높는지 궁금해요 → ✅ 연봉이 높은지 궁금해요."
    ],
    "examples": [
-    {"ko": "가: 한국말을 정말 잘하시네요. 나: 잘하기는요. 아직 멀었어요.", "vi": "A: Anh nói tiếng Hàn giỏi thật. B: Giỏi gì đâu ạ. Tôi còn kém lắm."},
-    {"ko": "가: 결혼 준비가 힘들지요? 나: 힘들기는요. 재미있어요.", "vi": "A: Chuẩn bị cưới mệt lắm nhỉ? B: Mệt gì đâu. Vui mà."},
-    {"ko": "가: 일찍 왔네요. 나: 일찍 오기는요. 저도 방금 왔어요.", "vi": "A: Bạn đến sớm nhỉ. B: Sớm gì đâu. Tôi cũng vừa mới đến."}
+    {"ko": "면접을 어디에서 보는지 아세요?", "vi": "Bạn có biết phỏng vấn ở đâu không?"},
+    {"ko": "어떤 일이 제 적성에 맞는지 잘 모르겠어요.", "vi": "Tôi không rõ công việc nào hợp với mình."},
+    {"ko": "그 회사의 연봉이 높은지 낮은지 몰라요.", "vi": "Tôi không biết lương năm của công ty đó cao hay thấp."}
+   ]
+  },
+  {
+   "pattern": "V-고자 하다",
+   "meaning": "Muốn, có ý định ... (trang trọng)",
+   "explanation": "Diễn tả ý định, mục đích của chủ ngữ một cách trang trọng, dùng trong phỏng vấn, phát biểu, thư xin việc, bài viết. Nghĩa gần với -(으)려고 하다 nhưng trang trọng hơn nhiều, nên không dùng khi nói chuyện thân mật hằng ngày. Dạng -고자 cũng có thể nối hai vế: “nhằm, để”. Chỉ dùng với động từ, không chia quá khứ trước -고자. Sau -고자 không dùng câu mệnh lệnh hay rủ rê.",
+   "rules": [
+    {"condition": "Động từ (có hoặc không có patchim)", "form": "V + -고자 하다", "sample": "일하다 → 일하고자 하다, 돕다 → 돕고자 하다"},
+    {"condition": "Nối hai vế, chỉ mục đích", "form": "V + -고자 + vế sau", "sample": "배우고자 지원했습니다."},
+    {"condition": "Ý định trong quá khứ", "form": "V + -고자 했다", "sample": "설명하고자 했습니다."}
+   ],
+   "mistakes": [
+    "Dùng trong câu thân mật: ❌ 나 커피 마시고자 해 → ✅ 나 커피 마시려고 해. -고자 하다 chỉ hợp với văn viết, lời nói trang trọng.",
+    "Dùng với mệnh lệnh: ❌ 취업하고자 열심히 공부하세요 → ✅ 취업하려면 열심히 공부하세요."
+   ],
+   "examples": [
+    {"ko": "저는 이 회사에서 제 능력을 키우고자 합니다.", "vi": "Tôi mong muốn được trau dồi năng lực của mình tại công ty này."},
+    {"ko": "한국의 기술을 배우고자 유학을 왔습니다.", "vi": "Tôi đi du học nhằm học hỏi kỹ thuật của Hàn Quốc."},
+    {"ko": "오늘은 새로운 계획을 설명하고자 합니다.", "vi": "Hôm nay tôi xin trình bày về kế hoạch mới."}
    ]
   }
  ],
  "dialogue": {
-  "title": "Nghe nói bạn sắp cưới?",
-  "context": "Trang gặp lại Hyunwoo, đồng nghiệp cũ. Cô vừa nghe tin anh sắp kết hôn.",
+  "title": "Buổi phỏng vấn xin việc",
+  "context": "Đức đang phỏng vấn vào một công ty Hàn Quốc bán mỹ phẩm ở Việt Nam. Người phỏng vấn là trưởng phòng nhân sự Kim Eunju.",
   "speakers": {
-   "A": {"name": "Trang", "nameKo": "짱", "gender": "female"},
-   "B": {"name": "Hyunwoo", "nameKo": "현우", "gender": "male"}
+   "A": {"name": "Kim Eunju", "nameKo": "김은주", "gender": "female"},
+   "B": {"name": "Đức", "nameKo": "득", "gender": "male"}
   },
   "lines": [
-   {"speaker": "A", "ko": "현우 씨, 다음 달에 결혼한다면서요? 축하해요!", "vi": "Anh Hyunwoo, nghe nói tháng sau anh kết hôn phải không? Chúc mừng anh!"},
-   {"speaker": "B", "ko": "고마워요. 안 그래도 청첩장을 주려던 참이었어요. 여기 있어요.", "vi": "Cảm ơn cô. Tôi cũng đang định đưa thiệp cưới đây. Thiệp đây ạ."},
-   {"speaker": "A", "ko": "와, 예쁘네요. 신부는 어떻게 만났어요? 중매로 만났어요?", "vi": "Oa, đẹp quá. Anh gặp cô dâu thế nào? Qua mai mối à?"},
-   {"speaker": "B", "ko": "중매는요. 대학교 때 친구였는데 10년 만에 우연히 다시 만났어요.", "vi": "Mai mối gì đâu. Hồi đại học là bạn, 10 năm sau tình cờ gặp lại."},
-   {"speaker": "A", "ko": "정말 인연이네요. 결혼 준비하느라고 힘들지요?", "vi": "Đúng là có duyên. Chuẩn bị cưới chắc mệt lắm nhỉ?"},
-   {"speaker": "B", "ko": "힘들기는요. 예식장도 예약했고 혼수도 샀으니까 이제 다 끝난 셈이에요.", "vi": "Mệt gì đâu. Nhà hàng đặt rồi, đồ cưới cũng mua rồi nên giờ coi như xong."},
-   {"speaker": "A", "ko": "신혼여행은 베트남으로 간다면서요?", "vi": "Nghe nói hai người đi trăng mật ở Việt Nam phải không?"},
-   {"speaker": "B", "ko": "네, 푸꾸옥에 가기로 했어요. 짱 씨가 좋은 식당 좀 알려 주세요.", "vi": "Vâng, chúng tôi quyết định đi Phú Quốc. Trang giới thiệu cho tôi quán ăn ngon nhé."},
-   {"speaker": "A", "ko": "그럼요. 결혼식에도 꼭 갈게요.", "vi": "Tất nhiên rồi. Tôi nhất định sẽ đến dự đám cưới."}
+   {"speaker": "A", "ko": "안녕하세요? 이력서 잘 봤습니다. 먼저 우리 회사에 지원한 동기를 말씀해 주세요.", "vi": "Chào anh. Chúng tôi đã xem kỹ sơ yếu lý lịch. Trước tiên anh hãy cho biết lý do ứng tuyển vào công ty chúng tôi."},
+   {"speaker": "B", "ko": "저는 무역 회사에서 2년 동안 일했습니다. 그 경력을 살려서 일하고자 지원했습니다.", "vi": "Tôi đã làm ở công ty thương mại hai năm. Tôi ứng tuyển vì muốn làm việc phát huy kinh nghiệm đó."},
+   {"speaker": "A", "ko": "우리 회사가 어떤 일을 하는지 아십니까?", "vi": "Anh có biết công ty chúng tôi làm gì không?"},
+   {"speaker": "B", "ko": "네, 한국 화장품을 베트남에 파는 회사입니다. 홈페이지에서 정보를 미리 찾아 놓았습니다.", "vi": "Vâng, là công ty bán mỹ phẩm Hàn Quốc sang Việt Nam. Tôi đã tìm sẵn thông tin trên trang web."},
+   {"speaker": "A", "ko": "맞습니다. 이 업무는 두 나라 말을 다 잘해야 할 수 있습니다. 한국어 자격증이 있습니까?", "vi": "Đúng vậy. Công việc này phải giỏi cả hai thứ tiếng thì mới làm được. Anh có chứng chỉ tiếng Hàn không?"},
+   {"speaker": "B", "ko": "네, 작년에 자격증을 따 놓았습니다. 매일 한국어로 일기도 쓰고 있습니다.", "vi": "Vâng, tôi đã lấy sẵn chứng chỉ từ năm ngoái. Hằng ngày tôi cũng viết nhật ký bằng tiếng Hàn."},
+   {"speaker": "A", "ko": "좋습니다. 합격하면 언제부터 일할 수 있습니까?", "vi": "Tốt lắm. Nếu trúng tuyển, anh có thể làm việc từ khi nào?"},
+   {"speaker": "B", "ko": "다음 달부터 일할 수 있습니다. 열심히 배워서 회사의 발전에 기여하고자 합니다.", "vi": "Tôi có thể làm từ tháng sau. Tôi mong muốn chăm chỉ học hỏi để đóng góp vào sự phát triển của công ty."},
+   {"speaker": "A", "ko": "네, 잘 들었습니다. 결과는 다음 주에 이메일로 알려 드리겠습니다.", "vi": "Vâng, cảm ơn phần trả lời của anh. Chúng tôi sẽ thông báo kết quả qua email vào tuần sau."}
   ]
  },
  "exercises": [
-  {"id": "s4u5-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để xác nhận điều đã nghe được.", "sentence": "흐엉 씨, 이번 주말에 ___? 정말 축하해요!", "sentenceVi": "Hương, nghe nói cuối tuần này cô kết hôn phải không? Chúc mừng cô nhé!", "options": ["결혼하다면서요", "결혼한다면서요", "결혼이라면서요", "결혼하기는요"], "answer": 1, "explanation": "결혼하다 là động từ không có patchim ở thì hiện tại → -ㄴ다면서요: 결혼한다면서요? -기는요 dùng để phủ nhận."},
-  {"id": "s4u5-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "하객 백 명 중에서 아흔다섯 명이 왔으니까 다 ___.", "sentenceVi": "Trong 100 khách có 95 người đến nên coi như đã đến đủ.", "options": ["온 셈이에요", "온 척했어요", "오려던 참이에요", "오는 중이에요"], "answer": 0, "explanation": "95/100 người → “coi như đã đến đủ” = V-(으)ㄴ 셈이다. 척하다 = giả vờ, -(으)려던 참이다 = vừa định, -는 중이다 = đang."},
-  {"id": "s4u5-e3", "type": "fill", "skill": "reading", "prompt": "Chọn lời đáp khiêm tốn phù hợp.", "sentence": "가: 요리를 정말 잘하시네요. 나: ___. 그냥 조금 할 줄 알아요.", "sentenceVi": "A: Anh nấu ăn giỏi thật đấy. B: Giỏi gì đâu ạ. Tôi chỉ biết nấu chút ít thôi.", "options": ["잘했기는요", "잘하거든요", "잘하기는요", "잘하려고요"], "answer": 2, "explanation": "Phủ nhận nhẹ lời khen → V-기는요: 잘하기는요. Không chia quá khứ trước -기는요. 잘하거든요 nghĩa là “vì tôi giỏi mà”, ngược ý khiêm tốn."},
-  {"id": "s4u5-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "신랑", "vi": "chú rể"}, {"ko": "신부", "vi": "cô dâu"}, {"ko": "하객", "vi": "khách dự cưới"}, {"ko": "청첩장", "vi": "thiệp cưới"}, {"ko": "축의금", "vi": "tiền mừng cưới"}], "explanation": "신랑 (tân lang), 신부 (tân phụ), 하객 (hạ khách), 청첩장 (thiệp cưới), 축의금 (tiền mừng)."},
-  {"id": "s4u5-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "지난주에 친구의 결혼식에 갔다. 보통 결혼식에는 하객이 이삼백 명쯤 오는데 이번에는 서른 명밖에 없었다. 신랑과 신부가 가까운 사람만 초대했기 때문이다. 주례도 생략하고 신랑과 신부가 직접 쓴 편지를 읽었다. 두 사람은 축의금도 받지 않았다. 작지만 마음이 따뜻해지는 결혼식이었다.", "passageVi": "Tuần trước tôi đi dự đám cưới của bạn. Đám cưới bình thường có khoảng hai, ba trăm khách, nhưng lần này chỉ có ba mươi người. Vì cô dâu chú rể chỉ mời những người thân thiết. Họ cũng bỏ phần chủ hôn, cô dâu chú rể đọc lá thư tự tay viết. Hai người cũng không nhận tiền mừng. Đó là một đám cưới nhỏ nhưng ấm lòng.", "question": "Điều nào đúng về đám cưới này?", "options": ["Có khoảng ba trăm khách đến dự", "Giáo sư của chú rể làm chủ hôn", "Cô dâu chú rể đọc thư do chính mình viết", "Khách mời tặng rất nhiều tiền mừng"], "answer": 2, "explanation": "“신랑과 신부가 직접 쓴 편지를 읽었다”. Khách chỉ có 30 người, bỏ phần chủ hôn và không nhận tiền mừng."},
-  {"id": "s4u5-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn hội thoại và trả lời câu hỏi.", "passage": "가: 민호 씨, 한국에서 산 지 오래된 외국인 친구가 있다면서요? 나: 네, 마이 씨요. 한국에 온 지 15년이 됐어요. 가: 그럼 한국 사람인 셈이네요. 나: 맞아요. 김치도 직접 만들고 한국 사람과 결혼했어요. 가: 남편도 민호 씨 친구예요? 나: 네, 제가 두 사람을 소개해 줬거든요. 그러니까 제가 중매를 한 셈이에요.", "passageVi": "A: Minho, nghe nói anh có người bạn nước ngoài sống ở Hàn Quốc lâu rồi phải không? B: Vâng, chị Mai. Chị ấy sang Hàn được 15 năm rồi. A: Vậy thì coi như người Hàn rồi nhỉ. B: Đúng vậy. Chị ấy tự làm kimchi và kết hôn với người Hàn. A: Chồng chị ấy cũng là bạn anh à? B: Vâng, chính tôi giới thiệu hai người mà. Nên coi như tôi đã làm mai.", "question": "Mai và chồng quen nhau như thế nào?", "options": ["Cùng học một trường đại học", "Do Minho giới thiệu", "Gặp tình cờ khi đi du lịch", "Qua một công ty mai mối"], "answer": 1, "explanation": "“제가 두 사람을 소개해 줬거든요” → Minho giới thiệu, nên anh nói “coi như tôi làm mai” (중매를 한 셈이에요)."},
-  {"id": "s4u5-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "신랑이 의사라면서요?", "voice": "female", "options": ["네, 큰 병원에서 일해요.", "네, 예식장이 병원 근처예요.", "아니요, 의사가 청혼했어요.", "의사는요. 저는 병원에 갔어요."], "answer": 0, "explanation": "“Nghe nói chú rể là bác sĩ phải không?” → “Vâng, anh ấy làm ở bệnh viện lớn.” Các câu còn lại không trả lời về nghề của chú rể."},
-  {"id": "s4u5-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe lời cô dâu nói và chọn ý đúng.", "audio": "바쁘기는요. 결혼 준비는 벌써 다 했어요.", "voice": "female", "options": ["Cô ấy rất bận vì chuẩn bị cưới.", "Cô ấy chưa bắt đầu chuẩn bị.", "Cô ấy đã chuẩn bị xong nên không bận.", "Cô ấy nhờ người khác chuẩn bị."], "answer": 2, "explanation": "바쁘기는요 = bận gì đâu (phủ nhận); 결혼 준비는 벌써 다 했어요 = đã chuẩn bị cưới xong hết rồi."},
-  {"id": "s4u5-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "집도 구했으니까 결혼 준비는 끝난 셈이에요.", "voice": "male", "words": ["집도", "구했으니까", "결혼", "준비는", "끝난", "셈이에요."], "translation": "Nhà cũng tìm được rồi nên việc chuẩn bị cưới coi như đã xong.", "explanation": "끝난 셈이에요 = coi như đã xong."},
-  {"id": "s4u5-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "어제 남자 친구가 꽃을 주면서 청혼했다면서요?", "voice": "female", "words": ["어제", "남자", "친구가", "꽃을", "주면서", "청혼했다면서요?"], "translation": "Nghe nói hôm qua bạn trai vừa tặng hoa vừa cầu hôn cô phải không?", "explanation": "Quá khứ: 청혼하다 → 청혼했다면서요? dùng để xác nhận điều nghe được."}
+  {"id": "s4u5-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "이 회사는 컴퓨터 자격증이 ___ 지원할 수 있어요.", "sentenceVi": "Công ty này phải có chứng chỉ tin học thì mới ứng tuyển được.", "options": ["있어야", "있아야", "있지만", "있거나"], "answer": 0, "explanation": "“Phải có ... thì mới ...” = V/A-아/어야: 있다 → 있어야. -지만 = nhưng, -거나 = hoặc."},
+  {"id": "s4u5-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "어제 면접에 누가 ___ 아세요?", "sentenceVi": "Bạn có biết hôm qua ai đã đến phỏng vấn không?", "options": ["오는지", "왔는지", "올지", "왔는"], "answer": 1, "explanation": "Việc đã xảy ra hôm qua (어제) → V-았/었는지 알다: 왔는지. 올지 nói về tương lai, 왔는 thiếu 지."},
+  {"id": "s4u5-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống trong bài phát biểu.", "sentence": "오늘은 우리 회사의 채용 계획을 ___ 합니다.", "sentenceVi": "Hôm nay tôi xin được giới thiệu kế hoạch tuyển dụng của công ty chúng tôi.", "options": ["소개했고자", "소개하면서", "소개하고자", "소개하는지"], "answer": 2, "explanation": "Nêu ý định một cách trang trọng → V-고자 하다. Không chia quá khứ trước -고자."},
+  {"id": "s4u5-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "이력서", "vi": "sơ yếu lý lịch"}, {"ko": "자격증", "vi": "chứng chỉ"}, {"ko": "경력", "vi": "kinh nghiệm làm việc"}, {"ko": "연봉", "vi": "lương năm"}, {"ko": "적성", "vi": "sự phù hợp của bản thân"}], "explanation": "Hay gặp trong cụm: 이력서를 쓰다, 자격증을 따다, 경력이 있다, 연봉이 높다, 적성에 맞다."},
+  {"id": "s4u5-e5", "type": "reading", "skill": "reading", "prompt": "Đọc thông báo tuyển dụng và trả lời câu hỏi.", "passage": "한빛무역에서 함께 일할 신입 사원을 채용합니다. 한국어와 베트남어를 모두 할 줄 알아야 지원할 수 있습니다. 경력이 없는 분도 지원하실 수 있습니다. 지원하실 분은 이력서와 자기소개서를 이메일로 보내 주십시오. 서류는 5월 20일까지 받습니다. 면접 날짜는 서류에 합격한 분에게만 알려 드리겠습니다.", "passageVi": "Công ty Thương mại Hanbit tuyển nhân viên mới cùng làm việc. Phải biết cả tiếng Hàn lẫn tiếng Việt thì mới ứng tuyển được. Người chưa có kinh nghiệm cũng có thể ứng tuyển. Ứng viên vui lòng gửi sơ yếu lý lịch và thư giới thiệu bản thân qua email. Hồ sơ được nhận đến ngày 20 tháng 5. Ngày phỏng vấn chỉ thông báo cho những người qua vòng hồ sơ.", "question": "Nội dung nào đúng với thông báo?", "options": ["Phải có kinh nghiệm làm việc mới được ứng tuyển", "Chỉ cần biết tiếng Hàn là đủ", "Phải mang hồ sơ đến tận công ty", "Không phải ai nộp hồ sơ cũng được báo ngày phỏng vấn"], "answer": 3, "explanation": "“면접 날짜는 서류에 합격한 분에게만 알려 드리겠습니다” → chỉ người qua vòng hồ sơ mới được báo. Người chưa có kinh nghiệm vẫn nộp được, hồ sơ gửi qua email, cần biết cả hai thứ tiếng."},
+  {"id": "s4u5-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "나는 작년에 큰 회사에 취업했다. 연봉도 높고 회사 이름도 유명해서 부모님이 아주 기뻐하셨다. 그런데 하루 종일 숫자만 보는 업무가 내 적성에 맞지 않았다. 나는 사람들을 만나는 일을 더 좋아한다. 고민하다가 여행사에 지원했다. 지금은 월급이 줄었지만 매일 즐겁게 일하고 있다. 일이 즐거워야 생활도 즐겁다.", "passageVi": "Năm ngoái tôi vào làm ở một công ty lớn. Lương cao, tên công ty lại nổi tiếng nên bố mẹ tôi rất vui. Nhưng công việc cả ngày chỉ nhìn con số không hợp với tôi. Tôi thích công việc gặp gỡ mọi người hơn. Sau một thời gian đắn đo, tôi ứng tuyển vào một công ty du lịch. Giờ lương tôi giảm nhưng ngày nào cũng làm việc vui vẻ. Công việc có vui thì cuộc sống mới vui.", "question": "Vì sao người viết đổi việc?", "options": ["Vì lương ở công ty cũ thấp", "Vì công việc cũ không hợp với mình", "Vì bố mẹ không thích công ty cũ", "Vì công ty cũ quá xa nhà"], "answer": 1, "explanation": "“하루 종일 숫자만 보는 업무가 내 적성에 맞지 않았다” → công việc không hợp. Lương công ty cũ cao và bố mẹ rất vui."},
+  {"id": "s4u5-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi của người phỏng vấn và chọn câu trả lời phù hợp.", "audio": "우리 회사에 지원한 동기가 무엇입니까?", "voice": "female", "options": ["제 경력을 살려서 일하고자 지원했습니다.", "이력서는 어제 이메일로 보냈습니다.", "결과는 다음 주에 알려 드리겠습니다.", "네, 자격증이 두 개 있습니다."], "answer": 0, "explanation": "지원한 동기 = lý do ứng tuyển → “Tôi ứng tuyển vì muốn làm việc phát huy kinh nghiệm của mình” (V-고자)."},
+  {"id": "s4u5-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "내일이 마감인데 이력서는 다 썼어요?", "voice": "male", "options": ["네, 면접관이 친절했어요.", "아니요, 연봉이 높지 않아요.", "네, 어제 미리 써 놓았어요.", "아니요, 내일은 바쁘지 않아요."], "answer": 2, "explanation": "Hỏi đã viết xong sơ yếu lý lịch chưa → “Vâng, hôm qua tôi đã viết sẵn rồi” (써 놓았어요)."},
+  {"id": "s4u5-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "면접이 몇 시에 끝나는지 모르겠어요.", "voice": "female", "words": ["면접이", "몇", "시에", "끝나는지", "모르겠어요."], "translation": "Tôi không biết phỏng vấn mấy giờ kết thúc.", "explanation": "Câu hỏi “몇 시에 끝나요?” đưa vào câu lớn thành 몇 시에 끝나는지 모르겠어요."},
+  {"id": "s4u5-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "면접 때 입을 옷을 미리 준비해 놓았어요.", "voice": "male", "words": ["면접", "때", "입을", "옷을", "미리", "준비해", "놓았어요."], "translation": "Tôi đã chuẩn bị sẵn bộ đồ để mặc hôm phỏng vấn.", "explanation": "입을 옷 = đồ sẽ mặc; 미리 준비해 놓다 = chuẩn bị sẵn từ trước."}
  ]
 }

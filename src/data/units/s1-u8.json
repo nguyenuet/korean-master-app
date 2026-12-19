@@ -1,109 +1,38 @@
 {
  "vocab": [
-  {"ko":"주말","vi":"cuối tuần","roman":"jumal","note":"Gốc Hán: 週末 (chu mạt). Đi với 에: 주말에.","example":"주말에 뭐 해요?","exampleVi":"Cuối tuần bạn làm gì?"},
-  {"ko":"어제","vi":"hôm qua","roman":"eoje","note":"Không đi với 에.","example":"어제 친구를 만났어요.","exampleVi":"Hôm qua tôi đã gặp bạn."},
-  {"ko":"지난주","vi":"tuần trước","roman":"jinanju","note":"Viết liền: 지난주 (khác 이번 주, 다음 주 viết cách). Đi với 에.","example":"지난주에 시험이 있었어요.","exampleVi":"Tuần trước tôi đã có bài thi."},
-  {"ko":"공원","vi":"công viên","roman":"gongwon","note":"Gốc Hán: 公園 (công viên).","example":"공원에서 운동해요.","exampleVi":"Tôi tập thể dục ở công viên."},
-  {"ko":"시장","vi":"chợ","roman":"sijang","note":"Gốc Hán: 市場 (thị trường).","example":"시장에서 사과를 샀어요.","exampleVi":"Tôi đã mua táo ở chợ."},
-  {"ko":"영화관","vi":"rạp chiếu phim","roman":"yeonghwagwan","note":"영화 (phim) + 관 (館, quán).","example":"영화관에서 영화를 봤어요.","exampleVi":"Tôi đã xem phim ở rạp."},
-  {"ko":"카페","vi":"quán cà phê","roman":"kape","example":"카페에서 커피를 마셔요.","exampleVi":"Tôi uống cà phê ở quán."},
-  {"ko":"사진","vi":"ảnh, bức ảnh","roman":"sajin","example":"이것은 제 사진이에요.","exampleVi":"Đây là ảnh của tôi."},
-  {"ko":"찍다","vi":"chụp (ảnh)","roman":"jjikda","note":"[찍따]. Dạng 어요: 찍어요 [찌거요].","example":"공원에서 사진을 찍었어요.","exampleVi":"Tôi đã chụp ảnh ở công viên."},
-  {"ko":"놀다","vi":"chơi","roman":"nolda","note":"Quá khứ: 놀았어요 [노라써요].","example":"토요일에 친구하고 놀았어요.","exampleVi":"Thứ Bảy tôi đã đi chơi với bạn."},
-  {"ko":"청소하다","vi":"dọn dẹp, quét dọn","roman":"cheongsohada","example":"일요일에 집을 청소했어요.","exampleVi":"Chủ nhật tôi đã dọn nhà."},
-  {"ko":"빨래하다","vi":"giặt đồ","roman":"ppallaehada","example":"오전에 빨래했어요.","exampleVi":"Buổi sáng tôi đã giặt đồ."},
-  {"ko":"요리하다","vi":"nấu ăn","roman":"yorihada","note":"Gốc Hán: 料理 (liệu lý).","example":"집에서 요리했어요.","exampleVi":"Tôi đã nấu ăn ở nhà."},
-  {"ko":"쇼핑하다","vi":"mua sắm","roman":"syopinghada","example":"친구하고 같이 쇼핑했어요.","exampleVi":"Tôi đã đi mua sắm cùng bạn."},
-  {"ko":"산책하다","vi":"đi dạo","roman":"sanchaekada","note":"[산채카다] – ㄱ + ㅎ bật hơi thành ㅋ.","example":"저녁에 공원에서 산책해요.","exampleVi":"Buổi tối tôi đi dạo ở công viên."},
-  {"ko":"재미있다","vi":"thú vị, hay, vui","roman":"jaemiitda","note":"[재미읻따]. Trái nghĩa: 재미없다.","example":"영화가 재미있었어요.","exampleVi":"Bộ phim đã rất hay."}
+  {"ko": "음식", "vi": "món ăn, đồ ăn", "roman": "eumsik", "note": "Gốc Hán: 飮食 (ẩm thực). 음식을 [음시글].", "example": "저는 한국 음식을 좋아해요.", "exampleVi": "Tôi thích món ăn Hàn Quốc."},
+  {"ko": "비빔밥", "vi": "cơm trộn", "roman": "bibimbap", "note": "[비빔빱] – 밥 đọc căng.", "example": "비빔밥 하나 주세요.", "exampleVi": "Cho tôi một phần cơm trộn."},
+  {"ko": "불고기", "vi": "thịt nướng bulgogi (thịt thái mỏng ướp xì dầu)", "roman": "bulgogi", "example": "어제 불고기를 먹었어요.", "exampleVi": "Hôm qua tôi đã ăn bulgogi."},
+  {"ko": "냉면", "vi": "mì lạnh", "roman": "naengmyeon", "note": "Gốc Hán: 冷麵 (lãnh miến).", "example": "토요일에 냉면을 먹었어요.", "exampleVi": "Thứ Bảy tôi đã ăn mì lạnh."},
+  {"ko": "김치찌개", "vi": "canh kim chi", "roman": "gimchijjigae", "note": "찌개 là món canh hầm đậm vị, ăn cùng cơm.", "example": "점심에 김치찌개를 먹었어요.", "exampleVi": "Buổi trưa tôi đã ăn canh kim chi."},
+  {"ko": "고기", "vi": "thịt", "roman": "gogi", "example": "저는 고기를 안 먹어요.", "exampleVi": "Tôi không ăn thịt."},
+  {"ko": "반찬", "vi": "món ăn kèm", "roman": "banchan", "note": "Các đĩa nhỏ ăn cùng cơm, như kim chi, rau trộn.", "example": "반찬이 아주 맛있어요.", "exampleVi": "Món ăn kèm rất ngon."},
+  {"ko": "메뉴", "vi": "thực đơn; món (trong thực đơn)", "roman": "menyu", "example": "여기 메뉴가 있어요.", "exampleVi": "Thực đơn đây ạ."},
+  {"ko": "맛있다", "vi": "ngon", "roman": "masitda", "note": "[마싣따]. Dạng 어요: 맛있어요 [마시써요].", "example": "김치찌개가 맛있어요.", "exampleVi": "Canh kim chi ngon."},
+  {"ko": "맛없다", "vi": "không ngon, dở", "roman": "madeopda", "note": "[마덥따] – ㅅ đọc thành ㄷ trước 없다.", "example": "빵이 맛없어요.", "exampleVi": "Bánh mì không ngon."},
+  {"ko": "짜다", "vi": "mặn", "roman": "jjada", "note": "Dạng 아요: 짜요.", "example": "반찬이 짜요.", "exampleVi": "Món ăn kèm bị mặn."},
+  {"ko": "좋아하다", "vi": "thích", "roman": "joahada", "note": "[조아하다] – ㅎ câm. Đi với 을/를: 김치를 좋아해요.", "example": "저는 냉면을 좋아해요.", "exampleVi": "Tôi thích mì lạnh."},
+  {"ko": "시키다", "vi": "gọi món", "roman": "sikida", "note": "Dạng 어요: 시켜요.", "example": "저는 냉면을 시키겠어요.", "exampleVi": "Tôi sẽ gọi mì lạnh."},
+  {"ko": "앉다", "vi": "ngồi", "roman": "anda", "note": "[안따]. Dạng 아요: 앉아요 [안자요].", "example": "여기 앉으세요.", "exampleVi": "Mời ngồi đây."},
+  {"ko": "많이", "vi": "nhiều", "roman": "mani", "note": "[마니] – ㅎ câm. Đứng trước động từ.", "example": "김치를 많이 먹었어요.", "exampleVi": "Tôi đã ăn nhiều kim chi."},
+  {"ko": "맵다", "vi": "cay", "roman": "maepda", "note": "[맵따]. Dạng 어요 là bất quy tắc, sẽ học ở bài 11.", "example": "불고기는 맵지 않아요.", "exampleVi": "Bulgogi không cay."}
  ],
  "grammar": [
-  {
-   "pattern":"V/A-았/었어요",
-   "meaning":"Đã ... (thì quá khứ)",
-   "explanation":"Đuôi -았/었어요 diễn tả hành động đã xảy ra hoặc trạng thái trong quá khứ. Cách chọn giống hệt -아요/어요: nguyên âm cuối thân từ là ㅏ, ㅗ thì dùng -았어요, còn lại dùng -었어요, và 하다 thành 했어요. Mẹo: lấy dạng -아요/어요, bỏ 요, thêm patchim ㅆ rồi + 어요 (가요 → 갔어요, 마셔요 → 마셨어요). Danh từ + 이다 thành 이었어요 (có patchim) hoặc 였어요 (không có patchim). Dạng trang trọng là -았/었습니다. Từ chỉ thời gian hay đi cùng: 어제, 지난주, 주말.",
-   "rules":[
-    {"condition":"Nguyên âm cuối là ㅏ, ㅗ","form":"V/A + 았어요","sample":"가다 → 갔어요, 보다 → 봤어요, 놀다 → 놀았어요"},
-    {"condition":"Nguyên âm cuối khác ㅏ, ㅗ","form":"V/A + 었어요","sample":"먹다 → 먹었어요, 마시다 → 마셨어요, 배우다 → 배웠어요"},
-    {"condition":"Từ có đuôi 하다","form":"하다 → 했어요","sample":"공부하다 → 공부했어요, 청소하다 → 청소했어요"},
-    {"condition":"Danh từ + 이다","form":"N이었어요 / N였어요","sample":"학생 → 학생이었어요, 의사 → 의사였어요"}
-   ],
-   "mistakes":[
-    "Dùng hiện tại cho việc đã xong: ❌ 어제 영화를 봐요 → ✅ 어제 영화를 봤어요 (có 어제 thì động từ phải chia quá khứ).",
-    "Chia sau ㅆ bằng 아요: ❌ 갔아요 → ✅ 갔어요 (sau 았/었 luôn là 어요).",
-    "Không rút gọn: ❌ 공부하았어요 → ✅ 공부했어요."
-   ],
-   "examples":[
-    {"ko":"어제 도서관에 갔어요.","vi":"Hôm qua tôi đã đến thư viện."},
-    {"ko":"아침에 빵을 안 먹었어요.","vi":"Buổi sáng tôi đã không ăn bánh mì."},
-    {"ko":"주말에 뭐 했어요?","vi":"Cuối tuần bạn đã làm gì?"}
-   ]
-  },
-  {
-   "pattern":"N에서",
-   "meaning":"Ở, tại ... (nơi diễn ra hành động)",
-   "explanation":"에서 gắn sau danh từ chỉ nơi chốn, cho biết hành động diễn ra ở đó: 카페에서 커피를 마셔요. Dạng này không đổi theo patchim. Cần phân biệt với 에: 에 đi với 있다/없다 (tồn tại) và 가다/오다 (điểm đến), còn 에서 đi với động từ hành động như 먹다, 공부하다, 만나다, 사다, 일하다. Tiếng Việt đều có thể nói là “ở”, nên hãy nhìn động từ để chọn.",
-   "rules":[
-    {"condition":"Nơi chốn + động từ hành động","form":"N + 에서","sample":"공원에서 산책해요, 시장에서 빵을 사요"},
-    {"condition":"Nơi chốn + 있다/없다, 가다/오다","form":"N + 에 (không dùng 에서)","sample":"집에 있어요, 시장에 가요"},
-    {"condition":"Hỏi nơi diễn ra hành động","form":"어디에서 ...?","sample":"어디에서 점심을 먹어요?"}
-   ],
-   "mistakes":[
-    "Dùng 에 với động từ hành động: ❌ 도서관에 공부해요 → ✅ 도서관에서 공부해요.",
-    "Dùng 에서 với 있다: ❌ 친구가 카페에서 있어요 → ✅ 친구가 카페에 있어요.",
-    "Dùng 에서 cho điểm đến: ❌ 영화관에서 갔어요 (muốn nói “đã đến rạp”) → ✅ 영화관에 갔어요."
-   ],
-   "examples":[
-    {"ko":"저는 집에서 한국어를 공부해요.","vi":"Tôi học tiếng Hàn ở nhà."},
-    {"ko":"어디에서 사진을 찍었어요?","vi":"Bạn đã chụp ảnh ở đâu?"},
-    {"ko":"카페에서 친구를 만났어요.","vi":"Tôi đã gặp bạn ở quán cà phê."}
-   ]
-  },
-  {
-   "pattern":"N도",
-   "meaning":"Cũng, cả ... nữa",
-   "explanation":"도 gắn sau danh từ, nghĩa là “cũng”, thêm một đối tượng giống với điều vừa nói. 도 thay chỗ cho 은/는, 이/가, 을/를, tức là không đứng cùng các tiểu từ này: 저는 → 저도, 커피를 → 커피도. Với 에, 에서, 하고 thì 도 đứng sau: 집에서도, 일요일에도. Vị trí của 도 quyết định nghĩa: 저도 빵을 먹어요 (tôi cũng ăn bánh mì), còn 저는 빵도 먹어요 (tôi ăn cả bánh mì nữa).",
-   "rules":[
-    {"condition":"Thay 은/는, 이/가, 을/를","form":"N + 도","sample":"저는 → 저도, 사진을 → 사진도"},
-    {"condition":"Sau 에, 에서, 하고","form":"N + 에도 / 에서도 / 하고도","sample":"시장에 → 시장에도, 학교에서 → 학교에서도"}
-   ],
-   "mistakes":[
-    "Giữ cả 는 lẫn 도: ❌ 저는도 가요 → ✅ 저도 가요.",
-    "Bỏ mất 에서: ❌ 학교도 공부해요 (muốn nói “ở trường cũng học”) → ✅ 학교에서도 공부해요.",
-    "Đặt 도 theo vị trí chữ “cũng” ở trước động từ: ❌ 저는 도 공부해요 → ✅ 저도 공부해요."
-   ],
-   "examples":[
-    {"ko":"저도 베트남 사람이에요.","vi":"Tôi cũng là người Việt Nam."},
-    {"ko":"시장에서 사과를 샀어요. 빵도 샀어요.","vi":"Tôi đã mua táo ở chợ. Tôi mua cả bánh mì nữa."},
-    {"ko":"집에서도 일해요?","vi":"Ở nhà bạn cũng làm việc à?"}
-   ]
-  }
+  {"pattern": "V-겠- (ý định)", "meaning": "Tôi sẽ ... (ý định, quyết tâm)", "explanation": "Thêm -겠- vào sau thân động từ để nói ý định hay quyết định của chính người nói: 저는 냉면을 먹겠어요 (Tôi sẽ ăn mì lạnh). Trong câu kể, chủ ngữ là “tôi” hoặc “chúng tôi”; trong câu hỏi, nó hỏi ý định của người nghe: 뭐 먹겠어요? Mẫu này nghe trịnh trọng, có quyết tâm, nên hay gặp dạng -겠습니다 khi phát biểu hoặc hứa. So với -고 싶다 (chỉ nói mong muốn), -겠- cho biết người nói đã quyết định. Trước bữa ăn, người Hàn thường nói câu cố định 잘 먹겠습니다 (Tôi xin phép ăn, cảm ơn vì bữa ăn).", "rules": [{"condition": "Mọi thân động từ, có hay không có patchim", "form": "V + 겠어요", "sample": "먹다 → 먹겠어요, 시키다 → 시키겠어요"}, {"condition": "Trang trọng", "form": "V + 겠습니다", "sample": "공부하다 → 공부하겠습니다"}, {"condition": "Phủ định", "form": "안 + V + 겠어요", "sample": "가다 → 안 가겠어요"}], "mistakes": ["Thêm 으 sau patchim: ❌ 먹으겠어요 → ✅ 먹겠어요.", "Dùng để kể ý định của người khác: ❌ 동생은 냉면을 먹겠어요 → ✅ 저는 냉면을 먹겠어요 (câu kể chỉ dùng cho “tôi”).", "Dùng cho việc đã xong: ❌ 어제 먹겠어요 → ✅ 어제 먹었어요."], "examples": [{"ko": "저는 비빔밥을 시키겠어요.", "vi": "Tôi sẽ gọi cơm trộn."}, {"ko": "내일 집에서 요리하겠어요.", "vi": "Ngày mai tôi sẽ nấu ăn ở nhà."}, {"ko": "한국어를 많이 공부하겠습니다.", "vi": "Tôi sẽ học tiếng Hàn thật nhiều."}]},
+  {"pattern": "V/A-지 않다", "meaning": "Không ... (phủ định)", "explanation": "Gắn -지 않다 vào thân động từ hoặc tính từ để phủ định, nghĩa giống 안 + V/A ở bài 5. Câu với 안 ngắn và hay dùng khi nói; -지 않다 hơi trang trọng hơn, dùng được cả khi nói lẫn khi viết. Với từ dài như 맛있다, 좋아하다, dùng -지 않다 nghe tự nhiên hơn. Thì và đuôi câu chia ở 않다: 않아요, 않았어요, 않습니다.", "rules": [{"condition": "Mọi động từ, tính từ (có hay không có patchim)", "form": "V/A + 지 않아요", "sample": "먹다 → 먹지 않아요, 비싸다 → 비싸지 않아요"}, {"condition": "Quá khứ", "form": "V/A + 지 않았어요", "sample": "가다 → 가지 않았어요"}, {"condition": "Động từ dạng danh từ + 하다", "form": "N하지 않아요", "sample": "공부하다 → 공부하지 않아요 (= 공부 안 해요)"}], "mistakes": ["❌ 먹었지 않아요 → ✅ 먹지 않았어요 (thì quá khứ chia ở 않다, không chia ở động từ trước).", "❌ 안 먹지 않아요 → ✅ 먹지 않아요 (dùng một dạng phủ định là đủ; hai lần phủ định thành nghĩa khẳng định)."], "examples": [{"ko": "저는 고기를 먹지 않아요.", "vi": "Tôi không ăn thịt."}, {"ko": "여기는 비싸지 않아요.", "vi": "Ở đây không đắt."}, {"ko": "어제 커피를 마시지 않았어요.", "vi": "Hôm qua tôi đã không uống cà phê."}]},
+  {"pattern": "V-(으)세요", "meaning": "Hãy ..., mời ... (yêu cầu lịch sự)", "explanation": "-(으)세요 dùng để yêu cầu, mời hoặc khuyên người nghe làm việc gì một cách lịch sự. Người phục vụ, giáo viên, nhân viên dùng đuôi này rất nhiều: 앉으세요 (mời ngồi), 읽으세요 (hãy đọc). Nó chỉ đi với động từ. Riêng 먹다 và 마시다 khi mời người khác dùng từ kính trọng 드세요 (mời ăn, mời uống), không nói 먹으세요. Mẫu N 주세요 đã học ở bài 7 chính là 주다 + -세요. Động từ có patchim ㄹ chia hơi khác, sẽ học ở bài 10.", "rules": [{"condition": "Thân động từ không có patchim", "form": "V + 세요", "sample": "오다 → 오세요, 쉬다 → 쉬세요"}, {"condition": "Thân động từ có patchim", "form": "V + 으세요", "sample": "앉다 → 앉으세요, 읽다 → 읽으세요"}, {"condition": "Từ đặc biệt", "form": "먹다, 마시다 → 드세요", "sample": "많이 드세요. (Mời ăn nhiều.)"}], "mistakes": ["Thiếu 으 sau patchim: ❌ 앉세요 → ✅ 앉으세요.", "Mời ăn bằng 먹으세요 với khách, người lớn tuổi: ❌ 많이 먹으세요 → ✅ 많이 드세요.", "Dùng -(으)세요 cho chính mình: ❌ 저는 여기 앉으세요 → ✅ 저는 여기 앉아요."], "examples": [{"ko": "여기 앉으세요.", "vi": "Mời ngồi đây."}, {"ko": "메뉴를 보세요.", "vi": "Mời xem thực đơn."}, {"ko": "책을 읽으세요.", "vi": "Hãy đọc sách."}]}
  ],
- "dialogue": {
-  "title":"Cuối tuần bạn đã làm gì?",
-  "context":"Sáng thứ Hai ở lớp tiếng Hàn, Jiyeon và Nam kể cho nhau nghe chuyện cuối tuần.",
-  "speakers":{"A":{"name":"Jiyeon","nameKo":"지연","gender":"female"},"B":{"name":"Nam","nameKo":"남","gender":"male"}},
-  "lines":[
-   {"speaker":"A","ko":"남 씨, 주말에 뭐 했어요?","vi":"Nam ơi, cuối tuần cậu đã làm gì?"},
-   {"speaker":"B","ko":"토요일에 영화관에서 영화를 봤어요.","vi":"Thứ Bảy tớ đã xem phim ở rạp."},
-   {"speaker":"A","ko":"저도 토요일에 영화관에 갔어요! 영화가 재미있었어요?","vi":"Thứ Bảy tớ cũng đến rạp phim đấy! Phim có hay không?"},
-   {"speaker":"B","ko":"네, 아주 재미있었어요. 지연 씨는 일요일에도 놀았어요?","vi":"Có, rất hay. Chủ nhật Jiyeon cũng đi chơi à?"},
-   {"speaker":"A","ko":"아니요, 일요일에는 집에서 청소했어요. 빨래도 했어요.","vi":"Không, Chủ nhật tớ dọn dẹp ở nhà. Tớ còn giặt đồ nữa."},
-   {"speaker":"B","ko":"저는 공원에서 산책했어요. 사진도 찍었어요. 여기 있어요.","vi":"Tớ đã đi dạo ở công viên. Tớ còn chụp ảnh nữa. Đây này."},
-   {"speaker":"A","ko":"와, 사진이 좋아요! 누구하고 같이 갔어요?","vi":"Ôi, ảnh đẹp quá! Cậu đi cùng ai vậy?"},
-   {"speaker":"B","ko":"친구하고 같이 갔어요. 카페에서 커피도 마셨어요.","vi":"Tớ đi cùng bạn. Bọn tớ còn uống cà phê ở quán nữa."}
-  ]
- },
+ "dialogue": {"title": "Ở nhà hàng Hàn Quốc", "context": "Giờ trưa, Hoa và Junho đi ăn cùng nhau. Hai người ngồi vào bàn và chọn món.", "speakers": {"A": {"name": "Hoa", "nameKo": "호아", "gender": "female"}, "B": {"name": "Junho", "nameKo": "준호", "gender": "male"}}, "lines": [{"speaker": "B", "ko": "호아 씨, 여기 앉으세요. 그리고 메뉴를 보세요.", "vi": "Hoa ơi, ngồi đây đi. Rồi xem thực đơn nhé."}, {"speaker": "A", "ko": "감사합니다. 준호 씨는 뭐 먹겠어요?", "vi": "Cảm ơn anh. Anh Junho sẽ ăn gì ạ?"}, {"speaker": "B", "ko": "저는 냉면을 먹겠어요. 호아 씨는 뭐 먹고 싶어요?", "vi": "Anh sẽ ăn mì lạnh. Hoa muốn ăn gì?"}, {"speaker": "A", "ko": "저는 김치찌개를 좋아해요. 여기 김치찌개는 짜요?", "vi": "Em thích canh kim chi. Canh kim chi ở đây có mặn không ạ?"}, {"speaker": "B", "ko": "아니요, 짜지 않아요. 아주 맛있어요.", "vi": "Không, không mặn đâu. Ngon lắm."}, {"speaker": "A", "ko": "그럼 저는 김치찌개를 먹겠어요.", "vi": "Vậy em sẽ ăn canh kim chi."}, {"speaker": "B", "ko": "여기요! 냉면 하나하고 김치찌개 하나 주세요.", "vi": "Em ơi! Cho anh một mì lạnh và một canh kim chi."}, {"speaker": "A", "ko": "와, 반찬이 많아요! 잘 먹겠습니다.", "vi": "Ồ, nhiều món ăn kèm quá! Em xin phép ăn ạ."}]},
  "exercises": [
-  {"id":"s1u8-e1","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của động từ.","sentence":"어제 시장에서 빵을 ___.","sentenceVi":"Hôm qua tôi đã mua bánh mì ở chợ.","options":["사요","샀아요","샀어요","사었어요"],"answer":2,"explanation":"어제 (hôm qua) cần thì quá khứ. 사다 + 았어요 → 샀어요; sau ㅆ luôn là 어요."},
-  {"id":"s1u8-e2","type":"fill","skill":"reading","prompt":"Chọn tiểu từ đúng để điền vào chỗ trống.","sentence":"저는 도서관___ 숙제를 했어요.","sentenceVi":"Tôi đã làm bài tập ở thư viện.","options":["에서","에","을"],"answer":0,"explanation":"숙제를 하다 là hành động diễn ra tại thư viện nên dùng 에서. 에 chỉ nơi chốn thì đi với 있다/없다, 가다/오다."},
-  {"id":"s1u8-e3","type":"fill","skill":"reading","prompt":"Chọn từ đúng để điền vào chỗ trống.","sentence":"민수 씨는 회사원이에요. ___ 회사원이에요.","sentenceVi":"Minsu là nhân viên công ty. Tôi cũng là nhân viên công ty.","options":["저는도","저도","저를"],"answer":1,"explanation":"“Cũng” là 도, gắn thẳng vào 저 và thay chỗ của 는 → 저도."},
-  {"id":"s1u8-e4","type":"match","skill":"reading","prompt":"Nối động từ quá khứ với nghĩa tiếng Việt.","pairs":[{"ko":"청소했어요","vi":"đã dọn dẹp"},{"ko":"찍었어요","vi":"đã chụp (ảnh)"},{"ko":"놀았어요","vi":"đã chơi"},{"ko":"산책했어요","vi":"đã đi dạo"},{"ko":"빨래했어요","vi":"đã giặt đồ"}],"explanation":"청소하다 → 청소했어요, 찍다 → 찍었어요, 놀다 → 놀았어요, 산책하다 → 산책했어요, 빨래하다 → 빨래했어요."},
-  {"id":"s1u8-e5","type":"reading","skill":"reading","prompt":"Đọc nhật ký và trả lời câu hỏi.","passage":"토요일에 친구를 만났어요. 식당에서 같이 점심을 먹었어요. 그리고 공원에 갔어요. 공원에서 사진을 찍었어요. 아주 재미있었어요.","passageVi":"Thứ Bảy tôi đã gặp bạn. Chúng tôi cùng ăn trưa ở nhà hàng. Rồi chúng tôi đến công viên. Chúng tôi chụp ảnh ở công viên. Rất vui.","question":"Người viết đã làm gì ở công viên?","options":["Ăn trưa","Đi mua sắm","Uống cà phê","Chụp ảnh"],"answer":3,"explanation":"“공원에서 사진을 찍었어요.” → Ở công viên họ chụp ảnh. Bữa trưa là ở nhà hàng (식당에서)."},
-  {"id":"s1u8-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"저는 지난주에 회사에서 일했어요. 토요일에도 일했어요. 일요일에는 회사에 안 갔어요. 집에서 청소했어요. 그리고 요리도 했어요.","passageVi":"Tuần trước tôi đã làm việc ở công ty. Cả thứ Bảy tôi cũng làm việc. Chủ nhật tôi không đến công ty. Tôi dọn dẹp ở nhà. Và tôi còn nấu ăn nữa.","question":"Điều nào đúng với đoạn văn?","options":["Thứ Bảy người này nghỉ ở nhà","Thứ Bảy người này đã làm việc","Chủ nhật người này làm ở công ty","Chủ nhật người này đi ăn nhà hàng"],"answer":1,"explanation":"“토요일에도 일했어요.” → Thứ Bảy cũng đi làm. Chủ nhật ở nhà dọn dẹp và nấu ăn."},
-  {"id":"s1u8-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn câu đúng: Người nói đã gặp bạn ở đâu?","audio":"어제 카페에서 친구를 만났어요. 그리고 시장에 같이 갔어요.","voice":"female","options":["Ở chợ","Ở quán cà phê","Ở rạp chiếu phim","Ở công viên"],"answer":1,"explanation":"“카페에서 친구를 만났어요” = gặp bạn ở quán cà phê; sau đó hai người mới cùng đi chợ."},
-  {"id":"s1u8-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi và chọn câu trả lời phù hợp.","audio":"일요일에 뭐 했어요?","voice":"male","options":["집에서 쉬었어요.","영화관에 있어요.","내일 쇼핑해요.","네, 일요일이에요."],"answer":0,"explanation":"뭐 했어요? hỏi “đã làm gì”, nên trả lời bằng một hành động ở quá khứ: 집에서 쉬었어요 (Tôi đã nghỉ ở nhà)."},
-  {"id":"s1u8-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저도 어제 영화관에서 영화를 봤어요","voice":"female","words":["저도","어제","영화관에서","영화를","봤어요"],"translation":"Hôm qua tôi cũng đã xem phim ở rạp.","explanation":"저도 (tôi cũng) + thời gian + nơi chốn (에서) + tân ngữ + động từ quá khứ."},
-  {"id":"s1u8-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"주말에 친구하고 공원에서 산책했어요","voice":"male","words":["주말에","친구하고","공원에서","산책했어요"],"translation":"Cuối tuần tôi đã đi dạo ở công viên với bạn.","explanation":"에서 chỉ nơi diễn ra hành động đi dạo; 산책하다 ở quá khứ là 산책했어요."}
+  {"id": "s1u8-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để nói ý định của mình.", "sentence": "가: 뭐 먹겠어요? 나: 저는 비빔밥을 ___.", "sentenceVi": "A: Bạn sẽ ăn gì? B: Tôi sẽ ăn cơm trộn.", "options": ["먹으겠어요", "먹었어요", "먹으세요", "먹겠어요"], "answer": 3, "explanation": "Ý định của người nói: thân động từ + 겠어요, không thêm 으. 먹으세요 là yêu cầu người khác, không dùng cho “tôi”."},
+  {"id": "s1u8-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng phủ định đúng.", "sentence": "김치찌개가 ___.", "sentenceVi": "Canh kim chi không mặn.", "options": ["짜지 않아요", "짜 않아요", "짜요 않아요"], "answer": 0, "explanation": "Phủ định: thân tính từ + 지 않다. 짜다 → 짜지 않아요."},
+  {"id": "s1u8-e3", "type": "fill", "skill": "reading", "prompt": "Nhân viên nói với khách. Chọn dạng đúng.", "sentence": "안녕하세요? 여기 ___.", "sentenceVi": "Xin chào quý khách. Mời ngồi đây ạ.", "options": ["앉세요", "앉으세요", "앉겠어요", "앉았어요"], "answer": 1, "explanation": "Mời lịch sự dùng -(으)세요. 앉다 có patchim nên thêm 으세요 → 앉으세요."},
+  {"id": "s1u8-e4", "type": "match", "skill": "reading", "prompt": "Nối món ăn với nghĩa tiếng Việt.", "pairs": [{"ko": "비빔밥", "vi": "cơm trộn"}, {"ko": "냉면", "vi": "mì lạnh"}, {"ko": "김치찌개", "vi": "canh kim chi"}, {"ko": "반찬", "vi": "món ăn kèm"}, {"ko": "고기", "vi": "thịt"}], "explanation": "비빔밥 = cơm trộn, 냉면 = mì lạnh, 김치찌개 = canh kim chi, 반찬 = món ăn kèm, 고기 = thịt."},
+  {"id": "s1u8-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "어제 친구하고 한국 식당에 갔어요. 저는 비빔밥을 시켰어요. 친구는 김치찌개를 시켰어요. 비빔밥은 맛있었어요. 김치찌개는 아주 짰어요.", "passageVi": "Hôm qua tôi đã đến nhà hàng Hàn Quốc với bạn. Tôi gọi cơm trộn. Bạn tôi gọi canh kim chi. Cơm trộn thì ngon. Còn canh kim chi thì rất mặn.", "question": "Món canh kim chi thế nào?", "options": ["Rất ngon", "Rất mặn", "Không mặn", "Rất đắt"], "answer": 1, "explanation": "“김치찌개는 아주 짰어요.” → Canh kim chi rất mặn. Món ngon là cơm trộn."},
+  {"id": "s1u8-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 고기를 좋아하지 않아요. 친구는 고기를 아주 좋아해요. 오늘 우리는 한국 식당에 갔어요. 친구는 불고기를 먹었어요. 저는 냉면을 먹었어요.", "passageVi": "Tôi không thích thịt. Bạn tôi rất thích thịt. Hôm nay chúng tôi đã đến nhà hàng Hàn Quốc. Bạn tôi ăn bulgogi. Còn tôi ăn mì lạnh.", "question": "Điều nào đúng với đoạn văn?", "options": ["Người viết đã ăn bulgogi", "Người bạn đã ăn mì lạnh", "Người viết không thích thịt", "Người bạn không thích thịt"], "answer": 2, "explanation": "“저는 고기를 좋아하지 않아요.” → Người viết không thích thịt. Người ăn bulgogi là bạn."},
+  {"id": "s1u8-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn câu đúng: Hôm nay người nói sẽ làm gì?", "audio": "저는 오늘 요리하지 않겠어요. 식당에서 불고기를 먹겠어요.", "voice": "female", "options": ["Nấu bulgogi ở nhà", "Ăn bulgogi ở nhà hàng", "Làm việc ở nhà hàng", "Mua thịt ở chợ"], "answer": 1, "explanation": "요리하지 않겠어요 = sẽ không nấu ăn; 식당에서 불고기를 먹겠어요 = sẽ ăn bulgogi ở nhà hàng."},
+  {"id": "s1u8-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "뭐 시키겠어요?", "voice": "male", "options": ["저는 냉면을 시키겠어요.", "네, 한국 식당이에요.", "어제 집에서 요리했어요.", "반찬이 짜지 않아요."], "answer": 0, "explanation": "뭐 시키겠어요? hỏi người nghe sẽ gọi món gì, nên trả lời bằng tên món + 시키겠어요."},
+  {"id": "s1u8-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "저는 어제 고기를 먹지 않았어요", "voice": "male", "words": ["저는", "어제", "고기를", "먹지", "않았어요"], "translation": "Hôm qua tôi đã không ăn thịt.", "explanation": "Quá khứ chia ở 않다: 먹지 않았어요."},
+  {"id": "s1u8-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "여기에서 한국 음식을 많이 드세요", "voice": "female", "words": ["여기에서", "한국", "음식을", "많이", "드세요"], "translation": "Mời bạn ăn thật nhiều món Hàn ở đây.", "explanation": "Mời ăn một cách lịch sự dùng 드세요, không dùng 먹으세요; 많이 đứng ngay trước động từ."}
  ]
 }

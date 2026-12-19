@@ -1,109 +1,130 @@
 {
  "vocab": [
-  {"ko":"방","vi":"phòng","roman":"bang","note":"Gốc Hán: 房 (phòng).","example":"제 방에 책상이 있어요.","exampleVi":"Trong phòng tôi có bàn học."},
-  {"ko":"거실","vi":"phòng khách","roman":"geosil","example":"거실에서 영화를 봐요.","exampleVi":"Tôi xem phim ở phòng khách."},
-  {"ko":"부엌","vi":"nhà bếp","roman":"bueok","note":"[부억]. 부엌에 [부어케] – nối âm ㅋ.","example":"어제 부엌을 청소했어요.","exampleVi":"Hôm qua tôi đã dọn bếp."},
-  {"ko":"문","vi":"cửa","roman":"mun","note":"Gốc Hán: 門 (môn).","example":"문 앞에 가방이 있어요.","exampleVi":"Trước cửa có cái cặp."},
-  {"ko":"창문","vi":"cửa sổ","roman":"changmun","example":"창문 옆에 의자가 있어요.","exampleVi":"Cạnh cửa sổ có cái ghế."},
-  {"ko":"닫다","vi":"đóng","roman":"datda","note":"[닫따]. Dạng 아요: 닫아요 [다다요]. Trái nghĩa: 열다 (mở).","example":"창문을 닫으세요.","exampleVi":"Hãy đóng cửa sổ lại."},
-  {"ko":"침대","vi":"giường","roman":"chimdae","example":"침대가 책상 옆에 있어요.","exampleVi":"Giường ở cạnh bàn."},
-  {"ko":"소파","vi":"ghế sofa","roman":"sopa","example":"소파에 앉으세요.","exampleVi":"Mời ngồi xuống ghế sofa."},
-  {"ko":"냉장고","vi":"tủ lạnh","roman":"naengjanggo","note":"냉 = lạnh (冷), như trong 냉면.","example":"냉장고 안에 우유가 있어요.","exampleVi":"Trong tủ lạnh có sữa."},
-  {"ko":"아파트","vi":"căn hộ chung cư, chung cư","roman":"apateu","example":"우리 집은 아파트예요.","exampleVi":"Nhà tôi là căn hộ chung cư."},
-  {"ko":"층","vi":"tầng","roman":"cheung","note":"Đi với số Hán Hàn: 일 층, 이 층, 삼 층.","example":"우리 집은 오 층에 있어요.","exampleVi":"Nhà tôi ở tầng 5."},
-  {"ko":"오른쪽","vi":"bên phải","roman":"oreunjjok","example":"화장실은 오른쪽에 있어요.","exampleVi":"Nhà vệ sinh ở bên phải."},
-  {"ko":"왼쪽","vi":"bên trái","roman":"oenjjok","example":"왼쪽으로 가세요.","exampleVi":"Hãy đi sang bên trái."},
-  {"ko":"넓다","vi":"rộng","roman":"neolda","note":"[널따]. Dạng 어요: 넓어요 [널버요]. Trái nghĩa: 좁다.","example":"거실이 넓어요.","exampleVi":"Phòng khách rộng."},
-  {"ko":"깨끗하다","vi":"sạch sẽ","roman":"kkaekkeutada","note":"[깨끄타다] – ㅅ (đọc ㄷ) + ㅎ bật hơi thành ㅌ.","example":"방이 깨끗해요.","exampleVi":"Phòng sạch sẽ."},
-  {"ko":"이사하다","vi":"chuyển nhà","roman":"isahada","example":"지난주에 이사했어요.","exampleVi":"Tuần trước tôi đã chuyển nhà."}
+  {"ko":"날씨","vi":"thời tiết","roman":"nalssi","note":"Hỏi thời tiết: 날씨가 어때요? (Thời tiết thế nào?)","example":"오늘 날씨가 좋아요.","exampleVi":"Hôm nay thời tiết đẹp."},
+  {"ko":"계절","vi":"mùa","roman":"gyejeol","note":"Gốc Hán: 季節 (quý tiết). 사계절 = bốn mùa.","example":"한국에는 사계절이 있어요.","exampleVi":"Hàn Quốc có bốn mùa."},
+  {"ko":"봄","vi":"mùa xuân","roman":"bom","example":"봄에 공원에서 산책해요.","exampleVi":"Mùa xuân tôi đi dạo ở công viên."},
+  {"ko":"여름","vi":"mùa hè","roman":"yeoreum","example":"여름에 냉면을 많이 먹어요.","exampleVi":"Mùa hè tôi ăn nhiều mì lạnh."},
+  {"ko":"가을","vi":"mùa thu","roman":"gaeul","example":"저는 가을을 좋아해요.","exampleVi":"Tôi thích mùa thu."},
+  {"ko":"겨울","vi":"mùa đông","roman":"gyeoul","example":"한국은 겨울에 눈이 와요.","exampleVi":"Hàn Quốc có tuyết rơi vào mùa đông."},
+  {"ko":"비","vi":"mưa","roman":"bi","note":"Trời mưa: 비가 오다.","example":"지금 비가 와요.","exampleVi":"Bây giờ trời đang mưa."},
+  {"ko":"눈","vi":"tuyết","roman":"nun","note":"Tuyết rơi: 눈이 오다. 눈 còn có nghĩa là “mắt”.","example":"어제 눈이 왔어요.","exampleVi":"Hôm qua tuyết đã rơi."},
+  {"ko":"바람","vi":"gió","roman":"baram","example":"오늘은 바람이 많이 불어요.","exampleVi":"Hôm nay gió thổi nhiều."},
+  {"ko":"불다","vi":"thổi (gió)","roman":"bulda","note":"Dạng 어요: 불어요 [부러요]. Có gió: 바람이 불다.","example":"밤에 바람이 불었어요.","exampleVi":"Ban đêm gió đã thổi."},
+  {"ko":"덥다","vi":"nóng (thời tiết)","roman":"deopda","note":"[덥따]. Bất quy tắc ㅂ: 더워요.","example":"여름은 아주 더워요.","exampleVi":"Mùa hè rất nóng."},
+  {"ko":"춥다","vi":"lạnh (thời tiết)","roman":"chupda","note":"[춥따]. Bất quy tắc ㅂ: 추워요.","example":"오늘은 추워요.","exampleVi":"Hôm nay trời lạnh."},
+  {"ko":"따뜻하다","vi":"ấm áp","roman":"ttatteutada","note":"[따뜨타다] – ㅅ (đọc ㄷ) + ㅎ bật hơi thành ㅌ.","example":"봄은 따뜻해요.","exampleVi":"Mùa xuân ấm áp."},
+  {"ko":"시원하다","vi":"mát mẻ","roman":"siwonhada","example":"바람이 시원해요.","exampleVi":"Gió mát."},
+  {"ko":"맑다","vi":"trong xanh, quang đãng","roman":"makda","note":"[막따]. Dạng 아요: 맑아요 [말가요]; 맑고 đọc là [말꼬].","example":"오늘은 날씨가 맑아요.","exampleVi":"Hôm nay trời quang đãng."},
+  {"ko":"흐리다","vi":"âm u, nhiều mây","roman":"heurida","note":"Dạng 어요: 흐려요.","example":"오전에 흐렸어요.","exampleVi":"Buổi sáng trời đã âm u."}
  ],
  "grammar": [
   {
-   "pattern":"N(으)로 (hướng)",
-   "meaning":"Về phía, sang, tới ... (hướng di chuyển)",
-   "explanation":"(으)로 gắn sau danh từ chỉ nơi chốn hoặc phương hướng, cho biết hướng di chuyển. Nó hay đi với 가다, 오다, 나가다 (đi ra), 들어가다 (đi vào) và các từ 왼쪽, 오른쪽, 위, 앞, 여기. So với 에: 에 nhấn mạnh điểm đến (학교에 가요: đến trường), còn (으)로 nhấn mạnh hướng đi (오른쪽으로 가요: đi sang phải). Với 왼쪽, 오른쪽 khi chỉ đường, người Hàn dùng (으)로. Danh từ có patchim ㄹ dùng 로, không thêm 으.",
+   "pattern":"V/A-고",
+   "meaning":"Và, rồi (nối hai vế câu)",
+   "explanation":"-고 nối hai động từ, tính từ hoặc hai câu, nghĩa là “và”. Nó dùng để liệt kê đặc điểm, sự việc ngang hàng (싸고 맛있어요) hoặc kể việc làm lần lượt (숙제를 하고 자요). -고 gắn thẳng vào thân từ, không phụ thuộc patchim. Thì thường chỉ chia ở vế cuối: 밥을 먹고 커피를 마셨어요. So với 와/과, 하고 đã học: các tiểu từ đó nối danh từ, còn -고 nối động từ, tính từ. Danh từ + 이다 dùng N(이)고.",
    "rules":[
-    {"condition":"Danh từ có patchim (trừ ㄹ)","form":"N + 으로","sample":"왼쪽 → 왼쪽으로, 앞 → 앞으로"},
-    {"condition":"Danh từ không có patchim","form":"N + 로","sample":"여기 → 여기로, 학교 → 학교로"},
-    {"condition":"Danh từ có patchim ㄹ","form":"N + 로","sample":"거실 → 거실로, 교실 (lớp học) → 교실로"}
+    {"condition":"Động từ, tính từ (có hay không có patchim)","form":"V/A + 고","sample":"맑다 → 맑고, 시원하다 → 시원하고, 먹다 → 먹고"},
+    {"condition":"Danh từ + 이다","form":"N이고 / N고","sample":"학생 → 학생이고, 의사 → 의사고"},
+    {"condition":"Câu ở quá khứ","form":"V고 ... V-았/었어요","sample":"청소하고 쉬었어요."}
    ],
    "mistakes":[
-    "Thêm 으 sau patchim ㄹ: ❌ 거실으로 → ✅ 거실로.",
-    "Thiếu 으 sau patchim khác: ❌ 오른쪽로 → ✅ 오른쪽으로.",
-    "Dùng (으)로 cho nơi ở yên một chỗ: ❌ 방으로 있어요 → ✅ 방에 있어요."
+    "Chia đuôi 아요/어요 rồi mới thêm 고: ❌ 싸요고 맛있어요 → ✅ 싸고 맛있어요.",
+    "Dùng 하고 (nối danh từ) cho tính từ: ❌ 덥하고 비가 와요 → ✅ 덥고 비가 와요.",
+    "Dùng -고 để nối hai danh từ: ❌ 빵고 우유 → ✅ 빵하고 우유."
    ],
    "examples":[
-    {"ko":"오른쪽으로 가세요.","vi":"Hãy đi sang bên phải."},
-    {"ko":"이 층으로 오세요.","vi":"Mời lên tầng 2."},
-    {"ko":"친구들이 거실로 갔어요.","vi":"Các bạn đã đi ra phòng khách."}
+    {"ko":"가을은 맑고 시원해요.","vi":"Mùa thu quang đãng và mát mẻ."},
+    {"ko":"어제는 비가 오고 바람이 불었어요.","vi":"Hôm qua trời mưa và có gió."},
+    {"ko":"저는 저녁을 먹고 산책해요.","vi":"Tôi ăn tối rồi đi dạo."}
    ]
   },
   {
-   "pattern":"V-(으)러 가다/오다",
-   "meaning":"Đi/đến (đâu) để làm gì",
-   "explanation":"-(으)러 gắn vào thân động từ để nêu mục đích của việc di chuyển. Động từ đứng sau phải là động từ di chuyển như 가다, 오다, 다니다 (đi lại đều đặn). Nơi đến đi với 에 và có thể đứng trước hoặc sau cụm mục đích: 도서관에 공부하러 가요 = 공부하러 도서관에 가요. Thì chia ở 가다/오다, không chia ở động từ trước -(으)러. Không dùng -(으)러 với các động từ di chuyển ở vế trước như 가다, 오다.",
+   "pattern":"N부터 N까지",
+   "meaning":"Từ ... đến ... (thời gian)",
+   "explanation":"부터 gắn sau danh từ chỉ thời điểm bắt đầu, 까지 gắn sau thời điểm kết thúc. Hai tiểu từ này không đổi dù danh từ có patchim hay không. Có thể dùng cả cặp hoặc chỉ dùng một trong hai: 아홉 시부터 일해요 (làm từ 9 giờ), 열 시까지 공부해요 (học đến 10 giờ). Cụm này nói về cả khoảng thời gian, khác với 에 chỉ một thời điểm: 아홉 시에 시작해요 (bắt đầu lúc 9 giờ).",
    "rules":[
-    {"condition":"Thân động từ không có patchim","form":"V + 러 가다/오다","sample":"사다 → 사러 가요, 공부하다 → 공부하러 왔어요"},
-    {"condition":"Thân động từ có patchim","form":"V + 으러 가다/오다","sample":"먹다 → 먹으러 가요, 찍다 → 찍으러 갔어요"},
-    {"condition":"Thân động từ có patchim ㄹ","form":"V (giữ ㄹ) + 러 가다/오다","sample":"놀다 → 놀러 오세요"}
+    {"condition":"Điểm bắt đầu","form":"N + 부터","sample":"아침 → 아침부터, 유월 (tháng 6) → 유월부터"},
+    {"condition":"Điểm kết thúc","form":"N + 까지","sample":"밤 → 밤까지, 다섯 시 → 다섯 시까지"},
+    {"condition":"Cả khoảng thời gian","form":"N부터 N까지","sample":"월요일부터 금요일까지, 유월부터 팔월까지"}
    ],
    "mistakes":[
-    "Dùng với động từ không phải di chuyển: ❌ 빵을 사러 시장에서 만나요 → ✅ 빵을 사러 시장에 가요.",
-    "Chia quá khứ trước -(으)러: ❌ 먹었으러 갔어요 → ✅ 먹으러 갔어요.",
-    "Thêm 으 sau ㄹ: ❌ 놀으러 오세요 → ✅ 놀러 오세요."
+    "Đặt tiểu từ trước danh từ theo tiếng Việt: ❌ 부터 아홉 시 까지 열 시 → ✅ 아홉 시부터 열 시까지.",
+    "Thêm 에 sau 까지: ❌ 여섯 시까지에 일해요 → ✅ 여섯 시까지 일해요.",
+    "Viết cách tiểu từ: ❌ 두 시 부터 → ✅ 두 시부터 (부터, 까지 viết liền với danh từ)."
    ],
    "examples":[
-    {"ko":"우유를 사러 편의점에 가요.","vi":"Tôi đến cửa hàng tiện lợi để mua sữa."},
-    {"ko":"주말에 우리 집에 놀러 오세요.","vi":"Cuối tuần mời bạn đến nhà tôi chơi."},
-    {"ko":"점심을 먹으러 갈까요?","vi":"Mình đi ăn trưa nhé?"}
+    {"ko":"한국은 유월부터 팔월까지 여름이에요.","vi":"Ở Hàn Quốc, từ tháng 6 đến tháng 8 là mùa hè."},
+    {"ko":"아홉 시부터 열두 시까지 수업이 있어요.","vi":"Tôi có giờ học từ 9 giờ đến 12 giờ."},
+    {"ko":"어제는 아침부터 밤까지 비가 왔어요.","vi":"Hôm qua trời mưa từ sáng đến đêm."}
    ]
   },
   {
-   "pattern":"V-(으)ㄹ게요",
-   "meaning":"Tôi sẽ ... (hứa, quyết định vì người nghe)",
-   "explanation":"-(으)ㄹ게요 dùng khi người nói hứa hoặc nói quyết định của mình cho người nghe biết, thường là để đáp lại lời của người kia: 제가 할게요 (Để tôi làm). Chủ ngữ luôn là “tôi” hoặc “chúng tôi”, không dùng cho người nghe hay người thứ ba, và không dùng trong câu hỏi. Khi muốn nói “tôi” với ý “để tôi, chính tôi”, dùng 제가 (저 + 가). Phát âm là [ㄹ께요], nhưng luôn viết 게요. So với -(으)ㄹ까요? (hỏi ý cùng làm), -(으)ㄹ게요 là mình đã quyết định làm.",
+   "pattern":"V-(으)ㄹ 거예요",
+   "meaning":"Sẽ ... (kế hoạch, dự đoán)",
+   "explanation":"-(으)ㄹ 거예요 nói về tương lai. Với chủ ngữ “tôi” hoặc khi hỏi “bạn”, nó chỉ kế hoạch, dự định: 내일 쉴 거예요. Với người thứ ba hoặc thời tiết, nó có thể là dự đoán: 내일은 비가 올 거예요 (Ngày mai trời sẽ mưa); khi đó nó đi được cả với tính từ: 따뜻할 거예요. Phát âm là [ㄹ 꺼예요] nhưng viết 거예요. So với -겠- đã học (quyết tâm của “tôi”, nghe trang trọng hơn), -(으)ㄹ 거예요 nói về kế hoạch đã có và dùng được cho mọi ngôi. Dạng trang trọng: -(으)ㄹ 겁니다.",
    "rules":[
-    {"condition":"Thân động từ không có patchim","form":"V + ㄹ게요","sample":"가다 → 갈게요, 사다 → 살게요"},
-    {"condition":"Thân động từ có patchim","form":"V + 을게요","sample":"닫다 → 닫을게요, 먹다 → 먹을게요"},
-    {"condition":"Thân động từ có patchim ㄹ","form":"V (giữ ㄹ) + 게요","sample":"열다 (mở) → 열게요, 만들다 → 만들게요"}
+    {"condition":"Thân từ không có patchim","form":"V + ㄹ 거예요","sample":"가다 → 갈 거예요, 산책하다 → 산책할 거예요"},
+    {"condition":"Thân từ có patchim","form":"V + 을 거예요","sample":"먹다 → 먹을 거예요, 읽다 → 읽을 거예요"},
+    {"condition":"Thân từ có patchim ㄹ","form":"V (giữ ㄹ) + 거예요","sample":"놀다 → 놀 거예요, 불다 → 불 거예요"}
    ],
    "mistakes":[
-    "Viết theo phát âm: ❌ 갈께요 → ✅ 갈게요.",
-    "Dùng cho người khác: ❌ 민수 씨가 할게요 → ✅ 제가 할게요.",
-    "Dùng làm câu hỏi: ❌ 같이 갈게요? → ✅ 같이 갈까요?"
+    "Viết liền hoặc viết theo phát âm: ❌ 갈거에요, ❌ 갈 꺼예요 → ✅ 갈 거예요.",
+    "Thiếu ㄹ: ❌ 내일 가 거예요 → ✅ 내일 갈 거예요.",
+    "Dùng cho việc đã xảy ra: ❌ 어제 친구를 만날 거예요 → ✅ 어제 친구를 만났어요."
    ],
    "examples":[
-    {"ko":"제가 부엌을 청소할게요.","vi":"Để tôi dọn bếp cho."},
-    {"ko":"내일 다시 올게요.","vi":"Ngày mai tôi sẽ lại đến."},
-    {"ko":"제가 창문을 닫을게요.","vi":"Để tôi đóng cửa sổ."}
+    {"ko":"주말에 뭐 할 거예요?","vi":"Cuối tuần bạn sẽ làm gì?"},
+    {"ko":"저는 내일 친구를 만날 거예요.","vi":"Ngày mai tôi sẽ gặp bạn."},
+    {"ko":"토요일에는 비가 올 거예요.","vi":"Thứ Bảy trời sẽ mưa."}
+   ]
+  },
+  {
+   "pattern":"Bất quy tắc ㅂ",
+   "meaning":"Thân từ có patchim ㅂ đổi ㅂ thành 우",
+   "explanation":"Nhiều tính từ và một số động từ có thân kết thúc bằng ㅂ biến đổi khi gặp đuôi bắt đầu bằng nguyên âm: ㅂ thành 우. Vì vậy 덥 + 어요 → 더우 + 어요 → 더워요. Trước đuôi bắt đầu bằng phụ âm như -고, -습니다, ㅂ giữ nguyên: 덥고, 덥습니다. Riêng 돕다 (giúp) đổi thành 오 trước 아요: 도와요. Không phải từ nào có ㅂ cũng bất quy tắc: 입다 (mặc), 좁다 (chật) chia bình thường là 입어요, 좁아요.",
+   "rules":[
+    {"condition":"ㅂ + đuôi bắt đầu bằng 아/어","form":"ㅂ → 우 + 어요 = 워요","sample":"춥다 → 추워요, 맵다 (cay) → 매워요, 어렵다 (khó) → 어려웠어요"},
+    {"condition":"ㅂ + đuôi bắt đầu bằng 으","form":"ㅂ → 우, 으 mất","sample":"춥다 + -(으)ㄹ 거예요 → 추울 거예요"},
+    {"condition":"ㅂ + đuôi bắt đầu bằng phụ âm","form":"giữ nguyên ㅂ","sample":"덥다 → 덥고, 덥지 않아요, 덥습니다"},
+    {"condition":"Từ có ㅂ nhưng chia bình thường","form":"입다, 좁다...","sample":"입다 → 입어요, 좁다 → 좁아요"}
+   ],
+   "mistakes":[
+    "Không đổi ㅂ: ❌ 덥어요 → ✅ 더워요.",
+    "Đổi ㅂ trước phụ âm: ❌ 더우고 → ✅ 덥고 (ㅂ chỉ đổi trước nguyên âm).",
+    "Áp dụng cho từ có quy tắc: ❌ 방이 조워요 → ✅ 방이 좁아요 (phòng chật)."
+   ],
+   "examples":[
+    {"ko":"오늘은 안 추워요.","vi":"Hôm nay trời không lạnh."},
+    {"ko":"김치찌개가 매워요.","vi":"Canh kim chi cay."},
+    {"ko":"시험이 어려웠어요.","vi":"Bài thi đã khó."}
    ]
   }
  ],
  "dialogue": {
-  "title":"Đến chơi nhà mới",
-  "context":"Mai vừa chuyển đến căn hộ mới. Dongmin đến chơi nhà cô.",
-  "speakers":{"A":{"name":"Mai","nameKo":"마이","gender":"female"},"B":{"name":"Dongmin","nameKo":"동민","gender":"male"}},
+  "title":"Thời tiết ở Hà Nội và Hàn Quốc",
+  "context":"Giờ nghỉ trưa một ngày mùa đông ở Seoul, Linh và Minho nói chuyện về thời tiết.",
+  "speakers":{"A":{"name":"Linh","nameKo":"린","gender":"female"},"B":{"name":"Minho","nameKo":"민호","gender":"male"}},
   "lines":[
-   {"speaker":"A","ko":"동민 씨, 안녕하세요? 여기로 오세요. 여기가 거실이에요.","vi":"Chào anh Dongmin. Mời anh vào đây. Đây là phòng khách ạ."},
-   {"speaker":"B","ko":"와, 아파트가 넓고 깨끗해요. 언제 이사했어요?","vi":"Ồ, căn hộ rộng và sạch quá. Em chuyển đến khi nào vậy?"},
-   {"speaker":"A","ko":"지난주에 이사했어요. 여기 소파에 앉으세요.","vi":"Em chuyển tuần trước ạ. Anh ngồi sofa này đi."},
-   {"speaker":"B","ko":"감사합니다. 화장실은 어디에 있어요?","vi":"Cảm ơn em. Nhà vệ sinh ở đâu vậy?"},
-   {"speaker":"A","ko":"왼쪽으로 가세요. 부엌 옆에 있어요. 우리 커피를 마실까요? 아, 냉장고에 우유가 없어요.","vi":"Anh đi sang bên trái nhé. Nó ở cạnh bếp ạ. Mình uống cà phê nhé? Ôi, tủ lạnh hết sữa rồi."},
-   {"speaker":"B","ko":"제가 우유를 사러 갈게요. 편의점이 어디에 있어요?","vi":"Để anh đi mua sữa cho. Cửa hàng tiện lợi ở đâu?"},
-   {"speaker":"A","ko":"일 층에 있어요. 문 앞에서 오른쪽으로 가세요.","vi":"Ở tầng 1 ạ. Trước cửa, anh rẽ sang bên phải nhé."},
-   {"speaker":"B","ko":"네, 빵도 살게요.","vi":"Ừ, anh sẽ mua cả bánh mì nữa."}
+   {"speaker":"B","ko":"린 씨, 하노이는 여름 날씨가 어때요?","vi":"Linh ơi, thời tiết mùa hè ở Hà Nội thế nào?"},
+   {"speaker":"A","ko":"아주 덥고 비가 많이 와요. 오월부터 팔월까지 더워요.","vi":"Rất nóng và mưa nhiều. Từ tháng 5 đến tháng 8 trời nóng."},
+   {"speaker":"B","ko":"겨울도 더워요?","vi":"Mùa đông cũng nóng à?"},
+   {"speaker":"A","ko":"아니요, 겨울은 추워요. 하지만 눈은 안 와요. 한국 겨울은 어때요?","vi":"Không, mùa đông lạnh. Nhưng không có tuyết. Mùa đông Hàn Quốc thì sao?"},
+   {"speaker":"B","ko":"한국 겨울은 아주 추워요. 바람이 많이 불고 눈도 와요.","vi":"Mùa đông Hàn Quốc rất lạnh. Gió thổi nhiều và cũng có tuyết."},
+   {"speaker":"A","ko":"저는 눈을 보고 싶어요!","vi":"Mình muốn ngắm tuyết quá!"},
+   {"speaker":"B","ko":"토요일에 눈이 올 거예요. 린 씨는 주말에 뭐 할 거예요?","vi":"Thứ Bảy tuyết sẽ rơi đấy. Cuối tuần Linh sẽ làm gì?"},
+   {"speaker":"A","ko":"공원에서 산책하고 사진을 찍을 거예요. 민호 씨도 같이 갑시다!","vi":"Mình sẽ đi dạo ở công viên và chụp ảnh. Minho cũng đi cùng nhé!"}
   ]
  },
  "exercises": [
-  {"id":"s1u11-e1","type":"fill","skill":"reading","prompt":"Chọn tiểu từ chỉ hướng đúng.","sentence":"화장실은 저기예요. 오른쪽___ 가세요.","sentenceVi":"Nhà vệ sinh ở đằng kia. Hãy đi sang bên phải.","options":["로","으로","에서"],"answer":1,"explanation":"오른쪽 có patchim ㄱ nên dùng 으로 → 오른쪽으로 가세요. 에서 chỉ nơi diễn ra hành động, không chỉ hướng."},
-  {"id":"s1u11-e2","type":"fill","skill":"reading","prompt":"Chọn dạng đúng để nói mục đích.","sentence":"친구하고 점심을 ___ 식당에 가요.","sentenceVi":"Tôi đến nhà hàng với bạn để ăn trưa.","options":["먹으러","먹러","먹었으러","먹어러"],"answer":0,"explanation":"“Đi để làm gì” = V-(으)러 가다. 먹다 có patchim → 먹으러 가요."},
-  {"id":"s1u11-e3","type":"fill","skill":"reading","prompt":"Chọn dạng đúng để nói “để tôi làm”.","sentence":"가: 창문을 닫으세요. 나: 네, 제가 ___.","sentenceVi":"A: Hãy đóng cửa sổ lại. B: Vâng, để tôi đóng.","options":["닫게요","닫으세요","닫을게요","닫았어요"],"answer":2,"explanation":"Người nói nhận làm việc ngay thì dùng -(으)ㄹ게요. 닫다 có patchim → 닫을게요."},
-  {"id":"s1u11-e4","type":"match","skill":"reading","prompt":"Nối từ về nhà cửa với nghĩa tiếng Việt.","pairs":[{"ko":"부엌","vi":"nhà bếp"},{"ko":"거실","vi":"phòng khách"},{"ko":"창문","vi":"cửa sổ"},{"ko":"침대","vi":"giường"},{"ko":"냉장고","vi":"tủ lạnh"}],"explanation":"부엌 = nhà bếp, 거실 = phòng khách, 창문 = cửa sổ, 침대 = giường, 냉장고 = tủ lạnh."},
-  {"id":"s1u11-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"저는 지난주에 이사했어요. 우리 집은 아파트 삼 층에 있어요. 거실은 넓지만 제 방은 좁아요. 제 방에는 침대하고 책상이 있어요. 주말에 친구들이 우리 집에 놀러 왔어요.","passageVi":"Tuần trước tôi đã chuyển nhà. Nhà tôi ở tầng 3 chung cư. Phòng khách rộng nhưng phòng tôi chật. Trong phòng tôi có giường và bàn. Cuối tuần các bạn đã đến nhà tôi chơi.","question":"Phòng của người viết thế nào?","options":["Chật","Rộng","Có tủ lạnh","Ở tầng 5"],"answer":0,"explanation":"“거실은 넓지만 제 방은 좁아요.” → Phòng khách rộng nhưng phòng người viết chật."},
-  {"id":"s1u11-e6","type":"reading","skill":"reading","prompt":"Đọc tin nhắn và trả lời câu hỏi.","passage":"동민 씨, 오늘 저녁에 우리 집에 밥을 먹으러 오세요. 저는 지금 고기를 사러 시장에 가요. 오늘 불고기를 요리할게요. 우리 아파트는 학교 옆에 있어요. 일곱 시까지 오세요.","passageVi":"Anh Dongmin, tối nay anh đến nhà em ăn cơm nhé. Bây giờ em đi chợ mua thịt. Hôm nay em sẽ nấu bulgogi. Chung cư của em ở cạnh trường. Anh đến trước 7 giờ nhé.","question":"Bây giờ người viết đi chợ để làm gì?","options":["Ăn tối","Mua thịt","Gặp Dongmin","Mua tủ lạnh"],"answer":1,"explanation":"“저는 지금 고기를 사러 시장에 가요.” → Đi chợ để mua thịt."},
-  {"id":"s1u11-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn câu đúng: Nhà của người nói ở đâu?","audio":"우리 집은 아파트 사 층이에요. 왼쪽으로 오세요.","voice":"female","options":["Tầng 4, bên trái","Tầng 4, bên phải","Tầng 3, bên trái","Tầng 10, bên phải"],"answer":0,"explanation":"사 층 = tầng 4, 왼쪽으로 = về phía bên trái."},
-  {"id":"s1u11-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi và chọn câu trả lời phù hợp.","audio":"편의점에 뭐 사러 가요?","voice":"male","options":["일 층에 있어요.","네, 편의점이에요.","왼쪽으로 가세요.","물을 사러 가요."],"answer":3,"explanation":"뭐 사러 가요? hỏi đi mua gì, nên trả lời 물을 사러 가요 (Tôi đi mua nước)."},
-  {"id":"s1u11-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 책을 읽으러 도서관에 가요","voice":"male","words":["저는","책을","읽으러","도서관에","가요"],"translation":"Tôi đến thư viện để đọc sách.","explanation":"책을 읽으러 là mục đích, 도서관에 가요 là việc di chuyển. 읽다 có patchim → 읽으러."},
-  {"id":"s1u11-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"제가 거실하고 부엌을 청소할게요","voice":"female","words":["제가","거실하고","부엌을","청소할게요"],"translation":"Để tôi dọn phòng khách và bếp cho.","explanation":"제가 ... -(으)ㄹ게요 = để tôi ...; 청소하다 → 청소할게요."}
+  {"id":"s1u11-e1","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của tính từ 덥다.","sentence":"오늘은 날씨가 아주 ___.","sentenceVi":"Hôm nay trời rất nóng.","options":["덥어요","더워요","더와요","더우요"],"answer":1,"explanation":"덥다 là bất quy tắc ㅂ: ㅂ → 우, rồi 우 + 어요 → 워요 → 더워요."},
+  {"id":"s1u11-e2","type":"fill","skill":"reading","prompt":"Chọn tiểu từ đúng để điền vào chỗ trống.","sentence":"저는 아홉 시___ 열두 시까지 한국어를 공부해요.","sentenceVi":"Tôi học tiếng Hàn từ 9 giờ đến 12 giờ.","options":["에","하고","부터"],"answer":2,"explanation":"Khoảng thời gian “từ ... đến ...” là N부터 N까지. 에 chỉ một thời điểm, còn 하고 nghĩa là “và, với”."},
+  {"id":"s1u11-e3","type":"fill","skill":"reading","prompt":"Chọn dạng đúng của động từ 읽다.","sentence":"저는 내일 도서관에서 책을 ___.","sentenceVi":"Ngày mai tôi sẽ đọc sách ở thư viện.","options":["읽을 거예요","읽었어요","읽 거예요","읽어 거예요"],"answer":0,"explanation":"Kế hoạch tương lai dùng -(으)ㄹ 거예요. 읽다 có patchim → 읽을 거예요."},
+  {"id":"s1u11-e4","type":"match","skill":"reading","prompt":"Nối các câu về thời tiết với nghĩa tiếng Việt.","pairs":[{"ko":"비가 와요","vi":"trời mưa"},{"ko":"눈이 와요","vi":"tuyết rơi"},{"ko":"바람이 불어요","vi":"gió thổi"},{"ko":"맑아요","vi":"trời quang đãng"},{"ko":"흐려요","vi":"trời âm u"}],"explanation":"Mưa và tuyết đi với 오다 (비가 오다, 눈이 오다), gió đi với 불다 (바람이 불다); 맑다 ngược với 흐리다."},
+  {"id":"s1u11-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"저는 호찌민 사람이에요. 호찌민은 일월에도 덥고 눈이 안 와요. 지금 저는 서울에 있어요. 서울은 십이월부터 이월까지 춥고 눈이 와요. 하지만 저는 눈을 좋아해요.","passageVi":"Tôi là người Thành phố Hồ Chí Minh. Ở Thành phố Hồ Chí Minh, tháng 1 cũng nóng và không có tuyết. Bây giờ tôi ở Seoul. Seoul từ tháng 12 đến tháng 2 trời lạnh và có tuyết. Nhưng tôi thích tuyết.","question":"Từ tháng 12 đến tháng 2, thời tiết ở Seoul thế nào?","options":["Ấm áp và không có tuyết","Lạnh và không có tuyết","Nóng giống Thành phố Hồ Chí Minh","Lạnh và có tuyết"],"answer":3,"explanation":"“서울은 십이월부터 이월까지 춥고 눈이 와요.” → Lạnh và có tuyết."},
+  {"id":"s1u11-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"오늘은 흐리고 바람이 많이 불어요. 저는 집에서 청소하고 빨래할 거예요. 내일은 맑고 따뜻할 거예요. 저는 내일 친구하고 공원에서 산책할 거예요. 사진도 많이 찍을 거예요.","passageVi":"Hôm nay trời âm u và gió thổi nhiều. Tôi sẽ dọn dẹp và giặt đồ ở nhà. Ngày mai trời sẽ quang đãng và ấm áp. Ngày mai tôi sẽ đi dạo ở công viên với bạn. Tôi cũng sẽ chụp nhiều ảnh.","question":"Ngày mai người viết sẽ làm gì?","options":["Dọn dẹp nhà cửa","Đi dạo ở công viên với bạn","Giặt đồ ở nhà","Đi xem phim với bạn"],"answer":1,"explanation":"“저는 내일 친구하고 공원에서 산책할 거예요.” → Đi dạo ở công viên với bạn. Dọn dẹp và giặt đồ là việc của hôm nay."},
+  {"id":"s1u11-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn câu đúng: Thời tiết hôm nay thế nào?","audio":"오늘은 흐리고 추워요. 바람도 많이 불어요.","voice":"female","options":["Âm u, lạnh và nhiều gió","Âm u, nóng và có mưa","Quang đãng, lạnh và nhiều gió","Âm u, mát mẻ và có tuyết"],"answer":0,"explanation":"흐리고 = âm u, 추워요 = lạnh, 바람도 많이 불어요 = gió cũng thổi nhiều."},
+  {"id":"s1u11-e8","type":"listen-choice","skill":"listening","prompt":"Nghe câu hỏi và chọn câu trả lời phù hợp.","audio":"주말에 뭐 할 거예요?","voice":"male","options":["지난주에 쇼핑했어요.","네, 날씨가 좋아요.","친구하고 영화를 볼 거예요.","어제 비가 왔어요."],"answer":2,"explanation":"뭐 할 거예요? hỏi kế hoạch sắp tới, nên trả lời bằng -(으)ㄹ 거예요: 친구하고 영화를 볼 거예요."},
+  {"id":"s1u11-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"한국은 겨울에 춥고 눈이 와요","voice":"male","words":["한국은","겨울에","춥고","눈이","와요"],"translation":"Hàn Quốc mùa đông lạnh và có tuyết rơi.","explanation":"-고 gắn vào thân 춥 (giữ ㅂ trước phụ âm) và nối với vế 눈이 와요."},
+  {"id":"s1u11-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"월요일부터 금요일까지 비가 올 거예요","voice":"female","words":["월요일부터","금요일까지","비가","올","거예요"],"translation":"Từ thứ Hai đến thứ Sáu trời sẽ mưa.","explanation":"N부터 N까지 chỉ cả khoảng thời gian; 오다 → 올 거예요, viết cách trước 거예요."}
  ]
 }

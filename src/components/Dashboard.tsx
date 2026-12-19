@@ -1,141 +1,136 @@
 import { useState } from 'react';
-import { Cloud, CheckCircle2, Lock, Play, RotateCcw } from 'lucide-react';
-import { LEVELS, hasUnit } from '../data/curriculum';
+import { ArrowRight, Check } from 'lucide-react';
+import { LEVELS } from '../data/curriculum';
 import { useProgress } from '../services/progress';
+import type { UnitOutline } from '../types';
 import { StreakCalendar } from './StreakCalendar';
 
+const ALL = LEVELS.flatMap((l) => l.units);
+
 export function Dashboard({
+  lastUnit,
   onSelectUnit,
   onOpenSync,
 }: {
+  lastUnit: string | null;
   onSelectUnit: (id: string) => void;
   onOpenSync: () => void;
 }) {
-  const { progress, sync } = useProgress();
-  const [activeLevel, setActiveLevel] = useState(1);
+  const { progress } = useProgress();
+  const done = (id: string) => !!progress.units[id]?.completed;
+
+  // Resume the last opened lesson, or the next unfinished one after it
+  const from = Math.max(0, ALL.findIndex((u) => u.id === lastUnit));
+  const next = ALL.slice(from).find((u) => !done(u.id)) ?? ALL.find((u) => !done(u.id)) ?? ALL[0];
+  const started = lastUnit !== null || Object.keys(progress.units).length > 0;
+
+  const [levelId, setLevelId] = useState(next.level);
+  const level = LEVELS.find((l) => l.id === levelId)!;
 
   return (
-    <div className="space-y-6">
-      {/* Streak heatmap (full year, all recent years) */}
+    <div className="space-y-10">
+      <section className="relative overflow-hidden rounded-3xl bg-brand-600 text-white">
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-4 top-1/2 hidden -translate-y-1/2 select-none whitespace-nowrap font-ko text-[15rem] font-bold leading-none text-white/[0.07] sm:block"
+        >
+          {next.titleKo.slice(0, 2)}
+        </span>
+        <div className="relative p-6 sm:p-10">
+          <p className="text-sm text-brand-100">
+            {LEVELS[next.level - 1].name}, bài {next.number}
+          </p>
+          <h1 className="mt-2 font-ko text-4xl font-bold tracking-tight sm:text-5xl">{next.titleKo}</h1>
+          <p className="mt-2 text-lg text-brand-100">{next.title}</p>
+          <button
+            onClick={() => onSelectUnit(next.id)}
+            className="btn mt-7 bg-white text-brand-800 hover:bg-brand-50"
+          >
+            {started ? 'Học tiếp' : 'Bắt đầu học'} <ArrowRight className="h-4 w-4" />
+          </button>
+        </div>
+      </section>
+
       <StreakCalendar activity={progress.activity} streak={progress.streak} />
 
-      {/* Cloud sync bar */}
-      <div className="bg-white rounded-3xl border border-slate-200/90 p-4 sm:p-5 shadow-sm flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-3">
-          <div className="w-11 h-11 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0">
-            <Cloud className="w-6 h-6" />
-          </div>
-          <div>
-            <div className="font-bold text-slate-900">
-              {progress.username ? `Đã liên kết: @${progress.username}` : 'Đồng bộ tài khoản nhanh'}
-            </div>
-            <div className="text-xs text-slate-500">
-              {progress.username
-                ? sync.message || 'Tiến độ được lưu tức thì trên máy và tự động đồng bộ lên đám mây.'
-                : 'Nhập Tên học viên + Mã PIN 4 số để lưu và khôi phục chuỗi ngày học trên mọi thiết bị.'}
-            </div>
-          </div>
+      <section>
+        <h2 className="text-2xl font-bold tracking-tight">Lộ trình học</h2>
+        <div className="mt-4 grid grid-cols-4 border-b border-line" role="tablist" aria-label="Chọn cấp độ">
+          {LEVELS.map((l) => (
+            <button
+              key={l.id}
+              role="tab"
+              aria-selected={l.id === levelId}
+              onClick={() => setLevelId(l.id)}
+              className={`-mb-px min-h-[48px] whitespace-nowrap border-b-2 text-[13px] font-semibold tracking-tight transition-colors sm:text-base sm:tracking-normal ${
+                l.id === levelId ? 'border-brand-600 text-brand-700' : 'border-transparent text-ink-mute hover:text-ink'
+              }`}
+            >
+              {l.name}
+            </button>
+          ))}
         </div>
-        <button
-          onClick={onOpenSync}
-          className="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition shadow-sm"
-        >
-          {progress.username ? 'Quản lý đồng bộ' : 'Đồng bộ ngay'}
-        </button>
-      </div>
+        <p className="mt-4 text-sm text-ink-mute">{level.description}</p>
 
-      {/* Learning path */}
-      <div className="bg-white rounded-3xl border border-slate-200/90 p-5 sm:p-6 shadow-sm">
-        <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-4">Lộ trình học tiếng Hàn</h2>
+        <LessonGrid units={level.units.slice(0, 15)} done={done} onSelect={onSelectUnit} />
+        <h3 className="mt-8 text-sm font-semibold text-ink-soft">Mở rộng và ôn tập</h3>
+        <LessonGrid units={level.units.slice(15)} done={done} onSelect={onSelectUnit} />
+      </section>
 
-        {/* Level selector */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5 mb-6">
-          {LEVELS.map((l) => {
-            const active = activeLevel === l.id;
-            return (
-              <button
-                key={l.id}
-                onClick={() => setActiveLevel(l.id)}
-                className={`p-4 rounded-2xl border text-left transition ${
-                  active
-                    ? 'bg-slate-900 text-white border-slate-900 shadow-lg'
-                    : 'bg-slate-50/70 hover:bg-slate-100 text-slate-800 border-slate-200/80'
-                }`}
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-sm font-extrabold">{l.name}</span>
-                  <span className={`font-ko text-xs font-bold ${active ? 'text-sky-300' : 'text-brand-600'}`}>
-                    {l.nameKo}
-                  </span>
-                </div>
-              </button>
-            );
-          })}
-        </div>
+      {!progress.username && (
+        <p className="text-center text-sm text-ink-mute">
+          Tiến độ đang lưu trên máy này.{' '}
+          <button onClick={onOpenSync} className="font-semibold text-brand-700 underline underline-offset-4">
+            Đồng bộ sang máy khác
+          </button>
+        </p>
+      )}
+    </div>
+  );
+}
 
-        {LEVELS.filter((l) => l.id === activeLevel).map((l) => (
-          <div key={l.id} className="space-y-4">
-            <div className={`p-4 rounded-2xl bg-gradient-to-r ${l.color} text-white`}>
-              <div className="font-extrabold text-base sm:text-lg">
-                {l.name} ({l.nameKo})
-              </div>
-              <div className="text-xs opacity-90">{l.description}</div>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
-              {l.units.map((u) => {
-                const full = hasUnit(u.id);
-                const st = progress.units[u.id];
-                return (
-                  <div
-                    key={u.id}
-                    onClick={() => full && onSelectUnit(u.id)}
-                    className={`rounded-2xl p-4 sm:p-5 border transition flex items-center gap-3.5 ${
-                      full
-                        ? 'bg-white border-slate-200 hover:border-brand-400 hover:shadow-md cursor-pointer'
-                        : 'bg-slate-50/70 border-slate-200/60 opacity-70'
-                    }`}
-                  >
-                    <div className="w-12 h-12 rounded-2xl bg-brand-50 border border-brand-100 text-2xl flex items-center justify-center shrink-0">
-                      {u.emoji}
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center gap-2 flex-wrap">
-                        <span className="text-xs font-bold text-brand-700 bg-brand-50 px-2 py-0.5 rounded-md">
-                          Bài {u.number}
-                        </span>
-                        <span className="font-ko text-xs font-semibold text-slate-400">{u.titleKo}</span>
-                        {st?.completed && <CheckCircle2 className="w-4 h-4 text-emerald-600" />}
-                      </div>
-                      <h3 className="font-extrabold text-slate-900 text-base mt-0.5">{u.title}</h3>
-                      <p className="text-xs text-slate-500 mt-0.5 line-clamp-2">{u.description}</p>
-                    </div>
-                    <div className="shrink-0 text-xs font-bold">
-                      {full ? (
-                        <span className="inline-flex items-center gap-1 text-brand-600">
-                          {st?.completed ? (
-                            <>
-                              <RotateCcw className="w-3.5 h-3.5" /> Ôn lại
-                            </>
-                          ) : (
-                            <>
-                              <Play className="w-3.5 h-3.5 fill-current" /> Học
-                            </>
-                          )}
-                        </span>
-                      ) : (
-                        <span className="inline-flex items-center gap-1 text-slate-400" title="Sắp ra mắt">
-                          <Lock className="w-3.5 h-3.5" />
-                        </span>
-                      )}
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        ))}
-      </div>
+function LessonGrid({
+  units,
+  done,
+  onSelect,
+}: {
+  units: UnitOutline[];
+  done: (id: string) => boolean;
+  onSelect: (id: string) => void;
+}) {
+  return (
+    <div className="mt-4 grid gap-3 sm:grid-cols-2">
+      {units.map((u) => {
+        const ok = done(u.id);
+        return (
+          <button
+            key={u.id}
+            onClick={() => onSelect(u.id)}
+            className="card group flex items-center gap-4 p-4 text-left transition hover:border-brand-300 hover:shadow-lift"
+          >
+            <span
+              aria-hidden="true"
+              className={`relative grid h-14 w-14 shrink-0 place-items-center rounded-xl font-ko text-2xl font-bold transition-colors ${
+                ok ? 'bg-brand-600 text-white' : 'bg-brand-50 text-brand-700 group-hover:bg-brand-100'
+              }`}
+            >
+              {u.titleKo[0]}
+              {ok && (
+                <span className="absolute -bottom-1 -right-1 grid h-5 w-5 place-items-center rounded-full border-2 border-white bg-ember-500 text-white">
+                  <Check className="h-3 w-3" strokeWidth={3.5} />
+                </span>
+              )}
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block truncate text-base font-semibold">{u.title}</span>
+              <span className="mt-0.5 block truncate text-sm text-ink-mute">
+                Bài {u.number} · <span className="font-ko">{u.titleKo}</span>
+              </span>
+              {ok && <span className="sr-only">Đã hoàn thành</span>}
+            </span>
+          </button>
+        );
+      })}
     </div>
   );
 }

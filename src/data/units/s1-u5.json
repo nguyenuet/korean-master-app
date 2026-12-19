@@ -1,492 +1,115 @@
 {
  "vocab": [
-  {
-   "ko": "사다",
-   "vi": "mua",
-   "roman": "sada",
-   "note": "사다 → 사요 (ㅏ + 아요 rút gọn thành 사요)",
-   "example": "사과를 사요.",
-   "exampleVi": "Tôi mua táo."
-  },
-  {
-   "ko": "주다",
-   "vi": "cho, đưa",
-   "roman": "juda",
-   "note": "주다 → 주세요: \"Hãy cho/đưa (tôi)...\" – dùng khi mua hàng, gọi món",
-   "example": "물 주세요.",
-   "exampleVi": "Cho tôi nước."
-  },
-  {
-   "ko": "얼마",
-   "vi": "bao nhiêu (tiền)",
-   "roman": "eolma",
-   "note": "얼마예요? đọc là [얼마에요] – 예 sau phụ âm/nguyên âm thường đọc nhẹ thành [에]",
-   "example": "사과 얼마예요?",
-   "exampleVi": "Táo bao nhiêu tiền?"
-  },
-  {
-   "ko": "원",
-   "vi": "won (đơn vị tiền Hàn Quốc)",
-   "roman": "won",
-   "note": "원이에요 [워니에요] – nối âm; 천 원 [처눤]",
-   "example": "천 원이에요.",
-   "exampleVi": "1.000 won."
-  },
-  {
-   "ko": "백",
-   "vi": "một trăm (100)",
-   "roman": "baek",
-   "note": "백 원 [배권], 오백 원 [오배권] – nối âm patchim ㄱ sang 원",
-   "example": "물은 오백 원이에요.",
-   "exampleVi": "Nước giá 500 won."
-  },
-  {
-   "ko": "천",
-   "vi": "một nghìn (1.000)",
-   "roman": "cheon",
-   "note": "천오백 [처노백]; nói 천, KHÔNG nói 일천",
-   "example": "빵은 천 원이에요.",
-   "exampleVi": "Bánh mì giá 1.000 won."
-  },
-  {
-   "ko": "사과",
-   "vi": "quả táo",
-   "roman": "sagwa",
-   "example": "사과 세 개 주세요.",
-   "exampleVi": "Cho tôi 3 quả táo."
-  },
-  {
-   "ko": "우유",
-   "vi": "sữa",
-   "roman": "uyu",
-   "example": "우유 한 병 주세요.",
-   "exampleVi": "Cho tôi 1 chai sữa."
-  },
-  {
-   "ko": "물",
-   "vi": "nước",
-   "roman": "mul",
-   "note": "물이 [무리] – nối âm",
-   "example": "물 있어요?",
-   "exampleVi": "Có nước không ạ?"
-  },
-  {
-   "ko": "빵",
-   "vi": "bánh mì",
-   "roman": "ppang",
-   "note": "ㅃ là phụ âm căng – phát âm mạnh, không bật hơi",
-   "example": "빵이 싸요.",
-   "exampleVi": "Bánh mì rẻ."
-  },
-  {
-   "ko": "개",
-   "vi": "cái, quả (đơn vị đếm đồ vật)",
-   "roman": "gae",
-   "note": "Đi với số thuần Hàn: 한 개, 두 개, 세 개...",
-   "example": "사과 두 개 주세요.",
-   "exampleVi": "Cho tôi 2 quả táo."
-  },
-  {
-   "ko": "병",
-   "vi": "chai (đơn vị đếm chai, lọ)",
-   "roman": "byeong",
-   "note": "Đi với số thuần Hàn: 한 병, 두 병...",
-   "example": "물 두 병 주세요.",
-   "exampleVi": "Cho tôi 2 chai nước."
-  },
-  {
-   "ko": "비싸다",
-   "vi": "đắt",
-   "roman": "bissada",
-   "note": "비싸다 → 비싸요",
-   "example": "사과가 비싸요.",
-   "exampleVi": "Táo đắt."
-  },
-  {
-   "ko": "싸다",
-   "vi": "rẻ",
-   "roman": "ssada",
-   "note": "ㅆ là phụ âm căng; 싸다 → 싸요",
-   "example": "우유가 싸요.",
-   "exampleVi": "Sữa rẻ."
-  },
-  {
-   "ko": "여기",
-   "vi": "đây, ở đây",
-   "roman": "yeogi",
-   "note": "여기 있어요 = \"Đây ạ\" (khi đưa tiền/đưa hàng)",
-   "example": "여기 있어요.",
-   "exampleVi": "Đây ạ (của bạn đây)."
-  },
-  {
-   "ko": "아저씨",
-   "vi": "chú, bác (gọi người đàn ông trung niên)",
-   "roman": "ajeossi",
-   "note": "Cách gọi quen thuộc với chú bán hàng, chú tài xế",
-   "example": "아저씨, 물 있어요?",
-   "exampleVi": "Chú ơi, có nước không ạ?"
-  }
+  {"ko": "지금", "vi": "bây giờ", "roman": "jigeum", "note": "Không gắn 에.", "example": "지금 뭐 해요?", "exampleVi": "Bây giờ bạn làm gì?"},
+  {"ko": "시", "vi": "giờ (chỉ thời điểm)", "roman": "si", "note": "Đi với số thuần Hàn: 한 시, 두 시, 세 시…", "example": "지금 두 시예요.", "exampleVi": "Bây giờ là 2 giờ."},
+  {"ko": "분", "vi": "phút", "roman": "bun", "note": "Đi với số Hán Hàn: 오 분, 십 분 [십뿐].", "example": "세 시 십 분이에요.", "exampleVi": "3 giờ 10 phút."},
+  {"ko": "반", "vi": "rưỡi, một nửa", "roman": "ban", "note": "Gốc Hán: 半 (bán).", "example": "일곱 시 반에 밥을 먹어요.", "exampleVi": "Tôi ăn cơm lúc 7 giờ rưỡi."},
+  {"ko": "오전", "vi": "buổi sáng (trước 12 giờ trưa)", "roman": "ojeon", "note": "Đặt trước giờ: 오전 열 시.", "example": "오전 아홉 시에 수업이 있어요.", "exampleVi": "Tôi có giờ học lúc 9 giờ sáng."},
+  {"ko": "오후", "vi": "buổi chiều (sau 12 giờ trưa)", "roman": "ohu", "note": "Đặt trước giờ: 오후 세 시.", "example": "오후 세 시에 친구를 만나요.", "exampleVi": "Tôi gặp bạn lúc 3 giờ chiều."},
+  {"ko": "아침", "vi": "buổi sáng; bữa sáng", "roman": "achim", "note": "아침에 = vào buổi sáng; 아침을 먹다 = ăn sáng.", "example": "아침에 커피를 마셔요.", "exampleVi": "Buổi sáng tôi uống cà phê."},
+  {"ko": "점심", "vi": "buổi trưa; bữa trưa", "roman": "jeomsim", "example": "회사 식당에서 점심을 먹어요.", "exampleVi": "Tôi ăn trưa ở nhà ăn công ty."},
+  {"ko": "저녁", "vi": "buổi tối; bữa tối", "roman": "jeonyeok", "example": "저녁에 집에서 영화를 봐요.", "exampleVi": "Buổi tối tôi xem phim ở nhà."},
+  {"ko": "일어나다", "vi": "thức dậy", "roman": "ireonada", "note": "[이러나다] – 일어나다 → 일어나요.", "example": "저는 여섯 시에 일어나요.", "exampleVi": "Tôi thức dậy lúc 6 giờ."},
+  {"ko": "가다", "vi": "đi", "roman": "gada", "note": "가다 → 가요.", "example": "저는 학교에 가요.", "exampleVi": "Tôi đi đến trường."},
+  {"ko": "오다", "vi": "đến, tới", "roman": "oda", "note": "오다 → 와요.", "example": "친구가 집에 와요.", "exampleVi": "Bạn tôi đến nhà."},
+  {"ko": "시작하다", "vi": "bắt đầu", "roman": "sijakada", "note": "[시자카다] – ㄱ + ㅎ đọc thành ㅋ.", "example": "수업은 아홉 시에 시작해요.", "exampleVi": "Giờ học bắt đầu lúc 9 giờ."},
+  {"ko": "끝나다", "vi": "kết thúc, xong", "roman": "kkeunnada", "note": "[끈나다] – 끝나다 → 끝나요.", "example": "수업이 열두 시에 끝나요.", "exampleVi": "Giờ học kết thúc lúc 12 giờ."},
+  {"ko": "운동하다", "vi": "tập thể dục, chơi thể thao", "roman": "undonghada", "note": "운동하다 → 운동해요. Phủ định: 운동 안 해요.", "example": "저는 저녁에 운동해요.", "exampleVi": "Tôi tập thể dục vào buổi tối."},
+  {"ko": "쉬다", "vi": "nghỉ ngơi", "roman": "swida", "note": "쉬다 → 쉬어요 (không rút gọn).", "example": "일요일에 집에서 쉬어요.", "exampleVi": "Chủ nhật tôi nghỉ ở nhà."}
  ],
  "grammar": [
   {
-   "pattern": "N + 주세요",
-   "meaning": "Cho tôi ..., Hãy đưa tôi ... (yêu cầu lịch sự)",
-   "explanation": "\"주세요\" xuất phát từ động từ 주다 (cho, đưa), mang nghĩa \"Xin hãy cho tôi...\". Đặt ngay sau danh từ chỉ đồ vật muốn mua hoặc muốn nhận. Đây là mẫu câu quan trọng nhất khi mua hàng, gọi món ở Hàn Quốc. Danh từ có patchim hay không đều dùng y hệt. Muốn nói số lượng thì đặt \"số + đơn vị đếm\" giữa danh từ và 주세요: N + số + đơn vị + 주세요.",
+   "pattern": "Số thuần Hàn và cách nói giờ",
+   "meaning": "… giờ … phút",
+   "explanation": "Ngoài số Hán Hàn, tiếng Hàn còn có số thuần Hàn: 하나 1, 둘 2, 셋 3, 넷 4, 다섯 5, 여섯 6, 일곱 7, 여덟 8, 아홉 9, 열 10, 열하나 11, 열둘 12. Khi nói giờ, 시 (giờ) đi với số thuần Hàn, còn 분 (phút) đi với số Hán Hàn đã học ở bài 4. Trước 시, các số 하나, 둘, 셋, 넷 đổi thành 한, 두, 세, 네. “Rưỡi” nói là 반. Muốn nói việc gì xảy ra lúc mấy giờ, gắn 에 một lần ở cuối: 일곱 시 반에. Hỏi giờ dùng 몇 시.",
    "rules": [
-    {
-     "condition": "Danh từ không có patchim",
-     "form": "N + 주세요",
-     "sample": "우유 → 우유 주세요."
-    },
-    {
-     "condition": "Danh từ có patchim",
-     "form": "N + 주세요",
-     "sample": "빵 → 빵 주세요."
-    },
-    {
-     "condition": "Có số lượng",
-     "form": "N + số + đơn vị đếm + 주세요",
-     "sample": "사과 → 사과 두 개 주세요."
-    }
+    {"condition": "Giờ: số thuần Hàn", "form": "한, 두, 세, 네, 다섯, 여섯, 일곱, 여덟, 아홉, 열, 열한, 열두 + 시", "sample": "1시 → 한 시, 8시 → 여덟 시, 12시 → 열두 시"},
+    {"condition": "Phút: số Hán Hàn", "form": "오, 십, 이십, 삼십… + 분", "sample": "2:05 → 두 시 오 분, 4:40 → 네 시 사십 분"},
+    {"condition": "30 phút", "form": "N시 반 = N시 삼십 분", "sample": "3:30 → 세 시 반"},
+    {"condition": "Lúc mấy giờ", "form": "(오전/오후) N시 N분 + 에", "sample": "오전 여덟 시 십 분에"}
    ],
-   "mistakes": [
-    "Dùng sau động từ nguyên thể: \"사다 주세요\" ✗ – 주세요 ở bài này chỉ đặt sau danh từ: \"사과 주세요\" ✓.",
-    "Đặt số lượng trước danh từ theo kiểu tiếng Việt: \"두 개 사과 주세요\" ✗ → \"사과 두 개 주세요\" ✓.",
-    "Nói \"주어요\" với người bán hàng ✗ – khi nhờ ai đưa cho mình phải dùng \"주세요\" ✓."
-   ],
+   "mistakes": ["❌ 삼 시 → ✅ 세 시 (giờ dùng số thuần Hàn).", "❌ 둘 시 → ✅ 두 시 (둘 đổi thành 두 trước 시).", "❌ 일곱 시에 반에 → ✅ 일곱 시 반에 (chỉ gắn 에 một lần ở cuối)."],
    "examples": [
-    {
-     "ko": "물 주세요.",
-     "vi": "Cho tôi nước."
-    },
-    {
-     "ko": "빵 주세요.",
-     "vi": "Cho tôi bánh mì."
-    },
-    {
-     "ko": "사과 두 개 주세요.",
-     "vi": "Cho tôi 2 quả táo."
-    }
+    {"ko": "지금 몇 시예요?", "vi": "Bây giờ là mấy giờ?"},
+    {"ko": "열 시 이십 분이에요.", "vi": "10 giờ 20 phút."},
+    {"ko": "저는 여섯 시 반에 일어나요.", "vi": "Tôi thức dậy lúc 6 giờ rưỡi."}
    ]
   },
   {
-   "pattern": "Số Hán-Hàn + 원 / 얼마예요?",
-   "meaning": "Bao nhiêu tiền? – ... won",
-   "explanation": "Khi nói giá tiền, người Hàn dùng số Hán-Hàn: 일(1), 이(2), 삼(3), 사(4), 오(5), 육(6), 칠(7), 팔(8), 구(9), 십(10), 백(100), 천(1.000), 만(10.000). Số lớn ghép theo thứ tự từ hàng cao đến hàng thấp: 이천오백 = 2.500. Hỏi giá: \"N + 얼마예요?\" (얼마 kết thúc bằng nguyên âm nên dùng 예요). Trả lời: \"số + 원이에요\" (원 có patchim nên dùng 이에요).",
+   "pattern": "V/A-아요/어요, N이에요/예요",
+   "meaning": "Đuôi câu lịch sự, thân mật",
+   "explanation": "-아요/어요 có nghĩa giống -ㅂ니다/습니다 nhưng nhẹ nhàng, thân mật hơn, nên được dùng nhiều nhất trong đời sống hằng ngày. Bỏ 다, rồi nhìn nguyên âm cuối của thân từ để chọn 아요 hay 어요. Khi thân từ không có patchim, hai nguyên âm thường rút gọn lại: 가 + 아요 → 가요, 마시 + 어요 → 마셔요. Với danh từ, 입니다 đổi thành 이에요/예요. Câu kể và câu hỏi có cùng dạng, khi hỏi chỉ cần lên giọng ở cuối câu. Trong lời nói, 무엇을 thường rút thành 뭐: 뭐 해요? (Bạn làm gì?), 뭐예요? (Là cái gì?).",
    "rules": [
-    {
-     "condition": "Hỏi giá",
-     "form": "N + 얼마예요?",
-     "sample": "사과 → 사과 얼마예요?"
-    },
-    {
-     "condition": "Trả lời giá",
-     "form": "Số Hán-Hàn + 원이에요",
-     "sample": "1.500 → 천오백 원이에요."
-    },
-    {
-     "condition": "100, 1.000, 10.000",
-     "form": "백 / 천 / 만 (không thêm 일)",
-     "sample": "100 → 백 원 (không nói 일백 원)"
-    }
+    {"condition": "Nguyên âm cuối là ㅏ, ㅗ", "form": "thân từ + 아요", "sample": "가다 → 가요, 보다 → 봐요, 오다 → 와요"},
+    {"condition": "Nguyên âm cuối là nguyên âm khác", "form": "thân từ + 어요", "sample": "먹다 → 먹어요, 마시다 → 마셔요, 있다 → 있어요"},
+    {"condition": "Từ có đuôi 하다", "form": "하다 → 해요", "sample": "공부하다 → 공부해요, 일하다 → 일해요"},
+    {"condition": "Danh từ", "form": "có patchim + 이에요, không patchim + 예요", "sample": "학생 → 학생이에요, 의사 → 의사예요"}
    ],
-   "mistakes": [
-    "Thêm 일 trước 백, 천, 만: \"일천 원\" ✗ → \"천 원\" ✓.",
-    "Dùng số thuần Hàn để nói giá: \"하나 원\", \"다섯 원\" ✗ → \"일 원\", \"오 원\" ✓.",
-    "Viết \"얼마이에요?\" ✗ – 얼마 không có patchim nên là \"얼마예요?\" ✓ (đọc [얼마에요])."
-   ],
+   "mistakes": ["❌ 먹아요 → ✅ 먹어요 (nguyên âm ㅓ đi với 어요).", "❌ 가아요, 공부하아요 → ✅ 가요, 공부해요 (phải rút gọn).", "❌ 의사이에요 → ✅ 의사예요 (의사 không có patchim)."],
    "examples": [
-    {
-     "ko": "사과 얼마예요? – 천오백 원이에요.",
-     "vi": "Táo bao nhiêu tiền? – 1.500 won."
-    },
-    {
-     "ko": "물은 오백 원이에요.",
-     "vi": "Nước giá 500 won."
-    },
-    {
-     "ko": "빵은 이천 원이에요.",
-     "vi": "Bánh mì giá 2.000 won."
-    }
+    {"ko": "저는 도서관에서 책을 읽어요.", "vi": "Tôi đọc sách ở thư viện."},
+    {"ko": "오늘은 토요일이에요.", "vi": "Hôm nay là thứ Bảy."},
+    {"ko": "민수 씨는 지금 뭐 해요?", "vi": "Bây giờ Minsu làm gì?"}
    ]
   },
   {
-   "pattern": "Số thuần Hàn + đơn vị đếm (개, 병, 명)",
-   "meaning": "Đếm đồ vật, chai, người",
-   "explanation": "Khi đếm số lượng đồ vật, người Hàn dùng số thuần Hàn: 하나(1), 둘(2), 셋(3), 넷(4), 다섯(5)... kèm đơn vị đếm: 개 (cái, quả), 병 (chai), 명 (người). Chú ý: khi đứng trước đơn vị đếm, 4 số đầu bị biến đổi: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네. Từ 다섯 trở đi giữ nguyên. Trật tự câu: Danh từ + số + đơn vị đếm.",
+   "pattern": "N에 가다/오다",
+   "meaning": "Đi / đến nơi nào đó",
+   "explanation": "Khi đi với 가다 và 오다, tiểu từ 에 chỉ điểm đến. 가다 là di chuyển ra xa chỗ người nói, còn 오다 là di chuyển về phía người nói. 에 không đổi theo patchim. Đừng nhầm với 에서 ở bài 3: 에서 chỉ nơi diễn ra hành động, không phải điểm đến. Hỏi điểm đến dùng 어디에 가요?",
    "rules": [
-    {
-     "condition": "하나 / 둘 + đơn vị",
-     "form": "한 / 두 + đơn vị",
-     "sample": "한 개, 두 병"
-    },
-    {
-     "condition": "셋 / 넷 + đơn vị",
-     "form": "세 / 네 + đơn vị",
-     "sample": "세 개, 네 명"
-    },
-    {
-     "condition": "Từ 다섯 trở đi",
-     "form": "Giữ nguyên + đơn vị",
-     "sample": "다섯 개, 다섯 병"
-    },
-    {
-     "condition": "Trật tự",
-     "form": "N + số + đơn vị",
-     "sample": "우유 + 두 병 → 우유 두 병"
-    }
+    {"condition": "Đi đến nơi nào đó", "form": "N + 에 가다", "sample": "회사 → 회사에 가요"},
+    {"condition": "Đến phía người nói", "form": "N + 에 오다", "sample": "집 → 친구가 집에 와요"},
+    {"condition": "Có cả thời gian và nơi đến", "form": "thời gian + 에, nơi đến + 에 가다/오다", "sample": "아홉 시에 학교에 가요"}
    ],
-   "mistakes": [
-    "Không biến đổi số: \"하나 개\", \"셋 병\" ✗ → \"한 개\", \"세 병\" ✓.",
-    "Dùng số Hán-Hàn để đếm đồ vật: \"사과 이 개\" ✗ → \"사과 두 개\" ✓.",
-    "Dùng sai đơn vị: \"우유 두 명\" ✗ (명 chỉ dùng cho người) → \"우유 두 병\" ✓."
-   ],
+   "mistakes": ["❌ 학교에서 가요 (muốn nói “đi đến trường”) → ✅ 학교에 가요 (điểm đến dùng 에).", "❌ 저는 가요 학교에 → ✅ 저는 학교에 가요 (động từ đứng cuối câu).", "Đang ở nhà và nói bạn sẽ đến nhà mình: ❌ 친구가 집에 가요 → ✅ 친구가 집에 와요 (về phía người nói)."],
    "examples": [
-    {
-     "ko": "사과 세 개 주세요.",
-     "vi": "Cho tôi 3 quả táo."
-    },
-    {
-     "ko": "우유 두 병 있어요.",
-     "vi": "Có 2 chai sữa."
-    },
-    {
-     "ko": "학생이 네 명 있어요.",
-     "vi": "Có 4 học sinh."
-    }
+    {"ko": "지금 어디에 가요?", "vi": "Bây giờ bạn đi đâu?"},
+    {"ko": "저는 여덟 시에 회사에 가요.", "vi": "Tôi đi làm lúc 8 giờ."},
+    {"ko": "내일 친구가 베트남에 와요.", "vi": "Ngày mai bạn tôi đến Việt Nam."}
+   ]
+  },
+  {
+   "pattern": "안 + V/A",
+   "meaning": "Không … (phủ định)",
+   "explanation": "안 đứng ngay trước động từ hoặc tính từ để phủ định: 가요 → 안 가요. 안 viết cách với từ đứng sau. Với động từ dạng “danh từ + 하다” như 공부하다, 운동하다, 일하다, 안 chen vào giữa danh từ và 하다: 공부 안 해요. Không dùng 안 cho 있다 và 이다 (dạng gốc của 입니다, 이에요/예요), vì hai từ này có dạng phủ định riêng là 없다 và 아니다. Dạng thân mật của 이/가 아닙니다 là 이/가 아니에요.",
+   "rules": [
+    {"condition": "Động từ, tính từ thường", "form": "안 + V/A", "sample": "먹어요 → 안 먹어요, 가요 → 안 가요"},
+    {"condition": "Động từ dạng N + 하다", "form": "N + 안 + 하다", "sample": "운동해요 → 운동 안 해요"},
+    {"condition": "Từ có dạng phủ định riêng", "form": "있다 → 없다, 이다 → 아니다", "sample": "수업이 있어요 → 수업이 없어요, 학생이에요 → 학생이 아니에요"}
+   ],
+   "mistakes": ["❌ 안 공부해요 → ✅ 공부 안 해요 (안 chen giữa 공부 và 하다).", "❌ 수업이 안 있어요 → ✅ 수업이 없어요 (있다 có từ phủ định riêng).", "❌ 먹어요 안 → ✅ 안 먹어요 (안 đứng trước động từ)."],
+   "examples": [
+    {"ko": "저는 아침을 안 먹어요.", "vi": "Tôi không ăn sáng."},
+    {"ko": "오늘 회사에 안 가요.", "vi": "Hôm nay tôi không đi làm."},
+    {"ko": "일요일에 일 안 해요.", "vi": "Chủ nhật tôi không làm việc."}
    ]
   }
  ],
  "dialogue": {
-  "title": "Mua táo và sữa",
-  "context": "Linh (린) vào một cửa hàng nhỏ gần nhà để mua táo và sữa. Chú bán hàng (아저씨) chào cô và báo giá.",
-  "speakers": {
-   "A": {
-    "name": "Linh",
-    "nameKo": "린",
-    "gender": "female"
-   },
-   "B": {
-    "name": "Chú bán hàng",
-    "nameKo": "아저씨",
-    "gender": "male"
-   }
-  },
+  "title": "Thứ Bảy của Nam",
+  "context": "Sáng thứ Bảy, Yuna gặp Nam ở gần nhà và hỏi về kế hoạch trong ngày của anh.",
+  "speakers": {"A": {"name": "Yuna", "nameKo": "유나", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
   "lines": [
-   {
-    "speaker": "B",
-    "ko": "안녕하세요!",
-    "vi": "Xin chào!"
-   },
-   {
-    "speaker": "A",
-    "ko": "안녕하세요. 사과 있어요?",
-    "vi": "Xin chào. Có táo không ạ?"
-   },
-   {
-    "speaker": "B",
-    "ko": "네, 있어요. 사과는 천 원이에요.",
-    "vi": "Vâng, có. Táo giá 1.000 won."
-   },
-   {
-    "speaker": "A",
-    "ko": "싸요! 사과 세 개 주세요. 우유 있어요?",
-    "vi": "Rẻ quá! Cho cháu 3 quả táo. Có sữa không ạ?"
-   },
-   {
-    "speaker": "B",
-    "ko": "네, 우유는 이천 원이에요.",
-    "vi": "Có, sữa giá 2.000 won."
-   },
-   {
-    "speaker": "A",
-    "ko": "우유 한 병 주세요. 얼마예요?",
-    "vi": "Cho cháu 1 chai sữa. Bao nhiêu tiền ạ?"
-   },
-   {
-    "speaker": "B",
-    "ko": "네, 여기 있어요. 오천 원이에요.",
-    "vi": "Đây cháu. Tất cả 5.000 won."
-   },
-   {
-    "speaker": "A",
-    "ko": "여기 있어요. 감사합니다!",
-    "vi": "Tiền đây ạ. Cảm ơn chú!"
-   }
+   {"speaker": "A", "ko": "남 씨, 지금 몇 시예요?", "vi": "Nam ơi, bây giờ là mấy giờ?"},
+   {"speaker": "B", "ko": "여덟 시 반이에요.", "vi": "8 giờ rưỡi."},
+   {"speaker": "A", "ko": "오늘 회사에 안 가요?", "vi": "Hôm nay anh không đi làm à?"},
+   {"speaker": "B", "ko": "네, 오늘은 토요일이에요. 회사에 안 가요.", "vi": "Vâng, hôm nay là thứ Bảy. Tôi không đi làm."},
+   {"speaker": "A", "ko": "오늘 뭐 해요?", "vi": "Hôm nay anh làm gì?"},
+   {"speaker": "B", "ko": "오전에 운동해요. 오후 두 시에 친구가 집에 와요.", "vi": "Buổi sáng tôi tập thể dục. 2 giờ chiều bạn tôi đến nhà."},
+   {"speaker": "A", "ko": "저녁에 뭐 해요?", "vi": "Buổi tối anh làm gì?"},
+   {"speaker": "B", "ko": "친구와 저녁을 먹어요. 집에서 영화를 봐요.", "vi": "Tôi ăn tối với bạn. Chúng tôi xem phim ở nhà."}
   ]
  },
  "exercises": [
-  {
-   "id": "u5-e1",
-   "type": "fill",
-   "skill": "reading",
-   "prompt": "Chọn đơn vị đếm đúng.",
-   "sentence": "사과 두 ___ 주세요.",
-   "sentenceVi": "Cho tôi 2 quả táo.",
-   "options": [
-    "개",
-    "병",
-    "명",
-    "원"
-   ],
-   "answer": 0,
-   "explanation": "Táo là đồ vật (quả) nên dùng đơn vị đếm 개: 사과 두 개."
-  },
-  {
-   "id": "u5-e2",
-   "type": "fill",
-   "skill": "reading",
-   "prompt": "Chọn đơn vị đếm đúng.",
-   "sentence": "물 한 ___ 주세요.",
-   "sentenceVi": "Cho tôi 1 chai nước.",
-   "options": [
-    "명",
-    "병",
-    "원"
-   ],
-   "answer": 1,
-   "explanation": "\"Chai\" là 병: 물 한 병. 명 dùng để đếm người, 원 là đơn vị tiền."
-  },
-  {
-   "id": "u5-e3",
-   "type": "fill",
-   "skill": "reading",
-   "prompt": "Chọn số đúng (3 quả).",
-   "sentence": "사과 ___ 개 주세요.",
-   "sentenceVi": "Cho tôi 3 quả táo.",
-   "options": [
-    "셋",
-    "삼",
-    "세"
-   ],
-   "answer": 2,
-   "explanation": "Đếm đồ vật dùng số thuần Hàn. 셋 khi đứng trước đơn vị đếm biến thành 세: 세 개."
-  },
-  {
-   "id": "u5-e4",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
-   "pairs": [
-    {
-     "ko": "사과",
-     "vi": "quả táo"
-    },
-    {
-     "ko": "우유",
-     "vi": "sữa"
-    },
-    {
-     "ko": "빵",
-     "vi": "bánh mì"
-    },
-    {
-     "ko": "비싸요",
-     "vi": "đắt"
-    },
-    {
-     "ko": "싸요",
-     "vi": "rẻ"
-    }
-   ],
-   "explanation": "사과 = táo, 우유 = sữa, 빵 = bánh mì, 비싸요 = đắt, 싸요 = rẻ."
-  },
-  {
-   "id": "u5-e5",
-   "type": "reading",
-   "skill": "reading",
-   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
-   "passage": "린 씨는 사과 두 개를 사요. 사과는 이천 원이에요. 우유 한 병을 사요. 우유는 천오백 원이에요. 물은 없어요.",
-   "passageVi": "Linh mua 2 quả táo. Táo giá 2.000 won. Cô ấy mua 1 chai sữa. Sữa giá 1.500 won. Không có nước.",
-   "question": "Linh mua mấy quả táo?",
-   "options": [
-    "1 quả",
-    "2 quả",
-    "3 quả",
-    "4 quả"
-   ],
-   "answer": 1,
-   "explanation": "\"사과 두 개\" = 2 quả táo (두 là dạng biến đổi của 둘 trước đơn vị đếm)."
-  },
-  {
-   "id": "u5-e6",
-   "type": "reading",
-   "skill": "reading",
-   "prompt": "Đọc đoạn hội thoại và trả lời câu hỏi.",
-   "passage": "린: 아저씨, 빵 있어요?\n아저씨: 네, 있어요. 빵은 천 원이에요.\n린: 싸요! 빵 세 개 주세요.",
-   "passageVi": "Linh: Chú ơi, có bánh mì không ạ?\nChú bán hàng: Có. Bánh mì giá 1.000 won.\nLinh: Rẻ quá! Cho cháu 3 cái bánh mì.",
-   "question": "Linh phải trả tất cả bao nhiêu tiền?",
-   "options": [
-    "천 원",
-    "이천 원",
-    "삼천 원",
-    "사천 원"
-   ],
-   "answer": 2,
-   "explanation": "Mỗi cái 1.000 won (천 원) × 3 cái (세 개) = 3.000 won = 삼천 원."
-  },
-  {
-   "id": "u5-e7",
-   "type": "listen-choice",
-   "skill": "listening",
-   "prompt": "Nghe và chọn giá tiền đúng.",
-   "audio": "천오백 원이에요.",
-   "voice": "male",
-   "options": [
-    "500 won",
-    "1.500 won",
-    "5.000 won",
-    "15.000 won"
-   ],
-   "answer": 1,
-   "explanation": "천 (1.000) + 오백 (500) = 1.500 won. Đọc nối âm: [처노배궈니에요]."
-  },
-  {
-   "id": "u5-e8",
-   "type": "listen-choice",
-   "skill": "listening",
-   "prompt": "Nghe và chọn nghĩa đúng.",
-   "audio": "우유 두 병 주세요.",
-   "voice": "female",
-   "options": [
-    "Cho tôi 2 chai sữa.",
-    "Cho tôi 2 quả táo.",
-    "Cho tôi 3 chai nước.",
-    "Cho tôi 1 cái bánh mì."
-   ],
-   "answer": 0,
-   "explanation": "우유 = sữa, 두 병 = 2 chai, 주세요 = cho tôi."
-  },
-  {
-   "id": "u5-e9",
-   "type": "listen-order",
-   "skill": "listening",
-   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
-   "audio": "사과 세 개 주세요.",
-   "voice": "female",
-   "words": [
-    "사과",
-    "세",
-    "개",
-    "주세요."
-   ],
-   "translation": "Cho tôi 3 quả táo.",
-   "explanation": "Trật tự: Danh từ (사과) + số (세) + đơn vị đếm (개) + 주세요."
-  },
-  {
-   "id": "u5-e10",
-   "type": "listen-order",
-   "skill": "listening",
-   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
-   "audio": "우유는 이천 원이에요.",
-   "voice": "male",
-   "words": [
-    "우유는",
-    "이천",
-    "원이에요."
-   ],
-   "translation": "Sữa giá 2.000 won.",
-   "explanation": "Nói giá: N + 은/는 + số Hán-Hàn (이천 = 2.000) + 원이에요."
-  }
+  {"id": "s1u5-e1", "type": "fill", "skill": "reading", "prompt": "Chọn số đúng để nói giờ.", "sentence": "수업은 ___ 시에 끝나요.", "sentenceVi": "Giờ học kết thúc lúc 3 giờ.", "options": ["셋", "세", "삼"], "answer": 1, "explanation": "Giờ dùng số thuần Hàn, và 셋 đổi thành 세 khi đứng trước 시: 세 시."},
+  {"id": "s1u5-e2", "type": "fill", "skill": "reading", "prompt": "Chọn đuôi câu đúng để điền vào chỗ trống.", "sentence": "저는 학생___.", "sentenceVi": "Tôi là sinh viên.", "options": ["이에요", "예요", "있어요"], "answer": 0, "explanation": "학생 có patchim ㅇ nên dùng 이에요. 예요 dùng cho danh từ không có patchim, còn 있어요 nghĩa là “có”."},
+  {"id": "s1u5-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng phủ định đúng.", "sentence": "저는 오늘 운동___.", "sentenceVi": "Hôm nay tôi không tập thể dục.", "options": ["해요 안", "안 해요", "안이에요"], "answer": 1, "explanation": "운동하다 là động từ dạng danh từ + 하다, nên 안 đứng giữa: 운동 안 해요."},
+  {"id": "s1u5-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "일어나다", "vi": "thức dậy"}, {"ko": "시작하다", "vi": "bắt đầu"}, {"ko": "끝나다", "vi": "kết thúc"}, {"ko": "쉬다", "vi": "nghỉ ngơi"}, {"ko": "지금", "vi": "bây giờ"}], "explanation": "일어나다 = thức dậy, 시작하다 = bắt đầu, 끝나다 = kết thúc, 쉬다 = nghỉ ngơi, 지금 = bây giờ."},
+  {"id": "s1u5-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 회사원이에요. 아침 일곱 시에 일어나요. 여덟 시 반에 회사에 가요. 저녁 여섯 시에 집에 와요. 열한 시에 자요.", "passageVi": "Tôi là nhân viên công ty. Tôi thức dậy lúc 7 giờ sáng. 8 giờ rưỡi tôi đi làm. 6 giờ tối tôi về nhà. 11 giờ tôi ngủ.", "question": "Người viết đi làm lúc mấy giờ?", "options": ["7 giờ", "8 giờ 30 phút", "6 giờ", "11 giờ"], "answer": 1, "explanation": "여덟 시 반에 회사에 가요 = đi đến công ty lúc 8 giờ rưỡi. 7 giờ là giờ thức dậy."},
+  {"id": "s1u5-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.", "passage": "오늘은 일요일이에요. 민수 씨는 학교에 안 가요. 오전에 집에서 쉬어요. 오후 네 시에 친구가 집에 와요. 저녁에 친구와 영화를 봐요.", "passageVi": "Hôm nay là Chủ nhật. Minsu không đến trường. Buổi sáng anh ấy nghỉ ở nhà. 4 giờ chiều bạn anh ấy đến nhà. Buổi tối anh ấy xem phim với bạn.", "question": "Câu nào đúng với đoạn văn?", "options": ["민수 씨는 오늘 학교에 가요.", "민수 씨는 오전에 운동해요.", "민수 씨는 오후에 친구를 만나요.", "민수 씨는 저녁에 공부해요."], "answer": 2, "explanation": "4 giờ chiều bạn đến nhà Minsu, vậy buổi chiều Minsu gặp bạn. Buổi sáng anh ấy nghỉ, buổi tối xem phim, và hôm nay không đến trường."},
+  {"id": "s1u5-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết giờ học kết thúc lúc mấy giờ.", "audio": "한국어 수업은 오전 열 시에 시작해요. 열두 시에 끝나요.", "voice": "female", "options": ["10 giờ", "11 giờ", "12 giờ", "2 giờ"], "answer": 2, "explanation": "열두 시에 끝나요 = kết thúc lúc 12 giờ. 열 시 (10 giờ) là giờ bắt đầu."},
+  {"id": "s1u5-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "지금 어디에 가요?", "voice": "male", "options": ["두 시에 가요.", "도서관에 가요.", "아니요, 안 가요.", "도서관이 있어요."], "answer": 1, "explanation": "어디에 hỏi điểm đến, nên trả lời bằng nơi chốn + 에 가요: 도서관에 가요."},
+  {"id": "s1u5-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ thành câu đúng.", "audio": "저는 저녁에 커피를 안 마셔요.", "voice": "female", "words": ["저는", "저녁에", "커피를", "안", "마셔요."], "translation": "Buổi tối tôi không uống cà phê.", "explanation": "안 đứng ngay trước động từ: 안 마셔요. Thời gian gắn 에, tân ngữ gắn 를."},
+  {"id": "s1u5-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ thành câu đúng.", "audio": "유나 씨는 몇 시에 회사에 가요?", "voice": "male", "words": ["유나", "씨는", "몇", "시에", "회사에", "가요?"], "translation": "Yuna đi làm lúc mấy giờ?", "explanation": "몇 시에 = lúc mấy giờ, 회사에 가요 = đi đến công ty. Thời gian đứng trước nơi đến."}
  ]
 }

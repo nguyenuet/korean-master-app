@@ -4,24 +4,32 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Be Vietnam Pro"', '"Noto Sans KR"', 'system-ui', 'sans-serif'],
-        ko: ['"Noto Sans KR"', '"Be Vietnam Pro"', 'sans-serif'],
+        sans: ['"Be Vietnam Pro"', '"Pretendard Variable"', 'system-ui', 'sans-serif'],
+        ko: ['"Pretendard Variable"', '"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
       },
       colors: {
+        // Celadon green: the one accent of the interface
         brand: {
-          50: '#eef4ff', 100: '#dae6ff', 200: '#bcd3ff', 300: '#8eb6ff', 400: '#598dff',
-          500: '#3366ff', 600: '#1f47f5', 700: '#1a36e1', 800: '#1c2fb6', 900: '#1d2e8f',
+          50: '#eff7f4', 100: '#dbede6', 200: '#b8dacd', 300: '#86bda9', 400: '#4f9a82',
+          500: '#2f7f67', 600: '#1f6a54', 700: '#195644', 800: '#164539', 900: '#12382f',
         },
+        // Persimmon: only for the study streak
+        ember: { 50: '#fef4ee', 100: '#fde5d8', 300: '#f5a67e', 500: '#e8682f', 700: '#ad4418' },
+        ink: { DEFAULT: '#15211d', soft: '#465550', mute: '#697772' },
+        paper: '#f6f8f7',
+        line: '#e2e8e5',
+      },
+      boxShadow: {
+        card: '0 1px 2px rgb(21 33 29 / 0.04)',
+        lift: '0 8px 24px -10px rgb(21 33 29 / 0.18)',
       },
       keyframes: {
         wave: { '0%,100%': { transform: 'scaleY(0.35)' }, '50%': { transform: 'scaleY(1)' } },
-        pop: { '0%': { transform: 'scale(0.9)', opacity: '0' }, '100%': { transform: 'scale(1)', opacity: '1' } },
-        shake: { '0%,100%': { transform: 'translateX(0)' }, '25%': { transform: 'translateX(-6px)' }, '75%': { transform: 'translateX(6px)' } },
+        pop: { '0%': { transform: 'translateY(8px)', opacity: '0' }, '100%': { transform: 'none', opacity: '1' } },
       },
       animation: {
         wave: 'wave 0.9s ease-in-out infinite',
-        pop: 'pop 0.25s ease-out',
-        shake: 'shake 0.3s ease-in-out',
+        pop: 'pop 0.22s ease-out',
       },
     },
   },

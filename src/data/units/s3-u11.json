@@ -5,7 +5,7 @@
   {"ko": "걱정되다", "vi": "thấy lo, lo lắng", "roman": "geokjeongdoeda", "note": "[걱쩡되다]. N이/가 걱정되다 = lo về việc gì; N을/를 걱정하다 = lo cho ai, lo việc gì.", "example": "내일 발표가 걱정돼요.", "exampleVi": "Tôi lo về bài thuyết trình ngày mai."},
   {"ko": "털어놓다", "vi": "giãi bày, thổ lộ", "roman": "teoreonota", "note": "[터러노타]. Hay đi với 고민, 비밀 (bí mật).", "example": "친구에게 고민을 털어놓았어요.", "exampleVi": "Tôi đã giãi bày nỗi trăn trở với bạn."},
   {"ko": "진로", "vi": "hướng đi tương lai, định hướng nghề nghiệp", "roman": "jillo", "note": "[질로] – ㄴ gặp ㄹ đọc thành ㄹㄹ.", "example": "졸업 후 진로를 생각하고 있어요.", "exampleVi": "Tôi đang suy nghĩ về hướng đi sau khi tốt nghiệp."},
-  {"ko": "결정하다", "vi": "quyết định", "roman": "gyeoljeonghada", "note": "[결쩡하다]. 결정 = quyết định (từ Hán Hàn).", "example": "어느 회사에 갈지 아직 결정하지 못했어요.", "exampleVi": "Tôi vẫn chưa quyết định được sẽ vào công ty nào."},
+  {"ko": "결정하다", "vi": "quyết định", "roman": "gyeoljeonghada", "note": "[결쩡하다]. 결정 = quyết định (từ Hán Hàn).", "example": "졸업 후의 진로를 아직 결정하지 못했어요.", "exampleVi": "Tôi vẫn chưa quyết định được hướng đi sau khi tốt nghiệp."},
   {"ko": "위로하다", "vi": "an ủi", "roman": "wirohada", "note": "위로를 받다 = được an ủi.", "example": "친구가 울고 있어서 위로해 줬어요.", "exampleVi": "Bạn tôi đang khóc nên tôi đã an ủi bạn ấy."},
   {"ko": "망설이다", "vi": "do dự, chần chừ", "roman": "mangseorida", "note": "[망서리다]", "example": "망설이지 말고 말해 보세요.", "exampleVi": "Đừng do dự, bạn hãy nói thử đi."},
   {"ko": "자신감", "vi": "sự tự tin", "roman": "jasingam", "note": "자신감이 있다/없다 = tự tin / không tự tin; 자신감이 생기다 = trở nên tự tin.", "example": "발표를 잘해서 자신감이 생겼어요.", "exampleVi": "Vì thuyết trình tốt nên tôi đã tự tin hơn."},
@@ -20,95 +20,73 @@
   {"ko": "실패하다", "vi": "thất bại", "roman": "silpaehada", "note": "실패 = thất bại (từ Hán Hàn).", "example": "한 번 실패했지만 다시 해 볼 거예요.", "exampleVi": "Tôi đã thất bại một lần nhưng sẽ thử lại."}
  ],
  "grammar": [
-  {
-   "pattern": "V/A + 아/어야",
-   "meaning": "Phải ... thì mới ... (điều kiện bắt buộc)",
-   "explanation": "Vế trước là điều kiện nhất định phải có thì việc ở vế sau mới xảy ra được. Vế sau thường dùng hiện tại, tương lai hoặc -(으)ㄹ 수 있다, và không dùng câu mệnh lệnh hay rủ rê. So với -(으)면 (nếu ... thì), mẫu này nhấn mạnh rằng thiếu điều kiện đó là không được: 연습하면 잘해요 (luyện thì giỏi), 연습해야 잘해요 (phải luyện thì mới giỏi). Đừng nhầm với -아/어야 하다 (phải làm gì): ở đây sau -아/어야 còn một vế câu nữa.",
-   "rules": [
-    {"condition": "Nguyên âm cuối của thân từ là ㅏ, ㅗ", "form": "-아야", "sample": "가다 → 가야, 오다 → 와야, 좋다 → 좋아야"},
-    {"condition": "Các nguyên âm khác", "form": "-어야", "sample": "먹다 → 먹어야, 있다 → 있어야, 배우다 → 배워야"},
-    {"condition": "Từ có 하다", "form": "해야", "sample": "공부하다 → 공부해야, 건강하다 → 건강해야"},
-    {"condition": "Danh từ", "form": "N이어야 (có patchim) / N여야 (không patchim)", "sample": "학생이어야, 친구여야"}
-   ],
-   "mistakes": [
-    "❌ 표가 있어야 들어가세요. → ✅ 표가 있으면 들어가세요. (Vế sau là mệnh lệnh nên không dùng -아/어야.)",
-    "❌ 학생야 할인을 받을 수 있어요. → ✅ 학생이어야 할인을 받을 수 있어요. (Danh từ có patchim phải dùng 이어야.)",
-    "❌ 용기가 있아야 → ✅ 용기가 있어야. (Nguyên âm của 있다 là ㅣ nên dùng -어야.)"
-   ],
-   "examples": [
-    {"ko": "잠을 잘 자야 다음 날 힘이 나요.", "vi": "Phải ngủ ngon thì hôm sau mới có sức."},
-    {"ko": "이야기를 해야 다른 사람이 도와줄 수 있어요.", "vi": "Phải nói ra thì người khác mới giúp được."},
-    {"ko": "마음이 편해야 일도 잘돼요.", "vi": "Tâm trạng có thoải mái thì công việc mới suôn sẻ."}
-   ]
-  },
-  {
-   "pattern": "V + 다(가) 보면",
-   "meaning": "Cứ ... thì rồi sẽ ...",
-   "explanation": "Diễn tả: nếu cứ tiếp tục hoặc lặp lại một hành động thì về sau sẽ có kết quả, hoặc sẽ nhận ra điều gì đó. Có thể bỏ 가, nói gọn là -다 보면. Vế sau nói về kết quả chưa xảy ra hoặc sự thật chung nên thường dùng -(으)ㄹ 거예요, -게 되다, -(으)ㄹ 수 있다, không dùng quá khứ. Rất hay gặp khi khuyên nhủ, động viên. Nếu chỉ làm một lần thì dùng -(으)면.",
-   "rules": [
-    {"condition": "Mọi động từ, có hay không có patchim", "form": "V + 다(가) 보면", "sample": "만나다 → 만나다 보면, 읽다 → 읽다 보면"},
-    {"condition": "Thân từ có ㄹ: giữ nguyên ㄹ", "form": "-다(가) 보면", "sample": "살다 → 살다 보면, 만들다 → 만들다 보면"},
-    {"condition": "Thì chỉ thể hiện ở vế sau", "form": "V + 다 보면 ..., -(으)ㄹ 거예요", "sample": "연습하다 보면 잘하게 될 거예요."}
-   ],
-   "mistakes": [
-    "❌ 매일 연습하다 보면 잘하게 됐어요. → ✅ 매일 연습하다 보면 잘하게 될 거예요. (Vế sau không dùng quá khứ.)",
-    "❌ 연습했다 보면 → ✅ 연습하다 보면. (Không gắn quá khứ trước -다 보면.)",
-    "❌ 버튼을 한 번 누르다 보면 문이 열려요. → ✅ 버튼을 한 번 누르면 문이 열려요. (Hành động chỉ làm một lần thì dùng -(으)면.)"
-   ],
-   "examples": [
-    {"ko": "한국 노래를 자주 듣다 보면 발음이 좋아질 거예요.", "vi": "Cứ nghe nhạc Hàn thường xuyên thì rồi phát âm sẽ tốt lên."},
-    {"ko": "살다 보면 힘든 일도 있고 좋은 일도 있어요.", "vi": "Sống ở đời thì có lúc gặp chuyện khó khăn, cũng có lúc gặp chuyện vui."},
-    {"ko": "이 길로 계속 가다 보면 오른쪽에 은행이 있어요.", "vi": "Cứ đi tiếp đường này thì sẽ thấy ngân hàng ở bên phải."}
-   ]
-  },
-  {
-   "pattern": "V/A + (으)ㄹ까 봐(서)",
-   "meaning": "Vì sợ rằng ..., vì lo rằng ...",
-   "explanation": "Người nói lo một việc không mong muốn có thể xảy ra, nên đã làm (hoặc không làm) điều gì đó, hoặc có cảm xúc như 걱정되다, 불안하다. Vế sau thường là việc đã làm hoặc đang làm; không dùng mệnh lệnh, rủ rê. Khi muốn dặn dò người khác thì dùng -(으)ㄹ 테니까: 비가 올 테니까 우산을 가져가세요. Nếu lo về một việc có thể đã xảy ra thì dùng -았/었을까 봐. Trong khẩu ngữ thường bỏ 서.",
-   "rules": [
-    {"condition": "Thân từ không có patchim", "form": "-ㄹ까 봐", "sample": "떨어지다 → 떨어질까 봐, 비싸다 → 비쌀까 봐"},
-    {"condition": "Thân từ có patchim", "form": "-을까 봐", "sample": "늦다 → 늦을까 봐, 없다 → 없을까 봐"},
-    {"condition": "Patchim ㄹ (bỏ ㄹ) và bất quy tắc ㅂ, ㄷ", "form": "-ㄹ까 봐 / -울까 봐 / -을까 봐", "sample": "힘들다 → 힘들까 봐, 어렵다 → 어려울까 봐, 듣다 → 들을까 봐"},
-    {"condition": "Lo về việc đã xảy ra", "form": "-았/었을까 봐", "sample": "실수했을까 봐, 떠났을까 봐"}
-   ],
-   "mistakes": [
-    "❌ 비가 올까 봐 우산을 가져가세요. → ✅ 비가 올 테니까 우산을 가져가세요. (Vế sau không dùng mệnh lệnh.)",
-    "❌ 시험이 어렵을까 봐 → ✅ 시험이 어려울까 봐. (어렵다 là bất quy tắc ㅂ.)",
-    "❌ 시험에 합격할까 봐 열심히 공부해요. → ✅ 시험에 떨어질까 봐 열심히 공부해요. (Vế trước phải là điều người nói sợ xảy ra.)"
-   ],
-   "examples": [
-    {"ko": "길이 막힐까 봐 일찍 출발했어요.", "vi": "Vì sợ tắc đường nên tôi đã xuất phát sớm."},
-    {"ko": "아기가 깰까 봐 조용히 이야기했어요.", "vi": "Vì sợ em bé thức giấc nên chúng tôi đã nói chuyện khẽ."},
-    {"ko": "제가 실수했을까 봐 걱정돼요.", "vi": "Tôi lo là mình đã mắc lỗi."}
-   ]
-  }
+  {"pattern": "Nói thân mật 반말: V/A-아/어, N(이)야", "meaning": "Đuôi câu thân mật với bạn bè, người nhỏ tuổi hơn", "explanation": "반말 là lối nói bỏ 요, dùng với bạn thân, em nhỏ, người trong nhà kém tuổi. Hầu hết chỉ cần bỏ 요: 가요 → 가, 먹었어요 → 먹었어, 할게요 → 할게. Riêng 이에요/예요 đổi thành 이야/야 và -(으)ㄹ 거예요 đổi thành -(으)ㄹ 거야. Đại từ và câu đáp cũng đổi: 저 → 나, 제가 → 내가, 네 → 응, 아니요 → 아니; người nghe là 너, 네가 (thường đọc [니가]). Với người mới quen hoặc lớn tuổi hơn thì không dùng 반말, trừ khi được đồng ý.", "rules": [
+   {"condition": "Động từ, tính từ (hiện tại, quá khứ)", "form": "V/A + 아/어, 았/었어", "sample": "좋아요 → 좋아, 먹었어요 → 먹었어"},
+   {"condition": "Danh từ có / không có patchim", "form": "N + 이야 / N + 야", "sample": "학생이에요 → 학생이야, 친구예요 → 친구야"},
+   {"condition": "Tương lai", "form": "V + (으)ㄹ 거야", "sample": "갈 거예요 → 갈 거야, 먹을 거예요 → 먹을 거야"},
+   {"condition": "Câu bảo, câu đừng làm, câu rủ", "form": "V + 아/어, 지 마, 자", "sample": "하세요 → 해, 하지 마세요 → 하지 마, 합시다 → 하자"}
+  ], "mistakes": [
+   "❌ 응, 저는 갈게. → ✅ 응, 나는 갈게. (Dùng 반말 thì xưng 나, không xưng 저.)",
+   "❌ 나는 학생이에. → ✅ 나는 학생이야. (이에요 không bỏ 요 đơn thuần mà đổi thành 이야.)",
+   "❌ (nói với thầy cô) 선생님, 밥 먹었어? → ✅ 선생님, 식사하셨어요? (Với người trên phải dùng kính ngữ.)"
+  ], "examples": [
+   {"ko": "나 요즘 고민이 많아.", "vi": "Dạo này tớ có nhiều điều trăn trở."},
+   {"ko": "이 사람은 내 룸메이트야.", "vi": "Người này là bạn cùng phòng của tớ."},
+   {"ko": "나는 내일 선생님과 상담할 거야. 너는?", "vi": "Mai tớ sẽ trao đổi với thầy. Còn cậu?"}
+  ]},
+  {"pattern": "N아/야 (gọi tên)", "meaning": "… ơi, … à", "explanation": "Gắn sau tên để gọi bạn thân, người nhỏ tuổi hơn; luôn đi cùng 반말. Tên có patchim dùng 아, không có patchim dùng 야. Không dùng với người lớn tuổi, người mới quen, và không gắn sau 씨 hay chức danh. Tên người nước ngoài thường gọi trống, không thêm 아/야: 린, 뭐 해? Đừng nhầm với đuôi câu N(이)야 (là N): 지수야, 안녕? là gọi tên, còn 내 친구는 지수야 là “bạn tớ là Ji-su”.", "rules": [
+   {"condition": "Tên có patchim", "form": "tên + 아", "sample": "민준 → 민준아, 하은 → 하은아"},
+   {"condition": "Tên không có patchim", "form": "tên + 야", "sample": "지수 → 지수야, 미나 → 미나야"},
+   {"condition": "Nhắc đến tên có patchim trong câu thân mật", "form": "tên + 이 + tiểu từ", "sample": "민준 → 민준이가, 민준이는 (nhưng 지수가, 지수는)"}
+  ], "mistakes": [
+   "❌ 민준야, 뭐 해? → ✅ 민준아, 뭐 해? (Tên có patchim dùng 아.)",
+   "❌ 지수 씨야, 밥 먹었어? → ✅ 지수야, 밥 먹었어? (Không gắn 야 sau 씨.)",
+   "❌ 지수야, 어디 가세요? → ✅ 지수야, 어디 가? (Gọi bằng 아/야 thì câu cũng phải là 반말.)"
+  ], "examples": [
+   {"ko": "지수야, 무슨 고민이 있어?", "vi": "Ji-su à, cậu có chuyện gì trăn trở à?"},
+   {"ko": "하은아, 힘내!", "vi": "Ha-eun ơi, cố lên!"},
+   {"ko": "민준아, 너무 걱정하지 마.", "vi": "Min-jun à, đừng lo quá."}
+  ]},
+  {"pattern": "V + 다(가) 보면", "meaning": "Cứ ... thì rồi sẽ ...", "explanation": "Diễn tả: nếu cứ tiếp tục hoặc lặp lại một hành động thì về sau sẽ có kết quả, hoặc sẽ nhận ra điều gì đó. Có thể bỏ 가, nói gọn là -다 보면. Vế sau nói về kết quả chưa xảy ra hoặc sự thật chung nên thường dùng -(으)ㄹ 거예요, -게 되다, -(으)ㄹ 수 있다, không dùng quá khứ. Rất hay gặp khi khuyên nhủ, động viên. Nếu chỉ làm một lần thì dùng -(으)면.", "rules": [
+   {"condition": "Mọi động từ, có hay không có patchim", "form": "V + 다(가) 보면", "sample": "만나다 → 만나다 보면, 읽다 → 읽다 보면"},
+   {"condition": "Thân từ có ㄹ: giữ nguyên ㄹ", "form": "-다(가) 보면", "sample": "살다 → 살다 보면, 만들다 → 만들다 보면"},
+   {"condition": "Thì chỉ thể hiện ở vế sau", "form": "V + 다 보면 ..., -(으)ㄹ 거예요", "sample": "연습하다 보면 잘하게 될 거예요."}
+  ], "mistakes": [
+   "❌ 매일 연습하다 보면 잘하게 됐어요. → ✅ 매일 연습하다 보면 잘하게 될 거예요. (Vế sau không dùng quá khứ.)",
+   "❌ 연습했다 보면 → ✅ 연습하다 보면. (Không gắn quá khứ trước -다 보면.)",
+   "❌ 버튼을 한 번 누르다 보면 문이 열려요. → ✅ 버튼을 한 번 누르면 문이 열려요. (Hành động chỉ làm một lần thì dùng -(으)면.)"
+  ], "examples": [
+   {"ko": "한국 노래를 자주 듣다 보면 발음이 좋아질 거예요.", "vi": "Cứ nghe nhạc Hàn thường xuyên thì rồi phát âm sẽ tốt lên."},
+   {"ko": "살다 보면 힘든 일도 있고 좋은 일도 있어요.", "vi": "Sống ở đời thì có lúc gặp chuyện khó khăn, cũng có lúc gặp chuyện vui."},
+   {"ko": "이 길로 계속 가다 보면 오른쪽에 은행이 있어요.", "vi": "Cứ đi tiếp đường này thì sẽ thấy ngân hàng ở bên phải."}
+  ]}
  ],
  "dialogue": {
   "title": "Nỗi lo trước khi ra trường",
-  "context": "Minh sắp tốt nghiệp nên băn khoăn về tương lai. Ha-eun, đàn chị cùng khoa, hỏi thăm và cho Minh lời khuyên.",
-  "speakers": {"A": {"name": "Ha-eun", "nameKo": "하은", "gender": "female"}, "B": {"name": "Minh", "nameKo": "민", "gender": "male"}},
+  "context": "Linh và Min-jun là bạn thân cùng lớp, sắp tốt nghiệp. Linh thấy Min-jun có vẻ mệt mỏi nên hỏi thăm và khuyên bạn.",
+  "speakers": {"A": {"name": "Linh", "nameKo": "린", "gender": "female"}, "B": {"name": "Min-jun", "nameKo": "민준", "gender": "male"}},
   "lines": [
-   {"speaker": "A", "ko": "민 씨, 요즘 힘들어 보여요. 무슨 고민이 있어요?", "vi": "Minh này, dạo này trông em mệt mỏi quá. Em có chuyện gì trăn trở à?"},
-   {"speaker": "B", "ko": "네, 졸업 후 진로 때문에 고민이에요. 한국 회사에 지원하고 싶은데 떨어질까 봐 망설이고 있어요.", "vi": "Vâng, em băn khoăn về hướng đi sau khi tốt nghiệp. Em muốn nộp đơn vào công ty Hàn Quốc nhưng sợ trượt nên còn do dự."},
-   {"speaker": "A", "ko": "그랬군요. 부모님께는 말씀드렸어요?", "vi": "Ra là vậy. Em đã thưa với bố mẹ chưa?"},
-   {"speaker": "B", "ko": "아니요, 걱정하실까 봐 아직 말씀 못 드렸어요. 혼자 생각하니까 너무 답답해요.", "vi": "Chưa ạ, em sợ bố mẹ lo nên vẫn chưa thưa. Nghĩ một mình nên em thấy bức bối lắm."},
-   {"speaker": "A", "ko": "고민은 털어놓아야 해결할 수 있어요. 선생님과 상담해 보는 게 어때요?", "vi": "Chuyện trăn trở thì phải nói ra mới giải quyết được. Em thử trao đổi với thầy cô xem sao?"},
-   {"speaker": "B", "ko": "네, 그럴게요. 그런데 선배는 면접 때 긴장 안 했어요?", "vi": "Vâng, em sẽ làm vậy. Mà lúc phỏng vấn chị có căng thẳng không?"},
-   {"speaker": "A", "ko": "저도 처음에는 많이 긴장했어요. 하지만 계속 연습하다 보면 자신감이 생길 거예요.", "vi": "Lúc đầu chị cũng căng thẳng lắm. Nhưng cứ luyện tập thì rồi em sẽ tự tin lên."},
-   {"speaker": "B", "ko": "조언 감사합니다. 저도 용기를 내서 지원해 볼게요.", "vi": "Cảm ơn lời khuyên của chị. Em cũng sẽ lấy can đảm nộp đơn thử."},
-   {"speaker": "A", "ko": "잘 생각했어요. 힘내세요!", "vi": "Em nghĩ vậy là đúng rồi. Cố lên nhé!"}
+   {"speaker": "A", "ko": "민준아, 요즘 힘들어 보여. 무슨 고민이 있어?", "vi": "Min-jun à, dạo này trông cậu mệt mỏi quá. Cậu có chuyện gì trăn trở à?"},
+   {"speaker": "B", "ko": "응, 졸업 후 진로 때문에 고민이야. 무역 회사에 지원하고 싶은데 자신감이 없어서 망설이고 있어.", "vi": "Ừ, tớ băn khoăn về hướng đi sau khi tốt nghiệp. Tớ muốn nộp đơn vào công ty thương mại nhưng không tự tin nên còn do dự."},
+   {"speaker": "A", "ko": "그랬구나. 부모님께는 말씀드렸어?", "vi": "Ra là vậy. Cậu đã thưa với bố mẹ chưa?"},
+   {"speaker": "B", "ko": "아니, 아직 말씀 못 드렸어. 혼자 생각하니까 너무 답답해.", "vi": "Chưa, tớ vẫn chưa thưa. Nghĩ một mình nên tớ thấy bức bối lắm."},
+   {"speaker": "A", "ko": "혼자 고민하지 말고 선생님과 상담해 보는 게 어때?", "vi": "Đừng trăn trở một mình, cậu thử trao đổi với thầy cô xem sao?"},
+   {"speaker": "B", "ko": "응, 그럴게. 그런데 너는 면접 때 긴장 안 했어?", "vi": "Ừ, tớ sẽ làm vậy. Mà lúc phỏng vấn cậu có căng thẳng không?"},
+   {"speaker": "A", "ko": "나도 처음에는 많이 긴장했어. 하지만 계속 연습하다 보면 자신감이 생길 거야.", "vi": "Lúc đầu tớ cũng căng thẳng lắm. Nhưng cứ luyện tập thì rồi cậu sẽ tự tin lên."},
+   {"speaker": "B", "ko": "조언 고마워, 린. 나도 용기를 내서 지원해 볼게.", "vi": "Cảm ơn lời khuyên của cậu, Linh. Tớ cũng sẽ lấy can đảm nộp đơn thử."},
+   {"speaker": "A", "ko": "잘 생각했어. 힘내!", "vi": "Cậu nghĩ vậy là đúng rồi. Cố lên nhé!"}
   ]
  },
  "exercises": [
-  {"id": "s3u11-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "약속 시간에 ___ 택시를 탔어요.", "sentenceVi": "Vì sợ trễ giờ hẹn nên tôi đã đi taxi.", "options": ["늦어야", "늦을까 봐", "늦다 보면", "늦으려고"], "answer": 1, "explanation": "“Vì sợ rằng ...” dùng -(으)ㄹ까 봐: 늦다 có patchim → 늦을까 봐."},
-  {"id": "s3u11-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "직접 ___ 나한테 맞는 일인지 알 수 있어요.", "sentenceVi": "Phải tự mình làm thử thì mới biết được việc đó có hợp với mình không.", "options": ["해 봐야", "해 볼까 봐", "해 보지만", "해 보거나"], "answer": 0, "explanation": "“Phải ... thì mới ...” dùng -아/어야: 해 보다 → 해 봐야."},
+  {"id": "s3u11-e1", "type": "fill", "skill": "reading", "prompt": "Hai người là bạn thân và nói 반말. Chọn dạng đúng để điền vào chỗ trống.", "sentence": "가: 하은아, 지금 뭐 해? 나: 집에서 책을 ___.", "sentenceVi": "A: Ha-eun à, cậu đang làm gì đấy? B: Tớ đang đọc sách ở nhà.", "options": ["읽고 있습니다", "읽고 있어", "읽고 있어요", "읽고 계세요"], "answer": 1, "explanation": "Bạn thân nói 반말 với nhau thì bỏ 요: 읽고 있어요 → 읽고 있어."},
+  {"id": "s3u11-e2", "type": "fill", "skill": "reading", "prompt": "Chọn cách gọi tên đúng để điền vào chỗ trống.", "sentence": "___, 오늘 저녁에 시간 있어?", "sentenceVi": "Ji-su ơi, tối nay cậu có rảnh không?", "options": ["지수야", "지수아", "지수이야", "지수 씨야"], "answer": 0, "explanation": "Gọi tên bạn thân: tên không có patchim + 야 → 지수야. 아 chỉ dùng sau tên có patchim (민준아)."},
   {"id": "s3u11-e3", "type": "fill", "skill": "reading", "prompt": "Chọn phần còn thiếu để hoàn thành câu.", "sentence": "매일 한국 친구와 이야기하___ 발음이 좋아질 거예요.", "sentenceVi": "Cứ nói chuyện với bạn người Hàn mỗi ngày thì rồi phát âm sẽ tốt lên.", "options": ["지 말고", "기 전에", "다 보면", "려고"], "answer": 2, "explanation": "Cứ lặp lại một việc thì về sau có kết quả: V + 다 보면 → 이야기하다 보면."},
   {"id": "s3u11-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "용기", "vi": "dũng khí"}, {"ko": "진로", "vi": "hướng đi tương lai"}, {"ko": "망설이다", "vi": "do dự"}, {"ko": "위로하다", "vi": "an ủi"}, {"ko": "털어놓다", "vi": "giãi bày"}], "explanation": "용기를 내다 (lấy can đảm), 진로를 결정하다 (quyết định hướng đi), 고민을 털어놓다 (giãi bày nỗi trăn trở) là những cụm nên học cùng nhau."},
-  {"id": "s3u11-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 대학교 4학년 학생이에요. 요즘 진로 때문에 고민이 많아요. 저는 요리사가 되고 싶은데 부모님께서 걱정하실까 봐 아직 말씀드리지 못했어요. 혼자 고민하니까 마음이 너무 답답해요. 그래서 내일 선생님과 상담하기로 했어요. 고민을 털어놓으면 마음이 조금 편해질 것 같아요.", "passageVi": "Tôi là sinh viên năm thứ tư. Dạo này tôi trăn trở nhiều về hướng đi tương lai. Tôi muốn trở thành đầu bếp nhưng sợ bố mẹ lo nên vẫn chưa thưa được. Vì trăn trở một mình nên trong lòng rất bức bối. Vì vậy tôi đã quyết định ngày mai sẽ trao đổi với thầy giáo. Giãi bày ra rồi thì chắc lòng sẽ nhẹ hơn một chút.", "question": "Vì sao người viết chưa nói với bố mẹ?", "options": ["Vì chưa biết mình muốn làm nghề gì", "Vì bố mẹ đã phản đối", "Vì thầy giáo khuyên đừng nói", "Vì sợ bố mẹ lo lắng"], "answer": 3, "explanation": "“부모님께서 걱정하실까 봐 아직 말씀드리지 못했어요” → vì sợ bố mẹ lo nên chưa nói. Người viết đã biết mình muốn làm đầu bếp và ngày mai mới gặp thầy."},
-  {"id": "s3u11-e6", "type": "reading", "skill": "reading", "prompt": "Đọc lời khuyên sau và trả lời câu hỏi.", "passage": "발표할 때 긴장하는 사람이 많습니다. 처음부터 발표를 잘하는 사람은 없으니까 너무 걱정하지 마세요. 먼저 친구들 앞에서 연습해 보세요. 여러 번 연습하다 보면 자신감이 생길 겁니다. 그리고 밤에 일찍 자야 다음 날 실수를 안 합니다. 실패할까 봐 망설이지 말고 용기를 내세요.", "passageVi": "Có nhiều người căng thẳng khi thuyết trình. Không ai thuyết trình giỏi ngay từ đầu nên bạn đừng lo quá. Trước tiên hãy tập thử trước mặt bạn bè. Cứ tập nhiều lần thì rồi bạn sẽ tự tin. Và buổi tối phải ngủ sớm thì hôm sau mới không mắc lỗi. Đừng do dự vì sợ thất bại mà hãy lấy can đảm lên.", "question": "Bài viết khuyên làm gì trước khi thuyết trình?", "options": ["Tập một mình cho quen", "Thức khuya để học thuộc bài", "Tập trước mặt bạn bè", "Nhờ bạn thuyết trình thay"], "answer": 2, "explanation": "“먼저 친구들 앞에서 연습해 보세요” → hãy tập trước mặt bạn bè. Bài còn khuyên ngủ sớm, trái với việc thức khuya."},
-  {"id": "s3u11-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết người nói đang lo điều gì.", "audio": "내일 면접 때 실수할까 봐 걱정돼요.", "voice": "male", "options": ["Đến phỏng vấn muộn", "Mắc lỗi khi phỏng vấn", "Không được gọi phỏng vấn", "Chưa biết ngày phỏng vấn"], "answer": 1, "explanation": "실수할까 봐 = vì sợ mắc lỗi; 면접 때 = lúc phỏng vấn."},
-  {"id": "s3u11-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu nói và chọn lời đáp phù hợp nhất.", "audio": "고민이 있는데 누구한테 이야기해야 할지 모르겠어요.", "voice": "female", "options": ["저도 그 영화를 보고 싶어요.", "네, 어제 다 해결했어요.", "괜찮으면 저한테 털어놓으세요.", "시장에서 사면 더 싸요."], "answer": 2, "explanation": "Người nói có nỗi trăn trở mà không biết nói với ai → lời đáp hợp lý là “Nếu không ngại thì hãy giãi bày với tôi”."},
-  {"id": "s3u11-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "용기가 있어야 먼저 말할 수 있어요.", "voice": "female", "words": ["용기가", "있어야", "먼저", "말할", "수", "있어요."], "translation": "Phải có can đảm thì mới nói trước được.", "explanation": "Điều kiện bắt buộc đứng trước: 용기가 있어야 → kết quả: 먼저 말할 수 있어요."},
+  {"id": "s3u11-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 대학교 4학년 학생이에요. 요즘 진로 때문에 고민이 많아요. 저는 요리사가 되고 싶은데 부모님께서 걱정하실 것 같아서 아직 말씀드리지 못했어요. 혼자 고민하니까 마음이 너무 답답해요. 그래서 내일 선생님과 상담하기로 했어요. 고민을 털어놓으면 마음이 조금 편해질 것 같아요.", "passageVi": "Tôi là sinh viên năm thứ tư. Dạo này tôi trăn trở nhiều về hướng đi tương lai. Tôi muốn trở thành đầu bếp nhưng nghĩ bố mẹ sẽ lo nên vẫn chưa thưa được. Vì trăn trở một mình nên trong lòng rất bức bối. Vì vậy tôi đã quyết định ngày mai sẽ trao đổi với thầy giáo. Giãi bày ra rồi thì chắc lòng sẽ nhẹ hơn một chút.", "question": "Vì sao người viết chưa nói với bố mẹ?", "options": ["Vì chưa biết mình muốn làm nghề gì", "Vì bố mẹ đã phản đối", "Vì thầy giáo khuyên đừng nói", "Vì sợ bố mẹ lo lắng"], "answer": 3, "explanation": "“부모님께서 걱정하실 것 같아서 아직 말씀드리지 못했어요” → vì sợ bố mẹ lo nên chưa nói. Người viết đã biết mình muốn làm đầu bếp và ngày mai mới gặp thầy."},
+  {"id": "s3u11-e6", "type": "reading", "skill": "reading", "prompt": "Đọc tin nhắn Linh gửi cho bạn và trả lời câu hỏi.", "passage": "민준아, 내일 발표 때문에 많이 긴장돼? 처음부터 발표를 잘하는 사람은 없으니까 너무 걱정하지 마. 먼저 친구들 앞에서 연습해 봐. 여러 번 연습하다 보면 자신감이 생길 거야. 그리고 오늘 밤에는 일찍 자는 게 좋아. 망설이지 말고 용기를 내!", "passageVi": "Min-jun à, cậu hồi hộp nhiều vì bài thuyết trình ngày mai à? Không ai thuyết trình giỏi ngay từ đầu nên đừng lo quá. Trước tiên cậu hãy tập thử trước mặt bạn bè. Cứ tập nhiều lần thì rồi cậu sẽ tự tin. Và tối nay cậu nên ngủ sớm. Đừng do dự, hãy lấy can đảm lên!", "question": "Linh khuyên Min-jun làm gì trước khi thuyết trình?", "options": ["Tập một mình cho quen", "Thức khuya để học thuộc bài", "Tập trước mặt bạn bè", "Nhờ bạn thuyết trình thay"], "answer": 2, "explanation": "“먼저 친구들 앞에서 연습해 봐” → hãy tập trước mặt bạn bè. Linh còn khuyên ngủ sớm, trái với việc thức khuya."},
+  {"id": "s3u11-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết người nói đang lo điều gì.", "audio": "나 내일 면접이 있어. 실수할 것 같아서 너무 불안해.", "voice": "male", "options": ["Đến phỏng vấn muộn", "Mắc lỗi khi phỏng vấn", "Không được gọi phỏng vấn", "Chưa biết ngày phỏng vấn"], "answer": 1, "explanation": "실수할 것 같아서 너무 불안해 = bất an vì nghĩ mình sẽ mắc lỗi; 면접 = buổi phỏng vấn."},
+  {"id": "s3u11-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu nói và chọn lời đáp phù hợp nhất.", "audio": "고민이 있는데 누구한테 이야기해야 할지 모르겠어.", "voice": "female", "options": ["나도 그 영화를 보고 싶어.", "응, 어제 같이 이야기했어.", "괜찮으면 나한테 이야기해.", "시장에서 사면 더 싸."], "answer": 2, "explanation": "Người nói có nỗi trăn trở mà không biết nói với ai → lời đáp hợp lý là “Nếu không ngại thì nói với tớ đi”."},
+  {"id": "s3u11-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "지수야, 혼자 고민하지 말고 나한테 말해.", "voice": "female", "words": ["지수야,", "혼자", "고민하지", "말고", "나한테", "말해."], "translation": "Ji-su à, đừng trăn trở một mình, hãy nói với tớ.", "explanation": "Gọi tên (지수야) đứng đầu, -지 말고 (đừng …) rồi đến câu bảo thân mật 말해."},
   {"id": "s3u11-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "매일 연습하다 보면 자신감이 생길 거예요.", "voice": "male", "words": ["매일", "연습하다", "보면", "자신감이", "생길", "거예요."], "translation": "Cứ luyện tập mỗi ngày thì rồi bạn sẽ tự tin lên.", "explanation": "V + 다 보면 (cứ làm mãi) + kết quả ở tương lai -(으)ㄹ 거예요."}
  ]
 }

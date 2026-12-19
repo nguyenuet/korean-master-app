@@ -1,52 +1,490 @@
 {
  "vocab": [
-  {"ko": "전화를 잘못 걸다", "vi": "gọi nhầm số", "roman": "jeonhwareul jalmot geolda", "note": "잘못 đọc [잘몯]. Câu xin lỗi: 죄송합니다. 잘못 걸었습니다.", "example": "죄송합니다. 전화를 잘못 걸었어요.", "exampleVi": "Xin lỗi. Tôi gọi nhầm số."},
-  {"ko": "통화 중", "vi": "đang có cuộc gọi, máy bận", "roman": "tonghwa jung", "note": "N 중 = đang trong lúc N: 회의 중 (đang họp).", "example": "선생님은 지금 통화 중이세요.", "exampleVi": "Thầy đang nghe điện thoại."},
-  {"ko": "전화를 걸다", "vi": "gọi điện", "roman": "jeonhwareul geolda", "note": "Patchim ㄹ: 거세요, 건 사람.", "example": "친구에게 전화를 걸었어요.", "exampleVi": "Tôi đã gọi điện cho bạn."},
-  {"ko": "전화를 끊다", "vi": "cúp máy", "roman": "jeonhwareul kkeunta", "note": "끊다 đọc [끈타]; 끊어요 [끄너요].", "example": "아직 전화를 끊지 마세요.", "exampleVi": "Đừng cúp máy vội nhé."},
-  {"ko": "바꿔 주다", "vi": "chuyển máy cho (ai)", "roman": "bakkwo juda", "note": "Mẫu: N 좀 바꿔 주세요 (cho tôi gặp N).", "example": "민수 씨 좀 바꿔 주세요.", "exampleVi": "Làm ơn cho tôi gặp anh Min-su."},
-  {"ko": "문자 메시지", "vi": "tin nhắn", "roman": "munja mesiji", "note": "Thường nghe [문짜]. Nói gọn: 문자.", "example": "친구가 문자 메시지를 보냈어요.", "exampleVi": "Bạn tôi đã gửi tin nhắn."},
-  {"ko": "메시지를 남기다", "vi": "để lại lời nhắn", "roman": "mesijireul namgida", "example": "메시지를 남겨 주세요.", "exampleVi": "Xin hãy để lại lời nhắn."},
-  {"ko": "부재중 전화", "vi": "cuộc gọi nhỡ", "roman": "bujaejung jeonhwa", "note": "부재중 = đang vắng mặt. Đếm bằng 통: 부재중 전화 한 통.", "example": "부재중 전화가 두 통 있어요.", "exampleVi": "Có hai cuộc gọi nhỡ."},
-  {"ko": "자리를 비우다", "vi": "rời khỏi chỗ, không có ở chỗ ngồi", "roman": "jarireul biuda", "note": "Câu quen thuộc ở công ty: 지금 자리를 비우셨습니다.", "example": "과장님이 잠깐 자리를 비우셨어요.", "exampleVi": "Trưởng phòng vừa rời chỗ một lát."},
-  {"ko": "외출하다", "vi": "đi ra ngoài", "roman": "oechulhada", "note": "Gốc Hán: 외출 = ngoại xuất.", "example": "어머니는 지금 외출하셨어요.", "exampleVi": "Mẹ tôi hiện đi ra ngoài rồi."},
-  {"ko": "전하다", "vi": "chuyển (lời), truyền đạt", "roman": "jeonhada", "note": "말씀을 전하다 = chuyển lời.", "example": "제 인사를 전해 주세요.", "exampleVi": "Cho tôi gửi lời chào nhé."},
-  {"ko": "확인하다", "vi": "kiểm tra, xác nhận", "roman": "hwaginhada", "note": "[화긴하다].", "example": "전화번호를 다시 확인하세요.", "exampleVi": "Bạn hãy kiểm tra lại số điện thoại."},
-  {"ko": "배터리", "vi": "pin", "roman": "baeteori", "example": "휴대폰 배터리가 없어요.", "exampleVi": "Điện thoại hết pin."},
-  {"ko": "충전하다", "vi": "sạc pin", "roman": "chungjeonhada", "note": "Gốc Hán: 충전 = sung điện.", "example": "밤에 휴대폰을 충전했어요.", "exampleVi": "Tôi đã sạc điện thoại vào ban đêm."},
-  {"ko": "진동", "vi": "chế độ rung", "roman": "jindong", "note": "진동으로 하다 = để chế độ rung.", "example": "휴대폰을 진동으로 해 주세요.", "exampleVi": "Xin hãy để điện thoại ở chế độ rung."},
-  {"ko": "벨소리", "vi": "nhạc chuông, tiếng chuông", "roman": "belsori", "note": "[벨쏘리].", "example": "벨소리가 너무 커요.", "exampleVi": "Tiếng chuông to quá."}
+  {
+   "ko": "전화를 잘못 걸다",
+   "vi": "gọi nhầm số",
+   "roman": "jeonhwareul jalmot geolda",
+   "note": "잘못 đọc [잘몯]. Câu xin lỗi: 죄송합니다. 잘못 걸었습니다.",
+   "example": "죄송합니다. 전화를 잘못 걸었어요.",
+   "exampleVi": "Xin lỗi. Tôi gọi nhầm số."
+  },
+  {
+   "ko": "통화 중",
+   "vi": "đang có cuộc gọi, máy bận",
+   "roman": "tonghwa jung",
+   "note": "N 중 = đang trong lúc N: 회의 중 (đang họp).",
+   "example": "선생님은 지금 통화 중이세요.",
+   "exampleVi": "Thầy đang nghe điện thoại."
+  },
+  {
+   "ko": "바꿔 주다",
+   "vi": "chuyển máy cho (ai)",
+   "roman": "bakkwo juda",
+   "note": "Mẫu: N 좀 바꿔 주세요 (cho tôi gặp N).",
+   "example": "민수 씨 좀 바꿔 주세요.",
+   "exampleVi": "Làm ơn cho tôi gặp anh Min-su."
+  },
+  {
+   "ko": "메시지를 남기다",
+   "vi": "để lại lời nhắn",
+   "roman": "mesijireul namgida",
+   "example": "메시지를 남겨 주세요.",
+   "exampleVi": "Xin hãy để lại lời nhắn."
+  },
+  {
+   "ko": "부재중 전화",
+   "vi": "cuộc gọi nhỡ",
+   "roman": "bujaejung jeonhwa",
+   "note": "부재중 = đang vắng mặt. Đếm bằng 통: 부재중 전화 한 통.",
+   "example": "부재중 전화가 두 통 있어요.",
+   "exampleVi": "Có hai cuộc gọi nhỡ."
+  },
+  {
+   "ko": "자리를 비우다",
+   "vi": "rời khỏi chỗ, không có ở chỗ ngồi",
+   "roman": "jarireul biuda",
+   "note": "Câu quen thuộc ở công ty: 지금 자리를 비우셨습니다.",
+   "example": "과장님이 잠깐 자리를 비우셨어요.",
+   "exampleVi": "Trưởng phòng vừa rời chỗ một lát."
+  },
+  {
+   "ko": "외출하다",
+   "vi": "đi ra ngoài",
+   "roman": "oechulhada",
+   "note": "Gốc Hán: 외출 = ngoại xuất.",
+   "example": "어머니는 지금 외출하셨어요.",
+   "exampleVi": "Mẹ tôi hiện đi ra ngoài rồi."
+  },
+  {
+   "ko": "전하다",
+   "vi": "chuyển (lời), truyền đạt",
+   "roman": "jeonhada",
+   "note": "말씀을 전하다 = chuyển lời.",
+   "example": "제 인사를 전해 주세요.",
+   "exampleVi": "Cho tôi gửi lời chào nhé."
+  },
+  {
+   "ko": "확인하다",
+   "vi": "kiểm tra, xác nhận",
+   "roman": "hwaginhada",
+   "note": "[화긴하다].",
+   "example": "전화번호를 다시 확인하세요.",
+   "exampleVi": "Bạn hãy kiểm tra lại số điện thoại."
+  },
+  {
+   "ko": "배터리",
+   "vi": "pin",
+   "roman": "baeteori",
+   "example": "휴대폰 배터리가 없어요.",
+   "exampleVi": "Điện thoại hết pin."
+  },
+  {
+   "ko": "충전하다",
+   "vi": "sạc pin",
+   "roman": "chungjeonhada",
+   "note": "Gốc Hán: 충전 = sung điện.",
+   "example": "밤에 휴대폰을 충전했어요.",
+   "exampleVi": "Tôi đã sạc điện thoại vào ban đêm."
+  },
+  {
+   "ko": "진동",
+   "vi": "chế độ rung",
+   "roman": "jindong",
+   "note": "진동으로 하다 = để chế độ rung.",
+   "example": "휴대폰을 진동으로 해 주세요.",
+   "exampleVi": "Xin hãy để điện thoại ở chế độ rung."
+  },
+  {
+   "ko": "벨소리",
+   "vi": "nhạc chuông, tiếng chuông",
+   "roman": "belsori",
+   "note": "[벨쏘리].",
+   "example": "제 휴대폰 벨소리는 한국 노래예요.",
+   "exampleVi": "Nhạc chuông điện thoại của tôi là bài hát Hàn Quốc."
+  },
+  {
+   "ko": "국제 전화",
+   "vi": "điện thoại quốc tế",
+   "roman": "gukje jeonhwa",
+   "note": "[국쩨 전화]. Gốc Hán: 국제 = quốc tế.",
+   "example": "베트남에 국제 전화를 걸었어요.",
+   "exampleVi": "Tôi đã gọi điện thoại quốc tế về Việt Nam."
+  },
+  {
+   "ko": "음성 메시지",
+   "vi": "tin nhắn thoại",
+   "roman": "eumseong mesiji",
+   "note": "음성 = âm thanh, tiếng nói (Hán: âm thanh).",
+   "example": "어머니께 음성 메시지를 보냈어요.",
+   "exampleVi": "Tôi đã gửi tin nhắn thoại cho mẹ."
+  },
+  {
+   "ko": "끄다",
+   "vi": "tắt (máy, đèn)",
+   "roman": "kkeuda",
+   "note": "Lược bỏ ㅡ: 꺼요, 껐어요.",
+   "example": "회의 시간에는 휴대폰을 끄세요.",
+   "exampleVi": "Trong giờ họp hãy tắt điện thoại."
+  }
  ],
  "grammar": [
-  {"pattern": "V-는데요/A-(으)ㄴ데요", "meaning": "... ạ / ... mà (nói lửng, chờ phản hồi)", "explanation": "Là -는데 đã học ở bài trước, nay đứng cuối câu với 요. Người nói nêu tình hình rồi dừng lại để người nghe tự hiểu hoặc phản hồi, nên nghe mềm và lịch sự. Rất hay dùng khi gọi điện, khi không đáp ứng được yêu cầu (지금 안 계시는데요), hoặc khi mở lời nhờ vả (예약하고 싶은데요). So với -아/어요 nói dứt khoát, -는데요 để ngỏ cho người kia nói tiếp.", "rules": [{"condition": "Động từ; 있다/없다", "form": "V + 는데요", "sample": "모르다 → 모르는데요, 없다 → 없는데요"}, {"condition": "Tính từ (không / có patchim)", "form": "A + ㄴ데요 / 은데요", "sample": "바쁘다 → 바쁜데요, 괜찮다 → 괜찮은데요"}, {"condition": "Danh từ + 이다", "form": "N인데요", "sample": "학생인데요, 저 → 저인데요 (= 전데요)"}, {"condition": "Quá khứ (V/A)", "form": "V/A + 았/었는데요", "sample": "나가다 → 나갔는데요, 끝나다 → 끝났는데요"}], "mistakes": ["❌ 지금 좀 바쁘는데요. → ✅ 지금 좀 바쁜데요. (Tính từ dùng -(으)ㄴ데요.)", "❌ 민수 씨는 지금 없은데요. → ✅ 민수 씨는 지금 없는데요. (있다/없다 đi với -는데요.)", "❌ 아까 나가는데요. (ý: đã ra ngoài) → ✅ 아까 나갔는데요. (Việc đã xảy ra phải chia quá khứ.)"], "examples": [{"ko": "여보세요? 저는 하나 친구인데요.", "vi": "A lô? Em là bạn của Hana ạ."}, {"ko": "지금 회의 중이신데요.", "vi": "Hiện giờ anh ấy đang họp ạ."}, {"ko": "표를 예약하고 싶은데요.", "vi": "Tôi muốn đặt vé ạ."}]},
-  {"pattern": "V/A-네요", "meaning": "... quá, ... nhỉ, ... đấy (vừa nhận ra)", "explanation": "Diễn tả cảm nhận hay ngạc nhiên về điều người nói vừa trực tiếp thấy, nghe hoặc nhận ra. Vì vậy không dùng để báo một sự thật về bản thân mà mình đã biết từ trước. Khen ai cũng hay dùng: 한국어를 잘하시네요. So với -겠- (đoán điều chưa chứng kiến), -네요 nói về điều đã thấy tận mắt: 맛있겠어요 (chưa ăn) và 맛있네요 (đang ăn).", "rules": [{"condition": "Mọi thân từ, có hay không có patchim", "form": "V/A + 네요", "sample": "예쁘다 → 예쁘네요, 춥다 → 춥네요"}, {"condition": "Patchim ㄹ: bỏ ㄹ", "form": "ㄹ → 네요", "sample": "멀다 → 머네요, 길다 → 기네요"}, {"condition": "Nhận ra việc đã xảy ra", "form": "V/A + 았/었네요", "sample": "오다 → 왔네요, 늦다 → 늦었네요"}, {"condition": "Danh từ", "form": "N(이)네요", "sample": "주말이네요, 가수네요"}], "mistakes": ["❌ 안녕하세요? 저는 학생이네요. → ✅ 저는 학생이에요. (Điều mình đã biết rõ về bản thân thì không dùng -네요.)", "❌ 집이 멀네요. → ✅ 집이 머네요. (Patchim ㄹ bị lược trước 네요.)", "❌ 오늘 정말 추워네요. → ✅ 오늘 정말 춥네요. (Gắn thẳng vào thân từ gốc.)"], "examples": [{"ko": "밖에 눈이 오네요!", "vi": "Ngoài trời có tuyết rơi kìa!"}, {"ko": "한국어를 정말 잘하시네요.", "vi": "Anh nói tiếng Hàn giỏi quá."}, {"ko": "벌써 12시가 됐네요.", "vi": "Đã 12 giờ rồi cơ đấy."}]},
-  {"pattern": "V-아/어 놓다", "meaning": "Làm sẵn, làm rồi để đó", "explanation": "Diễn tả việc đã làm xong và kết quả vẫn được giữ nguyên, thường là chuẩn bị trước cho việc sau: đặt vé sẵn, nấu sẵn cơm, tắt máy để đó. Hay đi với 미리 (trước, sẵn). Chỉ dùng với động từ có tân ngữ (을/를). So với -았/었어요 chỉ kể “đã làm”, mẫu này nhấn mạnh kết quả còn đó. Quá khứ 놓았어요 thường rút gọn thành 놨어요 trong lời nói.", "rules": [{"condition": "Nguyên âm cuối là ㅏ, ㅗ", "form": "V + 아 놓다", "sample": "사다 → 사 놓았어요, 닫다 → 닫아 놓았어요"}, {"condition": "Nguyên âm cuối là nguyên âm khác", "form": "V + 어 놓다", "sample": "만들다 → 만들어 놓았어요, 켜다 → 켜 놓았어요"}, {"condition": "Động từ có 하다", "form": "하다 → 해 놓다", "sample": "예약하다 → 예약해 놓았어요"}, {"condition": "Lược ㅡ", "form": "ㅡ → ㅓ/ㅏ 놓다", "sample": "끄다 → 꺼 놓았어요, 쓰다 → 써 놓았어요"}], "mistakes": ["❌ 표를 예약하고 놓았어요. → ✅ 표를 예약해 놓았어요. (Dùng dạng 아/어, không dùng -고.)", "❌ 의자에 앉아 놓았어요. → ✅ 의자에 앉았어요. (Không dùng với động từ không có tân ngữ như 앉다, 가다.)", "❌ 미리 만들었어 놓았어요. → ✅ 미리 만들어 놓았어요. (Chỉ 놓다 chia quá khứ.)"], "examples": [{"ko": "식당을 미리 예약해 놓았어요.", "vi": "Tôi đã đặt sẵn nhà hàng rồi."}, {"ko": "더우니까 창문을 열어 놓으세요.", "vi": "Trời nóng nên bạn cứ mở cửa sổ ra nhé."}, {"ko": "회의 시간에는 휴대폰을 꺼 놓아요.", "vi": "Trong giờ họp tôi tắt sẵn điện thoại."}]}
+  {
+   "pattern": "V-(으)려고",
+   "meaning": "Để..., định... nên",
+   "explanation": "-(으)려고 nối hai vế: vế trước là ý định, vế sau là việc làm để thực hiện ý định đó. Hai vế có cùng chủ ngữ. Bạn đã học -(으)려고 하다 (định làm) ở cuối câu; ở đây bỏ 하다 và nói tiếp hành động. Khác với -(으)러 chỉ đi với 가다, 오다 và các động từ di chuyển, -(으)려고 dùng được với mọi động từ. Vế sau không dùng câu mệnh lệnh hay rủ rê; khi đó nếu có động từ di chuyển thì dùng -(으)러.",
+   "rules": [
+    {
+     "condition": "Thân từ không có patchim hoặc có patchim ㄹ",
+     "form": "V + 려고",
+     "sample": "사다 → 사려고, 만들다 → 만들려고"
+    },
+    {
+     "condition": "Thân từ có patchim",
+     "form": "V + 으려고",
+     "sample": "먹다 → 먹으려고, 찾다 → 찾으려고"
+    },
+    {
+     "condition": "Bất quy tắc ㄷ, ㅂ",
+     "form": "ㄷ → ㄹ + 으려고, ㅂ → 우 + 려고",
+     "sample": "듣다 → 들으려고, 돕다 → 도우려고"
+    }
+   ],
+   "mistakes": [
+    "❌ 케이크를 만들으려고 우유를 샀어요. → ✅ 케이크를 만들려고 우유를 샀어요. (Patchim ㄹ gắn thẳng 려고.)",
+    "❌ 친구를 만나려고 카페에 가세요. → ✅ 친구를 만나러 카페에 가세요. (Câu mệnh lệnh không đi với -(으)려고.)",
+    "❌ 전화했으려고 휴대폰을 충전했어요. → ✅ 전화하려고 휴대폰을 충전했어요. (Không chia quá khứ trước -(으)려고.)"
+   ],
+   "examples": [
+    {
+     "ko": "부모님께 드리려고 선물을 샀어요.",
+     "vi": "Tôi mua quà để biếu bố mẹ."
+    },
+    {
+     "ko": "약속 시간을 물어보려고 전화했어요.",
+     "vi": "Tôi gọi điện để hỏi giờ hẹn."
+    },
+    {
+     "ko": "사진을 찍으려고 일찍 일어났어요.",
+     "vi": "Tôi dậy sớm để chụp ảnh."
+    }
+   ]
+  },
+  {
+   "pattern": "V-기 전에",
+   "meaning": "Trước khi ...",
+   "explanation": "Cho biết việc ở vế sau xảy ra trước việc ở vế đầu. Trước 전에, động từ luôn ở dạng -기, không chia thì dù cả câu là quá khứ. Bạn đã học N 전에 với danh từ: 식사 전에, 수업 전에; với khoảng thời gian thì nghĩa là “cách đây”: 3일 전에. Nay với động từ thì thêm 기: 먹기 전에. Hai vế có thể khác chủ ngữ, và vế sau dùng được câu mệnh lệnh, rủ rê.",
+   "rules": [
+    {
+     "condition": "Mọi động từ, có hay không có patchim",
+     "form": "V + 기 전에",
+     "sample": "자다 → 자기 전에, 먹다 → 먹기 전에"
+    },
+    {
+     "condition": "Danh từ chỉ sự việc",
+     "form": "N 전에",
+     "sample": "수업 전에, 식사 전에"
+    },
+    {
+     "condition": "Khoảng thời gian (= cách đây)",
+     "form": "thời gian + 전에",
+     "sample": "일주일 전에, 두 시간 전에"
+    }
+   ],
+   "mistakes": [
+    "❌ 어제 잤기 전에 전화했어요. → ✅ 어제 자기 전에 전화했어요. (Không chia quá khứ trước 기 전에.)",
+    "❌ 밥을 먹는 전에 손을 씻으세요. → ✅ 밥을 먹기 전에 손을 씻으세요. (Trước 전에 phải là -기.)",
+    "❌ 수업 기 전에 커피를 마셔요. → ✅ 수업 전에 커피를 마셔요. (Danh từ đi thẳng với 전에.)"
+   ],
+   "examples": [
+    {
+     "ko": "자기 전에 책을 읽어요.",
+     "vi": "Tôi đọc sách trước khi ngủ."
+    },
+    {
+     "ko": "여행을 가기 전에 호텔을 예약했어요.",
+     "vi": "Tôi đã đặt khách sạn trước khi đi du lịch."
+    },
+    {
+     "ko": "밥을 먹기 전에 손을 씻으세요.",
+     "vi": "Hãy rửa tay trước khi ăn cơm."
+    }
+   ]
+  },
+  {
+   "pattern": "V-(으)ㄹ게요",
+   "meaning": "Tôi sẽ ... (hứa, quyết định vì người nghe)",
+   "explanation": "-(으)ㄹ게요 dùng khi người nói hứa hoặc báo quyết định của mình cho người nghe, thường là để đáp lại lời của người kia: 제가 할게요 (Để tôi làm). Chủ ngữ luôn là “tôi” hoặc “chúng tôi”, không dùng cho người nghe hay người thứ ba, và không dùng trong câu hỏi. Phát âm là [ㄹ께요], nhưng luôn viết 게요. So với -(으)ㄹ 거예요 (kế hoạch, nói chung), -(으)ㄹ게요 là lời hứa hướng tới người nghe. So với -(으)ㄹ래요 (muốn làm theo ý mình), -(으)ㄹ게요 có để ý đến người nghe.",
+   "rules": [
+    {
+     "condition": "Thân động từ không có patchim",
+     "form": "V + ㄹ게요",
+     "sample": "가다 → 갈게요, 사다 → 살게요"
+    },
+    {
+     "condition": "Thân động từ có patchim",
+     "form": "V + 을게요",
+     "sample": "닫다 → 닫을게요, 먹다 → 먹을게요"
+    },
+    {
+     "condition": "Thân động từ có patchim ㄹ",
+     "form": "V (giữ ㄹ) + 게요",
+     "sample": "열다 (mở) → 열게요, 만들다 → 만들게요"
+    }
+   ],
+   "mistakes": [
+    "Viết theo phát âm: ❌ 갈께요 → ✅ 갈게요.",
+    "Dùng cho người khác: ❌ 민수 씨가 할게요 → ✅ 제가 할게요.",
+    "Dùng làm câu hỏi: ❌ 같이 갈게요? → ✅ 같이 갈까요?"
+   ],
+   "examples": [
+    {
+     "ko": "제가 다시 전화할게요.",
+     "vi": "Tôi sẽ gọi lại."
+    },
+    {
+     "ko": "메시지를 꼭 전할게요.",
+     "vi": "Tôi nhất định sẽ chuyển lời nhắn."
+    },
+    {
+     "ko": "집에 도착하면 문자를 보낼게요.",
+     "vi": "Về đến nhà tôi sẽ nhắn tin."
+    }
+   ]
+  }
  ],
  "dialogue": {
-  "title": "Gọi điện đến công ty đối tác",
-  "context": "Thủy làm ở một công ty du lịch Việt Nam, gọi đến công ty Hàn Quốc để gặp trưởng phòng Park nhưng anh không có ở chỗ.",
-  "speakers": {"A": {"name": "Thủy", "nameKo": "투이", "gender": "female"}, "B": {"name": "Nhân viên Choi", "nameKo": "최 대리", "gender": "male"}},
+  "title": "Gọi điện đến công ty",
+  "context": "Thủy làm ở một công ty du lịch Việt Nam, gọi đến công ty Hàn Quốc để gặp trưởng phòng Park.",
+  "speakers": {
+   "A": {
+    "name": "Thủy",
+    "nameKo": "투이",
+    "gender": "female"
+   },
+   "B": {
+    "name": "Nhân viên Choi",
+    "nameKo": "최 대리",
+    "gender": "male"
+   }
+  },
   "lines": [
-   {"speaker": "A", "ko": "여보세요? 저는 하노이여행사 투이인데요. 박 과장님 좀 바꿔 주세요.", "vi": "A lô? Tôi là Thủy ở công ty du lịch Hà Nội ạ. Làm ơn cho tôi gặp trưởng phòng Park."},
-   {"speaker": "B", "ko": "과장님은 지금 자리를 비우셨는데요.", "vi": "Trưởng phòng hiện không có ở chỗ ạ."},
-   {"speaker": "A", "ko": "그래요? 언제쯤 들어오시는지 아세요?", "vi": "Vậy ạ? Anh có biết khoảng mấy giờ trưởng phòng về không ạ?"},
-   {"speaker": "B", "ko": "네 시쯤 들어오실 것 같은데요. 메시지를 남기시면 전해 드릴게요.", "vi": "Có lẽ khoảng bốn giờ anh ấy về ạ. Nếu chị để lại lời nhắn thì tôi sẽ chuyển giúp."},
-   {"speaker": "A", "ko": "네, 호텔은 제가 예약해 놓았어요. 비행기 시간을 확인하고 전화해 주세요.", "vi": "Vâng, khách sạn thì tôi đã đặt sẵn rồi. Nhờ anh ấy kiểm tra giờ bay rồi gọi lại cho tôi."},
-   {"speaker": "B", "ko": "알겠습니다. 그런데 한국어를 정말 잘하시네요!", "vi": "Tôi hiểu rồi. Mà chị nói tiếng Hàn giỏi quá!"},
-   {"speaker": "A", "ko": "감사합니다. 한국어를 배운 지 2년 됐어요.", "vi": "Cảm ơn anh. Tôi học tiếng Hàn được hai năm rồi."},
-   {"speaker": "B", "ko": "그럼 과장님께 말씀을 전하겠습니다. 안녕히 계세요.", "vi": "Vậy tôi sẽ chuyển lời tới trưởng phòng. Chào chị ạ."}
+   {
+    "speaker": "A",
+    "ko": "여보세요? 하노이 여행사의 투이입니다. 박 과장님 좀 바꿔 주세요.",
+    "vi": "A lô? Tôi là Thủy ở công ty du lịch Hà Nội. Làm ơn cho tôi gặp trưởng phòng Park."
+   },
+   {
+    "speaker": "B",
+    "ko": "죄송합니다. 과장님은 지금 자리를 비우셨습니다. 손님을 만나려고 외출하셨어요.",
+    "vi": "Xin lỗi chị. Trưởng phòng hiện không có ở chỗ. Anh ấy ra ngoài để gặp khách."
+   },
+   {
+    "speaker": "A",
+    "ko": "그래요? 언제 들어오세요?",
+    "vi": "Vậy ạ? Khi nào anh ấy về ạ?"
+   },
+   {
+    "speaker": "B",
+    "ko": "두 시쯤 들어오실 거예요. 메시지를 남기시겠어요?",
+    "vi": "Khoảng hai giờ anh ấy sẽ về. Chị có muốn để lại lời nhắn không ạ?"
+   },
+   {
+    "speaker": "A",
+    "ko": "네, 호텔을 예약하기 전에 날짜를 확인하려고 전화했어요.",
+    "vi": "Vâng, tôi gọi để xác nhận ngày trước khi đặt khách sạn."
+   },
+   {
+    "speaker": "B",
+    "ko": "알겠습니다. 과장님께 꼭 전해 드릴게요.",
+    "vi": "Tôi hiểu rồi. Tôi nhất định sẽ chuyển lời tới trưởng phòng."
+   },
+   {
+    "speaker": "A",
+    "ko": "감사합니다. 저는 세 시에 회의가 있으니까 회의를 시작하기 전에 전화해 주세요.",
+    "vi": "Cảm ơn anh. Ba giờ tôi có cuộc họp nên nhờ anh ấy gọi cho tôi trước khi cuộc họp bắt đầu."
+   },
+   {
+    "speaker": "B",
+    "ko": "네, 과장님이 들어오시면 바로 말씀드릴게요. 안녕히 계세요.",
+    "vi": "Vâng, trưởng phòng về là tôi sẽ báo ngay ạ. Chào chị ạ."
+   }
   ]
  },
  "exercises": [
-  {"id": "s2u7-e1", "type": "fill", "skill": "reading", "prompt": "Hoàn thành đoạn hội thoại qua điện thoại.", "sentence": "가: 여보세요? 수미 씨 좀 바꿔 주세요. 나: 수미 씨는 아까 ___. 한 시간 후에 들어올 거예요.", "sentenceVi": "A: A lô? Cho tôi gặp chị Su-mi với ạ. B: Chị Su-mi vừa ra ngoài lúc nãy rồi ạ. Một tiếng nữa chị ấy sẽ về.", "options": ["외출한데요", "외출했는데요", "외출할게요", "외출할래요"], "answer": 1, "explanation": "아까 (lúc nãy) là việc đã xảy ra nên dùng quá khứ: 외출했는데요. Đuôi -는데요 báo tình hình một cách mềm mỏng."},
-  {"id": "s2u7-e2", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng điền vào chỗ trống.", "sentence": "어! 창문 밖을 보세요. 눈이 ___.", "sentenceVi": "Ơ! Nhìn ra ngoài cửa sổ kìa. Tuyết rơi rồi.", "options": ["오네요", "올래요", "오세요", "오지 마세요"], "answer": 0, "explanation": "Vừa nhìn thấy và ngạc nhiên thì dùng V/A-네요: 눈이 오네요."},
-  {"id": "s2u7-e3", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng điền vào chỗ trống.", "sentence": "저녁에 손님이 오시니까 음식을 미리 ___ 놓았어요.", "sentenceVi": "Buổi tối có khách đến nên tôi đã nấu sẵn đồ ăn.", "options": ["만들고", "만드는", "만들러", "만들어"], "answer": 3, "explanation": "“Làm sẵn để đó” là V-아/어 놓다: 만들다 → 만들어 놓았어요."},
-  {"id": "s2u7-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "전화를 잘못 걸다", "vi": "gọi nhầm số"}, {"ko": "충전하다", "vi": "sạc pin"}, {"ko": "전하다", "vi": "chuyển lời"}, {"ko": "부재중 전화", "vi": "cuộc gọi nhỡ"}, {"ko": "외출하다", "vi": "đi ra ngoài"}], "explanation": "Phân biệt 전하다 (chuyển lời) với 전화하다 (gọi điện)."},
-  {"id": "s2u7-e5", "type": "reading", "skill": "reading", "prompt": "Đọc tin nhắn và trả lời câu hỏi.", "passage": "린 씨, 수진이에요. 전화를 안 받으셔서 문자 메시지를 보내요. 내일 모임 장소는 학교 앞 식당이 아니고 서울역 건너편 식당이에요. 식당은 제가 예약해 놓았어요. 시간은 안 바꿨으니까 여섯 시까지 오세요.", "passageVi": "Linh ơi, mình là Su-jin. Linh không nghe máy nên mình nhắn tin. Chỗ gặp ngày mai không phải nhà hàng trước trường mà là nhà hàng đối diện ga Seoul. Mình đã đặt sẵn nhà hàng rồi. Giờ thì không đổi nên Linh đến trước sáu giờ nhé.", "question": "수진 씨는 왜 문자 메시지를 보냈어요? (Vì sao Su-jin gửi tin nhắn?)", "options": ["모임을 취소하고 싶어서", "약속 시간을 미루고 싶어서", "모임 장소를 알려 주고 싶어서", "식당 전화번호를 물어보고 싶어서"], "answer": 2, "explanation": "Tin nhắn báo chỗ gặp không phải nhà hàng trước trường mà là nhà hàng đối diện ga Seoul. Giờ hẹn thì không đổi."},
-  {"id": "s2u7-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 수업 시간에 휴대폰을 진동으로 해 놓아요. 오늘 수업이 끝난 후에 휴대폰을 봤는데 부재중 전화가 세 통 있었어요. 어머니 전화였어요. 바로 어머니께 전화를 걸었는데 통화 중이셨어요. 그래서 문자 메시지를 보냈어요.", "passageVi": "Trong giờ học tôi để điện thoại ở chế độ rung. Hôm nay sau giờ học tôi xem điện thoại thì thấy có ba cuộc gọi nhỡ. Đó là điện thoại của mẹ. Tôi gọi ngay cho mẹ nhưng mẹ đang bận máy. Vì vậy tôi đã nhắn tin.", "question": "이 사람은 왜 어머니 전화를 못 받았어요? (Vì sao người này không nhận được điện thoại của mẹ?)", "options": ["수업을 듣고 있어서", "휴대폰 배터리가 없어서", "친구하고 통화하고 있어서", "휴대폰이 집에 있어서"], "answer": 0, "explanation": "Mẹ gọi trong giờ học, lúc điện thoại để chế độ rung; học xong mới thấy cuộc gọi nhỡ. Người bận máy là mẹ, không phải người viết."},
-  {"id": "s2u7-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn: vì sao chưa gặp được trưởng phòng qua điện thoại?", "audio": "과장님은 지금 통화 중이신데요. 조금 후에 다시 걸어 주세요.", "voice": "male", "options": ["Trưởng phòng đã ra ngoài", "Trưởng phòng đang họp", "Trưởng phòng nghỉ làm hôm nay", "Trưởng phòng đang nghe điện thoại"], "answer": 3, "explanation": "통화 중 = đang có cuộc gọi. Người nói nhờ gọi lại sau một lát (조금 후에 다시 걸어 주세요)."},
-  {"id": "s2u7-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn điều đúng với câu nói.", "audio": "휴대폰 배터리가 없네요. 여기에서 충전할 수 있어요?", "voice": "female", "options": ["Người nói muốn mua điện thoại", "Người nói muốn sạc điện thoại", "Người nói muốn gọi điện", "Người nói làm mất điện thoại"], "answer": 1, "explanation": "배터리가 없네요 = hết pin mất rồi; 충전할 수 있어요? = có thể sạc không?"},
-  {"id": "s2u7-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và xếp các từ thành câu.", "audio": "회의 시간이라서 휴대폰을 꺼 놓았어요.", "voice": "male", "words": ["회의", "시간이라서", "휴대폰을", "꺼", "놓았어요."], "translation": "Vì đang giờ họp nên tôi đã tắt sẵn điện thoại.", "explanation": "끄다 lược ㅡ → 꺼 놓았어요 (tắt và để nguyên như vậy)."},
-  {"id": "s2u7-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và xếp các từ thành câu.", "audio": "베트남 친구가 한국어를 아주 잘하네요.", "voice": "female", "words": ["베트남", "친구가", "한국어를", "아주", "잘하네요."], "translation": "Bạn người Việt nói tiếng Hàn giỏi quá nhỉ.", "explanation": "-네요 diễn tả điều người nói vừa trực tiếp nhận ra: 잘하다 → 잘하네요."}
+  {
+   "id": "s2u7-e1",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng điền vào chỗ trống.",
+   "sentence": "어머니와 ___ 휴대폰을 충전했어요.",
+   "sentenceVi": "Tôi đã sạc điện thoại để nói chuyện với mẹ.",
+   "options": [
+    "통화하러",
+    "통화하려고",
+    "통화하지만",
+    "통화하니까"
+   ],
+   "answer": 1,
+   "explanation": "Vế trước là ý định, vế sau là việc làm để thực hiện: V-(으)려고. -(으)러 chỉ đi với động từ di chuyển như 가다, 오다."
+  },
+  {
+   "id": "s2u7-e2",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng điền vào chỗ trống.",
+   "sentence": "영화를 ___ 전에 휴대폰을 끄세요.",
+   "sentenceVi": "Hãy tắt điện thoại trước khi xem phim.",
+   "options": [
+    "보기",
+    "보는",
+    "본",
+    "봤기"
+   ],
+   "answer": 0,
+   "explanation": "“Trước khi ...” là V-기 전에: 보다 → 보기 전에. Không chia thì trước 기."
+  },
+  {
+   "id": "s2u7-e3",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng điền vào chỗ trống.",
+   "sentence": "가: 지금 민수 씨가 없어요? 나: 네, 외출했어요. 제가 메시지를 ___.",
+   "sentenceVi": "A: Bây giờ Min-su không có ở đó ạ? B: Vâng, anh ấy ra ngoài rồi. Tôi sẽ chuyển lời nhắn cho.",
+   "options": [
+    "전하세요",
+    "전합시다",
+    "전했어요",
+    "전할게요"
+   ],
+   "answer": 3,
+   "explanation": "Hứa với người nghe “tôi sẽ ...”, chủ ngữ 제가: dùng -(으)ㄹ게요."
+  },
+  {
+   "id": "s2u7-e4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
+   "pairs": [
+    {
+     "ko": "전화를 잘못 걸다",
+     "vi": "gọi nhầm số"
+    },
+    {
+     "ko": "충전하다",
+     "vi": "sạc pin"
+    },
+    {
+     "ko": "전하다",
+     "vi": "chuyển lời"
+    },
+    {
+     "ko": "부재중 전화",
+     "vi": "cuộc gọi nhỡ"
+    },
+    {
+     "ko": "외출하다",
+     "vi": "đi ra ngoài"
+    }
+   ],
+   "explanation": "Phân biệt 전하다 (chuyển lời) với 전화하다 (gọi điện)."
+  },
+  {
+   "id": "s2u7-e5",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc tin nhắn và trả lời câu hỏi.",
+   "passage": "린 씨, 전화를 안 받아서 문자를 보내요. 내일 모임 장소는 학교 앞 식당이 아니고 서울역 건너편 식당이에요. 시간은 안 바꿨으니까 여섯 시까지 오세요. 식당에 도착하기 전에 저에게 전화해 주세요. 제가 밖으로 나갈게요.",
+   "passageVi": "Linh ơi, Linh không nghe máy nên mình nhắn tin. Chỗ gặp ngày mai không phải nhà hàng trước trường mà là nhà hàng đối diện ga Seoul. Giờ thì không đổi nên Linh đến trước sáu giờ nhé. Trước khi đến nhà hàng, gọi điện cho mình nhé. Mình sẽ ra ngoài đón.",
+   "question": "이 사람은 왜 문자를 보냈어요? (Vì sao người này nhắn tin?)",
+   "options": [
+    "모임을 취소하려고",
+    "모임 장소를 알려 주려고",
+    "약속 시간을 바꾸려고",
+    "식당 전화번호를 물어보려고"
+   ],
+   "answer": 1,
+   "explanation": "Tin nhắn báo chỗ gặp là nhà hàng đối diện ga Seoul, không phải nhà hàng trước trường. Giờ hẹn thì không đổi (시간은 안 바꿨으니까)."
+  },
+  {
+   "id": "s2u7-e6",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
+   "passage": "저는 수업을 듣기 전에 휴대폰을 진동으로 해요. 오늘 수업 후에 휴대폰을 봤어요. 어머니의 부재중 전화가 세 통 있었어요. 그래서 어머니께 전화를 걸었지만 통화 중이셨어요. 저는 음성 메시지를 남겼어요.",
+   "passageVi": "Trước khi vào học tôi để điện thoại ở chế độ rung. Hôm nay sau giờ học tôi đã xem điện thoại. Có ba cuộc gọi nhỡ của mẹ. Vì vậy tôi gọi cho mẹ nhưng mẹ đang bận máy. Tôi đã để lại tin nhắn thoại.",
+   "question": "이 사람은 수업 후에 무엇을 했어요?",
+   "options": [
+    "음성 메시지를 남겼어요.",
+    "어머니와 통화했어요.",
+    "휴대폰을 진동으로 했어요.",
+    "휴대폰을 충전했어요."
+   ],
+   "answer": 0,
+   "explanation": "Mẹ đang bận máy (통화 중) nên người viết để lại tin nhắn thoại. Để chế độ rung là việc làm trước giờ học."
+  },
+  {
+   "id": "s2u7-e7",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và chọn: vì sao chưa gặp được trưởng phòng?",
+   "audio": "과장님은 지금 통화 중이십니다. 조금 후에 다시 걸어 주세요.",
+   "voice": "male",
+   "options": [
+    "Trưởng phòng đã ra ngoài",
+    "Trưởng phòng đang họp",
+    "Trưởng phòng hôm nay nghỉ làm",
+    "Trưởng phòng đang nghe điện thoại"
+   ],
+   "answer": 3,
+   "explanation": "통화 중 = đang có cuộc gọi. Người nói nhờ gọi lại sau một lát (조금 후에 다시 걸어 주세요)."
+  },
+  {
+   "id": "s2u7-e8",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và chọn điều người nói phải làm.",
+   "audio": "배터리가 없어요. 전화하기 전에 휴대폰을 충전해야 해요.",
+   "voice": "female",
+   "options": [
+    "Gọi điện trước rồi mới sạc pin",
+    "Sạc pin trước rồi mới gọi điện",
+    "Mua điện thoại mới rồi gọi điện"
+   ],
+   "answer": 1,
+   "explanation": "전화하기 전에 = trước khi gọi điện; 충전해야 해요 = phải sạc pin. Vậy sạc pin là việc làm trước."
+  },
+  {
+   "id": "s2u7-e9",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và xếp các từ thành câu.",
+   "audio": "약속 시간을 확인하려고 전화했어요.",
+   "voice": "male",
+   "words": [
+    "약속",
+    "시간을",
+    "확인하려고",
+    "전화했어요."
+   ],
+   "translation": "Tôi gọi điện để xác nhận giờ hẹn.",
+   "explanation": "확인하다 → 확인하려고 (để xác nhận), rồi đến việc đã làm: 전화했어요."
+  },
+  {
+   "id": "s2u7-e10",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và xếp các từ thành câu.",
+   "audio": "회의가 끝나면 제가 다시 전화할게요.",
+   "voice": "female",
+   "words": [
+    "회의가",
+    "끝나면",
+    "제가",
+    "다시",
+    "전화할게요."
+   ],
+   "translation": "Họp xong tôi sẽ gọi lại.",
+   "explanation": "회의가 끝나면 = khi họp xong; 전화할게요 = lời hứa của người nói."
+  }
  ]
 }

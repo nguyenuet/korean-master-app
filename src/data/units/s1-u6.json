@@ -1,110 +1,38 @@
 {
  "vocab": [
-  {"ko":"지금","vi":"bây giờ","roman":"jigeum","note":"Không đi với 에: nói 지금, không nói 지금에.","example":"지금 몇 시예요?","exampleVi":"Bây giờ là mấy giờ?"},
-  {"ko":"시","vi":"giờ (đơn vị giờ trên đồng hồ)","roman":"si","note":"Đi với số thuần Hàn: 한 시, 두 시, 세 시...","example":"지금 네 시예요.","exampleVi":"Bây giờ là 4 giờ."},
-  {"ko":"분","vi":"phút","roman":"bun","note":"Đi với số Hán Hàn: 오 분, 십 분 [십뿐].","example":"지금 두 시 십 분이에요.","exampleVi":"Bây giờ là 2 giờ 10 phút."},
-  {"ko":"반","vi":"rưỡi, một nửa","roman":"ban","note":"Gốc Hán: 半 (bán). 시 반 = ... giờ rưỡi.","example":"저는 여섯 시 반에 일어나요.","exampleVi":"Tôi thức dậy lúc 6 giờ rưỡi."},
-  {"ko":"오전","vi":"buổi sáng (trước 12 giờ trưa), AM","roman":"ojeon","note":"Gốc Hán: 午前 (ngọ tiền). Đặt trước giờ: 오전 열 시.","example":"오전 열 시에 은행에 가요.","exampleVi":"10 giờ sáng tôi đến ngân hàng."},
-  {"ko":"오후","vi":"buổi chiều (sau 12 giờ trưa), PM","roman":"ohu","note":"Gốc Hán: 午後 (ngọ hậu).","example":"오후에 도서관에 가요.","exampleVi":"Buổi chiều tôi đến thư viện."},
-  {"ko":"점심","vi":"bữa trưa; buổi trưa","roman":"jeomsim","note":"Gốc Hán: 點心 (điểm tâm), nhưng trong tiếng Hàn là bữa trưa.","example":"열두 시에 점심을 먹어요.","exampleVi":"Tôi ăn trưa lúc 12 giờ."},
-  {"ko":"밤","vi":"ban đêm, buổi đêm","roman":"bam","example":"밤 열한 시에 자요.","exampleVi":"Tôi ngủ lúc 11 giờ đêm."},
-  {"ko":"보통","vi":"thường, thông thường","roman":"botong","note":"Gốc Hán: 普通 (phổ thông).","example":"저는 보통 일곱 시에 일어나요.","exampleVi":"Tôi thường thức dậy lúc 7 giờ."},
-  {"ko":"수업","vi":"giờ học, buổi học","roman":"sueop","note":"수업이 [수어비], 수업을 [수어블] – nối âm.","example":"오늘 수업이 있어요.","exampleVi":"Hôm nay tôi có giờ học."},
-  {"ko":"숙제","vi":"bài tập về nhà","roman":"sukje","note":"[숙쩨] – căng âm hóa. Đi với 하다: 숙제를 하다.","example":"저녁에 숙제를 해요.","exampleVi":"Buổi tối tôi làm bài tập."},
-  {"ko":"회사","vi":"công ty","roman":"hoesa","note":"Gốc Hán: 會社 (hội xã). 회사원 = nhân viên công ty.","example":"여덟 시에 회사에 가요.","exampleVi":"Tôi đi làm (đến công ty) lúc 8 giờ."},
-  {"ko":"일하다","vi":"làm việc","roman":"ilhada","note":"Dạng 해요: 일해요. Phủ định: 일 안 해요.","example":"오후 여섯 시까지 일해요.","exampleVi":"Tôi làm việc đến 6 giờ chiều."},
-  {"ko":"쉬다","vi":"nghỉ, nghỉ ngơi","roman":"swida","note":"Dạng 어요: 쉬어요 (không rút gọn).","example":"저는 오후에 집에 가요. 그리고 쉬어요.","exampleVi":"Buổi chiều tôi về nhà. Và nghỉ ngơi."},
-  {"ko":"시작하다","vi":"bắt đầu","roman":"sijakada","note":"[시자카다] – ㄱ + ㅎ bật hơi thành ㅋ.","example":"수업은 아홉 시에 시작해요.","exampleVi":"Giờ học bắt đầu lúc 9 giờ."},
-  {"ko":"끝나다","vi":"kết thúc, xong, tan","roman":"kkeunnada","note":"[끈나다] – biến âm mũi. Dạng 아요: 끝나요.","example":"수업은 열두 시에 끝나요.","exampleVi":"Giờ học kết thúc lúc 12 giờ."}
+  {"ko": "주말", "vi": "cuối tuần", "roman": "jumal", "note": "Gốc Hán: 週末 (chu mạt). Đi với 에: 주말에.", "example": "주말에 뭐 해요?", "exampleVi": "Cuối tuần bạn làm gì?"},
+  {"ko": "공원", "vi": "công viên", "roman": "gongwon", "note": "Gốc Hán: 公園 (công viên).", "example": "공원에서 운동해요.", "exampleVi": "Tôi tập thể dục ở công viên."},
+  {"ko": "영화관", "vi": "rạp chiếu phim", "roman": "yeonghwagwan", "note": "영화 (phim) + 관 (館, quán).", "example": "영화관에서 영화를 봤어요.", "exampleVi": "Tôi đã xem phim ở rạp."},
+  {"ko": "카페", "vi": "quán cà phê", "roman": "kape", "example": "카페에서 커피를 마셔요.", "exampleVi": "Tôi uống cà phê ở quán."},
+  {"ko": "사진", "vi": "ảnh, bức ảnh", "roman": "sajin", "example": "이것은 제 사진이에요.", "exampleVi": "Đây là ảnh của tôi."},
+  {"ko": "찍다", "vi": "chụp (ảnh)", "roman": "jjikda", "note": "[찍따]. Dạng 어요: 찍어요 [찌거요].", "example": "공원에서 사진을 찍었어요.", "exampleVi": "Tôi đã chụp ảnh ở công viên."},
+  {"ko": "놀다", "vi": "chơi", "roman": "nolda", "note": "Quá khứ: 놀았어요 [노라써요].", "example": "토요일에 친구하고 놀았어요.", "exampleVi": "Thứ Bảy tôi đã đi chơi với bạn."},
+  {"ko": "청소하다", "vi": "dọn dẹp, quét dọn", "roman": "cheongsohada", "example": "일요일에 집을 청소했어요.", "exampleVi": "Chủ nhật tôi đã dọn nhà."},
+  {"ko": "빨래하다", "vi": "giặt đồ", "roman": "ppallaehada", "example": "오전에 빨래했어요.", "exampleVi": "Buổi sáng tôi đã giặt đồ."},
+  {"ko": "요리하다", "vi": "nấu ăn", "roman": "yorihada", "note": "Gốc Hán: 料理 (liệu lý).", "example": "집에서 요리했어요.", "exampleVi": "Tôi đã nấu ăn ở nhà."},
+  {"ko": "쇼핑하다", "vi": "mua sắm", "roman": "syopinghada", "example": "친구하고 같이 쇼핑했어요.", "exampleVi": "Tôi đã đi mua sắm cùng bạn."},
+  {"ko": "산책하다", "vi": "đi dạo", "roman": "sanchaekada", "note": "[산채카다] – ㄱ + ㅎ bật hơi thành ㅋ.", "example": "저녁에 공원에서 산책해요.", "exampleVi": "Buổi tối tôi đi dạo ở công viên."},
+  {"ko": "재미있다", "vi": "thú vị, hay, vui", "roman": "jaemiitda", "note": "[재미읻따]. Trái nghĩa: 재미없다.", "example": "영화가 재미있었어요.", "exampleVi": "Bộ phim đã rất hay."},
+  {"ko": "콘서트", "vi": "buổi hòa nhạc, concert", "roman": "konseoteu", "example": "토요일에 콘서트에 갔어요.", "exampleVi": "Thứ Bảy tôi đã đi xem concert."},
+  {"ko": "등산하다", "vi": "leo núi", "roman": "deungsanhada", "note": "등산 = đăng sơn (登山).", "example": "일요일에 아버지하고 등산했어요.", "exampleVi": "Chủ nhật tôi đã leo núi với bố."},
+  {"ko": "혼자", "vi": "một mình", "roman": "honja", "note": "Không cần tiểu từ: 혼자 가요.", "example": "어제 혼자 영화를 봤어요.", "exampleVi": "Hôm qua tôi đã xem phim một mình."}
  ],
  "grammar": [
-  {
-   "pattern":"Nói giờ và phút: N시 N분",
-   "meaning":"... giờ ... phút",
-   "explanation":"Khi nói giờ, tiếng Hàn dùng hai hệ số: giờ (시) đi với số thuần Hàn, còn phút (분) đi với số Hán Hàn. Các số 하나, 둘, 셋, 넷 đổi thành 한, 두, 세, 네 khi đứng trước 시; 11 giờ là 열한 시, 12 giờ là 열두 시. “Rưỡi” (30 phút) nói là 반 hoặc 삼십 분. Muốn nói rõ sáng hay chiều, đặt 오전, 오후, 아침, 밤... trước giờ. Để nói “vào lúc mấy giờ”, gắn 에 một lần ở cuối cả cụm: 일곱 시 반에. Câu hỏi giờ là 지금 몇 시예요? và 몇 시에 ...?",
-   "rules":[
-    {"condition":"Giờ: số thuần Hàn","form":"한/두/세/네/다섯/여섯/일곱/여덟/아홉/열/열한/열두 + 시","sample":"1시 → 한 시, 5시 → 다섯 시, 12시 → 열두 시"},
-    {"condition":"Phút: số Hán Hàn","form":"오/십/이십/삼십... + 분","sample":"5분 → 오 분, 15분 → 십오 분, 40분 → 사십 분"},
-    {"condition":"30 phút","form":"N시 반 = N시 삼십 분","sample":"3:30 → 세 시 반 / 세 시 삼십 분"},
-    {"condition":"Nói hành động diễn ra lúc mấy giờ","form":"N시 N분 + 에","sample":"오전 여덟 시 십 분에 가요."}
-   ],
-   "mistakes":[
-    "Dùng số Hán Hàn cho giờ: ❌ 삼 시 → ✅ 세 시 (giờ dùng số thuần Hàn).",
-    "Quên đổi dạng số trước 시: ❌ 둘 시 → ✅ 두 시.",
-    "Đặt 에 nhiều lần: ❌ 일곱 시에 반에 일어나요 → ✅ 일곱 시 반에 일어나요 (에 chỉ đứng ở cuối cụm thời gian)."
-   ],
-   "examples":[
-    {"ko":"지금 몇 시예요? 열 시 이십 분이에요.","vi":"Bây giờ là mấy giờ? 10 giờ 20 phút."},
-    {"ko":"저는 아침 여섯 시 반에 일어나요.","vi":"Tôi thức dậy lúc 6 giờ rưỡi sáng."},
-    {"ko":"수업은 몇 시에 끝나요?","vi":"Giờ học kết thúc lúc mấy giờ?"}
-   ]
-  },
-  {
-   "pattern":"N부터 N까지",
-   "meaning":"Từ ... đến ... (thời gian)",
-   "explanation":"부터 gắn sau danh từ chỉ thời điểm bắt đầu, 까지 gắn sau thời điểm kết thúc. Hai tiểu từ này không đổi dù danh từ có patchim hay không. Có thể dùng cả cặp hoặc chỉ dùng một trong hai: 아홉 시부터 일해요 (làm từ 9 giờ), 열 시까지 공부해요 (học đến 10 giờ). Cụm này nói về cả khoảng thời gian, khác với 에 chỉ một thời điểm: 아홉 시에 시작해요 (bắt đầu lúc 9 giờ).",
-   "rules":[
-    {"condition":"Điểm bắt đầu","form":"N + 부터","sample":"아침 → 아침부터, 두 시 → 두 시부터"},
-    {"condition":"Điểm kết thúc","form":"N + 까지","sample":"밤 → 밤까지, 다섯 시 → 다섯 시까지"},
-    {"condition":"Cả khoảng thời gian","form":"N부터 N까지","sample":"오전 아홉 시부터 오후 여섯 시까지"}
-   ],
-   "mistakes":[
-    "Đặt tiểu từ trước danh từ theo tiếng Việt: ❌ 부터 아홉 시 까지 열 시 → ✅ 아홉 시부터 열 시까지.",
-    "Thêm 에 sau 까지: ❌ 여섯 시까지에 일해요 → ✅ 여섯 시까지 일해요.",
-    "Viết cách tiểu từ: ❌ 두 시 부터 → ✅ 두 시부터 (부터, 까지 viết liền với danh từ)."
-   ],
-   "examples":[
-    {"ko":"아홉 시부터 열두 시까지 수업이 있어요.","vi":"Tôi có giờ học từ 9 giờ đến 12 giờ."},
-    {"ko":"점심시간은 몇 시부터 몇 시까지예요?","vi":"Giờ nghỉ trưa từ mấy giờ đến mấy giờ?"},
-    {"ko":"저는 밤 열 시까지 숙제를 해요.","vi":"Tôi làm bài tập đến 10 giờ đêm."}
-   ]
-  },
-  {
-   "pattern":"안 + V/A",
-   "meaning":"Không ... (phủ định)",
-   "explanation":"안 đứng ngay trước động từ, tính từ để phủ định: 가요 → 안 가요. Nó diễn tả việc không làm (do ý muốn hoặc do thói quen) hay một trạng thái không đúng. Với động từ dạng “danh từ + 하다” như 공부하다, 일하다, 안 chen vào giữa danh từ và 하다: 공부 안 해요. Không dùng 안 cho 있다 và danh từ + 이다, vì hai loại này có dạng phủ định riêng là 없다 và 이/가 아니다.",
-   "rules":[
-    {"condition":"Động từ, tính từ thường","form":"안 + V/A","sample":"먹어요 → 안 먹어요, 비싸요 → 안 비싸요"},
-    {"condition":"Động từ dạng N + 하다","form":"N + 안 + 하다","sample":"운동해요 → 운동 안 해요, 숙제를 해요 → 숙제를 안 해요"},
-    {"condition":"Từ có dạng phủ định riêng","form":"있다 → 없다, 이다 → 아니다","sample":"수업이 있어요 → 수업이 없어요"}
-   ],
-   "mistakes":[
-    "Đặt 안 trước cả cụm N하다: ❌ 안 공부해요 → ✅ 공부 안 해요.",
-    "Dùng 안 với 있다: ❌ 시간이 안 있어요 → ✅ 시간이 없어요.",
-    "Đặt 안 sau động từ: ❌ 먹어요 안 → ✅ 안 먹어요."
-   ],
-   "examples":[
-    {"ko":"저는 아침을 안 먹어요.","vi":"Tôi không ăn sáng."},
-    {"ko":"오늘 회사에 안 가요.","vi":"Hôm nay tôi không đi làm."},
-    {"ko":"밤에 일 안 해요.","vi":"Ban đêm tôi không làm việc."}
-   ]
-  }
+  {"pattern": "V/A-았/었어요", "meaning": "Đã ... (thì quá khứ)", "explanation": "Đuôi -았/었어요 diễn tả hành động đã xảy ra hoặc trạng thái trong quá khứ. Cách chọn giống hệt -아요/어요: nguyên âm cuối thân từ là ㅏ, ㅗ thì dùng -았어요, còn lại dùng -었어요, và 하다 thành 했어요. Mẹo: lấy dạng -아요/어요, bỏ 요, thêm patchim ㅆ rồi + 어요 (가요 → 갔어요, 마셔요 → 마셨어요). Danh từ + 이다 thành 이었어요 (có patchim) hoặc 였어요 (không có patchim). Dạng trang trọng là -았/었습니다. Phủ định vẫn đặt 안 trước động từ: 안 갔어요. Từ chỉ thời gian hay đi cùng: 어제, 지난주, 주말.", "rules": [{"condition": "Nguyên âm cuối là ㅏ, ㅗ", "form": "V/A + 았어요", "sample": "가다 → 갔어요, 보다 → 봤어요, 놀다 → 놀았어요"}, {"condition": "Nguyên âm cuối khác ㅏ, ㅗ", "form": "V/A + 었어요", "sample": "먹다 → 먹었어요, 마시다 → 마셨어요, 배우다 → 배웠어요"}, {"condition": "Từ có đuôi 하다", "form": "하다 → 했어요", "sample": "공부하다 → 공부했어요, 청소하다 → 청소했어요"}, {"condition": "Danh từ + 이다", "form": "N이었어요 / N였어요", "sample": "학생 → 학생이었어요, 의사 → 의사였어요"}], "mistakes": ["Dùng hiện tại cho việc đã xong: ❌ 어제 영화를 봐요 → ✅ 어제 영화를 봤어요 (có 어제 thì động từ phải chia quá khứ).", "Chia sau ㅆ bằng 아요: ❌ 갔아요 → ✅ 갔어요 (sau 았/었 luôn là 어요).", "Không rút gọn: ❌ 공부하았어요 → ✅ 공부했어요."], "examples": [{"ko": "어제 도서관에 갔어요.", "vi": "Hôm qua tôi đã đến thư viện."}, {"ko": "아침에 빵을 안 먹었어요.", "vi": "Buổi sáng tôi đã không ăn bánh mì."}, {"ko": "주말에 뭐 했어요?", "vi": "Cuối tuần bạn đã làm gì?"}]},
+  {"pattern": "N하고", "meaning": "Và; với, cùng với", "explanation": "하고 nối hai danh từ, nghĩa là “và”: 빵하고 우유. Khi đứng sau người cùng làm việc gì, nó nghĩa là “với, cùng với” và hay đi kèm 같이: 친구하고 같이 가요. Nghĩa giống 와/과 ở bài 4, nhưng 와/과 hay dùng khi viết và nói trang trọng, còn 하고 dùng nhiều trong lời nói hằng ngày. 하고 không đổi theo patchim. Nó chỉ nối danh từ; muốn nối hai câu thì dùng 그리고.", "rules": [{"condition": "Danh từ có patchim", "form": "N + 하고", "sample": "빵 → 빵하고 우유, 선생님 → 선생님하고"}, {"condition": "Danh từ không có patchim", "form": "N + 하고", "sample": "커피 → 커피하고 물, 친구 → 친구하고"}, {"condition": "Cùng làm với ai", "form": "người + 하고 (같이) + V", "sample": "친구하고 같이 놀았어요"}], "mistakes": ["Dùng 하고 để nối hai câu: ❌ 청소했어요 하고 빨래했어요 → ✅ 청소했어요. 그리고 빨래했어요.", "Đặt 같이 trước 하고: ❌ 친구 같이하고 갔어요 → ✅ 친구하고 같이 갔어요.", "Thêm 를 cho người đi cùng: ❌ 친구하고를 산책했어요 → ✅ 친구하고 산책했어요."], "examples": [{"ko": "카페에서 커피하고 빵을 먹었어요.", "vi": "Tôi đã ăn bánh mì và uống cà phê ở quán."}, {"ko": "일요일에 친구하고 같이 영화를 봤어요.", "vi": "Chủ nhật tôi đã xem phim cùng bạn."}, {"ko": "누구하고 쇼핑했어요?", "vi": "Bạn đã đi mua sắm với ai?"}]},
+  {"pattern": "V-(으)ㅂ시다", "meaning": "Chúng ta hãy ... (rủ, đề nghị)", "explanation": "Dùng để đề nghị người nghe cùng làm một việc, nghĩa là “chúng ta hãy ...”. Câu hay đi với 우리 và 같이. Mẫu này dùng với bạn bè, đồng nghiệp ngang hàng hoặc khi nói với một nhóm. Không dùng với thầy cô, người lớn tuổi hay cấp trên vì nghe thiếu lễ phép. Nó chỉ đi với động từ và không chia quá khứ. Động từ có patchim ㄹ như 놀다 chia hơi khác, sẽ học ở bài 10.", "rules": [{"condition": "Thân động từ không có patchim", "form": "V + ㅂ시다", "sample": "가다 → 갑시다, 산책하다 → 산책합시다"}, {"condition": "Thân động từ có patchim", "form": "V + 읍시다", "sample": "먹다 → 먹읍시다, 찍다 → 찍읍시다"}], "mistakes": ["Nhầm với -습니다: ❌ 먹습시다 → ✅ 먹읍시다 (có patchim thì thêm 읍시다).", "Thiếu 으 sau patchim: ❌ 사진을 찍시다 → ✅ 사진을 찍읍시다.", "Dùng với người trên: không nói 갑시다 với thầy cô; chỉ dùng với bạn bè, người ngang hàng."], "examples": [{"ko": "우리 같이 등산합시다.", "vi": "Chúng ta cùng đi leo núi đi."}, {"ko": "공원에서 사진을 찍읍시다.", "vi": "Chúng ta chụp ảnh ở công viên đi."}, {"ko": "토요일에 카페에서 만납시다.", "vi": "Thứ Bảy chúng ta gặp nhau ở quán cà phê nhé."}]}
  ],
- "dialogue": {
-  "title":"Một ngày của bạn thế nào?",
-  "context":"Hôm nay Minsu được nghỉ làm. Anh gặp Lan ở thư viện và hai người hỏi nhau về lịch sinh hoạt hằng ngày.",
-  "speakers":{"A":{"name":"Lan","nameKo":"란","gender":"female"},"B":{"name":"Minsu","nameKo":"민수","gender":"male"}},
-  "lines":[
-   {"speaker":"A","ko":"민수 씨, 지금 몇 시예요?","vi":"Anh Minsu, bây giờ là mấy giờ?"},
-   {"speaker":"B","ko":"두 시 반이에요. 오늘 오후에 수업이 있어요?","vi":"2 giờ rưỡi. Chiều nay chị có giờ học à?"},
-   {"speaker":"A","ko":"네, 세 시부터 다섯 시까지 수업이 있어요.","vi":"Vâng, tôi có giờ học từ 3 giờ đến 5 giờ."},
-   {"speaker":"B","ko":"오전에 수업이 없어요?","vi":"Buổi sáng chị không có giờ học à?"},
-   {"speaker":"A","ko":"네, 오전에 학교에 안 가요. 민수 씨는 보통 몇 시에 일어나요?","vi":"Vâng, buổi sáng tôi không đến trường. Anh Minsu thường dậy lúc mấy giờ?"},
-   {"speaker":"B","ko":"저는 여섯 시 반에 일어나요. 여덟 시 이십 분에 회사에 가요.","vi":"Tôi dậy lúc 6 giờ rưỡi. 8 giờ 20 phút tôi đi làm."},
-   {"speaker":"A","ko":"회사는 몇 시에 끝나요?","vi":"Công ty tan làm lúc mấy giờ?"},
-   {"speaker":"B","ko":"오후 여섯 시에 끝나요. 밤에 일 안 해요. 보통 쉬어요.","vi":"6 giờ chiều là tan. Ban đêm tôi không làm việc. Tôi thường nghỉ ngơi."}
-  ]
- },
+ "dialogue": {"title": "Cuối tuần bạn đã làm gì?", "context": "Sáng thứ Hai ở lớp tiếng Hàn, Jiyeon và Nam kể cho nhau nghe chuyện cuối tuần.", "speakers": {"A": {"name": "Jiyeon", "nameKo": "지연", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}}, "lines": [{"speaker": "A", "ko": "남 씨, 주말에 뭐 했어요?", "vi": "Nam ơi, cuối tuần cậu đã làm gì?"}, {"speaker": "B", "ko": "토요일에 친구하고 같이 영화관에 갔어요. 영화가 아주 재미있었어요.", "vi": "Thứ Bảy tớ đã đến rạp phim cùng bạn. Phim hay lắm."}, {"speaker": "A", "ko": "일요일에는 뭐 했어요?", "vi": "Thế còn Chủ nhật cậu làm gì?"}, {"speaker": "B", "ko": "집에서 청소했어요. 그리고 빨래했어요. 지연 씨는 뭐 했어요?", "vi": "Tớ dọn dẹp ở nhà. Rồi tớ giặt đồ. Jiyeon đã làm gì?"}, {"speaker": "A", "ko": "저는 혼자 공원에서 산책했어요. 그리고 사진을 찍었어요.", "vi": "Tớ đi dạo một mình ở công viên. Rồi tớ chụp ảnh."}, {"speaker": "B", "ko": "와, 좋아요! 이번 주 토요일에 우리 같이 산책합시다.", "vi": "Ôi, thích thế! Thứ Bảy tuần này mình cùng đi dạo đi."}, {"speaker": "A", "ko": "네, 좋아요. 공원에서 만납시다.", "vi": "Ừ, được đấy. Mình gặp nhau ở công viên nhé."}, {"speaker": "B", "ko": "그리고 카페에서 커피하고 빵을 먹읍시다.", "vi": "Rồi mình uống cà phê và ăn bánh mì ở quán nhé."}]},
  "exercises": [
-  {"id":"s1u6-e1","type":"fill","skill":"reading","prompt":"Chọn số đúng để nói giờ.","sentence":"지금 ___ 시예요.","sentenceVi":"Bây giờ là 3 giờ.","options":["삼","세","셋"],"answer":1,"explanation":"Giờ (시) đi với số thuần Hàn, và 셋 đổi thành 세 khi đứng trước đơn vị → 세 시."},
-  {"id":"s1u6-e2","type":"fill","skill":"reading","prompt":"Chọn tiểu từ đúng để điền vào chỗ trống.","sentence":"저는 아홉 시부터 여섯 시___ 일해요.","sentenceVi":"Tôi làm việc từ 9 giờ đến 6 giờ.","options":["까지","에","부터"],"answer":0,"explanation":"“Từ ... đến ...” là N부터 N까지. Thời điểm kết thúc đi với 까지 → 여섯 시까지."},
-  {"id":"s1u6-e3","type":"fill","skill":"reading","prompt":"Chọn dạng phủ định đúng.","sentence":"저는 아침에 커피를 ___.","sentenceVi":"Buổi sáng tôi không uống cà phê.","options":["마셔요","마셔요 안","안 마셔요","안 마시다"],"answer":2,"explanation":"안 đứng ngay trước động từ đã chia → 안 마셔요."},
-  {"id":"s1u6-e4","type":"match","skill":"reading","prompt":"Nối giờ tiếng Hàn với giờ tương ứng.","pairs":[{"ko":"오전 일곱 시","vi":"7 giờ sáng"},{"ko":"열 시 십 분","vi":"10 giờ 10 phút"},{"ko":"한 시 오 분","vi":"1 giờ 5 phút"},{"ko":"열두 시 반","vi":"12 giờ rưỡi"},{"ko":"열한 시 이십 분","vi":"11 giờ 20 phút"}],"explanation":"Giờ dùng số thuần Hàn (일곱, 열, 한, 열두, 열한), phút dùng số Hán Hàn (십, 오, 이십); 반 là 30 phút."},
-  {"id":"s1u6-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"저는 회사원이에요. 아침 일곱 시에 일어나요. 오전 아홉 시부터 오후 여섯 시까지 일해요. 저녁에 운동해요. 밤 열한 시에 자요.","passageVi":"Tôi là nhân viên công ty. Tôi thức dậy lúc 7 giờ sáng. Tôi làm việc từ 9 giờ sáng đến 6 giờ chiều. Buổi tối tôi tập thể dục. 11 giờ đêm tôi đi ngủ.","question":"Người này làm gì sau khi tan làm, vào buổi tối?","options":["Làm bài tập","Tập thể dục","Gặp bạn","Đọc sách"],"answer":1,"explanation":"“저녁에 운동해요.” → Buổi tối người này tập thể dục."},
-  {"id":"s1u6-e6","type":"reading","skill":"reading","prompt":"Đọc tin nhắn và trả lời câu hỏi.","passage":"민수 씨, 저는 오늘 학교에 안 가요. 수업이 없어요. 오전에 집에 있어요. 오후 두 시에 도서관에 가요. 다섯 시까지 숙제를 해요.","passageVi":"Anh Minsu, hôm nay tôi không đến trường. Tôi không có giờ học. Buổi sáng tôi ở nhà. 2 giờ chiều tôi đến thư viện. Tôi làm bài tập đến 5 giờ.","question":"Lúc 4 giờ chiều, người viết làm gì?","options":["Học ở lớp","Nghỉ ở nhà","Ăn trưa","Làm bài tập ở thư viện"],"answer":3,"explanation":"Người viết đến thư viện lúc 2 giờ và làm bài tập đến 5 giờ (다섯 시까지 숙제를 해요), nên lúc 4 giờ đang làm bài ở thư viện."},
-  {"id":"s1u6-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn giờ bạn nghe được.","audio":"지금 네 시 십오 분이에요.","voice":"female","options":["4:15","3:15","4:50","5:10"],"answer":0,"explanation":"네 시 = 4 giờ, 십오 분 = 15 phút. Chú ý 십오 (15) khác 오십 (50)."},
-  {"id":"s1u6-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn câu đúng: Giờ học diễn ra khi nào?","audio":"오늘 수업은 한 시부터 세 시 반까지예요.","voice":"male","options":["Từ 1 giờ đến 3 giờ","Từ 1 giờ đến 3 giờ rưỡi","Từ 2 giờ đến 3 giờ rưỡi","Từ 1 giờ rưỡi đến 4 giờ"],"answer":1,"explanation":"한 시부터 = từ 1 giờ, 세 시 반까지 = đến 3 giờ rưỡi."},
-  {"id":"s1u6-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 밤에 공부 안 해요","voice":"female","words":["저는","밤에","공부","안","해요"],"translation":"Ban đêm tôi không học bài.","explanation":"공부하다 là động từ dạng N + 하다 nên 안 chen vào giữa: 공부 안 해요."},
-  {"id":"s1u6-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 보통 여섯 시 반에 일어나요","voice":"male","words":["저는","보통","여섯","시","반에","일어나요"],"translation":"Tôi thường thức dậy lúc 6 giờ rưỡi.","explanation":"Cụm giờ là 여섯 시 반, tiểu từ 에 gắn một lần ở cuối cụm; động từ đứng cuối câu."}
+  {"id": "s1u6-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng của động từ.", "sentence": "어제 카페에서 커피를 ___.", "sentenceVi": "Hôm qua tôi đã uống cà phê ở quán.", "options": ["마셔요", "마셨아요", "마셨어요", "마십시다"], "answer": 2, "explanation": "어제 (hôm qua) cần thì quá khứ. 마시다 + 었어요 → 마셨어요; sau ㅆ luôn là 어요."},
+  {"id": "s1u6-e2", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "토요일에 친구___ 같이 콘서트에 갔어요.", "sentenceVi": "Thứ Bảy tôi đã đi xem concert cùng bạn.", "options": ["를", "하고", "에서"], "answer": 1, "explanation": "“Cùng với ai” là người + 하고 (같이). 를 đánh dấu tân ngữ, 에서 đi với nơi chốn."},
+  {"id": "s1u6-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để rủ bạn.", "sentence": "가: 우리 같이 점심을 ___. 나: 네, 좋아요.", "sentenceVi": "A: Chúng ta cùng ăn trưa đi. B: Ừ, được đấy.", "options": ["먹습시다", "먹었어요", "먹시다", "먹읍시다"], "answer": 3, "explanation": "Rủ cùng làm dùng -(으)ㅂ시다. 먹다 có patchim → 먹읍시다."},
+  {"id": "s1u6-e4", "type": "match", "skill": "reading", "prompt": "Nối động từ quá khứ với nghĩa tiếng Việt.", "pairs": [{"ko": "청소했어요", "vi": "đã dọn dẹp"}, {"ko": "찍었어요", "vi": "đã chụp (ảnh)"}, {"ko": "놀았어요", "vi": "đã chơi"}, {"ko": "등산했어요", "vi": "đã leo núi"}, {"ko": "빨래했어요", "vi": "đã giặt đồ"}], "explanation": "청소하다 → 청소했어요, 찍다 → 찍었어요, 놀다 → 놀았어요, 등산하다 → 등산했어요, 빨래하다 → 빨래했어요."},
+  {"id": "s1u6-e5", "type": "reading", "skill": "reading", "prompt": "Đọc nhật ký và trả lời câu hỏi.", "passage": "토요일에 친구를 만났어요. 식당에서 같이 점심을 먹었어요. 그리고 공원에 갔어요. 공원에서 사진을 찍었어요. 아주 재미있었어요.", "passageVi": "Thứ Bảy tôi đã gặp bạn. Chúng tôi cùng ăn trưa ở nhà hàng. Rồi chúng tôi đến công viên. Chúng tôi chụp ảnh ở công viên. Rất vui.", "question": "Người viết đã làm gì ở công viên?", "options": ["Ăn trưa", "Đi mua sắm", "Uống cà phê", "Chụp ảnh"], "answer": 3, "explanation": "“공원에서 사진을 찍었어요.” → Ở công viên họ chụp ảnh. Bữa trưa là ở nhà hàng (식당에서)."},
+  {"id": "s1u6-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "저는 토요일에 회사에서 일했어요. 일요일에는 회사에 안 갔어요. 오전에 혼자 집을 청소했어요. 저녁에는 친구하고 요리했어요. 아주 재미있었어요.", "passageVi": "Thứ Bảy tôi đã làm việc ở công ty. Chủ nhật tôi không đến công ty. Buổi sáng tôi dọn nhà một mình. Buổi tối tôi nấu ăn với bạn. Rất vui.", "question": "Điều nào đúng với đoạn văn?", "options": ["Thứ Bảy người này nghỉ ở nhà", "Chủ nhật người này đến công ty", "Người này nấu ăn cùng bạn", "Người này dọn nhà cùng bạn"], "answer": 2, "explanation": "“친구하고 요리했어요.” → Nấu ăn cùng bạn. Còn dọn nhà thì làm một mình (혼자)."},
+  {"id": "s1u6-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn câu đúng: Người nói đã gặp bạn ở đâu?", "audio": "어제 카페에서 친구를 만났어요. 그리고 같이 공원에 갔어요.", "voice": "female", "options": ["Ở công viên", "Ở quán cà phê", "Ở rạp chiếu phim", "Ở nhà"], "answer": 1, "explanation": "“카페에서 친구를 만났어요” = gặp bạn ở quán cà phê; sau đó hai người mới cùng đến công viên."},
+  {"id": "s1u6-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.", "audio": "일요일에 뭐 했어요?", "voice": "male", "options": ["혼자 등산했어요.", "영화관에 있어요.", "내일 쇼핑해요.", "네, 일요일이에요."], "answer": 0, "explanation": "뭐 했어요? hỏi “đã làm gì”, nên trả lời bằng một hành động ở quá khứ: 혼자 등산했어요 (Tôi đã leo núi một mình)."},
+  {"id": "s1u6-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "저는 어제 친구하고 영화를 봤어요", "voice": "female", "words": ["저는", "어제", "친구하고", "영화를", "봤어요"], "translation": "Hôm qua tôi đã xem phim với bạn.", "explanation": "Chủ ngữ + thời gian + người cùng làm (하고) + tân ngữ + động từ quá khứ."},
+  {"id": "s1u6-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "우리 주말에 같이 공원에서 산책합시다", "voice": "male", "words": ["우리", "주말에", "같이", "공원에서", "산책합시다"], "translation": "Cuối tuần chúng ta cùng đi dạo ở công viên đi.", "explanation": "우리 ... 같이 ... -(으)ㅂ시다 là lời rủ; 산책하다 → 산책합시다."}
  ]
 }

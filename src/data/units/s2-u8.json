@@ -1,52 +1,490 @@
 {
  "vocab": [
-  {"ko": "배우", "vi": "diễn viên", "roman": "baeu", "example": "저는 그 배우를 좋아해요.", "exampleVi": "Tôi thích diễn viên đó."},
-  {"ko": "감독", "vi": "đạo diễn", "roman": "gamdok", "note": "Trong thể thao, 감독 là huấn luyện viên.", "example": "이 영화를 만든 감독이 누구예요?", "exampleVi": "Đạo diễn làm bộ phim này là ai?"},
-  {"ko": "주인공", "vi": "nhân vật chính", "roman": "juingong", "note": "Gốc Hán: 주인공 = chủ nhân công.", "example": "이 영화의 주인공은 요리사예요.", "exampleVi": "Nhân vật chính của phim này là đầu bếp."},
-  {"ko": "장면", "vi": "cảnh (phim)", "roman": "jangmyeon", "example": "마지막 장면이 정말 좋았어요.", "exampleVi": "Cảnh cuối thật sự rất hay."},
-  {"ko": "줄거리", "vi": "cốt truyện, nội dung chính", "roman": "julgeori", "example": "영화 줄거리를 이야기해 주세요.", "exampleVi": "Hãy kể cho tôi cốt truyện phim."},
-  {"ko": "제목", "vi": "tên, nhan đề", "roman": "jemok", "note": "Gốc Hán: 제목 = đề mục.", "example": "이 영화 제목이 뭐예요?", "exampleVi": "Phim này tên là gì?"},
-  {"ko": "자막", "vi": "phụ đề", "roman": "jamak", "example": "베트남어 자막이 있어요?", "exampleVi": "Có phụ đề tiếng Việt không?"},
-  {"ko": "공포 영화", "vi": "phim kinh dị", "roman": "gongpo yeonghwa", "note": "공포 = khủng bố, nghĩa là sợ hãi.", "example": "저는 공포 영화를 안 봐요.", "exampleVi": "Tôi không xem phim kinh dị."},
-  {"ko": "코미디", "vi": "hài, phim hài", "roman": "komidi", "example": "코미디 영화를 보고 많이 웃었어요.", "exampleVi": "Tôi xem phim hài và cười rất nhiều."},
-  {"ko": "예매하다", "vi": "mua vé trước, đặt vé", "roman": "yemaehada", "note": "Dùng cho vé. Đặt chỗ nhà hàng, khách sạn thì nói 예약하다.", "example": "인터넷으로 영화표를 예매했어요.", "exampleVi": "Tôi đã đặt vé xem phim qua mạng."},
-  {"ko": "매표소", "vi": "quầy bán vé", "roman": "maepyoso", "note": "Gốc Hán: 매표소 = mại phiếu sở.", "example": "매표소 앞에서 기다릴게요.", "exampleVi": "Tôi sẽ chờ trước quầy vé."},
-  {"ko": "개봉하다", "vi": "khởi chiếu, ra rạp", "roman": "gaebonghada", "example": "그 영화는 다음 주에 개봉해요.", "exampleVi": "Phim đó tuần sau khởi chiếu."},
-  {"ko": "감동적이다", "vi": "cảm động", "roman": "gamdongjeogida", "note": "[감동저기다]. Trước danh từ: 감동적인 영화.", "example": "이 영화는 정말 감동적이에요.", "exampleVi": "Phim này thật cảm động."},
-  {"ko": "지루하다", "vi": "chán, buồn tẻ", "roman": "jiruhada", "example": "영화가 길고 지루했어요.", "exampleVi": "Phim dài và chán."},
-  {"ko": "무섭다", "vi": "đáng sợ; sợ", "roman": "museopda", "note": "[무섭따]. Bất quy tắc ㅂ: 무서워요, 무서운.", "example": "밤에 혼자 있으면 무서워요.", "exampleVi": "Ban đêm ở một mình tôi thấy sợ."},
-  {"ko": "인기가 많다", "vi": "được yêu thích, nổi tiếng", "roman": "ingiga manta", "note": "인기 đọc [인끼], 많다 đọc [만타].", "example": "이 가수는 한국에서 인기가 많아요.", "exampleVi": "Ca sĩ này rất được yêu thích ở Hàn Quốc."}
+  {
+   "ko": "배우",
+   "vi": "diễn viên",
+   "roman": "baeu",
+   "example": "저는 그 배우를 좋아해요.",
+   "exampleVi": "Tôi thích diễn viên đó."
+  },
+  {
+   "ko": "감독",
+   "vi": "đạo diễn",
+   "roman": "gamdok",
+   "note": "Trong thể thao, 감독 là huấn luyện viên.",
+   "example": "이 영화를 만든 감독이 누구예요?",
+   "exampleVi": "Đạo diễn làm bộ phim này là ai?"
+  },
+  {
+   "ko": "주인공",
+   "vi": "nhân vật chính",
+   "roman": "juingong",
+   "note": "Gốc Hán: 주인공 = chủ nhân công.",
+   "example": "이 영화의 주인공은 의사예요.",
+   "exampleVi": "Nhân vật chính của phim này là bác sĩ."
+  },
+  {
+   "ko": "장면",
+   "vi": "cảnh (phim)",
+   "roman": "jangmyeon",
+   "example": "이 영화에는 무서운 장면이 많아요.",
+   "exampleVi": "Phim này có nhiều cảnh đáng sợ."
+  },
+  {
+   "ko": "줄거리",
+   "vi": "cốt truyện, nội dung chính",
+   "roman": "julgeori",
+   "example": "영화 줄거리를 말해 주세요.",
+   "exampleVi": "Hãy kể cho tôi cốt truyện phim."
+  },
+  {
+   "ko": "제목",
+   "vi": "tên, nhan đề",
+   "roman": "jemok",
+   "note": "Gốc Hán: 제목 = đề mục.",
+   "example": "이 영화 제목이 뭐예요?",
+   "exampleVi": "Phim này tên là gì?"
+  },
+  {
+   "ko": "자막",
+   "vi": "phụ đề",
+   "roman": "jamak",
+   "example": "베트남어 자막이 있어요?",
+   "exampleVi": "Có phụ đề tiếng Việt không?"
+  },
+  {
+   "ko": "공포 영화",
+   "vi": "phim kinh dị",
+   "roman": "gongpo yeonghwa",
+   "note": "공포 = khủng bố, nghĩa là sợ hãi.",
+   "example": "저는 공포 영화를 안 봐요.",
+   "exampleVi": "Tôi không xem phim kinh dị."
+  },
+  {
+   "ko": "코미디",
+   "vi": "hài, phim hài",
+   "roman": "komidi",
+   "example": "저는 코미디 영화를 자주 봐요.",
+   "exampleVi": "Tôi hay xem phim hài."
+  },
+  {
+   "ko": "예매하다",
+   "vi": "mua vé trước, đặt vé",
+   "roman": "yemaehada",
+   "note": "Dùng cho vé. Đặt chỗ nhà hàng, khách sạn thì nói 예약하다.",
+   "example": "인터넷으로 영화표를 예매했어요.",
+   "exampleVi": "Tôi đã đặt vé xem phim qua mạng."
+  },
+  {
+   "ko": "매표소",
+   "vi": "quầy bán vé",
+   "roman": "maepyoso",
+   "note": "Gốc Hán: 매표소 = mại phiếu sở.",
+   "example": "매표소 앞에서 기다릴게요.",
+   "exampleVi": "Tôi sẽ chờ trước quầy vé."
+  },
+  {
+   "ko": "개봉하다",
+   "vi": "khởi chiếu, ra rạp",
+   "roman": "gaebonghada",
+   "example": "그 영화는 다음 주에 개봉해요.",
+   "exampleVi": "Phim đó tuần sau khởi chiếu."
+  },
+  {
+   "ko": "감동적이다",
+   "vi": "cảm động",
+   "roman": "gamdongjeogida",
+   "note": "[감동저기다]. Trước danh từ: 감동적인 영화.",
+   "example": "이 영화는 정말 감동적이에요.",
+   "exampleVi": "Phim này thật cảm động."
+  },
+  {
+   "ko": "지루하다",
+   "vi": "chán, buồn tẻ",
+   "roman": "jiruhada",
+   "example": "영화가 길고 지루했어요.",
+   "exampleVi": "Phim dài và chán."
+  },
+  {
+   "ko": "무섭다",
+   "vi": "đáng sợ; sợ",
+   "roman": "museopda",
+   "note": "[무섭따]. Bất quy tắc ㅂ: 무서워요, 무서운.",
+   "example": "밤에 혼자 있으면 무서워요.",
+   "exampleVi": "Ban đêm ở một mình tôi thấy sợ."
+  },
+  {
+   "ko": "인기가 많다",
+   "vi": "được yêu thích, nổi tiếng",
+   "roman": "ingiga manta",
+   "note": "인기 đọc [인끼], 많다 đọc [만타].",
+   "example": "이 가수는 한국에서 인기가 많아요.",
+   "exampleVi": "Ca sĩ này rất được yêu thích ở Hàn Quốc."
+  }
  ],
  "grammar": [
-  {"pattern": "V-(으)ㄴ 적이 있다/없다", "meaning": "Đã từng / chưa từng ...", "explanation": "Nói về kinh nghiệm trong đời: đã từng hoặc chưa từng làm việc gì. Chỉ dùng với động từ và với những việc đáng kể, không dùng cho việc thường ngày như ngủ dậy, ăn sáng. Hay kết hợp với -아/어 보다 thành -아/어 본 적이 있다 (đã từng thử). Không dùng với thời điểm cụ thể vừa qua như 어제: khi đó chỉ cần -았/었어요. 적 là danh từ nên viết cách động từ.", "rules": [{"condition": "Thân động từ không có patchim", "form": "V + ㄴ 적이 있다/없다", "sample": "가다 → 간 적이 있어요, 보다 → 본 적이 없어요"}, {"condition": "Thân động từ có patchim", "form": "V + 은 적이 있다/없다", "sample": "먹다 → 먹은 적이 있어요, 읽다 → 읽은 적이 없어요"}, {"condition": "Patchim ㄹ; bất quy tắc ㄷ", "form": "ㄹ → ㄴ; ㄷ → ㄹ + 은", "sample": "만들다 → 만든 적이 있어요, 듣다 → 들은 적이 있어요"}, {"condition": "Đã từng thử làm", "form": "V-아/어 본 적이 있다/없다", "sample": "입다 → 입어 본 적이 있어요"}], "mistakes": ["❌ 그 영화를 보는 적이 있어요. → ✅ 그 영화를 본 적이 있어요. (Kinh nghiệm đã qua nên dùng -(으)ㄴ.)", "❌ 어제 친구를 만난 적이 있어요. → ✅ 어제 친구를 만났어요. (Việc cụ thể vừa xảy ra thì kể bằng quá khứ thường.)", "❌ 김치를 만들은 적이 없어요. → ✅ 김치를 만든 적이 없어요. (Patchim ㄹ bị lược trước ㄴ.)"], "examples": [{"ko": "한국 영화를 본 적이 있어요?", "vi": "Bạn đã từng xem phim Hàn Quốc chưa?"}, {"ko": "저는 배우를 직접 만난 적이 없어요.", "vi": "Tôi chưa từng trực tiếp gặp diễn viên nào."}, {"ko": "한복을 입어 본 적이 있어요.", "vi": "Tôi đã từng mặc thử hanbok."}]},
-  {"pattern": "V-(으)면서", "meaning": "Vừa ... vừa ...", "explanation": "Diễn tả hai hành động cùng một người làm trong cùng thời gian. Việc chính thường đặt ở vế sau. Không chia quá khứ hay tương lai trước -(으)면서; thì nằm ở cuối câu. Hai vế bắt buộc cùng chủ ngữ. Khác với -고: 밥을 먹고 텔레비전을 봤어요 là ăn xong rồi xem, còn 밥을 먹으면서 là vừa ăn vừa xem. Dùng được với tính từ, danh từ để nói hai tính chất cùng có: 싸면서 맛있어요.", "rules": [{"condition": "Thân từ không có patchim", "form": "V/A + 면서", "sample": "보다 → 보면서, 마시다 → 마시면서"}, {"condition": "Thân từ có patchim", "form": "V/A + 으면서", "sample": "먹다 → 먹으면서, 웃다 → 웃으면서"}, {"condition": "Patchim ㄹ: giữ nguyên", "form": "V + 면서", "sample": "울다 → 울면서, 만들다 → 만들면서"}, {"condition": "Bất quy tắc ㄷ", "form": "ㄷ → ㄹ + 으면서", "sample": "듣다 → 들으면서, 걷다 → 걸으면서"}], "mistakes": ["❌ 어제 음악을 들었으면서 공부했어요. → ✅ 어제 음악을 들으면서 공부했어요. (Chỉ chia quá khứ ở cuối câu.)", "❌ 저는 요리하면서 동생은 청소해요. → ✅ 저는 요리하고 동생은 청소해요. (Hai người khác nhau thì không dùng -(으)면서.)", "❌ 음악을 듣으면서 걸어요. → ✅ 음악을 들으면서 걸어요. (듣다 là bất quy tắc ㄷ.)"], "examples": [{"ko": "팝콘을 먹으면서 영화를 봐요.", "vi": "Tôi vừa ăn bỏng ngô vừa xem phim."}, {"ko": "친구가 울면서 이야기했어요.", "vi": "Bạn tôi vừa khóc vừa kể chuyện."}, {"ko": "저는 노래를 들으면서 공부해요.", "vi": "Tôi vừa nghe nhạc vừa học bài."}]},
-  {"pattern": "A-아/어하다", "meaning": "(Ai đó) tỏ ra, cảm thấy ...", "explanation": "Tính từ chỉ cảm xúc như 좋다, 싫다, 무섭다, 슬프다 nói cảm giác của chính người nói. Muốn nói cảm xúc của người khác thể hiện ra ngoài, gắn -아/어하다 để biến tính từ thành động từ. Khi đó đối tượng đi với 을/를 thay cho 이/가: 저는 뱀이 무서워요 (tôi sợ rắn) nhưng 동생은 뱀을 무서워해요. Mong muốn của người thứ ba dùng -고 싶어 하다. Viết liền -아/어하다, riêng -고 싶어 하다 viết cách.", "rules": [{"condition": "Nguyên âm cuối là ㅏ, ㅗ", "form": "A + 아하다", "sample": "좋다 → 좋아하다"}, {"condition": "Nguyên âm cuối là nguyên âm khác", "form": "A + 어하다", "sample": "싫다 → 싫어하다"}, {"condition": "Lược ㅡ và bất quy tắc ㅂ", "form": "ㅡ → ㅓ/ㅏ; ㅂ → 워", "sample": "슬프다 → 슬퍼하다, 무섭다 → 무서워하다, 귀엽다 → 귀여워하다"}, {"condition": "Mong muốn của người thứ ba", "form": "V-고 싶어 하다", "sample": "가다 → 가고 싶어 해요"}], "mistakes": ["❌ 동생은 뱀이 무서워해요. → ✅ 동생은 뱀을 무서워해요. (Đã thành động từ nên dùng 을/를.)", "❌ 하나 씨는 한국에 가고 싶어요. → ✅ 하나 씨는 한국에 가고 싶어 해요. (Câu kể về người thứ ba dùng -고 싶어 하다.)", "❌ 하나 씨는 얼굴이 예뻐해요. → ✅ 하나 씨는 얼굴이 예뻐요. (예뻐하다 nghĩa là “yêu quý, cưng”, không phải “xinh”.)"], "examples": [{"ko": "제 동생은 공포 영화를 무서워해요.", "vi": "Em tôi sợ phim kinh dị."}, {"ko": "친구가 이 배우를 만나고 싶어 해요.", "vi": "Bạn tôi muốn gặp diễn viên này."}, {"ko": "할머니는 고양이를 아주 귀여워하세요.", "vi": "Bà tôi rất cưng con mèo."}]}
+  {
+   "pattern": "V/A-겠- (phỏng đoán)",
+   "meaning": "Chắc là..., hẳn là...",
+   "explanation": "Bạn đã học -겠- để nói ý định của mình (열심히 하겠습니다). Ở bài này -겠- diễn tả phỏng đoán dựa trên điều vừa thấy hoặc nghe: nhìn món ăn rồi nói 맛있겠어요 (Chắc ngon lắm). Với nghĩa này chủ ngữ thường là người khác hoặc sự vật, và dùng được với cả động từ lẫn tính từ. Khi phỏng đoán việc đã qua, dùng -았/었겠-. Mẫu này hay dùng để đồng cảm với người nghe: 힘들었겠어요 (Chắc bạn vất vả lắm).",
+   "rules": [
+    {
+     "condition": "Mọi thân từ, có hay không có patchim",
+     "form": "V/A + 겠어요",
+     "sample": "재미있다 → 재미있겠어요, 오다 → 오겠어요"
+    },
+    {
+     "condition": "Phỏng đoán việc đã xảy ra",
+     "form": "V/A + 았/었겠어요",
+     "sample": "힘들다 → 힘들었겠어요, 좋다 → 좋았겠어요"
+    }
+   ],
+   "mistakes": [
+    "❌ (nhìn ảnh món ăn, chưa ăn) 맛있어요! → ✅ 맛있겠어요! (Chưa nếm, chỉ đoán thì dùng -겠-.)",
+    "❌ 어제 열두 시까지 일했어요? 어제 힘들겠어요. → ✅ 어제 힘들었겠어요. (Đoán việc đã qua phải có -았/었-.)",
+    "❌ 이 영화가 재미있어겠어요. → ✅ 이 영화가 재미있겠어요. (Gắn 겠 vào thân từ gốc.)"
+   ],
+   "examples": [
+    {
+     "ko": "와, 이 영화 정말 재미있겠어요!",
+     "vi": "Ôi, phim này chắc hay lắm!"
+    },
+    {
+     "ko": "하늘이 흐려요. 비가 오겠어요.",
+     "vi": "Trời nhiều mây. Chắc sắp mưa."
+    },
+    {
+     "ko": "혼자 공포 영화를 봤어요? 무서웠겠어요.",
+     "vi": "Bạn xem phim kinh dị một mình à? Chắc sợ lắm nhỉ."
+    }
+   ]
+  },
+  {
+   "pattern": "V/A-네요",
+   "meaning": "... quá, ... nhỉ, ... đấy (vừa nhận ra)",
+   "explanation": "Diễn tả cảm nhận hay ngạc nhiên về điều người nói vừa trực tiếp thấy, nghe hoặc nhận ra. Vì vậy không dùng để báo một sự thật về bản thân mà mình đã biết từ trước. Khen ai cũng hay dùng: 한국어를 잘하시네요. So với -겠- (đoán điều chưa chứng kiến), -네요 nói về điều đã thấy tận mắt: 맛있겠어요 (chưa ăn) và 맛있네요 (đang ăn).",
+   "rules": [
+    {
+     "condition": "Mọi thân từ, có hay không có patchim",
+     "form": "V/A + 네요",
+     "sample": "예쁘다 → 예쁘네요, 춥다 → 춥네요"
+    },
+    {
+     "condition": "Patchim ㄹ: bỏ ㄹ",
+     "form": "ㄹ → 네요",
+     "sample": "멀다 → 머네요, 길다 → 기네요"
+    },
+    {
+     "condition": "Nhận ra việc đã xảy ra",
+     "form": "V/A + 았/었네요",
+     "sample": "오다 → 왔네요, 늦다 → 늦었네요"
+    },
+    {
+     "condition": "Danh từ",
+     "form": "N(이)네요",
+     "sample": "주말이네요, 가수네요"
+    }
+   ],
+   "mistakes": [
+    "❌ 안녕하세요? 저는 학생이네요. → ✅ 저는 학생이에요. (Điều mình đã biết rõ về bản thân thì không dùng -네요.)",
+    "❌ 집이 멀네요. → ✅ 집이 머네요. (Patchim ㄹ bị lược trước 네요.)",
+    "❌ 오늘 정말 추워네요. → ✅ 오늘 정말 춥네요. (Gắn thẳng vào thân từ gốc.)"
+   ],
+   "examples": [
+    {
+     "ko": "밖에 눈이 오네요!",
+     "vi": "Ngoài trời có tuyết rơi kìa!"
+    },
+    {
+     "ko": "한국어를 정말 잘하시네요.",
+     "vi": "Anh nói tiếng Hàn giỏi quá."
+    },
+    {
+     "ko": "벌써 12시가 됐네요.",
+     "vi": "Đã 12 giờ rồi cơ đấy."
+    }
+   ]
+  },
+  {
+   "pattern": "V-아/어 보다",
+   "meaning": "Thử ...; đã từng ...",
+   "explanation": "V-아/어 보다 có nghĩa là làm thử một việc để biết nó thế nào. Ở dạng -아/어 보세요, nó là lời khuyên hay gợi ý nhẹ nhàng: “Hãy thử ... xem”. Ở quá khứ -아/어 봤어요, nó nói về trải nghiệm đã từng có: 제주도에 가 봤어요? (Bạn đã từng đến Jeju chưa?). Cấu trúc này chỉ đi với động từ. Riêng động từ 보다 không ghép với chính nó: nói 봤어요, không nói 봐 봤어요 khi kể trải nghiệm.",
+   "rules": [
+    {
+     "condition": "Nguyên âm cuối là ㅏ, ㅗ",
+     "form": "-아 보다",
+     "sample": "가다 → 가 보다, 타다 → 타 보다, 오다 → 와 보다"
+    },
+    {
+     "condition": "Các nguyên âm khác",
+     "form": "-어 보다",
+     "sample": "먹다 → 먹어 보다, 입다 → 입어 보다"
+    },
+    {
+     "condition": "하다",
+     "form": "해 보다",
+     "sample": "여행하다 → 여행해 보다"
+    },
+    {
+     "condition": "Bất quy tắc ㄷ",
+     "form": "ㄷ → ㄹ + 어 보다",
+     "sample": "듣다 → 들어 보다, 걷다 → 걸어 보다"
+    }
+   ],
+   "mistakes": [
+    "❌ 한복을 입고 봤어요. → ✅ 한복을 입어 봤어요. (Nối bằng -아/어, không dùng -고.)",
+    "❌ 부산에 가 봐요? → ✅ 부산에 가 봤어요? (Hỏi trải nghiệm thì 보다 phải ở quá khứ.)"
+   ],
+   "examples": [
+    {
+     "ko": "이 음식을 한번 먹어 보세요.",
+     "vi": "Bạn ăn thử món này xem."
+    },
+    {
+     "ko": "한복을 입어 봤어요?",
+     "vi": "Bạn đã mặc thử hanbok bao giờ chưa?"
+    },
+    {
+     "ko": "저는 한국 영화관에 가 보고 싶어요.",
+     "vi": "Tôi muốn đến rạp phim Hàn Quốc thử một lần."
+    }
+   ]
+  }
  ],
  "dialogue": {
   "title": "Tối nay xem phim gì?",
   "context": "Hà và Seong-min đang đứng trước rạp chọn phim để xem.",
-  "speakers": {"A": {"name": "Hà", "nameKo": "하", "gender": "female"}, "B": {"name": "Seong-min", "nameKo": "성민", "gender": "male"}},
+  "speakers": {
+   "A": {
+    "name": "Hà",
+    "nameKo": "하",
+    "gender": "female"
+   },
+   "B": {
+    "name": "Seong-min",
+    "nameKo": "성민",
+    "gender": "male"
+   }
+  },
   "lines": [
-   {"speaker": "A", "ko": "성민 씨, 이 영화 본 적이 있어요?", "vi": "Anh Seong-min, anh xem phim này bao giờ chưa?"},
-   {"speaker": "B", "ko": "아니요, 아직 없어요. 줄거리가 뭐예요?", "vi": "Chưa, tôi chưa xem. Nội dung là gì vậy?"},
-   {"speaker": "A", "ko": "공포 영화예요. 어제 개봉했는데 인기가 아주 많아요.", "vi": "Là phim kinh dị. Phim mới ra rạp hôm qua mà được yêu thích lắm."},
-   {"speaker": "B", "ko": "미안해요. 저는 무서운 영화를 잘 못 봐요. 제 동생도 공포 영화를 아주 무서워해요.", "vi": "Xin lỗi nhé. Tôi không xem được phim đáng sợ. Em tôi cũng rất sợ phim kinh dị."},
-   {"speaker": "A", "ko": "그럼 이 영화는 어때요? 코미디인데 감동적인 장면도 많아요.", "vi": "Vậy phim này thì sao? Là phim hài nhưng cũng có nhiều cảnh cảm động."},
-   {"speaker": "B", "ko": "좋네요! 저는 웃으면서 볼 수 있는 영화가 좋아요.", "vi": "Hay đấy! Tôi thích phim nào có thể vừa xem vừa cười."},
-   {"speaker": "A", "ko": "그럼 제가 매표소에서 표를 살게요.", "vi": "Vậy em ra quầy mua vé nhé."},
-   {"speaker": "B", "ko": "네, 팝콘은 제가 살게요. 팝콘을 먹으면서 봐요.", "vi": "Vâng, bỏng ngô thì để tôi mua. Mình vừa ăn bỏng ngô vừa xem nhé."}
+   {
+    "speaker": "A",
+    "ko": "성민 씨, 이 영화를 보고 싶어요. 제목이 재미있네요!",
+    "vi": "Anh Seong-min, em muốn xem phim này. Tên phim hay đấy chứ!"
+   },
+   {
+    "speaker": "B",
+    "ko": "공포 영화네요. 저는 무서운 영화를 잘 못 봐요.",
+    "vi": "Phim kinh dị à. Tôi không xem được phim đáng sợ."
+   },
+   {
+    "speaker": "A",
+    "ko": "그럼 이 코미디는 어때요? 어제 개봉한 영화예요. 정말 재미있겠어요.",
+    "vi": "Vậy phim hài này thì sao? Phim mới khởi chiếu hôm qua đấy. Chắc là hay lắm."
+   },
+   {
+    "speaker": "B",
+    "ko": "좋아요. 제가 좋아하는 배우가 주인공이네요!",
+    "vi": "Được đấy. Diễn viên tôi thích đóng vai chính này!"
+   },
+   {
+    "speaker": "A",
+    "ko": "저도 그 배우를 좋아해요. 그런데 매표소 앞에 사람이 많네요.",
+    "vi": "Em cũng thích diễn viên đó. Nhưng trước quầy vé đông người quá."
+   },
+   {
+    "speaker": "B",
+    "ko": "그럼 휴대폰으로 예매할까요? 하 씨는 휴대폰으로 영화표를 예매해 봤어요?",
+    "vi": "Vậy mình đặt vé bằng điện thoại nhé? Hà đã thử đặt vé xem phim bằng điện thoại bao giờ chưa?"
+   },
+   {
+    "speaker": "A",
+    "ko": "아니요, 안 해 봤어요. 어렵겠어요.",
+    "vi": "Chưa, em chưa làm bao giờ. Chắc khó lắm."
+   },
+   {
+    "speaker": "B",
+    "ko": "아니요, 아주 쉬워요. 여기에서 한번 해 보세요.",
+    "vi": "Không, dễ lắm. Em làm thử ở đây xem."
+   }
   ]
  },
  "exercises": [
-  {"id": "s2u8-e1", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng điền vào chỗ trống.", "sentence": "저는 유명한 배우를 ___ 적이 있어요.", "sentenceVi": "Tôi đã từng gặp một diễn viên nổi tiếng.", "options": ["만나는", "만난", "만날", "만나서"], "answer": 1, "explanation": "“Đã từng” là V-(으)ㄴ 적이 있다: 만나다 → 만난 적이 있어요."},
-  {"id": "s2u8-e2", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng điền vào chỗ trống.", "sentence": "저는 매일 음악을 ___ 운동해요.", "sentenceVi": "Ngày nào tôi cũng vừa nghe nhạc vừa tập thể dục.", "options": ["듣으면서", "듣지만", "들으러", "들으면서"], "answer": 3, "explanation": "“Vừa ... vừa ...” là -(으)면서. 듣다 là bất quy tắc ㄷ: 들으면서."},
-  {"id": "s2u8-e3", "type": "fill", "skill": "reading", "prompt": "Chọn từ đúng điền vào chỗ trống.", "sentence": "제 동생은 고양이를 아주 ___.", "sentenceVi": "Em tôi rất cưng mèo.", "options": ["귀여워해요", "귀여워요", "귀엽네요", "귀여웠어요"], "answer": 0, "explanation": "Có tân ngữ 고양이를 và nói cảm xúc của người khác nên dùng -아/어하다: 귀엽다 → 귀여워해요."},
-  {"id": "s2u8-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "제목", "vi": "tên phim, nhan đề"}, {"ko": "자막", "vi": "phụ đề"}, {"ko": "주인공", "vi": "nhân vật chính"}, {"ko": "예매하다", "vi": "đặt vé trước"}, {"ko": "지루하다", "vi": "chán"}], "explanation": "예매하다 chỉ dùng cho việc mua vé trước; đặt bàn, đặt phòng là 예약하다."},
-  {"id": "s2u8-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.", "passage": "지난 주말에 친구하고 영화를 봤어요. 제목은 ‘어머니의 편지’예요. 처음에는 조금 지루했지만 마지막 장면이 아주 감동적이었어요. 친구는 울면서 영화를 봤어요. 저는 이 영화를 한 번 더 보고 싶어요.", "passageVi": "Cuối tuần trước tôi xem phim với bạn. Tên phim là “Lá thư của mẹ”. Lúc đầu hơi chán nhưng cảnh cuối rất cảm động. Bạn tôi vừa xem vừa khóc. Tôi muốn xem lại phim này một lần nữa.", "question": "이 글의 내용과 같은 것을 고르세요. (Chọn câu đúng với nội dung bài.)", "options": ["이 사람은 혼자 영화를 봤어요.", "영화는 처음부터 재미있었어요.", "영화의 마지막 장면이 좋았어요.", "이 사람은 이 영화를 두 번 봤어요."], "answer": 2, "explanation": "마지막 장면이 아주 감동적이었어요 – cảnh cuối rất cảm động. Người viết xem cùng bạn, mới xem một lần và lúc đầu thấy hơi chán."},
-  {"id": "s2u8-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.", "passage": "제 친구 타오는 한국 영화를 아주 좋아해요. 작년에는 베트남어 자막을 보면서 영화를 봤어요. 지금은 한국어를 잘해서 자막을 안 봐요. 타오는 한국 배우를 만나고 싶어 해요. 그렇지만 아직 만난 적이 없어요.", "passageVi": "Bạn tôi là Thảo rất thích phim Hàn Quốc. Năm ngoái Thảo vừa xem phim vừa đọc phụ đề tiếng Việt. Bây giờ giỏi tiếng Hàn nên không xem phụ đề nữa. Thảo muốn gặp diễn viên Hàn Quốc. Nhưng Thảo vẫn chưa từng gặp.", "question": "이 글의 내용과 같은 것을 고르세요. (Chọn câu đúng với nội dung bài.)", "options": ["타오는 지금 자막을 안 보고 영화를 봐요.", "타오는 한국 배우를 만난 적이 있어요.", "타오는 한국 영화를 싫어해요.", "타오는 작년에 자막을 안 봤어요."], "answer": 0, "explanation": "Trong bài: 지금은 한국어를 잘해서 자막을 안 봐요. Năm ngoái Thảo còn xem phụ đề và đến nay chưa từng gặp diễn viên Hàn Quốc."},
-  {"id": "s2u8-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn điều đúng với câu nói.", "audio": "이 영화는 무서운 장면이 많아서 아이들이 무서워해요.", "voice": "female", "options": ["Trẻ em thích phim này vì vui", "Trẻ em sợ phim này", "Phim này có nhiều cảnh hài", "Người nói chưa từng xem phim này"], "answer": 1, "explanation": "아이들이 무서워해요 = bọn trẻ sợ, vì phim có nhiều cảnh đáng sợ (무서운 장면)."},
-  {"id": "s2u8-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn điều đúng về người nói.", "audio": "저는 김치를 먹은 적은 있지만 만든 적은 없어요.", "voice": "male", "options": ["Chưa từng ăn kim chi", "Đã từng làm nhưng chưa từng ăn", "Đã từng ăn nhưng chưa từng làm", "Đã từng ăn và từng làm kim chi"], "answer": 2, "explanation": "먹은 적은 있지만 = đã từng ăn nhưng; 만든 적은 없어요 = chưa từng làm."},
-  {"id": "s2u8-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và xếp các từ thành câu.", "audio": "제 친구는 이 영화를 보고 싶어 해요.", "voice": "female", "words": ["제", "친구는", "이", "영화를", "보고", "싶어", "해요."], "translation": "Bạn tôi muốn xem phim này.", "explanation": "Mong muốn của người thứ ba: V-고 싶어 하다 → 보고 싶어 해요."},
-  {"id": "s2u8-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và xếp các từ thành câu.", "audio": "우리는 팝콘을 먹으면서 영화를 봤어요.", "voice": "male", "words": ["우리는", "팝콘을", "먹으면서", "영화를", "봤어요."], "translation": "Chúng tôi vừa ăn bỏng ngô vừa xem phim.", "explanation": "먹다 có patchim → 먹으면서. Quá khứ chỉ chia ở động từ cuối câu."}
+  {
+   "id": "s2u8-e1",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng điền vào chỗ trống.",
+   "sentence": "어! 창문 밖을 보세요. 눈이 ___.",
+   "sentenceVi": "Ơ! Nhìn ra ngoài cửa sổ kìa. Tuyết rơi rồi.",
+   "options": [
+    "올래요",
+    "오네요",
+    "오세요",
+    "올게요"
+   ],
+   "answer": 1,
+   "explanation": "Vừa tận mắt nhìn thấy và ngạc nhiên thì dùng V/A-네요: 눈이 오네요."
+  },
+  {
+   "id": "s2u8-e2",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng điền vào chỗ trống.",
+   "sentence": "와, 이 케이크 사진을 보세요. 정말 ___!",
+   "sentenceVi": "Ôi, nhìn ảnh chiếc bánh này xem. Chắc là ngon lắm! (chưa ăn)",
+   "options": [
+    "맛있겠어요",
+    "맛있었어요",
+    "맛있을게요",
+    "맛있으세요"
+   ],
+   "answer": 0,
+   "explanation": "Chưa ăn, chỉ nhìn ảnh rồi đoán nên dùng -겠-: 맛있겠어요. 맛있었어요 là đã ăn rồi."
+  },
+  {
+   "id": "s2u8-e3",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn từ đúng điền vào chỗ trống.",
+   "sentence": "이 노래가 아주 좋아요. 한번 ___ 보세요.",
+   "sentenceVi": "Bài hát này rất hay. Bạn nghe thử một lần xem.",
+   "options": [
+    "듣어",
+    "듣고",
+    "들으러",
+    "들어"
+   ],
+   "answer": 3,
+   "explanation": "“Nghe thử” là V-아/어 보다. 듣다 là bất quy tắc ㄷ: 들어 보세요."
+  },
+  {
+   "id": "s2u8-e4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
+   "pairs": [
+    {
+     "ko": "제목",
+     "vi": "tên phim, nhan đề"
+    },
+    {
+     "ko": "자막",
+     "vi": "phụ đề"
+    },
+    {
+     "ko": "주인공",
+     "vi": "nhân vật chính"
+    },
+    {
+     "ko": "예매하다",
+     "vi": "đặt vé trước"
+    },
+    {
+     "ko": "지루하다",
+     "vi": "chán"
+    }
+   ],
+   "explanation": "예매하다 dùng cho việc mua vé trước; đặt phòng khách sạn là 예약하다."
+  },
+  {
+   "id": "s2u8-e5",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.",
+   "passage": "지난 주말에 친구하고 한국 영화를 봤어요. 제목은 “어머니의 편지”예요. 처음에는 조금 지루했지만 나중에는 아주 감동적이었어요. 저는 이 영화를 한 번 더 보고 싶어요. 여러분도 꼭 보세요.",
+   "passageVi": "Cuối tuần trước tôi xem phim Hàn Quốc với bạn. Tên phim là “Lá thư của mẹ”. Lúc đầu hơi chán nhưng về sau rất cảm động. Tôi muốn xem lại phim này một lần nữa. Các bạn cũng nhất định hãy xem nhé.",
+   "question": "이 글의 내용과 같은 것을 고르세요. (Chọn câu đúng với nội dung bài.)",
+   "options": [
+    "이 사람은 혼자 영화를 봤어요.",
+    "이 사람은 이 영화를 좋아해요.",
+    "영화는 처음부터 재미있었어요.",
+    "이 사람은 이 영화를 두 번 봤어요."
+   ],
+   "answer": 1,
+   "explanation": "Người viết thấy phim rất cảm động và muốn xem lại, tức là thích phim. Người đó xem với bạn, mới xem một lần và lúc đầu thấy hơi chán."
+  },
+  {
+   "id": "s2u8-e6",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.",
+   "passage": "제 친구 타오는 한국 영화를 아주 좋아해요. 작년에는 베트남어 자막이 있는 영화만 봤어요. 지금은 한국어를 잘해서 자막을 안 봐요. 지난달에는 한국에 가서 영화관에도 가 봤어요. 타오는 정말 좋았겠어요.",
+   "passageVi": "Bạn tôi là Thảo rất thích phim Hàn Quốc. Năm ngoái Thảo chỉ xem phim có phụ đề tiếng Việt. Bây giờ giỏi tiếng Hàn nên không xem phụ đề nữa. Tháng trước Thảo sang Hàn Quốc và còn đến thử rạp phim ở đó. Chắc Thảo thích lắm.",
+   "question": "이 글의 내용과 같은 것을 고르세요. (Chọn câu đúng với nội dung bài.)",
+   "options": [
+    "타오는 한국 영화관에 가 봤어요.",
+    "타오는 지금도 자막이 있는 영화만 봐요.",
+    "타오는 한국 배우를 만났어요.",
+    "타오는 작년에 한국어를 잘했어요."
+   ],
+   "answer": 0,
+   "explanation": "Trong bài: 한국에 가서 영화관에도 가 봤어요. Bây giờ Thảo không cần phụ đề; năm ngoái thì còn phải xem phụ đề."
+  },
+  {
+   "id": "s2u8-e7",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và chọn điều đúng với câu nói.",
+   "audio": "어제 혼자 공포 영화를 봤어요? 정말 무서웠겠어요.",
+   "voice": "female",
+   "options": [
+    "Người nói đã xem phim và rất sợ",
+    "Người nói đoán là người nghe đã rất sợ",
+    "Người nói muốn xem phim cùng người nghe"
+   ],
+   "answer": 1,
+   "explanation": "무서웠겠어요 = chắc là (bạn) đã sợ lắm: phỏng đoán về việc đã xảy ra với người nghe."
+  },
+  {
+   "id": "s2u8-e8",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và chọn ý của người nói.",
+   "audio": "어, 이 배우는 베트남어를 정말 잘하네요!",
+   "voice": "male",
+   "options": [
+    "Tiếc vì diễn viên không biết tiếng Việt",
+    "Khuyên diễn viên học tiếng Việt",
+    "Ngạc nhiên vì diễn viên nói tiếng Việt giỏi",
+    "Hỏi diễn viên học tiếng Việt ở đâu"
+   ],
+   "answer": 2,
+   "explanation": "-네요 diễn tả sự ngạc nhiên về điều vừa trực tiếp nghe thấy: 잘하다 → 잘하네요."
+  },
+  {
+   "id": "s2u8-e9",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và xếp các từ thành câu.",
+   "audio": "내일 개봉하는 영화가 정말 재미있겠어요.",
+   "voice": "female",
+   "words": [
+    "내일",
+    "개봉하는",
+    "영화가",
+    "정말",
+    "재미있겠어요."
+   ],
+   "translation": "Phim khởi chiếu ngày mai chắc là hay lắm.",
+   "explanation": "내일 개봉하는 영화 = phim ngày mai khởi chiếu; -겠- là phỏng đoán."
+  },
+  {
+   "id": "s2u8-e10",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và xếp các từ thành câu.",
+   "audio": "저는 한국 음식을 만들어 봤어요.",
+   "voice": "male",
+   "words": [
+    "저는",
+    "한국",
+    "음식을",
+    "만들어",
+    "봤어요."
+   ],
+   "translation": "Tôi đã từng nấu thử món ăn Hàn Quốc.",
+   "explanation": "만들다 → 만들어 보다; quá khứ 봤어요 nói về trải nghiệm đã có."
+  }
  ]
 }

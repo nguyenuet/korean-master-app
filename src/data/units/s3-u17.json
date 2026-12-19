@@ -1,115 +1,513 @@
 {
  "vocab": [
-  {"ko": "고장 나다", "vi": "bị hỏng (máy móc)", "roman": "gojang nada", "note": "Dùng cho máy móc, thiết bị; đồ ăn bị hỏng thì dùng 상하다. Định ngữ: 고장 난 컴퓨터.", "example": "냉장고가 고장 나서 음식이 다 상했어요.", "exampleVi": "Tủ lạnh bị hỏng nên đồ ăn ôi thiu hết."},
-  {"ko": "수리하다", "vi": "sửa chữa", "roman": "surihada", "note": "수리 là từ Hán Hàn (tu lý). Từ thuần Hàn cùng nghĩa: 고치다.", "example": "자전거를 수리하는 데 하루가 걸렸어요.", "exampleVi": "Sửa xe đạp mất một ngày."},
-  {"ko": "수리 기사", "vi": "thợ sửa chữa, kỹ thuật viên", "roman": "suri gisa", "note": "Khi gọi thì thêm 님: 기사님.", "example": "수리 기사가 세탁기를 보러 왔어요.", "exampleVi": "Thợ sửa chữa đã đến xem máy giặt."},
-  {"ko": "서비스 센터", "vi": "trung tâm bảo hành, trung tâm dịch vụ", "roman": "seobiseu senteo", "example": "휴대폰을 서비스 센터에 가져갔어요.", "exampleVi": "Tôi đã mang điện thoại đến trung tâm bảo hành."},
-  {"ko": "보증 기간", "vi": "thời hạn bảo hành", "roman": "bojeung gigan", "note": "보증 = bảo chứng (từ Hán Hàn).", "example": "보증 기간이 끝나서 돈을 내야 해요.", "exampleVi": "Hết hạn bảo hành rồi nên phải trả tiền."},
-  {"ko": "부품", "vi": "linh kiện, phụ tùng", "roman": "bupum", "example": "오래된 부품을 새것으로 바꿨어요.", "exampleVi": "Đã thay linh kiện cũ bằng cái mới."},
-  {"ko": "전원", "vi": "nguồn điện", "roman": "jeonwon", "note": "전원을 켜다/끄다 = bật/tắt nguồn.", "example": "먼저 전원을 끄고 다시 켜 보세요.", "exampleVi": "Trước hết hãy thử tắt nguồn rồi bật lại."},
-  {"ko": "작동하다", "vi": "hoạt động, vận hành (máy)", "roman": "jakdonghada", "note": "[작똥하다]. Chỉ dùng cho máy móc.", "example": "에어컨이 잘 작동하지 않아요.", "exampleVi": "Máy điều hòa không hoạt động tốt."},
-  {"ko": "충전하다", "vi": "sạc (pin), nạp (tiền vào thẻ)", "roman": "chungjeonhada", "example": "휴대폰을 충전하고 나갔어요.", "exampleVi": "Tôi sạc điện thoại rồi mới ra ngoài."},
-  {"ko": "켜지다", "vi": "bật lên, sáng lên", "roman": "kyeojida", "note": "Bị động của 켜다 (bật).", "example": "버튼을 눌러도 컴퓨터가 안 켜져요.", "exampleVi": "Nhấn nút mà máy tính vẫn không lên."},
-  {"ko": "꺼지다", "vi": "bị tắt", "roman": "kkeojida", "note": "Bị động của 끄다 (tắt).", "example": "갑자기 불이 꺼졌어요.", "exampleVi": "Đột nhiên đèn bị tắt."},
-  {"ko": "끊기다", "vi": "bị ngắt, bị đứt", "roman": "kkeunkida", "note": "[끈키다]. Bị động của 끊다. 전화/인터넷이 끊기다.", "example": "통화 중에 전화가 끊겼어요.", "exampleVi": "Đang nói chuyện thì điện thoại bị ngắt."},
-  {"ko": "막히다", "vi": "bị tắc, bị nghẽn", "roman": "makida", "note": "[마키다]. Bị động của 막다. 길이 막히다 = tắc đường.", "example": "화장실 변기가 막혔어요.", "exampleVi": "Bồn cầu nhà vệ sinh bị tắc."},
-  {"ko": "깨지다", "vi": "bị vỡ", "roman": "kkaejida", "note": "Bị động của 깨다 (đập vỡ).", "example": "유리컵이 떨어져서 깨졌어요.", "exampleVi": "Cốc thủy tinh rơi nên bị vỡ."},
-  {"ko": "새다", "vi": "rò rỉ, dột", "roman": "saeda", "note": "물이 새다 (rò nước), 가스가 새다 (rò khí ga).", "example": "부엌에서 물이 새요.", "exampleVi": "Trong bếp bị rò nước."},
-  {"ko": "떨어뜨리다", "vi": "làm rơi, đánh rơi", "roman": "tteoreotteurida", "note": "[떠러뜨리다]. 떨어지다 là tự rơi, 떨어뜨리다 là làm rơi.", "example": "휴대폰을 물에 떨어뜨렸어요.", "exampleVi": "Tôi đã làm rơi điện thoại xuống nước."},
-  {"ko": "맡기다", "vi": "gửi, giao cho (ai lo)", "roman": "matgida", "note": "[맏끼다]. 수리를 맡기다 = đem đi sửa.", "example": "고장 난 시계를 가게에 맡겼어요.", "exampleVi": "Tôi đã gửi đồng hồ hỏng ở cửa hàng để sửa."},
-  {"ko": "방문하다", "vi": "đến thăm, đến tận nơi", "roman": "bangmunhada", "note": "방문 = thăm viếng, đến nơi. N을/를 방문하다.", "example": "내일 오전에 기사님이 방문하실 거예요.", "exampleVi": "Sáng mai thợ sẽ đến tận nơi."}
+  {
+   "ko": "전통",
+   "vi": "truyền thống",
+   "roman": "jeontong",
+   "note": "전통 = truyền thống (từ Hán Hàn). 전통 음식, 전통 음악, 전통문화.",
+   "example": "한국의 전통 음악을 들어 봤어요?",
+   "exampleVi": "Bạn đã nghe nhạc truyền thống Hàn Quốc bao giờ chưa?"
+  },
+  {
+   "ko": "조상",
+   "vi": "tổ tiên",
+   "roman": "josang",
+   "example": "조상들의 지혜를 배울 수 있어요.",
+   "exampleVi": "Có thể học được trí tuệ của tổ tiên.",
+   "note": "조상 = tổ tiên. 지혜 = trí tuệ."
+  },
+  {
+   "ko": "한옥",
+   "vi": "nhà truyền thống Hàn Quốc",
+   "roman": "hanok",
+   "note": "[하녹]",
+   "example": "한옥에서 하룻밤 자 봤어요.",
+   "exampleVi": "Tôi đã thử ngủ một đêm ở nhà truyền thống Hàn Quốc."
+  },
+  {
+   "ko": "온돌",
+   "vi": "hệ thống sưởi sàn ondol",
+   "roman": "ondol",
+   "note": "Hơi nóng làm ấm sàn nhà từ bên dưới.",
+   "example": "온돌 덕분에 겨울에도 바닥이 따뜻해요.",
+   "exampleVi": "Nhờ hệ thống sưởi sàn mà mùa đông sàn nhà vẫn ấm."
+  },
+  {
+   "ko": "마당",
+   "vi": "sân nhà",
+   "roman": "madang",
+   "example": "아이들이 마당에서 놀고 있어요.",
+   "exampleVi": "Bọn trẻ đang chơi ngoài sân."
+  },
+  {
+   "ko": "궁궐",
+   "vi": "cung điện",
+   "roman": "gunggwol",
+   "note": "경복궁, 창덕궁 ở Seoul là các cung điện thời Joseon.",
+   "example": "주말에 궁궐을 구경했어요.",
+   "exampleVi": "Cuối tuần tôi đã đi tham quan cung điện."
+  },
+  {
+   "ko": "민속촌",
+   "vi": "làng văn hóa dân gian",
+   "roman": "minsokchon",
+   "note": "민속 = dân tục, phong tục dân gian; 촌 = thôn, làng (từ Hán Hàn).",
+   "example": "민속촌에 가면 옛날 집을 볼 수 있어요.",
+   "exampleVi": "Đến làng văn hóa dân gian thì có thể xem nhà thời xưa."
+  },
+  {
+   "ko": "탈춤",
+   "vi": "múa mặt nạ",
+   "roman": "talchum",
+   "note": "탈 = mặt nạ, 춤 = điệu múa.",
+   "example": "탈춤 공연이 아주 재미있었어요.",
+   "exampleVi": "Buổi biểu diễn múa mặt nạ rất thú vị."
+  },
+  {
+   "ko": "판소리",
+   "vi": "hát kể chuyện truyền thống pansori",
+   "roman": "pansori",
+   "note": "Một người hát kể chuyện, một người đánh trống đệm.",
+   "example": "판소리를 들으면서 눈물이 났어요.",
+   "exampleVi": "Nghe pansori mà tôi rơi nước mắt."
+  },
+  {
+   "ko": "사물놀이",
+   "vi": "hòa tấu bốn nhạc cụ gõ truyền thống",
+   "roman": "samullori",
+   "note": "[사물로리]. 사물 = bốn nhạc cụ: 꽹과리, 징, 장구, 북.",
+   "example": "축제에서 사물놀이 공연을 봤어요.",
+   "exampleVi": "Tôi đã xem biểu diễn nhạc gõ truyền thống ở lễ hội."
+  },
+  {
+   "ko": "부채",
+   "vi": "cái quạt tay",
+   "roman": "buchae",
+   "note": "부채춤 = múa quạt.",
+   "example": "친구에게 전통 부채를 선물했어요.",
+   "exampleVi": "Tôi đã tặng bạn chiếc quạt truyền thống."
+  },
+  {
+   "ko": "도자기",
+   "vi": "đồ gốm sứ",
+   "roman": "dojagi",
+   "example": "직접 만든 도자기에 이름을 썼어요.",
+   "exampleVi": "Tôi đã viết tên lên món đồ gốm tự tay làm."
+  },
+  {
+   "ko": "축제",
+   "vi": "lễ hội",
+   "roman": "chukje",
+   "note": "[축쩨]",
+   "example": "가을에는 여러 도시에서 축제를 해요.",
+   "exampleVi": "Vào mùa thu nhiều thành phố tổ chức lễ hội."
+  },
+  {
+   "ko": "볼거리",
+   "vi": "thứ đáng xem, cảnh để xem",
+   "roman": "bolgeori",
+   "note": "[볼꺼리]. Tương tự: 먹을거리 (đồ ăn).",
+   "example": "그 도시에는 볼거리가 많아요.",
+   "exampleVi": "Thành phố đó có nhiều thứ đáng xem."
+  },
+  {
+   "ko": "관람하다",
+   "vi": "xem (biểu diễn, triển lãm), tham quan",
+   "roman": "gwallamhada",
+   "note": "[괄람하다]. Trang trọng hơn 보다, 구경하다.",
+   "example": "박물관은 무료로 관람할 수 있습니다.",
+   "exampleVi": "Có thể tham quan bảo tàng miễn phí."
+  },
+  {
+   "ko": "체험하다",
+   "vi": "trải nghiệm",
+   "roman": "cheheomhada",
+   "note": "체험 = thể nghiệm (từ Hán Hàn).",
+   "example": "외국인들이 김치 만들기를 체험했어요.",
+   "exampleVi": "Các bạn nước ngoài đã trải nghiệm làm kimchi."
+  },
+  {
+   "ko": "풍습",
+   "vi": "phong tục",
+   "roman": "pungseup",
+   "note": "풍습 = phong tập (từ Hán Hàn). 풍습을 지키다 = giữ phong tục.",
+   "example": "나라마다 결혼 풍습이 달라요.",
+   "exampleVi": "Mỗi nước có phong tục cưới hỏi khác nhau."
+  },
+  {
+   "ko": "신기하다",
+   "vi": "lạ và thú vị, kỳ diệu",
+   "roman": "singihada",
+   "example": "처음 보는 전통 놀이가 신기했어요.",
+   "exampleVi": "Trò chơi truyền thống lần đầu thấy thật lạ và thú vị."
+  }
  ],
  "grammar": [
   {
-   "pattern": "Bị động: V + 이/히/리/기, V + 아/어지다",
-   "meaning": "Bị ..., được ... (bị động)",
-   "explanation": "Câu bị động nói về vật hay người chịu tác động, không nhấn mạnh ai làm. Tân ngữ của câu chủ động (문을 열다) trở thành chủ ngữ đi với 이/가 (문이 열리다). Có hai cách tạo: thêm 이/히/리/기 vào thân từ, hoặc dùng -아/어지다. Mỗi động từ chỉ đi với một đuôi nhất định nên phải học thuộc từng từ, không tự ghép. Người hoặc vật gây ra hành động, nếu cần nói, đi với 에게/한테 (người, động vật): 도둑이 경찰에게 잡혔어요 (tên trộm bị cảnh sát bắt).",
+   "pattern": "N만 하다",
+   "meaning": "Bằng cỡ N, to/nhỏ ngang N",
+   "explanation": "So sánh độ lớn hoặc mức độ của một thứ với một thứ khác quen thuộc, nghĩa là hai thứ ngang nhau. Khi bổ nghĩa cho danh từ thì dùng N만 한: 주먹만 한 사과 (quả táo to bằng nắm tay). 만 viết liền với danh từ, còn 하다 viết cách. Khác với N처럼 (giống như, nói về kiểu dáng, tính chất) và N보다 (so hơn kém). Cũng đừng nhầm với 만 nghĩa là “chỉ”.",
    "rules": [
-    {"condition": "Nhóm 이", "form": "V + 이다", "sample": "보다 → 보이다, 바꾸다 → 바뀌다, 쌓다 → 쌓이다"},
-    {"condition": "Nhóm 히", "form": "V + 히다", "sample": "막다 → 막히다, 닫다 → 닫히다, 잡다 → 잡히다"},
-    {"condition": "Nhóm 리 / 기", "form": "V + 리다 / 기다", "sample": "열다 → 열리다, 듣다 → 들리다, 팔다 → 팔리다 / 끊다 → 끊기다, 잠그다 → 잠기다"},
-    {"condition": "Các từ không có dạng trên", "form": "V + 아/어지다", "sample": "켜다 → 켜지다, 끄다 → 꺼지다, 깨다 → 깨지다, 만들다 → 만들어지다"}
+    {
+     "condition": "Cuối câu",
+     "form": "N만 하다",
+     "sample": "주먹만 해요, 방만 해요"
+    },
+    {
+     "condition": "Bổ nghĩa cho danh từ",
+     "form": "N만 한 N",
+     "sample": "손바닥만 한 책, 집채만 한 바위"
+    },
+    {
+     "condition": "Phủ định: không bằng",
+     "form": "N만 못하다",
+     "sample": "건강이 예전만 못해요. (Sức khỏe không bằng trước.)"
+    }
    ],
    "mistakes": [
-    "❌ 문을 열렸어요. → ✅ 문이 열렸어요. (Chủ ngữ của câu bị động dùng 이/가.)",
-    "❌ 갑자기 전화가 끊었어요. → ✅ 갑자기 전화가 끊겼어요. (Điện thoại không tự ngắt ai, phải dùng bị động.)",
-    "❌ 창문이 닫혀졌어요. → ✅ 창문이 닫혔어요. (닫히다 đã là bị động, không thêm -어지다.)"
+    "❌ 수박이 농구공만 커요. → ✅ 수박이 농구공만 해요. (Bản thân 하다 đã mang nghĩa “cỡ bằng”, không thêm 크다.)",
+    "❌ 주먹만 하는 사과 → ✅ 주먹만 한 사과. (Định ngữ là 한.)",
+    "❌ 방이 운동장 만 해요. → ✅ 방이 운동장만 해요. (만 viết liền với danh từ.)"
    ],
    "examples": [
-    {"ko": "바람 때문에 문이 닫혔어요.", "vi": "Vì gió nên cửa bị đóng lại."},
-    {"ko": "옆방에서 이상한 소리가 들려요.", "vi": "Từ phòng bên nghe thấy tiếng lạ."},
-    {"ko": "화면이 깨져서 글씨가 잘 안 보여요.", "vi": "Màn hình bị vỡ nên không nhìn rõ chữ."}
+    {
+     "ko": "이 부채는 손바닥만 해요.",
+     "vi": "Cái quạt này chỉ bằng bàn tay."
+    },
+    {
+     "ko": "농구공만 한 수박을 샀어요.",
+     "vi": "Tôi đã mua quả dưa hấu to bằng quả bóng rổ."
+    },
+    {
+     "ko": "동생 키가 벌써 저만 해요.",
+     "vi": "Em tôi đã cao bằng tôi rồi."
+    }
    ]
   },
   {
-   "pattern": "V + 자마자",
-   "meaning": "Ngay khi ..., vừa ... là ... ngay",
-   "explanation": "Việc sau xảy ra tức thì, gần như không có khoảng trống sau việc trước. Chủ ngữ hai vế có thể giống hoặc khác nhau. -자마자 không gắn quá khứ; thì của câu thể hiện ở vế sau. Vế sau có thể là câu kể, mệnh lệnh hay rủ rê. So với -고 나서 (xong rồi mới ...), mẫu này nhấn mạnh tính tức thì.",
+   "pattern": "N(으)로 유명하다",
+   "meaning": "Nổi tiếng về / nhờ N",
+   "explanation": "Chủ ngữ là nơi chốn, người hay vật nổi tiếng; N trước (으)로 là lý do làm cho nó nổi tiếng. Khi bổ nghĩa cho danh từ thì dùng N(으)로 유명한 N: 도자기로 유명한 도시. Nếu chính N nổi tiếng thì chỉ cần N이/가 유명하다: 전주는 비빔밥이 유명해요 cũng đúng, nghĩa là ở Jeonju thì món bibimbap nổi tiếng.",
    "rules": [
-    {"condition": "Mọi động từ, có hay không có patchim", "form": "V + 자마자", "sample": "사다 → 사자마자, 끝나다 → 끝나자마자, 먹다 → 먹자마자"},
-    {"condition": "Patchim ㄹ, bất quy tắc: giữ nguyên thân từ", "form": "V + 자마자", "sample": "만들다 → 만들자마자, 듣다 → 듣자마자"},
-    {"condition": "Danh từ chỉ hành động", "form": "N하자마자", "sample": "도착 → 도착하자마자, 졸업 → 졸업하자마자"}
+    {
+     "condition": "Danh từ không có patchim hoặc có patchim ㄹ",
+     "form": "N로 유명하다",
+     "sample": "도자기 → 도자기로, 쌀 → 쌀로"
+    },
+    {
+     "condition": "Danh từ có patchim khác",
+     "form": "N으로 유명하다",
+     "sample": "비빔밥 → 비빔밥으로, 탈춤 → 탈춤으로"
+    },
+    {
+     "condition": "Bổ nghĩa cho danh từ",
+     "form": "N(으)로 유명한 N",
+     "sample": "바다로 유명한 도시"
+    }
    ],
    "mistakes": [
-    "❌ 집에 도착했자마자 잤어요. → ✅ 집에 도착하자마자 잤어요. (Không gắn quá khứ trước -자마자.)",
-    "❌ 그 소식을 들자마자 울었어요. → ✅ 그 소식을 듣자마자 울었어요. (Trước ㅈ, thân từ bất quy tắc ㄷ không đổi.)",
-    "❌ 졸업하자마자 2년 후에 취직했어요. → ✅ 졸업하고 2년 후에 취직했어요. (Có khoảng cách thời gian thì không dùng -자마자.)"
+    "❌ 전주는 비빔밥에 유명해요. → ✅ 전주는 비빔밥으로 유명해요. (Lý do nổi tiếng dùng (으)로.)",
+    "❌ 이천은 쌀으로 유명해요. → ✅ 이천은 쌀로 유명해요. (Patchim ㄹ đi với 로.)",
+    "❌ 도자기로 유명하는 도시 → ✅ 도자기로 유명한 도시. (유명하다 là tính từ nên định ngữ là 유명한.)"
    ],
    "examples": [
-    {"ko": "노트북을 사자마자 고장 났어요.", "vi": "Vừa mua máy tính xách tay thì nó hỏng ngay."},
-    {"ko": "수업이 끝나자마자 서비스 센터에 갔어요.", "vi": "Ngay khi tan học, tôi đã đến trung tâm bảo hành."},
-    {"ko": "집에 도착하자마자 전화해 주세요.", "vi": "Về đến nhà thì gọi ngay cho tôi nhé."}
+    {
+     "ko": "안동은 탈춤으로 유명해요.",
+     "vi": "Andong nổi tiếng về múa mặt nạ."
+    },
+    {
+     "ko": "이천은 쌀과 도자기로 유명해요.",
+     "vi": "Icheon nổi tiếng về gạo và gốm sứ."
+    },
+    {
+     "ko": "하롱베이는 아름다운 경치로 유명한 곳이에요.",
+     "vi": "Vịnh Hạ Long là nơi nổi tiếng về cảnh đẹp."
+    }
    ]
   },
   {
-   "pattern": "V + (으)ㄹ 수밖에 없다",
-   "meaning": "Không còn cách nào khác ngoài ..., đành phải ...",
-   "explanation": "Diễn tả rằng trong hoàn cảnh đó chỉ còn một lựa chọn, hoặc kết quả đó là đương nhiên. Thường đi sau một lý do: -아/어서, -(으)니까. Khác với -아/어야 하다 (nghĩa vụ, việc cần làm), mẫu này mang ý “không muốn cũng phải chịu”. 밖에 là tiểu từ đã học ở bài 1 nên viết liền với 수 và luôn đi với 없다.",
+   "pattern": "N(이)라도",
+   "meaning": "dù chỉ là N, ít ra là N (cũng được)",
+   "explanation": "Nêu một lựa chọn không phải tốt nhất nhưng tạm chấp nhận được, vì điều mong muốn hơn không thực hiện được. Vế sau thường là lời khuyên, đề nghị, rủ rê, mong muốn: -(으)세요, -(으)ㄹ까요?, -(으)ㅂ시다, -고 싶다. (이)라도 thay cho 이/가, 을/를; các tiểu từ khác thì giữ lại: 집에서라도. So với N(이)나 (chọn đại một thứ, không quan trọng lắm), N(이)라도 mang ý “không có thứ tốt hơn thì thứ này cũng được”. Đi với từ nghi vấn như 언제, 누구 thì nghĩa là “bất cứ”: 언제라도 오세요.",
    "rules": [
-    {"condition": "Thân từ không có patchim", "form": "-ㄹ 수밖에 없다", "sample": "사다 → 살 수밖에 없어요, 기다리다 → 기다릴 수밖에 없어요"},
-    {"condition": "Thân từ có patchim", "form": "-을 수밖에 없다", "sample": "먹다 → 먹을 수밖에 없어요, 걷다 → 걸을 수밖에 없어요"},
-    {"condition": "Patchim ㄹ: bỏ ㄹ rồi thêm ㄹ", "form": "-ㄹ 수밖에 없다", "sample": "팔다 → 팔 수밖에 없어요"},
-    {"condition": "Tính từ: kết quả đương nhiên", "form": "A + (으)ㄹ 수밖에 없다", "sample": "비싸다 → 비쌀 수밖에 없어요"}
+    {
+     "condition": "Danh từ không có patchim",
+     "form": "N라도",
+     "sample": "커피 → 커피라도, 부채 → 부채라도"
+    },
+    {
+     "condition": "Danh từ có patchim (kể cả ㄹ)",
+     "form": "N이라도",
+     "sample": "빵 → 빵이라도, 물 → 물이라도"
+    },
+    {
+     "condition": "Sau tiểu từ 에, 에서",
+     "form": "N에라도, N에서라도",
+     "sample": "집에서라도 연습하세요."
+    }
    ],
    "mistakes": [
-    "❌ 새로 살 수밖에 있어요. → ✅ 새로 살 수밖에 없어요. (밖에 luôn đi với từ phủ định.)",
-    "❌ 걸어갈 수 밖에 없어요. → ✅ 걸어갈 수밖에 없어요. (밖에 viết liền với 수.)",
-    "❌ 기다렸을 수밖에 없어요. (muốn nói “đã đành phải chờ”) → ✅ 기다릴 수밖에 없었어요. (Quá khứ chia ở 없다.)"
+    "❌ 배고프면 라면라도 드세요. → ✅ 배고프면 라면이라도 드세요. (Có patchim thì dùng 이라도.)",
+    "❌ 저는 비빔밥이라도 제일 좋아해요. → ✅ 저는 비빔밥을 제일 좋아해요. (Thứ thích nhất không phải lựa chọn tạm chấp nhận.)",
+    "❌ 목이 마르면 물을이라도 드세요. → ✅ 목이 마르면 물이라도 드세요. ((이)라도 thay cho 을/를.)"
    ],
    "examples": [
-    {"ko": "버스가 끊겨서 택시를 탈 수밖에 없었어요.", "vi": "Hết xe buýt nên tôi đành phải đi taxi."},
-    {"ko": "부품이 없으면 새로 살 수밖에 없어요.", "vi": "Nếu không có linh kiện thì chỉ còn cách mua mới."},
-    {"ko": "매일 늦게 자니까 피곤할 수밖에 없지요.", "vi": "Ngày nào cũng ngủ muộn thì mệt là phải rồi."}
+    {
+     "ko": "배가 고프면 이 빵이라도 드세요.",
+     "vi": "Nếu đói thì bạn ăn tạm cái bánh mì này đi."
+    },
+    {
+     "ko": "멀리 갈 수 없으면 가까운 박물관이라도 구경합시다.",
+     "vi": "Nếu không đi xa được thì ít ra mình cùng tham quan bảo tàng ở gần đi."
+    },
+    {
+     "ko": "바쁘지만 잠깐이라도 만나고 싶어요.",
+     "vi": "Tuy bận nhưng tôi vẫn muốn gặp bạn dù chỉ một lát."
+    }
    ]
   }
  ],
  "dialogue": {
-  "title": "Máy giặt bị hỏng",
-  "context": "Máy giặt nhà Linh bị hỏng. Cô gọi đến trung tâm bảo hành và nói chuyện với thợ Park Jun-ho.",
-  "speakers": {"A": {"name": "Linh", "nameKo": "린", "gender": "female"}, "B": {"name": "Park Jun-ho", "nameKo": "박준호", "gender": "male"}},
+  "title": "Một ngày ở làng dân gian",
+  "context": "Eun-ji dẫn Khải đi tham quan Làng dân gian Hàn Quốc ở Yongin.",
+  "speakers": {
+   "A": {
+    "name": "Eun-ji",
+    "nameKo": "은지",
+    "gender": "female"
+   },
+   "B": {
+    "name": "Khải",
+    "nameKo": "카이",
+    "gender": "male"
+   }
+  },
   "lines": [
-   {"speaker": "A", "ko": "여보세요? 서비스 센터지요? 세탁기가 고장 났어요.", "vi": "A lô? Trung tâm bảo hành phải không ạ? Máy giặt nhà tôi bị hỏng."},
-   {"speaker": "B", "ko": "네, 고객님. 어떤 문제가 있으세요?", "vi": "Vâng, thưa quý khách. Máy gặp vấn đề gì ạ?"},
-   {"speaker": "A", "ko": "전원을 켜자마자 꺼져요. 그리고 바닥에 물이 새요.", "vi": "Vừa bật nguồn lên là tắt ngay. Mà nước còn rò ra sàn."},
-   {"speaker": "B", "ko": "세탁기 문은 잘 닫히나요?", "vi": "Cửa máy giặt có đóng kín không ạ?"},
-   {"speaker": "A", "ko": "네, 문은 잘 닫혀요. 그런데 안에서 이상한 소리가 들려요.", "vi": "Có, cửa vẫn đóng tốt. Nhưng nghe có tiếng lạ ở bên trong."},
-   {"speaker": "B", "ko": "그럼 부품을 바꿀 수밖에 없습니다. 언제 사셨어요?", "vi": "Vậy thì chỉ còn cách thay linh kiện thôi ạ. Quý khách mua khi nào?"},
-   {"speaker": "A", "ko": "작년 겨울에 샀어요. 아직 보증 기간이에요?", "vi": "Tôi mua mùa đông năm ngoái. Vẫn còn hạn bảo hành chứ ạ?"},
-   {"speaker": "B", "ko": "네, 보증 기간이 2년이니까 무료로 수리해 드리겠습니다.", "vi": "Vâng, thời hạn bảo hành là hai năm nên chúng tôi sẽ sửa miễn phí ạ."},
-   {"speaker": "A", "ko": "다행이네요. 오늘 방문하실 수 있어요?", "vi": "May quá. Hôm nay anh đến được không?"},
-   {"speaker": "B", "ko": "네, 지금 하는 일이 끝나자마자 가겠습니다.", "vi": "Vâng, xong việc đang làm là tôi sẽ đến ngay."}
+   {
+    "speaker": "A",
+    "ko": "카이 씨, 여기가 한국민속촌이에요. 조상들의 생활에 대해서 배울 수 있는 곳이에요.",
+    "vi": "Khải này, đây là Làng dân gian Hàn Quốc. Là nơi có thể tìm hiểu về cuộc sống của tổ tiên."
+   },
+   {
+    "speaker": "B",
+    "ko": "와, 볼거리가 정말 많네요. 이 한옥은 마당이 아주 넓어요.",
+    "vi": "Ồ, nhiều thứ đáng xem thật. Ngôi nhà hanok này có sân rộng quá."
+   },
+   {
+    "speaker": "A",
+    "ko": "방에도 들어가 보세요. 온돌이 있어서 바닥이 따뜻해요.",
+    "vi": "Bạn vào thử trong phòng đi. Có hệ thống sưởi sàn nên sàn ấm lắm."
+   },
+   {
+    "speaker": "B",
+    "ko": "신기하네요. 그런데 마당에 있는 저건 뭐예요? 크기가 어린아이만 해요.",
+    "vi": "Lạ thật. Mà cái ở ngoài sân kia là gì vậy? Nó to bằng cả một đứa trẻ."
+   },
+   {
+    "speaker": "A",
+    "ko": "김치나 간장을 넣는 항아리예요. 옛날에는 집집마다 있었어요.",
+    "vi": "Đó là cái chum để đựng kimchi hoặc nước tương. Ngày xưa nhà nào cũng có."
+   },
+   {
+    "speaker": "B",
+    "ko": "여기에서 도자기도 만들어 볼 수 있어요?",
+    "vi": "Ở đây có được làm thử đồ gốm không?"
+   },
+   {
+    "speaker": "A",
+    "ko": "오늘은 사람이 많아서 어려울 것 같아요. 이천이 도자기로 유명하니까 다음에 같이 체험하러 가요.",
+    "vi": "Hôm nay đông người nên chắc là khó. Icheon nổi tiếng về gốm sứ nên lần sau chúng mình cùng đến đó trải nghiệm nhé."
+   },
+   {
+    "speaker": "B",
+    "ko": "그럼 오늘은 탈춤 공연이라도 볼까요?",
+    "vi": "Vậy hôm nay ít ra mình xem biểu diễn múa mặt nạ nhé?"
+   },
+   {
+    "speaker": "A",
+    "ko": "좋아요. 두 시에 시작하니까 공연을 보고 나서 비빔밥을 먹어요.",
+    "vi": "Được đấy. Hai giờ bắt đầu, xem biểu diễn xong mình đi ăn bibimbap."
+   }
   ]
  },
  "exercises": [
-  {"id": "s3u17-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "바람이 세게 불어서 창문이 ___.", "sentenceVi": "Gió thổi mạnh nên cửa sổ bị đóng lại.", "options": ["닫았어요", "닫혔어요", "닫으세요", "닫고 있어요"], "answer": 1, "explanation": "창문이 là chủ ngữ chịu tác động nên dùng bị động: 닫다 → 닫히다 → 닫혔어요."},
-  {"id": "s3u17-e2", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "새 휴대폰을 ___ 떨어뜨려서 화면이 깨졌어요.", "sentenceVi": "Vừa mua điện thoại mới xong tôi đã làm rơi ngay nên màn hình bị vỡ.", "options": ["사려면", "사거나", "샀자마자", "사자마자"], "answer": 3, "explanation": "“Vừa ... xong là ... ngay” → V + 자마자, không gắn quá khứ: 사자마자."},
-  {"id": "s3u17-e3", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "엘리베이터가 고장 나서 10층까지 걸어서 ___.", "sentenceVi": "Thang máy hỏng nên tôi đành phải đi bộ lên tầng 10.", "options": ["올라갈 수밖에 없었어요", "올라갈 수밖에 있었어요", "올라간 적이 없어요", "올라가지 말라고 했어요"], "answer": 0, "explanation": "Không còn cách nào khác → -(으)ㄹ 수밖에 없다. 밖에 luôn đi với 없다."},
-  {"id": "s3u17-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "막히다", "vi": "bị tắc"}, {"ko": "깨지다", "vi": "bị vỡ"}, {"ko": "끊기다", "vi": "bị ngắt"}, {"ko": "새다", "vi": "rò rỉ"}, {"ko": "꺼지다", "vi": "bị tắt"}], "explanation": "막다 → 막히다, 깨다 → 깨지다, 끊다 → 끊기다, 끄다 → 꺼지다 là các cặp chủ động – bị động. 물이 새다 = rò nước."},
-  {"id": "s3u17-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "어제 휴대폰을 물에 떨어뜨렸어요. 처음에는 괜찮았는데 저녁부터 전원이 안 켜졌어요. 오늘 수업이 끝나자마자 서비스 센터에 갔어요. 기사님은 부품을 바꿔야 한다고 하셨어요. 보증 기간이 끝나서 돈을 낼 수밖에 없었어요. 수리는 이틀쯤 걸린다고 해요.", "passageVi": "Hôm qua tôi làm rơi điện thoại xuống nước. Lúc đầu thì không sao nhưng từ tối máy không lên nguồn. Hôm nay ngay khi tan học, tôi đã đến trung tâm bảo hành. Anh thợ nói phải thay linh kiện. Vì hết hạn bảo hành nên tôi đành phải trả tiền. Nghe nói sửa mất khoảng hai ngày.", "question": "Vì sao người viết phải trả tiền?", "options": ["Vì muốn sửa nhanh hơn", "Vì mua điện thoại mới", "Vì đã hết hạn bảo hành", "Vì làm mất linh kiện"], "answer": 2, "explanation": "“보증 기간이 끝나서 돈을 낼 수밖에 없었어요” → hết hạn bảo hành nên đành trả tiền."},
-  {"id": "s3u17-e6", "type": "reading", "skill": "reading", "prompt": "Đọc thông báo của chung cư và trả lời câu hỏi.", "passage": "안녕하세요. 아파트에서 알려 드립니다. 어젯밤부터 엘리베이터가 작동하지 않고 있습니다. 지금 수리 기사가 고치고 있지만 필요한 부품이 아직 도착하지 않았습니다. 오늘 저녁까지는 계단으로 다녀 주시기 바랍니다. 수리가 끝나자마자 다시 알려 드리겠습니다.", "passageVi": "Xin chào quý vị. Chung cư xin thông báo. Từ đêm qua thang máy không hoạt động. Hiện thợ đang sửa nhưng linh kiện cần thiết vẫn chưa đến. Mong quý vị đi cầu thang bộ đến tối nay. Ngay khi sửa xong, chúng tôi sẽ thông báo lại.", "question": "Nội dung nào đúng với thông báo?", "options": ["Đến tối nay phải đi cầu thang bộ", "Thang máy đã sửa xong", "Thợ chưa đến chung cư", "Cầu thang bộ đang được sửa"], "answer": 0, "explanation": "“오늘 저녁까지는 계단으로 다녀 주시기 바랍니다” → đi cầu thang bộ đến tối nay. Thợ đã đến và đang sửa, chỉ linh kiện chưa đến."},
-  {"id": "s3u17-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết chuyện gì đã xảy ra.", "audio": "친구와 통화하고 있었는데 갑자기 전화가 끊겼어요.", "voice": "female", "options": ["Người nói cúp máy vì giận bạn", "Cuộc gọi đột nhiên bị ngắt", "Bạn không nghe điện thoại", "Người nói làm rơi điện thoại"], "answer": 1, "explanation": "끊기다 (bị ngắt) là bị động của 끊다; 갑자기 = đột nhiên."},
-  {"id": "s3u17-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và cho biết người nói làm gì ngay khi về đến nhà.", "audio": "어제는 너무 피곤해서 집에 도착하자마자 잤어요.", "voice": "male", "options": ["Ăn tối", "Tắm", "Gọi điện", "Đi ngủ"], "answer": 3, "explanation": "집에 도착하자마자 잤어요 = vừa về đến nhà là ngủ ngay."},
-  {"id": "s3u17-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "부품이 없어서 새로 살 수밖에 없어요.", "voice": "female", "words": ["부품이", "없어서", "새로", "살", "수밖에", "없어요."], "translation": "Vì không có linh kiện nên đành phải mua mới.", "explanation": "Lý do (없어서) đứng trước, kết quả không tránh được (살 수밖에 없어요) đứng sau."},
-  {"id": "s3u17-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "컴퓨터를 켜자마자 이상한 소리가 들렸어요.", "voice": "male", "words": ["컴퓨터를", "켜자마자", "이상한", "소리가", "들렸어요."], "translation": "Vừa bật máy tính lên là nghe thấy tiếng lạ.", "explanation": "V + 자마자 đứng ở vế trước; 소리가 들리다 (nghe thấy tiếng) là dạng bị động của 듣다."}
+  {
+   "id": "s3u17-e1",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn phần còn thiếu để hoàn thành câu.",
+   "sentence": "궁궐에 갈 시간이 없으면 이 근처 박물관___ 구경하세요.",
+   "sentenceVi": "Nếu không có thời gian đi cung điện thì ít ra hãy tham quan bảo tàng gần đây.",
+   "options": [
+    "이라도",
+    "라도",
+    "처럼",
+    "으로"
+   ],
+   "answer": 0,
+   "explanation": "Lựa chọn tạm chấp nhận được: N(이)라도. 박물관 có patchim ㄴ → 박물관이라도."
+  },
+  {
+   "id": "s3u17-e2",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn phần còn thiếu để hoàn thành câu.",
+   "sentence": "시장에서 주먹___ 사과를 팔고 있었어요.",
+   "sentenceVi": "Ở chợ người ta bán những quả táo to bằng nắm tay.",
+   "options": [
+    "보다",
+    "으로",
+    "만 하는",
+    "만 한"
+   ],
+   "answer": 3,
+   "explanation": "So sánh ngang cỡ và bổ nghĩa cho danh từ: N만 한 N → 주먹만 한 사과."
+  },
+  {
+   "id": "s3u17-e3",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.",
+   "sentence": "안동은 탈춤___ 유명한 도시예요.",
+   "sentenceVi": "Andong là thành phố nổi tiếng về múa mặt nạ.",
+   "options": [
+    "으로",
+    "로",
+    "에게",
+    "을"
+   ],
+   "answer": 0,
+   "explanation": "Lý do nổi tiếng: N(으)로 유명하다. 탈춤 có patchim ㅁ → 탈춤으로."
+  },
+  {
+   "id": "s3u17-e4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
+   "pairs": [
+    {
+     "ko": "탈춤",
+     "vi": "múa mặt nạ"
+    },
+    {
+     "ko": "도자기",
+     "vi": "đồ gốm sứ"
+    },
+    {
+     "ko": "부채",
+     "vi": "cái quạt tay"
+    },
+    {
+     "ko": "궁궐",
+     "vi": "cung điện"
+    },
+    {
+     "ko": "조상",
+     "vi": "tổ tiên"
+    }
+   ],
+   "explanation": "탈 (mặt nạ) + 춤 (điệu múa) → 탈춤. 조상 là tổ tiên, 궁궐 là nơi vua ở."
+  },
+  {
+   "id": "s3u17-e5",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
+   "passage": "한옥은 한국의 전통 집입니다. 한옥에는 온돌이 있어서 겨울에도 바닥이 따뜻합니다. 여름에는 바람이 잘 들어와서 시원합니다. 전주는 한옥 마을로 유명합니다. 이 마을에는 한복을 빌려주는 가게가 많아서 한복을 입고 사진을 찍을 수 있습니다. 한옥에서 하룻밤 자는 체험도 할 수 있습니다.",
+   "passageVi": "Hanok là nhà truyền thống của Hàn Quốc. Hanok có hệ thống sưởi sàn nên mùa đông sàn nhà vẫn ấm. Mùa hè gió vào nhiều nên mát. Jeonju nổi tiếng về làng hanok. Trong làng có nhiều cửa hàng cho thuê hanbok nên có thể mặc hanbok chụp ảnh. Cũng có thể trải nghiệm ngủ một đêm trong nhà hanok.",
+   "question": "Nội dung nào đúng với đoạn văn?",
+   "options": [
+    "Hanok chỉ ấm vào mùa hè",
+    "Không được ngủ lại trong hanok",
+    "Jeonju nổi tiếng về làng hanok",
+    "Phải tự mang hanbok đến làng"
+   ],
+   "answer": 2,
+   "explanation": "“전주는 한옥 마을로 유명합니다.” Trong làng có chỗ cho thuê hanbok và được ngủ lại trong hanok."
+  },
+  {
+   "id": "s3u17-e6",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
+   "passage": "지난 토요일에 우리 반은 이천 도자기 축제에 갔어요. 우리는 선생님과 함께 도자기를 직접 만들었어요. 저는 손바닥만 한 작은 컵을 만들었어요. 생각보다 어려웠지만 정말 신기했어요. 오후에는 사물놀이 공연도 관람했어요. 컵은 한 달 후에 집으로 보내 준다고 해요.",
+   "passageVi": "Thứ Bảy tuần trước, lớp tôi đến lễ hội gốm sứ Icheon. Chúng tôi đã cùng cô giáo tự tay làm đồ gốm. Tôi đã làm một chiếc cốc nhỏ bằng bàn tay. Khó hơn tôi nghĩ nhưng thật sự thú vị. Buổi chiều chúng tôi còn xem biểu diễn nhạc gõ truyền thống. Nghe nói một tháng sau họ sẽ gửi cốc về nhà.",
+   "question": "Người viết đã làm gì ở lễ hội?",
+   "options": [
+    "Làm một chiếc cốc nhỏ",
+    "Mua một chiếc cốc to",
+    "Biểu diễn nhạc gõ",
+    "Mang chiếc cốc về nhà ngay"
+   ],
+   "answer": 0,
+   "explanation": "“손바닥만 한 작은 컵을 만들었어요” → làm chiếc cốc nhỏ bằng bàn tay. Nhạc gõ thì chỉ xem, còn cốc một tháng sau mới nhận."
+  },
+  {
+   "id": "s3u17-e7",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và cho biết người nói đề nghị làm gì.",
+   "audio": "표가 없어서 판소리 공연은 볼 수 없어요. 탈춤이라도 보러 갑시다.",
+   "voice": "female",
+   "options": [
+    "Đi xem múa mặt nạ",
+    "Đi nghe pansori",
+    "Mua vé cho ngày mai",
+    "Về nhà nghỉ"
+   ],
+   "answer": 0,
+   "explanation": "탈춤이라도 보러 갑시다: không xem được pansori thì ít ra đi xem múa mặt nạ."
+  },
+  {
+   "id": "s3u17-e8",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và cho biết vật được nói đến to bằng cái gì.",
+   "audio": "어제 농구공만 한 수박을 샀어요.",
+   "voice": "male",
+   "options": [
+    "Bằng nắm tay",
+    "Bằng quả bóng rổ",
+    "Bằng cái đầu",
+    "Bằng đứa trẻ"
+   ],
+   "answer": 1,
+   "explanation": "농구공만 한 수박 = quả dưa hấu to bằng quả bóng rổ."
+  },
+  {
+   "id": "s3u17-e9",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "이 도시는 전통 축제로 유명한 곳이에요.",
+   "voice": "female",
+   "words": [
+    "이",
+    "도시는",
+    "전통",
+    "축제로",
+    "유명한",
+    "곳이에요."
+   ],
+   "translation": "Thành phố này là nơi nổi tiếng về lễ hội truyền thống.",
+   "explanation": "N(으)로 유명한 + N: 축제로 유명한 곳."
+  },
+  {
+   "id": "s3u17-e10",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "시간이 없으면 사진이라도 찍고 가세요.",
+   "voice": "male",
+   "words": [
+    "시간이",
+    "없으면",
+    "사진이라도",
+    "찍고",
+    "가세요."
+   ],
+   "translation": "Nếu không có thời gian thì ít ra hãy chụp tấm ảnh rồi hẵng đi.",
+   "explanation": "사진 có patchim → 사진이라도; nó thay cho 사진을 nên đứng ngay trước 찍고."
+  }
  ]
 }

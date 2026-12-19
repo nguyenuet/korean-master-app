@@ -1,52 +1,496 @@
 {
  "vocab": [
-  {"ko": "메뉴", "vi": "thực đơn, món trong thực đơn", "roman": "menyu", "note": "Từ gốc Anh: menu.", "example": "메뉴 좀 보여 주세요.", "exampleVi": "Cho tôi xem thực đơn với."},
-  {"ko": "주문하다", "vi": "gọi món, đặt hàng", "roman": "jumunhada", "note": "注文 = chú văn.", "example": "비빔밥을 두 그릇 주문했어요.", "exampleVi": "Tôi đã gọi hai bát bibimbap."},
-  {"ko": "종업원", "vi": "nhân viên phục vụ", "roman": "jongeobwon", "note": "[종어붠]. Trong quán thường gọi 여기요! hoặc 저기요!", "example": "종업원이 아주 친절해요.", "exampleVi": "Nhân viên phục vụ rất thân thiện."},
-  {"ko": "손님", "vi": "khách, quý khách", "roman": "sonnim", "example": "점심시간에는 손님이 아주 많아요.", "exampleVi": "Giờ ăn trưa có rất nhiều khách."},
-  {"ko": "추천하다", "vi": "giới thiệu, gợi ý", "roman": "chucheonhada", "note": "推薦 = suy tiến, tiến cử.", "example": "맛있는 음식을 추천해 주세요.", "exampleVi": "Hãy gợi ý cho tôi món ngon."},
-  {"ko": "반찬", "vi": "món ăn kèm", "roman": "banchan", "note": "Ở quán Hàn, món ăn kèm thường được cho thêm miễn phí.", "example": "이 식당은 반찬이 많이 나와요.", "exampleVi": "Quán này cho nhiều món ăn kèm."},
-  {"ko": "그릇", "vi": "bát, tô", "roman": "geureut", "note": "[그륻]. Vừa là danh từ, vừa là đơn vị đếm: 한 그릇.", "example": "밥 한 그릇 더 주세요.", "exampleVi": "Cho tôi thêm một bát cơm."},
-  {"ko": "숟가락", "vi": "thìa, muỗng", "roman": "sutgarak", "note": "[숟까락]. Thìa và đũa gọi chung là 수저.", "example": "한국에서는 밥을 숟가락으로 먹어요.", "exampleVi": "Ở Hàn Quốc người ta ăn cơm bằng thìa."},
-  {"ko": "젓가락", "vi": "đũa", "roman": "jeotgarak", "note": "[젇까락]. Viết ㅅ, khác với 숟가락 viết ㄷ.", "example": "젓가락을 하나 더 주세요.", "exampleVi": "Cho tôi thêm một đôi đũa."},
-  {"ko": "소금", "vi": "muối", "roman": "sogeum", "example": "소금을 조금만 넣으세요.", "exampleVi": "Hãy cho một chút muối thôi."},
-  {"ko": "간장", "vi": "nước tương, xì dầu", "roman": "ganjang", "example": "간장이 없어서 소금을 넣었어요.", "exampleVi": "Không có nước tương nên tôi đã cho muối."},
-  {"ko": "인분", "vi": "suất, phần ăn", "roman": "inbun", "note": "Đơn vị đếm suất ăn, hay dùng khi gọi thịt nướng: 이 인분 (hai suất).", "example": "불고기 이 인분 주세요.", "exampleVi": "Cho tôi hai suất bulgogi."},
-  {"ko": "찍다", "vi": "chấm; chụp (ảnh)", "roman": "jjikda", "note": "[찍따]. 간장에 찍다 = chấm nước tương; 사진을 찍다 = chụp ảnh.", "example": "만두를 간장에 찍어 먹어요.", "exampleVi": "Tôi ăn bánh mandu chấm nước tương."},
-  {"ko": "싱겁다", "vi": "nhạt", "roman": "singgeopda", "note": "[싱겁따]. Bất quy tắc ㅂ: 싱거워요. Trái nghĩa: 짜다 (mặn).", "example": "국이 좀 싱거워요.", "exampleVi": "Canh hơi nhạt."},
-  {"ko": "배가 부르다", "vi": "no bụng", "roman": "baega bureuda", "note": "Bất quy tắc 르: 배가 불러요. Trái nghĩa: 배가 고프다.", "example": "배가 불러서 더 못 먹겠어요.", "exampleVi": "Tôi no rồi nên không ăn thêm được nữa."},
-  {"ko": "남기다", "vi": "để lại, bỏ thừa", "roman": "namgida", "note": "남다 = còn lại; 남기다 = để thừa lại.", "example": "음식을 남기지 마세요.", "exampleVi": "Đừng bỏ thừa đồ ăn."}
+  {
+   "ko": "부동산",
+   "vi": "văn phòng nhà đất; bất động sản",
+   "roman": "budongsan",
+   "note": "不動産 = bất động sản. Ở Hàn Quốc muốn thuê nhà thường đến 부동산.",
+   "example": "집을 구하러 부동산에 갔어요.",
+   "exampleVi": "Tôi đến văn phòng nhà đất để tìm nhà."
+  },
+  {
+   "ko": "구하다",
+   "vi": "tìm kiếm (nhà, việc, người)",
+   "roman": "guhada",
+   "note": "집을 구하다 = tìm nhà, 아르바이트를 구하다 = tìm việc làm thêm.",
+   "example": "학교 근처에서 방을 구하고 있어요.",
+   "exampleVi": "Tôi đang tìm phòng gần trường."
+  },
+  {
+   "ko": "원룸",
+   "vi": "phòng trọ khép kín một phòng",
+   "roman": "wollum",
+   "note": "Đọc [월룸] theo quy tắc, nhưng thực tế hay nghe [원눔]. Từ gốc Anh: one room, phổ biến với sinh viên.",
+   "example": "저는 작은 원룸에 살아요.",
+   "exampleVi": "Tôi sống trong một phòng trọ khép kín nhỏ."
+  },
+  {
+   "ko": "월세",
+   "vi": "tiền thuê nhà hằng tháng; hình thức thuê theo tháng",
+   "roman": "wolse",
+   "note": "[월쎄]. 月貰 = nguyệt thế.",
+   "example": "월세가 얼마예요?",
+   "exampleVi": "Tiền thuê mỗi tháng bao nhiêu?"
+  },
+  {
+   "ko": "보증금",
+   "vi": "tiền đặt cọc",
+   "roman": "bojeunggeum",
+   "note": "保證金 = bảo chứng kim. Khi chuyển đi sẽ được trả lại.",
+   "example": "보증금이 너무 비싸요.",
+   "exampleVi": "Tiền đặt cọc đắt quá."
+  },
+  {
+   "ko": "관리비",
+   "vi": "phí quản lý",
+   "roman": "gwallibi",
+   "note": "[괄리비] – ㄴ + ㄹ thành ㄹㄹ. 管理費 = quản lý phí.",
+   "example": "관리비는 한 달에 오만 원이에요.",
+   "exampleVi": "Phí quản lý là 50.000 won một tháng."
+  },
+  {
+   "ko": "계약하다",
+   "vi": "ký hợp đồng",
+   "roman": "gyeyakada",
+   "note": "[계야카다], cũng đọc [게야카다]. 契約 = khế ước.",
+   "example": "어제 새 집을 계약했어요.",
+   "exampleVi": "Hôm qua tôi đã ký hợp đồng thuê nhà mới."
+  },
+  {
+   "ko": "계약서",
+   "vi": "bản hợp đồng",
+   "roman": "gyeyakseo",
+   "note": "[계약써], cũng đọc [게약써].",
+   "example": "계약서를 잘 읽어 보세요.",
+   "exampleVi": "Hãy đọc kỹ hợp đồng."
+  },
+  {
+   "ko": "집주인",
+   "vi": "chủ nhà",
+   "roman": "jipjuin",
+   "note": "[집쭈인]. 주인 = chủ nhân.",
+   "example": "집주인이 친절해서 좋아요.",
+   "exampleVi": "Chủ nhà thân thiện nên tôi rất thích."
+  },
+  {
+   "ko": "이사하다",
+   "vi": "chuyển nhà",
+   "roman": "isahada",
+   "note": "이사 가다 = chuyển đi, 이사 오다 = chuyển đến.",
+   "example": "다음 주에 이사할 거예요.",
+   "exampleVi": "Tuần sau tôi sẽ chuyển nhà."
+  },
+  {
+   "ko": "주변",
+   "vi": "xung quanh",
+   "roman": "jubyeon",
+   "note": "周邊 = chu biên.",
+   "example": "집 주변에 시장이 있어요.",
+   "exampleVi": "Xung quanh nhà có chợ."
+  },
+  {
+   "ko": "햇빛",
+   "vi": "ánh nắng",
+   "roman": "haetbit",
+   "note": "[핻삗].",
+   "example": "이 방은 햇빛이 잘 들어와요.",
+   "exampleVi": "Phòng này đón nhiều nắng."
+  },
+  {
+   "ko": "가구",
+   "vi": "đồ nội thất",
+   "roman": "gagu",
+   "note": "家具 = gia cụ.",
+   "example": "방에 가구가 다 있어요.",
+   "exampleVi": "Trong phòng có đủ đồ nội thất."
+  },
+  {
+   "ko": "세탁기",
+   "vi": "máy giặt",
+   "roman": "setakgi",
+   "note": "[세탁끼]. 洗濯機.",
+   "example": "세탁기가 있어서 편리해요.",
+   "exampleVi": "Có máy giặt nên tiện lắm."
+  },
+  {
+   "ko": "냉장고",
+   "vi": "tủ lạnh",
+   "roman": "naengjanggo",
+   "note": "冷藏庫 = lãnh tàng khố.",
+   "example": "우유를 냉장고에 넣으세요.",
+   "exampleVi": "Hãy cho sữa vào tủ lạnh."
+  },
+  {
+   "ko": "열쇠",
+   "vi": "chìa khóa",
+   "roman": "yeolsoe",
+   "note": "[열쐬].",
+   "example": "열쇠를 책상 위에 놓았어요.",
+   "exampleVi": "Tôi để chìa khóa trên bàn."
+  }
  ],
  "grammar": [
-  {"pattern": "Bất quy tắc 르", "meaning": "르 + 아/어 → ㄹ라/ㄹ러 (고르다 → 골라요)", "explanation": "Hầu hết động từ, tính từ có thân kết thúc bằng 르 thay đổi khi gặp 아/어: ㅡ rụng đi và thêm một ㄹ vào làm patchim của âm tiết trước. Âm tiết trước 르 có ㅏ hoặc ㅗ thì thành ㄹ라 (모르다 → 몰라요), còn lại thành ㄹ러 (부르다 → 불러요). Trước các đuôi khác (-고, -지만, -(으)면, -ㅂ니다) thì không đổi: 고르고, 모르면, 빠릅니다. Nhóm thường gặp: 고르다, 모르다, 다르다, 빠르다, 부르다, 자르다, 흐르다. Vài từ như 따르다, 들르다 chỉ rụng ㅡ như quy tắc đã học: 따라요, 들러요.", "rules": [{"condition": "Âm tiết trước 르 có ㅏ, ㅗ", "form": "르 + 아요 → ㄹ라요", "sample": "모르다 → 몰라요, 고르다 → 골라요, 다르다 → 달라요, 빠르다 → 빨라요"}, {"condition": "Âm tiết trước 르 có nguyên âm khác", "form": "르 + 어요 → ㄹ러요", "sample": "부르다 → 불러요, 흐르다 → 흘러요"}, {"condition": "Trước phụ âm, trước (으)", "form": "giữ nguyên 르", "sample": "고르다 → 고르고, 고르면, 고를까요?"}, {"condition": "Ngoại lệ: chỉ rụng ㅡ", "form": "ㅡ + 아/어 → ㅏ/ㅓ", "sample": "따르다 → 따라요, 들르다 → 들러요"}], "mistakes": ["❌ 저는 잘 모라요. → ✅ 저는 잘 몰라요. (Phải thêm ㄹ vào âm tiết trước.)", "❌ 하나를 골르세요. → ✅ 하나를 고르세요. (Trước -(으)세요 không đổi.)", "❌ 지하철이 더 빠러요. → ✅ 지하철이 더 빨라요. (빠 có ㅏ nên thành ㄹ라.)"], "examples": [{"ko": "저는 냉면을 골랐어요.", "vi": "Tôi đã chọn mì lạnh."}, {"ko": "한국 음식과 베트남 음식은 맛이 달라요.", "vi": "Món Hàn và món Việt có vị khác nhau."}, {"ko": "버스보다 지하철이 더 빨라요.", "vi": "Tàu điện ngầm nhanh hơn xe buýt."}]},
-  {"pattern": "V-(으)시겠어요?", "meaning": "Anh/chị có muốn... không ạ? (hỏi ý rất lịch sự)", "explanation": "Kết hợp kính ngữ -(으)시- với -겠- để hỏi ý muốn của người nghe một cách trang trọng. Nhân viên nhà hàng, cửa hàng, khách sạn dùng rất nhiều. Nó cũng dùng để mời hoặc nhờ lịch sự: 여기 앉으시겠어요? So với -(으)ㄹ래요? (thân mật), mẫu này lịch sự hơn nhiều. Chỉ dùng trong câu hỏi; khi trả lời, người nói bỏ -(으)시- vì không tự tôn mình: 네, 커피 주세요 hoặc 커피로 하겠습니다. 먹다, 마시다 đổi thành 드시다: 드시겠어요?", "rules": [{"condition": "Thân từ không có patchim", "form": "V + 시겠어요?", "sample": "주문하다 → 주문하시겠어요?, 고르다 → 고르시겠어요?"}, {"condition": "Thân từ có patchim", "form": "V + 으시겠어요?", "sample": "앉다 → 앉으시겠어요?"}, {"condition": "Patchim ㄹ (rụng ㄹ)", "form": "bỏ ㄹ + 시겠어요?", "sample": "만들다 → 만드시겠어요?"}, {"condition": "Từ kính ngữ riêng", "form": "드시다, 계시다", "sample": "먹다/마시다 → 드시겠어요?, 있다 → 계시겠어요?"}], "mistakes": ["❌ 저는 비빔밥을 먹으시겠어요. → ✅ 저는 비빔밥을 먹겠습니다. (Không dùng kính ngữ cho chính mình.)", "❌ 손님, 뭘 먹으시겠어요? → ✅ 손님, 뭘 드시겠어요? (먹다 có từ kính ngữ riêng là 드시다.)"], "examples": [{"ko": "손님, 지금 주문하시겠어요?", "vi": "Quý khách gọi món bây giờ chứ ạ?"}, {"ko": "창문 옆에 앉으시겠어요?", "vi": "Anh/chị muốn ngồi cạnh cửa sổ không ạ?"}, {"ko": "커피를 한 잔 더 드시겠어요?", "vi": "Anh/chị dùng thêm một ly cà phê nhé?"}]},
-  {"pattern": "N에다가", "meaning": "vào, lên (nơi đặt thêm, cho thêm)", "explanation": "에다가 chỉ nơi mà một vật được đặt vào, cho vào, viết lên, dán lên. Nó có nghĩa như 에 nhưng nhấn mạnh hơn ý “thêm vào chỗ đó”, và hay dùng khi nói. Đi với các động từ làm vật chuyển đến đích như 넣다, 놓다, 쓰다, 찍다, 붙이다. Có thể rút gọn thành 에다. Không dùng với động từ chỉ sự tồn tại hay di chuyển của người như 있다, 가다, 오다, và không dùng cho thời gian; những trường hợp đó chỉ dùng 에. Với 여기, 거기, 저기 thường nói 여기다가, 거기다가.", "rules": [{"condition": "Danh từ bất kỳ, có hay không có patchim", "form": "N + 에다가", "sample": "국 → 국에다가, 커피에다가 설탕을 넣어요 (cho đường vào cà phê)"}, {"condition": "Dạng rút gọn", "form": "N + 에다", "sample": "간장에다 찍어 먹어요"}, {"condition": "여기, 거기, 저기", "form": "여기다가, 거기다가, 저기다가", "sample": "여기다가 놓으세요"}], "mistakes": ["❌ 친구가 식당에다가 있어요. → ✅ 친구가 식당에 있어요. (Chỉ sự tồn tại thì chỉ dùng 에.)", "❌ 저는 학교에다가 가요. → ✅ 저는 학교에 가요. (Không dùng với 가다, 오다.)"], "examples": [{"ko": "국에다가 소금을 조금 더 넣으세요.", "vi": "Hãy cho thêm chút muối vào canh."}, {"ko": "종이에다가 이름을 써 주세요.", "vi": "Hãy viết tên vào tờ giấy."}, {"ko": "물은 여기다가 놓을게요.", "vi": "Tôi để nước ở đây nhé."}]}
+  {
+   "pattern": "V-(으)면 되다",
+   "meaning": "Chỉ cần ... là được",
+   "explanation": "Dùng để chỉ cách làm đơn giản: chỉ cần làm việc này là đủ, là xong. Hay gặp khi hướng dẫn thủ tục, chỉ dẫn, trả lời “phải làm thế nào?”. Câu hỏi 어떻게 하면 돼요? nghĩa là “tôi phải làm thế nào ạ?”. So với -아/어야 하다 (bắt buộc phải), mẫu này nhẹ nhàng hơn, ý là không cần làm gì thêm. 되 + 어요 viết là 돼요, trang trọng là 됩니다.",
+   "rules": [
+    {
+     "condition": "Thân động từ không có patchim",
+     "form": "V + 면 되다",
+     "sample": "보내다 → 보내면 돼요, 가다 → 가면 돼요"
+    },
+    {
+     "condition": "Thân động từ có patchim",
+     "form": "V + 으면 되다",
+     "sample": "찾다 → 찾으면 돼요, 읽다 → 읽으면 돼요"
+    },
+    {
+     "condition": "Patchim ㄹ: giữ nguyên, thêm 면",
+     "form": "V + 면 되다",
+     "sample": "만들다 → 만들면 돼요"
+    },
+    {
+     "condition": "Hướng dẫn khách, người trên",
+     "form": "V-(으)시면 됩니다",
+     "sample": "여기에 쓰시면 됩니다."
+    }
+   ],
+   "mistakes": [
+    "❌ 여기에 쓰면 되요. → ✅ 여기에 쓰면 돼요. (되어요 rút gọn thành 돼요.)",
+    "❌ 월세를 보내으면 돼요. → ✅ 월세를 보내면 돼요. (Thân từ không có patchim thì chỉ thêm 면.)",
+    "❌ 만들으면 돼요. → ✅ 만들면 돼요. (Patchim ㄹ không thêm 으.)"
+   ],
+   "examples": [
+    {
+     "ko": "방이 마음에 들면 계약하면 돼요.",
+     "vi": "Nếu ưng phòng thì chỉ cần ký hợp đồng là được."
+    },
+    {
+     "ko": "어떻게 하면 돼요?",
+     "vi": "Tôi phải làm thế nào ạ?"
+    },
+    {
+     "ko": "월세는 매달 25일까지 보내시면 됩니다.",
+     "vi": "Tiền thuê thì hằng tháng anh/chị chỉ cần gửi trước hết ngày 25 là được."
+    }
+   ]
+  },
+  {
+   "pattern": "V-(으)ㄹ 필요가 있다/없다",
+   "meaning": "Cần phải... / không cần phải...",
+   "explanation": "-(으)ㄹ 필요가 있다 nói rằng việc gì đó là cần thiết, thường dùng để khuyên một cách nhẹ nhàng. -(으)ㄹ 필요가 없다 nghĩa là không cần làm. Trong lời nói hằng ngày, dạng phủ định và câu hỏi dùng nhiều hơn, và thường bỏ 가: 갈 필요 없어요. So với -아/어야 하다 (bắt buộc phải), -(으)ㄹ 필요가 있다 nhẹ hơn. Danh từ thì dùng N이/가 필요하다: 열쇠가 필요해요.",
+   "rules": [
+    {
+     "condition": "Thân từ không có patchim hoặc có patchim ㄹ",
+     "form": "V + ㄹ 필요가 있다/없다",
+     "sample": "사다 → 살 필요가 없어요, 만들다 → 만들 필요가 있어요"
+    },
+    {
+     "condition": "Thân từ có patchim",
+     "form": "V + 을 필요가 있다/없다",
+     "sample": "읽다 → 읽을 필요가 있어요, 찾다 → 찾을 필요가 없어요"
+    },
+    {
+     "condition": "Danh từ",
+     "form": "N이/가 필요하다",
+     "sample": "보증금이 필요해요, 시간이 필요해요"
+    }
+   ],
+   "mistakes": [
+    "❌ 가구를 사는 필요가 없어요. → ✅ 가구를 살 필요가 없어요. (Trước 필요 dùng -(으)ㄹ.)",
+    "❌ 열쇠를 필요해요. → ✅ 열쇠가 필요해요. (필요하다 là tính từ nên dùng 이/가.)"
+   ],
+   "examples": [
+    {
+     "ko": "계약서를 잘 읽을 필요가 있어요.",
+     "vi": "Cần đọc kỹ hợp đồng."
+    },
+    {
+     "ko": "세탁기가 있으니까 살 필요가 없어요.",
+     "vi": "Có máy giặt rồi nên không cần mua."
+    },
+    {
+     "ko": "역이 가까우니까 택시를 탈 필요가 없어요.",
+     "vi": "Ga ở gần nên không cần đi taxi."
+    }
+   ]
+  },
+  {
+   "pattern": "V-(으)ㄴ 다음에",
+   "meaning": "Sau khi...",
+   "explanation": "Diễn tả việc ở vế sau xảy ra sau khi việc ở vế trước đã xong. Nghĩa gần như -(으)ㄴ 후에 đã học; -(으)ㄴ 다음에 dùng nhiều hơn khi nói và nhấn mạnh thứ tự các bước. Trước 다음에 luôn dùng -(으)ㄴ dù cả câu nói về tương lai. Chỉ gắn với động từ. Trái nghĩa với V-기 전에 (trước khi). Với danh từ dùng N 다음에: 수업 다음에.",
+   "rules": [
+    {
+     "condition": "Thân từ không có patchim",
+     "form": "V + ㄴ 다음에",
+     "sample": "보다 → 본 다음에, 계약하다 → 계약한 다음에"
+    },
+    {
+     "condition": "Thân từ có patchim",
+     "form": "V + 은 다음에",
+     "sample": "먹다 → 먹은 다음에, 읽다 → 읽은 다음에"
+    },
+    {
+     "condition": "Patchim ㄹ, bất quy tắc ㄷ",
+     "form": "rụng ㄹ + ㄴ; ㄷ → ㄹ + 은",
+     "sample": "만들다 → 만든 다음에, 듣다 → 들은 다음에"
+    }
+   ],
+   "mistakes": [
+    "❌ 방을 볼 다음에 결정할게요. → ✅ 방을 본 다음에 결정할게요. (Việc trước phải xong nên dùng -(으)ㄴ.)",
+    "❌ 밥을 먹었은 다음에 이를 닦아요. → ✅ 밥을 먹은 다음에 이를 닦아요. (Không thêm 았/었.)"
+   ],
+   "examples": [
+    {
+     "ko": "방을 본 다음에 결정하세요.",
+     "vi": "Hãy xem phòng rồi hẵng quyết định."
+    },
+    {
+     "ko": "이사한 다음에 친구들을 초대할 거예요.",
+     "vi": "Sau khi chuyển nhà tôi sẽ mời bạn bè đến."
+    },
+    {
+     "ko": "계약서를 다 읽은 다음에 이름을 썼어요.",
+     "vi": "Tôi đọc hết hợp đồng rồi mới viết tên."
+    }
+   ]
+  }
  ],
  "dialogue": {
-  "title": "Gọi món ở nhà hàng",
-  "context": "Thảo đến một nhà hàng Hàn Quốc ăn trưa, nhân viên phục vụ là Taeho.",
-  "speakers": {"A": {"name": "Thảo", "nameKo": "타오", "gender": "female"}, "B": {"name": "Taeho", "nameKo": "태호", "gender": "male"}},
+  "title": "Tìm phòng trọ",
+  "context": "Ngân đến văn phòng nhà đất của anh Dongsu để tìm phòng trọ gần trường.",
+  "speakers": {
+   "A": {
+    "name": "Ngân",
+    "nameKo": "응언",
+    "gender": "female"
+   },
+   "B": {
+    "name": "Dongsu",
+    "nameKo": "동수",
+    "gender": "male"
+   }
+  },
   "lines": [
-   {"speaker": "B", "ko": "어서 오세요. 여기 메뉴 있습니다. 지금 주문하시겠어요?", "vi": "Kính chào quý khách. Thực đơn đây ạ. Quý khách gọi món luôn chứ ạ?"},
-   {"speaker": "A", "ko": "메뉴가 많아서 뭘 골라야 할지 모르겠어요. 추천 좀 해 주세요.", "vi": "Nhiều món quá tôi không biết phải chọn gì. Anh gợi ý giúp tôi nhé."},
-   {"speaker": "B", "ko": "우리 식당은 만두하고 냉면이 유명합니다. 냉면은 안 매워요.", "vi": "Nhà hàng chúng tôi nổi tiếng món bánh mandu và mì lạnh. Mì lạnh không cay đâu ạ."},
-   {"speaker": "A", "ko": "그럼 만두 하나, 냉면 한 그릇 주세요.", "vi": "Vậy cho tôi một phần bánh mandu và một bát mì lạnh."},
-   {"speaker": "B", "ko": "네, 여기 나왔습니다. 만두는 간장에다가 찍어 드세요.", "vi": "Vâng, món của quý khách đây ạ. Bánh mandu thì chấm nước tương ăn nhé."},
-   {"speaker": "A", "ko": "냉면이 좀 싱거워요. 여기에다가 뭘 넣으면 돼요?", "vi": "Mì lạnh hơi nhạt. Tôi cho gì vào đây thì được?"},
-   {"speaker": "B", "ko": "소금을 조금 넣어 보세요. 반찬을 더 드시겠어요?", "vi": "Quý khách thử cho chút muối xem. Quý khách dùng thêm món ăn kèm không ạ?"},
-   {"speaker": "A", "ko": "아니요, 배가 불러요. 남은 만두는 포장해 주세요.", "vi": "Không ạ, tôi no rồi. Chỗ bánh mandu còn lại gói mang về giúp tôi."}
+   {
+    "speaker": "A",
+    "ko": "안녕하세요? 학교 근처에서 원룸을 구하고 있어요.",
+    "vi": "Xin chào. Tôi đang tìm phòng trọ khép kín gần trường."
+   },
+   {
+    "speaker": "B",
+    "ko": "네, 좋은 방이 하나 있습니다. 월세는 사십만 원이고 관리비는 오만 원이에요.",
+    "vi": "Vâng, có một phòng tốt. Tiền thuê tháng là 400.000 won, phí quản lý 50.000 won."
+   },
+   {
+    "speaker": "A",
+    "ko": "방에 가구가 있어요?",
+    "vi": "Trong phòng có đồ nội thất không ạ?"
+   },
+   {
+    "speaker": "B",
+    "ko": "네, 침대하고 냉장고, 세탁기가 다 있어서 새로 살 필요가 없어요.",
+    "vi": "Có, giường, tủ lạnh, máy giặt đủ cả nên không cần mua mới."
+   },
+   {
+    "speaker": "A",
+    "ko": "잘됐네요. 그런데 오늘 바로 계약해야 해요?",
+    "vi": "Hay quá. Nhưng tôi có phải ký hợp đồng ngay hôm nay không?"
+   },
+   {
+    "speaker": "B",
+    "ko": "아니요, 그럴 필요 없어요. 먼저 방을 본 다음에 천천히 생각하시면 돼요.",
+    "vi": "Không, không cần vậy đâu. Chị cứ xem phòng trước rồi thong thả suy nghĩ là được."
+   },
+   {
+    "speaker": "A",
+    "ko": "그럼 지금 방을 볼 수 있어요?",
+    "vi": "Vậy bây giờ tôi xem phòng được không?"
+   },
+   {
+    "speaker": "B",
+    "ko": "네, 집주인에게 전화한 다음에 같이 갑시다. 여기에서 걸어서 오 분 걸려요.",
+    "vi": "Được ạ, tôi gọi cho chủ nhà xong rồi ta cùng đi. Từ đây đi bộ mất 5 phút."
+   }
   ]
  },
  "exercises": [
-  {"id": "s2u16-e1", "type": "fill", "skill": "reading", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "메뉴를 보고 비빔밥을 ___.", "sentenceVi": "Tôi xem thực đơn rồi chọn bibimbap.", "options": ["고랐어요", "골랐어요", "고르었어요", "골렀어요"], "answer": 1, "explanation": "고르다 bất quy tắc 르: 고 có ㅗ nên 르 + 았 → 골랐어요."},
-  {"id": "s2u16-e2", "type": "fill", "skill": "reading", "prompt": "Nhân viên hỏi khách. Chọn dạng đúng để điền vào chỗ trống.", "sentence": "가: 손님, 뭘 ___? 나: 냉면 한 그릇 주세요.", "sentenceVi": "A: Quý khách dùng gì ạ? B: Cho tôi một bát mì lạnh.", "options": ["드시겠어요", "드셨네요", "먹을게요", "먹자"], "answer": 0, "explanation": "Hỏi ý muốn của khách một cách lịch sự: V-(으)시겠어요?, 먹다 đổi thành 드시다 → 드시겠어요?"},
-  {"id": "s2u16-e3", "type": "fill", "skill": "reading", "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.", "sentence": "커피___ 설탕을 넣었어요.", "sentenceVi": "Tôi đã cho đường vào cà phê.", "options": ["에서", "에게", "에다가", "마다"], "answer": 2, "explanation": "Nơi mà vật được cho vào dùng 에다가 (hoặc 에). 에서 chỉ nơi diễn ra hành động, 에게 chỉ dùng với người, động vật."},
-  {"id": "s2u16-e4", "type": "match", "skill": "reading", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "숟가락", "vi": "thìa"}, {"ko": "젓가락", "vi": "đũa"}, {"ko": "그릇", "vi": "bát"}, {"ko": "반찬", "vi": "món ăn kèm"}, {"ko": "소금", "vi": "muối"}], "explanation": "숟가락 (thìa), 젓가락 (đũa), 그릇 (bát), 반찬 (món ăn kèm), 소금 (muối)."},
-  {"id": "s2u16-e5", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "어제 친구하고 새 식당에 갔어요. 종업원이 불고기를 추천했어요. 그런데 저는 고기를 안 먹어서 비빔밥을 골랐어요. 비빔밥은 맛있었지만 국은 좀 싱거웠어요. 그래서 국에다가 소금을 넣었어요.", "passageVi": "Hôm qua tôi cùng bạn đến một nhà hàng mới. Nhân viên phục vụ gợi ý món bulgogi. Nhưng tôi không ăn thịt nên đã chọn bibimbap. Bibimbap ngon nhưng canh hơi nhạt. Vì thế tôi đã cho muối vào canh.", "question": "Vì sao người viết chọn bibimbap?", "options": ["Vì nhân viên gợi ý", "Vì bibimbap rẻ hơn", "Vì không ăn thịt", "Vì bạn gọi món đó"], "answer": 2, "explanation": "“고기를 안 먹어서 비빔밥을 골랐어요” = vì không ăn thịt nên chọn bibimbap. Món nhân viên gợi ý là bulgogi."},
-  {"id": "s2u16-e6", "type": "reading", "skill": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "한국과 베트남은 식사 문화가 조금 달라요. 한국에서는 밥을 숟가락으로 먹고 반찬은 젓가락으로 먹어요. 베트남에서는 보통 밥도 젓가락으로 먹어요. 저는 처음에 이것을 몰라서 한국 친구 집에서 밥을 젓가락으로 먹었어요.", "passageVi": "Văn hóa ăn uống của Hàn Quốc và Việt Nam hơi khác nhau. Ở Hàn Quốc, người ta ăn cơm bằng thìa, món ăn kèm thì dùng đũa. Ở Việt Nam thường ăn cả cơm bằng đũa. Lúc đầu tôi không biết điều này nên ở nhà bạn người Hàn tôi đã ăn cơm bằng đũa.", "question": "Theo đoạn văn, ở Hàn Quốc người ta dùng gì để ăn cơm?", "options": ["Thìa", "Đũa", "Tay", "Dao và nĩa"], "answer": 0, "explanation": "“한국에서는 밥을 숟가락으로 먹고” = ở Hàn Quốc ăn cơm bằng thìa; đũa dùng cho món ăn kèm."},
-  {"id": "s2u16-e7", "type": "listen-choice", "skill": "listening", "prompt": "Nghe và chọn nghĩa đúng.", "audio": "배가 불러서 더 못 먹겠어요.", "voice": "female", "options": ["Tôi đói nên muốn ăn thêm.", "Tôi no rồi nên không ăn thêm được.", "Tôi đau bụng nên không ăn được."], "answer": 1, "explanation": "배가 부르다 → 배가 불러서 = vì no; 더 못 먹겠어요 = không ăn thêm được."},
-  {"id": "s2u16-e8", "type": "listen-choice", "skill": "listening", "prompt": "Nhân viên hỏi bạn. Nghe và chọn câu trả lời phù hợp.", "audio": "손님, 어디에 앉으시겠어요?", "voice": "male", "options": ["창문 옆에 앉을게요.", "냉면으로 주세요.", "네, 많이 앉으세요."], "answer": 0, "explanation": "Nhân viên hỏi khách muốn ngồi ở đâu (어디에) nên trả lời chỗ ngồi: 창문 옆에 앉을게요."},
-  {"id": "s2u16-e9", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "이 만두를 간장에다가 찍어 드세요.", "voice": "male", "words": ["이", "만두를", "간장에다가", "찍어", "드세요."], "translation": "Hãy chấm bánh mandu này vào nước tương mà ăn.", "explanation": "N에다가 찍다 = chấm vào N; 드세요 là dạng kính ngữ của 먹어요."},
-  {"id": "s2u16-e10", "type": "listen-order", "skill": "listening", "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.", "audio": "저는 아직 이 식당 전화번호를 몰라요.", "voice": "female", "words": ["저는", "아직", "이", "식당", "전화번호를", "몰라요."], "translation": "Tôi vẫn chưa biết số điện thoại của nhà hàng này.", "explanation": "모르다 bất quy tắc 르 → 몰라요. 이 đứng trước danh từ 식당."}
+  {
+   "id": "s2u16-e1",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+   "sentence": "월세는 매달 집주인에게 ___ 돼요.",
+   "sentenceVi": "Tiền thuê thì hằng tháng chỉ cần gửi cho chủ nhà là được.",
+   "options": [
+    "보내면",
+    "보내고",
+    "보내서",
+    "보내기"
+   ],
+   "answer": 0,
+   "explanation": "“Chỉ cần... là được” = V-(으)면 되다: 보내다 → 보내면 돼요."
+  },
+  {
+   "id": "s2u16-e2",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+   "sentence": "방에 냉장고가 있으니까 새로 ___ 필요가 없어요.",
+   "sentenceVi": "Trong phòng có tủ lạnh rồi nên không cần mua mới.",
+   "options": [
+    "살",
+    "사는",
+    "산",
+    "사기"
+   ],
+   "answer": 0,
+   "explanation": "Trước 필요가 있다/없다 dùng -(으)ㄹ: 사다 → 살 필요가 없어요."
+  },
+  {
+   "id": "s2u16-e3",
+   "type": "fill",
+   "skill": "reading",
+   "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+   "sentence": "계약서를 잘 ___ 다음에 계약하세요.",
+   "sentenceVi": "Hãy đọc kỹ hợp đồng rồi hẵng ký.",
+   "options": [
+    "읽는",
+    "읽을",
+    "읽은",
+    "읽었는"
+   ],
+   "answer": 2,
+   "explanation": "Sau khi xong việc trước mới làm việc sau: V-(으)ㄴ 다음에 → 읽은 다음에."
+  },
+  {
+   "id": "s2u16-e4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
+   "pairs": [
+    {
+     "ko": "월세",
+     "vi": "tiền thuê hằng tháng"
+    },
+    {
+     "ko": "보증금",
+     "vi": "tiền đặt cọc"
+    },
+    {
+     "ko": "관리비",
+     "vi": "phí quản lý"
+    },
+    {
+     "ko": "집주인",
+     "vi": "chủ nhà"
+    },
+    {
+     "ko": "계약서",
+     "vi": "bản hợp đồng"
+    }
+   ],
+   "explanation": "월세 (tiền thuê tháng), 보증금 (tiền cọc), 관리비 (phí quản lý), 집주인 (chủ nhà), 계약서 (hợp đồng)."
+  },
+  {
+   "id": "s2u16-e5",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc tờ quảng cáo cho thuê phòng và trả lời câu hỏi.",
+   "passage": "깨끗한 원룸이 있습니다. 월세는 삼십오만 원이고 관리비는 없습니다. 침대와 책상, 세탁기가 있습니다. 냉장고는 없습니다. 지하철역까지 걸어서 오 분 걸립니다.",
+   "passageVi": "Có phòng trọ khép kín sạch sẽ. Tiền thuê tháng 350.000 won, không có phí quản lý. Có giường, bàn học và máy giặt. Không có tủ lạnh. Đi bộ đến ga tàu điện ngầm mất 5 phút.",
+   "question": "Nếu thuê phòng này, người thuê cần mua thêm thứ gì?",
+   "options": [
+    "Giường",
+    "Tủ lạnh",
+    "Máy giặt",
+    "Bàn học"
+   ],
+   "answer": 1,
+   "explanation": "“냉장고는 없습니다” = không có tủ lạnh. Giường, bàn học, máy giặt đều có sẵn."
+  },
+  {
+   "id": "s2u16-e6",
+   "type": "reading",
+   "skill": "reading",
+   "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
+   "passage": "저는 지난달에 이사했어요. 새 집은 학교에서 좀 멀지만 햇빛이 잘 들어와요. 주변도 조용하고 공원이 있어요. 이사한 날에 친구가 와서 도와줬어요. 일이 다 끝난 다음에 같이 저녁을 먹었어요.",
+   "passageVi": "Tháng trước tôi đã chuyển nhà. Nhà mới hơi xa trường nhưng đón nhiều nắng. Xung quanh cũng yên tĩnh và có công viên. Hôm chuyển nhà, bạn tôi đã đến giúp. Xong hết việc, chúng tôi cùng ăn tối.",
+   "question": "Nhà mới có điểm gì chưa tốt?",
+   "options": [
+    "Xung quanh ồn ào",
+    "Hơi xa trường",
+    "Không có nắng",
+    "Không có công viên"
+   ],
+   "answer": 1,
+   "explanation": "“학교에서 좀 멀지만” = hơi xa trường. Nhà có nắng, yên tĩnh và gần công viên."
+  },
+  {
+   "id": "s2u16-e7",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe và chọn nghĩa đúng.",
+   "audio": "계약서에 이름만 쓰시면 됩니다.",
+   "voice": "female",
+   "options": [
+    "Anh/chị chỉ cần viết tên vào hợp đồng là được.",
+    "Anh/chị phải viết tên và địa chỉ vào hợp đồng.",
+    "Anh/chị không được viết tên vào hợp đồng."
+   ],
+   "answer": 0,
+   "explanation": "이름만 = chỉ tên; -(으)시면 됩니다 = chỉ cần... là được (lịch sự)."
+  },
+  {
+   "id": "s2u16-e8",
+   "type": "listen-choice",
+   "skill": "listening",
+   "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
+   "audio": "제가 가구를 사야 해요?",
+   "voice": "male",
+   "options": [
+    "아니요, 살 필요 없어요. 방에 다 있어요.",
+    "네, 어제 이사했어요.",
+    "아니요, 월세가 비싸요."
+   ],
+   "answer": 0,
+   "explanation": "Câu hỏi: “Tôi có phải mua đồ nội thất không?”. Trả lời hợp lý: không cần mua, trong phòng có đủ."
+  },
+  {
+   "id": "s2u16-e9",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "방을 본 다음에 부동산에 전화할게요.",
+   "voice": "female",
+   "words": [
+    "방을",
+    "본",
+    "다음에",
+    "부동산에",
+    "전화할게요."
+   ],
+   "translation": "Xem phòng xong tôi sẽ gọi cho văn phòng nhà đất.",
+   "explanation": "Việc làm trước (방을 본 다음에) đứng đầu câu, việc làm sau (전화할게요) đứng cuối."
+  },
+  {
+   "id": "s2u16-e10",
+   "type": "listen-order",
+   "skill": "listening",
+   "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
+   "audio": "집이 가까우니까 버스를 탈 필요가 없어요.",
+   "voice": "male",
+   "words": [
+    "집이",
+    "가까우니까",
+    "버스를",
+    "탈",
+    "필요가",
+    "없어요."
+   ],
+   "translation": "Nhà gần nên không cần đi xe buýt.",
+   "explanation": "Lý do với -(으)니까 đứng trước; 타다 → 탈 필요가 없어요."
+  }
  ]
 }
