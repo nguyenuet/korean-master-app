@@ -25,6 +25,14 @@ CREATE TABLE IF NOT EXISTS progress (
 
 CREATE INDEX IF NOT EXISTS idx_progress_username ON progress(username);
 
+-- Spaced review of words: one JSON document per learner (see src/shared/reviews.ts)
+CREATE TABLE IF NOT EXISTS reviews (
+  username   TEXT PRIMARY KEY,
+  data       TEXT NOT NULL DEFAULT '{}',
+  updated_at TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (username) REFERENCES users(username) ON DELETE CASCADE
+);
+
 -- Saved words and questions: one JSON document per learner (see src/shared/collections.ts)
 CREATE TABLE IF NOT EXISTS collections (
   username   TEXT PRIMARY KEY,

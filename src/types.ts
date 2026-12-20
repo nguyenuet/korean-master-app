@@ -1,4 +1,5 @@
 import type { Collection } from './shared/collections';
+import type { Reviews } from './shared/reviews';
 
 // ===== Curriculum types =====
 
@@ -162,5 +163,7 @@ export interface ProgressState {
   /** Lessons (s1-u3) and level exams (s1-exam) */
   units: Record<string, UnitProgress>;
   collections: Collection[];
+  /** Spaced review of words, see shared/reviews.ts */
+  reviews: Reviews;
   lastSyncedAt: string | null;
 }

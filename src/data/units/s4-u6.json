@@ -1,7 +1,7 @@
 {
  "vocab": [
   {"ko": "고장 나다", "vi": "bị hỏng (máy móc)", "roman": "gojang nada", "note": "Dùng cho máy móc, thiết bị; đồ ăn bị hỏng thì dùng 상하다. Định ngữ: 고장 난 컴퓨터.", "example": "냉장고가 고장 나서 음식이 다 상했어요.", "exampleVi": "Tủ lạnh bị hỏng nên đồ ăn ôi thiu hết."},
-  {"ko": "수리하다", "vi": "sửa chữa", "roman": "surihada", "note": "수리 là từ Hán Hàn (tu lý). Từ thuần Hàn cùng nghĩa: 고치다.", "example": "자전거를 수리해서 다시 타고 있어요.", "exampleVi": "Tôi đã sửa xe đạp và đang đi lại."},
+  {"ko": "수리하다", "vi": "sửa chữa", "roman": "surihada", "note": "수리 là từ Hán Hàn (tu lý). Từ thuần Hàn cùng nghĩa: 고치다.", "example": "자전거를 수리해서 다시 타고 있어요.", "exampleVi": "Tôi đã sửa xe đạp và giờ lại đi xe đó."},
   {"ko": "수리 기사", "vi": "thợ sửa chữa, kỹ thuật viên", "roman": "suri gisa", "note": "Khi gọi thì thêm 님: 기사님.", "example": "수리 기사가 세탁기를 보러 왔어요.", "exampleVi": "Thợ sửa chữa đã đến xem máy giặt."},
   {"ko": "서비스 센터", "vi": "trung tâm bảo hành, trung tâm dịch vụ", "roman": "seobiseu senteo", "example": "휴대폰을 서비스 센터에 가져갔어요.", "exampleVi": "Tôi đã mang điện thoại đến trung tâm bảo hành."},
   {"ko": "보증 기간", "vi": "thời hạn bảo hành", "roman": "bojeung gigan", "note": "Hanja 保證期間 = bảo chứng kỳ gian.", "example": "보증 기간이 끝나서 돈을 내야 해요.", "exampleVi": "Hết hạn bảo hành rồi nên phải trả tiền."},

@@ -9,13 +9,16 @@ import { LEVELS } from './data/curriculum';
 import { CollectionPage } from './pages/CollectionPage';
 import { CollectionsPage } from './pages/CollectionsPage';
 import { ExamPage } from './pages/ExamPage';
+import { HangulPage } from './pages/HangulPage';
 import { HomePage } from './pages/HomePage';
 import { LevelPage } from './pages/LevelPage';
+import { ReviewPage } from './pages/ReviewPage';
 import { UnitPage } from './pages/UnitPage';
 import { parseRoute, type Route } from './routes';
 import { AudioService } from './services/audio';
 import { useCollections } from './services/collections';
 import { useColorMode } from './services/colorMode';
+import { useEnrollWords } from './services/reviews';
 import { useUnits } from './services/useUnits';
 import { accentOf } from './theme';
 
@@ -28,6 +31,7 @@ export function App() {
   const [showSync, setShowSync] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
   const route = parseRoute(path);
+  useEnrollWords();
 
   useEffect(() => {
     const onNav = () => {
@@ -88,6 +92,10 @@ function Page({ route, onGo, onOpenSync }: { route: Route; onGo: (to: string) =>
       const collection = collections.find((c) => c.id === route.id);
       return collection ? <CollectionPage collection={collection} onGo={onGo} /> : <CollectionsPage onGo={onGo} />;
     }
+    case 'review':
+      return <ReviewPage onGo={onGo} />;
+    case 'hangul':
+      return <HangulPage onGo={onGo} />;
     case 'collections':
       return <CollectionsPage onGo={onGo} />;
     case 'home':

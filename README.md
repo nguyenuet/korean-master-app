@@ -6,6 +6,9 @@ Bản đang chạy: https://korean-master-app.pages.dev
 ## Tính năng
 
 - **Bài học** gồm 4 phần: Từ vựng (danh sách, che nghĩa, thẻ lật), Ngữ pháp, Hội thoại nam/nữ, Luyện tập (10 câu: điền từ, nối cặp, đọc hiểu, nghe chọn đáp án, nghe xếp câu). Chấm một lần khi nộp, đúng từ 60% là hoàn thành.
+- **Bảng chữ Hangul:** chữ cái có âm thanh, cách ghép âm tiết, phụ âm cuối và bài luyện đọc.
+- **Ôn từ:** từ của các bài đã nộp luyện tập tự vào lịch ôn. Nhớ thì lần sau cách xa hơn (1, 3, 7, 14, 30, 60, 120 ngày), quên thì mai ôn lại. Từ đã thuộc được hỏi ngược từ tiếng Việt.
+- **Đóng vai hội thoại:** web đọc lời một người, người học nói lời người kia rồi mở tiếng Hàn ra so.
 - **Kiểm tra cuối cấp:** mỗi lần một đề 30 câu, bài nào trong cấp cũng có câu hỏi. Đúng trên 80% là đạt. Làm dở thì lần sau làm tiếp.
 - **Bộ sưu tập:** lưu từ và câu bài tập vào các bộ tự đặt tên để ôn riêng.
 - **Chuỗi ngày học** xem theo từng năm, **giao diện sáng/tối**, tốc độ đọc 1.0x và 0.75x.
@@ -52,16 +55,17 @@ src/
   index.css             màu sáng/tối, kiểu dùng chung (btn-primary, field, icon-btn, seg...)
   data/
     curriculum.ts         tên, chủ đề, ngữ pháp của 120 bài
+    hangul.ts             bảng chữ và câu hỏi luyện đọc
     units/s1-u1.json      nội dung từng bài, chỉ tải khi mở bài
   pages/                mỗi trang một file
   components/
     layout/               thanh bên, thanh đầu, tìm kiếm, đồng bộ
-    lesson/               Từ vựng, Thẻ lật, Ngữ pháp, Hội thoại
+    lesson/               Từ vựng, Thẻ lật, Ngữ pháp, Hội thoại, Đóng vai
     practice/             làm bài và chấm, dùng chung cho bài học, kiểm tra, bộ sưu tập
     collections/          nút lưu và bảng chọn bộ
     ui/                   các phần nhỏ dùng ở nhiều nơi
   lib/                  hàm thuần: chấm điểm, ngày tháng, xáo trộn
-  services/             dữ liệu và trình duyệt: tiến độ, bộ sưu tập, đề thi, âm thanh, sáng/tối
+  services/             dữ liệu và trình duyệt: tiến độ, bộ sưu tập, ôn từ, đề thi, âm thanh, sáng/tối
   shared/               dùng chung cho cả web và máy chủ
 ```
 
@@ -74,6 +78,7 @@ src/
 | Sửa nội dung một bài | `src/data/units/s{cấp}-u{bài}.json`, rồi `npm run check:units` |
 | Đổi tên, thứ tự bài | `src/data/curriculum.ts` |
 | Đổi điểm đạt | `lessonPassed`, `examPassed` trong `src/lib/grading.ts` (kèm dòng chữ báo điểm ở `UnitPage.tsx`, `ExamPage.tsx`) |
+| Đổi lịch ôn từ, số từ mỗi lượt | `GAPS` trong `src/shared/reviews.ts`, `SESSION` trong `src/services/reviews.ts` |
 | Đổi số câu, tỉ lệ dạng bài của đề thi | `EXAM_SIZE`, `MIX` trong `src/services/exam.ts` (tổng của `MIX` phải bằng `EXAM_SIZE`) |
 | Thêm một dạng bài tập | `types.ts` → `lib/grading.ts` (cách chấm) → `practice/Question.tsx` (cách hiện) → `KIND`, `preview` trong `pages/CollectionPage.tsx` → `scripts/check-units.mjs`. Muốn có trong đề thi thì thêm vào `MIX` |
 | Thêm một trang | `routes.ts` → file mới trong `pages/` → `Page` trong `App.tsx` |
@@ -84,14 +89,16 @@ src/
 
 Bài 1–15 mỗi cấp theo chủ đề, ngữ pháp và thứ tự trong bảng cấu trúc của *Tiếng Hàn tổng hợp dành cho người Việt Nam* 1–6; bài 16–19 mở rộng từ *세종한국어* và *서울대 한국어*; bài 20 ôn tập. **Câu ví dụ, hội thoại, bài tập tự biên soạn, không chép từ sách.**
 
-Mỗi bài có ít nhất 15 từ, 3 điểm ngữ pháp, hội thoại 8 câu và đúng 10 câu bài tập (3 điền từ, 1 nối cặp, 2 đọc hiểu, 2 nghe chọn, 2 nghe xếp câu). Bài tập chỉ dùng từ và ngữ pháp đã học. Lời giải thích không nhắc "đáp án A", "câu 2" vì đáp án được xáo trộn.
+Mỗi bài có ít nhất 15 từ, 3 điểm ngữ pháp, hội thoại 8 câu và đúng 10 câu bài tập (3 điền từ, 1 nối cặp, 2 đọc hiểu, 2 nghe chọn, 2 nghe xếp câu). Bài tập chỉ dùng từ và ngữ pháp đã học. Chữ Hán và âm Hán Việt phải tra kỹ: chữ đồng âm rất dễ nhầm (휴가 là 休暇, không phải 休假). Phiên âm giữ h của danh từ (백화점 = baekhwajeom), còn động từ -하다 ghi theo phát âm (-kada, -pada). Lời giải thích không nhắc "đáp án A", "câu 2" vì đáp án được xáo trộn.
 
-Không đổi mã bài tập (`s1u3-e5`) và chữ Hàn của từ vựng nếu không cần: bộ sưu tập của người học tìm lại từ và câu bằng chính các mã đó.
+Không đổi mã bài tập (`s1u3-e5`) và chữ Hàn của từ vựng nếu không cần: bộ sưu tập và lịch ôn của người học tìm lại từ và câu bằng chính các mã đó.
 
 ## Dữ liệu người học
 
 - Lưu ngay trong `localStorage` (các khóa bắt đầu bằng `km_`). Có tài khoản thì gửi lên `/api/progress` sau 1,5 giây.
 - Máy chủ **gộp** chứ không ghi đè: giữ điểm cao nhất, hợp các ngày học; với bộ sưu tập thì thay đổi sau cùng của từng mục thắng và bộ đã xóa thì không sống lại (`src/shared/collections.ts`).
+- Lịch ôn từ lưu theo từng từ (`src/shared/reviews.ts`), câu trả lời sau cùng thắng khi gộp.
+- Thêm bảng mới vào `schema.sql` thì chạy `npm run db:init` **trước** khi deploy.
 - Kết quả kiểm tra cuối cấp lưu cùng chỗ với bài học, mã `s1-exam`.
 
 ## Âm thanh

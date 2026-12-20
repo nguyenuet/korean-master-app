@@ -73,7 +73,7 @@
    ]}
  ],
  "dialogue": {"title":"Trí tuệ nhân tạo: thuốc hay dao hai lưỡi?","context":"Trong một chương trình phát thanh về khoa học, người dẫn Hye-rin phỏng vấn tiến sĩ Nam, nhà nghiên cứu trí tuệ nhân tạo trong y tế.","speakers":{"A":{"name":"Người dẫn Hye-rin","nameKo":"혜린","gender":"female"},"B":{"name":"Tiến sĩ Nam","nameKo":"남","gender":"male"}},"lines":[
-  {"speaker":"A","ko":"오늘은 의료용 인공지능을 연구하시는 남 박사님을 모셨습니다. 박사님, 어떻게 이 연구를 시작하셨습니까?","vi":"Hôm nay chúng tôi mời đến tiến sĩ Nam, người nghiên cứu trí tuệ nhân tạo dùng trong y tế. Thưa tiến sĩ, ông bắt đầu nghiên cứu này như thế nào ạ?"},
+  {"speaker":"A","ko":"오늘은 의료용 인공지능을 연구하시는 남 박사님을 모셨습니다. 박사님, 어떻게 이 연구를 시작하게 되셨습니까?","vi":"Hôm nay chúng tôi mời đến tiến sĩ Nam, người nghiên cứu trí tuệ nhân tạo dùng trong y tế. Thưa tiến sĩ, cơ duyên nào đưa ông đến với nghiên cứu này ạ?"},
   {"speaker":"B","ko":"난치병 환자들을 돕고자 시작했습니다. 인공지능을 쓰면 병의 원인이 되는 유전자를 훨씬 빨리 찾을 수 있습니다.","vi":"Tôi bắt đầu nhằm giúp đỡ các bệnh nhân mắc bệnh nan y. Dùng trí tuệ nhân tạo có thể tìm ra gen gây bệnh nhanh hơn rất nhiều."},
   {"speaker":"A","ko":"저도 그 기술이 곧 상용화된다기에 관련 기사를 읽어 봤습니다. 정말 획기적이던데요.","vi":"Tôi cũng nghe nói công nghệ đó sắp được thương mại hóa nên đã đọc bài báo liên quan. Đúng là đột phá thật."},
   {"speaker":"B","ko":"감사합니다. 다만 충분히 검증하지 않은 탓에 오류가 생긴 경우도 있어서 아직은 조심스럽습니다.","vi":"Cảm ơn cô. Có điều cũng có trường hợp phát sinh lỗi do chưa kiểm chứng đầy đủ nên hiện chúng tôi vẫn còn thận trọng."},

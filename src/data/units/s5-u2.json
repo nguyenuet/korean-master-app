@@ -14,7 +14,7 @@
   {"ko":"밀집하다","vi":"tập trung dày đặc","roman":"miljipada","note":"Hán Việt: mật tập. Đọc là [밀찌파다]. Hay dùng: 밀집한 지역, 밀집해 있다.","example":"이 지역에는 출판사가 밀집해 있다.","exampleVi":"Các nhà xuất bản tập trung dày đặc ở khu vực này."},
   {"ko":"어우러지다","vi":"hòa quyện, hài hòa với nhau","roman":"eoureojida","note":"Đi với N와/과 hoặc 한데 어우러지다.","example":"한옥과 현대식 건물이 자연스럽게 어우러져 있다.","exampleVi":"Nhà hanok và công trình hiện đại hòa quyện với nhau một cách tự nhiên."},
   {"ko":"공존하다","vi":"cùng tồn tại","roman":"gongjonhada","note":"Hán Việt: cộng tồn.","example":"서울은 과거와 현재가 공존하는 도시이다.","exampleVi":"Seoul là thành phố nơi quá khứ và hiện tại cùng tồn tại."},
-  {"ko":"변모하다","vi":"thay đổi diện mạo","roman":"byeonmohada","note":"Hán Việt: biến mạo. Thường dùng: N(으)로 변모하다.","example":"공장 지대가 예술 거리로 변모했다.","exampleVi":"Khu nhà máy đã thay đổi diện mạo thành phố nghệ thuật."},
+  {"ko":"변모하다","vi":"thay đổi diện mạo","roman":"byeonmohada","note":"Hán Việt: biến mạo. Thường dùng: N(으)로 변모하다.","example":"공장 지대가 예술 거리로 변모했다.","exampleVi":"Khu nhà máy đã thay đổi diện mạo, trở thành con phố nghệ thuật."},
   {"ko":"조성하다","vi":"xây dựng, tạo lập (công viên, khu vực)","roman":"joseonghada","note":"Hán Việt: tạo thành. Hay đi với 공원, 숲, 단지, 분위기.","example":"시는 강가에 넓은 공원을 조성했다.","exampleVi":"Thành phố đã xây dựng một công viên rộng ven sông."},
   {"ko":"재개발","vi":"tái phát triển, cải tạo đô thị","roman":"jaegaebal","note":"Hán Việt: tái khai phát.","example":"재개발로 동네의 모습이 완전히 달라졌다.","exampleVi":"Việc cải tạo đô thị làm bộ mặt khu phố thay đổi hoàn toàn."},
   {"ko":"간직하다","vi":"gìn giữ, lưu giữ","roman":"ganjikada","note":"Đọc là [간지카다].","example":"북촌은 옛 서울의 모습을 잘 간직하고 있다.","exampleVi":"Bukchon lưu giữ rất tốt dáng vẻ Seoul xưa."},
@@ -55,7 +55,7 @@
    {"condition":"Danh từ có patchim khác","form":"N + 으로서","sample":"시민 → 시민으로서, 학생 → 학생으로서"},
    {"condition":"Bổ nghĩa cho danh từ","form":"N + (으)로서의 + N","sample":"시민으로서의 책임, 중심지로서의 역할"}
   ],"mistakes":[
-   "Lẫn với -(으)로써: ❌ 시민으로써 책임을 느낀다. → ✅ 시민으로서 책임을 느낀다. (thị dân là tư cách, không phải phương tiện)",
+   "Lẫn với -(으)로써: ❌ 시민으로써 책임을 느낀다. → ✅ 시민으로서 책임을 느낀다. (công dân là tư cách, không phải phương tiện)",
    "Dùng cho công cụ: ❌ 지하철로서 출근한다. → ✅ 지하철로 출근한다."
   ],"examples":[
    {"ko":"서울은 수도로서 정치와 경제의 중심 역할을 한다.","vi":"Với tư cách là thủ đô, Seoul giữ vai trò trung tâm chính trị và kinh tế."},

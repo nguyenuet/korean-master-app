@@ -49,7 +49,7 @@
     {"ko":"주말마다 산에 가니까 한 달에 네 번은 가는 셈이다.","vi":"Cuối tuần nào tôi cũng đi núi, nên tính ra mỗi tháng đi bốn lần."},
     {"ko":"마지막 유적지까지 봤으니 오늘 일정은 다 끝난 셈입니다.","vi":"Đã xem đến khu di tích cuối cùng rồi nên lịch trình hôm nay coi như đã xong."}
    ]},
-  {"pattern":"여간 V/A-지 않다","meaning":"Không phải... bình thường đâu, vô cùng...","explanation":"Hình thức là phủ định nhưng nghĩa là khẳng định mạnh: 여간 어렵지 않다 = rất khó. Phó từ 여간 nghĩa là “vừa phải, bình thường”, và luôn phải đi với vế phủ định. Chủ yếu dùng với tính từ, hoặc động từ chỉ trạng thái, mức độ như 힘들다, 신경 쓰이다. Biến thể cùng nghĩa: 여간 A-(으)ㄴ 것이 아니다, 여간 A-(으)ㄴ N이/가 아니다. Thì được chia ở 않다 (않았다). Không dùng trong mệnh lệnh, rủ rê.","rules":[
+  {"pattern":"여간 V/A-지 않다","meaning":"Không phải... bình thường đâu, vô cùng...","explanation":"Hình thức là phủ định nhưng nghĩa là khẳng định mạnh: 여간 어렵지 않다 = rất khó. Phó từ 여간 nghĩa là “vừa phải, bình thường”, và luôn phải đi với vế phủ định. Chủ yếu dùng với tính từ, hoặc động từ chỉ trạng thái, mức độ như 신경 쓰이다. Biến thể cùng nghĩa: 여간 A-(으)ㄴ 것이 아니다, 여간 A-(으)ㄴ N이/가 아니다. Thì được chia ở 않다 (않았다). Không dùng trong mệnh lệnh, rủ rê.","rules":[
     {"condition":"Động từ, tính từ","form":"여간 + V/A + 지 않다","sample":"힘들다 → 여간 힘들지 않다, 아름답다 → 여간 아름답지 않다"},
     {"condition":"Quá khứ","form":"여간 + V/A + 지 않았다","sample":"춥다 → 여간 춥지 않았다"},
     {"condition":"Biến thể với 것, danh từ","form":"여간 A-(으)ㄴ 것이/N이 아니다","sample":"어렵다 → 여간 어려운 것이 아니다, 여간 어려운 일이 아니다"}

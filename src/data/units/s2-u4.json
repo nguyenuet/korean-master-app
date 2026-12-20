@@ -3,7 +3,7 @@
   {"ko": "아프다", "vi": "đau, ốm", "roman": "apeuda", "note": "Lược bỏ ㅡ: 아파요. Câu hỏi của bác sĩ: 어디가 아프세요?", "example": "많이 걸어서 다리가 아파요.", "exampleVi": "Vì đi bộ nhiều nên tôi đau chân."},
   {"ko": "감기", "vi": "cảm, cảm cúm", "roman": "gamgi", "note": "감기에 걸리다 = bị cảm.", "example": "날씨가 추워서 감기에 걸렸어요.", "exampleVi": "Vì trời lạnh nên tôi bị cảm."},
   {"ko": "열", "vi": "sốt; nhiệt", "roman": "yeol", "note": "열이 나다 = bị sốt. Gốc Hán: 열 = nhiệt.", "example": "어제부터 열이 나요.", "exampleVi": "Tôi bị sốt từ hôm qua."},
-  {"ko": "기침하다", "vi": "ho", "roman": "gichimhada", "note": "Cũng nói 기침을 하다.", "example": "동생이 밤에 많이 기침했어요.", "exampleVi": "Ban đêm em tôi ho nhiều."},
+  {"ko": "기침하다", "vi": "ho", "roman": "gichimhada", "note": "Cũng nói 기침을 하다.", "example": "동생이 밤에 기침을 많이 했어요.", "exampleVi": "Ban đêm em tôi ho nhiều."},
   {"ko": "콧물", "vi": "nước mũi", "roman": "konmul", "note": "[콘물] – âm mũi hóa. 콧물이 나다 = chảy nước mũi.", "example": "콧물이 나서 약을 먹었어요.", "exampleVi": "Tôi chảy nước mũi nên đã uống thuốc."},
   {"ko": "머리", "vi": "đầu; tóc", "roman": "meori", "example": "오늘 아침부터 머리가 아파요.", "exampleVi": "Tôi đau đầu từ sáng nay."},
   {"ko": "목", "vi": "cổ, cổ họng", "roman": "mok", "example": "노래를 많이 해서 목이 아파요.", "exampleVi": "Vì hát nhiều nên tôi đau họng."},

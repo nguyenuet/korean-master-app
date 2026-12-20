@@ -36,7 +36,7 @@
     {"condition":"Quá khứ","form":"V/A + 았/었더라도","sample":"잘못하다 → 잘못했더라도"},
     {"condition":"Danh từ","form":"N + (이)더라도","sample":"친구 → 친구더라도, 학생 → 학생이더라도"}
    ],"mistakes":[
-    "Biến đổi ㅂ khi không cần: ❌ 어려우더라도 포기하지 마세요. → ✅ 어렵더라도 포기하지 마세요. (더 là phụ âm nên giữ nguyên ㅂ.)",
+    "Biến đổi ㅂ khi không cần: ❌ 어려우더라도 포기하지 마세요. → ✅ 어렵더라도 포기하지 마세요. (-더라도 bắt đầu bằng phụ âm nên giữ nguyên ㅂ.)",
     "Viết nhầm thành -더라고: ❌ 비가 오더라고 갈 거예요. → ✅ 비가 오더라도 갈 거예요."
    ],"examples":[
     {"ko":"아무리 바쁘더라도 아침은 꼭 드세요.","vi":"Dù bận đến mấy anh cũng nhất định phải ăn sáng."},
@@ -64,7 +64,7 @@
   {"speaker":"A","ko":"발음이 완벽하지 않더라도 마음을 잘 전달하면 돼요. 시작이 반이잖아요.","vi":"Dù phát âm không hoàn hảo thì chỉ cần truyền tải tốt tấm lòng là được. Bắt đầu được là xong một nửa rồi mà."},
   {"speaker":"B","ko":"맞아요. 티끌 모아 태산이니까 매일 조금씩 연습해야겠어요.","vi":"Đúng thế. Góp gió thành bão, tôi phải luyện mỗi ngày một ít mới được."},
   {"speaker":"A","ko":"제가 발음 연습을 도와줄게요. 백지장도 맞들면 낫다고 하잖아요.","vi":"Tôi sẽ giúp bạn luyện phát âm. Nhiều tay vỗ nên kêu mà."},
-  {"speaker":"B","ko":"정말 고마워요. 상을 못 받더라도 끝까지 포기하지 않을게요.","vi":"Cảm ơn bạn nhiều. Dù không được giải tôi cũng sẽ không bỏ cuộc đến cùng."},
+  {"speaker":"B","ko":"정말 고마워요. 상을 못 받더라도 끝까지 포기하지 않을게요.","vi":"Cảm ơn bạn nhiều. Dù không được giải, tôi cũng sẽ cố gắng đến cùng, không bỏ cuộc."},
   {"speaker":"A","ko":"고생 끝에 낙이 온다고 하니까 꼭 좋은 결과가 있을 거예요.","vi":"Hết khổ đến sướng, nhất định sẽ có kết quả tốt."}
  ]},
  "exercises": [

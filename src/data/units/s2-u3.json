@@ -2,7 +2,7 @@
  "vocab": [
   {"ko": "가격", "vi": "giá cả", "roman": "gagyeok", "note": "Gốc Hán: 가격 = giá cách. Giá rẻ/đắt: 가격이 싸다/비싸다.", "example": "이 가방은 가격이 좀 비싸요.", "exampleVi": "Cái túi này giá hơi đắt."},
   {"ko": "할인하다", "vi": "giảm giá", "roman": "harinhada", "note": "[하린하다] – nối âm ㄹ.", "example": "이 가게는 오늘 운동화를 할인해요.", "exampleVi": "Hôm nay cửa hàng này giảm giá giày thể thao."},
-  {"ko": "백화점", "vi": "cửa hàng bách hóa, trung tâm thương mại", "roman": "baekwajeom", "note": "[배콰점]. Gốc Hán: 백화점 = bách hóa điếm.", "example": "주말에 백화점에서 쇼핑했어요.", "exampleVi": "Cuối tuần tôi đã mua sắm ở trung tâm thương mại."},
+  {"ko": "백화점", "vi": "cửa hàng bách hóa, trung tâm thương mại", "roman": "baekhwajeom", "note": "[배콰점]. Gốc Hán: 백화점 = bách hóa điếm.", "example": "주말에 백화점에서 쇼핑했어요.", "exampleVi": "Cuối tuần tôi đã mua sắm ở trung tâm thương mại."},
   {"ko": "디자인", "vi": "kiểu dáng, thiết kế", "roman": "dijain", "example": "저는 이 디자인이 좋아요.", "exampleVi": "Tôi thích kiểu dáng này."},
   {"ko": "지갑", "vi": "ví", "roman": "jigap", "example": "아버지께 지갑을 선물했어요.", "exampleVi": "Tôi đã tặng bố một cái ví."},
   {"ko": "운동화", "vi": "giày thể thao", "roman": "undonghwa", "note": "Đi giày dùng động từ 신다: 운동화를 신다.", "example": "운동화 한 켤레를 샀어요.", "exampleVi": "Tôi đã mua một đôi giày thể thao."},

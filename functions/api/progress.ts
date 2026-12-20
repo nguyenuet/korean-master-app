@@ -10,6 +10,7 @@
  */
 
 import { cleanCollections, mergeCollections } from '../../src/shared/collections';
+import { cleanReviews, mergeReviews } from '../../src/shared/reviews';
 
 interface Env {
   DB: D1Database;
@@ -27,6 +28,7 @@ interface ClientData {
   activity?: string[];
   units?: UnitRow[];
   collections?: unknown;
+  reviews?: unknown;
 }
 
 interface UserRow {
@@ -44,6 +46,9 @@ const json = (data: unknown, status = 200) =>
   });
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+const MAX_DOC = 600_000;
+class TooLarge extends Error {}
 
 async function sha256(s: string) {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
@@ -163,20 +168,25 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   }
 
   try {
-    // ---- Merge collections (latest change of each item wins) ----
-    const saved = await env.DB.prepare('SELECT data FROM collections WHERE username = ?').bind(username).first<{ data: string }>();
-    const stored = cleanCollections(saved ? JSON.parse(saved.data) : []);
-    const collections = mergeCollections(stored, cleanCollections(data.collections));
-    const text = JSON.stringify(collections);
-    if (text.length > 600_000) return json({ error: 'Bộ sưu tập quá lớn để đồng bộ. Hãy xóa bớt.' }, 413);
-    if (text !== JSON.stringify(stored)) {
-      stmts.push(
-        env.DB.prepare(
-          `INSERT INTO collections (username, data) VALUES (?, ?)
-           ON CONFLICT(username) DO UPDATE SET data = excluded.data, updated_at = datetime('now')`,
-        ).bind(username, text),
-      );
-    }
+    // ---- Merge the JSON documents: collections and spaced review (the latest change of each item wins) ----
+    const saveDoc = async <T>(table: 'collections' | 'reviews', clean: (input: unknown) => T, merge: (a: T, b: T) => T, sent: unknown) => {
+      const row = await env.DB.prepare(`SELECT data FROM ${table} WHERE username = ?`).bind(username).first<{ data: string }>();
+      const stored = clean(row ? JSON.parse(row.data) : null);
+      const merged = merge(stored, clean(sent));
+      const text = JSON.stringify(merged);
+      if (text.length > MAX_DOC) throw new TooLarge();
+      if (text !== JSON.stringify(stored)) {
+        stmts.push(
+          env.DB.prepare(
+            `INSERT INTO ${table} (username, data) VALUES (?, ?)
+             ON CONFLICT(username) DO UPDATE SET data = excluded.data, updated_at = datetime('now')`,
+          ).bind(username, text),
+        );
+      }
+      return merged;
+    };
+    const collections = await saveDoc('collections', cleanCollections, mergeCollections, data.collections);
+    const reviews = await saveDoc('reviews', cleanReviews, mergeReviews, data.reviews);
 
     await env.DB.batch(stmts);
     const { results } = await env.DB.prepare('SELECT unit_id, completed, best_score FROM progress WHERE username = ?')
@@ -193,9 +203,11 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
         best_score: r.best_score,
       })),
       collections,
+      reviews,
       syncedAt: new Date().toISOString(),
     });
   } catch (e) {
+    if (e instanceof TooLarge) return json({ error: 'Dữ liệu quá lớn để đồng bộ. Hãy xóa bớt bộ sưu tập.' }, 413);
     return json({ error: 'Lỗi cơ sở dữ liệu: ' + (e as Error).message }, 500);
   }
 };

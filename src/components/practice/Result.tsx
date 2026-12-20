@@ -25,6 +25,7 @@ export function Result({
   passed,
   texts,
   showSource,
+  savable,
   restart,
   back,
   next,
@@ -36,6 +37,7 @@ export function Result({
   passed: boolean;
   texts: ResultTexts;
   showSource?: boolean;
+  savable: boolean;
   restart: Action;
   back: Action;
   next?: Action;
@@ -66,7 +68,7 @@ export function Result({
         </div>
       </div>
 
-      {wrong.length > 0 && (
+      {savable && wrong.length > 0 && (
         <div className="mt-4 flex justify-end">
           <button
             onClick={() => saveDialog.open(wrong.map((e) => exerciseKey(e.id)))}

@@ -6,6 +6,8 @@ export type Route =
   | { name: 'level'; level: number }
   | { name: 'unit'; level: number; id: string }
   | { name: 'exam'; level: number }
+  | { name: 'review' }
+  | { name: 'hangul' }
   | { name: 'collections' }
   | { name: 'collection'; id: string };
 
@@ -14,6 +16,8 @@ export const paths = {
   level: (level: number) => `level-${level}`,
   unit: (id: string) => id,
   exam: (level: number) => `exam-${level}`,
+  review: 'on-tu',
+  hangul: 'hangul',
   collections: 'bo-suu-tap',
   collection: (id: string) => `bo-${id}`,
 };
@@ -22,6 +26,8 @@ export const paths = {
 export function parseRoute(path: string): Route {
   const unit = OUTLINES.get(path);
   if (unit) return { name: 'unit', level: unit.level, id: unit.id };
+  if (path === paths.review) return { name: 'review' };
+  if (path === paths.hangul) return { name: 'hangul' };
   if (path === paths.collections) return { name: 'collections' };
   const level = LEVELS.find((l) => path === paths.level(l.id) || path === paths.exam(l.id));
   if (level) return { name: path === paths.level(level.id) ? 'level' : 'exam', level: level.id };

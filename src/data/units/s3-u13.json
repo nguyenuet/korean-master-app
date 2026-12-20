@@ -45,7 +45,7 @@
   ], "examples": [
    {"ko": "감기에 걸린 것 같아요. 병원에 가 봐야겠어요.", "vi": "Hình như tôi bị cảm rồi. Chắc phải đi bệnh viện xem sao."},
    {"ko": "살이 쪄서 내일부터 운동해야겠어요.", "vi": "Tôi tăng cân rồi nên từ mai phải tập thể dục thôi."},
-   {"ko": "다음에는 실수하지 말아야겠어요.", "vi": "Lần sau tôi phải không mắc lỗi nữa mới được."}
+   {"ko": "다음에는 실수하지 말아야겠어요.", "vi": "Lần sau tôi phải cố không mắc lỗi nữa mới được."}
   ]},
   {"pattern": "V/A + 았/었으면 좋겠다", "meaning": "Ước gì ..., mong là ..., giá mà ... thì tốt", "explanation": "Dùng để nói lên mong muốn, hy vọng về một việc chưa xảy ra hoặc khác với thực tế. Tuy có hình thức quá khứ -았/었- nhưng nghĩa không phải quá khứ. Nghĩa rất gần với -(으)면 좋겠다 đã học ở Sơ cấp 2, nhưng thể hiện niềm mong mỏi mạnh hơn. So với V-고 싶다 (chỉ nói về việc chính mình muốn làm), mẫu này dùng được cho cả người khác, sự vật, thời tiết. Nó cũng là cách nhờ khéo: 일찍 왔으면 좋겠어요 (mong bạn đến sớm).", "rules": [
    {"condition": "Nguyên âm ㅏ, ㅗ", "form": "-았으면 좋겠다", "sample": "가다 → 갔으면 좋겠어요, 좋다 → 좋았으면 좋겠어요"},

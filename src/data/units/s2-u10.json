@@ -356,7 +356,7 @@
    "id": "s2u10-e3",
    "type": "fill",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
-   "sentence": "저는 ___ 때문에 돈이 많이 없어요.",
+   "sentence": "저는 ___ 때문에 돈이 많지 않아요.",
    "sentenceVi": "Vì tôi là học sinh nên không có nhiều tiền.",
    "options": [
     "학생",

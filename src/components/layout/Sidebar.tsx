@@ -1,7 +1,8 @@
-import { Bookmark, Cloud, CloudOff, House } from 'lucide-react';
+import { Bookmark, Brain, Cloud, CloudOff, House } from 'lucide-react';
 import { LEVELS } from '../../data/curriculum';
 import { paths, type Route } from '../../routes';
 import { useProgress } from '../../services/progress';
+import { dueKeys } from '../../services/reviews';
 import { themeOf } from '../../theme';
 import { Logo } from './Logo';
 
@@ -9,6 +10,7 @@ export function Sidebar({ route, onGo, onOpenSync }: { route: Route; onGo: (to: 
   const { progress, sync } = useProgress();
   const home = route.name === 'home';
   const inCollections = route.name === 'collections' || route.name === 'collection';
+  const due = dueKeys(progress.reviews).length;
   const level = 'level' in route ? route.level : null;
   const item = 'flex h-11 w-full items-center gap-3 rounded-xl px-3 text-[15px] font-semibold transition-colors';
   const tone = (on: boolean) => (on ? 'bg-raised text-ink shadow-card' : 'text-ink-soft hover:bg-ink/5 hover:text-ink');
@@ -22,6 +24,21 @@ export function Sidebar({ route, onGo, onOpenSync }: { route: Route; onGo: (to: 
       <nav className="mt-6 flex-1 space-y-1 overflow-y-auto" aria-label="Điều hướng">
         <button onClick={() => onGo(paths.home)} aria-current={home ? 'page' : undefined} className={`${item} ${tone(home)}`}>
           <House className="h-5 w-5" /> Trang chủ
+        </button>
+        <button
+          onClick={() => onGo(paths.review)}
+          aria-current={route.name === 'review' ? 'page' : undefined}
+          className={`${item} ${tone(route.name === 'review')}`}
+        >
+          <Brain className="h-5 w-5" /> Ôn từ
+          {due > 0 && <span className="ml-auto rounded-full bg-flame px-2 py-0.5 text-xs font-bold tabular-nums text-night">{due}</span>}
+        </button>
+        <button
+          onClick={() => onGo(paths.hangul)}
+          aria-current={route.name === 'hangul' ? 'page' : undefined}
+          className={`${item} ${tone(route.name === 'hangul')}`}
+        >
+          <span className="grid h-5 w-5 place-items-center font-ko text-[17px] font-extrabold leading-none">가</span> Bảng chữ
         </button>
         <button
           onClick={() => onGo(paths.collections)}

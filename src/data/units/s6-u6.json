@@ -18,7 +18,7 @@
   {"ko":"협상","vi":"đàm phán, thương lượng","roman":"hyeopsang","note":"협상 = hiệp thương; phát âm [협쌍].","example":"밤늦게까지 협상이 이어졌지만 결론은 나지 않았다.","exampleVi":"Cuộc đàm phán kéo dài đến khuya nhưng vẫn không có kết luận."},
   {"ko":"합의","vi":"sự thỏa thuận, đồng thuận","roman":"habui","note":"합의 = hợp ý; phát âm [하븨] hoặc [하비]. Hay gặp: 합의에 이르다 (đi đến thỏa thuận).","example":"양측은 긴 대화 끝에 합의에 이르렀다.","exampleVi":"Sau cuộc đối thoại dài, hai bên đã đi đến thỏa thuận."},
   {"ko":"원조","vi":"viện trợ","roman":"wonjo","note":"원조 = viện trợ. Hay gặp: 식량 원조, 원조를 받다.","example":"원조를 받던 나라가 이제는 다른 나라를 돕고 있다.","exampleVi":"Một nước từng nhận viện trợ nay đang giúp đỡ các nước khác."},
-  {"ko":"정상 회담","vi":"hội nghị thượng đỉnh","roman":"jeongsang hoedam","note":"정상 = đỉnh thượng, 회담 = hội đàm.","example":"다음 주에 중립을 지켜 온 나라에서 정상 회담이 열린다.","exampleVi":"Tuần sau hội nghị thượng đỉnh sẽ diễn ra tại một nước vẫn giữ lập trường trung lập."},
+  {"ko":"정상 회담","vi":"hội nghị thượng đỉnh","roman":"jeongsang hoedam","note":"정상 = đỉnh thượng, 회담 = hội đàm.","example":"중립을 지켜 온 나라에서 다음 주에 정상 회담이 열린다.","exampleVi":"Tuần sau hội nghị thượng đỉnh sẽ diễn ra tại một nước vẫn giữ lập trường trung lập."},
   {"ko":"구호품","vi":"hàng cứu trợ","roman":"guhopum","note":"구호품 = cứu hộ phẩm.","example":"트럭 수십 대가 구호품을 싣고 출발했다.","exampleVi":"Hàng chục chiếc xe tải chở hàng cứu trợ đã khởi hành."}
  ],
  "grammar": [

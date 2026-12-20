@@ -2,7 +2,7 @@
  "vocab": [
   {"ko":"어학연수","vi":"khóa học tiếng (ở nước ngoài)","roman":"eohangnyeonsu","note":"어학 = ngữ học, 연수 = nghiên tu; phát âm [어항년수].","example":"대학교에 들어가기 전에 일 년 동안 어학연수를 했다.","exampleVi":"Trước khi vào đại học, tôi đã học khóa tiếng một năm."},
   {"ko":"모집 요강","vi":"thông báo tuyển sinh, quy định tuyển sinh","roman":"mojip yogang","note":"모집 = mộ tập (chiêu mộ), 요강 = yếu cương.","example":"지원하기 전에 모집 요강을 자세히 읽어야 한다.","exampleVi":"Phải đọc kỹ thông báo tuyển sinh trước khi nộp hồ sơ."},
-  {"ko":"입학 허가서","vi":"giấy báo nhập học","roman":"ipak heogaseo","note":"입학 = nhập học, 허가 = hứa khả (cho phép); phát âm [이팍 허가서].","example":"입학 허가서가 있어야 유학 비자를 신청할 수 있다.","exampleVi":"Phải có giấy báo nhập học thì mới xin được visa du học."},
+  {"ko":"입학 허가서","vi":"giấy báo nhập học","roman":"iphak heogaseo","note":"입학 = nhập học, 허가 = hứa khả (cho phép); phát âm [이팍 허가서].","example":"입학 허가서가 있어야 유학 비자를 신청할 수 있다.","exampleVi":"Phải có giấy báo nhập học thì mới xin được visa du học."},
   {"ko":"학업 계획서","vi":"bản kế hoạch học tập","roman":"hageop gyehoekseo","note":"학업 = học nghiệp, 계획서 = kế hoạch thư.","example":"학업 계획서에는 공부하고 싶은 이유를 분명하게 써야 한다.","exampleVi":"Trong kế hoạch học tập phải viết rõ lý do muốn học."},
   {"ko":"추천서","vi":"thư giới thiệu","roman":"chucheonseo","note":"추천 = thôi tiến (tiến cử).","example":"고등학교 선생님께 추천서를 부탁드렸다.","exampleVi":"Tôi đã nhờ thầy giáo cấp ba viết thư giới thiệu."},
   {"ko":"서류 심사","vi":"xét duyệt hồ sơ","roman":"seoryu simsa","note":"서류 = thư loại (giấy tờ), 심사 = thẩm tra.","example":"서류 심사에 합격한 사람만 면접을 볼 수 있다.","exampleVi":"Chỉ người đỗ vòng hồ sơ mới được phỏng vấn."},
@@ -10,7 +10,7 @@
   {"ko":"지도 교수","vi":"giáo sư hướng dẫn","roman":"jido gyosu","note":"지도 = chỉ đạo, 교수 = giáo thụ.","example":"연구 주제를 정하려고 지도 교수를 찾아갔다.","exampleVi":"Tôi đến gặp giáo sư hướng dẫn để chọn đề tài nghiên cứu."},
   {"ko":"학위를 취득하다","vi":"nhận bằng, đạt học vị","roman":"hagwireul chwideukada","note":"학위 = học vị, 취득 = thủ đắc; phát âm [취드카다].","example":"그는 한국에서 석사 학위와 박사 학위를 취득했다.","exampleVi":"Anh ấy đã lấy bằng thạc sĩ và tiến sĩ ở Hàn Quốc."},
   {"ko":"논문","vi":"luận văn, bài nghiên cứu","roman":"nonmun","note":"논문 = luận văn.","example":"졸업을 하려면 논문을 써야 한다.","exampleVi":"Muốn tốt nghiệp thì phải viết luận văn."},
-  {"ko":"학점","vi":"tín chỉ; điểm học phần","roman":"hakjeom","note":"학점 = học điểm; phát âm [학쩜]. 학점을 따다 = lấy tín chỉ.","example":"이번 학기에는 열다섯 학점을 듣고 있다.","exampleVi":"Học kỳ này tôi đang học mười lăm tín chỉ."},
+  {"ko":"학점","vi":"tín chỉ; điểm học phần","roman":"hakjeom","note":"학점 = học điểm; phát âm [학쩜]. 학점을 따다 = lấy tín chỉ.","example":"이번 학기에는 십오 학점을 듣고 있다.","exampleVi":"Học kỳ này tôi đang học mười lăm tín chỉ."},
   {"ko":"수강 신청","vi":"đăng ký môn học","roman":"sugang sincheong","note":"수강 = thụ giảng (nghe giảng).","example":"인기 있는 과목은 수강 신청이 금방 마감된다.","exampleVi":"Những môn được ưa thích hết chỗ đăng ký rất nhanh."},
   {"ko":"휴학하다","vi":"bảo lưu, tạm nghỉ học","roman":"hyuhakada","note":"휴학 = hưu học; phát âm [휴하카다]. Trái nghĩa: 복학하다.","example":"건강이 나빠져서 한 학기 동안 휴학하기로 했다.","exampleVi":"Sức khỏe xấu đi nên tôi quyết định bảo lưu một học kỳ."},
   {"ko":"졸업 요건","vi":"điều kiện tốt nghiệp","roman":"joreop yogeon","note":"요건 = yếu kiện; phát âm [요껀].","example":"우리 학과는 한국어 시험 성적이 졸업 요건에 들어 있다.","exampleVi":"Ở khoa tôi, điểm thi tiếng Hàn nằm trong điều kiện tốt nghiệp."},

@@ -1,7 +1,7 @@
 {
  "vocab": [
   {"ko":"방학","vi":"kỳ nghỉ (của học sinh, sinh viên)","roman":"banghak","note":"여름 방학 = nghỉ hè, 겨울 방학 = nghỉ đông.","example":"여름 방학은 7월에 시작해요.","exampleVi":"Kỳ nghỉ hè bắt đầu vào tháng 7."},
-  {"ko":"휴가","vi":"kỳ nghỉ phép (của người đi làm)","roman":"hyuga","note":"Hanja 休假 = hưu giả. Học sinh dùng 방학, người đi làm dùng 휴가.","example":"아버지는 다음 주에 휴가를 가세요.","exampleVi":"Tuần sau bố tôi đi nghỉ phép."},
+  {"ko":"휴가","vi":"kỳ nghỉ phép (của người đi làm)","roman":"hyuga","note":"Hanja 休暇 = hưu hạ. Học sinh dùng 방학, người đi làm dùng 휴가.","example":"아버지는 다음 주에 휴가를 가세요.","exampleVi":"Tuần sau bố tôi đi nghỉ phép."},
   {"ko":"학기","vi":"học kỳ","roman":"hakgi","note":"[학끼]. Hanja 學期 = học kỳ.","example":"새 학기는 3월에 시작해요.","exampleVi":"Học kỳ mới bắt đầu vào tháng 3."},
   {"ko":"계획","vi":"kế hoạch","roman":"gyehoek","note":"Hanja 計劃 = kế hoạch.","example":"방학 계획이 있어요?","exampleVi":"Bạn có kế hoạch cho kỳ nghỉ không?"},
   {"ko":"고향","vi":"quê, quê hương","roman":"gohyang","note":"Hanja 故鄕 = cố hương.","example":"제 고향은 다낭이에요.","exampleVi":"Quê tôi ở Đà Nẵng."},

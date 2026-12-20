@@ -76,7 +76,7 @@
     "❌ 지금 점심을 먹려던 참이에요. → ✅ 지금 점심을 먹으려던 참이에요. (Thân từ có patchim phải dùng -으려던.)"
    ],
    "examples": [
-    {"ko": "지금 막 나가려던 참이에요.", "vi": "Tôi vừa định ra ngoài ngay bây giờ."},
+    {"ko": "지금 막 나가려던 참이에요.", "vi": "Tôi đang định ra ngoài ngay bây giờ đây."},
     {"ko": "저도 그 이야기를 하려던 참이었어요.", "vi": "Tôi cũng đang định nói chuyện đó."},
     {"ko": "점심을 먹으려던 참인데 같이 먹을래요?", "vi": "Tôi đang định ăn trưa, bạn ăn cùng không?"}
    ]

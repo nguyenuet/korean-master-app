@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react';
 import { addDays, dayOf } from '../lib/dates';
 import { cleanCollections, mergeCollections, type Collection } from '../shared/collections';
+import { cleanReviews, mergeReviews, type Reviews } from '../shared/reviews';
 import type { ProgressState, UnitProgress } from '../types';
 
 /**
@@ -21,6 +22,7 @@ const defaultState: ProgressState = {
   activity: [],
   units: {},
   collections: [],
+  reviews: {},
   lastSyncedAt: null,
 };
 
@@ -43,6 +45,7 @@ function load(): ProgressState {
       activity: Array.isArray(parsed.activity) ? parsed.activity : [],
       units: parsed.units ?? {},
       collections: cleanCollections(parsed.collections),
+      reviews: cleanReviews(parsed.reviews),
       lastSyncedAt: parsed.lastSyncedAt ?? null,
     };
   } catch {
@@ -135,6 +138,10 @@ export const progressStore = {
     setProgress((p) => ({ ...p, collections: fn(p.collections) }));
   },
 
+  updateReviews(fn: (all: Reviews) => Reviews) {
+    setProgress((p) => ({ ...p, reviews: fn(p.reviews) }));
+  },
+
   /** Link (or create) a cloud account and merge progress */
   async login(username: string, pin: string): Promise<{ ok: boolean; message: string; created?: boolean }> {
     const r = await callApi(username, pin);
@@ -185,6 +192,7 @@ async function callApi(username: string, pin: string): Promise<{ ok: boolean; me
           activity: p.activity,
           units: Object.values(p.units),
           collections: p.collections,
+          reviews: p.reviews,
         },
       }),
     });
@@ -213,6 +221,7 @@ async function callApi(username: string, pin: string): Promise<{ ok: boolean; me
         activity: body.user.activity as string[],
         units,
         collections: mergeCollections(cur.collections, cleanCollections(body.collections)),
+        reviews: mergeReviews(cur.reviews, cleanReviews(body.reviews)),
         lastSyncedAt: body.syncedAt,
       };
       return cur.activity.includes(dayOf()) ? markActive(next) : next;

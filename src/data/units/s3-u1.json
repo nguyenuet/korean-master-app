@@ -42,7 +42,7 @@
    "❌ 이것을 한국어로 뭐 해요? → ✅ 이것을 한국어로 뭐라고 해요? (hỏi tên gọi dùng 뭐라고)"
   ], "examples": [
    {"ko": "처음 뵙겠습니다. 저는 이수진이라고 합니다.", "vi": "Rất vui được gặp anh chị. Tôi tên là Lee Su-jin."},
-   {"ko": "학교에서 먼저 공부한 사람을 선배라고 해요.", "vi": "Người học trước mình ở trường được gọi là “seonbae”."},
+   {"ko": "나보다 학교에 먼저 들어온 사람을 선배라고 해요.", "vi": "Người vào trường trước mình được gọi là “seonbae”."},
    {"ko": "학생들이 사는 곳을 기숙사라고 해요.", "vi": "Nơi sinh viên ở gọi là ký túc xá."}
   ]},
   {"pattern": "V-게 되다", "meaning": "trở nên, rồi thì (do hoàn cảnh)", "explanation": "Diễn tả một thay đổi hoặc kết quả xảy ra do hoàn cảnh, không phải do người nói tự quyết định. Thường gặp ở dạng 게 됐어요 để kể rằng tình hình bây giờ đã khác trước. Cũng dùng để báo một việc đã được sắp đặt một cách khiêm tốn: 장학금을 받게 됐어요. Khác với -기로 하다 (tự mình quyết định), -게 되다 nhấn vào hoàn cảnh đưa đẩy. Với tính từ, để nói “trở nên” hãy dùng -아/어지다: 예뻐졌어요.", "rules": [

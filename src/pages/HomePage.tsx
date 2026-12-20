@@ -1,9 +1,10 @@
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Brain } from 'lucide-react';
 import { Cover } from '../components/ui/Cover';
 import { StreakCalendar } from '../components/ui/StreakCalendar';
 import { ALL_UNITS, LEVELS } from '../data/curriculum';
 import { paths } from '../routes';
 import { useProgress } from '../services/progress';
+import { dueKeys } from '../services/reviews';
 import { themeOf } from '../theme';
 
 export function HomePage({ lastUnit, onGo, onOpenSync }: { lastUnit: string | null; onGo: (to: string) => void; onOpenSync: () => void }) {
@@ -17,6 +18,7 @@ export function HomePage({ lastUnit, onGo, onOpenSync }: { lastUnit: string | nu
   );
   const next = ALL_UNITS.slice(from).find((u) => !done(u.id)) ?? ALL_UNITS.find((u) => !done(u.id)) ?? ALL_UNITS[0];
   const started = lastUnit !== null || Object.keys(progress.units).length > 0;
+  const due = dueKeys(progress.reviews).length;
   const t = themeOf(next.level);
 
   return (
@@ -34,6 +36,17 @@ export function HomePage({ lastUnit, onGo, onOpenSync }: { lastUnit: string | nu
         </div>
         <Cover text={next.titleKo} level={next.level} cols={4} rows={3} className="order-1 h-44 w-full md:order-2 md:h-full md:min-h-[340px]" />
       </section>
+
+      {(due > 0 || !started) && (
+        <button
+          onClick={() => onGo(due ? paths.review : paths.hangul)}
+          className="group flex w-full items-center gap-4 rounded-3xl bg-canvas p-5 text-left transition-colors hover:bg-ink/[0.06] sm:px-7"
+        >
+          {due ? <Brain className="h-7 w-7 shrink-0" /> : <span className="font-ko text-2xl font-extrabold">가</span>}
+          <span className="flex-1 text-lg font-bold sm:text-xl">{due ? `Ôn ${due} từ hôm nay` : 'Bảng chữ Hangul'}</span>
+          <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute transition-transform group-hover:translate-x-1" />
+        </button>
+      )}
 
       <section>
         <h2 className="text-2xl font-extrabold tracking-tight">Chọn cấp độ</h2>

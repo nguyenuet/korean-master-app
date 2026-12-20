@@ -16,7 +16,7 @@
   {"ko": "승진하다", "vi": "thăng chức", "roman": "seungjinhada", "note": "Hanja 昇進 = thăng tiến.", "example": "선배가 과장으로 승진했어요.", "exampleVi": "Anh đồng nghiệp đi trước đã được thăng chức trưởng phòng."},
   {"ko": "휴가를 내다", "vi": "xin nghỉ phép", "roman": "hyugareul naeda", "example": "부모님이 오셔서 이틀 휴가를 냈어요.", "exampleVi": "Bố mẹ sang chơi nên tôi xin nghỉ phép hai ngày."},
   {"ko": "눈치를 보다", "vi": "để ý thái độ người khác, dè chừng", "roman": "nunchireul boda", "note": "눈치가 보이다: cảm thấy ngại, phải dè chừng.", "example": "퇴근할 때 상사의 눈치를 보는 사람이 많아요.", "exampleVi": "Nhiều người dè chừng cấp trên khi tan làm."},
-  {"ko": "밀리다", "vi": "bị dồn, ùn lại", "roman": "millida", "note": "일이 밀리다: việc dồn lại; 차가 밀리다: xe ùn tắc.", "example": "휴가를 다녀왔더니 일이 많이 밀렸어요.", "exampleVi": "Đi nghỉ phép về thì việc dồn lại rất nhiều."},
+  {"ko": "밀리다", "vi": "bị dồn, ùn lại", "roman": "millida", "note": "일이 밀리다: việc dồn lại; 차가 밀리다: xe ùn tắc.", "example": "휴가를 다녀왔더니 일이 많이 밀려 있었어요.", "exampleVi": "Đi nghỉ phép về thì việc dồn lại rất nhiều."},
   {"ko": "퇴사하다", "vi": "nghỉ việc, thôi việc", "roman": "toesahada", "note": "Trái nghĩa: 입사하다 (vào công ty).", "example": "그 직원은 지난달에 퇴사했어요.", "exampleVi": "Nhân viên đó đã nghỉ việc tháng trước."}
  ],
  "grammar": [

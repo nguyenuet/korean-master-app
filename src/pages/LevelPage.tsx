@@ -15,6 +15,17 @@ export function LevelPage({ level, onGo }: { level: Level; onGo: (to: string) =>
       <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">{level.name}</h1>
       <p className="mt-2 text-lg text-ink-soft">{level.description}</p>
 
+      {level.id === 1 && (
+        <button
+          onClick={() => onGo(paths.hangul)}
+          className="group mt-6 flex w-full items-center gap-4 rounded-3xl bg-canvas p-4 text-left transition-colors hover:bg-ink/[0.06] sm:p-5"
+        >
+          <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-ink font-ko text-2xl font-extrabold text-surface">가</span>
+          <span className="flex-1 text-lg font-bold">Bảng chữ Hangul</span>
+          <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute transition-transform group-hover:translate-x-1" />
+        </button>
+      )}
+
       <Lessons units={level.units.slice(0, 15)} onGo={onGo} />
       <h2 className="mt-12 text-2xl font-extrabold tracking-tight">Mở rộng và ôn tập</h2>
       <Lessons units={level.units.slice(15)} onGo={onGo} />

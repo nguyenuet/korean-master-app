@@ -28,6 +28,7 @@ export function Practice({
   texts,
   isPass = lessonPassed,
   showSource,
+  savable = true,
   restart: newRound,
   back,
   next,
@@ -41,6 +42,8 @@ export function Practice({
   isPass?: (score: number) => boolean;
   /** Name the lesson each question comes from, once handed in */
   showSource?: boolean;
+  /** Offer to keep questions in a collection; only questions of a lesson can be kept */
+  savable?: boolean;
   /** Replaces starting the same questions over */
   restart?: Action;
   back: Action;
@@ -110,7 +113,7 @@ export function Practice({
   if (submitted && view === 'summary') {
     return (
       <Result
-        {...{ exercises, answers, results, passed, texts, showSource, back, next }}
+        {...{ exercises, answers, results, passed, texts, showSource, savable, back, next }}
         restart={newRound ?? { label: 'Làm lại', run: startOver }}
         onOpen={goTo}
       />
@@ -147,7 +150,7 @@ export function Practice({
       <div className="mt-7 space-y-6">
         <div className="flex items-start justify-between gap-4">
           <p className="pt-2 text-lg font-bold">{ex.prompt}</p>
-          <SaveButton itemKey={exerciseKey(ex.id)} label />
+          {savable && <SaveButton itemKey={exerciseKey(ex.id)} label />}
         </div>
 
         <Question key={ex.id} exercise={ex} answer={answers[idx] ?? {}} submitted={submitted} onChange={setAnswer} />

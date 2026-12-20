@@ -1,0 +1,163 @@
+import { useEffect, useState } from 'react';
+import { ArrowRight, Check, RotateCcw } from 'lucide-react';
+import { Loading } from '../components/ui/Loading';
+import { AudioSpeed, SpeakButton } from '../components/ui/SpeakButton';
+import { paths } from '../routes';
+import { findWords, sourceOfWord, unitIdOf, type SavedWord } from '../services/collections';
+import { progressStore, useProgress } from '../services/progress';
+import { dueKeys, nextSession, saveAnswer } from '../services/reviews';
+import { useUnits } from '../services/useUnits';
+
+/** Recall a word before turning it over; forgotten words come back until each was remembered once */
+export function ReviewPage({ onGo }: { onGo: (to: string) => void }) {
+  const { progress } = useProgress();
+  const [keys, setKeys] = useState(() => nextSession(progress.reviews));
+  const { units, failed } = useUnits(keys.map(unitIdOf));
+  const due = dueKeys(progress.reviews).length;
+
+  // Words may join just after the page opens
+  useEffect(() => {
+    if (!keys.length && due) setKeys(nextSession(progress.reviews));
+  }, [due]);
+
+  if (!keys.length) {
+    const upcoming = Object.values(progress.reviews)
+      .map((r) => r[1])
+      .sort()[0];
+    return (
+      <div className="mx-auto max-w-2xl">
+        <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">Ôn từ</h1>
+        <div className="mt-8 rounded-3xl bg-canvas px-6 py-14 text-center">
+          <p className="text-lg font-bold">{upcoming ? 'Hôm nay không còn từ nào cần ôn' : 'Chưa có từ nào'}</p>
+          <p className="mt-1.5 text-base text-ink-soft">
+            {upcoming
+              ? `Lượt tới: ${new Date(`${upcoming}T00:00`).toLocaleDateString('vi-VN')}`
+              : 'Nộp bài luyện tập của một bài học để từ của bài đó vào đây.'}
+          </p>
+          <button onClick={() => onGo(paths.home)} className="btn-quiet mt-6">
+            Chọn bài học
+          </button>
+        </div>
+      </div>
+    );
+  }
+  if (!units) return <Loading failed={failed} what="từ cần ôn" />;
+
+  const words = findWords(keys, units);
+  return <Session key={keys.join()} words={words} left={due} onMore={() => setKeys(nextSession(progress.reviews))} onHome={() => onGo(paths.home)} />;
+}
+
+function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: number; onMore: () => void; onHome: () => void }) {
+  const [queue, setQueue] = useState(words);
+  const [missed, setMissed] = useState<Set<string>>(new Set());
+  const [open, setOpen] = useState(false);
+  const current = queue[0];
+
+  const answer = (remembered: boolean) => {
+    // Only the first answer counts for the calendar
+    if (!missed.has(current.key)) saveAnswer(current.key, remembered);
+    if (!remembered) setMissed((m) => new Set(m).add(current.key));
+    const rest = queue.slice(1);
+    setQueue(remembered ? rest : [...rest, current]);
+    setOpen(false);
+    if (remembered && !rest.length) progressStore.markStudied();
+  };
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (!current || e.ctrlKey || e.metaKey || e.altKey || (e.target as HTMLElement).closest('input, [role=dialog]')) return;
+      if (!open && (e.key === ' ' || e.key === 'Enter')) setOpen(true);
+      else if (open && e.key === '1') answer(false);
+      else if (open && e.key === '2') answer(true);
+      else return;
+      e.preventDefault();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
+
+  if (!current) {
+    return (
+      <div className="mx-auto max-w-2xl animate-pop rounded-[28px] bg-accent-soft px-6 py-12 text-center">
+        <p className="text-7xl font-extrabold tabular-nums tracking-tight">
+          {words.length - missed.size}/{words.length}
+        </p>
+        <h1 className="mt-3 text-2xl font-extrabold">Nhớ ngay lần đầu</h1>
+        <div className="mt-6 flex flex-wrap justify-center gap-2.5">
+          {left > 0 && (
+            <button onClick={onMore} className="btn-primary">
+              Ôn tiếp {left} từ <ArrowRight className="h-4 w-4" />
+            </button>
+          )}
+          <button onClick={onHome} className={left > 0 ? 'btn-quiet' : 'btn-primary'}>
+            Về trang chủ
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  const { key, vocab: v } = current;
+  // Words already known well are asked the harder way round, from Vietnamese
+  const fromVi = (progressStore.get().progress.reviews[key]?.[0] ?? 0) >= 2 && !missed.has(key);
+  const done = words.length - new Set(queue.map((w) => w.key)).size;
+
+  return (
+    <div className="mx-auto max-w-2xl">
+      <div className="mb-5 flex items-center gap-4">
+        <h1 className="text-2xl font-extrabold tracking-tight">Ôn từ</h1>
+        <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-ink/[0.07]">
+          <div className="h-full rounded-full bg-accent transition-[width]" style={{ width: `${(done / words.length) * 100}%` }} />
+        </div>
+        <span className="text-sm font-semibold tabular-nums text-ink-mute">
+          {done}/{words.length}
+        </span>
+        <span className="hidden sm:block">
+          <AudioSpeed />
+        </span>
+      </div>
+
+      <div
+        className="flex min-h-[400px] flex-col items-center justify-center rounded-[28px] bg-accent-soft p-6 text-center sm:p-10"
+        aria-live="polite"
+      >
+        {fromVi && !open ? (
+          <p className="text-3xl font-extrabold sm:text-4xl">{v.vi}</p>
+        ) : (
+          <>
+            <p className="font-ko text-5xl font-extrabold tracking-tight sm:text-6xl">{v.ko}</p>
+            <div className="mt-5">
+              <SpeakButton text={v.ko} id={`rv:${key}`} size="lg" />
+            </div>
+          </>
+        )}
+        {open && (
+          <div className="mt-6 w-full animate-pop border-t border-ink/10 pt-6">
+            <p className="text-2xl font-extrabold">{v.vi}</p>
+            <p className="mt-1 text-[15px] text-ink-mute">{v.roman}</p>
+            <p className="mt-5 font-ko text-lg font-medium">{v.example}</p>
+            <p className="mt-0.5 text-[15px] text-ink-soft">{v.exampleVi}</p>
+            <p className="mt-4 text-[13px] text-ink-mute">{sourceOfWord(key)}</p>
+          </div>
+        )}
+      </div>
+
+      <div className="sticky bottom-0 mt-4 bg-surface py-3">
+        {open ? (
+          <div className="grid grid-cols-2 gap-3">
+            <button onClick={() => answer(false)} className="btn-quiet min-h-[56px] text-base">
+              <RotateCcw className="h-5 w-5" /> Chưa nhớ
+            </button>
+            <button onClick={() => answer(true)} className="btn-primary min-h-[56px] text-base">
+              <Check className="h-5 w-5" /> Nhớ
+            </button>
+          </div>
+        ) : (
+          <button onClick={() => setOpen(true)} className="btn-primary min-h-[56px] w-full text-base">
+            Xem đáp án
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}

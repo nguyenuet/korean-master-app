@@ -1,4 +1,4 @@
-import { OUTLINES } from '../data/curriculum';
+import { LEVELS, OUTLINES } from '../data/curriculum';
 import { MAX_NAME, type Collection } from '../shared/collections';
 import type { Exercise, Unit, UnitOutline, Vocab } from '../types';
 import { progressStore, useProgress } from './progress';
@@ -17,10 +17,13 @@ export function unitIdOf(key: string): string {
 
 export const outlineOf = (key: string): UnitOutline | undefined => OUTLINES.get(unitIdOf(key));
 
-/** "Bài 3: Trường học" for a question */
-export const sourceOf = (exerciseId: string) => {
-  const u = outlineOf(exerciseKey(exerciseId));
-  return u ? `Bài ${u.number}: ${u.title}` : '';
+/** "Bài 3: Trường học" */
+const lessonName = (u?: UnitOutline) => (u ? `Bài ${u.number}: ${u.title}` : '');
+export const sourceOf = (exerciseId: string) => lessonName(outlineOf(exerciseKey(exerciseId)));
+/** "Sơ cấp 1, bài 3" */
+export const sourceOfWord = (key: string) => {
+  const u = outlineOf(key);
+  return u ? `${LEVELS[u.level - 1].name}, bài ${u.number}` : '';
 };
 
 export interface SavedWord {

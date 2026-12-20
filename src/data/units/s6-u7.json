@@ -54,7 +54,7 @@
     "Dùng -다거나 sau danh từ: ❌ 축구다거나 야구다거나 → ✅ 축구라거나 야구라거나."
    ],"examples":[
     {"ko":"계단을 오른다거나 가까운 거리는 걷는다거나 하는 것도 좋은 운동이다.","vi":"Leo cầu thang hay đi bộ những quãng gần, đại loại như vậy, cũng là vận động tốt."},
-    {"ko":"무릎이 아프다거나 숨이 차다거나 하면 바로 멈추세요.","vi":"Nếu thấy đau đầu gối hay khó thở chẳng hạn thì hãy dừng ngay."},
+    {"ko":"무릎이 아프다거나 숨이 가쁘다거나 하면 바로 멈추세요.","vi":"Nếu thấy đau đầu gối hay khó thở chẳng hạn thì hãy dừng ngay."},
     {"ko":"심판에게 소리를 지른다거나 물건을 던진다거나 하는 관중은 퇴장을 당한다.","vi":"Những khán giả la hét trọng tài hay ném đồ vật sẽ bị mời ra khỏi sân."}
    ]},
   {"pattern":"V/A-(으)ㄹ지라도, -(으)ㄹ지언정","meaning":"Dù cho... thì cũng...; thà... chứ không...","explanation":"Cả hai đều là nhượng bộ trang trọng, chủ yếu trong văn viết, diễn văn, và hay đi với 비록, 아무리. -(으)ㄹ지라도 giả định hoặc thừa nhận một hoàn cảnh bất lợi rồi khẳng định rằng vế sau không bị ảnh hưởng; vế sau có thể là trần thuật, quyết tâm hoặc lời kêu gọi. Nghĩa gần với -더라도 đã học nhưng trang trọng và mạnh hơn. -(으)ㄹ지언정 nêu hẳn một tình huống cực đoan để nhấn mạnh rằng người nói nhất quyết không làm điều còn lại, nên vế sau rất hay ở dạng phủ định (굶을지언정 훔치지는 않겠다). Việc đã qua dùng -았/었을지라도, -았/었을지언정.","rules":[
@@ -83,7 +83,7 @@
   {"speaker":"B","ko":"맞아요. 란 씨도 승부보다 달리는 즐거움을 먼저 느껴 보세요.","vi":"Đúng vậy. Lan cũng hãy cảm nhận niềm vui chạy bộ trước đã, rồi hẵng tính chuyện hơn thua."}
  ]},
  "exercises": [
-  {"id":"s6u7-e1","type":"fill","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"더운 날 물도 마시지 않고 무리하게 뛰면 ___.","sentenceVi":"Ngày nóng mà chạy quá sức, nước cũng không uống thì rất dễ ngất xỉu.","options":["쓰러질 만하다","쓰러지는 셈이다","쓰러지기 십상이다","쓰러지려던 참이다"],"answer":2,"explanation":"Cảnh báo kết quả xấu có khả năng rất cao → V-기 십상이다: 쓰러지기 십상이다."},
+  {"id":"s6u7-e1","type":"fill","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"더운 날 물도 마시지 않고 무리하게 뛰면 ___.","sentenceVi":"Ngày nóng mà chạy quá sức, nước cũng không uống thì rất dễ ngất xỉu.","options":["쓰러질 필요가 있다","쓰러지는 셈이다","쓰러지기 십상이다","쓰러지려던 참이다"],"answer":2,"explanation":"Cảnh báo kết quả xấu có khả năng rất cao → V-기 십상이다: 쓰러지기 십상이다."},
   {"id":"s6u7-e2","type":"fill","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"배드민턴은 규칙이 ___ 장비도 비싸지 않아 누구나 즐길 수 있다.","sentenceVi":"Cầu lông không những luật đơn giản mà dụng cụ cũng không đắt nên ai cũng chơi được.","options":["간단할뿐더러","간단하기는커녕","간단할까 봐","간단하려면"],"answer":0,"explanation":"Hai ưu điểm cùng hướng, vế sau có 도 → -(으)ㄹ뿐더러: 간단할뿐더러 (viết liền)."},
   {"id":"s6u7-e3","type":"fill","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"나는 경기에 ___ 반칙은 절대로 하지 않겠다.","sentenceVi":"Thà thua trận chứ tôi tuyệt đối không chơi phạm luật.","options":["지자마자","질지언정","지느라고","진 덕분에"],"answer":1,"explanation":"Chấp nhận tình huống xấu nhất để nhấn mạnh điều nhất quyết không làm → -(으)ㄹ지언정: 질지언정."},
   {"id":"s6u7-e4","type":"match","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"승부를 가리다","vi":"phân định thắng bại"},{"ko":"기량을 펼치다","vi":"thể hiện hết khả năng"},{"ko":"부상을 입다","vi":"bị chấn thương"},{"ko":"역전승을 거두다","vi":"lội ngược dòng giành chiến thắng"},{"ko":"유종의 미를 거두다","vi":"kết thúc trọn vẹn, tốt đẹp"}],"explanation":"거두다 (gặt hái) đi với cả 승리, 역전승 và 유종의 미. 입다 đi với 부상, 피해."},

@@ -48,7 +48,7 @@
     {"ko":"모범 답안을 외울 바에야 직접 한 편 써 보는 것이 좋다.","vi":"Thay vì học thuộc bài mẫu thì thà tự viết một bài còn hơn."},
     {"ko":"그는 자만하기는커녕 더 열심히 공부했다.","vi":"Anh ấy chẳng những không tự mãn mà còn học chăm hơn."}
    ]},
-  {"pattern":"Ôn khuynh hướng: -기 십상이다, -기 일쑤이다, -기 마련이다","meaning":"Rất dễ bị..., hay (bị)..., tất nhiên rồi sẽ...","explanation":"-기 십상이다: trong điều kiện ấy thì rất dễ dẫn đến kết quả xấu; là lời cảnh báo, phán đoán, thường đi sau -(으)면 hoặc -다가는. -기 일쑤이다: việc không hay lặp đi lặp lại như thói quen; nói về thực tế đã quan sát, hay ở dạng 일쑤였다. -기 마련이다: quy luật tự nhiên, ai cũng vậy, việc gì cũng vậy; dùng được cả cho điều tốt lẫn điều xấu. Cả ba đều không dùng vế này làm mệnh lệnh. Mẹo phân biệt: “nếu cứ thế thì dễ hỏng” → 십상이다; “cứ hay như vậy” → 일쑤이다; “lẽ thường là thế” → 마련이다.","rules":[
+  {"pattern":"Ôn khuynh hướng: -기 십상이다, -기 일쑤이다, -기 마련이다","meaning":"Rất dễ bị..., hay (bị)..., tất nhiên rồi sẽ...","explanation":"-기 십상이다: trong điều kiện ấy thì rất dễ dẫn đến kết quả xấu; là lời cảnh báo, phán đoán, thường đi sau -(으)면 hoặc -다가는. -기 일쑤이다: việc không hay lặp đi lặp lại như thói quen; nói về thực tế đã quan sát, hay ở dạng 일쑤였다. -기 마련이다: quy luật tự nhiên, ai cũng vậy, việc gì cũng vậy; dùng được cả cho điều tốt lẫn điều xấu. Cả ba đều không dùng ở dạng mệnh lệnh hay rủ rê. Mẹo phân biệt: “nếu cứ thế thì dễ hỏng” → 십상이다; “cứ hay như vậy” → 일쑤이다; “lẽ thường là thế” → 마련이다.","rules":[
     {"condition":"Cảnh báo kết quả xấu dễ xảy ra","form":"V/A + 기 십상이다","sample":"급하게 쓰면 틀리기 십상이다"},
     {"condition":"Việc xấu lặp lại thường xuyên","form":"V + 기 일쑤이다","sample":"늦게 자서 지각하기 일쑤이다"},
     {"condition":"Lẽ thường, quy luật","form":"V/A + 기 마련이다","sample":"노력하면 실력이 늘기 마련이다"}
