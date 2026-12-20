@@ -7,7 +7,7 @@ Bản đang chạy: https://korean-master-app.pages.dev
 
 - **Bài học** gồm 4 phần: Từ vựng (danh sách, che nghĩa, thẻ lật), Ngữ pháp, Hội thoại nam/nữ, Luyện tập (10 câu: điền từ, nối cặp, đọc hiểu, nghe chọn đáp án, nghe xếp câu). Chấm một lần khi nộp, đúng từ 60% là hoàn thành.
 - **Bảng chữ Hangul:** chữ cái có âm thanh, cách ghép âm tiết, phụ âm cuối và bài luyện đọc.
-- **Ôn từ:** từ của các bài đã nộp luyện tập tự vào lịch ôn. Nhớ thì lần sau cách xa hơn (1, 3, 7, 14, 30, 60, 120 ngày), quên thì mai ôn lại. Từ đã thuộc được hỏi ngược từ tiếng Việt.
+- **Ôn từ:** từ của các bài đã nộp luyện tập tự vào lịch ôn. Nhớ thì lần sau cách xa hơn (1, 3, 7, 14, 30, 60, 120 ngày), quên thì mai ôn lại. Từ đã thuộc được hỏi ngược từ tiếng Việt. Quẹt phải là nhớ, quẹt trái là chưa nhớ, hoặc dùng hai nút.
 - **Đóng vai hội thoại:** web đọc lời một người, người học nói lời người kia rồi mở tiếng Hàn ra so.
 - **Kiểm tra cuối cấp:** mỗi lần một đề 30 câu, bài nào trong cấp cũng có câu hỏi. Đúng trên 80% là đạt. Làm dở thì lần sau làm tiếp.
 - **Bộ sưu tập:** lưu từ và câu bài tập vào các bộ tự đặt tên để ôn riêng.

@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, Check, RotateCcw } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Loading } from '../components/ui/Loading';
 import { AudioSpeed, SpeakButton } from '../components/ui/SpeakButton';
+import { SwipeCard } from '../components/ui/SwipeCard';
 import { paths } from '../routes';
 import { findWords, sourceOfWord, unitIdOf, type SavedWord } from '../services/collections';
 import { progressStore, useProgress } from '../services/progress';
@@ -50,25 +51,36 @@ export function ReviewPage({ onGo }: { onGo: (to: string) => void }) {
 function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: number; onMore: () => void; onHome: () => void }) {
   const [queue, setQueue] = useState(words);
   const [missed, setMissed] = useState<Set<string>>(new Set());
-  const [open, setOpen] = useState(false);
+  /** ask: the word alone; open: turned over; learn: marked as forgotten, the answer stays until the learner goes on */
+  const [phase, setPhase] = useState<'ask' | 'open' | 'learn'>('ask');
+  const [turn, setTurn] = useState(0);
   const current = queue[0];
 
+  const next = (remembered: boolean) => {
+    const rest = queue.slice(1);
+    setQueue(remembered ? rest : [...rest, current]);
+    setPhase('ask');
+    setTurn((t) => t + 1);
+    if (remembered && !rest.length) progressStore.markStudied();
+  };
+
   const answer = (remembered: boolean) => {
+    if (phase === 'learn') return next(false);
     // Only the first answer counts for the calendar
     if (!missed.has(current.key)) saveAnswer(current.key, remembered);
     if (!remembered) setMissed((m) => new Set(m).add(current.key));
-    const rest = queue.slice(1);
-    setQueue(remembered ? rest : [...rest, current]);
-    setOpen(false);
-    if (remembered && !rest.length) progressStore.markStudied();
+    if (!remembered && phase === 'ask') setPhase('learn');
+    else next(remembered);
   };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (!current || e.ctrlKey || e.metaKey || e.altKey || (e.target as HTMLElement).closest('input, [role=dialog]')) return;
-      if (!open && (e.key === ' ' || e.key === 'Enter')) setOpen(true);
-      else if (open && e.key === '1') answer(false);
-      else if (open && e.key === '2') answer(true);
+      if (e.key === ' ' || e.key === 'Enter') {
+        if (phase === 'ask') setPhase('open');
+        else if (phase === 'learn') next(false);
+      } else if (e.key === 'ArrowLeft' || e.key === '1') answer(false);
+      else if (e.key === 'ArrowRight' || e.key === '2') answer(true);
       else return;
       e.preventDefault();
     };
@@ -98,6 +110,7 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
   }
 
   const { key, vocab: v } = current;
+  const open = phase !== 'ask';
   // Words already known well are asked the harder way round, from Vietnamese
   const fromVi = (progressStore.get().progress.reviews[key]?.[0] ?? 0) >= 2 && !missed.has(key);
   const done = words.length - new Set(queue.map((w) => w.key)).size;
@@ -117,9 +130,12 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
         </span>
       </div>
 
-      <div
-        className="flex min-h-[400px] flex-col items-center justify-center rounded-[28px] bg-accent-soft p-6 text-center sm:p-10"
-        aria-live="polite"
+      <SwipeCard
+        key={turn}
+        labels={phase === 'learn' ? { left: 'Tiếp', right: 'Tiếp' } : { left: 'Chưa nhớ', right: 'Nhớ' }}
+        staysOn={phase === 'ask' ? 'left' : undefined}
+        onSwipe={(side) => answer(side === 'right')}
+        onTap={() => phase === 'ask' && setPhase('open')}
       >
         {fromVi && !open ? (
           <p className="text-3xl font-extrabold sm:text-4xl">{v.vi}</p>
@@ -140,22 +156,23 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
             <p className="mt-4 text-[13px] text-ink-mute">{sourceOfWord(key)}</p>
           </div>
         )}
-      </div>
+        {!open && <button className="mt-8 min-h-[44px] px-4 text-[15px] font-semibold text-accent-text">Xem đáp án</button>}
+      </SwipeCard>
 
       <div className="sticky bottom-0 mt-4 bg-surface py-3">
-        {open ? (
+        {phase === 'learn' ? (
+          <button onClick={() => next(false)} className="btn-primary min-h-[56px] w-full text-base">
+            Tiếp <ArrowRight className="h-5 w-5" />
+          </button>
+        ) : (
           <div className="grid grid-cols-2 gap-3">
             <button onClick={() => answer(false)} className="btn-quiet min-h-[56px] text-base">
-              <RotateCcw className="h-5 w-5" /> Chưa nhớ
+              <ArrowLeft className="h-5 w-5" /> Chưa nhớ
             </button>
             <button onClick={() => answer(true)} className="btn-primary min-h-[56px] text-base">
-              <Check className="h-5 w-5" /> Nhớ
+              Nhớ <ArrowRight className="h-5 w-5" />
             </button>
           </div>
-        ) : (
-          <button onClick={() => setOpen(true)} className="btn-primary min-h-[56px] w-full text-base">
-            Xem đáp án
-          </button>
         )}
       </div>
     </div>
