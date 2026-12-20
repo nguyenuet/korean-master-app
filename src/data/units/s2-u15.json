@@ -331,7 +331,6 @@
   {
    "id": "s2u15-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "이 책은 선배___ 받았어요. 선배가 작년에 읽은 책이에요.",
    "sentenceVi": "Cuốn sách này tôi nhận từ đàn anh. Đó là sách anh ấy đọc năm ngoái.",
@@ -347,7 +346,6 @@
   {
    "id": "s2u15-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "지금 밖에 비가 ___ 우산이 없어요.",
    "sentenceVi": "Bây giờ ngoài trời đang mưa mà tôi không có ô.",
@@ -363,7 +361,6 @@
   {
    "id": "s2u15-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "저는 그 사람 이름을 잘 ___.",
    "sentenceVi": "Tôi không rõ tên người đó.",
@@ -379,7 +376,6 @@
   {
    "id": "s2u15-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -408,7 +404,6 @@
   {
    "id": "s2u15-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 베트남에서 온 유학생이에요. 한국에 온 지 한 달 됐는데 아직 길을 잘 몰라요. 지난주에는 버스에서 지갑을 잃어버렸어요. 그때 룸메이트가 도와줘서 지갑을 찾았어요. 그래서 룸메이트에게 커피를 사 줬어요.",
    "passageVi": "Tôi là du học sinh đến từ Việt Nam. Tôi sang Hàn Quốc được một tháng rồi mà vẫn chưa rành đường. Tuần trước tôi làm mất ví trên xe buýt. Lúc đó bạn cùng phòng giúp nên tôi đã tìm lại được ví. Vì thế tôi đã mua cà phê mời bạn ấy.",
@@ -425,7 +420,6 @@
   {
    "id": "s2u15-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "어제 베트남에 있는 언니한테서 소포를 받았어요. 상자 안에 커피하고 옷이 있었어요. 옷은 예쁜데 저한테 좀 컸어요. 그래서 룸메이트에게 옷을 줬어요. 저녁에는 커피를 마시면서 언니하고 통화했어요.",
    "passageVi": "Hôm qua tôi nhận được bưu kiện từ chị tôi ở Việt Nam. Trong hộp có cà phê và quần áo. Quần áo đẹp nhưng hơi rộng với tôi. Vì thế tôi đã tặng nó cho bạn cùng phòng. Buổi tối tôi vừa uống cà phê vừa nói chuyện điện thoại với chị.",
@@ -442,7 +436,6 @@
   {
    "id": "s2u15-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "한국 음식은 좋아하는데 매운 음식은 못 먹어요.",
    "voice": "female",
@@ -457,7 +450,6 @@
   {
    "id": "s2u15-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
    "audio": "누구한테서 한국어를 배웠어요?",
    "voice": "male",
@@ -472,7 +464,6 @@
   {
    "id": "s2u15-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "수업에 늦어서 택시를 불렀어요.",
    "voice": "male",
@@ -488,7 +479,6 @@
   {
    "id": "s2u15-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "토요일에 모임이 있는데 같이 갈래요?",
    "voice": "female",

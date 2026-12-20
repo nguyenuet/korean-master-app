@@ -319,7 +319,6 @@
   {
    "id": "s2u6-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "지하철역에서 친구를 ___ 같이 박물관에 갔어요.",
    "sentenceVi": "Tôi gặp bạn ở ga tàu điện ngầm rồi cùng đi bảo tàng.",
@@ -335,7 +334,6 @@
   {
    "id": "s2u6-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "가: 타오 씨는 베트남 사람___? 나: 네, 베트남 사람이에요.",
    "sentenceVi": "A: Thảo là người Việt Nam phải không? B: Vâng, tôi là người Việt Nam.",
@@ -350,7 +348,6 @@
   {
    "id": "s2u6-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "도서관은 여기에서 ___ 번째 건물이에요.",
    "sentenceVi": "Thư viện là tòa nhà thứ hai tính từ đây.",
@@ -365,7 +362,6 @@
   {
    "id": "s2u6-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -394,7 +390,6 @@
   {
    "id": "s2u6-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc lời chỉ đường và trả lời câu hỏi.",
    "passage": "우리 집은 지하철역에서 가까워요. 2번 출구로 나와서 똑바로 오세요. 그리고 두 번째 사거리에서 왼쪽으로 도세요. 편의점을 지나면 꽃집이 있어요. 우리 집은 그 꽃집 건너편에 있어요.",
    "passageVi": "Nhà tôi gần ga tàu điện ngầm. Bạn ra cửa số 2 rồi đi thẳng. Sau đó rẽ trái ở ngã tư thứ hai. Qua cửa hàng tiện lợi thì có tiệm hoa. Nhà tôi ở đối diện tiệm hoa đó.",
@@ -411,7 +406,6 @@
   {
    "id": "s2u6-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.",
    "passage": "저는 어제 친구를 만나러 명동에 갔어요. 하지만 지하철역에서 나와서 길을 잃었어요. 그래서 편의점 아저씨께 길을 물어봤어요. 아저씨는 약속 장소까지 같이 가 주셨어요. 정말 감사했어요.",
    "passageVi": "Hôm qua tôi đến Myeong-dong để gặp bạn. Nhưng ra khỏi ga tàu điện ngầm thì tôi bị lạc đường. Vì vậy tôi đã hỏi đường chú ở cửa hàng tiện lợi. Chú ấy đã đi cùng tôi đến tận chỗ hẹn. Tôi thật sự rất biết ơn.",
@@ -428,7 +422,6 @@
   {
    "id": "s2u6-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn lời chỉ đường đúng.",
    "audio": "첫 번째 신호등을 지나서 오른쪽으로 도세요.",
    "voice": "male",
@@ -444,7 +437,6 @@
   {
    "id": "s2u6-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
    "audio": "이 버스가 공항에 가지요?",
    "voice": "female",
@@ -459,7 +451,6 @@
   {
    "id": "s2u6-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "세 번째 역에서 내려서 버스로 갈아타세요.",
    "voice": "male",
@@ -477,7 +468,6 @@
   {
    "id": "s2u6-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "편의점에 가서 교통 카드를 샀어요.",
    "voice": "female",

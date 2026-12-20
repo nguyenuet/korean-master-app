@@ -1,80 +1,42 @@
-import { Check, X } from 'lucide-react';
+import { useState } from 'react';
+import { shuffleSeeded } from '../../lib/shuffle';
+import type { MatchExercise } from '../../types';
+import { Mark } from './Mark';
 
-export function Mark({ ok }: { ok: boolean }) {
-  const Icon = ok ? Check : X;
-  return (
-    <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-full text-white ${ok ? 'bg-good' : 'bg-bad'}`}>
-      <Icon className="h-3.5 w-3.5" strokeWidth={3.5} aria-label={ok ? 'Đúng' : 'Sai'} />
-    </span>
-  );
-}
+type Match = Record<number, number>;
 
-export function OptionGrid({
-  options,
-  choice,
-  answer,
-  submitted,
-  onSelect,
-}: {
-  options: string[];
-  choice: number | undefined;
-  answer: number;
-  submitted: boolean;
-  onSelect: (i: number) => void;
-}) {
-  return (
-    <div className="grid gap-2.5 sm:grid-cols-2">
-      {options.map((opt, i) => {
-        const selected = choice === i;
-        let style = 'border-line bg-surface hover:border-ink/30';
-        if (!submitted && selected) style = 'border-accent bg-accent-soft';
-        else if (submitted) {
-          if (i === answer) style = 'border-good bg-good-soft';
-          else if (selected) style = 'border-bad bg-bad-soft';
-          else style = 'border-line bg-surface text-ink-mute';
-        }
-        return (
-          <button
-            key={i}
-            disabled={submitted}
-            aria-pressed={selected}
-            onClick={() => onSelect(i)}
-            className={`flex min-h-[60px] items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left font-ko text-lg font-medium transition-colors ${style}`}
-          >
-            {!submitted && (
-              <span
-                className={`hidden h-7 w-7 shrink-0 place-items-center rounded-lg text-sm font-bold lg:grid ${selected ? 'bg-accent text-white' : 'bg-ink/[0.06] text-ink-mute'}`}
-                aria-hidden="true"
-              >
-                {i + 1}
-              </span>
-            )}
-            <span className="flex-1">{opt}</span>
-            {submitted && (i === answer || selected) && <Mark ok={i === answer} />}
-          </button>
-        );
-      })}
-    </div>
-  );
-}
-
+/** Tap a Korean word, then its meaning. Tapping a joined word again frees it. */
 export function MatchBoard({
-  pairs,
-  right,
+  exercise: { id, pairs },
   match,
   submitted,
-  selected,
-  onSelectKo,
-  onPick,
+  onChange,
 }: {
-  pairs: { ko: string; vi: string }[];
-  right: { vi: string; orig: number }[];
-  match: Record<number, number>;
+  exercise: MatchExercise;
+  /** Index of a Korean word -> index of the pair whose meaning was joined to it */
+  match: Match;
   submitted: boolean;
-  selected: number | null;
-  onSelectKo: (i: number) => void;
-  onPick: (koIdx: number, viOrig: number) => void;
+  onChange: (match: Match) => void;
 }) {
+  const [selected, setSelected] = useState<number | null>(null);
+  const meanings = shuffleSeeded(
+    pairs.map((p, i) => ({ vi: p.vi, orig: i })),
+    id,
+  );
+
+  /** The match without this word and without whoever held this meaning */
+  const without = (ko: number, vi?: number): Match => Object.fromEntries(Object.entries(match).filter(([k, v]) => Number(k) !== ko && v !== vi));
+
+  const tapWord = (ko: number) => {
+    if (match[ko] !== undefined) onChange(without(ko));
+    setSelected((s) => (s === ko ? null : ko));
+  };
+  const tapMeaning = (vi: number) => {
+    if (selected === null) return;
+    onChange({ ...without(selected, vi), [selected]: vi });
+    setSelected(null);
+  };
+
   const koOfVi = (viOrig: number) => {
     const k = Object.keys(match).find((key) => match[Number(key)] === viOrig);
     return k === undefined ? null : Number(k);
@@ -114,8 +76,7 @@ export function MatchBoard({
   }
 
   const badge = 'grid h-6 w-6 shrink-0 place-items-center rounded-full text-xs font-semibold';
-  const item =
-    'flex min-h-[60px] w-full items-center gap-2 rounded-2xl border-2 px-3 py-2 text-left transition-colors sm:gap-3 sm:px-4';
+  const item = 'flex min-h-[60px] w-full items-center gap-2 rounded-2xl border-2 px-3 py-2 text-left transition-colors sm:gap-3 sm:px-4';
 
   return (
     <div>
@@ -128,7 +89,7 @@ export function MatchBoard({
               <button
                 key={i}
                 aria-pressed={active}
-                onClick={() => onSelectKo(i)}
+                onClick={() => tapWord(i)}
                 className={`${item} font-ko text-base font-medium sm:text-lg ${
                   active
                     ? 'border-accent bg-accent text-white'
@@ -137,24 +98,20 @@ export function MatchBoard({
                       : 'border-line bg-surface hover:border-ink/30'
                 }`}
               >
-                <span
-                  className={`${badge} ${active ? 'bg-[#fff]/20' : paired ? 'bg-accent text-white' : 'bg-ink/5 text-ink-mute'}`}
-                >
-                  {i + 1}
-                </span>
+                <span className={`${badge} ${active ? 'bg-[#fff]/20' : paired ? 'bg-accent text-white' : 'bg-ink/5 text-ink-mute'}`}>{i + 1}</span>
                 {p.ko}
               </button>
             );
           })}
         </div>
         <div className="space-y-2.5">
-          {right.map((r) => {
+          {meanings.map((r) => {
             const k = koOfVi(r.orig);
             return (
               <button
                 key={r.orig}
                 disabled={selected === null}
-                onClick={() => selected !== null && onPick(selected, r.orig)}
+                onClick={() => tapMeaning(r.orig)}
                 className={`${item} text-sm font-medium sm:text-base ${
                   k !== null ? 'border-accent/30 bg-accent-soft' : 'border-line bg-surface'
                 } ${selected !== null ? 'hover:border-accent' : ''}`}

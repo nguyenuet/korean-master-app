@@ -1,4 +1,3 @@
-import { useSyncExternalStore } from 'react';
 import { OUTLINES } from '../data/curriculum';
 import { MAX_NAME, type Collection } from '../shared/collections';
 import type { Exercise, Unit, UnitOutline, Vocab } from '../types';
@@ -17,6 +16,12 @@ export function unitIdOf(key: string): string {
 }
 
 export const outlineOf = (key: string): UnitOutline | undefined => OUTLINES.get(unitIdOf(key));
+
+/** "Bài 3: Trường học" for a question */
+export const sourceOf = (exerciseId: string) => {
+  const u = outlineOf(exerciseKey(exerciseId));
+  return u ? `Bài ${u.number}: ${u.title}` : '';
+};
 
 export interface SavedWord {
   key: string;
@@ -94,33 +99,17 @@ export const collections = {
   },
 };
 
+export const nameOf = (id: string) => progressStore.get().progress.collections.find((c) => c.id === id)?.name ?? '';
+
 export const useCollections = () => live(useProgress().progress.collections);
 
-// ---------------- Save dialog and toast (one of each, rendered by App) ----------------
+// ---------------- Text ----------------
 
-interface SaveUi {
-  picking: string[] | null;
-  toast: { id: number; text: string; action?: { label: string; run: () => void } } | null;
+/** "12 từ, 5 câu" */
+export function countText(keys: string[]) {
+  const words = keys.filter(isWord).length;
+  const questions = keys.length - words;
+  return [words && `${words} từ`, questions && `${questions} câu`].filter(Boolean).join(', ') || 'Chưa có gì';
 }
 
-let ui: SaveUi = { picking: null, toast: null };
-const listeners = new Set<() => void>();
-const setUi = (next: Partial<SaveUi>) => {
-  ui = { ...ui, ...next };
-  listeners.forEach((l) => l());
-};
-
-export const saveUi = {
-  pick: (keys: string[] | null) => setUi({ picking: keys, toast: null }),
-  toast: (text: string, action?: { label: string; run: () => void }) => setUi({ toast: { id: Date.now(), text, action } }),
-  closeToast: () => setUi({ toast: null }),
-};
-
-export const useSaveUi = () =>
-  useSyncExternalStore(
-    (fn) => {
-      listeners.add(fn);
-      return () => listeners.delete(fn);
-    },
-    () => ui,
-  );
+export const collectionCount = (c: Collection) => countText(keysOf(c));

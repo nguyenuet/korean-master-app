@@ -314,7 +314,6 @@
   {
    "id": "s2u7-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "어머니와 ___ 휴대폰을 충전했어요.",
    "sentenceVi": "Tôi đã sạc điện thoại để nói chuyện với mẹ.",
@@ -330,7 +329,6 @@
   {
    "id": "s2u7-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "영화를 ___ 전에 휴대폰을 끄세요.",
    "sentenceVi": "Hãy tắt điện thoại trước khi xem phim.",
@@ -346,7 +344,6 @@
   {
    "id": "s2u7-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "가: 지금 민수 씨가 없어요? 나: 네, 외출했어요. 제가 메시지를 ___.",
    "sentenceVi": "A: Bây giờ Min-su không có ở đó ạ? B: Vâng, anh ấy ra ngoài rồi. Tôi sẽ chuyển lời nhắn cho.",
@@ -362,7 +359,6 @@
   {
    "id": "s2u7-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -391,7 +387,6 @@
   {
    "id": "s2u7-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc tin nhắn và trả lời câu hỏi.",
    "passage": "린 씨, 전화를 안 받아서 문자를 보내요. 내일 모임 장소는 학교 앞 식당이 아니고 서울역 건너편 식당이에요. 시간은 안 바꿨으니까 여섯 시까지 오세요. 식당에 도착하기 전에 저에게 전화해 주세요. 제가 밖으로 나갈게요.",
    "passageVi": "Linh ơi, Linh không nghe máy nên mình nhắn tin. Chỗ gặp ngày mai không phải nhà hàng trước trường mà là nhà hàng đối diện ga Seoul. Giờ thì không đổi nên Linh đến trước sáu giờ nhé. Trước khi đến nhà hàng, gọi điện cho mình nhé. Mình sẽ ra ngoài đón.",
@@ -408,7 +403,6 @@
   {
    "id": "s2u7-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 수업을 듣기 전에 휴대폰을 진동으로 해요. 오늘 수업 후에 휴대폰을 봤어요. 어머니의 부재중 전화가 세 통 있었어요. 그래서 어머니께 전화를 걸었지만 통화 중이셨어요. 저는 음성 메시지를 남겼어요.",
    "passageVi": "Trước khi vào học tôi để điện thoại ở chế độ rung. Hôm nay sau giờ học tôi đã xem điện thoại. Có ba cuộc gọi nhỡ của mẹ. Vì vậy tôi gọi cho mẹ nhưng mẹ đang bận máy. Tôi đã để lại tin nhắn thoại.",
@@ -425,7 +419,6 @@
   {
    "id": "s2u7-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn: vì sao chưa gặp được trưởng phòng?",
    "audio": "과장님은 지금 통화 중이십니다. 조금 후에 다시 걸어 주세요.",
    "voice": "male",
@@ -441,7 +434,6 @@
   {
    "id": "s2u7-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn điều người nói phải làm.",
    "audio": "배터리가 없어요. 전화하기 전에 휴대폰을 충전해야 해요.",
    "voice": "female",
@@ -456,7 +448,6 @@
   {
    "id": "s2u7-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "약속 시간을 확인하려고 전화했어요.",
    "voice": "male",
@@ -472,7 +463,6 @@
   {
    "id": "s2u7-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "회의가 끝나면 제가 다시 전화할게요.",
    "voice": "female",

@@ -1,40 +1,38 @@
 import { useEffect, useState } from 'react';
-import { LEVELS, hasUnit, loadUnit } from './data/curriculum';
-import { CollectionPage, CollectionsPage } from './components/CollectionsPage';
-import { ExamPage } from './components/ExamPage';
-import { Home } from './components/Home';
-import { LevelPage } from './components/LevelPage';
-import { Loading } from './components/Loading';
-import { SaveLayer } from './components/SavePicker';
-import { SearchDialog } from './components/SearchDialog';
-import { Sidebar, TopBar } from './components/Shell';
-import { SyncModal } from './components/SyncModal';
-import { UnitView } from './components/UnitView';
+import { SaveLayer } from './components/collections/SaveDialog';
+import { SearchDialog } from './components/layout/SearchDialog';
+import { Sidebar } from './components/layout/Sidebar';
+import { SyncDialog } from './components/layout/SyncDialog';
+import { TopBar } from './components/layout/TopBar';
+import { Loading } from './components/ui/Loading';
+import { LEVELS } from './data/curriculum';
+import { CollectionPage } from './pages/CollectionPage';
+import { CollectionsPage } from './pages/CollectionsPage';
+import { ExamPage } from './pages/ExamPage';
+import { HomePage } from './pages/HomePage';
+import { LevelPage } from './pages/LevelPage';
+import { UnitPage } from './pages/UnitPage';
+import { parseRoute, type Route } from './routes';
 import { AudioService } from './services/audio';
-import { useColorMode } from './services/colorMode';
 import { useCollections } from './services/collections';
+import { useColorMode } from './services/colorMode';
+import { useUnits } from './services/useUnits';
 import { accentOf } from './theme';
-import type { Unit } from './types';
 
 const LAST_UNIT = 'km_last_unit';
-
-/** '' = home, 'level-4' = a level, 's4-u1' = a lesson, 'exam-4' = its exam, 'bo-suu-tap' = collections, 'bo-<id>' = one of them */
-const pageFromHash = () => {
-  const h = window.location.hash.slice(1);
-  return hasUnit(h) || LEVELS.some((l) => `level-${l.id}` === h || `exam-${l.id}` === h) || /^bo-(suu-tap|[a-z0-9]{6,24})$/.test(h) ? h : '';
-};
+const currentPath = () => window.location.hash.slice(1);
 
 export function App() {
   const dark = useColorMode() === 'dark';
-  const [page, setPage] = useState(pageFromHash);
-  const [lastUnit, setLastUnit] = useState<string | null>(() => localStorage.getItem(LAST_UNIT));
+  const [path, setPath] = useState(currentPath);
   const [showSync, setShowSync] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
+  const route = parseRoute(path);
 
   useEffect(() => {
     const onNav = () => {
       AudioService.stop();
-      setPage(pageFromHash());
+      setPath(currentPath());
     };
     const onKey = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
@@ -57,61 +55,49 @@ export function App() {
     setShowSearch(false);
     if (to) window.location.hash = to;
     else history.pushState('', document.title, window.location.pathname);
-    setPage(to);
+    setPath(to);
     window.scrollTo({ top: 0 });
   };
 
-  const unitId = hasUnit(page) ? page : null;
-  const level = page && !page.startsWith('bo-') ? Number(page.match(/\d/)![0]) : null;
-  const list = useCollections();
-  const collection = list.find((c) => `bo-${c.id}` === page);
-
-  const [unit, setUnit] = useState<Unit | null>(null);
-  const [loadError, setLoadError] = useState(false);
-  useEffect(() => {
-    setUnit(null);
-    setLoadError(false);
-    if (!unitId) return;
-    localStorage.setItem(LAST_UNIT, unitId);
-    setLastUnit(unitId);
-    let stale = false;
-    loadUnit(unitId).then(
-      (u) => !stale && setUnit(u),
-      () => !stale && setLoadError(true),
-    );
-    return () => {
-      stale = true;
-    };
-  }, [unitId]);
-
   return (
-    <div className="min-h-screen lg:pl-64" style={level ? accentOf(level, dark) : undefined}>
-      <Sidebar page={page} level={level} onGo={go} onOpenSync={() => setShowSync(true)} />
-      <TopBar page={page} onGo={go} onOpenSearch={() => setShowSearch(true)} onOpenSync={() => setShowSync(true)} />
+    <div className="min-h-screen lg:pl-64" style={'level' in route ? accentOf(route.level, dark) : undefined}>
+      <Sidebar route={route} onGo={go} onOpenSync={() => setShowSync(true)} />
+      <TopBar route={route} onGo={go} onOpenSearch={() => setShowSearch(true)} onOpenSync={() => setShowSync(true)} />
 
       <main className="mx-auto w-full max-w-6xl px-4 pb-20 pt-5 sm:px-8 sm:pt-8">
-        {unitId ? (
-          unit ? (
-            <UnitView key={unit.id} unit={unit} onGo={go} />
-          ) : (
-            <Loading failed={loadError} what="bài học" />
-          )
-        ) : page.startsWith('exam-') ? (
-          <ExamPage key={page} level={LEVELS[level! - 1]} onGo={go} />
-        ) : collection ? (
-          <CollectionPage key={page} collection={collection} onGo={go} />
-        ) : page.startsWith('bo-') ? (
-          <CollectionsPage onGo={go} />
-        ) : level ? (
-          <LevelPage level={LEVELS[level - 1]} onGo={go} />
-        ) : (
-          <Home lastUnit={lastUnit} onGo={go} onOpenSync={() => setShowSync(true)} />
-        )}
+        <Page key={path} route={route} onGo={go} onOpenSync={() => setShowSync(true)} />
       </main>
 
       {showSearch && <SearchDialog onClose={() => setShowSearch(false)} onGo={go} />}
       <SaveLayer />
-      {showSync && <SyncModal onClose={() => setShowSync(false)} />}
+      {showSync && <SyncDialog onClose={() => setShowSync(false)} />}
     </div>
   );
+}
+
+function Page({ route, onGo, onOpenSync }: { route: Route; onGo: (to: string) => void; onOpenSync: () => void }) {
+  const collections = useCollections();
+  switch (route.name) {
+    case 'unit':
+      return <Lesson id={route.id} onGo={onGo} />;
+    case 'level':
+      return <LevelPage level={LEVELS[route.level - 1]} onGo={onGo} />;
+    case 'exam':
+      return <ExamPage level={LEVELS[route.level - 1]} onGo={onGo} />;
+    case 'collection': {
+      const collection = collections.find((c) => c.id === route.id);
+      return collection ? <CollectionPage collection={collection} onGo={onGo} /> : <CollectionsPage onGo={onGo} />;
+    }
+    case 'collections':
+      return <CollectionsPage onGo={onGo} />;
+    case 'home':
+      return <HomePage lastUnit={localStorage.getItem(LAST_UNIT)} onGo={onGo} onOpenSync={onOpenSync} />;
+  }
+}
+
+/** Downloads the lesson and remembers it for the "continue" button on the home page */
+function Lesson({ id, onGo }: { id: string; onGo: (to: string) => void }) {
+  const { units, failed } = useUnits([id]);
+  useEffect(() => localStorage.setItem(LAST_UNIT, id), [id]);
+  return units ? <UnitPage unit={units[0]} onGo={onGo} /> : <Loading failed={failed} what="bài học" />;
 }

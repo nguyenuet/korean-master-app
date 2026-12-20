@@ -334,7 +334,6 @@
   {
    "id": "s3u17-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn phần còn thiếu để hoàn thành câu.",
    "sentence": "궁궐에 갈 시간이 없으면 이 근처 박물관___ 구경하세요.",
    "sentenceVi": "Nếu không có thời gian đi cung điện thì ít ra hãy tham quan bảo tàng gần đây.",
@@ -350,7 +349,6 @@
   {
    "id": "s3u17-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn phần còn thiếu để hoàn thành câu.",
    "sentence": "시장에서 주먹___ 사과를 팔고 있었어요.",
    "sentenceVi": "Ở chợ người ta bán những quả táo to bằng nắm tay.",
@@ -366,7 +364,6 @@
   {
    "id": "s3u17-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.",
    "sentence": "안동은 탈춤___ 유명한 도시예요.",
    "sentenceVi": "Andong là thành phố nổi tiếng về múa mặt nạ.",
@@ -382,7 +379,6 @@
   {
    "id": "s3u17-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -411,7 +407,6 @@
   {
    "id": "s3u17-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "한옥은 한국의 전통 집입니다. 한옥에는 온돌이 있어서 겨울에도 바닥이 따뜻합니다. 여름에는 바람이 잘 들어와서 시원합니다. 전주는 한옥 마을로 유명합니다. 이 마을에는 한복을 빌려주는 가게가 많아서 한복을 입고 사진을 찍을 수 있습니다. 한옥에서 하룻밤 자는 체험도 할 수 있습니다.",
    "passageVi": "Hanok là nhà truyền thống của Hàn Quốc. Hanok có hệ thống sưởi sàn nên mùa đông sàn nhà vẫn ấm. Mùa hè gió vào nhiều nên mát. Jeonju nổi tiếng về làng hanok. Trong làng có nhiều cửa hàng cho thuê hanbok nên có thể mặc hanbok chụp ảnh. Cũng có thể trải nghiệm ngủ một đêm trong nhà hanok.",
@@ -428,7 +423,6 @@
   {
    "id": "s3u17-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "지난 토요일에 우리 반은 이천 도자기 축제에 갔어요. 우리는 선생님과 함께 도자기를 직접 만들었어요. 저는 손바닥만 한 작은 컵을 만들었어요. 생각보다 어려웠지만 정말 신기했어요. 오후에는 사물놀이 공연도 관람했어요. 컵은 한 달 후에 집으로 보내 준다고 해요.",
    "passageVi": "Thứ Bảy tuần trước, lớp tôi đến lễ hội gốm sứ Icheon. Chúng tôi đã cùng cô giáo tự tay làm đồ gốm. Tôi đã làm một chiếc cốc nhỏ bằng bàn tay. Khó hơn tôi nghĩ nhưng thật sự thú vị. Buổi chiều chúng tôi còn xem biểu diễn nhạc gõ truyền thống. Nghe nói một tháng sau họ sẽ gửi cốc về nhà.",
@@ -445,7 +439,6 @@
   {
    "id": "s3u17-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và cho biết người nói đề nghị làm gì.",
    "audio": "표가 없어서 판소리 공연은 볼 수 없어요. 탈춤이라도 보러 갑시다.",
    "voice": "female",
@@ -461,7 +454,6 @@
   {
    "id": "s3u17-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và cho biết vật được nói đến to bằng cái gì.",
    "audio": "어제 농구공만 한 수박을 샀어요.",
    "voice": "male",
@@ -477,7 +469,6 @@
   {
    "id": "s3u17-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "이 도시는 전통 축제로 유명한 곳이에요.",
    "voice": "female",
@@ -495,7 +486,6 @@
   {
    "id": "s3u17-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "시간이 없으면 사진이라도 찍고 가세요.",
    "voice": "male",

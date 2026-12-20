@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import { addDays, dayOf } from '../lib/dates';
 import { cleanCollections, mergeCollections, type Collection } from '../shared/collections';
 import type { ProgressState, UnitProgress } from '../types';
 
@@ -13,23 +14,8 @@ const LS_KEY = 'km_progress_v1';
 const LS_PIN = 'km_pin_v1';
 const MAX_ACTIVITY = 4000; // ~10 years of daily history
 
-export function todayStr(d = new Date()): string {
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, '0');
-  const day = String(d.getDate()).padStart(2, '0');
-  return `${y}-${m}-${day}`;
-}
-
-export function addDays(date: string, n: number): string {
-  const [y, m, d] = date.split('-').map(Number);
-  const dt = new Date(y, m - 1, d);
-  dt.setDate(dt.getDate() + n);
-  return todayStr(dt);
-}
-
 const defaultState: ProgressState = {
   username: null,
-  pinHash: null,
   streak: 0,
   last_active_date: null,
   activity: [],
@@ -52,7 +38,6 @@ function load(): ProgressState {
     const parsed = JSON.parse(raw);
     return {
       username: parsed.username ?? null,
-      pinHash: parsed.pinHash ?? null,
       streak: parsed.streak ?? 0,
       last_active_date: parsed.last_active_date ?? null,
       activity: Array.isArray(parsed.activity) ? parsed.activity : [],
@@ -71,7 +56,7 @@ let syncTimer: ReturnType<typeof setTimeout> | null = null;
 
 /** Recompute derived values (streak broken?) */
 function normalize(p: ProgressState): ProgressState {
-  const today = todayStr();
+  const today = dayOf();
   const next = { ...p };
   if (next.last_active_date && next.last_active_date < addDays(today, -1)) {
     next.streak = 0; // streak broken
@@ -104,26 +89,11 @@ function scheduleSync() {
 }
 
 function markActive(p: ProgressState): ProgressState {
-  const today = todayStr();
+  const today = dayOf();
   if (p.last_active_date === today && p.activity.includes(today)) return p;
-  const streak =
-    p.last_active_date === today ? p.streak : p.last_active_date === addDays(today, -1) ? p.streak + 1 : 1;
+  const streak = p.last_active_date === today ? p.streak : p.last_active_date === addDays(today, -1) ? p.streak + 1 : 1;
   const activity = [...new Set([...p.activity, today])].sort().slice(-MAX_ACTIVITY);
   return { ...p, streak, last_active_date: today, activity };
-}
-
-/** Longest consecutive-day streak in the full history */
-export function longestStreak(activity: string[]): number {
-  const sorted = [...new Set(activity)].sort();
-  let best = 0;
-  let cur = 0;
-  let prev: string | null = null;
-  for (const d of sorted) {
-    cur = prev && addDays(prev, 1) === d ? cur + 1 : 1;
-    best = Math.max(best, cur);
-    prev = d;
-  }
-  return best;
 }
 
 // ---------------- Public API ----------------
@@ -143,7 +113,8 @@ export const progressStore = {
     setProgress((p) => markActive(p));
   },
 
-  completeUnit(unitId: string, score: number, passed = score >= 60) {
+  /** Keep the best result of a lesson or an exam (score in percent) */
+  completeUnit(unitId: string, score: number, passed: boolean) {
     setProgress((p) => {
       const prev: UnitProgress = p.units[unitId] || { unit_id: unitId, completed: false, best_score: 0 };
       return markActive({
@@ -172,9 +143,7 @@ export const progressStore = {
       return {
         ok: true,
         created: r.created,
-        message: r.created
-          ? 'Đã tạo tài khoản mới và lưu tiến độ lên đám mây!'
-          : 'Đã khôi phục & đồng bộ tiến độ thành công!',
+        message: r.created ? 'Đã tạo tài khoản mới và lưu tiến độ lên đám mây!' : 'Đã khôi phục & đồng bộ tiến độ thành công!',
       };
     }
     return { ok: false, message: r.message };
@@ -182,7 +151,7 @@ export const progressStore = {
 
   logout() {
     localStorage.removeItem(LS_PIN);
-    setProgress((p) => ({ ...p, username: null, pinHash: null, lastSyncedAt: null }), false);
+    setProgress((p) => ({ ...p, username: null, lastSyncedAt: null }), false);
     setSync('idle');
   },
 
@@ -196,10 +165,7 @@ async function syncNow() {
   await callApi(p.username, pin);
 }
 
-async function callApi(
-  username: string,
-  pin: string,
-): Promise<{ ok: boolean; message: string; created?: boolean }> {
+async function callApi(username: string, pin: string): Promise<{ ok: boolean; message: string; created?: boolean }> {
   if (!navigator.onLine) {
     setSync('offline', 'Đang ngoại tuyến – dữ liệu vẫn được lưu trên máy.');
     return { ok: false, message: 'Bạn đang ngoại tuyến.' };
@@ -249,7 +215,7 @@ async function callApi(
         collections: mergeCollections(cur.collections, cleanCollections(body.collections)),
         lastSyncedAt: body.syncedAt,
       };
-      return cur.activity.includes(todayStr()) ? markActive(next) : next;
+      return cur.activity.includes(dayOf()) ? markActive(next) : next;
     }, false);
     setSync('ok', 'Đã đồng bộ');
     return { ok: true, message: 'OK', created: body.created };

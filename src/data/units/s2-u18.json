@@ -319,7 +319,6 @@
   {
    "id": "s2u18-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "우리 집에 올 때 음료수를 좀 ___ 오세요.",
    "sentenceVi": "Khi đến nhà tôi, bạn mua ít đồ uống mang tới nhé.",
@@ -335,7 +334,6 @@
   {
    "id": "s2u18-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng để điền vào chỗ trống.",
    "sentence": "제가 받은 선물 ___ 이 시계가 제일 마음에 들어요.",
    "sentenceVi": "Trong số những món quà tôi nhận được, tôi ưng chiếc đồng hồ này nhất.",
@@ -351,7 +349,6 @@
   {
    "id": "s2u18-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "제 친구는 요리사___ 음식을 아주 잘 만들어요.",
    "sentenceVi": "Bạn tôi là đầu bếp nên nấu ăn rất giỏi.",
@@ -367,7 +364,6 @@
   {
    "id": "s2u18-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -396,7 +392,6 @@
   {
    "id": "s2u18-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc lời mời và trả lời câu hỏi.",
    "passage": "이번 일요일 열두 시에 우리 집에서 집들이를 합니다. 점심은 제가 준비하니까 밥을 먹지 말고 오세요. 선물은 가져올 필요가 없습니다. 아이가 있으면 같이 데려오세요. 우리 집은 학교 바로 앞에 있습니다.",
    "passageVi": "Chủ nhật này lúc 12 giờ, tôi làm tiệc tân gia tại nhà. Bữa trưa tôi chuẩn bị nên mọi người đừng ăn cơm trước khi đến. Không cần mang quà. Ai có con nhỏ thì hãy đưa các bé đến cùng. Nhà tôi ở ngay trước trường.",
@@ -413,7 +408,6 @@
   {
    "id": "s2u18-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "다음 주는 제 룸메이트의 생일이에요. 저는 선물을 오래 고민했어요. 룸메이트는 화장품을 거의 안 써요. 꽃도 안 좋아해요. 룸메이트가 제일 좋아하는 것은 커피라서 예쁜 커피 잔을 사기로 했어요.",
    "passageVi": "Tuần sau là sinh nhật bạn cùng phòng của tôi. Tôi đã đắn đo rất lâu về món quà. Bạn ấy hầu như không dùng mỹ phẩm. Hoa bạn ấy cũng không thích. Thứ bạn ấy thích nhất là cà phê nên tôi đã quyết định mua một chiếc cốc cà phê đẹp.",
@@ -430,7 +424,6 @@
   {
    "id": "s2u18-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "파티에 동생을 데려왔어요.",
    "voice": "female",
@@ -445,7 +438,6 @@
   {
    "id": "s2u18-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
    "audio": "집들이에 뭘 가져갈까요?",
    "voice": "male",
@@ -460,7 +452,6 @@
   {
    "id": "s2u18-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "우리 가족 중에서 제가 키가 제일 커요.",
    "voice": "male",
@@ -479,7 +470,6 @@
   {
    "id": "s2u18-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "오늘은 휴일이라서 꽃집이 문을 닫았어요.",
    "voice": "female",

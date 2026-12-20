@@ -67,7 +67,6 @@ interface ExerciseBase {
 /** Reading: choose word/particle/ending to fill the blank (use "___" in sentence) */
 export interface FillBlankExercise extends ExerciseBase {
   type: 'fill';
-  skill: 'reading';
   prompt: string;
   sentence: string;
   sentenceVi?: string;
@@ -78,7 +77,6 @@ export interface FillBlankExercise extends ExerciseBase {
 /** Reading: match Korean sentences/words with Vietnamese meaning */
 export interface MatchExercise extends ExerciseBase {
   type: 'match';
-  skill: 'reading';
   prompt: string;
   pairs: { ko: string; vi: string }[];
 }
@@ -86,7 +84,6 @@ export interface MatchExercise extends ExerciseBase {
 /** Reading comprehension: short passage/message (3-5 sentences) + question */
 export interface ReadingExercise extends ExerciseBase {
   type: 'reading';
-  skill: 'reading';
   prompt: string;
   passage: string;
   passageVi?: string;
@@ -98,7 +95,6 @@ export interface ReadingExercise extends ExerciseBase {
 /** Listening: hear word/sentence (via TTS) and choose the correct option */
 export interface ListenChoiceExercise extends ExerciseBase {
   type: 'listen-choice';
-  skill: 'listening';
   prompt: string;
   audio: string;
   voice?: Voice;
@@ -109,7 +105,6 @@ export interface ListenChoiceExercise extends ExerciseBase {
 /** Listening: hear sentence and arrange given word chips in correct order */
 export interface ListenOrderExercise extends ExerciseBase {
   type: 'listen-order';
-  skill: 'listening';
   prompt: string;
   audio: string;
   voice?: Voice;
@@ -118,39 +113,30 @@ export interface ListenOrderExercise extends ExerciseBase {
   translation: string;
 }
 
-export type Exercise =
-  | FillBlankExercise
-  | MatchExercise
-  | ReadingExercise
-  | ListenChoiceExercise
-  | ListenOrderExercise;
+export type Exercise = FillBlankExercise | MatchExercise | ReadingExercise | ListenChoiceExercise | ListenOrderExercise;
 
-export interface Unit {
-  id: string; // e.g. "s1-u1"
-  level: number; // 1..6
-  number: number; // unit number inside level
-  title: string; // Vietnamese title
+/** Titles and place of a lesson, known without downloading it (data/curriculum.ts) */
+export interface UnitOutline {
+  /** e.g. "s1-u1" */
+  id: string;
+  level: number;
+  /** Position inside the level, 1-20 */
+  number: number;
+  title: string;
   titleKo: string;
+  /** Grammar taught, shown in search */
   description: string;
-  emoji: string;
+}
+
+/** What a lesson file in data/units holds */
+export interface UnitContent {
   vocab: Vocab[];
   grammar: GrammarPoint[];
   dialogue: Dialogue;
   exercises: Exercise[];
 }
 
-/** What a lesson JSON file holds; titles etc. come from the outline in curriculum.ts */
-export type UnitContent = Pick<Unit, 'vocab' | 'grammar' | 'dialogue' | 'exercises'>;
-
-export interface UnitOutline {
-  id: string;
-  level: number;
-  number: number;
-  title: string;
-  titleKo: string;
-  description: string;
-  emoji: string;
-}
+export type Unit = UnitOutline & UnitContent;
 
 export interface Level {
   id: number;
@@ -170,7 +156,6 @@ export interface UnitProgress {
 
 export interface ProgressState {
   username: string | null;
-  pinHash: string | null;
   streak: number;
   last_active_date: string | null; // YYYY-MM-DD
   activity: string[]; // all YYYY-MM-DD active dates (full multi-year history)

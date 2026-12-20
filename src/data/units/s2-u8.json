@@ -313,7 +313,6 @@
   {
    "id": "s2u8-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "어! 창문 밖을 보세요. 눈이 ___.",
    "sentenceVi": "Ơ! Nhìn ra ngoài cửa sổ kìa. Tuyết rơi rồi.",
@@ -329,7 +328,6 @@
   {
    "id": "s2u8-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "와, 이 케이크 사진을 보세요. 정말 ___!",
    "sentenceVi": "Ôi, nhìn ảnh chiếc bánh này xem. Chắc là ngon lắm! (chưa ăn)",
@@ -345,7 +343,6 @@
   {
    "id": "s2u8-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "이 노래가 아주 좋아요. 한번 ___ 보세요.",
    "sentenceVi": "Bài hát này rất hay. Bạn nghe thử một lần xem.",
@@ -361,7 +358,6 @@
   {
    "id": "s2u8-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -390,7 +386,6 @@
   {
    "id": "s2u8-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.",
    "passage": "지난 주말에 친구하고 한국 영화를 봤어요. 제목은 “어머니의 편지”예요. 처음에는 조금 지루했지만 나중에는 아주 감동적이었어요. 저는 이 영화를 한 번 더 보고 싶어요. 여러분도 꼭 보세요.",
    "passageVi": "Cuối tuần trước tôi xem phim Hàn Quốc với bạn. Tên phim là “Lá thư của mẹ”. Lúc đầu hơi chán nhưng về sau rất cảm động. Tôi muốn xem lại phim này một lần nữa. Các bạn cũng nhất định hãy xem nhé.",
@@ -407,7 +402,6 @@
   {
    "id": "s2u8-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và chọn câu đúng với nội dung.",
    "passage": "제 친구 타오는 한국 영화를 아주 좋아해요. 작년에는 베트남어 자막이 있는 영화만 봤어요. 지금은 한국어를 잘해서 자막을 안 봐요. 지난달에는 한국에 가서 영화관에도 가 봤어요. 타오는 정말 좋았겠어요.",
    "passageVi": "Bạn tôi là Thảo rất thích phim Hàn Quốc. Năm ngoái Thảo chỉ xem phim có phụ đề tiếng Việt. Bây giờ giỏi tiếng Hàn nên không xem phụ đề nữa. Tháng trước Thảo sang Hàn Quốc và còn đến thử rạp phim ở đó. Chắc Thảo thích lắm.",
@@ -424,7 +418,6 @@
   {
    "id": "s2u8-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn điều đúng với câu nói.",
    "audio": "어제 혼자 공포 영화를 봤어요? 정말 무서웠겠어요.",
    "voice": "female",
@@ -439,7 +432,6 @@
   {
    "id": "s2u8-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn ý của người nói.",
    "audio": "어, 이 배우는 베트남어를 정말 잘하네요!",
    "voice": "male",
@@ -455,7 +447,6 @@
   {
    "id": "s2u8-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "내일 개봉하는 영화가 정말 재미있겠어요.",
    "voice": "female",
@@ -472,7 +463,6 @@
   {
    "id": "s2u8-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "저는 한국 음식을 만들어 봤어요.",
    "voice": "male",

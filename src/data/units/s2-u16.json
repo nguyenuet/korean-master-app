@@ -319,7 +319,6 @@
   {
    "id": "s2u16-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "월세는 매달 집주인에게 ___ 돼요.",
    "sentenceVi": "Tiền thuê thì hằng tháng chỉ cần gửi cho chủ nhà là được.",
@@ -335,7 +334,6 @@
   {
    "id": "s2u16-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "방에 냉장고가 있으니까 새로 ___ 필요가 없어요.",
    "sentenceVi": "Trong phòng có tủ lạnh rồi nên không cần mua mới.",
@@ -351,7 +349,6 @@
   {
    "id": "s2u16-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "계약서를 잘 ___ 다음에 계약하세요.",
    "sentenceVi": "Hãy đọc kỹ hợp đồng rồi hẵng ký.",
@@ -367,7 +364,6 @@
   {
    "id": "s2u16-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -396,7 +392,6 @@
   {
    "id": "s2u16-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc tờ quảng cáo cho thuê phòng và trả lời câu hỏi.",
    "passage": "깨끗한 원룸이 있습니다. 월세는 삼십오만 원이고 관리비는 없습니다. 침대와 책상, 세탁기가 있습니다. 냉장고는 없습니다. 지하철역까지 걸어서 오 분 걸립니다.",
    "passageVi": "Có phòng trọ khép kín sạch sẽ. Tiền thuê tháng 350.000 won, không có phí quản lý. Có giường, bàn học và máy giặt. Không có tủ lạnh. Đi bộ đến ga tàu điện ngầm mất 5 phút.",
@@ -413,7 +408,6 @@
   {
    "id": "s2u16-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 지난달에 이사했어요. 새 집은 학교에서 좀 멀지만 햇빛이 잘 들어와요. 주변도 조용하고 공원이 있어요. 이사한 날에 친구가 와서 도와줬어요. 일이 다 끝난 다음에 같이 저녁을 먹었어요.",
    "passageVi": "Tháng trước tôi đã chuyển nhà. Nhà mới hơi xa trường nhưng đón nhiều nắng. Xung quanh cũng yên tĩnh và có công viên. Hôm chuyển nhà, bạn tôi đã đến giúp. Xong hết việc, chúng tôi cùng ăn tối.",
@@ -430,7 +424,6 @@
   {
    "id": "s2u16-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "계약서에 이름만 쓰시면 됩니다.",
    "voice": "female",
@@ -445,7 +438,6 @@
   {
    "id": "s2u16-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
    "audio": "제가 가구를 사야 해요?",
    "voice": "male",
@@ -460,7 +452,6 @@
   {
    "id": "s2u16-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "방을 본 다음에 부동산에 전화할게요.",
    "voice": "female",
@@ -477,7 +468,6 @@
   {
    "id": "s2u16-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "집이 가까우니까 버스를 탈 필요가 없어요.",
    "voice": "male",

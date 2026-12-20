@@ -28,12 +28,7 @@ const json = (data: unknown, status = 200) =>
   });
 
 function escapeXml(s: string) {
-  return s
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&apos;');
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 }
 
 async function readAudio(r: Response, name: string): Promise<ArrayBuffer> {
@@ -63,8 +58,7 @@ async function azureTts(text: string, voice: string, rate: number, key: string, 
 /** ttsspeed is not linear: 0.4 still plays at normal speed, 0.1 gives about 0.72x */
 async function googleTts(text: string, rate: number) {
   const url =
-    `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ko&ttsspeed=${rate < 1 ? '0.1' : '1'}` +
-    `&q=${encodeURIComponent(text)}`;
+    `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ko&ttsspeed=${rate < 1 ? '0.1' : '1'}` + `&q=${encodeURIComponent(text)}`;
   const r = await fetch(url, {
     signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
     headers: { 'User-Agent': 'Mozilla/5.0', Referer: 'https://translate.google.com/' },
@@ -86,9 +80,7 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env, waitUntil
   if (text.length > MAX_LEN) return json({ error: `Text too long (max ${MAX_LEN})` }, 413);
 
   const cache = (caches as unknown as { default: Cache }).default;
-  const cacheKey = new Request(
-    `${reqUrl.origin}/api/tts?v=3&engine=${preferred}&voice=${voice}&rate=${rate}&text=${encodeURIComponent(text)}`,
-  );
+  const cacheKey = new Request(`${reqUrl.origin}/api/tts?v=3&engine=${preferred}&voice=${voice}&rate=${rate}&text=${encodeURIComponent(text)}`);
   const cached = await cache.match(cacheKey);
   if (cached) return cached;
 

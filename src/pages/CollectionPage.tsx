@@ -1,18 +1,20 @@
 import { useState } from 'react';
 import { ArrowRight, Pencil, Trash2 } from 'lucide-react';
-import { collections, exerciseKey, findExercises, findWords, isWord, keysOf, outlineOf, unitIdOf, useCollections } from '../services/collections';
-import { shuffleRandom } from '../services/exam';
+import { SaveButton } from '../components/collections/SaveButton';
+import { VocabTab } from '../components/lesson/VocabTab';
+import { Practice } from '../components/practice/Practice';
+import { Loading } from '../components/ui/Loading';
+import { AudioSpeed } from '../components/ui/SpeakButton';
+import { LEVELS } from '../data/curriculum';
+import { shuffleRandom } from '../lib/shuffle';
+import { paths } from '../routes';
+import { collections, exerciseKey, findExercises, findWords, isWord, keysOf, outlineOf, unitIdOf } from '../services/collections';
 import { progressStore } from '../services/progress';
 import { useUnits } from '../services/useUnits';
 import { MAX_NAME, type Collection } from '../shared/collections';
-import { LEVELS } from '../data/curriculum';
 import type { Exercise } from '../types';
-import { Loading } from './Loading';
-import { PracticeTab } from './PracticeTab';
-import { SaveButton, collectionCount } from './SaveButton';
-import { AudioSpeed } from './SpeakButton';
-import { VocabTab } from './VocabTab';
 
+/** Questions in one go */
 const ROUND = 30;
 
 const KIND: Record<Exercise['type'], string> = {
@@ -30,53 +32,6 @@ function preview(e: Exercise): string {
   if (e.type === 'reading') return e.passage;
   if (e.type === 'listen-order') return e.translation;
   return e.prompt;
-}
-
-export function CollectionsPage({ onGo }: { onGo: (to: string) => void }) {
-  const list = useCollections();
-  const [name, setName] = useState('');
-
-  return (
-    <div className="mx-auto max-w-4xl">
-      <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">Bộ sưu tập</h1>
-
-      <form
-        onSubmit={(e) => {
-          e.preventDefault();
-          if (name.trim()) onGo(`bo-${collections.create(name)}`);
-        }}
-        className="mt-6 flex max-w-lg gap-2"
-      >
-        <input
-          value={name}
-          onChange={(e) => setName(e.target.value)}
-          maxLength={MAX_NAME}
-          placeholder="Tên bộ mới, ví dụ: Từ hay quên"
-          aria-label="Tên bộ sưu tập mới"
-          className="h-12 min-w-0 flex-1 rounded-2xl border border-line bg-canvas px-4 text-base outline-none focus:border-accent"
-        />
-        <button type="submit" disabled={!name.trim()} className="btn-primary h-12">
-          Tạo bộ
-        </button>
-      </form>
-
-      {list.length > 0 && (
-        <ul className="mt-8 divide-y divide-line border-y border-line">
-          {list.map((c) => (
-            <li key={c.id}>
-              <button onClick={() => onGo(`bo-${c.id}`)} className="group flex min-h-[76px] w-full items-center gap-4 py-3 text-left">
-                <span className="min-w-0 flex-1">
-                  <span className="block truncate text-lg font-bold group-hover:text-accent-text">{c.name}</span>
-                  <span className="block text-sm text-ink-mute">{collectionCount(c)}</span>
-                </span>
-                <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute transition-transform group-hover:translate-x-1" />
-              </button>
-            </li>
-          ))}
-        </ul>
-      )}
-    </div>
-  );
 }
 
 export function CollectionPage({ collection, onGo }: { collection: Collection; onGo: (to: string) => void }) {
@@ -105,7 +60,7 @@ export function CollectionPage({ collection, onGo }: { collection: Collection; o
           <h1 className="min-w-0 truncate text-2xl font-extrabold tracking-tight sm:text-3xl">{collection.name}</h1>
           <AudioSpeed />
         </div>
-        <PracticeTab
+        <Practice
           key={round.no}
           exercises={round.exercises}
           onSubmit={() => progressStore.markStudied()}
@@ -120,7 +75,7 @@ export function CollectionPage({ collection, onGo }: { collection: Collection; o
 
   return (
     <div className="mx-auto max-w-4xl">
-      <Title collection={collection} onRemoved={() => onGo('bo-suu-tap')} />
+      <Title collection={collection} onRemoved={() => onGo(paths.collections)} />
 
       <div className="mt-6 border-b border-line">
         <div className="flex gap-8" role="tablist" aria-label="Nội dung bộ sưu tập">
@@ -191,7 +146,7 @@ function Empty({ text, onGo }: { text: string; onGo: (to: string) => void }) {
   return (
     <div className="rounded-3xl bg-canvas px-6 py-14 text-center">
       <p className="mx-auto max-w-sm text-base leading-relaxed text-ink-soft">{text}</p>
-      <button onClick={() => onGo('')} className="btn-quiet mt-5">
+      <button onClick={() => onGo(paths.home)} className="btn-quiet mt-5">
         Chọn bài học
       </button>
     </div>

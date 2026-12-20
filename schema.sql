@@ -6,8 +6,8 @@ CREATE TABLE IF NOT EXISTS users (
   pin              TEXT NOT NULL,           -- SHA-256 hash of username + 4-digit PIN
   streak           INTEGER NOT NULL DEFAULT 0,
   last_active_date TEXT,                    -- YYYY-MM-DD
-  xp               INTEGER NOT NULL DEFAULT 0,
-  daily_goal       INTEGER NOT NULL DEFAULT 50,
+  xp               INTEGER NOT NULL DEFAULT 0,  -- no longer used
+  daily_goal       INTEGER NOT NULL DEFAULT 50, -- no longer used
   activity         TEXT NOT NULL DEFAULT '[]', -- JSON array of active dates
   created_at       TEXT NOT NULL DEFAULT (datetime('now')),
   updated_at       TEXT NOT NULL DEFAULT (datetime('now'))

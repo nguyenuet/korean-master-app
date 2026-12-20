@@ -1,5 +1,6 @@
 import { Bookmark, BookmarkCheck } from 'lucide-react';
-import { collections, isWord, keysOf, saveUi, useCollections } from '../services/collections';
+import { collections, isWord, useCollections } from '../../services/collections';
+import { saveDialog } from '../../services/saveDialog';
 
 /**
  * Opens the list of collections to save to. Inside a collection (`within`) it takes the item out.
@@ -16,13 +17,13 @@ export function SaveButton({ itemKey, within, label }: { itemKey: string; within
     if (home) {
       const at = home.items[itemKey];
       collections.setItems(home.id, [itemKey], false);
-      saveUi.toast(`Đã bỏ ${what} khỏi “${home.name}”`, {
+      saveDialog.toast(`Đã bỏ ${what} khỏi “${home.name}”`, {
         label: 'Hoàn tác',
         run: () => at && collections.setItems(home.id, [itemKey], true),
       });
       return;
     }
-    saveUi.pick([itemKey]);
+    saveDialog.open([itemKey]);
   };
 
   const name = within ? `Bỏ ${what} khỏi bộ sưu tập` : saved ? `Đã lưu, đổi bộ sưu tập cho ${what}` : `Lưu ${what} vào bộ sưu tập`;
@@ -42,12 +43,3 @@ export function SaveButton({ itemKey, within, label }: { itemKey: string; within
     </button>
   );
 }
-
-/** "12 từ, 5 câu" */
-export function countText(keys: string[]) {
-  const words = keys.filter(isWord).length;
-  const questions = keys.length - words;
-  return [words && `${words} từ`, questions && `${questions} câu`].filter(Boolean).join(', ') || 'Chưa có gì';
-}
-
-export const collectionCount = (c: Parameters<typeof keysOf>[0]) => countText(keysOf(c));

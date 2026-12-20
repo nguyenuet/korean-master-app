@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Search } from 'lucide-react';
-import { LEVELS } from '../data/curriculum';
-import { Cover } from './Cover';
+import { LEVELS } from '../../data/curriculum';
+import { paths } from '../../routes';
+import { Cover } from '../ui/Cover';
 
 const plain = (s: string) =>
   s
@@ -32,7 +33,7 @@ export function SearchDialog({ onClose, onGo }: { onClose: () => void; onGo: (to
     if (e.key === 'Escape') onClose();
     else if (e.key === 'ArrowDown') setAt((a) => Math.min(a + 1, hits.length - 1));
     else if (e.key === 'ArrowUp') setAt((a) => Math.max(a - 1, 0));
-    else if (e.key === 'Enter' && hits[at]) onGo(hits[at].u.id);
+    else if (e.key === 'Enter' && hits[at]) onGo(paths.unit(hits[at].u.id));
     else return;
     e.preventDefault();
   };
@@ -67,7 +68,7 @@ export function SearchDialog({ onClose, onGo }: { onClose: () => void; onGo: (to
             {hits.map(({ u, level }, i) => (
               <li key={u.id}>
                 <button
-                  onClick={() => onGo(u.id)}
+                  onClick={() => onGo(paths.unit(u.id))}
                   onMouseMove={() => setAt(i)}
                   className={`flex w-full items-center gap-4 rounded-2xl p-2.5 text-left ${i === at ? 'bg-ink/[0.05]' : ''}`}
                 >

@@ -322,7 +322,6 @@
   {
    "id": "s2u14-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "한국에 ___ 지 삼 년 됐어요.",
    "sentenceVi": "Tôi đến Hàn Quốc được ba năm rồi.",
@@ -338,7 +337,6 @@
   {
    "id": "s2u14-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "저는 대학교를 ___ 후에 은행에 취직했어요.",
    "sentenceVi": "Sau khi tốt nghiệp đại học, tôi đã vào làm ở ngân hàng.",
@@ -354,7 +352,6 @@
   {
    "id": "s2u14-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "요즘 건강이 안 좋아서 담배를 ___ 했어요.",
    "sentenceVi": "Dạo này sức khỏe không tốt nên tôi đã quyết định bỏ thuốc lá.",
@@ -370,7 +367,6 @@
   {
    "id": "s2u14-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -399,7 +395,6 @@
   {
    "id": "s2u14-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "제 꿈은 요리사예요. 꿈을 이루기 위해서 요리를 배우고 있어요. 요리를 배운 지 일 년 됐어요. 내년에 자격증을 딴 후에 베트남 식당에서 일하기로 했어요. 나중에는 제 식당을 열고 싶어요.",
    "passageVi": "Ước mơ của tôi là làm đầu bếp. Tôi đang học nấu ăn để thực hiện ước mơ. Tôi học nấu ăn được một năm rồi. Tôi đã quyết định năm sau lấy chứng chỉ xong sẽ làm ở nhà hàng Việt Nam. Sau này tôi muốn mở nhà hàng của mình.",
@@ -416,7 +411,6 @@
   {
    "id": "s2u14-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "새해에 저는 계획을 두 개 세웠어요. 첫 번째, 매일 삼십 분 걷기로 했어요. 두 번째, 커피를 하루에 한 잔만 마시기로 했어요. 걷는 것은 쉽지만 커피를 너무 좋아해서 걱정이에요.",
    "passageVi": "Năm mới tôi đã lập hai kế hoạch. Thứ nhất, tôi quyết định đi bộ 30 phút mỗi ngày. Thứ hai, tôi quyết định mỗi ngày chỉ uống một tách cà phê. Đi bộ thì dễ, nhưng tôi thích cà phê quá nên đang lo.",
@@ -433,7 +427,6 @@
   {
    "id": "s2u14-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "대학교를 졸업한 지 오 년 됐어요.",
    "voice": "male",
@@ -448,7 +441,6 @@
   {
    "id": "s2u14-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
    "audio": "이번 방학에 뭐 할 거예요?",
    "voice": "female",
@@ -463,7 +455,6 @@
   {
    "id": "s2u14-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "수업이 끝난 후에 도서관에서 같이 공부해요.",
    "voice": "male",
@@ -481,7 +472,6 @@
   {
    "id": "s2u14-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "내년에 한국으로 유학을 가기로 했어요.",
    "voice": "female",

@@ -1,18 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Flame, ChevronLeft, ChevronRight } from 'lucide-react';
-import { longestStreak, todayStr } from '../services/progress';
+import { dayOf, longestStreak } from '../../lib/dates';
 
 const MONTHS = ['Th1', 'Th2', 'Th3', 'Th4', 'Th5', 'Th6', 'Th7', 'Th8', 'Th9', 'Th10', 'Th11', 'Th12'];
 const ROW_LABELS = ['T2', '', 'T4', '', 'T6', '', 'CN']; // Monday-first rows
 const CELL = 16; // 13px square + 3px gap
 
-function fmt(d: Date) {
-  return todayStr(d);
-}
-
 /** GitHub-style yearly heatmap of study days, with year switcher for all recent years */
 export function StreakCalendar({ activity, streak }: { activity: string[]; streak: number }) {
-  const today = todayStr();
+  const today = dayOf();
   const currentYear = new Date().getFullYear();
   const activeSet = useMemo(() => new Set(activity), [activity]);
 
@@ -38,7 +34,7 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
       const week: { date: string; inYear: boolean }[] = [];
       for (let r = 0; r < 7; r++) {
         const inYear = cursor.getFullYear() === year;
-        const ds = fmt(cursor);
+        const ds = dayOf(cursor);
         if (inYear && cursor.getDate() === 1) monthColsArr.push({ col, label: MONTHS[cursor.getMonth()] });
         if (inYear && activeSet.has(ds)) count++;
         week.push({ date: ds, inYear });
@@ -68,7 +64,9 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
         <div className="flex items-center gap-3">
           <Flame className={`h-11 w-11 ${streak > 0 ? 'fill-flame text-flame' : 'text-ink/20'}`} />
           <div>
-            <h2 className="text-xl font-extrabold tracking-tight sm:text-2xl">{streak > 0 ? `${streak} ngày liên tiếp` : 'Bắt đầu chuỗi ngày học'}</h2>
+            <h2 className="text-xl font-extrabold tracking-tight sm:text-2xl">
+              {streak > 0 ? `${streak} ngày liên tiếp` : 'Bắt đầu chuỗi ngày học'}
+            </h2>
             <p className="text-sm text-ink-mute">
               {best > 0 ? `Dài nhất ${best} ngày. Năm ${year} đã học ${daysInYearActive} ngày.` : 'Nộp một bài luyện tập là tính một ngày.'}
             </p>

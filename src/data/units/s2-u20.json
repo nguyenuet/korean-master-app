@@ -331,7 +331,6 @@
   {
    "id": "s2u20-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng định ngữ đúng để điền vào chỗ trống.",
    "sentence": "지난주에 ___ 시험은 문제가 아주 많았어요.",
    "sentenceVi": "Bài thi tôi làm tuần trước có rất nhiều câu hỏi.",
@@ -347,7 +346,6 @@
   {
    "id": "s2u20-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn cách nói lý do đúng để điền vào chỗ trống.",
    "sentence": "문제가 ___ 천천히 읽어 보세요.",
    "sentenceVi": "Câu hỏi khó nên bạn hãy đọc từ từ.",
@@ -362,7 +360,6 @@
   {
    "id": "s2u20-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "어제 친구와 약속했어요. 일요일에 같이 ___ 했어요.",
    "sentenceVi": "Hôm qua tôi đã hẹn với bạn. Chúng tôi quyết định Chủ nhật cùng ôn tập.",
@@ -378,7 +375,6 @@
   {
    "id": "s2u20-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -407,7 +403,6 @@
   {
    "id": "s2u20-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "어제 한국어 시험을 봤어요. 듣기는 쉬웠지만 쓰기는 어려웠어요. 시간이 없어서 마지막 문제를 못 풀었어요. 다음 시험은 잘 보고 싶어요. 그래서 매일 한 문장을 쓰기로 했어요.",
    "passageVi": "Hôm qua tôi đã thi tiếng Hàn. Phần nghe dễ nhưng phần viết khó. Vì hết thời gian nên tôi không làm được câu cuối. Lần thi sau tôi muốn làm bài tốt. Vì thế tôi đã quyết định mỗi ngày viết một câu.",
@@ -424,7 +419,6 @@
   {
    "id": "s2u20-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 한국어를 배운 지 일 년이 되었어요. 처음에는 발음이 어려워서 자주 틀렸어요. 그런데 한국 친구가 도와줘서 실력이 많이 늘었어요. 내년에는 한국으로 유학을 가려고 해요. 한국에서 하고 싶은 일이 아주 많아요.",
    "passageVi": "Tôi học tiếng Hàn đã được một năm. Lúc đầu phát âm khó nên tôi hay sai. Nhưng nhờ bạn người Hàn giúp, tôi đã tiến bộ nhiều. Sang năm tôi định đi du học Hàn Quốc. Có rất nhiều việc tôi muốn làm ở Hàn Quốc.",
@@ -441,7 +435,6 @@
   {
    "id": "s2u20-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "내일 배울 문법을 미리 읽었어요.",
    "voice": "female",
@@ -456,7 +449,6 @@
   {
    "id": "s2u20-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
    "audio": "오늘 왜 이렇게 일찍 일어났어요?",
    "voice": "male",
@@ -471,7 +463,6 @@
   {
    "id": "s2u20-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "어제 외운 단어를 벌써 다 잊어버렸어요.",
    "voice": "male",
@@ -489,7 +480,6 @@
   {
    "id": "s2u20-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "시험에 합격하기 위해서 매일 문제를 풀어요.",
    "voice": "female",

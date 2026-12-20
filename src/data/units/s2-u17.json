@@ -317,7 +317,6 @@
   {
    "id": "s2u17-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "지갑에 돈이 없어요. 어제 다 ___ 버렸어요.",
    "sentenceVi": "Trong ví không còn tiền. Hôm qua tôi tiêu hết sạch mất rồi.",
@@ -333,7 +332,6 @@
   {
    "id": "s2u17-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn tiểu từ đúng để điền vào chỗ trống.",
    "sentence": "베트남 돈을 한국 돈___ 바꿔 주세요.",
    "sentenceVi": "Đổi tiền Việt Nam sang tiền Hàn Quốc giúp tôi.",
@@ -349,7 +347,6 @@
   {
    "id": "s2u17-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "상자가 너무 무거워서 혼자 ___ 힘들어요.",
    "sentenceVi": "Cái hộp nặng quá nên một mình khó xách.",
@@ -365,7 +362,6 @@
   {
    "id": "s2u17-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -394,7 +390,6 @@
   {
    "id": "s2u17-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 오늘 통장을 만들러 은행에 갔어요. 번호표를 뽑고 삼십 분 기다렸어요. 그런데 신분증이 없었어요. 그래서 통장을 만들 수 없었어요. 내일 다시 가야 해요.",
    "passageVi": "Hôm nay tôi đến ngân hàng để mở tài khoản. Tôi lấy phiếu số rồi đợi 30 phút. Nhưng tôi không có giấy tờ tùy thân. Vì thế tôi không mở được tài khoản. Ngày mai tôi phải đến lại.",
@@ -411,7 +406,6 @@
   {
    "id": "s2u17-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "우체국은 우리 집에서 멀어요. 무거운 소포를 들고 가기가 힘들어요. 그래서 요즘은 집에서 택배를 신청해요. 휴대폰으로 신청할 수 있어서 쓰기 편해요. 상자가 무거우면 조금 더 비싸요.",
    "passageVi": "Bưu điện xa nhà tôi. Xách bưu kiện nặng đi rất vất vả. Vì thế dạo này tôi đăng ký chuyển phát tại nhà. Có thể đăng ký bằng điện thoại nên dùng rất tiện. Nếu thùng hàng nặng thì đắt hơn một chút.",
@@ -428,7 +422,6 @@
   {
    "id": "s2u17-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "비밀번호를 잊어버려서 돈을 못 찾았어요.",
    "voice": "female",
@@ -443,7 +436,6 @@
   {
    "id": "s2u17-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi của nhân viên và chọn câu trả lời phù hợp.",
    "audio": "어떻게 바꿔 드릴까요?",
    "voice": "male",
@@ -458,7 +450,6 @@
   {
    "id": "s2u17-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "이 지폐를 동전으로 바꿔 주세요.",
    "voice": "male",
@@ -475,7 +466,6 @@
   {
    "id": "s2u17-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "동생이 제 빵을 다 먹어 버렸어요.",
    "voice": "female",

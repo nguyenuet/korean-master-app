@@ -7,29 +7,25 @@ import type { Voice } from '../types';
  *  1. Cloudflare Pages Function `/api/tts` (Azure neural voices if configured, else Google)
  *     streamed as audio/mpeg into an HTML5 Audio() element.
  *  2. Browser Web Speech API (window.speechSynthesis, lang ko-KR) – used automatically when
- *     the network API fails, or when the user chooses "Giọng trình duyệt".
+ *     the network API fails.
  */
 
 export type Speed = 1 | 0.75;
-export type Engine = 'api' | 'browser';
 
 interface State {
   playingId: string | null;
   speed: Speed;
-  engine: Engine;
   loading: boolean;
 }
 
 type Listener = (s: State) => void;
 
 const LS_SPEED = 'km_audio_speed';
-const LS_ENGINE = 'km_audio_engine';
 
 class AudioServiceImpl {
   private state: State = {
     playingId: null,
     speed: (Number(localStorage.getItem(LS_SPEED)) === 0.75 ? 0.75 : 1) as Speed,
-    engine: (localStorage.getItem(LS_ENGINE) as Engine) || 'api',
     loading: false,
   };
   private listeners = new Set<Listener>();
@@ -47,9 +43,7 @@ class AudioServiceImpl {
       .catch(() => {});
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       const load = () => {
-        this.koVoices = window.speechSynthesis
-          .getVoices()
-          .filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith('ko'));
+        this.koVoices = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith('ko'));
       };
       load();
       window.speechSynthesis.addEventListener?.('voiceschanged', load);
@@ -75,15 +69,6 @@ class AudioServiceImpl {
   setSpeed(speed: Speed) {
     localStorage.setItem(LS_SPEED, String(speed));
     this.set({ speed });
-  }
-
-  toggleSpeed() {
-    this.setSpeed(this.state.speed === 1 ? 0.75 : 1);
-  }
-
-  setEngine(engine: Engine) {
-    localStorage.setItem(LS_ENGINE, engine);
-    this.set({ engine });
   }
 
   stop() {
@@ -113,10 +98,7 @@ class AudioServiceImpl {
   }
 
   /** Play several lines sequentially (e.g. a whole dialogue). */
-  async playSequence(
-    items: { text: string; voice: Voice; id: string }[],
-    gapMs = 450,
-  ): Promise<void> {
+  async playSequence(items: { text: string; voice: Voice; id: string }[], gapMs = 450): Promise<void> {
     this.stop();
     const myToken = this.token;
     for (const it of items) {
@@ -130,8 +112,7 @@ class AudioServiceImpl {
   }
 
   private async speak(text: string, voice: Voice, speed: Speed, myToken: number) {
-    const useApi = this.state.engine === 'api' && Date.now() > this.apiDownUntil;
-    if (useApi) {
+    if (Date.now() > this.apiDownUntil) {
       try {
         await this.playApi(text, voice, speed, myToken);
         return;
@@ -191,9 +172,7 @@ class AudioServiceImpl {
       const voices = this.koVoices;
       if (voices.length) {
         const preferred =
-          voices.find((v) =>
-            voice === 'male' ? /injoon|male|남/i.test(v.name) : /sunhi|female|yuna|heami|여/i.test(v.name),
-          ) ||
+          voices.find((v) => (voice === 'male' ? /injoon|male|남/i.test(v.name) : /sunhi|female|yuna|heami|여/i.test(v.name))) ||
           voices.find((v) => /google/i.test(v.name)) ||
           voices[0];
         u.voice = preferred;

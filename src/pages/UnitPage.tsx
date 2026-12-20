@@ -1,16 +1,17 @@
 import { useRef, useState } from 'react';
 import { ArrowRight, BookOpen, Check, Headphones, Languages, PencilLine } from 'lucide-react';
-import type { Unit } from '../types';
+import { DialogueTab } from '../components/lesson/DialogueTab';
+import { GrammarTab } from '../components/lesson/GrammarTab';
+import { VocabTab } from '../components/lesson/VocabTab';
+import { Practice } from '../components/practice/Practice';
+import { Cover } from '../components/ui/Cover';
+import { AudioSpeed } from '../components/ui/SpeakButton';
+import { ALL_UNITS } from '../data/curriculum';
+import { paths } from '../routes';
 import { AudioService } from '../services/audio';
-import { Cover } from './Cover';
-import { AudioSpeed } from './SpeakButton';
-import { VocabTab } from './VocabTab';
-import { GrammarTab } from './GrammarTab';
-import { DialogueTab } from './DialogueTab';
-import { PracticeTab } from './PracticeTab';
 import { vocabKey } from '../services/collections';
 import { progressStore, useProgress } from '../services/progress';
-import { LEVELS } from '../data/curriculum';
+import type { Unit } from '../types';
 
 type Tab = 'vocab' | 'grammar' | 'dialogue' | 'practice';
 
@@ -21,13 +22,11 @@ const TABS: { id: Tab; label: string; icon: typeof BookOpen }[] = [
   { id: 'practice', label: 'Luyện tập', icon: PencilLine },
 ];
 
-const ALL = LEVELS.flatMap((l) => l.units);
-
-export function UnitView({ unit, onGo }: { unit: Unit; onGo: (to: string) => void }) {
+export function UnitPage({ unit, onGo }: { unit: Unit; onGo: (to: string) => void }) {
   const [tab, setTab] = useState<Tab>('vocab');
   const { progress } = useProgress();
   const top = useRef<HTMLDivElement>(null);
-  const nextUnit = ALL[ALL.findIndex((u) => u.id === unit.id) + 1];
+  const nextUnit = ALL_UNITS[ALL_UNITS.findIndex((u) => u.id === unit.id) + 1];
   const nextTab = TABS[TABS.findIndex((t) => t.id === tab) + 1];
 
   const switchTab = (t: Tab) => {
@@ -84,15 +83,15 @@ export function UnitView({ unit, onGo }: { unit: Unit; onGo: (to: string) => voi
         {tab === 'grammar' && <GrammarTab grammar={unit.grammar} unitId={unit.id} />}
         {tab === 'dialogue' && <DialogueTab dialogue={unit.dialogue} unitId={unit.id} />}
         {tab === 'practice' && (
-          <PracticeTab
+          <Practice
             exercises={unit.exercises}
-            onSubmit={(score) => progressStore.completeUnit(unit.id, score)}
+            onSubmit={(score, passed) => progressStore.completeUnit(unit.id, score, passed)}
             texts={{ pass: 'Hoàn thành bài học', fail: 'Chưa đạt, làm lại nhé', need: 'Đúng từ 6 câu là hoàn thành bài.' }}
-            back={{ label: 'Về lộ trình', run: () => onGo(`level-${unit.level}`) }}
+            back={{ label: 'Về lộ trình', run: () => onGo(paths.level(unit.level)) }}
             next={
               nextUnit?.level === unit.level
-                ? { label: 'Bài tiếp theo', run: () => onGo(nextUnit.id) }
-                : { label: 'Kiểm tra cuối cấp', run: () => onGo(`exam-${unit.level}`) }
+                ? { label: 'Bài tiếp theo', run: () => onGo(paths.unit(nextUnit.id)) }
+                : { label: 'Kiểm tra cuối cấp', run: () => onGo(paths.exam(unit.level)) }
             }
           />
         )}

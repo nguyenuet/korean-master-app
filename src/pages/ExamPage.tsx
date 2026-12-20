@@ -1,14 +1,16 @@
 import { useState } from 'react';
 import { ArrowRight, Check } from 'lucide-react';
+import { Practice } from '../components/practice/Practice';
+import { Cover } from '../components/ui/Cover';
+import { Loading } from '../components/ui/Loading';
+import { AudioSpeed } from '../components/ui/SpeakButton';
 import { LEVELS } from '../data/curriculum';
-import { EXAM_SIZE, buildExam, clearDraft, examId, examPassed, loadDraft, saveDraft } from '../services/exam';
+import { examPassed, type Answer } from '../lib/grading';
+import { paths } from '../routes';
+import { EXAM_SIZE, buildExam, clearDraft, examId, loadDraft, saveDraft } from '../services/exam';
 import { progressStore, useProgress } from '../services/progress';
 import { useUnits } from '../services/useUnits';
 import type { Exercise, Level } from '../types';
-import { Cover } from './Cover';
-import { Loading } from './Loading';
-import { PracticeTab, type Answer } from './PracticeTab';
-import { AudioSpeed } from './SpeakButton';
 
 export function ExamPage({ level, onGo }: { level: Level; onGo: (to: string) => void }) {
   const { progress } = useProgress();
@@ -32,27 +34,27 @@ export function ExamPage({ level, onGo }: { level: Level; onGo: (to: string) => 
           <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Kiểm tra {level.name}</h1>
           <AudioSpeed />
         </div>
-        <PracticeTab
+        <Practice
           key={paper.no}
           exercises={paper.exercises}
           initialAnswers={paper.answers}
           onAnswers={(answers) => saveDraft(level.id, { ids: paper.exercises.map((e) => e.id), answers })}
-          onSubmit={(score) => {
+          onSubmit={(score, passed) => {
             clearDraft(level.id);
-            progressStore.completeUnit(examId(level.id), score, examPassed(score));
+            progressStore.completeUnit(examId(level.id), score, passed);
           }}
           texts={{ pass: `Đạt ${level.name}`, fail: 'Chưa đạt', need: 'Cần đúng trên 80%.' }}
           isPass={examPassed}
           showSource
           restart={{ label: 'Làm đề mới', run: start }}
-          back={{ label: `Về ${level.name}`, run: () => onGo(`level-${level.id}`) }}
-          next={next && { label: `Lên ${next.name}`, run: () => onGo(`level-${next.id}`) }}
+          back={{ label: `Về ${level.name}`, run: () => onGo(paths.level(level.id)) }}
+          next={next && { label: `Lên ${next.name}`, run: () => onGo(paths.level(next.id)) }}
         />
       </div>
     );
   }
 
-  const draft = loadDraft<Answer>(level.id);
+  const draft = loadDraft(level.id);
   const byId = new Map(units.flatMap((u) => u.exercises.map((e) => [e.id, e] as const)));
   const saved = draft?.ids.flatMap((id) => byId.get(id) ?? []) ?? [];
   const canResume = saved.length === EXAM_SIZE && Object.keys(draft!.answers).length > 0;
@@ -70,7 +72,10 @@ export function ExamPage({ level, onGo }: { level: Level; onGo: (to: string) => 
         <h1 className="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Kiểm tra {level.name}</h1>
         <div className="mt-8 flex flex-wrap gap-2.5">
           {canResume && (
-            <button onClick={() => setPaper({ no: 1, exercises: saved, answers: draft!.answers })} className="btn-primary min-h-[52px] px-7 text-base">
+            <button
+              onClick={() => setPaper({ no: 1, exercises: saved, answers: draft!.answers })}
+              className="btn-primary min-h-[52px] px-7 text-base"
+            >
               Làm tiếp <ArrowRight className="h-5 w-5" />
             </button>
           )}

@@ -1,10 +1,13 @@
 import { useSyncExternalStore } from 'react';
 import { Volume2 } from 'lucide-react';
-import { AudioService, type Speed } from '../services/audio';
-import type { Voice } from '../types';
+import { AudioService, type Speed } from '../../services/audio';
+import type { Voice } from '../../types';
 
 export function useAudioState() {
-  return useSyncExternalStore((cb) => AudioService.subscribe(cb), () => AudioService.getState());
+  return useSyncExternalStore(
+    (cb) => AudioService.subscribe(cb),
+    () => AudioService.getState(),
+  );
 }
 
 /** Animated waveform shown while audio is playing */
@@ -30,9 +33,7 @@ export function SpeakButton({ text, id, voice = 'female', label, size = 'md' }: 
   const state = useAudioState();
   const playId = id ?? `${voice}:${text}`;
   const active = state.playingId === playId;
-  const box = label
-    ? 'h-14 gap-2.5 px-8 text-base font-semibold'
-    : { sm: 'h-9 w-9', md: 'h-11 w-11', lg: 'h-14 w-14' }[size];
+  const box = label ? 'h-14 gap-2.5 px-8 text-base font-semibold' : { sm: 'h-9 w-9', md: 'h-11 w-11', lg: 'h-14 w-14' }[size];
 
   return (
     <button

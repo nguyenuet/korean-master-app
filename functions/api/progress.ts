@@ -24,8 +24,6 @@ interface UnitRow {
 interface ClientData {
   streak?: number;
   last_active_date?: string | null;
-  xp?: number;
-  daily_goal?: number;
   activity?: string[];
   units?: UnitRow[];
   collections?: unknown;
@@ -36,8 +34,6 @@ interface UserRow {
   pin: string;
   streak: number;
   last_active_date: string | null;
-  xp: number;
-  daily_goal: number;
   activity: string;
 }
 
@@ -89,16 +85,13 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
 
   const username = (body.username || '').trim().toLowerCase();
   const pin = (body.pin || '').trim();
-  if (!/^[\p{L}\p{N}_.-]{2,30}$/u.test(username))
-    return json({ error: 'Tên học viên phải dài 2–30 ký tự, không chứa khoảng trắng.' }, 400);
+  if (!/^[\p{L}\p{N}_.-]{2,30}$/u.test(username)) return json({ error: 'Tên học viên phải dài 2–30 ký tự, không chứa khoảng trắng.' }, 400);
   if (!/^\d{4}$/.test(pin)) return json({ error: 'Mã PIN phải gồm đúng 4 chữ số.' }, 400);
 
   const pinHash = await sha256(`korean-master:${username}:${pin}`);
   const data: ClientData = body.data || {};
 
-  const existing = await env.DB.prepare('SELECT * FROM users WHERE username = ?')
-    .bind(username)
-    .first<UserRow>();
+  const existing = await env.DB.prepare('SELECT * FROM users WHERE username = ?').bind(username).first<UserRow>();
 
   if (existing && existing.pin !== pinHash) {
     return json({ error: 'Sai mã PIN cho tên học viên này.' }, 401);
@@ -107,12 +100,9 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   // ---- Merge user-level stats ----
   const localDate = data.last_active_date && DATE_RE.test(data.last_active_date) ? data.last_active_date : null;
   const localStreak = Math.max(0, Math.floor(Number(data.streak) || 0));
-  const localXp = Math.max(0, Math.floor(Number(data.xp) || 0));
-  const dailyGoal = Math.min(500, Math.max(10, Math.floor(Number(data.daily_goal) || existing?.daily_goal || 50)));
 
   let streak = localStreak;
   let lastActive = localDate;
-  let xp = localXp;
   let activity = cleanDates(data.activity);
 
   if (existing) {
@@ -123,11 +113,12 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     } else if (srvDate === localDate) {
       streak = Math.max(existing.streak, localStreak);
     }
-    xp = Math.max(existing.xp, localXp);
     let srvActivity: string[] = [];
     try {
       srvActivity = cleanDates(JSON.parse(existing.activity || '[]'));
-    } catch { /* ignore */ }
+    } catch {
+      /* ignore */
+    }
     activity = [...new Set([...srvActivity, ...activity])];
   }
   activity = activity.sort().slice(-4000); // full multi-year history (~10 years)
@@ -138,15 +129,19 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (existing) {
     stmts.push(
       env.DB.prepare(
-        `UPDATE users SET streak = ?, last_active_date = ?, xp = ?, daily_goal = ?, activity = ?, updated_at = datetime('now')
+        `UPDATE users SET streak = ?, last_active_date = ?, activity = ?, updated_at = datetime('now')
          WHERE username = ?`,
-      ).bind(streak, lastActive, xp, dailyGoal, JSON.stringify(activity), username),
+      ).bind(streak, lastActive, JSON.stringify(activity), username),
     );
   } else {
     stmts.push(
-      env.DB.prepare(
-        `INSERT INTO users (username, pin, streak, last_active_date, xp, daily_goal, activity) VALUES (?, ?, ?, ?, ?, ?, ?)`,
-      ).bind(username, pinHash, streak, lastActive, xp, dailyGoal, JSON.stringify(activity)),
+      env.DB.prepare(`INSERT INTO users (username, pin, streak, last_active_date, activity) VALUES (?, ?, ?, ?, ?)`).bind(
+        username,
+        pinHash,
+        streak,
+        lastActive,
+        JSON.stringify(activity),
+      ),
     );
   }
 
@@ -184,16 +179,14 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     }
 
     await env.DB.batch(stmts);
-    const { results } = await env.DB.prepare(
-      'SELECT unit_id, completed, best_score FROM progress WHERE username = ?',
-    )
+    const { results } = await env.DB.prepare('SELECT unit_id, completed, best_score FROM progress WHERE username = ?')
       .bind(username)
       .all<{ unit_id: string; completed: number; best_score: number }>();
 
     return json({
       ok: true,
       created: !existing,
-      user: { username, streak, last_active_date: lastActive, xp, daily_goal: dailyGoal, activity },
+      user: { username, streak, last_active_date: lastActive, activity },
       units: (results || []).map((r) => ({
         unit_id: r.unit_id,
         completed: !!r.completed,

@@ -325,7 +325,6 @@
   {
    "id": "s2u10-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "오늘은 날씨가 맑아서 하늘이 아주 ___.",
    "sentenceVi": "Hôm nay trời quang nên bầu trời rất xanh.",
@@ -341,7 +340,6 @@
   {
    "id": "s2u10-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "봄이 와서 날씨가 ___.",
    "sentenceVi": "Xuân đến nên thời tiết đã ấm lên.",
@@ -357,7 +355,6 @@
   {
    "id": "s2u10-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "저는 ___ 때문에 돈이 많이 없어요.",
    "sentenceVi": "Vì tôi là học sinh nên không có nhiều tiền.",
@@ -372,7 +369,6 @@
   {
    "id": "s2u10-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -401,7 +397,6 @@
   {
    "id": "s2u10-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "이것은 우리 가족 사진이에요. 하얀 옷을 입으신 분이 할머니세요. 할머니 뒤에 오빠가 있어요. 오빠는 키가 크고 곱슬머리예요. 노란 모자를 쓰고 까만 바지를 입은 사람이 저예요.",
    "passageVi": "Đây là ảnh gia đình tôi. Người mặc áo trắng là bà tôi. Sau bà là anh trai tôi. Anh tôi cao và tóc xoăn. Người đội mũ vàng và mặc quần đen là tôi.",
@@ -418,7 +413,6 @@
   {
    "id": "s2u10-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc thông báo tìm trẻ lạc và chọn câu đúng với nội dung.",
    "passage": "아이를 찾습니다. 이름은 김민수이고 다섯 살입니다. 얼굴이 통통하고 머리가 짧습니다. 노란 티셔츠와 파란 바지를 입었습니다. 이 아이를 보신 분은 1층 사무실로 전화해 주세요.",
    "passageVi": "Chúng tôi tìm một em bé. Tên em là Kim Min-su, năm tuổi. Khuôn mặt mũm mĩm và tóc ngắn. Em mặc áo phông vàng và quần xanh. Ai thấy em bé này xin hãy gọi điện đến văn phòng tầng một.",
@@ -435,7 +429,6 @@
   {
    "id": "s2u10-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn câu tả đúng người bạn.",
    "audio": "제 친구는 키가 크고 단발머리예요. 그리고 빨간 안경을 썼어요.",
    "voice": "female",
@@ -451,7 +444,6 @@
   {
    "id": "s2u10-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn: núi hôm nay có màu gì?",
    "audio": "어제 눈이 많이 왔기 때문에 오늘은 산이 아주 하얘요.",
    "voice": "male",
@@ -467,7 +459,6 @@
   {
    "id": "s2u10-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "매일 운동을 해서 많이 날씬해졌어요.",
    "voice": "female",
@@ -484,7 +475,6 @@
   {
    "id": "s2u10-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "감기 때문에 얼굴이 아주 빨개졌어요.",
    "voice": "male",

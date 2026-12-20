@@ -325,7 +325,6 @@
   {
    "id": "s2u13-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "어제 커피를 다섯 잔___ 마셨어요. 그래서 잠을 못 잤어요.",
    "sentenceVi": "Hôm qua tôi uống những năm tách cà phê. Vì thế tôi không ngủ được.",
@@ -341,7 +340,6 @@
   {
    "id": "s2u13-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "약을 먹어서 감기가 다 ___.",
    "sentenceVi": "Tôi uống thuốc nên đã khỏi hẳn cảm.",
@@ -357,7 +355,6 @@
   {
    "id": "s2u13-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "날씨가 흐리고 추워요. 곧 눈이 ___ 것 같아요.",
    "sentenceVi": "Trời âm u và lạnh. Chắc sắp có tuyết.",
@@ -373,7 +370,6 @@
   {
    "id": "s2u13-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -402,7 +398,6 @@
   {
    "id": "s2u13-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "우리 동네는 옛날에 아주 조용했어요. 삼 년 전에 근처에 큰 회사 건물을 지었어요. 그 후에 사람이 많아지고 식당도 많아졌어요. 지금은 편리하지만 길이 복잡해요.",
    "passageVi": "Khu tôi sống ngày xưa rất yên tĩnh. Ba năm trước người ta xây tòa nhà của một công ty lớn ở gần đó. Sau đó người đông lên và hàng quán cũng nhiều lên. Bây giờ thì tiện lợi nhưng đường sá đông đúc.",
@@ -419,7 +414,6 @@
   {
    "id": "s2u13-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 서울, 부산, 제주도에 가 봤어요. 서울은 교통이 편리하지만 너무 복잡했어요. 부산은 바다가 있어서 시원했어요. 제주도는 공기가 맑고 경치도 좋았어요. 저는 제주도가 제일 좋았어요.",
    "passageVi": "Tôi đã đến Seoul, Busan và đảo Jeju. Seoul giao thông tiện lợi nhưng quá đông đúc. Busan có biển nên mát mẻ. Jeju không khí trong lành, phong cảnh cũng đẹp. Tôi thích Jeju nhất.",
@@ -436,7 +430,6 @@
   {
    "id": "s2u13-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "회사 옆에 새 건물을 지을 것 같아요.",
    "voice": "female",
@@ -451,7 +444,6 @@
   {
    "id": "s2u13-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
    "audio": "집에서 회사까지 얼마나 걸려요?",
    "voice": "male",
@@ -466,7 +458,6 @@
   {
    "id": "s2u13-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "내일은 시내가 아주 복잡할 것 같아요.",
    "voice": "male",
@@ -484,7 +475,6 @@
   {
    "id": "s2u13-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "강 옆에 높은 건물을 짓고 있어요.",
    "voice": "female",

@@ -346,7 +346,6 @@
   {
    "id": "s3u16-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn đuôi câu đúng trong văn viết.",
    "sentence": "나는 매일 아침 신문을 ___.",
    "sentenceVi": "Sáng nào tôi cũng đọc báo. (văn viết)",
@@ -362,7 +361,6 @@
   {
    "id": "s3u16-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn cách nói đúng để nêu đề tài.",
    "sentence": "오늘은 베트남 ___ 발표하겠습니다.",
    "sentenceVi": "Hôm nay tôi sẽ thuyết trình về ẩm thực Việt Nam.",
@@ -378,7 +376,6 @@
   {
    "id": "s3u16-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "그 소문이 ___ 들었어요.",
    "sentenceVi": "Tôi nghe nói tin đồn đó là sự thật.",
@@ -394,7 +391,6 @@
   {
    "id": "s3u16-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -423,7 +419,6 @@
   {
    "id": "s3u16-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc bài viết và trả lời câu hỏi.",
    "passage": "나는 매일 밤 한국어로 일기를 쓴다. 처음에는 한 문장을 쓰는 것도 어려웠다. 맞춤법을 몰라서 많이 틀렸다. 하지만 꾸준히 쓰니까 글쓰기가 점점 쉬워졌다. 요즘은 내 생각을 한국어로 표현하는 것이 재미있다. 앞으로도 계속 일기를 쓸 것이다.",
    "passageVi": "Tối nào tôi cũng viết nhật ký bằng tiếng Hàn. Lúc đầu viết một câu thôi cũng khó. Tôi không biết chính tả nên sai nhiều. Nhưng vì viết đều đặn nên việc viết dần trở nên dễ hơn. Dạo này tôi thấy thú vị khi diễn đạt suy nghĩ của mình bằng tiếng Hàn. Sau này tôi sẽ vẫn tiếp tục viết nhật ký.",
@@ -440,7 +435,6 @@
   {
    "id": "s3u16-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc bản tin ngắn và trả lời câu hỏi.",
    "passage": "한국대학교 도서관이 다음 달 1일부터 밤 12시까지 문을 연다. 지금까지는 밤 10시에 문을 닫아서 학생들이 이용하기가 불편했다. 학교 신문 인터뷰에서 한 학생은 “늦게까지 공부할 수 있어서 좋다”고 했다. 하지만 일요일에는 지금처럼 오후 6시에 문을 닫는다. 도서관은 학생들의 의견을 더 들을 것이라고 한다.",
    "passageVi": "Thư viện Trường Đại học Hankuk sẽ mở cửa đến 12 giờ đêm từ ngày 1 tháng sau. Đến nay thư viện đóng cửa lúc 10 giờ tối nên bất tiện cho sinh viên sử dụng. Trả lời phỏng vấn của báo trường, một sinh viên nói: “Học được đến khuya nên thích lắm.” Nhưng Chủ nhật thư viện vẫn đóng cửa lúc 6 giờ chiều như hiện nay. Thư viện cho biết sẽ lắng nghe thêm ý kiến của sinh viên.",
@@ -457,7 +451,6 @@
   {
    "id": "s3u16-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn điều người nói khuyên.",
    "audio": "소문에 대해서 바로 기사를 쓰면 안 돼요. 먼저 사실을 확인하세요.",
    "voice": "female",
@@ -473,7 +466,6 @@
   {
    "id": "s3u16-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và cho biết người nói đã nghe được tin gì.",
    "audio": "남 씨가 한국 회사에 취직했다고 들었어요.",
    "voice": "male",
@@ -489,7 +481,6 @@
   {
    "id": "s3u16-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "이 기사는 한국 대학생의 생활에 대한 내용이다.",
    "voice": "female",
@@ -508,7 +499,6 @@
   {
    "id": "s3u16-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "뉴스에서 내일부터 추워진다고 들었어요.",
    "voice": "male",

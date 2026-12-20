@@ -333,7 +333,6 @@
   {
    "id": "s3u19-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn cách nói đúng với nghĩa tiếng Việt.",
    "sentence": "우체국에 ___ 은행에도 들렀어요.",
    "sentenceVi": "Nhân tiện đi bưu điện, tôi ghé luôn ngân hàng.",
@@ -349,7 +348,6 @@
   {
    "id": "s3u19-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn câu trả lời khiêm tốn phù hợp.",
    "sentence": "가: 노래를 정말 잘하시네요. 나: ___ 아직 많이 부족해요.",
    "sentenceVi": "A: Bạn hát hay thật đấy. B: Hay gì đâu. Tôi còn kém lắm.",
@@ -365,7 +363,6 @@
   {
    "id": "s3u19-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để hỏi xác nhận điều đã nghe.",
    "sentence": "승우 씨, 다음 주 발표회에서 기타를 ___",
    "sentenceVi": "Seung-u, nghe nói tuần sau bạn chơi guitar ở buổi biểu diễn phải không?",
@@ -381,7 +378,6 @@
   {
    "id": "s3u19-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -410,7 +406,6 @@
   {
    "id": "s3u19-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc thông báo và trả lời câu hỏi.",
    "passage": "우리 사진 동아리에서 새 회원을 모집합니다. 사진을 잘 찍지 못하는 사람도 가입할 수 있습니다. 선배들이 처음부터 가르쳐 줍니다. 모임은 매주 토요일 오전 10시에 있습니다. 회비는 한 달에 오천 원입니다. 가입하고 싶은 분은 이번 주 금요일까지 총무에게 연락해 주시기 바랍니다.",
    "passageVi": "Câu lạc bộ nhiếp ảnh chúng tôi tuyển thành viên mới. Người chụp ảnh chưa giỏi cũng có thể tham gia. Các anh chị khóa trên sẽ dạy từ đầu. Câu lạc bộ sinh hoạt lúc 10 giờ sáng thứ Bảy hằng tuần. Hội phí là 5.000 won một tháng. Ai muốn tham gia xin liên hệ với người phụ trách quỹ chậm nhất là thứ Sáu tuần này.",
@@ -427,7 +422,6 @@
   {
    "id": "s3u19-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc bài viết và trả lời câu hỏi.",
    "passage": "나는 지난달에 등산 모임에 가입했다. 처음 참석한 날에는 아는 사람이 없어서 어색했다. 하지만 자기소개를 하고 나서 분위기가 좋아졌다. 등산이 끝나고 다 같이 모인 김에 근처 식당에서 저녁도 먹었다. 이야기를 많이 했더니 회원들과 금방 친해졌다. 다음 달 모임에도 꼭 참석할 생각이다.",
    "passageVi": "Tháng trước tôi đã gia nhập một nhóm leo núi. Ngày đầu tham dự, tôi không quen ai nên thấy ngượng. Nhưng sau khi mọi người tự giới thiệu thì không khí vui hơn. Leo núi xong, nhân lúc đông đủ, chúng tôi còn ăn tối ở quán gần đó. Nói chuyện nhiều nên tôi nhanh chóng thân với các thành viên. Tôi định buổi gặp tháng sau cũng nhất định sẽ tham dự.",
@@ -444,7 +438,6 @@
   {
    "id": "s3u19-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và cho biết người nói muốn xác nhận điều gì.",
    "audio": "총무가 이번 주 모임을 취소했다면서요? 저는 몰랐어요.",
    "voice": "female",
@@ -460,7 +453,6 @@
   {
    "id": "s3u19-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu trả lời và cho biết dạo này người nói thế nào.",
    "audio": "바쁘기는요. 요즘은 시간이 아주 많아요.",
    "voice": "male",
@@ -476,7 +468,6 @@
   {
    "id": "s3u19-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "시장에 가는 김에 과일도 좀 사 오세요.",
    "voice": "female",
@@ -495,7 +486,6 @@
   {
    "id": "s3u19-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "마이 씨가 피아노를 아주 잘 친다면서요?",
    "voice": "male",

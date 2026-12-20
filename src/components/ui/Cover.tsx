@@ -1,5 +1,6 @@
 import { memo } from 'react';
-import { themeOf } from '../theme';
+import { hash } from '../../lib/shuffle';
+import { themeOf } from '../../theme';
 
 const L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
 const V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ';
@@ -42,8 +43,7 @@ export const Cover = memo(function Cover({
   className?: string;
 }) {
   const colors = themeOf(level).cover;
-  let h = 2166136261;
-  for (const c of `${level}${text}`) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  let h = hash(`${level}${text}`);
   const rnd = (n: number) => {
     h = Math.imul(h ^ (h >>> 15), 2246822507) ^ (h >>> 13);
     return (h >>> 0) % n;

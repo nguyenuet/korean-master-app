@@ -320,7 +320,6 @@
   {
    "id": "s2u9-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ có nghĩa “hoặc” ở dạng đúng.",
    "sentence": "이번 휴가에는 산___ 바다에 가고 싶어요.",
    "sentenceVi": "Kỳ nghỉ phép này tôi muốn đi núi hoặc biển.",
@@ -335,7 +334,6 @@
   {
    "id": "s2u9-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "내일 소풍을 가요. 비가 안 ___ 좋겠어요.",
    "sentenceVi": "Ngày mai tôi đi dã ngoại. Mong là trời không mưa.",
@@ -351,7 +349,6 @@
   {
    "id": "s2u9-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn từ đúng điền vào chỗ trống.",
    "sentence": "대청소를 ___ 위해서 일찍 일어났어요.",
    "sentenceVi": "Tôi đã dậy sớm để tổng vệ sinh.",
@@ -367,7 +364,6 @@
   {
    "id": "s2u9-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -396,7 +392,6 @@
   {
    "id": "s2u9-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 휴일에 보통 집에서 늦잠을 자요. 그런데 이번 휴일은 제 생일이에요. 그래서 친구들하고 놀이공원에 갈 거예요. 놀이공원에 가기 전에 식당에서 점심을 먹을 거예요. 날씨가 좋으면 좋겠어요.",
    "passageVi": "Ngày nghỉ tôi thường ở nhà ngủ nướng. Nhưng ngày nghỉ lần này là sinh nhật tôi. Vì vậy tôi sẽ đi công viên giải trí với các bạn. Trước khi đến công viên, chúng tôi sẽ ăn trưa ở nhà hàng. Mong là thời tiết đẹp.",
@@ -413,7 +408,6 @@
   {
    "id": "s2u9-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc thông báo và chọn câu đúng với nội dung.",
    "passage": "우리 박물관은 연휴에도 문을 엽니다. 시간은 아침 아홉 시부터 저녁 여섯 시까지입니다. 이번 연휴에는 아이들을 위해서 사진 전시회도 합니다. 표는 매표소나 인터넷에서 살 수 있습니다.",
    "passageVi": "Bảo tàng chúng tôi mở cửa cả trong kỳ nghỉ dài. Thời gian là từ chín giờ sáng đến sáu giờ tối. Kỳ nghỉ này chúng tôi còn tổ chức triển lãm ảnh dành cho trẻ em. Quý khách có thể mua vé ở quầy vé hoặc trên mạng.",
@@ -430,7 +424,6 @@
   {
    "id": "s2u9-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn: sáng ngày nghỉ người nói làm gì?",
    "audio": "저는 휴일 아침에 커피나 차를 마셔요. 그리고 음악을 들어요.",
    "voice": "female",
@@ -446,7 +439,6 @@
   {
    "id": "s2u9-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn điều đúng về người nói.",
    "audio": "이번 휴가에는 아버지하고 낚시를 하면 좋겠어요.",
    "voice": "male",
@@ -462,7 +454,6 @@
   {
    "id": "s2u9-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "동생을 위해서 놀이공원 표를 샀어요.",
    "voice": "female",
@@ -479,7 +470,6 @@
   {
    "id": "s2u9-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và xếp các từ thành câu.",
    "audio": "이번 주말에는 박물관이나 전시회에 갑시다.",
    "voice": "male",

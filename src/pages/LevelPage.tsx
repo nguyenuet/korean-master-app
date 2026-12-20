@@ -1,9 +1,11 @@
 import { ArrowRight, Check } from 'lucide-react';
-import { EXAM_SIZE, examId, examPassed } from '../services/exam';
+import { Cover } from '../components/ui/Cover';
+import { examPassed } from '../lib/grading';
+import { paths } from '../routes';
+import { EXAM_SIZE, examId } from '../services/exam';
 import { useProgress } from '../services/progress';
-import type { Level, UnitOutline } from '../types';
 import { themeOf } from '../theme';
-import { Cover } from './Cover';
+import type { Level, UnitOutline } from '../types';
 
 export function LevelPage({ level, onGo }: { level: Level; onGo: (to: string) => void }) {
   const { progress } = useProgress();
@@ -18,7 +20,7 @@ export function LevelPage({ level, onGo }: { level: Level; onGo: (to: string) =>
       <Lessons units={level.units.slice(15)} onGo={onGo} />
 
       <button
-        onClick={() => onGo(`exam-${level.id}`)}
+        onClick={() => onGo(paths.exam(level.id))}
         className="group mt-12 flex w-full items-center overflow-hidden rounded-[28px] text-left"
         style={{ background: t.cover[0], color: t.on }}
       >
@@ -29,9 +31,7 @@ export function LevelPage({ level, onGo }: { level: Level; onGo: (to: string) =>
             </span>
           )}
           <span className="block text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">Kiểm tra cuối cấp</span>
-          <span className="mt-1 block text-[15px] font-medium sm:text-base">
-            {EXAM_SIZE} câu
-          </span>
+          <span className="mt-1 block text-[15px] font-medium sm:text-base">{EXAM_SIZE} câu</span>
           <span className="mt-5 inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#fff] px-5 text-[15px] font-semibold text-night">
             Vào thi <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </span>
@@ -50,13 +50,9 @@ function Lessons({ units, onGo }: { units: UnitOutline[]; onGo: (to: string) => 
         const ok = !!progress.units[u.id]?.completed;
         return (
           <li key={u.id}>
-            <button onClick={() => onGo(u.id)} className="group flex w-full items-center gap-4 text-left sm:block">
+            <button onClick={() => onGo(paths.unit(u.id))} className="group flex w-full items-center gap-4 text-left sm:block">
               <span className="relative block w-28 shrink-0 overflow-hidden rounded-2xl sm:w-full">
-                <Cover
-                  text={u.titleKo}
-                  level={u.level}
-                  className="aspect-[3/2] w-full transition-transform duration-500 group-hover:scale-105"
-                />
+                <Cover text={u.titleKo} level={u.level} className="aspect-[3/2] w-full transition-transform duration-500 group-hover:scale-105" />
                 {ok && (
                   <span className="absolute right-2 top-2 grid h-7 w-7 place-items-center rounded-full bg-[#fff] text-[#12865a] shadow-lift">
                     <Check className="h-4 w-4" strokeWidth={3.5} aria-label="Đã hoàn thành" />

@@ -317,7 +317,6 @@
   {
    "id": "s2u19-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "피곤하면 오늘은 일찍 ___ 게 어때요?",
    "sentenceVi": "Nếu mệt thì hôm nay bạn tan làm sớm đi?",
@@ -333,7 +332,6 @@
   {
    "id": "s2u19-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "내일 면접을 봐요. 질문에 잘 ___ 모르겠어요.",
    "sentenceVi": "Ngày mai tôi phỏng vấn. Không biết tôi có trả lời tốt các câu hỏi không.",
@@ -349,7 +347,6 @@
   {
    "id": "s2u19-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "설거지는 제가 ___ 먼저 퇴근하세요.",
    "sentenceVi": "Bát đĩa tôi sẽ rửa, nên bạn cứ tan làm trước đi.",
@@ -365,7 +362,6 @@
   {
    "id": "s2u19-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -394,7 +390,6 @@
   {
    "id": "s2u19-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc thông báo tuyển người và trả lời câu hỏi.",
    "passage": "학교 앞 카페에서 아르바이트 학생을 모집합니다. 근무 시간은 토요일과 일요일 오전 아홉 시부터 오후 두 시까지입니다. 시급은 만 이천 원입니다. 경험이 없는 사람도 지원할 수 있습니다. 이력서를 이메일로 보내 주세요.",
    "passageVi": "Quán cà phê trước trường tuyển sinh viên làm thêm. Giờ làm là thứ Bảy và Chủ nhật, từ 9 giờ sáng đến 2 giờ chiều. Tiền công mỗi giờ 12.000 won. Người chưa có kinh nghiệm cũng có thể ứng tuyển. Vui lòng gửi sơ yếu lý lịch qua email.",
@@ -411,7 +406,6 @@
   {
    "id": "s2u19-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 세 달 전에 식당에서 아르바이트를 시작했어요. 처음에는 일이 너무 힘들어서 그만두고 싶었어요. 그런데 다른 직원들이 많이 도와줬어요. 이제는 일이 익숙해져서 재미있어요. 다음 달에도 이 식당에서 일할 거예요.",
    "passageVi": "Ba tháng trước tôi bắt đầu làm thêm ở quán ăn. Lúc đầu công việc vất vả quá nên muốn nghỉ việc. Nhưng các nhân viên khác đã giúp tôi nhiều. Bây giờ tôi đã quen việc nên thấy vui. Tháng sau tôi vẫn sẽ làm ở quán này.",
@@ -428,7 +422,6 @@
   {
    "id": "s2u19-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "오후에 비가 올 테니까 우산을 가져가세요.",
    "voice": "female",
@@ -443,7 +436,6 @@
   {
    "id": "s2u19-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu nói và chọn câu trả lời phù hợp.",
    "audio": "요즘 일이 너무 힘들어요. 어떻게 하면 좋을까요?",
    "voice": "male",
@@ -458,7 +450,6 @@
   {
    "id": "s2u19-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "제가 면접에 합격할 수 있을지 모르겠어요.",
    "voice": "female",
@@ -476,7 +467,6 @@
   {
    "id": "s2u19-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "제가 도와줄 테니까 걱정하지 마세요.",
    "voice": "male",

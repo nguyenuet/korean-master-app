@@ -1,6 +1,6 @@
 import { Check, X } from 'lucide-react';
-import type { GrammarPoint } from '../types';
-import { SpeakButton } from './SpeakButton';
+import type { GrammarPoint } from '../../types';
+import { SpeakButton } from '../ui/SpeakButton';
 
 export function GrammarTab({ grammar, unitId }: { grammar: GrammarPoint[]; unitId: string }) {
   const anchor = (i: number) => `${unitId}-g-${i}`;
@@ -27,7 +27,10 @@ export function GrammarTab({ grammar, unitId }: { grammar: GrammarPoint[]; unitI
           <h3 className="mt-8 text-lg font-bold">Cách chia</h3>
           <dl className="mt-3 overflow-hidden rounded-2xl border border-line">
             {g.rules.map((r, ri) => (
-              <div key={ri} className="grid gap-x-6 gap-y-1 border-line px-5 py-4 odd:bg-canvas sm:grid-cols-[minmax(0,4fr)_minmax(0,4fr)_minmax(0,5fr)] sm:items-baseline [&+&]:border-t">
+              <div
+                key={ri}
+                className="grid gap-x-6 gap-y-1 border-line px-5 py-4 odd:bg-canvas sm:grid-cols-[minmax(0,4fr)_minmax(0,4fr)_minmax(0,5fr)] sm:items-baseline [&+&]:border-t"
+              >
                 <dt className="text-[15px] text-ink-mute">{r.condition}</dt>
                 <dd className="font-ko text-[17px] font-bold text-accent-text">{r.form}</dd>
                 <dd className="font-ko text-[17px]">{r.sample}</dd>

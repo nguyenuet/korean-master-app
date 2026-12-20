@@ -320,7 +320,6 @@
   {
    "id": "s2u12-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "저는 보통 음악을 ___ 운동해요.",
    "sentenceVi": "Tôi thường vừa nghe nhạc vừa tập thể dục.",
@@ -336,7 +335,6 @@
   {
    "id": "s2u12-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "여기는 금연이에요. 담배를 ___.",
    "sentenceVi": "Đây là khu vực cấm hút thuốc. Không được hút thuốc.",
@@ -352,7 +350,6 @@
   {
    "id": "s2u12-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "가: 어제 어디에서 공부했어요? 나: 도서관___.",
    "sentenceVi": "A: Hôm qua bạn học ở đâu? B: Ở thư viện ạ.",
@@ -368,7 +365,6 @@
   {
    "id": "s2u12-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -397,7 +393,6 @@
   {
    "id": "s2u12-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc bảng hướng dẫn và trả lời câu hỏi.",
    "passage": "도서관 안내입니다. 도서관에서는 조용히 하세요. 음식을 먹으면 안 됩니다. 하지만 물은 마셔도 됩니다. 도서관은 월요일마다 쉽니다.",
    "passageVi": "Hướng dẫn của thư viện. Trong thư viện xin giữ yên lặng. Không được ăn. Nhưng uống nước thì được. Thư viện nghỉ vào mỗi thứ Hai.",
@@ -414,7 +409,6 @@
   {
    "id": "s2u12-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 지난 주말에 미술관에 갔어요. 사람이 많아서 줄을 서야 했어요. 안에서 사진을 찍고 싶었어요. 그런데 그 미술관에서는 사진을 찍으면 안 돼요. 그래서 나올 때 그림이 있는 엽서를 샀어요.",
    "passageVi": "Cuối tuần trước tôi đã đến bảo tàng mỹ thuật. Vì đông người nên tôi phải xếp hàng. Tôi muốn chụp ảnh ở bên trong. Nhưng ở bảo tàng đó không được chụp ảnh. Vì vậy lúc ra về tôi đã mua bưu thiếp in tranh.",
@@ -431,7 +425,6 @@
   {
    "id": "s2u12-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "건물 앞에 주차하면 안 돼요.",
    "voice": "male",
@@ -446,7 +439,6 @@
   {
    "id": "s2u12-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
    "audio": "저는 커피를 마실래요. 란 씨는요?",
    "voice": "male",
@@ -461,7 +453,6 @@
   {
    "id": "s2u12-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "걸으면서 휴대폰을 보면 안 돼요.",
    "voice": "male",
@@ -478,7 +469,6 @@
   {
    "id": "s2u12-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "공공장소에서 큰 소리로 떠들면 안 돼요.",
    "voice": "female",

@@ -317,7 +317,6 @@
   {
    "id": "s2u11-e1",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "저는 주말에 집에서 ___ 친구를 만나요.",
    "sentenceVi": "Cuối tuần tôi nghỉ ở nhà hoặc gặp bạn.",
@@ -333,7 +332,6 @@
   {
    "id": "s2u11-e2",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "지금 호텔에 전화를 ___. 조금 기다려 주세요.",
    "sentenceVi": "Bây giờ tôi đang gọi điện cho khách sạn. Xin đợi một chút.",
@@ -349,7 +347,6 @@
   {
    "id": "s2u11-e3",
    "type": "fill",
-   "skill": "reading",
    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
    "sentence": "저는 비행기를 ___ 적이 없어요. 이번이 처음이에요.",
    "sentenceVi": "Tôi chưa từng đi máy bay. Lần này là lần đầu.",
@@ -365,7 +362,6 @@
   {
    "id": "s2u11-e4",
    "type": "match",
-   "skill": "reading",
    "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.",
    "pairs": [
     {
@@ -394,7 +390,6 @@
   {
    "id": "s2u11-e5",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc đoạn văn và trả lời câu hỏi.",
    "passage": "저는 여행을 아주 좋아해요. 휴가 때 바다에 가거나 산에 가요. 하지만 해외여행을 간 적은 없어요. 그래서 내년에 한국에 가려고 해요. 지금 인터넷으로 비행기표를 찾고 있어요.",
    "passageVi": "Tôi rất thích đi du lịch. Vào kỳ nghỉ phép tôi đi biển hoặc đi núi. Nhưng tôi chưa từng đi du lịch nước ngoài. Vì thế năm sau tôi định đi Hàn Quốc. Bây giờ tôi đang tìm vé máy bay trên mạng.",
@@ -411,7 +406,6 @@
   {
    "id": "s2u11-e6",
    "type": "reading",
-   "skill": "reading",
    "prompt": "Đọc tin nhắn và trả lời câu hỏi.",
    "passage": "민수 씨, 저는 지금 부산에서 여행하고 있어요. 어제는 유명한 관광지를 구경하고 사진을 많이 찍었어요. 오늘은 비가 와서 숙소에서 쉬고 있어요. 내일은 시장에서 기념품을 살 거예요.",
    "passageVi": "Anh Minsu, tôi đang đi du lịch ở Busan. Hôm qua tôi đã tham quan điểm du lịch nổi tiếng và chụp nhiều ảnh. Hôm nay trời mưa nên tôi đang nghỉ ở chỗ trọ. Ngày mai tôi sẽ mua quà lưu niệm ở chợ.",
@@ -428,7 +422,6 @@
   {
    "id": "s2u11-e7",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe và chọn nghĩa đúng.",
    "audio": "제주도에 간 적은 있지만 부산에 간 적은 없어요.",
    "voice": "female",
@@ -443,7 +436,6 @@
   {
    "id": "s2u11-e8",
    "type": "listen-choice",
-   "skill": "listening",
    "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp.",
    "audio": "란 씨는 지금 뭐 하고 있어요?",
    "voice": "male",
@@ -458,7 +450,6 @@
   {
    "id": "s2u11-e9",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "관광객들이 공원에서 사진을 찍고 있어요.",
    "voice": "female",
@@ -475,7 +466,6 @@
   {
    "id": "s2u11-e10",
    "type": "listen-order",
-   "skill": "listening",
    "prompt": "Nghe và sắp xếp các từ theo đúng thứ tự.",
    "audio": "여행을 가면 호텔에 묵거나 친구 집에서 자요.",
    "voice": "male",

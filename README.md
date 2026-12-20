@@ -1,26 +1,110 @@
-# 🇰🇷 Korean Master – Ứng dụng luyện tiếng Hàn cho người Việt
+# 🇰🇷 Korean Master
 
-Ứng dụng web học tiếng Hàn theo lộ trình 6 cấp độ, mỗi cấp 20 bài. Đủ nội dung cả 120 bài. Bài 1–15 mỗi cấp theo đúng chủ đề, ngữ pháp và thứ tự trong bảng cấu trúc của *Tiếng Hàn tổng hợp dành cho người Việt Nam* 1–6 (Korea Foundation); bài 16–19 mở rộng từ *서울대 한국어* và *세종한국어*, bài 20 ôn tập; câu ví dụ, hội thoại và bài tập tự biên soạn. Mỗi bài là một file trong `src/data/units/`, kiểm tra bằng `node scripts/check-units.mjs`.
+Web học tiếng Hàn cho người Việt: 6 cấp độ, mỗi cấp 20 bài và một bài kiểm tra cuối cấp.
+Bản đang chạy: https://korean-master-app.pages.dev
 
-## ✨ Tính năng chính
-- **Lộ trình 6 cấp độ** (Sơ cấp 1–2, Trung cấp 3–4, Cao cấp 5–6), mỗi bài học gồm 4 tab:
-  1. **Từ vựng (Vocabulary):** Hangul, nghĩa tiếng Việt, phiên âm + lưu ý biến âm, câu ví dụ, che nghĩa để tự kiểm tra, chế độ **thẻ lật**.
-  2. **Ngữ pháp (Grammar):** Giải thích tiếng Việt dễ hiểu, công thức chia theo Patchim / nguyên âm `ㅏ/ㅗ`, lỗi thường gặp và ví dụ thực tế.
-  3. **Hội thoại mẫu (Dialogue):** Hội thoại Nam – Nữ, nghe từng câu hoặc nghe toàn bộ hội thoại, bật/tắt dịch tiếng Việt.
-  4. **Luyện tập (Practice – Nghe & Đọc):** Điền từ, nối cặp, đọc hiểu đoạn văn, nghe chọn đáp án, nghe sắp xếp câu – làm hết rồi nộp bài, sau đó xem đúng/sai và giải thích từng câu.
-- **Giao diện sáng/tối:** theo cài đặt của máy cho tới khi người học tự chọn bằng nút trên thanh đầu trang.
-- **Kiểm tra cuối cấp:** mỗi lần một đề 30 câu khác nhau, lấy từ cả 20 bài của cấp và đủ 5 dạng bài tập; đúng trên 80% (từ 25 câu) là đạt. Tải lại trang vẫn làm tiếp được.
-- **Bộ sưu tập:** lưu từ vựng và câu bài tập vào các bộ tự đặt tên, ôn bằng danh sách, thẻ lật hoặc làm bài; đồng bộ cùng tài khoản.
-- **Hệ thống âm thanh thời gian thực (Không lưu file `.mp3` tĩnh):**
-  - Cloudflare Pages Function `/api/tts` dùng Google Translate TTS (một giọng nữ; câu của nhân vật nam được hạ tông), dự phòng bằng `window.speechSynthesis`.
-  - Muốn có giọng nam/nữ thật (`ko-KR-InJoonNeural` / `ko-KR-SunHiNeural`): tạo tài nguyên Azure Speech (có gói miễn phí F0) rồi đặt hai secret `AZURE_SPEECH_KEY` và `AZURE_SPEECH_REGION` bằng `npx wrangler pages secret put <TÊN> --project-name=korean-master-app`.
-  - Hỗ trợ chuyển tốc độ **1.0x** và **0.75x (nghe chậm)** kèm hiệu ứng sóng âm.
-- **Dashboard, Streak 🔥 & Lưu trữ kép (LocalStorage + Cloudflare D1):**
-  - Lưu tức thì 0ms tại `localStorage`, đồng bộ đám mây qua `/api/progress` bằng **Tên học viên + Mã PIN 4 số**.
+## Tính năng
 
-## 🚀 Chạy ở máy cá nhân
+- **Bài học** gồm 4 phần: Từ vựng (danh sách, che nghĩa, thẻ lật), Ngữ pháp, Hội thoại nam/nữ, Luyện tập (10 câu: điền từ, nối cặp, đọc hiểu, nghe chọn đáp án, nghe xếp câu). Chấm một lần khi nộp, đúng từ 60% là hoàn thành.
+- **Kiểm tra cuối cấp:** mỗi lần một đề 30 câu, bài nào trong cấp cũng có câu hỏi. Đúng trên 80% là đạt. Làm dở thì lần sau làm tiếp.
+- **Bộ sưu tập:** lưu từ và câu bài tập vào các bộ tự đặt tên để ôn riêng.
+- **Chuỗi ngày học** xem theo từng năm, **giao diện sáng/tối**, tốc độ đọc 1.0x và 0.75x.
+- **Đồng bộ** giữa các máy bằng tên và mã PIN 4 số. Không có tài khoản thì mọi thứ vẫn lưu trên máy.
+
+## Chạy ở máy
+
+Cần Node 20.19 trở lên (hoặc 22.12 trở lên).
+
 ```bash
 npm install
-npm run build
-npx wrangler pages dev dist
+npm run dev        # http://localhost:5173, tự cập nhật khi sửa code
 ```
+
+Âm thanh và đồng bộ cần phần máy chủ, chạy thêm ở cửa sổ khác. Lần đầu tạo bảng cho cơ sở dữ liệu ở máy:
+
+```bash
+npx wrangler d1 execute korean-learning-db --local --file=./schema.sql
+npm run dev:api
+```
+
+| Lệnh | Việc |
+| --- | --- |
+| `npm run check` | Kiểm tra kiểu dữ liệu, 120 file bài học và test. Chạy trước khi commit |
+| `npm run format` | Định dạng code |
+| `npm run check:units -- s1-u6` | Chỉ kiểm tra một bài học |
+| `npm run deploy` | Kiểm tra, build rồi đưa lên Cloudflare Pages |
+| `npm run db:init` | Tạo các bảng còn thiếu trên cơ sở dữ liệu thật (chạy lại không mất dữ liệu) |
+
+## Cấu trúc
+
+```
+functions/api/        Máy chủ (Cloudflare Pages Functions)
+  progress.ts           đồng bộ tiến độ và bộ sưu tập với D1
+  tts.ts                đọc tiếng Hàn
+schema.sql            Các bảng của D1
+scripts/              Kiểm tra file bài học
+tests/                Test cho phần logic
+src/
+  App.tsx               khung trang, chọn trang theo địa chỉ
+  routes.ts             mọi địa chỉ trang: tạo và đọc
+  types.ts              kiểu dữ liệu của bài học và tiến độ
+  theme.ts              màu của 6 cấp độ
+  index.css             màu sáng/tối, kiểu dùng chung (btn-primary, field, icon-btn, seg...)
+  data/
+    curriculum.ts         tên, chủ đề, ngữ pháp của 120 bài
+    units/s1-u1.json      nội dung từng bài, chỉ tải khi mở bài
+  pages/                mỗi trang một file
+  components/
+    layout/               thanh bên, thanh đầu, tìm kiếm, đồng bộ
+    lesson/               Từ vựng, Thẻ lật, Ngữ pháp, Hội thoại
+    practice/             làm bài và chấm, dùng chung cho bài học, kiểm tra, bộ sưu tập
+    collections/          nút lưu và bảng chọn bộ
+    ui/                   các phần nhỏ dùng ở nhiều nơi
+  lib/                  hàm thuần: chấm điểm, ngày tháng, xáo trộn
+  services/             dữ liệu và trình duyệt: tiến độ, bộ sưu tập, đề thi, âm thanh, sáng/tối
+  shared/               dùng chung cho cả web và máy chủ
+```
+
+`lib` không phụ thuộc React hay trình duyệt; `services` giữ dữ liệu; `pages` và `components` chỉ hiển thị.
+
+## Muốn sửa gì thì vào đâu
+
+| Việc | Chỗ sửa |
+| --- | --- |
+| Sửa nội dung một bài | `src/data/units/s{cấp}-u{bài}.json`, rồi `npm run check:units` |
+| Đổi tên, thứ tự bài | `src/data/curriculum.ts` |
+| Đổi điểm đạt | `lessonPassed`, `examPassed` trong `src/lib/grading.ts` (kèm dòng chữ báo điểm ở `UnitPage.tsx`, `ExamPage.tsx`) |
+| Đổi số câu, tỉ lệ dạng bài của đề thi | `EXAM_SIZE`, `MIX` trong `src/services/exam.ts` (tổng của `MIX` phải bằng `EXAM_SIZE`) |
+| Thêm một dạng bài tập | `types.ts` → `lib/grading.ts` (cách chấm) → `practice/Question.tsx` (cách hiện) → `KIND`, `preview` trong `pages/CollectionPage.tsx` → `scripts/check-units.mjs`. Muốn có trong đề thi thì thêm vào `MIX` |
+| Thêm một trang | `routes.ts` → file mới trong `pages/` → `Page` trong `App.tsx` |
+| Đổi màu chung, màu bản tối | các biến ở đầu `src/index.css` |
+| Đổi màu một cấp độ | `src/theme.ts` |
+
+## Nội dung bài học
+
+Bài 1–15 mỗi cấp theo chủ đề, ngữ pháp và thứ tự trong bảng cấu trúc của *Tiếng Hàn tổng hợp dành cho người Việt Nam* 1–6; bài 16–19 mở rộng từ *세종한국어* và *서울대 한국어*; bài 20 ôn tập. **Câu ví dụ, hội thoại, bài tập tự biên soạn, không chép từ sách.**
+
+Mỗi bài có ít nhất 15 từ, 3 điểm ngữ pháp, hội thoại 8 câu và đúng 10 câu bài tập (3 điền từ, 1 nối cặp, 2 đọc hiểu, 2 nghe chọn, 2 nghe xếp câu). Bài tập chỉ dùng từ và ngữ pháp đã học. Lời giải thích không nhắc "đáp án A", "câu 2" vì đáp án được xáo trộn.
+
+Không đổi mã bài tập (`s1u3-e5`) và chữ Hàn của từ vựng nếu không cần: bộ sưu tập của người học tìm lại từ và câu bằng chính các mã đó.
+
+## Dữ liệu người học
+
+- Lưu ngay trong `localStorage` (các khóa bắt đầu bằng `km_`). Có tài khoản thì gửi lên `/api/progress` sau 1,5 giây.
+- Máy chủ **gộp** chứ không ghi đè: giữ điểm cao nhất, hợp các ngày học; với bộ sưu tập thì thay đổi sau cùng của từng mục thắng và bộ đã xóa thì không sống lại (`src/shared/collections.ts`).
+- Kết quả kiểm tra cuối cấp lưu cùng chỗ với bài học, mã `s1-exam`.
+
+## Âm thanh
+
+`/api/tts` dùng Google Translate TTS (một giọng nữ; câu của nhân vật nam được hạ tông trên trình duyệt). Không gọi được thì dùng giọng có sẵn của trình duyệt.
+
+Muốn có giọng nam và nữ thật: tạo Azure Speech (có gói miễn phí F0) rồi đặt hai secret, không cần sửa code:
+
+```bash
+npx wrangler pages secret put AZURE_SPEECH_KEY --project-name=korean-master-app
+npx wrangler pages secret put AZURE_SPEECH_REGION --project-name=korean-master-app
+```
+
+## Đưa lên web
+
+Đăng nhập một lần bằng `npx wrangler login`, sau đó chỉ cần `npm run deploy`. Nếu báo lỗi xác thực dù đã đăng nhập, kiểm tra biến môi trường `CLOUDFLARE_API_TOKEN`: biến này được ưu tiên hơn lần đăng nhập, token cũ thì phải bỏ đi. Đẩy code lên GitHub **không** tự đưa lên web.

@@ -36,7 +36,10 @@ export function cleanCollections(input: unknown): Collection[] {
     }
     out.push({
       id: c.id,
-      name: String(c.name ?? '').trim().slice(0, MAX_NAME) || 'Bộ sưu tập',
+      name:
+        String(c.name ?? '')
+          .trim()
+          .slice(0, MAX_NAME) || 'Bộ sưu tập',
       createdAt: stamp(c.createdAt),
       changedAt: stamp(c.changedAt),
       ...(c.deleted ? { deleted: true } : {}),
