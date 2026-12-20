@@ -179,5 +179,185 @@
       {"speaker": "A", "ko": "부품을 바꾸면 십만 원이 조금 [넘을 거예요].", "vi": "Nếu thay linh kiện thì hơn 100.000 won một chút."},
       {"speaker": "B", "ko": "네, 그럼 [최대한 빨리] 부탁드려요. 내일까지 [과제를] 내야 하거든요.", "vi": "Vâng, vậy nhờ anh làm nhanh nhất có thể. Mai tôi phải nộp bài rồi."}
     ]
+  },
+  {
+    "title": "Cách học tiếng Hàn",
+    "titleKo": "한국어 공부 방법",
+    "topic": "Học tập",
+    "speakers": {"A": {"name": "Minsu", "nameKo": "민수", "gender": "male"}, "B": {"name": "Lan", "nameKo": "란", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "란 씨는 한국어를 정말 [잘하시네요]. 얼마나 배웠어요?", "vi": "Lan nói tiếng Hàn giỏi thật. Chị học bao lâu rồi?"},
+      {"speaker": "B", "ko": "이제 [이 년쯤] 됐어요. 아직 [부족한 게] 많아요.", "vi": "Đến giờ khoảng hai năm. Tôi vẫn còn thiếu sót nhiều."},
+      {"speaker": "A", "ko": "어떻게 [공부했길래] 그렇게 발음이 좋아요?", "vi": "Chị học thế nào mà phát âm hay vậy?"},
+      {"speaker": "B", "ko": "드라마를 보면서 배우들의 말을 [따라 했어요].", "vi": "Tôi vừa xem phim vừa nói theo diễn viên."},
+      {"speaker": "A", "ko": "단어는 [어떻게 외워요]?", "vi": "Còn từ vựng thì chị học thuộc kiểu gì?"},
+      {"speaker": "B", "ko": "새 단어를 [배울 때마다] 그 단어로 문장을 만들어 봐요.", "vi": "Mỗi khi học từ mới, tôi thử đặt câu với từ đó."},
+      {"speaker": "A", "ko": "저는 외워도 [금방 잊어버리는데] 좋은 방법이네요.", "vi": "Tôi học thuộc xong quên ngay, cách đó hay đấy."},
+      {"speaker": "B", "ko": "[한꺼번에] 많이 하는 것보다 매일 [조금씩] 하는 게 좋아요.", "vi": "Học mỗi ngày một ít tốt hơn học dồn một lúc."},
+      {"speaker": "A", "ko": "저도 요즘 영어를 공부하는데 그렇게 [해 봐야겠어요].", "vi": "Dạo này tôi cũng học tiếng Anh, tôi phải thử làm vậy mới được."},
+      {"speaker": "B", "ko": "틀려도 괜찮으니까 [자신 있게] 말해 보세요.", "vi": "Sai cũng không sao nên anh cứ tự tin nói đi."}
+    ]
+  },
+  {
+    "title": "Đi khám răng",
+    "titleKo": "치과에서",
+    "topic": "Sức khỏe",
+    "speakers": {"A": {"name": "Bác sĩ", "nameKo": "의사", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "어느 쪽 [이가] 아프세요?", "vi": "Anh đau răng bên nào?"},
+      {"speaker": "B", "ko": "[오른쪽] 위에 있는 이가 아파요.", "vi": "Răng hàm trên bên phải ạ."},
+      {"speaker": "A", "ko": "[언제부터] 아프셨어요?", "vi": "Anh đau từ khi nào?"},
+      {"speaker": "B", "ko": "며칠 됐는데 어젯밤에는 아파서 [한숨도 못 잤어요].", "vi": "Mấy ngày rồi, đêm qua đau quá tôi không chợp mắt được."},
+      {"speaker": "A", "ko": "어디 봅시다. 이가 [많이 썩었네요].", "vi": "Để tôi xem. Răng sâu nhiều rồi."},
+      {"speaker": "B", "ko": "그럼 이를 [뽑아야] 하나요?", "vi": "Vậy phải nhổ ạ?"},
+      {"speaker": "A", "ko": "아니요, [치료하면] 괜찮아질 거예요. 그런데 [몇 번 더] 오셔야 해요.", "vi": "Không, chữa thì sẽ ổn. Nhưng anh phải đến thêm vài lần nữa."},
+      {"speaker": "B", "ko": "치료할 때 [많이 아플까요]?", "vi": "Lúc chữa có đau lắm không ạ?"},
+      {"speaker": "A", "ko": "마취를 하니까 [걱정하지 않으셔도] 돼요.", "vi": "Có gây tê nên anh không cần lo."},
+      {"speaker": "B", "ko": "다행이네요. 앞으로는 [이를 잘] 닦아야겠어요.", "vi": "May quá. Từ giờ tôi phải đánh răng cẩn thận hơn."}
+    ]
+  },
+  {
+    "title": "Mua hàng trên mạng",
+    "titleKo": "인터넷 쇼핑",
+    "topic": "Công nghệ",
+    "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "남 씨, 이 [가방] 어디서 샀어요?", "vi": "Nam ơi, cái túi này cậu mua ở đâu thế?"},
+      {"speaker": "B", "ko": "인터넷으로 샀어요. [가게에서 사는 것보다] 훨씬 싸더라고요.", "vi": "Mình mua trên mạng. Rẻ hơn mua ở cửa hàng nhiều."},
+      {"speaker": "A", "ko": "저는 물건을 [직접 보지 않고] 사는 게 좀 걱정돼요.", "vi": "Mình hơi lo khi mua đồ mà không xem tận mắt."},
+      {"speaker": "B", "ko": "그래서 저는 먼저 다른 사람들이 쓴 [후기를 읽어 봐요].", "vi": "Vì thế mình đọc đánh giá của người khác trước."},
+      {"speaker": "A", "ko": "물건이 [마음에 안 들면] 어떻게 해요?", "vi": "Nếu không ưng hàng thì làm sao?"},
+      {"speaker": "B", "ko": "일주일 안에 [돌려보내면] 돼요.", "vi": "Trả lại trong vòng một tuần là được."},
+      {"speaker": "A", "ko": "배송은 [오래 걸려요]?", "vi": "Giao hàng có lâu không?"},
+      {"speaker": "B", "ko": "아니요, 저녁에 [주문하면] 다음 날 아침에 [도착하기도] 해요.", "vi": "Không, có khi tối đặt thì sáng hôm sau đã đến."},
+      {"speaker": "A", "ko": "정말 빠르네요. 저도 [한번 해 볼게요].", "vi": "Nhanh thật. Mình cũng sẽ thử một lần."},
+      {"speaker": "B", "ko": "네, 그런데 너무 편해서 돈을 [많이 쓰게 돼요]. 조심하세요.", "vi": "Ừ, nhưng tiện quá nên dễ tiêu nhiều tiền đấy. Cẩn thận nhé."}
+    ]
+  },
+  {
+    "title": "Tết Trung thu",
+    "titleKo": "추석 이야기",
+    "topic": "Văn hóa",
+    "speakers": {"A": {"name": "Nam", "nameKo": "남", "gender": "male"}, "B": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "다음 주가 [추석이지요]? 한국 사람들은 추석에 뭘 해요?", "vi": "Tuần sau là Chuseok nhỉ? Người Hàn làm gì vào dịp đó?"},
+      {"speaker": "B", "ko": "[가족들이 모여서] 음식을 만들고 조상님께 인사를 드려요.", "vi": "Cả gia đình tụ họp, nấu ăn và cúng tổ tiên."},
+      {"speaker": "A", "ko": "지영 씨도 [고향에 내려가요]?", "vi": "Jiyeong cũng về quê à?"},
+      {"speaker": "B", "ko": "네, 그런데 길이 많이 [막힐까 봐] 기차표를 미리 샀어요.", "vi": "Ừ, mà sợ tắc đường nên mình mua vé tàu trước rồi."},
+      {"speaker": "A", "ko": "추석에는 [특별히 먹는] 음식이 있어요?", "vi": "Chuseok có món gì đặc biệt không?"},
+      {"speaker": "B", "ko": "송편이라는 [떡을 먹어요]. 온 가족이 [둘러앉아서] 같이 만들어요.", "vi": "Có bánh songpyeon. Cả nhà ngồi quây quần cùng làm."},
+      {"speaker": "A", "ko": "재미있겠네요. 베트남에도 [비슷한 명절이] 있어요.", "vi": "Chắc vui lắm. Việt Nam cũng có ngày lễ giống vậy."},
+      {"speaker": "B", "ko": "정말요? 베트남에서는 [어떻게 보내요]?", "vi": "Thật à? Ở Việt Nam mọi người đón thế nào?"},
+      {"speaker": "A", "ko": "아이들이 [등을 들고] 놀러 다녀요. 달 모양 [과자도] 먹고요.", "vi": "Trẻ con cầm đèn đi chơi. Và ăn bánh hình mặt trăng nữa."},
+      {"speaker": "B", "ko": "예쁘겠어요. [언젠가] 꼭 보고 싶네요.", "vi": "Chắc đẹp lắm. Một ngày nào đó mình rất muốn xem."}
+    ]
+  },
+  {
+    "title": "Ở tiệm tóc",
+    "titleKo": "미용실에서",
+    "topic": "Dịch vụ",
+    "speakers": {"A": {"name": "Thợ làm tóc", "nameKo": "미용사", "gender": "male"}, "B": {"name": "Lan", "nameKo": "란", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "머리를 [어떻게 해] 드릴까요?", "vi": "Chị muốn làm tóc thế nào ạ?"},
+      {"speaker": "B", "ko": "날씨가 더워서 [짧게 자르고] 싶어요.", "vi": "Trời nóng nên tôi muốn cắt ngắn."},
+      {"speaker": "A", "ko": "이 사진처럼 [어깨까지] 자르면 어떨까요?", "vi": "Cắt đến vai như ảnh này thì sao ạ?"},
+      {"speaker": "B", "ko": "좋네요. 그런데 [앞머리는] 자르지 마세요.", "vi": "Đẹp đấy. Nhưng đừng cắt tóc mái nhé."},
+      {"speaker": "A", "ko": "네, 알겠습니다. 염색은 [안 하세요]?", "vi": "Vâng ạ. Chị không nhuộm ạ?"},
+      {"speaker": "B", "ko": "하고 싶은데 머리가 [상할까 봐] 걱정이에요.", "vi": "Tôi muốn nhưng sợ hỏng tóc."},
+      {"speaker": "A", "ko": "좋은 약을 쓰니까 [괜찮을 거예요]. [밝은] 갈색이 잘 어울리실 것 같아요.", "vi": "Chúng tôi dùng thuốc tốt nên không sao đâu. Tôi nghĩ màu nâu sáng hợp với chị."},
+      {"speaker": "B", "ko": "음, 그럼 이번에는 자르기만 하고 [염색은 다음에] 할게요.", "vi": "Vậy lần này tôi chỉ cắt thôi, nhuộm để lần sau."},
+      {"speaker": "A", "ko": "네, 그럼 먼저 [머리를 감겨] 드리겠습니다. 이쪽으로 오세요.", "vi": "Vâng, vậy tôi gội đầu cho chị trước. Mời chị sang đây."},
+      {"speaker": "B", "ko": "네, [예쁘게] 잘라 주세요.", "vi": "Vâng, cắt đẹp giúp tôi nhé."}
+    ]
+  },
+  {
+    "title": "Mở tài khoản ngân hàng",
+    "titleKo": "은행에서 통장 만들기",
+    "topic": "Tài chính",
+    "speakers": {"A": {"name": "Nhân viên", "nameKo": "직원", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "[번호표를] 보여 주시겠어요? 어떤 일로 오셨어요?", "vi": "Cho tôi xem phiếu số ạ. Anh đến có việc gì ạ?"},
+      {"speaker": "B", "ko": "통장을 [새로 만들려고] 하는데요.", "vi": "Tôi muốn mở một tài khoản mới."},
+      {"speaker": "A", "ko": "신분증을 [가지고 오셨어요]?", "vi": "Anh có mang giấy tờ tùy thân không ạ?"},
+      {"speaker": "B", "ko": "네, [외국인 등록증] 여기 있습니다.", "vi": "Có, thẻ đăng ký người nước ngoài đây ạ."},
+      {"speaker": "A", "ko": "이 신청서에 이름하고 [연락처를 써] 주세요.", "vi": "Anh ghi tên và số liên lạc vào đơn này ạ."},
+      {"speaker": "B", "ko": "다 썼어요. [카드도 같이] 만들 수 있어요?", "vi": "Tôi viết xong rồi. Làm thẻ luôn được không?"},
+      {"speaker": "A", "ko": "네, [바로] 만들어 드릴게요. 비밀번호 [네 자리를] 눌러 주세요.", "vi": "Vâng, tôi làm ngay ạ. Anh bấm mật khẩu bốn số."},
+      {"speaker": "B", "ko": "휴대폰으로도 돈을 [보낼 수 있지요]?", "vi": "Chuyển tiền bằng điện thoại cũng được chứ ạ?"},
+      {"speaker": "A", "ko": "네, [앱을 설치하시면] 언제든지 보내실 수 있어요.", "vi": "Vâng, anh cài ứng dụng thì lúc nào cũng chuyển được."},
+      {"speaker": "B", "ko": "친절하게 [설명해 주셔서] 감사합니다.", "vi": "Cảm ơn chị đã giải thích tận tình."}
+    ]
+  },
+  {
+    "title": "Xin nghỉ phép",
+    "titleKo": "휴가 신청",
+    "topic": "Công việc",
+    "speakers": {"A": {"name": "Nhân viên", "nameKo": "직원", "gender": "female"}, "B": {"name": "Trưởng nhóm", "nameKo": "팀장", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "팀장님, 잠깐 [시간 있으세요]?", "vi": "Trưởng nhóm, anh có rảnh một chút không ạ?"},
+      {"speaker": "B", "ko": "네, [무슨 일이에요]?", "vi": "Có, chuyện gì vậy?"},
+      {"speaker": "A", "ko": "다음 주 금요일에 [휴가를 쓰고] 싶은데요.", "vi": "Em muốn xin nghỉ phép vào thứ Sáu tuần sau ạ."},
+      {"speaker": "B", "ko": "금요일이요? 그날 [중요한 회의가] 있지 않아요?", "vi": "Thứ Sáu à? Hôm đó chẳng phải có cuộc họp quan trọng sao?"},
+      {"speaker": "A", "ko": "네, 그래서 회의 자료는 [미리 준비해] 놓겠습니다.", "vi": "Vâng, nên em sẽ chuẩn bị sẵn tài liệu họp ạ."},
+      {"speaker": "B", "ko": "발표는 [누가 대신] 할 수 있어요?", "vi": "Ai có thể thuyết trình thay?"},
+      {"speaker": "A", "ko": "김 대리님께 [부탁드렸더니] 해 주신다고 하셨습니다.", "vi": "Em đã nhờ anh Kim và anh ấy nhận lời rồi ạ."},
+      {"speaker": "B", "ko": "그럼 문제없겠네요. [어디 가요]?", "vi": "Vậy thì không vấn đề gì. Em đi đâu à?"},
+      {"speaker": "A", "ko": "동생이 [결혼하거든요]. 그래서 고향에 [다녀오려고요].", "vi": "Em của em cưới ạ. Nên em định về quê."},
+      {"speaker": "B", "ko": "아, 축하해요. [걱정하지 말고] 잘 다녀와요.", "vi": "Ồ, chúc mừng nhé. Đừng lo gì cả, em đi vui vẻ."}
+    ]
+  },
+  {
+    "title": "Con mèo bị ốm",
+    "titleKo": "아픈 고양이",
+    "topic": "Thú cưng",
+    "speakers": {"A": {"name": "Bác sĩ thú y", "nameKo": "수의사", "gender": "male"}, "B": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "고양이가 [어디가] 안 좋아요?", "vi": "Mèo bị làm sao ạ?"},
+      {"speaker": "B", "ko": "이틀 전부터 [밥을 안 먹고] 잠만 자요.", "vi": "Hai hôm nay nó không ăn, chỉ ngủ thôi."},
+      {"speaker": "A", "ko": "[토하지는] 않았어요?", "vi": "Nó có nôn không?"},
+      {"speaker": "B", "ko": "어제 [두 번이나] 토했어요.", "vi": "Có, hôm qua nôn tận hai lần."},
+      {"speaker": "A", "ko": "혹시 [이상한 걸] 먹었어요?", "vi": "Nó có ăn phải thứ gì lạ không?"},
+      {"speaker": "B", "ko": "잘 모르겠어요. 제가 집에 [없는 동안] 뭘 먹었을지도 몰라요.", "vi": "Tôi không rõ. Có thể nó ăn gì đó lúc tôi vắng nhà."},
+      {"speaker": "A", "ko": "우선 [사진을 찍어] 봐야겠어요. 조금만 [기다려 주세요].", "vi": "Trước tiên phải chụp phim xem đã. Chị đợi một chút."},
+      {"speaker": "B", "ko": "선생님, 사진은 어때요? [많이 심각한가요]?", "vi": "Bác sĩ ơi, phim chụp thế nào ạ? Có nghiêm trọng lắm không?"},
+      {"speaker": "A", "ko": "큰 문제는 없는 것 같아요. [주사를 맞으면] 곧 좋아질 거예요.", "vi": "Có vẻ không có vấn đề lớn. Tiêm xong sẽ sớm khỏe lại."},
+      {"speaker": "B", "ko": "휴, 정말 [다행이에요]. 너무 놀랐거든요.", "vi": "Ôi, may quá. Tôi sợ lắm."}
+    ]
+  },
+  {
+    "title": "Mua vé hòa nhạc",
+    "titleKo": "콘서트 표 구하기",
+    "topic": "Giải trí",
+    "speakers": {"A": {"name": "Lan", "nameKo": "란", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "민수 씨, 콘서트 표를 [구했어요]?", "vi": "Minsu, anh mua được vé hòa nhạc chưa?"},
+      {"speaker": "B", "ko": "아니요, [오 분 만에] 다 팔렸어요.", "vi": "Chưa, năm phút là bán hết sạch."},
+      {"speaker": "A", "ko": "정말요? 그 가수가 [그렇게 인기가] 많아요?", "vi": "Thật à? Ca sĩ đó nổi đến vậy sao?"},
+      {"speaker": "B", "ko": "네, 요즘 노래가 [나올 때마다] 일 위를 해요.", "vi": "Ừ, dạo này ra bài nào cũng đứng nhất."},
+      {"speaker": "A", "ko": "[아쉽겠어요]. 오래 기다렸잖아요.", "vi": "Chắc anh tiếc lắm. Anh đợi lâu thế mà."},
+      {"speaker": "B", "ko": "그런데 친구가 [못 가게 돼서] 표를 한 장 [양보해 주겠대요].", "vi": "Nhưng bạn tôi không đi được nữa nên bảo nhường tôi một vé."},
+      {"speaker": "A", "ko": "와, [운이 좋네요]. 공연은 언제예요?", "vi": "Ồ, may thật. Buổi diễn khi nào thế?"},
+      {"speaker": "B", "ko": "이번 주 토요일 [저녁이에요]. 벌써부터 [가슴이 뛰어요].", "vi": "Tối thứ Bảy tuần này. Giờ tim tôi đã đập rộn lên rồi."},
+      {"speaker": "A", "ko": "사진 많이 [찍어 오세요]. 저도 그 공연이 궁금하거든요.", "vi": "Chụp nhiều ảnh về nhé. Tôi cũng tò mò về buổi diễn đó mà."},
+      {"speaker": "B", "ko": "다음에는 [꼭 같이] 가요.", "vi": "Lần sau nhất định mình đi cùng nhau."}
+    ]
+  },
+  {
+    "title": "Điều hòa bị hỏng",
+    "titleKo": "고장 난 에어컨",
+    "topic": "Nhà ở",
+    "speakers": {"A": {"name": "Nam", "nameKo": "남", "gender": "male"}, "B": {"name": "Chủ nhà", "nameKo": "집주인", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "여보세요? [삼백이 호에] 사는 남인데요.", "vi": "A lô? Cháu là Nam ở phòng 302 ạ."},
+      {"speaker": "B", "ko": "네, 안녕하세요. 무슨 일로 [전화했어요]?", "vi": "Chào cháu. Cháu gọi có việc gì thế?"},
+      {"speaker": "A", "ko": "에어컨이 [고장 난 것] 같아요. 켜도 [시원한 바람이] 안 나와요.", "vi": "Hình như điều hòa hỏng rồi ạ. Bật lên mà không ra gió mát."},
+      {"speaker": "B", "ko": "언제부터 [그랬어요]?", "vi": "Bị thế từ bao giờ?"},
+      {"speaker": "A", "ko": "어제 저녁부터요. 밤에 [더워서] 잠을 못 잤어요.", "vi": "Từ tối qua ạ. Đêm nóng quá cháu không ngủ được."},
+      {"speaker": "B", "ko": "[고생했겠네요]. 제가 수리 기사를 [보내 줄게요].", "vi": "Chắc cháu khổ lắm. Cô sẽ cho thợ sửa đến."},
+      {"speaker": "A", "ko": "감사합니다. 오늘 [올 수 있을까요]?", "vi": "Cháu cảm ơn cô. Hôm nay họ đến được không ạ?"},
+      {"speaker": "B", "ko": "물어보고 바로 [연락할게요]. 몇 시에 [집에 있어요]?", "vi": "Cô hỏi rồi báo cháu ngay. Mấy giờ cháu có nhà?"},
+      {"speaker": "A", "ko": "오후 네 시 이후에는 [계속 있을] 거예요.", "vi": "Sau 4 giờ chiều cháu sẽ ở nhà suốt ạ."},
+      {"speaker": "B", "ko": "알겠어요. 수리비는 [제가 낼 테니까] 걱정하지 마세요.", "vi": "Cô biết rồi. Tiền sửa cô sẽ trả nên cháu đừng lo."}
+    ]
   }
 ]
