@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import { hangulQuiz } from '../src/data/hangul';
-import { answerReview, dueKeys } from '../src/services/reviews';
+import { answerReview, dueKeys, restoreReview } from '../src/services/reviews';
 import { cleanReviews, mergeReviews, type Review } from '../src/shared/reviews';
 
 const today = '2026-12-20';
@@ -24,6 +24,14 @@ test('each time a word is remembered the gap grows, forgetting starts over', () 
     '2027-04-19',
   ]);
   expect(answerReview(r, false, today, 5000)).toEqual([0, '2026-12-21', 5000]);
+});
+
+test('an answer taken back wins over that answer on every device', () => {
+  const before: Review = [3, today, 10];
+  const answered = answerReview(before, false, today, 5000);
+  const back = restoreReview(before, answered, 4000); // even if the clock went back
+  expect(back.slice(0, 2)).toEqual([3, today]);
+  expect(mergeReviews({ k: answered }, { k: back })).toEqual({ k: back });
 });
 
 test('a word is due from its day on', () => {

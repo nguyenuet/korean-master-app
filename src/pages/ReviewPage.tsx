@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Undo2 } from 'lucide-react';
 import { Loading } from '../components/ui/Loading';
 import { AudioSpeed, SpeakButton } from '../components/ui/SpeakButton';
 import { SwipeCard } from '../components/ui/SwipeCard';
 import { paths } from '../routes';
 import { findWords, sourceOfWord, unitIdOf, type SavedWord } from '../services/collections';
 import { progressStore, useProgress } from '../services/progress';
-import { dueKeys, nextSession, saveAnswer } from '../services/reviews';
+import { dueKeys, nextSession, saveAnswer, undoAnswer } from '../services/reviews';
+import type { Review } from '../shared/reviews';
 import { useUnits } from '../services/useUnits';
 
 /** Recall a word before turning it over; forgotten words come back until each was remembered once */
@@ -48,12 +49,16 @@ export function ReviewPage({ onGo }: { onGo: (to: string) => void }) {
   return <Session key={keys.join()} words={words} left={due} onMore={() => setKeys(nextSession(progress.reviews))} onHome={() => onGo(paths.home)} />;
 }
 
+/** What the session looked like before an answer; `review` only if that answer changed the calendar */
+type Before = { queue: SavedWord[]; missed: Set<string>; review?: Review };
+
 function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: number; onMore: () => void; onHome: () => void }) {
   const [queue, setQueue] = useState(words);
   const [missed, setMissed] = useState<Set<string>>(new Set());
   /** ask: the word alone; open: turned over; learn: marked as forgotten, the answer stays until the learner goes on */
   const [phase, setPhase] = useState<'ask' | 'open' | 'learn'>('ask');
   const [turn, setTurn] = useState(0);
+  const [history, setHistory] = useState<Before[]>([]);
   const current = queue[0];
 
   const next = (remembered: boolean) => {
@@ -67,16 +72,31 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
   const answer = (remembered: boolean) => {
     if (phase === 'learn') return next(false);
     // Only the first answer counts for the calendar
-    if (!missed.has(current.key)) saveAnswer(current.key, remembered);
+    const counts = !missed.has(current.key);
+    setHistory((h) => [...h, { queue, missed, review: counts ? progressStore.get().progress.reviews[current.key] : undefined }]);
+    if (counts) saveAnswer(current.key, remembered);
     if (!remembered) setMissed((m) => new Set(m).add(current.key));
     if (!remembered && phase === 'ask') setPhase('learn');
     else next(remembered);
   };
 
+  const undo = () => {
+    const before = history[history.length - 1];
+    if (!before) return;
+    if (before.review) undoAnswer(before.queue[0].key, before.review);
+    setQueue(before.queue);
+    setMissed(before.missed);
+    setHistory((h) => h.slice(0, -1));
+    setPhase('ask');
+    setTurn((t) => t + 1);
+  };
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!current || e.ctrlKey || e.metaKey || e.altKey || (e.target as HTMLElement).closest('input, [role=dialog]')) return;
-      if (e.key === ' ' || e.key === 'Enter') {
+      if (e.ctrlKey || e.metaKey || e.altKey || (e.target as HTMLElement).closest('input, [role=dialog]')) return;
+      if (e.key === 'Backspace') undo();
+      else if (!current || (e.target as HTMLElement).closest('[data-undo]')) return;
+      else if (e.key === ' ' || e.key === 'Enter') {
         if (phase === 'ask') setPhase('open');
         else if (phase === 'learn') next(false);
       } else if (e.key === 'ArrowLeft' || e.key === '1') answer(false);
@@ -105,6 +125,9 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
             Về trang chủ
           </button>
         </div>
+        <button onClick={undo} className="mt-4 inline-flex min-h-[44px] items-center gap-2 px-3 text-[15px] font-semibold text-ink-soft">
+          <Undo2 className="h-[18px] w-[18px]" /> Quay lại từ trước
+        </button>
       </div>
     );
   }
@@ -135,7 +158,7 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
         labels={phase === 'learn' ? { left: 'Tiếp', right: 'Tiếp' } : { left: 'Chưa nhớ', right: 'Nhớ' }}
         staysOn={phase === 'ask' ? 'left' : undefined}
         onSwipe={(side) => answer(side === 'right')}
-        onTap={() => phase === 'ask' && setPhase('open')}
+        onTap={() => (phase === 'ask' ? setPhase('open') : phase === 'learn' && next(false))}
       >
         {fromVi && !open ? (
           <p className="text-3xl font-extrabold sm:text-4xl">{v.vi}</p>
@@ -159,21 +182,28 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
         {!open && <button className="mt-8 min-h-[44px] px-4 text-[15px] font-semibold text-accent-text">Xem đáp án</button>}
       </SwipeCard>
 
-      <div className="sticky bottom-0 mt-4 bg-surface py-3">
-        {phase === 'learn' ? (
-          <button onClick={() => next(false)} className="btn-primary min-h-[56px] w-full text-base">
-            Tiếp <ArrowRight className="h-5 w-5" />
-          </button>
-        ) : (
-          <div className="grid grid-cols-2 gap-3">
-            <button onClick={() => answer(false)} className="btn-quiet min-h-[56px] text-base">
+      {/* The card is the control; the two sides only say which way is which */}
+      <div className="mt-4 grid grid-cols-[1fr_auto_1fr] items-center py-2 text-[15px] font-semibold text-ink-mute">
+        <span className="flex items-center gap-2">
+          {phase !== 'learn' && (
+            <>
               <ArrowLeft className="h-5 w-5" /> Chưa nhớ
-            </button>
-            <button onClick={() => answer(true)} className="btn-primary min-h-[56px] text-base">
-              Nhớ <ArrowRight className="h-5 w-5" />
-            </button>
-          </div>
-        )}
+            </>
+          )}
+        </span>
+        <button
+          data-undo
+          onClick={undo}
+          disabled={!history.length}
+          aria-label="Quay lại từ trước"
+          title="Quay lại từ trước"
+          className="grid h-14 w-14 place-items-center rounded-full bg-raised text-ink ring-1 ring-line transition-opacity hover:bg-canvas disabled:opacity-30"
+        >
+          <Undo2 className="h-6 w-6" />
+        </button>
+        <span className="flex items-center justify-end gap-2">
+          {phase === 'learn' ? 'Tiếp' : 'Nhớ'} <ArrowRight className="h-5 w-5" />
+        </span>
       </div>
     </div>
   );

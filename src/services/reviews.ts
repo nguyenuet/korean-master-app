@@ -26,6 +26,12 @@ export function answerReview([step, , at]: Review, remembered: boolean, today = 
 export const saveAnswer = (key: string, remembered: boolean) =>
   progressStore.updateReviews((all) => (all[key] ? { ...all, [key]: answerReview(all[key], remembered) } : all));
 
+/** Take an answer back: as it was before, but newer than the answer so other devices follow */
+export const restoreReview = ([step, due]: Review, [, , at]: Review, now = Date.now()): Review => [step, due, Math.max(now, at + 1)];
+
+export const undoAnswer = (key: string, before: Review) =>
+  progressStore.updateReviews((all) => (all[key] ? { ...all, [key]: restoreReview(before, all[key]) } : all));
+
 /** Words of every lesson whose exercises were handed in join the review. Runs once, in App. */
 export function useEnrollWords() {
   const { progress } = useProgress();
