@@ -1,11 +1,15 @@
 import { LEVELS, OUTLINES } from '../data/curriculum';
+import { stageOf, topicName } from '../data/topics';
+import { SET_ID } from '../data/words';
 import { MAX_NAME, type Collection } from '../shared/collections';
-import type { Exercise, Unit, UnitOutline, Vocab } from '../types';
+import type { Exercise, UnitOutline, Vocab } from '../types';
 import { progressStore, useProgress } from './progress';
+import type { Source } from './useUnits';
 
 // ---------------- Item keys ----------------
-// v:s1-u3:학교   a word of a lesson
-// e:s1u3-e5      a question of a lesson
+// v:s1-u3:학교        a word of a lesson
+// v:t1-travel-2:버스  a word of a topic
+// e:s1u3-e5           a question of a lesson
 
 export const vocabKey = (unitId: string, ko: string) => `v:${unitId}:${ko}`;
 export const exerciseKey = (exerciseId: string) => `e:${exerciseId}`;
@@ -20,8 +24,10 @@ export const outlineOf = (key: string): UnitOutline | undefined => OUTLINES.get(
 /** "Bài 3: Trường học" */
 const lessonName = (u?: UnitOutline) => (u ? `Bài ${u.number}: ${u.title}` : '');
 export const sourceOf = (exerciseId: string) => lessonName(outlineOf(exerciseKey(exerciseId)));
-/** "Sơ cấp 1, bài 3" */
+/** "Sơ cấp 1, bài 3" or "Sơ cấp, Ăn uống" */
 export const sourceOfWord = (key: string) => {
+  const [, stage, topic] = unitIdOf(key).match(SET_ID) ?? [];
+  if (stage) return `${stageOf(+stage).name}, ${topicName(topic)}`;
   const u = outlineOf(key);
   return u ? `${LEVELS[u.level - 1].name}, bài ${u.number}` : '';
 };
@@ -40,12 +46,12 @@ export const keysOf = (c: Collection) =>
     .sort((a, b) => a[1] - b[1])
     .map(([key]) => key);
 
-export function findWords(keys: string[], units: Unit[]): SavedWord[] {
+export function findWords(keys: string[], units: Source[]): SavedWord[] {
   const all = new Map(units.flatMap((u) => u.vocab.map((v) => [vocabKey(u.id, v.ko), v] as const)));
   return keys.flatMap((key) => (all.has(key) ? [{ key, vocab: all.get(key)! }] : []));
 }
 
-export function findExercises(keys: string[], units: Unit[]): Exercise[] {
+export function findExercises(keys: string[], units: Source[]): Exercise[] {
   const all = new Map(units.flatMap((u) => u.exercises.map((e) => [exerciseKey(e.id), e] as const)));
   return keys.flatMap((key) => all.get(key) ?? []);
 }

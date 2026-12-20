@@ -10,7 +10,7 @@ import { shuffleRandom } from '../lib/shuffle';
 import { paths } from '../routes';
 import { collections, exerciseKey, findExercises, findWords, isWord, keysOf, outlineOf, unitIdOf } from '../services/collections';
 import { progressStore } from '../services/progress';
-import { useUnits } from '../services/useUnits';
+import { useSources } from '../services/useUnits';
 import { MAX_NAME, type Collection } from '../shared/collections';
 import type { Exercise } from '../types';
 
@@ -36,7 +36,7 @@ function preview(e: Exercise): string {
 
 export function CollectionPage({ collection, onGo }: { collection: Collection; onGo: (to: string) => void }) {
   const keys = keysOf(collection);
-  const { units, failed } = useUnits(keys.map(unitIdOf));
+  const { units, failed } = useSources(keys.map(unitIdOf));
   const wordKeys = keys.filter(isWord);
   const questionKeys = keys.filter((k) => !isWord(k));
   const [tab, setTab] = useState<'words' | 'questions'>(wordKeys.length || !questionKeys.length ? 'words' : 'questions');

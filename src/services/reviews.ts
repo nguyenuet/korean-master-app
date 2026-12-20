@@ -1,10 +1,12 @@
 import { useEffect } from 'react';
-import { loadUnit, OUTLINES } from '../data/curriculum';
+import { OUTLINES } from '../data/curriculum';
+import { SET_ID } from '../data/words';
 import { addDays, dayOf } from '../lib/dates';
 import { shuffleRandom } from '../lib/shuffle';
 import { GAPS, type Review, type Reviews } from '../shared/reviews';
-import { vocabKey } from './collections';
+import { unitIdOf, vocabKey } from './collections';
 import { progressStore, useProgress } from './progress';
+import { loadSource, type Source } from './useUnits';
 
 /** Words in one go */
 export const SESSION = 20;
@@ -32,24 +34,35 @@ export const restoreReview = ([step, due]: Review, [, , at]: Review, now = Date.
 export const undoAnswer = (key: string, before: Review) =>
   progressStore.updateReviews((all) => (all[key] ? { ...all, [key]: restoreReview(before, all[key]) } : all));
 
-/** Words of every lesson whose exercises were handed in join the review. Runs once, in App. */
+/** Words of every lesson and word set whose exercises were handed in join the review. Runs once, in App. */
 export function useEnrollWords() {
   const { progress } = useProgress();
-  const enrolled = new Set(Object.keys(progress.reviews).map((key) => key.split(':')[1]));
+  const enrolled = new Set(Object.keys(progress.reviews).map(unitIdOf));
   const missing = Object.keys(progress.units)
-    .filter((id) => OUTLINES.has(id) && !enrolled.has(id))
+    .filter((id) => (OUTLINES.has(id) || SET_ID.test(id)) && !enrolled.has(id))
     .join(',');
 
   useEffect(() => {
     if (!missing) return;
-    void Promise.all(missing.split(',').map(loadUnit)).then(
-      (units) =>
-        progressStore.updateReviews((all) => ({
-          // time 0: an answer given on any device counts for more than joining
-          ...Object.fromEntries(units.flatMap((u) => u.vocab.map((v): [string, Review] => [vocabKey(u.id, v.ko), [0, dayOf(), 0]]))),
-          ...all,
-        })),
+    void Promise.all(missing.split(',').map(loadSource)).then(
+      (sources) => progressStore.updateReviews((all) => enroll(all, sources)),
       () => {}, // offline: tried again on the next visit
     );
   }, [missing]);
 }
+
+/** A word taught in two places is reviewed only once */
+export function enroll(all: Reviews, sources: Pick<Source, 'id' | 'vocab'>[]): Reviews {
+  const known = new Set(Object.keys(all).map(wordOf));
+  const next = { ...all };
+  for (const { id, vocab } of sources) {
+    for (const { ko } of vocab) {
+      if (known.has(ko)) continue;
+      known.add(ko);
+      next[vocabKey(id, ko)] = [0, dayOf(), 0]; // time 0: an answer given on any device counts for more than joining
+    }
+  }
+  return next;
+}
+
+const wordOf = (key: string) => key.split(':')[2];

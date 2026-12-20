@@ -10,7 +10,7 @@ export interface Vocab {
   ko: string;
   /** Vietnamese meaning */
   vi: string;
-  /** Romanization (Revised Romanization) */
+  /** Romanization (Revised Romanization); empty for the words of topics */
   roman: string;
   /** Pronunciation note / sound change, e.g. "[함니다] – biến âm mũi hóa" */
   note?: string;
@@ -160,7 +160,7 @@ export interface ProgressState {
   streak: number;
   last_active_date: string | null; // YYYY-MM-DD
   activity: string[]; // all YYYY-MM-DD active dates (full multi-year history)
-  /** Lessons (s1-u3), level exams (s1-exam) and dictations (dictation-1-3) */
+  /** Lessons (s1-u3), level exams (s1-exam), dictations (dictation-1-3) and word sets (t1-travel-2) */
   units: Record<string, UnitProgress>;
   collections: Collection[];
   /** Spaced review of words, see shared/reviews.ts */

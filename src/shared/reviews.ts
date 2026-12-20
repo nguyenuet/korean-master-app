@@ -16,7 +16,7 @@ export function cleanReviews(input: unknown): Reviews {
   if (!input || typeof input !== 'object' || Array.isArray(input)) return {};
   const out: Reviews = {};
   for (const [key, r] of Object.entries(input).slice(0, MAX_WORDS)) {
-    if (!/^v:s\d-u\d{1,2}:.{1,60}$/u.test(key) || !Array.isArray(r)) continue;
+    if (!/^v:(s\d-u\d{1,2}|t\d-[a-z]{1,20}-\d{1,2}):.{1,60}$/u.test(key) || !Array.isArray(r)) continue;
     const [step, due, at] = r;
     if (!Number.isInteger(step) || step < 0 || step > GAPS.length) continue;
     if (typeof due !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(due) || !Number.isSafeInteger(at) || at < 0) continue;

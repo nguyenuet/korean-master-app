@@ -8,13 +8,13 @@ import { findWords, sourceOfWord, unitIdOf, type SavedWord } from '../services/c
 import { progressStore, useProgress } from '../services/progress';
 import { dueKeys, nextSession, saveAnswer, undoAnswer } from '../services/reviews';
 import type { Review } from '../shared/reviews';
-import { useUnits } from '../services/useUnits';
+import { useSources } from '../services/useUnits';
 
 /** Recall a word before turning it over; forgotten words come back until each was remembered once */
 export function ReviewPage({ onGo }: { onGo: (to: string) => void }) {
   const { progress } = useProgress();
   const [keys, setKeys] = useState(() => nextSession(progress.reviews));
-  const { units, failed } = useUnits(keys.map(unitIdOf));
+  const { units, failed } = useSources(keys.map(unitIdOf));
   const due = dueKeys(progress.reviews).length;
 
   // Words may join just after the page opens

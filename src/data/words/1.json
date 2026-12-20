@@ -1,0 +1,386 @@
+[
+  {
+    "topic": "travel",
+    "title": "Ở sân bay",
+    "words": [
+      {"ko": "공항", "vi": "sân bay", "example": "공항에 택시로 가요.", "exampleVi": "Tôi đi taxi ra sân bay."},
+      {"ko": "여권", "vi": "hộ chiếu", "example": "여권을 보여 주세요.", "exampleVi": "Cho tôi xem hộ chiếu."},
+      {"ko": "비행기 표", "vi": "vé máy bay", "example": "비행기 표가 비싸요.", "exampleVi": "Vé máy bay đắt."},
+      {"ko": "가방", "vi": "túi, cặp", "example": "가방이 무거워요.", "exampleVi": "Cái túi nặng."},
+      {"ko": "짐", "vi": "hành lý", "example": "짐이 많아요.", "exampleVi": "Hành lý nhiều."},
+      {"ko": "도착하다", "vi": "đến nơi", "example": "세 시에 도착해요.", "exampleVi": "Tôi đến nơi lúc 3 giờ."},
+      {"ko": "출발하다", "vi": "khởi hành", "example": "비행기가 아침에 출발해요.", "exampleVi": "Máy bay khởi hành buổi sáng."},
+      {"ko": "여행", "vi": "chuyến du lịch", "example": "여행이 재미있어요.", "exampleVi": "Chuyến du lịch thú vị."},
+      {"ko": "호텔", "vi": "khách sạn", "example": "호텔이 공항 근처에 있어요.", "exampleVi": "Khách sạn ở gần sân bay."},
+      {"ko": "지도", "vi": "bản đồ", "example": "지도를 보고 찾아가요.", "exampleVi": "Tôi xem bản đồ để tìm đường."}
+    ]
+  },
+  {
+    "topic": "travel",
+    "title": "Đi lại trong phố",
+    "words": [
+      {"ko": "버스", "vi": "xe buýt", "example": "버스를 타고 학교에 가요.", "exampleVi": "Tôi đi xe buýt đến trường."},
+      {"ko": "지하철", "vi": "tàu điện ngầm", "example": "지하철이 빨라요.", "exampleVi": "Tàu điện ngầm nhanh."},
+      {"ko": "택시", "vi": "taxi", "example": "택시를 탈까요?", "exampleVi": "Mình đi taxi nhé?"},
+      {"ko": "기차", "vi": "tàu hỏa", "example": "기차로 부산에 가요.", "exampleVi": "Tôi đi Busan bằng tàu hỏa."},
+      {"ko": "자전거", "vi": "xe đạp", "example": "공원에서 자전거를 타요.", "exampleVi": "Tôi đạp xe ở công viên."},
+      {"ko": "역", "vi": "nhà ga", "example": "역 앞에서 만나요.", "exampleVi": "Gặp nhau trước ga."},
+      {"ko": "정류장", "vi": "bến xe buýt", "example": "정류장에서 버스를 기다려요.", "exampleVi": "Tôi đợi xe buýt ở bến."},
+      {"ko": "길", "vi": "con đường", "example": "이 길로 쭉 가세요.", "exampleVi": "Anh đi thẳng đường này."},
+      {"ko": "왼쪽", "vi": "bên trái", "example": "왼쪽으로 가세요.", "exampleVi": "Anh rẽ sang bên trái."},
+      {"ko": "내리다", "vi": "xuống xe", "example": "다음 역에서 내려요.", "exampleVi": "Tôi xuống ở ga sau."}
+    ]
+  },
+  {
+    "topic": "food",
+    "title": "Món ăn hằng ngày",
+    "words": [
+      {"ko": "밥", "vi": "cơm", "example": "아침에 밥을 먹어요.", "exampleVi": "Buổi sáng tôi ăn cơm."},
+      {"ko": "국", "vi": "canh", "example": "국이 뜨거워요.", "exampleVi": "Canh nóng."},
+      {"ko": "김치", "vi": "kim chi", "example": "김치가 매워요.", "exampleVi": "Kim chi cay."},
+      {"ko": "고기", "vi": "thịt", "example": "저는 고기를 좋아해요.", "exampleVi": "Tôi thích thịt."},
+      {"ko": "생선", "vi": "cá (để ăn)", "example": "저녁에 생선을 먹었어요.", "exampleVi": "Buổi tối tôi đã ăn cá."},
+      {"ko": "계란", "vi": "trứng", "example": "계란 두 개 주세요.", "exampleVi": "Cho tôi hai quả trứng."},
+      {"ko": "채소", "vi": "rau", "example": "채소를 많이 드세요.", "exampleVi": "Hãy ăn nhiều rau."},
+      {"ko": "과일", "vi": "hoa quả", "example": "과일이 맛있어요.", "exampleVi": "Hoa quả ngon."},
+      {"ko": "빵", "vi": "bánh mì", "example": "빵하고 우유를 샀어요.", "exampleVi": "Tôi đã mua bánh mì và sữa."},
+      {"ko": "라면", "vi": "mì gói", "example": "밤에 라면을 먹었어요.", "exampleVi": "Đêm tôi đã ăn mì gói."}
+    ]
+  },
+  {
+    "topic": "food",
+    "title": "Ở nhà hàng",
+    "words": [
+      {"ko": "식당", "vi": "nhà hàng, quán ăn", "example": "이 식당은 싸요.", "exampleVi": "Quán ăn này rẻ."},
+      {"ko": "메뉴", "vi": "thực đơn", "example": "메뉴 좀 보여 주세요.", "exampleVi": "Cho tôi xem thực đơn."},
+      {"ko": "물", "vi": "nước", "example": "물 한 잔 주세요.", "exampleVi": "Cho tôi một cốc nước."},
+      {"ko": "커피", "vi": "cà phê", "example": "커피를 마셔요.", "exampleVi": "Tôi uống cà phê."},
+      {"ko": "숟가락", "vi": "thìa", "example": "숟가락이 없어요.", "exampleVi": "Không có thìa."},
+      {"ko": "젓가락", "vi": "đũa", "example": "젓가락으로 먹어요.", "exampleVi": "Tôi ăn bằng đũa."},
+      {"ko": "맛있다", "vi": "ngon", "example": "불고기가 맛있어요.", "exampleVi": "Món bulgogi ngon."},
+      {"ko": "맵다", "vi": "cay", "example": "이 음식은 안 매워요.", "exampleVi": "Món này không cay."},
+      {"ko": "배고프다", "vi": "đói bụng", "example": "지금 배고파요.", "exampleVi": "Bây giờ tôi đói."},
+      {"ko": "시키다", "vi": "gọi món", "example": "비빔밥을 시켰어요.", "exampleVi": "Tôi đã gọi cơm trộn."}
+    ]
+  },
+  {
+    "topic": "shopping",
+    "title": "Đi mua đồ",
+    "words": [
+      {"ko": "가게", "vi": "cửa hàng", "example": "가게가 커요.", "exampleVi": "Cửa hàng to."},
+      {"ko": "시장", "vi": "chợ", "example": "시장에서 과일을 사요.", "exampleVi": "Tôi mua hoa quả ở chợ."},
+      {"ko": "백화점", "vi": "trung tâm thương mại", "example": "백화점은 비싸요.", "exampleVi": "Trung tâm thương mại đắt."},
+      {"ko": "편의점", "vi": "cửa hàng tiện lợi", "example": "편의점에서 물을 샀어요.", "exampleVi": "Tôi đã mua nước ở cửa hàng tiện lợi."},
+      {"ko": "돈", "vi": "tiền", "example": "돈이 없어요.", "exampleVi": "Tôi không có tiền."},
+      {"ko": "사다", "vi": "mua", "example": "책을 한 권 사요.", "exampleVi": "Tôi mua một quyển sách."},
+      {"ko": "팔다", "vi": "bán", "example": "여기에서 우산을 팔아요?", "exampleVi": "Ở đây có bán ô không?"},
+      {"ko": "비싸다", "vi": "đắt", "example": "이 가방은 비싸요.", "exampleVi": "Cái túi này đắt."},
+      {"ko": "싸다", "vi": "rẻ", "example": "시장이 더 싸요.", "exampleVi": "Chợ rẻ hơn."},
+      {"ko": "손님", "vi": "khách", "example": "손님이 많아요.", "exampleVi": "Có nhiều khách."}
+    ]
+  },
+  {
+    "topic": "shopping",
+    "title": "Quần áo và đồ dùng",
+    "words": [
+      {"ko": "옷", "vi": "quần áo", "example": "옷을 사고 싶어요.", "exampleVi": "Tôi muốn mua quần áo."},
+      {"ko": "바지", "vi": "quần", "example": "바지가 길어요.", "exampleVi": "Cái quần dài."},
+      {"ko": "치마", "vi": "váy", "example": "치마가 예뻐요.", "exampleVi": "Cái váy đẹp."},
+      {"ko": "신발", "vi": "giày dép", "example": "신발이 작아요.", "exampleVi": "Đôi giày nhỏ."},
+      {"ko": "모자", "vi": "mũ", "example": "모자를 써요.", "exampleVi": "Tôi đội mũ."},
+      {"ko": "안경", "vi": "kính mắt", "example": "안경을 쓰세요?", "exampleVi": "Anh có đeo kính không?"},
+      {"ko": "시계", "vi": "đồng hồ", "example": "시계를 선물했어요.", "exampleVi": "Tôi đã tặng đồng hồ."},
+      {"ko": "우산", "vi": "ô, dù", "example": "우산을 가져왔어요.", "exampleVi": "Tôi đã mang ô."},
+      {"ko": "입다", "vi": "mặc", "example": "한국 옷을 입었어요.", "exampleVi": "Tôi đã mặc trang phục Hàn Quốc."},
+      {"ko": "색", "vi": "màu sắc", "example": "무슨 색을 좋아해요?", "exampleVi": "Anh thích màu gì?"}
+    ]
+  },
+  {
+    "topic": "health",
+    "title": "Cơ thể",
+    "words": [
+      {"ko": "머리", "vi": "đầu", "example": "머리가 아파요.", "exampleVi": "Tôi đau đầu."},
+      {"ko": "눈", "vi": "mắt", "example": "눈이 커요.", "exampleVi": "Mắt to."},
+      {"ko": "코", "vi": "mũi", "example": "코가 높아요.", "exampleVi": "Mũi cao."},
+      {"ko": "입", "vi": "miệng", "example": "입을 크게 여세요.", "exampleVi": "Hãy mở to miệng."},
+      {"ko": "귀", "vi": "tai", "example": "귀가 작아요.", "exampleVi": "Tai nhỏ."},
+      {"ko": "손", "vi": "tay", "example": "손을 씻으세요.", "exampleVi": "Hãy rửa tay."},
+      {"ko": "발", "vi": "bàn chân", "example": "발이 아파요.", "exampleVi": "Tôi đau bàn chân."},
+      {"ko": "배", "vi": "bụng", "example": "배가 아파요.", "exampleVi": "Tôi đau bụng."},
+      {"ko": "다리", "vi": "chân (từ đùi đến cổ chân)", "example": "다리가 길어요.", "exampleVi": "Chân dài."},
+      {"ko": "얼굴", "vi": "khuôn mặt", "example": "얼굴을 씻어요.", "exampleVi": "Tôi rửa mặt."}
+    ]
+  },
+  {
+    "topic": "health",
+    "title": "Khi bị ốm",
+    "words": [
+      {"ko": "병원", "vi": "bệnh viện", "example": "내일 병원에 가요.", "exampleVi": "Ngày mai tôi đi bệnh viện."},
+      {"ko": "약국", "vi": "hiệu thuốc", "example": "약국이 어디에 있어요?", "exampleVi": "Hiệu thuốc ở đâu?"},
+      {"ko": "약", "vi": "thuốc", "example": "약을 먹었어요.", "exampleVi": "Tôi đã uống thuốc."},
+      {"ko": "의사", "vi": "bác sĩ", "example": "의사 선생님이 친절해요.", "exampleVi": "Bác sĩ thân thiện."},
+      {"ko": "감기", "vi": "bệnh cảm", "example": "감기에 걸렸어요.", "exampleVi": "Tôi bị cảm."},
+      {"ko": "열", "vi": "sốt", "example": "열이 나요.", "exampleVi": "Tôi bị sốt."},
+      {"ko": "아프다", "vi": "đau, ốm", "example": "어디가 아파요?", "exampleVi": "Anh đau ở đâu?"},
+      {"ko": "피곤하다", "vi": "mệt mỏi", "example": "오늘 너무 피곤해요.", "exampleVi": "Hôm nay tôi mệt quá."},
+      {"ko": "쉬다", "vi": "nghỉ ngơi", "example": "집에서 쉬세요.", "exampleVi": "Hãy nghỉ ở nhà."},
+      {"ko": "운동하다", "vi": "tập thể dục", "example": "매일 운동해요.", "exampleVi": "Ngày nào tôi cũng tập thể dục."}
+    ]
+  },
+  {
+    "topic": "home",
+    "title": "Gia đình tôi",
+    "words": [
+      {"ko": "아버지", "vi": "bố", "example": "아버지는 회사원이세요.", "exampleVi": "Bố tôi là nhân viên công ty."},
+      {"ko": "어머니", "vi": "mẹ", "example": "어머니는 요리를 잘하세요.", "exampleVi": "Mẹ tôi nấu ăn giỏi."},
+      {"ko": "할아버지", "vi": "ông", "example": "할아버지는 시골에 사세요.", "exampleVi": "Ông tôi sống ở quê."},
+      {"ko": "할머니", "vi": "bà", "example": "할머니가 보고 싶어요.", "exampleVi": "Tôi nhớ bà."},
+      {"ko": "형", "vi": "anh trai (em trai gọi)", "example": "형은 대학생이에요.", "exampleVi": "Anh trai tôi là sinh viên."},
+      {"ko": "누나", "vi": "chị gái (em trai gọi)", "example": "누나가 한 명 있어요.", "exampleVi": "Tôi có một chị gái."},
+      {"ko": "오빠", "vi": "anh trai (em gái gọi)", "example": "오빠는 키가 커요.", "exampleVi": "Anh trai tôi cao."},
+      {"ko": "언니", "vi": "chị gái (em gái gọi)", "example": "언니하고 영화를 봤어요.", "exampleVi": "Tôi đã xem phim với chị gái."},
+      {"ko": "동생", "vi": "em", "example": "동생은 열 살이에요.", "exampleVi": "Em tôi mười tuổi."},
+      {"ko": "아이", "vi": "đứa trẻ", "example": "아이가 자요.", "exampleVi": "Đứa trẻ đang ngủ."}
+    ]
+  },
+  {
+    "topic": "home",
+    "title": "Trong nhà",
+    "words": [
+      {"ko": "집", "vi": "nhà", "example": "집이 어디예요?", "exampleVi": "Nhà anh ở đâu?"},
+      {"ko": "방", "vi": "phòng", "example": "방이 두 개 있어요.", "exampleVi": "Có hai phòng."},
+      {"ko": "부엌", "vi": "nhà bếp", "example": "어머니가 부엌에 계세요.", "exampleVi": "Mẹ ở trong bếp."},
+      {"ko": "화장실", "vi": "nhà vệ sinh", "example": "화장실이 깨끗해요.", "exampleVi": "Nhà vệ sinh sạch."},
+      {"ko": "문", "vi": "cửa", "example": "문을 닫아 주세요.", "exampleVi": "Đóng cửa giúp tôi."},
+      {"ko": "창문", "vi": "cửa sổ", "example": "창문을 열까요?", "exampleVi": "Tôi mở cửa sổ nhé?"},
+      {"ko": "침대", "vi": "giường", "example": "침대 위에 옷이 있어요.", "exampleVi": "Trên giường có quần áo."},
+      {"ko": "의자", "vi": "ghế", "example": "의자에 앉으세요.", "exampleVi": "Mời anh ngồi ghế."},
+      {"ko": "냉장고", "vi": "tủ lạnh", "example": "냉장고에 우유가 있어요.", "exampleVi": "Trong tủ lạnh có sữa."},
+      {"ko": "청소하다", "vi": "dọn dẹp", "example": "주말에 방을 청소해요.", "exampleVi": "Cuối tuần tôi dọn phòng."}
+    ]
+  },
+  {
+    "topic": "people",
+    "title": "Bạn bè và gặp gỡ",
+    "words": [
+      {"ko": "친구", "vi": "bạn", "example": "친구를 만나요.", "exampleVi": "Tôi gặp bạn."},
+      {"ko": "이름", "vi": "tên", "example": "이름이 뭐예요?", "exampleVi": "Tên anh là gì?"},
+      {"ko": "나이", "vi": "tuổi tác", "example": "우리는 나이가 같아요.", "exampleVi": "Chúng tôi bằng tuổi nhau."},
+      {"ko": "전화번호", "vi": "số điện thoại", "example": "전화번호를 알아요?", "exampleVi": "Anh có biết số điện thoại không?"},
+      {"ko": "약속", "vi": "cuộc hẹn", "example": "토요일에 약속이 있어요.", "exampleVi": "Thứ Bảy tôi có hẹn."},
+      {"ko": "선물", "vi": "quà", "example": "친구에게 선물을 줬어요.", "exampleVi": "Tôi đã tặng quà cho bạn."},
+      {"ko": "생일", "vi": "sinh nhật", "example": "오늘은 제 생일이에요.", "exampleVi": "Hôm nay là sinh nhật tôi."},
+      {"ko": "만나다", "vi": "gặp", "example": "어디에서 만날까요?", "exampleVi": "Mình gặp nhau ở đâu?"},
+      {"ko": "기다리다", "vi": "chờ đợi", "example": "십 분만 기다려 주세요.", "exampleVi": "Đợi tôi mười phút thôi."},
+      {"ko": "소개하다", "vi": "giới thiệu", "example": "친구를 소개할게요.", "exampleVi": "Tôi sẽ giới thiệu bạn tôi."}
+    ]
+  },
+  {
+    "topic": "people",
+    "title": "Cảm xúc và tính cách",
+    "words": [
+      {"ko": "기쁘다", "vi": "vui mừng", "example": "합격해서 기뻐요.", "exampleVi": "Tôi vui vì đã đỗ."},
+      {"ko": "슬프다", "vi": "buồn", "example": "영화가 슬퍼요.", "exampleVi": "Bộ phim buồn."},
+      {"ko": "좋아하다", "vi": "thích", "example": "저는 고양이를 좋아해요.", "exampleVi": "Tôi thích mèo."},
+      {"ko": "싫어하다", "vi": "ghét", "example": "동생은 채소를 싫어해요.", "exampleVi": "Em tôi ghét rau."},
+      {"ko": "사랑하다", "vi": "yêu", "example": "가족을 사랑해요.", "exampleVi": "Tôi yêu gia đình."},
+      {"ko": "웃다", "vi": "cười", "example": "아이가 웃어요.", "exampleVi": "Đứa trẻ cười."},
+      {"ko": "울다", "vi": "khóc", "example": "왜 울어요?", "exampleVi": "Sao lại khóc?"},
+      {"ko": "친절하다", "vi": "thân thiện", "example": "직원이 친절해요.", "exampleVi": "Nhân viên thân thiện."},
+      {"ko": "재미있다", "vi": "thú vị, hài hước", "example": "민수 씨는 아주 재미있어요.", "exampleVi": "Minsu rất hài hước."},
+      {"ko": "보고 싶다", "vi": "nhớ, muốn gặp", "example": "고향 친구가 보고 싶어요.", "exampleVi": "Tôi nhớ bạn ở quê."}
+    ]
+  },
+  {
+    "topic": "leisure",
+    "title": "Sở thích",
+    "words": [
+      {"ko": "취미", "vi": "sở thích", "example": "취미가 뭐예요?", "exampleVi": "Sở thích của anh là gì?"},
+      {"ko": "영화", "vi": "phim", "example": "영화를 자주 봐요.", "exampleVi": "Tôi hay xem phim."},
+      {"ko": "음악", "vi": "âm nhạc", "example": "음악을 들어요.", "exampleVi": "Tôi nghe nhạc."},
+      {"ko": "노래", "vi": "bài hát", "example": "이 노래를 알아요?", "exampleVi": "Anh có biết bài hát này không?"},
+      {"ko": "춤", "vi": "điệu nhảy", "example": "춤을 잘 춰요.", "exampleVi": "Tôi nhảy giỏi."},
+      {"ko": "그림", "vi": "bức tranh", "example": "그림을 그려요.", "exampleVi": "Tôi vẽ tranh."},
+      {"ko": "사진", "vi": "ảnh", "example": "사진을 찍을까요?", "exampleVi": "Mình chụp ảnh nhé?"},
+      {"ko": "책", "vi": "sách", "example": "자기 전에 책을 읽어요.", "exampleVi": "Tôi đọc sách trước khi ngủ."},
+      {"ko": "요리", "vi": "nấu ăn", "example": "제 취미는 요리예요.", "exampleVi": "Sở thích của tôi là nấu ăn."},
+      {"ko": "게임", "vi": "trò chơi", "example": "동생하고 게임을 해요.", "exampleVi": "Tôi chơi game với em."}
+    ]
+  },
+  {
+    "topic": "leisure",
+    "title": "Thể thao và ngày nghỉ",
+    "words": [
+      {"ko": "축구", "vi": "bóng đá", "example": "친구들하고 축구를 해요.", "exampleVi": "Tôi chơi bóng đá với bạn bè."},
+      {"ko": "농구", "vi": "bóng rổ", "example": "농구를 좋아해요.", "exampleVi": "Tôi thích bóng rổ."},
+      {"ko": "수영", "vi": "bơi lội", "example": "여름에 수영을 배워요.", "exampleVi": "Mùa hè tôi học bơi."},
+      {"ko": "등산", "vi": "leo núi", "example": "일요일에 등산을 가요.", "exampleVi": "Chủ nhật tôi đi leo núi."},
+      {"ko": "공원", "vi": "công viên", "example": "공원에서 산책해요.", "exampleVi": "Tôi đi dạo ở công viên."},
+      {"ko": "박물관", "vi": "bảo tàng", "example": "박물관을 구경했어요.", "exampleVi": "Tôi đã tham quan bảo tàng."},
+      {"ko": "주말", "vi": "cuối tuần", "example": "주말에 뭐 해요?", "exampleVi": "Cuối tuần anh làm gì?"},
+      {"ko": "방학", "vi": "kỳ nghỉ của học sinh", "example": "방학에 고향에 가요.", "exampleVi": "Kỳ nghỉ tôi về quê."},
+      {"ko": "설날", "vi": "Tết Nguyên đán", "example": "설날에 떡국을 먹어요.", "exampleVi": "Tết tôi ăn canh bánh gạo."},
+      {"ko": "놀다", "vi": "chơi", "example": "친구 집에서 놀았어요.", "exampleVi": "Tôi đã chơi ở nhà bạn."}
+    ]
+  },
+  {
+    "topic": "nature",
+    "title": "Thời tiết",
+    "words": [
+      {"ko": "날씨", "vi": "thời tiết", "example": "오늘 날씨가 좋아요.", "exampleVi": "Hôm nay thời tiết đẹp."},
+      {"ko": "비", "vi": "mưa", "example": "비가 와요.", "exampleVi": "Trời mưa."},
+      {"ko": "바람", "vi": "gió", "example": "바람이 많이 불어요.", "exampleVi": "Gió thổi mạnh."},
+      {"ko": "하늘", "vi": "bầu trời", "example": "하늘이 파래요.", "exampleVi": "Bầu trời xanh."},
+      {"ko": "덥다", "vi": "nóng", "example": "여름은 더워요.", "exampleVi": "Mùa hè nóng."},
+      {"ko": "춥다", "vi": "lạnh", "example": "밖이 추워요.", "exampleVi": "Bên ngoài lạnh."},
+      {"ko": "봄", "vi": "mùa xuân", "example": "봄에 꽃이 피어요.", "exampleVi": "Mùa xuân hoa nở."},
+      {"ko": "여름", "vi": "mùa hè", "example": "여름에 바다에 가요.", "exampleVi": "Mùa hè tôi đi biển."},
+      {"ko": "가을", "vi": "mùa thu", "example": "가을 하늘이 예뻐요.", "exampleVi": "Bầu trời mùa thu đẹp."},
+      {"ko": "겨울", "vi": "mùa đông", "example": "겨울에는 눈이 와요.", "exampleVi": "Mùa đông có tuyết rơi."}
+    ]
+  },
+  {
+    "topic": "nature",
+    "title": "Con vật và thiên nhiên",
+    "words": [
+      {"ko": "산", "vi": "núi", "example": "산이 높아요.", "exampleVi": "Núi cao."},
+      {"ko": "바다", "vi": "biển", "example": "바다에서 수영했어요.", "exampleVi": "Tôi đã bơi ở biển."},
+      {"ko": "강", "vi": "sông", "example": "강 옆에 공원이 있어요.", "exampleVi": "Cạnh sông có công viên."},
+      {"ko": "나무", "vi": "cây", "example": "나무 아래에서 쉬어요.", "exampleVi": "Tôi nghỉ dưới gốc cây."},
+      {"ko": "꽃", "vi": "hoa", "example": "꽃을 샀어요.", "exampleVi": "Tôi đã mua hoa."},
+      {"ko": "개", "vi": "con chó", "example": "개가 문 앞에 있어요.", "exampleVi": "Con chó ở trước cửa."},
+      {"ko": "고양이", "vi": "con mèo", "example": "고양이가 귀여워요.", "exampleVi": "Con mèo đáng yêu."},
+      {"ko": "새", "vi": "con chim", "example": "새가 노래해요.", "exampleVi": "Chim hót."},
+      {"ko": "물고기", "vi": "con cá (còn sống)", "example": "강에 물고기가 많아요.", "exampleVi": "Dưới sông có nhiều cá."},
+      {"ko": "동물", "vi": "động vật", "example": "동물을 좋아해요?", "exampleVi": "Anh có thích động vật không?"}
+    ]
+  },
+  {
+    "topic": "work",
+    "title": "Nghề nghiệp",
+    "words": [
+      {"ko": "회사원", "vi": "nhân viên công ty", "example": "저는 회사원이에요.", "exampleVi": "Tôi là nhân viên công ty."},
+      {"ko": "선생님", "vi": "giáo viên", "example": "선생님이 교실에 계세요.", "exampleVi": "Cô giáo ở trong lớp."},
+      {"ko": "경찰", "vi": "cảnh sát", "example": "경찰이 길을 가르쳐 줬어요.", "exampleVi": "Cảnh sát đã chỉ đường cho tôi."},
+      {"ko": "가수", "vi": "ca sĩ", "example": "그 가수를 알아요?", "exampleVi": "Anh có biết ca sĩ đó không?"},
+      {"ko": "요리사", "vi": "đầu bếp", "example": "우리 형은 요리사예요.", "exampleVi": "Anh trai tôi là đầu bếp."},
+      {"ko": "기자", "vi": "phóng viên", "example": "기자가 질문을 해요.", "exampleVi": "Phóng viên đặt câu hỏi."},
+      {"ko": "간호사", "vi": "y tá", "example": "간호사가 약을 줬어요.", "exampleVi": "Y tá đã đưa thuốc."},
+      {"ko": "배우", "vi": "diễn viên", "example": "이 배우는 유명해요.", "exampleVi": "Diễn viên này nổi tiếng."},
+      {"ko": "직업", "vi": "nghề nghiệp", "example": "직업이 뭐예요?", "exampleVi": "Nghề nghiệp của anh là gì?"},
+      {"ko": "일하다", "vi": "làm việc", "example": "은행에서 일해요.", "exampleVi": "Tôi làm việc ở ngân hàng."}
+    ]
+  },
+  {
+    "topic": "work",
+    "title": "Một ngày ở công ty",
+    "words": [
+      {"ko": "회사", "vi": "công ty", "example": "회사가 멀어요.", "exampleVi": "Công ty xa."},
+      {"ko": "사무실", "vi": "văn phòng", "example": "사무실은 삼 층이에요.", "exampleVi": "Văn phòng ở tầng ba."},
+      {"ko": "회의", "vi": "cuộc họp", "example": "두 시에 회의가 있어요.", "exampleVi": "Hai giờ có cuộc họp."},
+      {"ko": "이메일", "vi": "thư điện tử", "example": "이메일을 보냈어요.", "exampleVi": "Tôi đã gửi email."},
+      {"ko": "전화하다", "vi": "gọi điện", "example": "나중에 전화할게요.", "exampleVi": "Tôi sẽ gọi điện sau."},
+      {"ko": "바쁘다", "vi": "bận", "example": "월요일은 바빠요.", "exampleVi": "Thứ Hai bận."},
+      {"ko": "시작하다", "vi": "bắt đầu", "example": "아홉 시에 일을 시작해요.", "exampleVi": "Chín giờ tôi bắt đầu làm việc."},
+      {"ko": "끝나다", "vi": "kết thúc", "example": "일이 여섯 시에 끝나요.", "exampleVi": "Sáu giờ công việc kết thúc."},
+      {"ko": "점심시간", "vi": "giờ nghỉ trưa", "example": "점심시간은 한 시간이에요.", "exampleVi": "Giờ nghỉ trưa là một tiếng."},
+      {"ko": "퇴근하다", "vi": "tan làm", "example": "보통 일곱 시에 퇴근해요.", "exampleVi": "Tôi thường tan làm lúc bảy giờ."}
+    ]
+  },
+  {
+    "topic": "study",
+    "title": "Trong lớp học",
+    "words": [
+      {"ko": "학교", "vi": "trường học", "example": "학교에 걸어서 가요.", "exampleVi": "Tôi đi bộ đến trường."},
+      {"ko": "교실", "vi": "phòng học", "example": "교실에 학생이 많아요.", "exampleVi": "Trong lớp có nhiều học sinh."},
+      {"ko": "학생", "vi": "học sinh", "example": "저는 학생이에요.", "exampleVi": "Tôi là học sinh."},
+      {"ko": "책상", "vi": "bàn học", "example": "책상 위에 책이 있어요.", "exampleVi": "Trên bàn có sách."},
+      {"ko": "공책", "vi": "quyển vở", "example": "공책에 쓰세요.", "exampleVi": "Hãy viết vào vở."},
+      {"ko": "연필", "vi": "bút chì", "example": "연필 좀 빌려주세요.", "exampleVi": "Cho tôi mượn bút chì."},
+      {"ko": "숙제", "vi": "bài tập về nhà", "example": "숙제가 많아요.", "exampleVi": "Có nhiều bài tập về nhà."},
+      {"ko": "시험", "vi": "kỳ thi", "example": "내일 시험이 있어요.", "exampleVi": "Ngày mai có bài thi."},
+      {"ko": "수업", "vi": "tiết học", "example": "수업이 재미있어요.", "exampleVi": "Tiết học thú vị."},
+      {"ko": "질문", "vi": "câu hỏi", "example": "질문이 있어요.", "exampleVi": "Tôi có câu hỏi."}
+    ]
+  },
+  {
+    "topic": "study",
+    "title": "Học ngoại ngữ",
+    "words": [
+      {"ko": "한국어", "vi": "tiếng Hàn", "example": "한국어를 배워요.", "exampleVi": "Tôi học tiếng Hàn."},
+      {"ko": "단어", "vi": "từ vựng", "example": "단어를 외워요.", "exampleVi": "Tôi học thuộc từ vựng."},
+      {"ko": "사전", "vi": "từ điển", "example": "사전에서 찾으세요.", "exampleVi": "Hãy tra trong từ điển."},
+      {"ko": "읽다", "vi": "đọc", "example": "책을 크게 읽으세요.", "exampleVi": "Hãy đọc to sách."},
+      {"ko": "쓰다", "vi": "viết", "example": "이름을 쓰세요.", "exampleVi": "Hãy viết tên."},
+      {"ko": "듣다", "vi": "nghe", "example": "잘 들으세요.", "exampleVi": "Hãy nghe kỹ."},
+      {"ko": "말하다", "vi": "nói", "example": "한국어로 말해요.", "exampleVi": "Tôi nói bằng tiếng Hàn."},
+      {"ko": "배우다", "vi": "học (được dạy)", "example": "어디에서 한국어를 배웠어요?", "exampleVi": "Anh đã học tiếng Hàn ở đâu?"},
+      {"ko": "쉽다", "vi": "dễ", "example": "이 문제는 쉬워요.", "exampleVi": "Câu hỏi này dễ."},
+      {"ko": "어렵다", "vi": "khó", "example": "발음이 어려워요.", "exampleVi": "Phát âm khó."}
+    ]
+  },
+  {
+    "topic": "tech",
+    "title": "Đồ điện tử",
+    "words": [
+      {"ko": "컴퓨터", "vi": "máy tính", "example": "컴퓨터로 일해요.", "exampleVi": "Tôi làm việc bằng máy tính."},
+      {"ko": "휴대폰", "vi": "điện thoại di động", "example": "휴대폰이 어디에 있어요?", "exampleVi": "Điện thoại ở đâu?"},
+      {"ko": "텔레비전", "vi": "ti vi", "example": "저녁에 텔레비전을 봐요.", "exampleVi": "Buổi tối tôi xem ti vi."},
+      {"ko": "카메라", "vi": "máy ảnh", "example": "카메라를 샀어요.", "exampleVi": "Tôi đã mua máy ảnh."},
+      {"ko": "세탁기", "vi": "máy giặt", "example": "세탁기가 커요.", "exampleVi": "Máy giặt to."},
+      {"ko": "에어컨", "vi": "điều hòa", "example": "더워요. 에어컨을 켤까요?", "exampleVi": "Nóng quá. Bật điều hòa nhé?"},
+      {"ko": "켜다", "vi": "bật", "example": "불을 켜 주세요.", "exampleVi": "Bật đèn giúp tôi."},
+      {"ko": "끄다", "vi": "tắt", "example": "텔레비전을 끄세요.", "exampleVi": "Hãy tắt ti vi."},
+      {"ko": "고장", "vi": "hỏng hóc", "example": "컴퓨터가 고장이 났어요.", "exampleVi": "Máy tính bị hỏng."},
+      {"ko": "새것", "vi": "đồ mới", "example": "이 휴대폰은 새것이에요.", "exampleVi": "Điện thoại này là đồ mới."}
+    ]
+  },
+  {
+    "topic": "tech",
+    "title": "Trên mạng",
+    "words": [
+      {"ko": "인터넷", "vi": "mạng internet", "example": "인터넷이 느려요.", "exampleVi": "Mạng chậm."},
+      {"ko": "앱", "vi": "ứng dụng", "example": "이 앱이 좋아요.", "exampleVi": "Ứng dụng này tốt."},
+      {"ko": "문자", "vi": "tin nhắn", "example": "문자를 보냈어요.", "exampleVi": "Tôi đã gửi tin nhắn."},
+      {"ko": "비밀번호", "vi": "mật khẩu", "example": "비밀번호를 잊어버렸어요.", "exampleVi": "Tôi quên mật khẩu."},
+      {"ko": "동영상", "vi": "video", "example": "동영상을 같이 봐요.", "exampleVi": "Cùng xem video nhé."},
+      {"ko": "뉴스", "vi": "tin tức", "example": "아침에 뉴스를 봐요.", "exampleVi": "Buổi sáng tôi xem tin tức."},
+      {"ko": "찾다", "vi": "tìm", "example": "인터넷에서 길을 찾아요.", "exampleVi": "Tôi tìm đường trên mạng."},
+      {"ko": "보내다", "vi": "gửi", "example": "사진을 보내 주세요.", "exampleVi": "Gửi ảnh cho tôi nhé."},
+      {"ko": "받다", "vi": "nhận", "example": "메시지를 받았어요?", "exampleVi": "Anh đã nhận được tin nhắn chưa?"},
+      {"ko": "빠르다", "vi": "nhanh", "example": "새 컴퓨터가 빨라요.", "exampleVi": "Máy tính mới nhanh."}
+    ]
+  },
+  {
+    "topic": "society",
+    "title": "Tiền và ngân hàng",
+    "words": [
+      {"ko": "은행", "vi": "ngân hàng", "example": "은행은 네 시에 문을 닫아요.", "exampleVi": "Ngân hàng đóng cửa lúc bốn giờ."},
+      {"ko": "카드", "vi": "thẻ", "example": "카드로 계산할게요.", "exampleVi": "Tôi sẽ thanh toán bằng thẻ."},
+      {"ko": "지갑", "vi": "ví", "example": "지갑이 가방 안에 있어요.", "exampleVi": "Ví ở trong túi."},
+      {"ko": "천", "vi": "một nghìn", "example": "물은 천 원이에요.", "exampleVi": "Nước giá một nghìn won."},
+      {"ko": "만", "vi": "mười nghìn", "example": "만 원만 빌려주세요.", "exampleVi": "Cho tôi mượn mười nghìn won thôi."},
+      {"ko": "얼마", "vi": "bao nhiêu (tiền)", "example": "이거 얼마예요?", "exampleVi": "Cái này bao nhiêu tiền?"},
+      {"ko": "계산하다", "vi": "tính tiền, thanh toán", "example": "여기에서 계산하세요.", "exampleVi": "Anh thanh toán ở đây."},
+      {"ko": "바꾸다", "vi": "đổi", "example": "돈을 바꾸고 싶어요.", "exampleVi": "Tôi muốn đổi tiền."},
+      {"ko": "모으다", "vi": "để dành, gom góp", "example": "여행을 가려고 돈을 모아요.", "exampleVi": "Tôi dành dụm tiền đi du lịch."},
+      {"ko": "빌리다", "vi": "mượn", "example": "친구에게 돈을 빌렸어요.", "exampleVi": "Tôi đã mượn tiền bạn."}
+    ]
+  },
+  {
+    "topic": "society",
+    "title": "Thành phố và đất nước",
+    "words": [
+      {"ko": "나라", "vi": "đất nước", "example": "어느 나라에서 왔어요?", "exampleVi": "Anh đến từ nước nào?"},
+      {"ko": "도시", "vi": "thành phố", "example": "서울은 큰 도시예요.", "exampleVi": "Seoul là thành phố lớn."},
+      {"ko": "시골", "vi": "nông thôn", "example": "시골은 조용해요.", "exampleVi": "Nông thôn yên tĩnh."},
+      {"ko": "사람", "vi": "người", "example": "사람이 많아요.", "exampleVi": "Đông người."},
+      {"ko": "외국인", "vi": "người nước ngoài", "example": "외국인 친구가 있어요.", "exampleVi": "Tôi có bạn người nước ngoài."},
+      {"ko": "우체국", "vi": "bưu điện", "example": "우체국에서 편지를 보내요.", "exampleVi": "Tôi gửi thư ở bưu điện."},
+      {"ko": "경찰서", "vi": "đồn cảnh sát", "example": "경찰서가 어디예요?", "exampleVi": "Đồn cảnh sát ở đâu?"},
+      {"ko": "건물", "vi": "tòa nhà", "example": "저 건물이 제일 높아요.", "exampleVi": "Tòa nhà kia cao nhất."},
+      {"ko": "주소", "vi": "địa chỉ", "example": "주소를 써 주세요.", "exampleVi": "Anh viết địa chỉ giúp tôi."},
+      {"ko": "살다", "vi": "sống", "example": "지금 서울에서 살아요.", "exampleVi": "Hiện tôi sống ở Seoul."}
+    ]
+  }
+]

@@ -61,7 +61,7 @@ export function VocabTab({ words, within }: { words: SavedWord[]; within?: strin
                   <div className="min-w-0">
                     <p className="flex flex-wrap items-baseline gap-x-2.5">
                       <span className="font-ko text-[22px] font-bold leading-snug">{v.ko}</span>
-                      <span className="text-sm text-ink-mute">{v.roman}</span>
+                      {v.roman && <span className="text-sm text-ink-mute">{v.roman}</span>}
                     </p>
                     {hidden ? (
                       <button

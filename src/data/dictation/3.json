@@ -2,7 +2,7 @@
   {
     "title": "Phỏng vấn tuyển dụng",
     "titleKo": "신입 사원 면접",
-    "topic": "Công việc",
+    "topic": "work",
     "speakers": {"A": {"name": "Người phỏng vấn", "nameKo": "면접관", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "먼저 [자기소개부터] 간단히 부탁드립니다.", "vi": "Trước tiên, mời anh giới thiệu ngắn gọn về bản thân."},
@@ -20,7 +20,7 @@
   {
     "title": "Giảm đồ dùng một lần",
     "titleKo": "일회용품 줄이기",
-    "topic": "Môi trường",
+    "topic": "nature",
     "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "배달 음식을 [시킬 때마다] 쓰레기가 너무 많이 나와서 [마음이 불편해요].", "vi": "Mỗi lần gọi đồ ăn lại ra quá nhiều rác nên mình thấy áy náy."},
@@ -38,7 +38,7 @@
   {
     "title": "Vợ chồng cùng đi làm nuôi con",
     "titleKo": "맞벌이 부부의 육아",
-    "topic": "Gia đình",
+    "topic": "home",
     "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "민수 씨, 아이가 태어나고 나서 [생활이 많이 달라졌지요]?", "vi": "Minsu, từ khi có con cuộc sống thay đổi nhiều nhỉ?"},
@@ -56,7 +56,7 @@
   {
     "title": "Xã hội già hóa",
     "titleKo": "고령화 사회",
-    "topic": "Xã hội",
+    "topic": "society",
     "speakers": {"A": {"name": "Phóng viên", "nameKo": "기자", "gender": "female"}, "B": {"name": "Giáo sư", "nameKo": "교수", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "교수님, 우리 사회의 [고령화 속도가] 매우 빠르다고 하는데요.", "vi": "Thưa giáo sư, nghe nói tốc độ già hóa của xã hội ta rất nhanh."},
@@ -74,7 +74,7 @@
   {
     "title": "Trí tuệ nhân tạo và việc làm",
     "titleKo": "인공지능과 일자리",
-    "topic": "Công nghệ",
+    "topic": "tech",
     "speakers": {"A": {"name": "Nam", "nameKo": "남", "gender": "male"}, "B": {"name": "Lan", "nameKo": "란", "gender": "female"}},
     "lines": [
       {"speaker": "A", "ko": "앞으로 인공지능이 [사람의 일자리를] 대신할 거라는 기사를 읽었어요.", "vi": "Mình đọc bài báo nói sau này trí tuệ nhân tạo sẽ thay thế việc làm của con người."},
@@ -92,7 +92,7 @@
   {
     "title": "Khác biệt văn hóa",
     "titleKo": "문화 차이",
-    "topic": "Văn hóa",
+    "topic": "leisure",
     "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "한국에 와서 [문화 차이를 느낀] 적이 있어요?", "vi": "Từ khi sang Hàn, cậu có từng cảm thấy khác biệt văn hóa không?"},
@@ -110,7 +110,7 @@
   {
     "title": "Thuê nhà",
     "titleKo": "집 구하기",
-    "topic": "Nhà ở",
+    "topic": "home",
     "speakers": {"A": {"name": "Môi giới", "nameKo": "중개사", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "어떤 집을 [찾고 계세요]?", "vi": "Anh đang tìm nhà như thế nào?"},
@@ -128,7 +128,7 @@
   {
     "title": "Tin giả",
     "titleKo": "가짜 뉴스",
-    "topic": "Truyền thông",
+    "topic": "tech",
     "speakers": {"A": {"name": "Lan", "nameKo": "란", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "어제 단체 대화방에 올라온 기사가 [사실이 아니라면서요]?", "vi": "Nghe nói bài báo đăng trong nhóm chat hôm qua không đúng sự thật à?"},
@@ -146,7 +146,7 @@
   {
     "title": "Văn hóa liên hoan công ty",
     "titleKo": "회식 문화",
-    "topic": "Nơi làm việc",
+    "topic": "work",
     "speakers": {"A": {"name": "Trưởng phòng", "nameKo": "부장", "gender": "male"}, "B": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}},
     "lines": [
       {"speaker": "A", "ko": "지영 씨, 요즘 젊은 직원들은 [회식을 별로] 좋아하지 않는 것 같던데 왜 그럴까요?", "vi": "Jiyeong này, dạo này nhân viên trẻ có vẻ không thích liên hoan lắm, sao thế nhỉ?"},
@@ -164,7 +164,7 @@
   {
     "title": "Kiệt sức vì công việc",
     "titleKo": "지친 마음",
-    "topic": "Sức khỏe",
+    "topic": "health",
     "speakers": {"A": {"name": "Chuyên viên tư vấn", "nameKo": "상담사", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "요즘 어떤 점이 [가장 힘드신가요]?", "vi": "Dạo này điều gì khiến anh mệt mỏi nhất?"},
@@ -182,7 +182,7 @@
   {
     "title": "Học thêm từ nhỏ",
     "titleKo": "조기 교육",
-    "topic": "Giáo dục",
+    "topic": "study",
     "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "요즘은 [말도 제대로 못하는] 아이에게 영어부터 가르친대요.", "vi": "Nghe nói giờ người ta dạy tiếng Anh cho cả trẻ nói còn chưa sõi."},
@@ -200,7 +200,7 @@
   {
     "title": "Giá cả leo thang",
     "titleKo": "오르는 물가",
-    "topic": "Kinh tế",
+    "topic": "society",
     "speakers": {"A": {"name": "Minsu", "nameKo": "민수", "gender": "male"}, "B": {"name": "Lan", "nameKo": "란", "gender": "female"}},
     "lines": [
       {"speaker": "A", "ko": "장을 보러 갔다가 [가격을 보고] 깜짝 놀랐어요.", "vi": "Tôi đi chợ mà giật mình khi nhìn giá."},
@@ -218,7 +218,7 @@
   {
     "title": "Nghỉ việc để khởi nghiệp",
     "titleKo": "창업을 꿈꾸며",
-    "topic": "Khởi nghiệp",
+    "topic": "work",
     "speakers": {"A": {"name": "Lan", "nameKo": "란", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "남 씨, [회사를 그만둔다는] 소문이 사실이에요?", "vi": "Nam ơi, tin đồn cậu nghỉ việc là thật à?"},
@@ -236,7 +236,7 @@
   {
     "title": "Mất ngủ",
     "titleKo": "잠 못 드는 밤",
-    "topic": "Sức khỏe",
+    "topic": "health",
     "speakers": {"A": {"name": "Bác sĩ", "nameKo": "의사", "gender": "male"}, "B": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}},
     "lines": [
       {"speaker": "A", "ko": "잠을 [제대로 못 주무신 지] 얼마나 되셨어요?", "vi": "Chị ngủ không ngon bao lâu rồi?"},
@@ -254,7 +254,7 @@
   {
     "title": "Nghiện điện thoại",
     "titleKo": "스마트폰 중독",
-    "topic": "Công nghệ",
+    "topic": "tech",
     "speakers": {"A": {"name": "Minsu", "nameKo": "민수", "gender": "male"}, "B": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}},
     "lines": [
       {"speaker": "A", "ko": "어제 휴대폰을 집에 두고 나왔는데 [하루 종일 불안했어요].", "vi": "Hôm qua tôi để quên điện thoại ở nhà mà bất an suốt cả ngày."},
@@ -272,7 +272,7 @@
   {
     "title": "Quá tải du khách",
     "titleKo": "관광객이 너무 많은 마을",
-    "topic": "Du lịch",
+    "topic": "travel",
     "speakers": {"A": {"name": "Phóng viên", "nameKo": "기자", "gender": "female"}, "B": {"name": "Người dân", "nameKo": "주민", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "이 마을이 [관광지로 유명해진] 뒤에 무엇이 달라졌습니까?", "vi": "Từ khi làng nổi tiếng là điểm du lịch, điều gì đã thay đổi ạ?"},
@@ -290,7 +290,7 @@
   {
     "title": "Ở triển lãm tranh",
     "titleKo": "미술 전시회에서",
-    "topic": "Nghệ thuật",
+    "topic": "leisure",
     "speakers": {"A": {"name": "Nam", "nameKo": "남", "gender": "male"}, "B": {"name": "Lan", "nameKo": "란", "gender": "female"}},
     "lines": [
       {"speaker": "A", "ko": "이 그림은 [아무리 봐도] 무엇을 그린 건지 모르겠어요.", "vi": "Bức này mình nhìn mãi cũng không hiểu vẽ gì."},
@@ -308,7 +308,7 @@
   {
     "title": "Xe tự lái",
     "titleKo": "자율 주행 자동차",
-    "topic": "Giao thông",
+    "topic": "travel",
     "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "머지않아 [운전자 없이] 달리는 차를 흔히 볼 수 있을 거래요.", "vi": "Nghe nói chẳng bao lâu nữa xe chạy không người lái sẽ rất phổ biến."},
@@ -326,7 +326,7 @@
   {
     "title": "Sống một mình",
     "titleKo": "혼자 사는 사람들",
-    "topic": "Xã hội",
+    "topic": "people",
     "speakers": {"A": {"name": "Lan", "nameKo": "란", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
     "lines": [
       {"speaker": "A", "ko": "요즘 [혼자 사는 사람이] 세 집에 한 집꼴이래요.", "vi": "Nghe nói bây giờ cứ ba nhà thì có một nhà sống một mình."},
@@ -344,7 +344,7 @@
   {
     "title": "Hoạt động tình nguyện",
     "titleKo": "봉사 활동",
-    "topic": "Tình nguyện",
+    "topic": "people",
     "speakers": {"A": {"name": "Nam", "nameKo": "남", "gender": "male"}, "B": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}},
     "lines": [
       {"speaker": "A", "ko": "지영 씨는 [주말마다 봉사 활동을] 한다면서요?", "vi": "Nghe nói cuối tuần nào Jiyeong cũng đi tình nguyện à?"},
@@ -357,6 +357,114 @@
       {"speaker": "B", "ko": "맞아요. 어르신들이 [손을 꼭 잡아 주실] 때마다 눈물이 날 것 같아요.", "vi": "Đúng thế. Mỗi lần các cụ nắm chặt tay mình là mình muốn khóc."},
       {"speaker": "A", "ko": "저도 [함께할 수 있을까요]? 특별한 [자격이 필요한가요]?", "vi": "Mình tham gia cùng được không? Có cần điều kiện gì đặc biệt không?"},
       {"speaker": "B", "ko": "아니요, [따뜻한 마음만 있으면] 누구든지 환영이에요.", "vi": "Không, chỉ cần có tấm lòng ấm áp thì ai cũng được chào đón."}
+    ]
+  },
+  {
+    "title": "Ăn chay",
+    "titleKo": "채식을 시작한 이유",
+    "topic": "food",
+    "speakers": {"A": {"name": "Nam", "nameKo": "남", "gender": "male"}, "B": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "지영 씨, [고기를 끊었다면서요]?", "vi": "Jiyeong, nghe nói cậu bỏ ăn thịt rồi à?"},
+      {"speaker": "B", "ko": "네, [석 달 전부터] 채식을 하고 있어요.", "vi": "Ừ, mình ăn chay từ ba tháng trước."},
+      {"speaker": "A", "ko": "특별한 [계기가 있었어요]?", "vi": "Có lý do đặc biệt gì không?"},
+      {"speaker": "B", "ko": "[건강 때문이기도] 하지만 환경에 대한 책을 읽고 [생각이 많아졌거든요].", "vi": "Một phần vì sức khỏe, nhưng mình đọc một cuốn sách về môi trường rồi suy nghĩ nhiều."},
+      {"speaker": "A", "ko": "고기를 안 먹으면 [영양이 부족하지] 않아요?", "vi": "Không ăn thịt thì có thiếu chất không?"},
+      {"speaker": "B", "ko": "콩이나 두부로 [충분히 보충할 수] 있어요.", "vi": "Có thể bổ sung đủ bằng đậu hoặc đậu phụ."},
+      {"speaker": "A", "ko": "회식이나 모임에 [가면 불편할] 것 같은데요.", "vi": "Đi liên hoan hay họp mặt chắc bất tiện lắm."},
+      {"speaker": "B", "ko": "처음에는 [눈치가 보였는데] 이제는 다들 이해해 줘요.", "vi": "Lúc đầu mình cũng ngại, nhưng giờ ai cũng thông cảm."},
+      {"speaker": "A", "ko": "저는 [완전히 끊을] 자신은 없고 일주일에 하루만 해 볼까 해요.", "vi": "Mình không tự tin bỏ hẳn, chắc thử một tuần một ngày thôi."},
+      {"speaker": "B", "ko": "그것도 좋지요. [무리하지 않아야] 오래 할 수 있으니까요.", "vi": "Thế cũng tốt. Không quá sức thì mới duy trì lâu được."}
+    ]
+  },
+  {
+    "title": "Giữ gìn món ăn truyền thống",
+    "titleKo": "삼대째 이어 온 맛",
+    "topic": "food",
+    "speakers": {"A": {"name": "Phóng viên", "nameKo": "기자", "gender": "female"}, "B": {"name": "Chủ quán", "nameKo": "주인", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "이 식당은 [문을 연 지] 얼마나 됐습니까?", "vi": "Nhà hàng này mở được bao lâu rồi ạ?"},
+      {"speaker": "B", "ko": "할머니 때부터 시작했으니까 [칠십 년이 넘었습니다].", "vi": "Bắt đầu từ thời bà tôi nên đã hơn bảy mươi năm."},
+      {"speaker": "A", "ko": "오랫동안 [사랑받는 비결이] 무엇입니까?", "vi": "Bí quyết để được yêu mến lâu như vậy là gì?"},
+      {"speaker": "B", "ko": "특별한 건 없습니다. [재료를 아끼지 않는] 것뿐입니다.", "vi": "Không có gì đặc biệt. Chỉ là không tiếc nguyên liệu thôi."},
+      {"speaker": "A", "ko": "국물 맛이 [깊다고 소문이] 났던데요.", "vi": "Nghe đồn nước dùng ở đây rất đậm đà."},
+      {"speaker": "B", "ko": "매일 새벽 네 시에 일어나 [열두 시간 이상] 끓입니다.", "vi": "Ngày nào tôi cũng dậy lúc 4 giờ sáng và ninh hơn mười hai tiếng."},
+      {"speaker": "A", "ko": "그 일을 [혼자 하시기에는] 힘드시겠습니다.", "vi": "Một mình làm việc đó chắc vất vả lắm."},
+      {"speaker": "B", "ko": "다행히 딸이 [가게를 물려받겠다고] 해서 요즘은 함께 합니다.", "vi": "May là con gái tôi nói sẽ nối nghiệp nên dạo này hai bố con cùng làm."},
+      {"speaker": "A", "ko": "[분점을 내자는] 제안도 많이 받으셨지요?", "vi": "Chắc ông cũng nhận nhiều lời mời mở chi nhánh?"},
+      {"speaker": "B", "ko": "네, 하지만 [맛이 달라질까 봐] 모두 [거절했습니다].", "vi": "Vâng, nhưng sợ hương vị thay đổi nên tôi từ chối hết."}
+    ]
+  },
+  {
+    "title": "Mua đồ cũ",
+    "titleKo": "중고 거래",
+    "topic": "shopping",
+    "speakers": {"A": {"name": "Minsu", "nameKo": "민수", "gender": "male"}, "B": {"name": "Lan", "nameKo": "란", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "란 씨, 이 책상 [새로 장만했어요]?", "vi": "Lan ơi, cái bàn này chị mới sắm à?"},
+      {"speaker": "B", "ko": "네, 그런데 [새것이 아니라] 중고예요.", "vi": "Vâng, nhưng không phải đồ mới mà là đồ cũ."},
+      {"speaker": "A", "ko": "[전혀 티가 안] 나는데요. 어디서 구했어요?", "vi": "Chẳng nhận ra chút nào. Chị tìm ở đâu thế?"},
+      {"speaker": "B", "ko": "동네 사람들끼리 [물건을 사고파는] 앱이 있어요.", "vi": "Có ứng dụng để người trong khu mua bán đồ với nhau."},
+      {"speaker": "A", "ko": "[사기를 당할까 봐] 불안하지 않아요?", "vi": "Chị không sợ bị lừa sao?"},
+      {"speaker": "B", "ko": "그래서 [직접 만나서] 물건을 확인한 다음에 돈을 줘요.", "vi": "Vì thế tôi gặp trực tiếp, xem đồ xong mới đưa tiền."},
+      {"speaker": "A", "ko": "그렇게 하면 [믿을 만하겠네요].", "vi": "Làm vậy thì đáng tin đấy."},
+      {"speaker": "B", "ko": "저도 [안 쓰는 물건을] 올렸는데 [하루 만에] 다 팔렸어요.", "vi": "Tôi cũng đăng đồ không dùng, một ngày là bán hết."},
+      {"speaker": "A", "ko": "버리기 아까운 물건이 많은데 [저도 정리해] 봐야겠어요.", "vi": "Tôi có nhiều đồ bỏ thì tiếc, chắc cũng phải dọn thử xem."},
+      {"speaker": "B", "ko": "돈도 벌고 [자원도 아끼고], 일석이조예요.", "vi": "Vừa kiếm được tiền vừa tiết kiệm tài nguyên, một công đôi việc."}
+    ]
+  },
+  {
+    "title": "Khiếu nại dịch vụ",
+    "titleKo": "고객 상담",
+    "topic": "shopping",
+    "speakers": {"A": {"name": "Nhân viên tư vấn", "nameKo": "상담원", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "고객 센터입니다. [무엇을 도와드릴까요]?", "vi": "Trung tâm khách hàng xin nghe. Tôi có thể giúp gì ạ?"},
+      {"speaker": "B", "ko": "지난주에 청소기를 주문했는데 [다른 제품이] 배송됐습니다.", "vi": "Tuần trước tôi đặt máy hút bụi nhưng lại được giao sản phẩm khác."},
+      {"speaker": "A", "ko": "[불편을 드려] 죄송합니다. 주문 번호를 [말씀해 주시겠습니까]?", "vi": "Xin lỗi vì đã gây bất tiện. Anh cho tôi xin mã đơn hàng ạ?"},
+      {"speaker": "B", "ko": "공삼이칠입니다. 게시판에도 글을 남겼는데 [아무런 답변이] 없더라고요.", "vi": "0327 ạ. Tôi cũng đã để lại lời nhắn trên trang web mà chẳng có phản hồi nào."},
+      {"speaker": "A", "ko": "확인해 보니 [저희 쪽 실수로] 잘못 발송됐습니다.", "vi": "Tôi kiểm tra thì thấy do sơ suất bên tôi nên đã gửi nhầm ạ."},
+      {"speaker": "B", "ko": "그럼 반품 비용은 [누가 부담합니까]?", "vi": "Vậy ai chịu phí trả hàng?"},
+      {"speaker": "A", "ko": "물론 [저희가 부담하겠습니다]. 내일 기사님이 방문해서 [수거해 갈] 예정입니다.", "vi": "Tất nhiên bên tôi chịu ạ. Ngày mai nhân viên sẽ đến lấy hàng về."},
+      {"speaker": "B", "ko": "새 제품은 [언제 받을 수] 있을까요?", "vi": "Khi nào tôi nhận được sản phẩm mới?"},
+      {"speaker": "A", "ko": "[늦어도 모레까지는] 도착할 겁니다.", "vi": "Chậm nhất là ngày kia sẽ đến ạ."},
+      {"speaker": "B", "ko": "알겠습니다. 이런 일이 [다시 생기지 않도록] 신경 써 주세요.", "vi": "Tôi hiểu rồi. Mong bên chị chú ý để chuyện này không tái diễn."}
+    ]
+  },
+  {
+    "title": "Học suốt đời",
+    "titleKo": "예순에 시작한 공부",
+    "topic": "study",
+    "speakers": {"A": {"name": "Phóng viên", "nameKo": "기자", "gender": "male"}, "B": {"name": "Bà cụ", "nameKo": "할머니", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "[예순이 넘은 나이에] 대학에 입학하셨다고 들었습니다.", "vi": "Tôi nghe nói bà vào đại học khi đã ngoài sáu mươi."},
+      {"speaker": "B", "ko": "네, 젊을 때 [집안 형편이 어려워서] 학교를 그만뒀거든요.", "vi": "Vâng, hồi trẻ nhà nghèo nên tôi phải bỏ học."},
+      {"speaker": "A", "ko": "공부를 다시 [시작하기로 결심하신] 이유가 무엇입니까?", "vi": "Lý do bà quyết tâm học lại là gì ạ?"},
+      {"speaker": "B", "ko": "아이들을 [다 키우고 나니까] 이제는 저를 위해 살고 싶었어요.", "vi": "Nuôi con lớn xong, tôi muốn sống cho chính mình."},
+      {"speaker": "A", "ko": "젊은 학생들과 함께 [수업을 듣는 것이] 힘들지 않으십니까?", "vi": "Học cùng các bạn trẻ có khó không ạ?"},
+      {"speaker": "B", "ko": "[외운 것을 금방] 잊어버리니까 남들보다 [두 배로 노력해야] 해요.", "vi": "Tôi học trước quên sau nên phải cố gắng gấp đôi người khác."},
+      {"speaker": "A", "ko": "가족들의 [반응은 어땠습니까]?", "vi": "Gia đình phản ứng thế nào ạ?"},
+      {"speaker": "B", "ko": "처음에는 [말리던 남편이] 지금은 도시락까지 싸 줍니다.", "vi": "Ông nhà lúc đầu can ngăn, giờ còn chuẩn bị cả cơm hộp cho tôi."},
+      {"speaker": "A", "ko": "앞으로의 [목표가 있으시다면요]?", "vi": "Mục tiêu sắp tới của bà là gì ạ?"},
+      {"speaker": "B", "ko": "졸업하면 [글을 모르는 노인들을] 가르치고 싶습니다.", "vi": "Tốt nghiệp xong tôi muốn dạy những người già không biết chữ."}
+    ]
+  },
+  {
+    "title": "Thời tiết bất thường",
+    "titleKo": "이상 기후",
+    "topic": "nature",
+    "speakers": {"A": {"name": "Lan", "nameKo": "란", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "사월인데 [한여름처럼 덥네요].", "vi": "Mới tháng Tư mà nóng như giữa hè."},
+      {"speaker": "B", "ko": "뉴스를 보니까 [백 년 만에 가장] 더운 봄이래요.", "vi": "Xem tin tức thì thấy bảo đây là mùa xuân nóng nhất trong một trăm năm."},
+      {"speaker": "A", "ko": "작년에는 [비가 너무 많이] 와서 난리였잖아요.", "vi": "Năm ngoái thì mưa quá nhiều nên khốn đốn còn gì."},
+      {"speaker": "B", "ko": "네, 해마다 날씨를 [예측하기가 어려워지는] 것 같아요.", "vi": "Ừ, hình như mỗi năm thời tiết càng khó đoán."},
+      {"speaker": "A", "ko": "꽃이 [일찍 피는 바람에] 축제도 취소됐대요.", "vi": "Nghe nói vì hoa nở sớm nên lễ hội cũng bị hủy."},
+      {"speaker": "B", "ko": "저희 고향에서는 [가뭄 때문에] 농사를 망친 사람도 있어요.", "vi": "Ở quê mình có người mất mùa vì hạn hán."},
+      {"speaker": "A", "ko": "이게 다 [지구가 뜨거워진] 탓이겠지요.", "vi": "Tất cả chắc là do Trái Đất nóng lên."},
+      {"speaker": "B", "ko": "맞아요. 당장 [편한 생활만 생각하다가는] 더 큰 피해를 [입게 될 거예요].", "vi": "Đúng vậy. Nếu chỉ nghĩ đến sự tiện lợi trước mắt thì sẽ chịu thiệt hại lớn hơn."},
+      {"speaker": "A", "ko": "저부터 [에어컨 사용을 줄여야겠어요].", "vi": "Trước hết mình phải giảm dùng điều hòa."},
+      {"speaker": "B", "ko": "가까운 거리는 [걸어 다니는 것도] 도움이 돼요.", "vi": "Quãng đường gần thì đi bộ cũng có ích."}
     ]
   }
 ]

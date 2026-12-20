@@ -35,8 +35,10 @@ test('addresses', () => {
   expect(parseRoute(paths.unit('s4-u12'))).toEqual({ name: 'unit', level: 4, id: 's4-u12' });
   expect(parseRoute(paths.review)).toEqual({ name: 'review' });
   expect(parseRoute(paths.hangul)).toEqual({ name: 'hangul' });
-  expect(parseRoute(paths.dictation(2))).toEqual({ name: 'dictation', group: 2 });
-  expect(parseRoute(paths.dictation(3, 10))).toEqual({ name: 'dictation', group: 3, number: 10 });
+  expect(parseRoute(paths.dictation(2))).toEqual({ name: 'dictation', stage: 2 });
+  expect(parseRoute(paths.dictation(3, 'food', 10))).toEqual({ name: 'dictation', stage: 3, topic: 'food', number: 10 });
+  expect(parseRoute(paths.words(1, 'travel'))).toEqual({ name: 'words', stage: 1, topic: 'travel' });
+  expect(parseRoute('tu-vung-1-nothing')).toEqual({ name: 'home' });
   expect(parseRoute('nghe-chep-4')).toEqual({ name: 'home' });
   expect(parseRoute(paths.collections)).toEqual({ name: 'collections' });
   expect(parseRoute(paths.collection('mabc123xyz'))).toEqual({ name: 'collection', id: 'mabc123xyz' });

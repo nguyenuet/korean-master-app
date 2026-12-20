@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest';
-import { DICTATION_LEVELS, loadDictations, partsOf, sameByEar, spokenText } from '../src/data/dictation';
+import { loadDictations, partsOf, sameByEar, spokenText } from '../src/data/dictation';
+import { STAGES, TOPIC_GROUPS } from '../src/data/topics';
 import { eraseLetter, letterOfKey, typeLetter } from '../src/lib/hangulInput';
 
 const type = (letters: string) => [...letters].reduce(typeLetter, '');
@@ -27,14 +28,19 @@ test('spaces and punctuation do not count', () => {
   expect(sameByEar('한잔', '한 잔')).toBe(true);
   expect(sameByEar('한 잔. ', '한 잔')).toBe(true);
   expect(sameByEar('시끄러웠죠', '시끄러웠지요')).toBe(true);
+  expect(sameByEar('4시쯤', '네 시쯤')).toBe(true);
+  expect(sameByEar('12쪽이에요', '십이 쪽이에요')).toBe(true);
+  expect(sameByEar('9500', '구천오백')).toBe(true);
+  expect(sameByEar('30000원에', '삼만 원에')).toBe(true);
+  expect(sameByEar('5시쯤', '네 시쯤')).toBe(false);
   expect(sameByEar('한 장', '한 잔')).toBe(false);
   expect(sameByEar(undefined, '한 잔')).toBe(false);
 });
 
 test('every conversation can be completed', async () => {
-  for (const { id } of DICTATION_LEVELS) {
+  for (const { id } of STAGES) {
     const list = await loadDictations(id);
-    expect(list.length).toBeGreaterThanOrEqual(10);
+    for (const t of TOPIC_GROUPS.flatMap((g) => g.topics)) expect(list.filter((d) => d.topic === t.id).length, t.name).toBeGreaterThanOrEqual(2);
     expect(new Set(list.map((d) => d.titleKo)).size).toBe(list.length);
     for (const d of list) {
       const gaps = partsOf(d.lines)

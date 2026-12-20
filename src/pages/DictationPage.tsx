@@ -1,79 +1,59 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
-import { ArrowRight, Check, Keyboard, RotateCcw } from 'lucide-react';
+import { ArrowRight, Keyboard, RotateCcw } from 'lucide-react';
 import { DialogueBubble } from '../components/lesson/DialogueBubble';
 import { DialoguePlayer } from '../components/lesson/DialoguePlayer';
+import { LessonList } from '../components/topics/LessonList';
+import { TopicGrid } from '../components/topics/TopicGrid';
 import { HangulKeyboard } from '../components/ui/HangulKeyboard';
 import { Loading } from '../components/ui/Loading';
 import { AudioSpeed, SpeakButton, useAudioState } from '../components/ui/SpeakButton';
-import { DICTATION_LEVELS, dictationId, loadDictations, partsOf, sameByEar, spokenText, type Dictation } from '../data/dictation';
+import { dictationId, loadDictations, partsOf, sameByEar, spokenText, type Dictation } from '../data/dictation';
+import { topicName } from '../data/topics';
 import { lessonPassed, percent } from '../lib/grading';
 import { eraseLetter, letterOfKey, typeLetter } from '../lib/hangulInput';
 import { paths } from '../routes';
 import { AudioService } from '../services/audio';
-import { progressStore, useProgress } from '../services/progress';
+import { progressStore } from '../services/progress';
+import { useLoaded } from '../services/useUnits';
 
-/** The conversations of a level, or one of them */
-export function DictationPage({ level, number, onGo }: { level: number; number?: number; onGo: (to: string) => void }) {
-  const [list, setList] = useState<Dictation[] | null>(null);
-  const [failed, setFailed] = useState(false);
-  useEffect(() => {
-    loadDictations(level).then(setList, () => setFailed(true));
-  }, [level]);
-
-  if (!list) return <Loading failed={failed} what="hội thoại" />;
-  const item = number ? list[number - 1] : undefined;
-  if (!item || !number) return <List level={level} list={list} onGo={onGo} />;
-  return (
-    <Exercise
-      item={item}
-      id={dictationId(level, number)}
-      onNext={number < list.length ? () => onGo(paths.dictation(level, number + 1)) : undefined}
-      onList={() => onGo(paths.dictation(level))}
-    />
-  );
+interface Props {
+  stage: number;
+  topic?: string;
+  /** Place in the file of the stage, not in the topic */
+  number?: number;
+  onGo: (to: string) => void;
 }
 
-function List({ level, list, onGo }: { level: number; list: Dictation[]; onGo: (to: string) => void }) {
-  const { progress } = useProgress();
+/** Topics of a stage, the conversations of a topic, or one of them */
+export function DictationPage({ stage, topic, number, onGo }: Props) {
+  const { items, failed } = useLoaded([String(stage)], (id) => loadDictations(Number(id)));
+  if (!items) return <Loading failed={failed} what="hội thoại" />;
+
+  const all = items[0].map((d, i) => ({ ...d, number: i + 1, id: dictationId(stage, i + 1) }));
+  if (!topic) {
+    return (
+      <TopicGrid
+        title="Nghe chép"
+        stage={stage}
+        lessons={all}
+        onStage={(s) => onGo(paths.dictation(s))}
+        onTopic={(t) => onGo(paths.dictation(stage, t))}
+      />
+    );
+  }
+  const inTopic = all.filter((d) => d.topic === topic);
+  const at = inTopic.findIndex((d) => d.number === number);
+  const open = (d: { number: number }) => () => onGo(paths.dictation(stage, topic, d.number));
+  if (at < 0) {
+    return <LessonList stage={stage} topic={topic} lessons={inTopic.map((d) => ({ id: d.id, title: d.title, ko: d.titleKo, open: open(d) }))} />;
+  }
   return (
-    <div className="mx-auto max-w-3xl">
-      <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">Nghe chép</h1>
-      <div className="seg mt-6" role="group" aria-label="Cấp độ">
-        {DICTATION_LEVELS.map((l) => (
-          <button key={l.id} aria-pressed={l.id === level} onClick={() => onGo(paths.dictation(l.id))}>
-            {l.name}
-          </button>
-        ))}
-      </div>
-      <ol className="mt-6 divide-y divide-line">
-        {list.map((d, i) => {
-          const result = progress.units[dictationId(level, i + 1)];
-          return (
-            <li key={i}>
-              <button
-                onClick={() => onGo(paths.dictation(level, i + 1))}
-                className="group flex min-h-[76px] w-full items-center gap-4 py-3 text-left"
-              >
-                <span
-                  className={`grid h-11 w-11 shrink-0 place-items-center rounded-full text-base font-bold tabular-nums ${
-                    result?.completed ? 'bg-good text-white' : 'bg-canvas text-ink-soft'
-                  }`}
-                >
-                  {result?.completed ? <Check className="h-5 w-5" strokeWidth={3} aria-label="Đã hoàn thành" /> : i + 1}
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-sm font-semibold text-accent-text">{d.topic}</span>
-                  <span className="block text-[17px] font-bold leading-snug">{d.title}</span>
-                  <span className="block font-ko text-sm text-ink-mute">{d.titleKo}</span>
-                </span>
-                {result && <span className="text-sm font-semibold tabular-nums text-ink-mute">{result.best_score}%</span>}
-                <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute transition-transform group-hover:translate-x-1" />
-              </button>
-            </li>
-          );
-        })}
-      </ol>
-    </div>
+    <Exercise
+      item={inTopic[at]}
+      id={inTopic[at].id}
+      onNext={inTopic[at + 1] && open(inTopic[at + 1])}
+      onList={() => onGo(paths.dictation(stage, topic))}
+    />
   );
 }
 
@@ -147,7 +127,7 @@ function Exercise({ item, id, onNext, onList }: { item: Dictation; id: string; o
     <div className={`mx-auto max-w-3xl ${keyboard ? 'pb-64' : ''}`}>
       <div className="flex items-start justify-between gap-4">
         <div>
-          <p className="text-sm font-semibold text-accent-text">{item.topic}</p>
+          <p className="text-sm font-semibold text-accent-text">{topicName(item.topic)}</p>
           <h1 className="mt-1.5 text-3xl font-extrabold tracking-tight sm:text-4xl">{item.title}</h1>
           <p className="mt-1 font-ko text-lg text-ink-mute">{item.titleKo}</p>
         </div>
@@ -164,7 +144,7 @@ function Exercise({ item, id, onNext, onList }: { item: Dictation; id: string; o
               <RotateCcw className="h-4 w-4" /> Làm lại
             </button>
             <button onClick={onNext ?? onList} className="btn-primary">
-              {onNext ? 'Bài tiếp' : 'Về danh sách'} <ArrowRight className="h-4 w-4" />
+              {onNext ? 'Bài tiếp' : 'Về chủ đề'} <ArrowRight className="h-4 w-4" />
             </button>
           </div>
         </div>

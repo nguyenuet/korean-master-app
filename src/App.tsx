@@ -6,7 +6,7 @@ import { SyncDialog } from './components/layout/SyncDialog';
 import { TopBar } from './components/layout/TopBar';
 import { Loading } from './components/ui/Loading';
 import { LEVELS } from './data/curriculum';
-import { DICTATION_LEVELS } from './data/dictation';
+import { stageOf } from './data/topics';
 import { CollectionPage } from './pages/CollectionPage';
 import { CollectionsPage } from './pages/CollectionsPage';
 import { DictationPage } from './pages/DictationPage';
@@ -16,6 +16,7 @@ import { HomePage } from './pages/HomePage';
 import { LevelPage } from './pages/LevelPage';
 import { ReviewPage } from './pages/ReviewPage';
 import { UnitPage } from './pages/UnitPage';
+import { WordsPage } from './pages/WordsPage';
 import { parseRoute, type Route } from './routes';
 import { AudioService } from './services/audio';
 import { useCollections } from './services/collections';
@@ -33,7 +34,7 @@ export function App() {
   const [showSync, setShowSync] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
   const route = parseRoute(path);
-  const colors = 'level' in route ? route.level : route.name === 'dictation' ? DICTATION_LEVELS[route.group - 1].theme : null;
+  const colors = 'level' in route ? route.level : 'stage' in route ? stageOf(route.stage).theme : null;
   useEnrollWords();
 
   useEffect(() => {
@@ -100,7 +101,9 @@ function Page({ route, onGo, onOpenSync }: { route: Route; onGo: (to: string) =>
     case 'hangul':
       return <HangulPage onGo={onGo} />;
     case 'dictation':
-      return <DictationPage level={route.group} number={route.number} onGo={onGo} />;
+      return <DictationPage {...route} onGo={onGo} />;
+    case 'words':
+      return <WordsPage {...route} onGo={onGo} />;
     case 'collections':
       return <CollectionsPage onGo={onGo} />;
     case 'home':

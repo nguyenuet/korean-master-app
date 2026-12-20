@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import { hangulQuiz } from '../src/data/hangul';
-import { answerReview, dueKeys, restoreReview } from '../src/services/reviews';
+import { answerReview, dueKeys, enroll, restoreReview } from '../src/services/reviews';
 import { cleanReviews, mergeReviews, type Review } from '../src/shared/reviews';
 
 const today = '2026-12-20';
@@ -43,6 +43,17 @@ test('the latest answer wins whichever copy comes first', () => {
   const b = { k: [0, '2026-12-21', 30] as Review, other: [0, today, 0] as Review };
   expect(mergeReviews(a, b)).toEqual(b);
   expect(mergeReviews(b, a)).toEqual(b);
+});
+
+test('a word already in the review does not join twice', () => {
+  const vocab = ['버스', '역'].map((ko) => ({ ko, vi: '', roman: '', example: '', exampleVi: '' }));
+  const all = { 'v:s1-u1:버스': [2, today, 9] as Review };
+  const next = enroll(all, [
+    { id: 't1-travel-2', vocab },
+    { id: 't2-travel-2', vocab },
+  ]);
+  expect(Object.keys(next)).toEqual(['v:s1-u1:버스', 'v:t1-travel-2:역']);
+  expect(cleanReviews(next)).toEqual(next);
 });
 
 test('malformed reviews are dropped', () => {

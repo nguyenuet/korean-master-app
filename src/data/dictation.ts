@@ -1,23 +1,18 @@
+import { nativeNumber, sinoNumber } from '../lib/koreanNumbers';
 import type { Dialogue, DialogueLine } from '../types';
 
 /** A conversation to complete by ear. In `ko` the gaps stand in square brackets: "커피 [한 잔] 주세요." */
 export interface Dictation extends Omit<Dialogue, 'context'> {
   titleKo: string;
+  /** Id in data/topics.ts */
   topic: string;
 }
 
-/** `theme` is the level whose colours are used */
-export const DICTATION_LEVELS = [
-  { id: 1, name: 'Sơ cấp', theme: 1 },
-  { id: 2, name: 'Trung cấp', theme: 3 },
-  { id: 3, name: 'Cao cấp', theme: 5 },
-];
-
 const files = import.meta.glob<Dictation[]>('./dictation/*.json', { import: 'default' });
-export const loadDictations = (level: number) => files[`./dictation/${level}.json`]();
+export const loadDictations = (stage: number) => files[`./dictation/${stage}.json`]();
 
-/** Key of the result in the learner's progress; `number` counts from 1, so new conversations go at the end of a file */
-export const dictationId = (level: number, number: number) => `dictation-${level}-${number}`;
+/** Key of the result in the learner's progress; `number` is the place in the file from 1, so new conversations go at its end */
+export const dictationId = (stage: number, number: number) => `dictation-${stage}-${number}`;
 
 export interface Part {
   text: string;
@@ -43,5 +38,9 @@ const bare = (s = '') =>
     .normalize('NFC')
     .replace(/[\s.,!?~]/g, '')
     .replace(/죠/g, '지요');
-/** What cannot be heard does not count: spaces, punctuation, 죠 for 지요 */
-export const sameByEar = (typed: string | undefined, right: string) => bare(typed) === bare(right);
+
+/** What cannot be heard does not count: spaces, punctuation, 죠 for 지요, digits for number words */
+export function sameByEar(typed: string | undefined, right: string): boolean {
+  const heard = bare(typed);
+  return [heard, heard.replace(/\d+/g, sinoNumber), heard.replace(/\d+/g, nativeNumber)].includes(bare(right));
+}

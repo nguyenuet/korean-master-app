@@ -1,4 +1,4 @@
-import { ArrowRight, Brain, Headphones } from 'lucide-react';
+import { ArrowRight, BookA, Brain, Headphones } from 'lucide-react';
 import { Cover } from '../components/ui/Cover';
 import { StreakCalendar } from '../components/ui/StreakCalendar';
 import { ALL_UNITS, LEVELS } from '../data/curriculum';
@@ -48,14 +48,20 @@ export function HomePage({ lastUnit, onGo, onOpenSync }: { lastUnit: string | nu
             <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute transition-transform group-hover:translate-x-1" />
           </button>
         )}
-        <button
-          onClick={() => onGo(paths.dictation())}
-          className="group flex w-full items-center gap-4 rounded-3xl bg-canvas p-5 text-left transition-colors hover:bg-ink/[0.06] sm:px-7"
-        >
-          <Headphones className="h-7 w-7 shrink-0" />
-          <span className="flex-1 text-lg font-bold sm:text-xl">Nghe chép</span>
-          <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute transition-transform group-hover:translate-x-1" />
-        </button>
+        {[
+          { to: paths.dictation(), name: 'Nghe chép', Icon: Headphones },
+          { to: paths.words(), name: 'Từ vựng', Icon: BookA },
+        ].map(({ to, name, Icon }) => (
+          <button
+            key={to}
+            onClick={() => onGo(to)}
+            className="group flex w-full items-center gap-4 rounded-3xl bg-canvas p-5 text-left transition-colors hover:bg-ink/[0.06] sm:px-7"
+          >
+            <Icon className="h-7 w-7 shrink-0" />
+            <span className="flex-1 text-lg font-bold sm:text-xl">{name}</span>
+            <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute transition-transform group-hover:translate-x-1" />
+          </button>
+        ))}
       </div>
 
       <section>
