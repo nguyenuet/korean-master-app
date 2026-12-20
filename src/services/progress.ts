@@ -143,10 +143,9 @@ export const progressStore = {
     setProgress((p) => markActive(p));
   },
 
-  completeUnit(unitId: string, score: number) {
+  completeUnit(unitId: string, score: number, passed = score >= 60) {
     setProgress((p) => {
       const prev: UnitProgress = p.units[unitId] || { unit_id: unitId, completed: false, best_score: 0 };
-      const passed = score >= 60;
       return markActive({
         ...p,
         units: {

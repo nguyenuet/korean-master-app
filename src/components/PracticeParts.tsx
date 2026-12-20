@@ -119,7 +119,6 @@ export function MatchBoard({
 
   return (
     <div>
-      <p className="mb-3 text-sm text-ink-mute">Chọn một mục tiếng Hàn, rồi chọn nghĩa của nó.</p>
       <div className="grid grid-cols-2 gap-2.5 sm:gap-4">
         <div className="space-y-2.5">
           {pairs.map((p, i) => {

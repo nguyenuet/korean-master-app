@@ -2,6 +2,8 @@ import type { Exercise, Unit } from '../types';
 
 export const EXAM_SIZE = 30;
 export const examId = (level: number) => `s${level}-exam`;
+/** The exam needs more than 80% (25 of 30); a lesson only 60% */
+export const examPassed = (score = 0) => score > 80;
 
 /** Same mix as a lesson's own exercises, times three */
 const MIX: Record<Exercise['type'], number> = { fill: 9, match: 3, reading: 6, 'listen-choice': 6, 'listen-order': 6 };

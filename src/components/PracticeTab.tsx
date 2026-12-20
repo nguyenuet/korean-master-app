@@ -63,6 +63,7 @@ export function PracticeTab({
   onAnswers,
   onSubmit,
   texts,
+  isPass = (score) => score >= 60,
   showSource,
   restart: newRound,
   back,
@@ -73,7 +74,9 @@ export function PracticeTab({
   onAnswers?: (answers: Record<number, Answer>) => void;
   onSubmit: (score: number) => void;
   /** Result headings, and the line shown below a failed one */
-  texts: { pass: string; fail: string; need: string };
+  texts: { pass: string; fail: string; need?: string };
+  /** Whether a score in percent passes; 60 and up unless told otherwise */
+  isPass?: (score: number) => boolean;
   /** Name the lesson each question comes from, once handed in */
   showSource?: boolean;
   /** Replaces starting the same questions over */
@@ -171,7 +174,7 @@ export function PracticeTab({
 
   // ---------------- Summary after submission ----------------
   if (submitted && view === 'summary') {
-    const passed = score >= 60;
+    const passed = isPass(score);
     const wrong = exercises.filter((_, i) => !results[i]);
     return (
       <div className="animate-pop">
@@ -180,13 +183,7 @@ export function PracticeTab({
             {correctCount}/{exercises.length}
           </p>
           <h2 className="mt-3 text-2xl font-extrabold">{passed ? texts.pass : texts.fail}</h2>
-          <p className="mt-1 text-sm text-ink-mute">
-            {correctCount === exercises.length
-              ? 'Đúng hết tất cả.'
-              : passed
-                ? 'Bấm vào câu sai để xem đáp án và giải thích.'
-                : texts.need}
-          </p>
+          {!passed && texts.need && <p className="mt-1 text-sm text-ink-mute">{texts.need}</p>}
           <div className="mt-6 flex flex-wrap justify-center gap-2.5">
             <button onClick={restart} className={passed ? 'btn-quiet' : 'btn-primary'}>
               <RotateCcw className="h-4 w-4" /> {newRound?.label ?? 'Làm lại'}

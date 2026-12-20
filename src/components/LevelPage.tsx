@@ -1,5 +1,5 @@
 import { ArrowRight, Check } from 'lucide-react';
-import { EXAM_SIZE, examId } from '../services/exam';
+import { EXAM_SIZE, examId, examPassed } from '../services/exam';
 import { useProgress } from '../services/progress';
 import type { Level, UnitOutline } from '../types';
 import { themeOf } from '../theme';
@@ -23,14 +23,14 @@ export function LevelPage({ level, onGo }: { level: Level; onGo: (to: string) =>
         style={{ background: t.cover[0], color: t.on }}
       >
         <span className="min-w-0 flex-1 p-6 sm:p-9">
-          {progress.units[examId(level.id)]?.completed && (
+          {examPassed(progress.units[examId(level.id)]?.best_score) && (
             <span className="mb-2 inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-[13px] font-semibold text-good">
               <Check className="h-3.5 w-3.5" strokeWidth={3.5} /> Đã đạt
             </span>
           )}
           <span className="block text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">Kiểm tra cuối cấp</span>
           <span className="mt-1 block text-[15px] font-medium sm:text-base">
-            {EXAM_SIZE} câu lấy từ cả {level.units.length} bài
+            {EXAM_SIZE} câu
           </span>
           <span className="mt-5 inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white px-5 text-[15px] font-semibold text-ink">
             Vào thi <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

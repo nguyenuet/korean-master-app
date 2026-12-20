@@ -39,9 +39,6 @@ export function CollectionsPage({ onGo }: { onGo: (to: string) => void }) {
   return (
     <div className="mx-auto max-w-4xl">
       <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">Bộ sưu tập</h1>
-      <p className="mt-2 text-lg text-ink-soft">
-        {list.length ? 'Chọn một bộ để ôn lại.' : 'Gom từ vựng và câu bài tập bạn muốn ôn vào từng bộ riêng.'}
-      </p>
 
       <form
         onSubmit={(e) => {
@@ -112,7 +109,7 @@ export function CollectionPage({ collection, onGo }: { collection: Collection; o
           key={round.no}
           exercises={round.exercises}
           onSubmit={() => progressStore.markStudied()}
-          texts={{ pass: 'Xong lượt ôn', fail: 'Xong lượt ôn', need: 'Bấm vào câu sai để xem đáp án và giải thích.' }}
+          texts={{ pass: 'Xong lượt ôn', fail: 'Xong lượt ôn' }}
           showSource
           restart={{ label: 'Ôn lượt nữa', run: start }}
           back={{ label: 'Về bộ sưu tập', run: () => setRound(null) }}
@@ -164,7 +161,6 @@ export function CollectionPage({ collection, onGo }: { collection: Collection; o
                 <button onClick={start} className="btn-primary min-h-[52px] px-7 text-base">
                   Làm bài <ArrowRight className="h-5 w-5" />
                 </button>
-                {questions.length > ROUND && <p className="text-sm text-ink-mute">Mỗi lượt lấy ngẫu nhiên {ROUND} câu.</p>}
               </div>
               <ul className="divide-y divide-line border-y border-line">
                 {questions.map((e) => {
