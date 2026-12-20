@@ -1,4 +1,4 @@
-import { useRef, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 type Side = 'left' | 'right';
 
@@ -28,6 +28,9 @@ export function SwipeCard({
   const from = useRef<number | null>(null);
   const moved = useRef(false);
   const gone = useRef(false);
+  const tap = useRef<number>();
+
+  useEffect(() => () => clearTimeout(tap.current), []);
 
   const release = () => {
     if (from.current === null) return;
@@ -51,6 +54,7 @@ export function SwipeCard({
         if (gone.current || e.button !== 0) return;
         from.current = e.clientX;
         moved.current = false;
+        clearTimeout(tap.current);
       }}
       onPointerMove={(e) => {
         if (from.current === null) return;
@@ -61,13 +65,20 @@ export function SwipeCard({
         setDragging(true);
         setX(dx);
       }}
-      onPointerUp={release}
+      onPointerUp={(e) => {
+        // Right after a swipe the browser sometimes sends no click for a tap
+        if (from.current !== null && !moved.current && !(e.target as HTMLElement).closest('button')) tap.current = window.setTimeout(onTap, 100);
+        release();
+      }}
       onPointerCancel={() => {
         from.current = null;
         setDragging(false);
         setX(0);
       }}
-      onClick={() => !moved.current && onTap()}
+      onClick={() => {
+        clearTimeout(tap.current);
+        if (!moved.current) onTap();
+      }}
       className={`relative flex min-h-[400px] cursor-grab touch-pan-y select-none flex-col items-center justify-center rounded-[28px] bg-accent-soft p-6 text-center active:cursor-grabbing sm:p-10 ${
         dragging ? '' : 'transition-transform duration-200 ease-out'
       }`}

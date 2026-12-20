@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowLeft, ArrowRight, Undo2 } from 'lucide-react';
+import { ArrowRight, Undo2 } from 'lucide-react';
 import { Loading } from '../components/ui/Loading';
 import { AudioSpeed, SpeakButton } from '../components/ui/SpeakButton';
 import { SwipeCard } from '../components/ui/SwipeCard';
@@ -182,15 +182,7 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
         {!open && <button className="mt-8 min-h-[44px] px-4 text-[15px] font-semibold text-accent-text">Xem đáp án</button>}
       </SwipeCard>
 
-      {/* The card is the control; the two sides only say which way is which */}
-      <div className="mt-4 grid grid-cols-[1fr_auto_1fr] items-center py-2 text-[15px] font-semibold text-ink-mute">
-        <span className="flex items-center gap-2">
-          {phase !== 'learn' && (
-            <>
-              <ArrowLeft className="h-5 w-5" /> Chưa nhớ
-            </>
-          )}
-        </span>
+      <div className="mt-4 flex justify-center py-2">
         <button
           data-undo
           onClick={undo}
@@ -201,9 +193,6 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
         >
           <Undo2 className="h-6 w-6" />
         </button>
-        <span className="flex items-center justify-end gap-2">
-          {phase === 'learn' ? 'Tiếp' : 'Nhớ'} <ArrowRight className="h-5 w-5" />
-        </span>
       </div>
     </div>
   );
