@@ -1,10 +1,10 @@
 # 🇰🇷 Korean Master – Ứng dụng luyện tiếng Hàn cho người Việt
 
-Ứng dụng web học tiếng Hàn theo lộ trình 4 cấp độ, mỗi cấp 20 bài. Đủ nội dung cả 80 bài. Bài 1–15 mỗi cấp theo đúng chủ đề, ngữ pháp và thứ tự trong bảng cấu trúc của *Tiếng Hàn tổng hợp dành cho người Việt Nam* 1–4 (Korea Foundation); bài 16–19 mở rộng từ *서울대 한국어* và *세종한국어*, bài 20 ôn tập; câu ví dụ, hội thoại và bài tập tự biên soạn. Mỗi bài là một file trong `src/data/units/`, kiểm tra bằng `node scripts/check-units.mjs`.
+Ứng dụng web học tiếng Hàn theo lộ trình 6 cấp độ, mỗi cấp 20 bài. Đủ nội dung cả 120 bài. Bài 1–15 mỗi cấp theo đúng chủ đề, ngữ pháp và thứ tự trong bảng cấu trúc của *Tiếng Hàn tổng hợp dành cho người Việt Nam* 1–6 (Korea Foundation); bài 16–19 mở rộng từ *서울대 한국어* và *세종한국어*, bài 20 ôn tập; câu ví dụ, hội thoại và bài tập tự biên soạn. Mỗi bài là một file trong `src/data/units/`, kiểm tra bằng `node scripts/check-units.mjs`.
 
 ## ✨ Tính năng chính
-- **Lộ trình 4 cấp độ** (Sơ cấp 1–2, Trung cấp 3–4), mỗi bài học gồm 4 tab:
-  1. **Từ vựng (Vocabulary):** Hangul, nghĩa tiếng Việt, phiên âm + lưu ý biến âm, câu ví dụ, chế độ **Flashcard** lật thẻ.
+- **Lộ trình 6 cấp độ** (Sơ cấp 1–2, Trung cấp 3–4, Cao cấp 5–6), mỗi bài học gồm 4 tab:
+  1. **Từ vựng (Vocabulary):** Hangul, nghĩa tiếng Việt, phiên âm + lưu ý biến âm, câu ví dụ, che nghĩa để tự kiểm tra, chế độ **thẻ lật**.
   2. **Ngữ pháp (Grammar):** Giải thích tiếng Việt dễ hiểu, công thức chia theo Patchim / nguyên âm `ㅏ/ㅗ`, lỗi thường gặp và ví dụ thực tế.
   3. **Hội thoại mẫu (Dialogue):** Hội thoại Nam – Nữ, nghe từng câu hoặc nghe toàn bộ hội thoại, bật/tắt dịch tiếng Việt.
   4. **Luyện tập (Practice – Nghe & Đọc):** Điền từ, nối cặp, đọc hiểu đoạn văn, nghe chọn đáp án, nghe sắp xếp câu – làm hết rồi nộp bài, sau đó xem đúng/sai và giải thích từng câu.

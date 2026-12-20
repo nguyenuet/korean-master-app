@@ -63,12 +63,12 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
   }, [weeks, today]);
 
   return (
-    <section className="card p-5 sm:p-6">
+    <section className="rounded-[28px] bg-canvas p-5 sm:p-8">
       <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
         <div className="flex items-center gap-3">
-          <Flame className={`h-9 w-9 ${streak > 0 ? 'fill-ember-500 text-ember-500' : 'text-ink/20'}`} />
+          <Flame className={`h-11 w-11 ${streak > 0 ? 'fill-flame text-flame' : 'text-ink/20'}`} />
           <div>
-            <h2 className="text-xl font-bold tracking-tight">{streak > 0 ? `${streak} ngày liên tiếp` : 'Bắt đầu chuỗi ngày học'}</h2>
+            <h2 className="text-xl font-extrabold tracking-tight sm:text-2xl">{streak > 0 ? `${streak} ngày liên tiếp` : 'Bắt đầu chuỗi ngày học'}</h2>
             <p className="text-sm text-ink-mute">
               {best > 0 ? `Dài nhất ${best} ngày. Năm ${year} đã học ${daysInYearActive} ngày.` : 'Nộp một bài luyện tập là tính một ngày.'}
             </p>
@@ -79,7 +79,7 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
           <button
             disabled={yearIdx >= years.length - 1}
             onClick={() => setYear(years[yearIdx + 1])}
-            className="grid h-10 w-10 place-items-center rounded-lg text-ink-soft hover:bg-brand-50 disabled:opacity-30"
+            className="grid h-10 w-10 place-items-center rounded-full text-ink-soft hover:bg-ink/5 disabled:opacity-30"
             aria-label="Năm trước"
           >
             <ChevronLeft className="h-5 w-5" />
@@ -90,7 +90,7 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
           <button
             disabled={yearIdx <= 0}
             onClick={() => setYear(years[yearIdx - 1])}
-            className="grid h-10 w-10 place-items-center rounded-lg text-ink-soft hover:bg-brand-50 disabled:opacity-30"
+            className="grid h-10 w-10 place-items-center rounded-full text-ink-soft hover:bg-ink/5 disabled:opacity-30"
             aria-label="Năm sau"
           >
             <ChevronRight className="h-5 w-5" />
@@ -100,7 +100,7 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
 
       <div ref={scroller} className="mt-5 overflow-x-auto pb-1">
         <div className="min-w-max">
-          <div className="relative ml-7 h-5 text-[11px] text-ink-mute">
+          <div className="relative ml-7 h-5 text-xs text-ink-mute">
             {monthCols.map((m) => (
               <span key={m.label} className="absolute" style={{ left: m.col * CELL }}>
                 {m.label}
@@ -108,7 +108,7 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
             ))}
           </div>
           <div className="flex gap-[3px]">
-            <div className="mr-1 flex w-6 flex-col gap-[3px] text-[11px] text-ink-mute">
+            <div className="mr-1 flex w-6 flex-col gap-[3px] text-xs text-ink-mute">
               {ROW_LABELS.map((l, i) => (
                 <div key={i} className="h-[13px] leading-[13px]">
                   {l}
@@ -125,7 +125,7 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
                       key={d.date}
                       title={`${d.date.split('-').reverse().join('/')}${active ? ': đã học' : ''}`}
                       className={`h-[13px] w-[13px] rounded-[4px] ${
-                        active ? 'bg-ember-500' : d.date > today ? 'bg-ink/[0.03]' : 'bg-ink/[0.08]'
+                        active ? 'bg-flame' : d.date > today ? 'bg-ink/[0.03]' : 'bg-ink/[0.08]'
                       } ${d.date === today ? 'ring-2 ring-inset ring-ink/60' : ''}`}
                     />
                   );

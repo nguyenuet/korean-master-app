@@ -1,7 +1,8 @@
 import { useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, BookOpen, Check, Headphones, Languages, PencilLine } from 'lucide-react';
 import type { Unit } from '../types';
 import { AudioService } from '../services/audio';
+import { Cover } from './Cover';
 import { AudioSpeed } from './SpeakButton';
 import { VocabTab } from './VocabTab';
 import { GrammarTab } from './GrammarTab';
@@ -12,16 +13,16 @@ import { LEVELS } from '../data/curriculum';
 
 type Tab = 'vocab' | 'grammar' | 'dialogue' | 'practice';
 
-const TABS: { id: Tab; label: string }[] = [
-  { id: 'vocab', label: 'Từ vựng' },
-  { id: 'grammar', label: 'Ngữ pháp' },
-  { id: 'dialogue', label: 'Hội thoại' },
-  { id: 'practice', label: 'Luyện tập' },
+const TABS: { id: Tab; label: string; icon: typeof BookOpen }[] = [
+  { id: 'vocab', label: 'Từ vựng', icon: Languages },
+  { id: 'grammar', label: 'Ngữ pháp', icon: BookOpen },
+  { id: 'dialogue', label: 'Hội thoại', icon: Headphones },
+  { id: 'practice', label: 'Luyện tập', icon: PencilLine },
 ];
 
 const ALL = LEVELS.flatMap((l) => l.units);
 
-export function UnitView({ unit, onBack, onOpen }: { unit: Unit; onBack: () => void; onOpen: (id: string) => void }) {
+export function UnitView({ unit, onGo }: { unit: Unit; onGo: (to: string) => void }) {
   const [tab, setTab] = useState<Tab>('vocab');
   const { progress } = useProgress();
   const top = useRef<HTMLDivElement>(null);
@@ -32,54 +33,52 @@ export function UnitView({ unit, onBack, onOpen }: { unit: Unit; onBack: () => v
     AudioService.stop();
     setTab(t);
     // Start the new tab from its beginning when the reader has scrolled past the header
-    if (top.current && top.current.getBoundingClientRect().top < 0) top.current.scrollIntoView();
+    const y = top.current?.getBoundingClientRect().top ?? 0;
+    if (y < 64) window.scrollBy({ top: y - 64 });
   };
 
   return (
-    <div className="mx-auto max-w-3xl">
-      <div className="flex items-center justify-between gap-3">
-        <button
-          onClick={onBack}
-          className="-ml-2 inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2 text-sm font-medium text-ink-soft hover:text-brand-700"
-        >
-          <ArrowLeft className="h-4 w-4" /> Lộ trình
-        </button>
-        <AudioSpeed />
-      </div>
-
-      <div className="mt-5">
-        <p className="flex items-center gap-2 text-sm text-ink-mute">
-          {LEVELS[unit.level - 1].name}, bài {unit.number}
-          {progress.units[unit.id]?.completed && (
-            <span className="inline-flex items-center gap-1 font-medium text-brand-600">
-              <Check className="h-4 w-4" strokeWidth={3} /> Đã hoàn thành
-            </span>
-          )}
-        </p>
-        <h1 className="mt-1 font-ko text-4xl font-bold tracking-tight sm:text-5xl">{unit.titleKo}</h1>
-        <p className="mt-2 text-lg text-ink-soft">{unit.title}</p>
+    <div className="mx-auto max-w-4xl">
+      <div className="flex items-center gap-8">
+        <div className="min-w-0 flex-1">
+          <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[15px] font-semibold text-accent-text">
+            Bài {unit.number}
+            {progress.units[unit.id]?.completed && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-good-soft px-2.5 py-0.5 text-[13px] text-good">
+                <Check className="h-3.5 w-3.5" strokeWidth={3.5} /> Đã hoàn thành
+              </span>
+            )}
+          </p>
+          <h1 className="mt-1.5 text-3xl font-extrabold leading-tight tracking-tight sm:text-[44px]">{unit.title}</h1>
+          <p className="mt-1.5 font-ko text-xl font-medium text-ink-mute">{unit.titleKo}</p>
+        </div>
+        <Cover text={unit.titleKo} level={unit.level} className="hidden h-40 w-60 shrink-0 rounded-3xl sm:block" />
       </div>
 
       <div ref={top} className="h-6" />
-      <div className="sticky top-0 z-20 -mx-4 border-b border-line bg-paper px-4 sm:mx-0 sm:px-0">
-        <div className="grid grid-cols-4" role="tablist" aria-label="Nội dung bài học">
-          {TABS.map((t) => (
+      <div className="sticky top-16 z-10 -mx-4 border-b border-line bg-white px-4 sm:mx-0 sm:px-0">
+        <div className="grid grid-cols-4 sm:flex sm:gap-8" role="tablist" aria-label="Nội dung bài học">
+          {TABS.map(({ id, label, icon: Icon }) => (
             <button
-              key={t.id}
+              key={id}
               role="tab"
-              aria-selected={tab === t.id}
-              onClick={() => switchTab(t.id)}
-              className={`-mb-px min-h-[52px] border-b-2 text-sm font-semibold transition-colors sm:text-base ${
-                tab === t.id ? 'border-brand-600 text-brand-700' : 'border-transparent text-ink-mute hover:text-ink'
+              aria-selected={tab === id}
+              onClick={() => switchTab(id)}
+              className={`-mb-px flex min-h-[56px] flex-col items-center justify-center gap-1 whitespace-nowrap border-b-[3px] text-[13px] font-bold transition-colors sm:flex-row sm:gap-2 sm:text-base ${
+                tab === id ? 'border-accent text-ink' : 'border-transparent text-ink-mute hover:text-ink'
               }`}
             >
-              {t.label}
+              <Icon className={`h-[18px] w-[18px] ${tab === id ? 'text-accent' : ''}`} />
+              {label}
             </button>
           ))}
+          <div className="ml-auto hidden items-center sm:flex">
+            <AudioSpeed />
+          </div>
         </div>
       </div>
 
-      <div className="pt-6" role="tabpanel">
+      <div className="pt-6 sm:pt-8" role="tabpanel">
         {tab === 'vocab' && <VocabTab vocab={unit.vocab} unitId={unit.id} />}
         {tab === 'grammar' && <GrammarTab grammar={unit.grammar} unitId={unit.id} />}
         {tab === 'dialogue' && <DialogueTab dialogue={unit.dialogue} unitId={unit.id} />}
@@ -87,16 +86,16 @@ export function UnitView({ unit, onBack, onOpen }: { unit: Unit; onBack: () => v
           <PracticeTab
             exercises={unit.exercises}
             unitId={unit.id}
-            onFinish={onBack}
-            onNextUnit={nextUnit && (() => onOpen(nextUnit.id))}
+            onFinish={() => onGo(`level-${unit.level}`)}
+            onNextUnit={nextUnit && (() => onGo(nextUnit.id))}
           />
         )}
       </div>
 
       {nextTab && (
-        <div className="mt-8 flex justify-end">
-          <button onClick={() => switchTab(nextTab.id)} className="btn-primary">
-            {nextTab.label} <ArrowRight className="h-4 w-4" />
+        <div className="mt-10 flex justify-end">
+          <button onClick={() => switchTab(nextTab.id)} className="btn-primary min-h-[52px] px-7 text-base">
+            {nextTab.label} <ArrowRight className="h-5 w-5" />
           </button>
         </div>
       )}

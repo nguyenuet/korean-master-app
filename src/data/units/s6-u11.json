@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {"ko":"의술","vi":"y thuật, tay nghề chữa bệnh","roman":"uisul","note":"의술 = y thuật.","example":"그 의사는 뛰어난 의술로 많은 환자를 살렸다.","exampleVi":"Vị bác sĩ ấy đã cứu sống nhiều bệnh nhân bằng y thuật xuất sắc."},
+  {"ko":"난치병","vi":"bệnh nan y, bệnh khó chữa","roman":"nanchibyeong","note":"난치병 = nan trị bệnh; phát âm [난치뼝].","example":"난치병을 치료할 새로운 방법이 연구되고 있다.","exampleVi":"Người ta đang nghiên cứu phương pháp mới để chữa bệnh nan y."},
+  {"ko":"희귀병","vi":"bệnh hiếm gặp","roman":"huigwibyeong","note":"희귀 = hy quý (hiếm); phát âm [히귀뼝].","example":"희귀병은 환자가 적어 약을 개발하기가 쉽지 않다.","exampleVi":"Bệnh hiếm ít người mắc nên việc phát triển thuốc không dễ."},
+  {"ko":"완치","vi":"sự khỏi bệnh hoàn toàn","roman":"wanchi","note":"완치 = hoàn trị. Hay dùng: 완치되다, 완치 판정을 받다.","example":"그는 3년 동안 치료를 받은 끝에 완치 판정을 받았다.","exampleVi":"Sau ba năm điều trị, anh ấy được kết luận là đã khỏi hẳn."},
+  {"ko":"조기 발견","vi":"sự phát hiện sớm","roman":"jogi balgyeon","note":"조기 = tảo kỳ (giai đoạn sớm), 발견 = phát kiến.","example":"암은 조기 발견이 무엇보다 중요하다.","exampleVi":"Với ung thư, phát hiện sớm là quan trọng hơn cả."},
+  {"ko":"오진","vi":"sự chẩn đoán sai","roman":"ojin","note":"오진 = ngộ chẩn.","example":"오진을 막으려면 정밀한 검사가 필요하다.","exampleVi":"Muốn tránh chẩn đoán sai thì cần xét nghiệm kỹ lưỡng."},
+  {"ko":"면역력","vi":"sức đề kháng, khả năng miễn dịch","roman":"myeonyeongnyeok","note":"면역력 = miễn dịch lực; phát âm [며녕녁].","example":"잠이 부족하면 면역력이 떨어진다.","exampleVi":"Thiếu ngủ thì sức đề kháng giảm."},
+  {"ko":"항생제","vi":"thuốc kháng sinh","roman":"hangsaengje","note":"항생 = kháng sinh, 제 = tễ (thuốc).","example":"항생제는 의사의 처방에 따라 복용해야 한다.","exampleVi":"Thuốc kháng sinh phải uống theo đơn của bác sĩ."},
+  {"ko":"내성","vi":"tính kháng thuốc, sự nhờn thuốc","roman":"naeseong","note":"내성 = nại tính. Hay dùng: 내성이 생기다.","example":"약을 함부로 먹으면 세균에 내성이 생긴다.","exampleVi":"Uống thuốc bừa bãi thì vi khuẩn sẽ kháng thuốc."},
+  {"ko":"부작용","vi":"tác dụng phụ","roman":"bujagyong","note":"부작용 = phó tác dụng; phát âm [부자굥].","example":"이 약은 효과는 좋지만 부작용이 심하다.","exampleVi":"Thuốc này hiệu quả tốt nhưng tác dụng phụ nặng."},
+  {"ko":"합병증","vi":"biến chứng","roman":"hapbyeongjeung","note":"Phát âm [합뼝쯩]. Là bệnh khác kéo theo từ một bệnh có sẵn.","example":"당뇨병은 여러 합병증을 일으킬 수 있다.","exampleVi":"Bệnh tiểu đường có thể gây ra nhiều biến chứng."},
+  {"ko":"후유증","vi":"di chứng","roman":"huyujeung","note":"후유증 = hậu di chứng; phát âm [후유쯩].","example":"교통사고의 후유증으로 아직도 허리가 아프다.","exampleVi":"Do di chứng của vụ tai nạn giao thông, đến giờ lưng vẫn còn đau."},
+  {"ko":"임상 시험","vi":"thử nghiệm lâm sàng","roman":"imsang siheom","note":"임상 시험 = lâm sàng thí nghiệm.","example":"새로운 약은 여러 단계의 임상 시험을 거쳐야 한다.","exampleVi":"Thuốc mới phải trải qua nhiều giai đoạn thử nghiệm lâm sàng."},
+  {"ko":"장기 이식","vi":"ghép tạng","roman":"janggi isik","note":"장기 = tạng khí, 이식 = di thực (cấy ghép).","example":"그 환자는 장기 이식 수술을 받고 건강을 되찾았다.","exampleVi":"Bệnh nhân ấy đã lấy lại sức khỏe sau ca phẫu thuật ghép tạng."},
+  {"ko":"생명 윤리","vi":"đạo đức sinh học, đạo đức về sự sống","roman":"saengmyeong yulli","note":"생명 = sinh mệnh, 윤리 = luân lý [율리].","example":"유전자 연구는 생명 윤리 문제와 관련이 깊다.","exampleVi":"Nghiên cứu gen liên quan sâu sắc đến vấn đề đạo đức sinh học."},
+  {"ko":"연명 치료","vi":"điều trị kéo dài sự sống","roman":"yeonmyeong chiryo","note":"연명 = diên mệnh (kéo dài mạng sống), 치료 = trị liệu.","example":"할아버지는 연명 치료를 원하지 않는다고 하셨다.","exampleVi":"Ông nói rằng ông không muốn điều trị kéo dài sự sống."},
+  {"ko":"의료진","vi":"đội ngũ y bác sĩ","roman":"uiryojin","note":"의료 = y liệu, 진 = trận (đội ngũ).","example":"의료진은 밤새 환자의 곁을 지켰다.","exampleVi":"Đội ngũ y bác sĩ đã túc trực bên bệnh nhân suốt đêm."},
+  {"ko":"기대 수명","vi":"tuổi thọ trung bình dự kiến, kỳ vọng sống","roman":"gidae sumyeong","note":"기대 = kỳ đãi (mong đợi), 수명 = thọ mệnh.","example":"의학의 발달로 기대 수명이 크게 늘어났다.","exampleVi":"Nhờ y học phát triển, tuổi thọ trung bình đã tăng mạnh."},
+  {"ko":"호전되다","vi":"tiến triển tốt, thuyên giảm","roman":"hojeondoeda","note":"호전 = hảo chuyển. Chủ ngữ thường là 증상, 병세, 상황.","example":"새 약을 쓴 뒤로 증상이 눈에 띄게 호전되었다.","exampleVi":"Từ khi dùng thuốc mới, triệu chứng thuyên giảm rõ rệt."},
+  {"ko":"목숨을 건지다","vi":"thoát chết, giữ được mạng sống","roman":"moksumeul geonjida","note":"건지다 nghĩa gốc là “vớt lên”.","example":"그는 빨리 수술을 받은 덕분에 목숨을 건졌다.","exampleVi":"Nhờ được phẫu thuật kịp thời, anh ấy đã giữ được mạng sống."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄴ들","meaning":"Dù có... thì cũng...; cho dù... đi nữa thì nào có...","explanation":"Mẫu này đã gặp ở Trung cấp 4; ở đây học sâu hơn về sắc thái. Người nói giả định hoặc thừa nhận vế trước, nhưng khẳng định kết quả vẫn không như mong đợi. Vế sau thường là câu phủ định hoặc câu hỏi tu từ như -겠어요?, -(으)ㄹ까?, -(으)ㄹ 수 있겠는가?. Hay đi với 아무리, 이제 와서, hoặc từ để hỏi (무엇을, 어디에). Sắc thái trang trọng, hơi văn chương, nhấn mạnh sự vô ích. Vế sau không dùng câu mệnh lệnh hay rủ rê; lúc đó phải dùng -더라도.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄴ들","sample":"가다 → 간들, 비싸다 → 비싼들, 만들다 → 만든들"},
+    {"condition":"Thân từ có patchim","form":"V/A + 은들","sample":"먹다 → 먹은들, 많다 → 많은들, 춥다 → 추운들"},
+    {"condition":"Danh từ","form":"N + 인들 (sau nguyên âm có thể rút thành ㄴ들)","sample":"명의 → 명의인들, 약 → 약인들"}
+   ],"mistakes":[
+    "Vế sau là câu mệnh lệnh: ❌ 바쁜들 검진은 꼭 받으세요. → ✅ 바쁘더라도 검진은 꼭 받으세요. (-(으)ㄴ들 không đi với mệnh lệnh)",
+    "Vế sau nêu kết quả tốt đẹp bình thường: ❌ 약을 먹은들 금방 나았다. → ✅ 약을 먹었더니 금방 나았다. (vế sau phải mang ý phủ định, vô ích)"
+   ],"examples":[
+    {"ko":"돈이 아무리 많은들 건강을 잃으면 무슨 소용이 있겠습니까?","vi":"Dù tiền có nhiều đến đâu, mất sức khỏe rồi thì còn ích gì?"},
+    {"ko":"이제 와서 후회한들 지나간 시간은 돌아오지 않는다.","vi":"Giờ có hối hận thì thời gian đã qua cũng không quay lại."},
+    {"ko":"뛰어난 의사인들 모든 병을 고칠 수 있겠는가?","vi":"Dù là bác sĩ giỏi thì nào có chữa được mọi bệnh?"}
+   ]},
+  {"pattern":"V/A-(으)면 몰라도","meaning":"Nếu... thì còn được, chứ (không thì)...","explanation":"Vế trước nêu điều kiện ngoại lệ duy nhất; chỉ trong điều kiện đó thì chuyện ở vế sau mới khác đi. Vì thực tế thường không phải như vậy nên người nói khẳng định vế sau. Vế sau hay mang nghĩa phủ định, không thể, không cần, hoặc là câu hỏi tu từ. Dùng được cả nói và viết; -(ㄴ/는)다면 몰라도 có nghĩa tương tự. Với việc đã xong hoặc giả định trái thực tế, dùng -았/었으면 몰라도. Khác với -(으)면 thường: -(으)면 nêu điều kiện để việc xảy ra, còn mẫu này loại điều kiện ấy ra.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ","form":"V/A + 면 몰라도","sample":"아프다 → 아프면 몰라도, 만들다 → 만들면 몰라도"},
+    {"condition":"Thân từ có patchim","form":"V/A + 으면 몰라도","sample":"많다 → 많으면 몰라도, 가깝다 → 가까우면 몰라도"},
+    {"condition":"Quá khứ","form":"V/A + 았/었으면 몰라도","sample":"듣다 → 들었으면 몰라도, 하다 → 했으면 몰라도"},
+    {"condition":"Danh từ","form":"N + (이)면 몰라도","sample":"전문가 → 전문가면 몰라도, 주말 → 주말이면 몰라도"}
+   ],"mistakes":[
+    "Vế sau là kết quả thuận của điều kiện: ❌ 시간이 있으면 몰라도 같이 갈게요. → ✅ 시간이 있으면 몰라도 지금은 같이 못 가요. (vế sau phải là điều trái với điều kiện ấy)",
+    "Dùng -아/어도 thay cho -(으)면: ❌ 의사라도 몰라도 환자가 약을 정할 수는 없다. → ✅ 의사면 몰라도 환자가 약을 정할 수는 없다."
+   ],"examples":[
+    {"ko":"응급 환자면 몰라도 예약 없이는 진료를 받기 어렵습니다.","vi":"Nếu là bệnh nhân cấp cứu thì không nói, chứ không hẹn trước thì khó được khám."},
+    {"ko":"초기에 발견했으면 몰라도 지금은 수술이 쉽지 않다.","vi":"Nếu phát hiện từ giai đoạn đầu thì còn được, chứ bây giờ phẫu thuật không dễ."},
+    {"ko":"증상이 심하면 몰라도 가벼운 감기에는 쉬는 것이 제일이에요.","vi":"Triệu chứng nặng thì không nói, chứ cảm nhẹ thì nghỉ ngơi là tốt nhất."}
+   ]},
+  {"pattern":"V/A-길래","meaning":"Vì thấy..., vì... nên (tôi)...","explanation":"Nêu lý do mà người nói thấy, nghe hoặc cảm nhận được từ bên ngoài, và vì thế mình đã hành động. Chủ ngữ vế trước thường là người khác hay sự việc; chủ ngữ vế sau thường là người nói. Đây là dạng khẩu ngữ của -기에 (đã học ở Cao cấp 5); văn viết trang trọng nên dùng -기에. Vế sau không dùng câu mệnh lệnh hay rủ rê; lúc đó dùng -(으)니까. Ngoài ra, từ để hỏi + -길래 dùng để hỏi nguyên do của một tình trạng: 무슨 일이길래 그렇게 놀라요?","rules":[
+    {"condition":"Hiện tại","form":"V/A + 길래","sample":"자다 → 자길래, 아프다 → 아프길래"},
+    {"condition":"Quá khứ (việc ở vế trước đã hoàn tất)","form":"V/A + 았/었길래","sample":"떨어지다 → 떨어졌길래, 먹다 → 먹었길래"},
+    {"condition":"Danh từ","form":"N + (이)길래","sample":"할인 → 할인이길래, 무슨 일 → 무슨 일이길래"}
+   ],"mistakes":[
+    "Vế sau là mệnh lệnh: ❌ 비가 오길래 우산을 가져가세요. → ✅ 비가 오니까 우산을 가져가세요.",
+    "Lấy ý định của chính mình làm lý do: ❌ 제가 병원에 가길래 회사를 쉬었어요. → ✅ 제가 병원에 가야 해서 회사를 쉬었어요. (lý do phải là điều quan sát được từ bên ngoài)"
+   ],"examples":[
+    {"ko":"아이가 열이 나길래 밤에 응급실로 데려갔어요.","vi":"Thấy con bị sốt nên tôi đã đưa cháu đến phòng cấp cứu trong đêm."},
+    {"ko":"약이 다 떨어졌길래 새로 사 왔어요.","vi":"Thấy thuốc hết sạch nên tôi đã mua mới về."},
+    {"ko":"얼마나 아프길래 말도 못 해요?","vi":"Đau đến mức nào mà không nói nổi vậy?"}
+   ]},
+  {"pattern":"V-기만 하면","meaning":"Hễ cứ... là...; chỉ cần... là...","explanation":"Diễn tả mỗi lần vế trước xảy ra thì chắc chắn vế sau xảy ra, gần như một quy luật hay thói quen. Vế sau thường là kết quả không mong muốn, nhưng cũng có thể là kết quả tốt (“chỉ cần... là được”). Theo nghĩa “hễ cứ... là...” thì chỉ kết hợp với động từ và 있다 (nghĩa “chỉ cần... là được” thì tính từ cũng dùng được: 싸기만 하면 돼요); không gắn -았/었- vào trước -기만. Vế sau dùng thì hiện tại để nói thói quen, hoặc -았/었다 để kể thói quen trong quá khứ; không dùng cho việc chỉ xảy ra một lần. Với động từ N하다 có thể tách: 운동만 하면. Phân biệt với -(으)ㄹ 때마다: mẫu này nhấn mạnh tính tất yếu hơn.","rules":[
+    {"condition":"Động từ","form":"V + 기만 하면","sample":"먹다 → 먹기만 하면, 눕다 → 눕기만 하면"},
+    {"condition":"N + 하다","form":"N + 만 하면 (hoặc N하기만 하면)","sample":"운동하다 → 운동만 하면 / 운동하기만 하면"}
+   ],"mistakes":[
+    "Dùng cho việc chỉ xảy ra một lần: ❌ 어제 우유를 마시기만 하면 배가 아팠다. → ✅ 어제 우유를 마셨더니 배가 아팠다.",
+    "Thêm quá khứ trước -기만: ❌ 술을 마셨기만 하면 얼굴이 빨개져요. → ✅ 술을 마시기만 하면 얼굴이 빨개져요."
+   ],"examples":[
+    {"ko":"저는 복숭아를 먹기만 하면 온몸이 가려워요.","vi":"Tôi hễ ăn đào là ngứa khắp người."},
+    {"ko":"그는 침대에 눕기만 하면 바로 잠이 든다.","vi":"Anh ấy cứ nằm xuống giường là ngủ ngay."},
+    {"ko":"동생은 병원에 가기만 하면 울음을 터뜨렸다.","vi":"Em tôi hồi đó cứ đến bệnh viện là òa khóc."}
+   ]}
+ ],
+ "dialogue": {"title":"Thuốc kháng sinh có phải thuốc vạn năng?","context":"Phóng viên Thu gặp bác sĩ Park Jun-ho tại bệnh viện để viết bài về việc lạm dụng thuốc kháng sinh.","speakers":{"A":{"name":"Phóng viên Thu","nameKo":"투","gender":"female"},"B":{"name":"Bác sĩ Park Jun-ho","nameKo":"박준호","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"선생님, 약국에서 항생제를 찾는 사람이 하도 많길래 이번 기사 주제로 정했습니다.","vi":"Thưa bác sĩ, vì thấy quá nhiều người tìm mua kháng sinh ở hiệu thuốc nên tôi đã chọn đây làm chủ đề bài báo lần này."},
+  {"speaker":"B","ko":"좋은 주제네요. 실제로 감기에 걸리기만 하면 항생제부터 달라고 하는 분들이 계십니다.","vi":"Chủ đề hay đấy. Thực tế có những người hễ bị cảm là đòi kháng sinh trước tiên."},
+  {"speaker":"A","ko":"감기에는 항생제가 별로 도움이 안 되나요?","vi":"Với cảm thì kháng sinh không giúp được mấy ạ?"},
+  {"speaker":"B","ko":"네, 감기는 바이러스가 일으키는 병이니까요. 세균에 감염되었으면 몰라도 단순한 감기에는 효과가 없습니다.","vi":"Vâng, vì cảm là bệnh do virus gây ra. Nếu nhiễm vi khuẩn thì không nói, chứ cảm thông thường thì kháng sinh không có tác dụng."},
+  {"speaker":"A","ko":"그런데도 계속 먹으면 어떤 문제가 생깁니까?","vi":"Nếu vẫn cứ uống thì sẽ nảy sinh vấn đề gì ạ?"},
+  {"speaker":"B","ko":"부작용도 걱정이지만 더 큰 문제는 내성입니다. 내성이 생기면 아무리 좋은 약인들 효과가 있겠습니까?","vi":"Tác dụng phụ cũng đáng lo, nhưng vấn đề lớn hơn là sự kháng thuốc. Khi đã kháng thuốc thì thuốc có tốt đến mấy liệu còn hiệu quả không?"},
+  {"speaker":"A","ko":"증상이 조금 호전되면 약을 끊어 버리는 사람도 많던데요.","vi":"Tôi thấy cũng có nhiều người triệu chứng vừa thuyên giảm một chút là bỏ thuốc luôn."},
+  {"speaker":"B","ko":"그것도 위험합니다. 처방받은 약은 의료진의 말대로 끝까지 복용해야 합니다.","vi":"Điều đó cũng nguy hiểm. Thuốc đã được kê thì phải uống đến hết theo lời y bác sĩ."},
+  {"speaker":"A","ko":"그럼 평소에 감기를 이겨 내려면 무엇이 가장 중요할까요?","vi":"Vậy để thường ngày vượt qua được cảm cúm thì điều gì quan trọng nhất ạ?"},
+  {"speaker":"B","ko":"충분히 자고 잘 먹어서 면역력을 키우는 것입니다. 그보다 좋은 약은 없습니다.","vi":"Là ngủ đủ, ăn uống tốt để nâng cao sức đề kháng. Không có thuốc nào tốt hơn thế."}
+ ]},
+ "exercises": [
+  {"id":"s6u11-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이제 와서 아무리 ___ 잃어버린 건강이 저절로 돌아오겠습니까?","sentenceVi":"Giờ dù có hối hận đến mấy thì sức khỏe đã mất nào có tự quay lại?","options":["후회하길래","후회한들","후회할 겸","후회하느라고"],"answer":1,"explanation":"아무리 + câu hỏi tu từ mang ý “vô ích” → -(으)ㄴ들: 후회한들."},
+  {"id":"s6u11-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"친구 얼굴색이 너무 안 ___ 제가 병원에 데려갔어요.","sentenceVi":"Thấy sắc mặt bạn quá tệ nên tôi đã đưa bạn đến bệnh viện.","options":["좋은들","좋으면 몰라도","좋을지언정","좋길래"],"answer":3,"explanation":"Người nói thấy tình trạng của bạn rồi hành động → -길래: 안 좋길래."},
+  {"id":"s6u11-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"의사가 ___ 남의 말만 듣고 항생제를 먹어서는 안 된다.","sentenceVi":"Nếu bác sĩ kê đơn thì không nói, chứ không được chỉ nghe lời người khác mà uống kháng sinh.","options":["처방했으면 몰라도","처방했길래","처방하기만 하면","처방할 겸"],"answer":0,"explanation":"Vế trước là ngoại lệ duy nhất, vế sau khẳng định điều không được làm → -았/었으면 몰라도."},
+  {"id":"s6u11-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"목숨을 건지다","vi":"thoát chết"},{"ko":"내성이 생기다","vi":"bị kháng thuốc"},{"ko":"증상이 호전되다","vi":"triệu chứng thuyên giảm"},{"ko":"완치 판정을 받다","vi":"được kết luận khỏi hẳn"},{"ko":"임상 시험을 거치다","vi":"trải qua thử nghiệm lâm sàng"}],"explanation":"목숨을 건지다 = thoát chết, 내성이 생기다 = bị kháng thuốc, 증상이 호전되다 = triệu chứng thuyên giảm, 완치 판정을 받다 = được kết luận khỏi hẳn, 임상 시험을 거치다 = trải qua thử nghiệm lâm sàng."},
+  {"id":"s6u11-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"의학이 눈부시게 발전하면서 예전에는 난치병으로 여겨지던 병도 상당수 치료할 수 있게 되었다. 그러나 아무리 뛰어난 의술인들 때를 놓친 환자까지 모두 살릴 수는 없다. 그래서 의료진은 하나같이 조기 발견의 중요성을 강조한다. 문제는 많은 사람이 뚜렷한 증상이 나타나야 병원을 찾는다는 점이다. 특히 바쁜 직장인들은 건강 검진을 미루기 일쑤이다. 초기에 발견했으면 몰라도 병이 깊어진 뒤에는 치료 과정이 길고 힘들다. 합병증이나 후유증이 남을 가능성도 커진다. 건강할 때 몸을 살피는 습관이야말로 가장 좋은 치료제이다.","passageVi":"Y học phát triển rực rỡ khiến nhiều bệnh trước đây bị coi là nan y nay đã có thể chữa được. Nhưng dù y thuật có xuất sắc đến đâu thì cũng không thể cứu hết cả những bệnh nhân đã lỡ mất thời điểm. Vì vậy các y bác sĩ đều đồng lòng nhấn mạnh tầm quan trọng của việc phát hiện sớm. Vấn đề là nhiều người phải đến khi có triệu chứng rõ rệt mới tìm đến bệnh viện. Đặc biệt, những người đi làm bận rộn rất hay trì hoãn việc khám sức khỏe. Nếu phát hiện từ giai đoạn đầu thì còn được, chứ khi bệnh đã nặng thì quá trình điều trị dài và vất vả. Khả năng để lại biến chứng hay di chứng cũng lớn hơn. Chính thói quen theo dõi cơ thể khi còn khỏe mới là liều thuốc tốt nhất.","question":"필자가 가장 강조하는 것은 무엇입니까?","options":["난치병 연구에 더 많은 돈을 써야 한다.","직장인의 근무 시간을 줄여야 한다.","증상이 없을 때에도 미리 검진을 받아야 한다.","합병증이 생기면 병원을 바꿔야 한다."],"answer":2,"explanation":"Bài nhấn mạnh 조기 발견 và kết luận “건강할 때 몸을 살피는 습관” là liều thuốc tốt nhất, tức là nên khám trước khi có triệu chứng."},
+  {"id":"s6u11-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"기대 수명이 늘어나면서 얼마나 오래 사느냐 못지않게 어떻게 삶을 마무리하느냐가 중요한 문제로 떠올랐다. 회복될 가능성이 없는 환자에게 연명 치료를 계속해야 하는지를 두고 의견이 엇갈린다. 한쪽에서는 생명은 무엇보다 소중하므로 끝까지 치료를 포기해서는 안 된다고 말한다. 다른 한쪽에서는 고통 없이 떠날 환자의 권리도 존중해야 한다고 본다. 한국에서는 연명 치료를 받지 않겠다는 뜻을 미리 문서로 남길 수 있다. 본인의 뜻이 분명하면 몰라도 그렇지 않으면 가족이 무거운 결정을 떠안게 된다. 그러므로 건강할 때 가족과 이 문제를 이야기해 두는 것이 바람직하다. 의학의 발전은 이처럼 생명 윤리에 대한 새로운 질문도 던지고 있다.","passageVi":"Khi tuổi thọ trung bình tăng lên, việc kết thúc cuộc đời thế nào đã trở thành vấn đề quan trọng không kém việc sống được bao lâu. Ý kiến còn trái ngược về việc có nên tiếp tục điều trị kéo dài sự sống cho những bệnh nhân không còn khả năng hồi phục hay không. Một bên nói rằng sự sống quý hơn tất cả nên không được từ bỏ điều trị cho đến cùng. Bên kia cho rằng cũng cần tôn trọng quyền ra đi không đau đớn của người bệnh. Ở Hàn Quốc, người ta có thể để lại trước bằng văn bản nguyện vọng không nhận điều trị kéo dài sự sống. Nếu ý nguyện của bản thân người bệnh rõ ràng thì không nói, còn không thì gia đình phải gánh lấy quyết định nặng nề. Vì vậy nên trao đổi trước với gia đình về vấn đề này khi còn khỏe mạnh. Sự phát triển của y học đang đặt ra cả những câu hỏi mới về đạo đức sinh học như thế.","question":"Theo bài, vì sao nên nói chuyện trước với gia đình về vấn đề này?","options":["Vì nếu ý nguyện của người bệnh không rõ, gia đình phải gánh quyết định nặng nề","Vì chi phí điều trị kéo dài sự sống rất cao","Vì bác sĩ không được phép giải thích cho bệnh nhân","Vì chỉ gia đình mới được viết văn bản nguyện vọng"],"answer":0,"explanation":"“본인의 뜻이 분명하면 몰라도 그렇지 않으면 가족이 무거운 결정을 떠안게 된다” = nếu không rõ ý nguyện thì gia đình phải gánh quyết định nặng nề."},
+  {"id":"s6u11-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói đã làm gì.","audio":"어젯밤에 아이가 갑자기 열이 나고 숨을 힘들게 쉬길래 바로 응급실로 데려갔어요. 다행히 큰 병은 아니라서 약만 받아 왔어요.","voice":"female","options":["Để con ở nhà theo dõi đến sáng","Đưa con đi cấp cứu rồi nhận thuốc về","Cho con nhập viện để phẫu thuật","Gọi điện nhờ bác sĩ đến nhà"],"answer":1,"explanation":"“바로 응급실로 데려갔어요”, “약만 받아 왔어요” = đưa con đến phòng cấp cứu ngay và chỉ nhận thuốc về."},
+  {"id":"s6u11-e8","type":"listen-choice","skill":"listening","prompt":"Nghe bản tin và chọn ý đúng.","audio":"희귀병을 치료할 수 있는 새로운 약이 개발되었습니다. 다만 아직 임상 시험이 끝나지 않아 실제로 환자에게 쓰이려면 시간이 더 필요합니다.","voice":"male","options":["Thuốc mới đã được bán ở các hiệu thuốc.","Thuốc mới bị dừng vì tác dụng phụ.","Thuốc mới dùng để chữa bệnh cảm.","Thử nghiệm lâm sàng của thuốc mới chưa kết thúc."],"answer":3,"explanation":"“아직 임상 시험이 끝나지 않아” = thử nghiệm lâm sàng vẫn chưa kết thúc; cần thêm thời gian mới dùng được cho bệnh nhân."},
+  {"id":"s6u11-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저는 그 약을 먹기만 하면 졸음이 쏟아집니다.","voice":"female","words":["저는","그","약을","먹기만","하면","졸음이","쏟아집니다."],"translation":"Tôi cứ uống thuốc đó vào là buồn ngủ díu mắt.","explanation":"먹다 → 먹기만 하면 (hễ uống là); vế sau là kết quả lặp lại mỗi lần. 졸음이 쏟아지다 = cơn buồn ngủ ập đến."},
+  {"id":"s6u11-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"응급 상황이면 몰라도 함부로 수술을 결정할 수는 없습니다.","voice":"male","words":["응급","상황이면","몰라도","함부로","수술을","결정할","수는","없습니다."],"translation":"Nếu là tình huống cấp cứu thì không nói, chứ không thể tùy tiện quyết định phẫu thuật.","explanation":"N + (이)면 몰라도 nêu ngoại lệ; vế sau khẳng định điều không thể làm: 함부로 결정할 수는 없다."}
+ ]
+}

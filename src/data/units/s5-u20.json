@@ -1,0 +1,90 @@
+{
+ "vocab": [
+  {"ko":"개요","vi":"dàn ý, khái quát","roman":"gaeyo","note":"개요 = khái yếu. Cụm: 개요를 짜다 (lập dàn ý).","example":"글을 쓰기 전에 먼저 개요를 짜세요.","exampleVi":"Trước khi viết hãy lập dàn ý trước."},
+  {"ko":"서론","vi":"phần mở bài, phần mở đầu","roman":"seoron","note":"론 = luận.","example":"서론이 너무 길면 읽는 사람이 지루해한다.","exampleVi":"Mở bài quá dài thì người đọc sẽ chán."},
+  {"ko":"본론","vi":"phần thân bài, phần nội dung chính","roman":"bollon","note":"본론 = bản luận; phát âm [볼론].","example":"시간이 없으니 본론부터 말씀드리겠습니다.","exampleVi":"Vì không có thời gian nên tôi xin nói ngay vào nội dung chính."},
+  {"ko":"핵심","vi":"cốt lõi, trọng tâm","roman":"haeksim","note":"핵심 = hạch tâm; phát âm [핵씸].","example":"긴 글에서 핵심을 찾는 연습이 필요하다.","exampleVi":"Cần luyện tìm ý cốt lõi trong bài viết dài."},
+  {"ko":"문어체","vi":"văn phong viết","roman":"muneoche","note":"문어체 = văn ngữ thể.","example":"신문 기사는 문어체로 쓴다.","exampleVi":"Bài báo được viết theo văn phong viết."},
+  {"ko":"구어체","vi":"văn phong nói, khẩu ngữ","roman":"gueoche","note":"구어체 = khẩu ngữ thể.","example":"보고서에 구어체를 쓰면 어색하다.","exampleVi":"Dùng khẩu ngữ trong báo cáo thì gượng."},
+  {"ko":"유의어","vi":"từ gần nghĩa","roman":"yuuieo","note":"의 = nghĩa, 어 = ngữ.","example":"유의어를 함께 외우면 어휘가 빨리 는다.","exampleVi":"Học các từ gần nghĩa cùng nhau thì vốn từ tăng nhanh."},
+  {"ko":"반의어","vi":"từ trái nghĩa","roman":"banuieo","note":"반의어 = phản nghĩa ngữ.","example":"“상승”의 반의어는 “하락”이다.","exampleVi":"Từ trái nghĩa của “상승” là “하락”."},
+  {"ko":"어법","vi":"quy tắc dùng từ đặt câu","roman":"eobeop","note":"어법 = ngữ pháp; phát âm [어뻡].","example":"이 문장은 어법에 맞지 않는다.","exampleVi":"Câu này không đúng quy tắc ngữ pháp."},
+  {"ko":"띄어쓰기","vi":"cách viết cách giữa các từ","roman":"ttuieosseugi","note":"Phát âm [띠어쓰기]. Động từ: 띄어 쓰다.","example":"한국 사람도 띄어쓰기를 자주 틀린다.","exampleVi":"Người Hàn cũng hay viết sai chỗ cách từ."},
+  {"ko":"분량","vi":"dung lượng, độ dài (bài viết)","roman":"bullyang","note":"분량 = phân lượng; phát âm [불량].","example":"정해진 분량보다 짧게 쓰면 점수가 깎인다.","exampleVi":"Viết ngắn hơn độ dài quy định thì bị trừ điểm."},
+  {"ko":"난이도","vi":"độ khó","roman":"nanido","note":"난이도 = nan dị độ (khó, dễ); phát âm [나니도].","example":"올해는 시험의 난이도가 조금 낮아졌다.","exampleVi":"Năm nay độ khó của đề thi giảm đi một chút."},
+  {"ko":"논리적이다","vi":"có tính logic, hợp lý","roman":"nollijeogida","note":"논리 = luận lý; phát âm [놀리저기다].","example":"그의 설명은 언제나 논리적이다.","exampleVi":"Lời giải thích của anh ấy lúc nào cũng logic."},
+  {"ko":"객관적이다","vi":"khách quan","roman":"gaekgwanjeogida","note":"객관 = khách quan; phát âm [객꽌저기다]. Trái nghĩa: 주관적이다.","example":"기사는 객관적이어야 한다.","exampleVi":"Bài báo phải khách quan."},
+  {"ko":"인용하다","vi":"trích dẫn","roman":"inyonghada","note":"인용 = dẫn dụng.","example":"발표에서 전문가의 말을 인용했다.","exampleVi":"Tôi đã trích dẫn lời chuyên gia trong bài thuyết trình."},
+  {"ko":"유추하다","vi":"suy ra, loại suy","roman":"yuchuhada","note":"유추 = loại suy.","example":"모르는 단어의 뜻을 문맥에서 유추해 보세요.","exampleVi":"Hãy thử suy ra nghĩa của từ chưa biết từ ngữ cảnh."},
+  {"ko":"취약하다","vi":"yếu, dễ bị tổn thương","roman":"chwiyakada","note":"Phát âm [취야카다]. Dùng: N에 취약하다.","example":"저는 듣기에 특히 취약한 편입니다.","exampleVi":"Tôi đặc biệt yếu về kỹ năng nghe."},
+  {"ko":"보완하다","vi":"bổ sung, khắc phục chỗ thiếu","roman":"bowanhada","note":"보완 = bổ hoàn. Hay đi với 단점, 약점, 부족한 점.","example":"부족한 부분을 보완해서 다시 제출했다.","exampleVi":"Tôi bổ sung phần còn thiếu rồi nộp lại."},
+  {"ko":"점검하다","vi":"kiểm tra, rà soát","roman":"jeomgeomhada","note":"점 = điểm, 검 = kiểm.","example":"시험 전날에는 준비물을 점검해야 한다.","exampleVi":"Hôm trước ngày thi phải rà lại đồ cần mang."},
+  {"ko":"숙지하다","vi":"nắm vững, biết kỹ","roman":"sukjihada","note":"숙지 = thục tri; phát âm [숙찌하다]. Văn phong thông báo.","example":"응시자는 주의 사항을 숙지하시기 바랍니다.","exampleVi":"Đề nghị thí sinh nắm vững các điều cần lưu ý."}
+ ],
+ "grammar": [
+  {"pattern":"Ôn nguyên nhân: -는 통에, -기에, (으)로 인해","meaning":"Vì (ồn ào, lộn xộn)..., vì..., do...","explanation":"Cả ba đều nêu nguyên nhân nhưng khác văn phong và sắc thái. V-는 통에: hoàn cảnh ồn ào, rối ren gây ra kết quả xấu ngoài ý muốn; chỉ đi với động từ, thiên về khẩu ngữ. V/A-기에: nêu căn cứ khiến có vế sau; là văn viết, có thể gắn -았/었- trước 기에. N(으)로 인해: chỉ đi với danh từ, trang trọng, hay gặp trong tin tức về sự cố, thiên tai, thay đổi xã hội. Sau cả ba đều không dùng mệnh lệnh hay rủ rê; khi đó dùng -(으)니까, hoặc -(으)므로 trong thông báo.","rules":[
+    {"condition":"Hoàn cảnh rối ren → kết quả xấu","form":"V + 는 통에","sample":"떠들다 → 떠드는 통에, 울다 → 우는 통에"},
+    {"condition":"Căn cứ, lý do (văn viết)","form":"V/A + 기에, 았/었기에; N + (이)기에","sample":"어렵다 → 어렵기에, 믿다 → 믿었기에, 친구 → 친구(이)기에"},
+    {"condition":"Nguyên nhân là danh từ (trang trọng)","form":"N + (으)로 인해","sample":"태풍 → 태풍으로 인해, 사고 → 사고로 인해"}
+   ],"mistakes":[
+    "Dùng -는 통에 cho kết quả tốt: ❌ 친구가 도와주는 통에 합격했다. → ✅ 친구가 도와준 덕분에 합격했다.",
+    "Dùng mệnh lệnh sau -기에: ❌ 비가 오기에 우산을 가져가세요. → ✅ 비가 오니까 우산을 가져가세요.",
+    "Gắn (으)로 인해 vào động từ: ❌ 길이 막히로 인해 → ✅ 교통 체증으로 인해."
+   ],"examples":[
+    {"ko":"옆에서 떠드는 통에 설명을 하나도 못 들었다.","vi":"Vì bên cạnh làm ồn nên tôi chẳng nghe được gì lời giải thích."},
+    {"ko":"문제가 어렵기에 선생님께 여쭤보았다.","vi":"Vì bài khó nên tôi đã hỏi thầy."},
+    {"ko":"태풍으로 인해 시험이 일주일 연기되었다.","vi":"Do bão, kỳ thi bị hoãn một tuần."}
+   ]},
+  {"pattern":"Ôn điều kiện, giả định: -았/었더라면, -는 한, -거든, -자면","meaning":"Giá mà đã..., chừng nào còn..., nếu... thì hãy..., nếu muốn...","explanation":"Bốn mẫu đều là “nếu” nhưng dùng vào việc khác nhau. -았/었더라면: giả định ngược với sự thật trong quá khứ, tỏ ý tiếc hoặc may mắn; vế sau thường là -았/었을 텐데, -았/었을 것이다. V-는 한: chừng nào điều kiện còn đó thì kết quả chắc chắn giữ nguyên; trang trọng, thường chỉ dùng hiện tại. -거든: nếu thực sự xảy ra thì hãy làm...; vế sau là mệnh lệnh, nhờ vả, rủ rê hoặc ý định. V-자면: nếu định, nếu muốn làm việc đó; vế sau nêu điều cần phải có, thường là -아/어야 하다, 필요하다.","rules":[
+    {"condition":"Ngược với sự thật đã qua","form":"V/A + 았/었더라면 ... -았/었을 텐데","sample":"출발하다 → 출발했더라면, 알다 → 알았더라면"},
+    {"condition":"Chừng nào còn...","form":"V + 는 한","sample":"노력하다 → 노력하는 한, 있다 → 있는 한"},
+    {"condition":"Nếu... thì hãy...","form":"V/A + 거든 + mệnh lệnh, đề nghị","sample":"도착하다 → 도착하거든 연락하세요"},
+    {"condition":"Nếu muốn, nếu định...","form":"V + 자면 ... -아/어야 하다","sample":"이해하다 → 이해하자면 여러 번 읽어야 한다"}
+   ],"mistakes":[
+    "Dùng -았/었더라면 cho tương lai: ❌ 내일 비가 왔더라면 집에 있을게요. → ✅ 내일 비가 오면 집에 있을게요.",
+    "Dùng câu trần thuật sau -거든: ❌ 봄이 오거든 꽃이 핀다. → ✅ 봄이 오면 꽃이 핀다.",
+    "Thiếu -는 trước 한: ❌ 포기하지 않은 한 기회는 있다. → ✅ 포기하지 않는 한 기회는 있다."
+   ],"examples":[
+    {"ko":"개요를 먼저 짰더라면 시간이 모자라지 않았을 텐데.","vi":"Giá mà lập dàn ý trước thì đã không thiếu thời gian."},
+    {"ko":"꾸준히 노력하는 한 실력은 늘 것이다.","vi":"Chừng nào còn cố gắng đều đặn thì năng lực sẽ tiến bộ."},
+    {"ko":"모르는 것이 있거든 언제든지 물어보세요.","vi":"Nếu có gì không biết thì cứ hỏi bất cứ lúc nào nhé."}
+   ]},
+  {"pattern":"Ôn đối lập, nhượng bộ: -(으)면서도, -(으)ㄴ/는데도, -(으)ㄴ/는가 하면","meaning":"Vừa... mà lại..., mặc dù..., có cái... thì cũng có cái...","explanation":"-(으)면서도: hai điều trái nhau cùng tồn tại ở một chủ ngữ; hai vế phải cùng chủ ngữ. -(으)ㄴ/는데도: kết quả trái với điều đáng lẽ xảy ra; hai vế có thể khác chủ ngữ, gắn được -았/었-, vế sau không dùng mệnh lệnh hay rủ rê. -(으)ㄴ/는가 하면: nêu hai mặt, hai loại khác nhau cùng tồn tại, không có ý “mặc dù”; hay đi thành khung N이/가 있는가 하면 N도 있다, dùng nhiều trong văn viết.","rules":[
+    {"condition":"Cùng chủ ngữ, hai điều trái nhau","form":"V/A + (으)면서도; N + (이)면서도","sample":"알다 → 알면서도, 작다 → 작으면서도"},
+    {"condition":"Kết quả trái mong đợi","form":"V + 는데도; A + (으)ㄴ데도; 았/었는데도","sample":"공부하다 → 공부하는데도, 비싸다 → 비싼데도, 먹다 → 먹었는데도"},
+    {"condition":"Hai mặt cùng tồn tại","form":"V + 는가 하면; A + (으)ㄴ가 하면","sample":"있다 → 있는가 하면, 쉽다 → 쉬운가 하면"}
+   ],"mistakes":[
+    "Hai chủ ngữ khác nhau với -(으)면서도: ❌ 비가 오면서도 아이들이 밖에서 놀았다. → ✅ 비가 오는데도 아이들이 밖에서 놀았다.",
+    "Vế sau của -는데도 là mệnh lệnh: ❌ 피곤한데도 숙제를 하세요. → ✅ 피곤하더라도 숙제를 하세요.",
+    "Chia tính từ như động từ: ❌ 비싸는데도 잘 팔린다. → ✅ 비싼데도 잘 팔린다."
+   ],"examples":[
+    {"ko":"그는 답을 알면서도 손을 들지 않았다.","vi":"Cậu ấy biết câu trả lời mà vẫn không giơ tay."},
+    {"ko":"여러 번 읽었는데도 핵심을 모르겠다.","vi":"Đã đọc nhiều lần mà tôi vẫn không nắm được ý cốt lõi."},
+    {"ko":"아침에 공부가 잘되는 사람이 있는가 하면 밤에 잘되는 사람도 있다.","vi":"Có người học vào buổi sáng thì tốt, cũng có người học ban đêm mới vào."}
+   ]}
+ ],
+ "dialogue": {"title":"Trước kỳ thi TOPIK","context":"Trong phòng tự học của trường, Yu-jin thấy Quang ủ rũ vì kết quả thi thử.","speakers":{"A":{"name":"Yu-jin","nameKo":"유진","gender":"female"},"B":{"name":"Quang","nameKo":"꽝","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"꽝 씨, 표정이 왜 그래요? 모의시험 결과가 안 좋아요?","vi":"Quang, sao mặt mày ủ rũ thế? Kết quả thi thử không tốt à?"},
+  {"speaker":"B","ko":"네. 시험을 보는 동안 옆 건물에서 공사를 하는 통에 집중을 못 했어요. 듣기는 반도 못 풀었어요.","vi":"Vâng. Trong lúc thi thì tòa nhà bên cạnh lại thi công ồn ào nên mình không tập trung được. Phần nghe chưa làm nổi một nửa."},
+  {"speaker":"A","ko":"아쉽네요. 조용한 곳에서 봤더라면 훨씬 잘 봤을 텐데요.","vi":"Tiếc thật. Giá mà thi ở chỗ yên tĩnh thì chắc đã làm tốt hơn nhiều."},
+  {"speaker":"B","ko":"쓰기도 문제예요. 날마다 연습하는데도 점수가 오르지 않아요.","vi":"Phần viết cũng có vấn đề. Ngày nào mình cũng luyện mà điểm vẫn không lên."},
+  {"speaker":"A","ko":"어디 좀 봐요. 음, 글이 논리적이면서도 군데군데 구어체가 섞여 있어서 어색하네요.","vi":"Cho mình xem nào. Ừm, bài viết thì logic đấy nhưng đôi chỗ lẫn khẩu ngữ nên hơi gượng."},
+  {"speaker":"B","ko":"아, 그래요? 저는 전혀 몰랐어요.","vi":"À, vậy à? Mình hoàn toàn không biết."},
+  {"speaker":"A","ko":"높은 점수를 받자면 먼저 문어체에 익숙해져야 해요. 그리고 개요도 미리 짜야 해요.","vi":"Muốn đạt điểm cao thì trước hết phải quen với văn phong viết. Cũng phải lập dàn ý trước nữa."},
+  {"speaker":"B","ko":"그런데 사람마다 조언이 달라요. 유의어를 많이 외우라는 분이 있는가 하면 어법부터 보라는 분도 있어요.","vi":"Nhưng mỗi người khuyên một kiểu. Có người bảo học nhiều từ gần nghĩa, cũng có người bảo xem ngữ pháp trước."},
+  {"speaker":"A","ko":"둘 다 맞는 말이에요. 취약한 부분을 꾸준히 보완하는 한 점수는 반드시 오를 거예요.","vi":"Cả hai đều đúng. Chừng nào bạn còn đều đặn bổ sung chỗ yếu thì điểm nhất định sẽ lên."},
+  {"speaker":"B","ko":"고마워요. 주말에 시간이 있거든 제 글 좀 점검해 주세요.","vi":"Cảm ơn nhé. Cuối tuần nếu có thời gian thì bạn xem lại bài viết giúp mình với."}
+ ]},
+ "exercises": [
+  {"id":"s5u20-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"아이들이 옆에서 ___ 전화 내용을 제대로 듣지 못했다.","sentenceVi":"Vì bọn trẻ làm ồn bên cạnh nên tôi không nghe rõ được nội dung cuộc gọi.","options":["떠들거든","떠드는 통에","떠드는 덕분에","떠들자면"],"answer":1,"explanation":"Hoàn cảnh ồn ào gây ra kết quả xấu → -는 통에; 떠들다 bỏ ㄹ thành 떠드는 통에."},
+  {"id":"s5u20-e2","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"조금만 일찍 ___ 기차를 놓치지 않았을 텐데.","sentenceVi":"Giá mà xuất phát sớm hơn một chút thì đã không lỡ tàu.","options":["출발하거든","출발하는 한","출발했는데도","출발했더라면"],"answer":3,"explanation":"Giả định ngược với sự thật đã qua, vế sau là -았/었을 텐데 → -았/었더라면."},
+  {"id":"s5u20-e3","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"그는 자기가 잘못한 것을 ___ 끝까지 사과하지 않았다.","sentenceVi":"Anh ta biết mình sai mà đến cùng vẫn không xin lỗi.","options":["알면서도","알거든","알자면","알도록"],"answer":0,"explanation":"Cùng chủ ngữ (그), hai điều trái nhau: biết sai nhưng không xin lỗi → -(으)면서도."},
+  {"id":"s5u20-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"포기하지 않는 한","vi":"chừng nào còn không bỏ cuộc"},{"ko":"시간이 있거든","vi":"nếu có thời gian (thì hãy...)"},{"ko":"이해하자면","vi":"nếu muốn hiểu"},{"ko":"태풍으로 인해","vi":"do bão"},{"ko":"값이 비싼데도","vi":"mặc dù giá đắt"}],"explanation":"-는 한 = chừng nào còn, -거든 = nếu... thì hãy, -자면 = nếu muốn, (으)로 인해 = do, -(으)ㄴ데도 = mặc dù."},
+  {"id":"s5u20-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"외국어를 배우다 보면 실력이 빨리 느는 때가 있는가 하면 아무리 해도 늘지 않는 것 같은 때도 있다. 열심히 공부하는데도 점수가 그대로이면 누구나 불안해지게 마련이다. 그러나 이 시기는 배운 것이 머릿속에서 정리되는 시간이다. 이때 포기하지 않는 한 실력은 다시 오른다. 중요한 것은 자신이 어떤 부분에 취약한지 객관적으로 점검하는 일이다. 어휘가 부족하거든 쉬운 책을 많이 읽고, 쓰기가 약하거든 날마다 짧은 글이라도 써 보라. 멈춘 것처럼 보이는 시간도 사실은 앞으로 나아가는 시간이다.","passageVi":"Khi học ngoại ngữ, có lúc năng lực tiến bộ nhanh, cũng có lúc dường như cố mấy cũng không tiến. Học chăm mà điểm vẫn nguyên như cũ thì ai cũng lo lắng là lẽ thường. Nhưng đây là thời gian để những gì đã học được sắp xếp lại trong đầu. Chừng nào còn không bỏ cuộc lúc này thì năng lực sẽ lại đi lên. Điều quan trọng là rà soát khách quan xem mình yếu ở phần nào. Nếu thiếu từ vựng thì hãy đọc nhiều sách dễ, nếu yếu viết thì hãy thử viết mỗi ngày dù chỉ một đoạn ngắn. Quãng thời gian trông như dừng lại thật ra cũng là lúc đang tiến về phía trước.","question":"Người viết nghĩ gì về giai đoạn điểm số không tăng?","options":["Là dấu hiệu nên đổi sang học ngoại ngữ khác","Là do sách học quá khó","Là lúc những điều đã học được sắp xếp lại trong đầu","Là lúc nên nghỉ học hẳn một thời gian"],"answer":2,"explanation":"“이 시기는 배운 것이 머릿속에서 정리되는 시간이다” = đây là thời gian những điều đã học được sắp xếp lại trong đầu."},
+  {"id":"s5u20-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"대학교 2학년 때 나는 발표를 하다가 크게 당황한 적이 있다. 전날 밤 윗집에서 시끄럽게 하는 통에 거의 자지 못했다. 게다가 컴퓨터 고장으로 인해 준비한 파일이 열리지 않았다. 종이에 핵심이라도 적어 두었더라면 그렇게 당황하지 않았을 것이다. 나는 내용을 잘 알면서도 한마디도 하지 못했다. 그때 교수님께서 생각나는 것부터 천천히 말해 보라고 하셨다. 그 말씀에 용기를 얻어 겨우 발표를 마칠 수 있었다. 그 후로 나는 발표할 때마다 핵심을 적은 종이 한 장을 꼭 준비한다.","passageVi":"Hồi năm thứ hai đại học, có lần tôi vô cùng bối rối khi đang thuyết trình. Đêm hôm trước, nhà tầng trên làm ồn khiến tôi gần như không ngủ được. Thêm vào đó, do máy tính hỏng nên tệp đã chuẩn bị không mở được. Giá mà ghi sẵn ra giấy dù chỉ những ý cốt lõi thì tôi đã không bối rối đến thế. Tôi nắm rõ nội dung mà không nói nổi một lời. Lúc đó giáo sư bảo tôi cứ thong thả nói từ những gì nhớ ra. Lời ấy cho tôi can đảm, và tôi cũng gắng hoàn thành được bài thuyết trình. Từ đó về sau, mỗi lần thuyết trình tôi nhất định chuẩn bị một tờ giấy ghi các ý cốt lõi.","question":"Sau lần đó, người viết có thói quen gì khi thuyết trình?","options":["Mang theo hai chiếc máy tính","Chuẩn bị một tờ giấy ghi ý chính","Nhờ giáo sư nói thay","Học thuộc toàn bộ bài nói"],"answer":1,"explanation":"“발표할 때마다 핵심을 적은 종이 한 장을 꼭 준비한다” = mỗi lần thuyết trình đều chuẩn bị một tờ giấy ghi ý cốt lõi."},
+  {"id":"s5u20-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết nếu còn thời gian thì nên làm gì.","audio":"쓰기 시험에서는 먼저 개요를 짜고 서론, 본론, 결론의 분량을 나누세요. 다 쓰고 시간이 남거든 띄어쓰기와 어법을 점검하시기 바랍니다.","voice":"female","options":["Viết thêm cho thật dài","Viết lại dàn ý từ đầu","Nộp bài ra về sớm","Kiểm tra cách viết cách từ và ngữ pháp"],"answer":3,"explanation":"“시간이 남거든 띄어쓰기와 어법을 점검하시기 바랍니다” = nếu còn thời gian thì hãy kiểm tra chỗ cách từ và ngữ pháp."},
+  {"id":"s5u20-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết thí sinh nói gì về phần đọc.","audio":"이번 시험은 난이도가 높았다는 의견이 많습니다. 듣기가 너무 빨랐다는 사람이 있는가 하면 읽기 지문이 길어서 시간이 부족했다는 사람도 있었습니다.","voice":"male","options":["Bài đọc dài nên không đủ thời gian","Bài đọc dễ hơn mọi năm","Bài đọc có nhiều lỗi in","Bài đọc quá ngắn"],"answer":0,"explanation":"“읽기 지문이 길어서 시간이 부족했다” = bài đọc dài nên thiếu thời gian; nói quá nhanh là nhận xét về phần nghe."},
+  {"id":"s5u20-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"핵심을 정확하게 파악하자면 글을 두 번 읽어야 합니다.","voice":"female","words":["핵심을","정확하게","파악하자면","글을","두","번","읽어야","합니다."],"translation":"Muốn nắm chính xác ý cốt lõi thì phải đọc bài hai lần.","explanation":"V-자면 (nếu muốn) + vế sau nêu điều cần làm với -아/어야 합니다. 파악하다 = nắm được, hiểu rõ."},
+  {"id":"s5u20-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"설명이 어렵기에 선생님께 다시 여쭤보았습니다.","voice":"male","words":["설명이","어렵기에","선생님께","다시","여쭤보았습니다."],"translation":"Vì phần giải thích khó nên tôi đã hỏi lại thầy.","explanation":"어렵다 + -기에 nêu căn cứ của hành động hỏi lại ở vế sau."}
+ ]
+}

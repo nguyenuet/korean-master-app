@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {"ko":"물가 상승률","vi":"tỉ lệ lạm phát, tỉ lệ tăng giá","roman":"mulga sangseungnyul","note":"물가 = vật giá, 상승률 = thượng thăng suất; phát âm [물까 상승뉼].","example":"월급은 그대로인데 물가 상승률은 높아지고 있다.","exampleVi":"Lương vẫn giữ nguyên mà tỉ lệ lạm phát lại đang tăng."},
+  {"ko":"소득","vi":"thu nhập","roman":"sodeuk","note":"소득 = sở đắc (cái có được).","example":"소득이 늘면 소비도 따라서 늘어난다.","exampleVi":"Thu nhập tăng thì tiêu dùng cũng tăng theo."},
+  {"ko":"지출","vi":"khoản chi, chi tiêu","roman":"jichul","note":"지출 = chi xuất. Trái nghĩa: 수입 (khoản thu).","example":"이번 달에는 병원비 때문에 지출이 많았다.","exampleVi":"Tháng này chi tiêu nhiều vì tiền viện phí."},
+  {"ko":"가계부","vi":"sổ chi tiêu gia đình","roman":"gagyebu","note":"가계 = gia kế (kinh tế gia đình). Hay gặp: 가계부를 쓰다.","example":"가계부를 쓰면 돈이 어디로 나가는지 알 수 있다.","exampleVi":"Ghi sổ chi tiêu thì biết được tiền đi về đâu."},
+  {"ko":"공과금","vi":"tiền điện nước và các khoản phí công","roman":"gonggwageum","note":"공과금 = công khóa kim. Gồm tiền điện, nước, gas...","example":"공과금은 매달 통장에서 자동으로 빠져나간다.","exampleVi":"Tiền điện nước hằng tháng tự động trừ từ tài khoản."},
+  {"ko":"금리","vi":"lãi suất","roman":"geumni","note":"금리 = kim lợi; phát âm [금니].","example":"금리가 오르면 은행에 돈을 맡기는 사람이 많아진다.","exampleVi":"Khi lãi suất tăng, nhiều người gửi tiền vào ngân hàng hơn."},
+  {"ko":"환율","vi":"tỉ giá hối đoái","roman":"hwanyul","note":"환율 = hoán suất; phát âm [화뉼].","example":"환율이 올라서 유학 비용이 부담스러워졌다.","exampleVi":"Tỉ giá tăng nên chi phí du học trở thành gánh nặng."},
+  {"ko":"대출","vi":"khoản vay, cho vay","roman":"daechul","note":"대출 = thải xuất. Hay gặp: 대출을 받다, 대출을 갚다.","example":"그들은 집을 사려고 은행에서 대출을 받았다.","exampleVi":"Họ vay ngân hàng để mua nhà."},
+  {"ko":"이자","vi":"tiền lãi","roman":"ija","note":"Đối lập với 원금 (tiền gốc).","example":"매달 갚아야 할 이자가 만만치 않다.","exampleVi":"Tiền lãi phải trả hằng tháng không hề nhỏ."},
+  {"ko":"원금","vi":"tiền gốc","roman":"wongeum","note":"원금 = nguyên kim.","example":"이자만 내고 원금은 아직 갚지 못했다.","exampleVi":"Tôi mới trả lãi, còn tiền gốc thì chưa trả được."},
+  {"ko":"빚더미","vi":"đống nợ","roman":"bitdeomi","note":"빚 (nợ) + 더미 (đống); phát âm [빋떠미]. Cụm: 빚더미에 앉다 (ngập trong nợ).","example":"무리하게 가게를 늘린 그는 빚더미에 앉았다.","exampleVi":"Mở rộng cửa hàng quá sức, anh ta ngập trong nợ."},
+  {"ko":"적자","vi":"thâm hụt, lỗ","roman":"jeokja","note":"적자 = xích tự (chữ đỏ); phát âm [적짜]. Hay gặp: 적자가 나다.","example":"석 달째 적자가 나고 있다.","exampleVi":"Đã ba tháng liền bị lỗ."},
+  {"ko":"흑자","vi":"thặng dư, lãi","roman":"heukja","note":"흑자 = hắc tự (chữ đen); phát âm [흑짜]. Trái nghĩa: 적자.","example":"회사는 5년 만에 흑자로 돌아섰다.","exampleVi":"Sau 5 năm, công ty đã có lãi trở lại."},
+  {"ko":"경기 침체","vi":"suy thoái, kinh tế trì trệ","roman":"gyeonggi chimche","note":"경기 = cảnh khí (tình hình kinh tế), 침체 = trầm trệ.","example":"경기 침체로 문을 닫는 식당이 늘었다.","exampleVi":"Vì kinh tế trì trệ, số quán ăn đóng cửa tăng lên."},
+  {"ko":"충동구매","vi":"mua sắm bốc đồng","roman":"chungdonggumae","note":"충동 = xung động, 구매 = cấu mãi (mua).","example":"세일 기간에는 충동구매를 조심해야 한다.","exampleVi":"Vào đợt giảm giá phải cẩn thận kẻo mua sắm bốc đồng."},
+  {"ko":"할부","vi":"trả góp","roman":"halbu","note":"할부 = cát phú. Trái nghĩa: 일시불 (trả một lần).","example":"냉장고를 6개월 할부로 샀다.","exampleVi":"Tôi mua tủ lạnh trả góp sáu tháng."},
+  {"ko":"연체되다","vi":"bị quá hạn, trễ hạn thanh toán","roman":"yeonchedoeda","note":"연체 = diên trệ. Hay gặp: 카드값이 연체되다.","example":"카드값이 연체되면 신용이 떨어진다.","exampleVi":"Nếu tiền thẻ bị quá hạn thì tín dụng sẽ giảm."},
+  {"ko":"신용","vi":"tín dụng, uy tín tài chính","roman":"sinyong","note":"신용 = tín dụng.","example":"신용은 쌓기는 어렵지만 잃기는 쉽다.","exampleVi":"Uy tín thì gây dựng khó mà đánh mất lại dễ."},
+  {"ko":"허리띠를 졸라매다","vi":"thắt lưng buộc bụng","roman":"heorittireul jollamaeda","note":"Quán dụng ngữ, nghĩa đen là “thắt chặt dây lưng”.","example":"월급이 줄어 온 가족이 허리띠를 졸라맸다.","exampleVi":"Lương giảm nên cả nhà phải thắt lưng buộc bụng."},
+  {"ko":"티끌 모아 태산","vi":"góp gió thành bão, tích tiểu thành đại","roman":"tikkeul moa taesan","note":"Tục ngữ. 티끌 = hạt bụi, 태산 = Thái Sơn (núi lớn).","example":"티끌 모아 태산이라고 매일 천 원씩 모으기 시작했다.","exampleVi":"Góp gió thành bão, tôi bắt đầu để dành mỗi ngày một nghìn won."}
+ ],
+ "grammar": [
+  {"pattern":"V-(으)ㄹ락 말락 하다","meaning":"Sắp... mà chưa hẳn, chỉ mấp mé...","explanation":"Diễn tả trạng thái lưng chừng: việc tưởng như sắp xảy ra hoặc vừa chạm ngưỡng nhưng chưa rõ ràng. 말락 đến từ 말다 (thôi, không làm) nên cả cụm nghĩa là “như sắp được, lại như không”. Chỉ đi với động từ, chủ yếu là động từ chỉ sự thay đổi hay cảm nhận: 들리다, 보이다, 닿다, 잠이 들다, 비가 오다, 넘다. Thường làm định ngữ (들릴락 말락 한 소리) hoặc trạng ngữ (보일락 말락 하게). Không dùng để nói về sự do dự có chủ ý; lúc đó dùng -(으)ㄹ까 말까 하다. Thì được chia ở 하다, không chia ở động từ chính.","rules":[
+    {"condition":"Động từ không có patchim","form":"V + ㄹ락 말락 하다","sample":"보이다 → 보일락 말락 하다, 비가 오다 → 비가 올락 말락 하다"},
+    {"condition":"Động từ có patchim ㄹ (bỏ ㄹ của thân từ)","form":"V + ㄹ락 말락 하다","sample":"잠이 들다 → 잠이 들락 말락 하다"},
+    {"condition":"Động từ có patchim khác","form":"V + 을락 말락 하다","sample":"닿다 → 닿을락 말락 하다, 넘다 → 넘을락 말락 하다"}
+   ],"mistakes":[
+    "Dùng cho sự do dự: ❌ 이 옷을 살락 말락 고민 중이다. → ✅ 이 옷을 살까 말까 고민 중이다.",
+    "Chia quá khứ ở động từ chính: ❌ 들렸을락 말락 했다 → ✅ 들릴락 말락 했다."
+   ],"examples":[
+    {"ko":"아내는 들릴락 말락 한 목소리로 적자라고 말했다.","vi":"Vợ tôi nói là bị lỗ bằng giọng nhỏ đến mức gần như không nghe thấy."},
+    {"ko":"한 달 수입이 생활비를 넘을락 말락 한다.","vi":"Thu nhập một tháng chỉ mấp mé tiền sinh hoạt."},
+    {"ko":"잠이 들락 말락 할 때 전화벨이 울렸다.","vi":"Đang thiu thiu sắp ngủ thì chuông điện thoại reo."}
+   ]},
+  {"pattern":"V/A-(으)ㄹ 리가 없다","meaning":"Không lý nào..., không thể có chuyện...","explanation":"Người nói dựa vào căn cứ mình biết để bác bỏ mạnh mẽ một khả năng: hoàn toàn không tin chuyện đó. 리 là danh từ phụ thuộc (lý, lẽ) nên viết tách. Việc đã qua dùng -았/었을 리가 없다. Dạng câu hỏi tu từ -(으)ㄹ 리가 있어요? cũng mang nghĩa phủ định như vậy. Trong văn nói có thể bỏ 가: -(으)ㄹ 리 없다. Khác với -(으)ㄹ 수 없다 (không thể làm, không có khả năng), mẫu này nói về niềm tin của người nói, nên thường không dùng cho ý định của chính mình.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 리가 없다","sample":"싸다 → 쌀 리가 없다, 만들다 → 만들 리가 없다"},
+    {"condition":"Thân từ có patchim khác; quá khứ","form":"V/A + 을 리가 없다 / 았/었을 리가 없다","sample":"많다 → 많을 리가 없다, 속이다 → 속였을 리가 없다"},
+    {"condition":"Danh từ","form":"N + 일 리가 없다","sample":"사실 → 사실일 리가 없다, 공짜 → 공짜일 리가 없다"}
+   ],"mistakes":[
+    "Nhầm với không có khả năng làm: ❌ 저는 수영을 할 리가 없어요. → ✅ 저는 수영을 할 수 없어요.",
+    "Dùng định ngữ -는 hoặc -(으)ㄴ: ❌ 그 소문이 맞는 리가 없다. → ✅ 그 소문이 맞을 리가 없다."
+   ],"examples":[
+    {"ko":"원금을 잃지 않으면서 큰돈을 벌 수 있다니, 그럴 리가 없다.","vi":"Vừa không mất vốn vừa kiếm được món lớn ư, không lý nào."},
+    {"ko":"꼼꼼한 그가 이자 내는 날을 잊었을 리가 없다.","vi":"Người kỹ tính như anh ấy không lý nào quên ngày trả lãi."},
+    {"ko":"이렇게 좋은 물건이 공짜일 리가 있어요?","vi":"Đồ tốt thế này làm gì có chuyện miễn phí?"}
+   ]},
+  {"pattern":"V/A-(으)ㄴ/는 마당에","meaning":"Đã đến nước này rồi mà còn..., trong lúc... mà...","explanation":"마당 vốn là cái sân, ở đây chỉ hoàn cảnh, tình thế. Vế trước nêu một tình thế đã rõ ràng, thường là khó khăn, gấp gáp hoặc không thể đảo ngược; vế sau nói rằng trong tình thế ấy, việc gì đó là không phù hợp, vô ích hoặc không còn ngần ngại gì nữa. Vế sau rất hay là câu hỏi tu từ (무슨 ...? 어떻게 ...?) hoặc câu phủ định. Đi nhiều nhất với động từ, rồi đến 없다, và danh từ qua 인; ít đi với tính từ. So với -는데 chỉ nêu bối cảnh trung tính, mẫu này nhấn vào mức nghiêm trọng của tình thế.","rules":[
+    {"condition":"Động từ, việc đang diễn ra; 있다/없다","form":"V + 는 마당에","sample":"오르다 → 오르는 마당에, 없다 → 없는 마당에"},
+    {"condition":"Động từ, việc đã xong","form":"V + (으)ㄴ 마당에","sample":"망하다 → 망한 마당에, 헤어지다 → 헤어진 마당에"},
+    {"condition":"Danh từ, tính từ","form":"N + 인 마당에, A + (으)ㄴ 마당에","sample":"적자 → 적자인 마당에, 급하다 → 급한 마당에"}
+   ],"mistakes":[
+    "Dùng cho bối cảnh bình thường, vui vẻ: ❌ 날씨가 좋은 마당에 산책했다. → ✅ 날씨가 좋아서 산책했다.",
+    "Dùng 에서 thay vì 에: ❌ 생활비도 없는 마당에서 무슨 여행이에요? → ✅ 생활비도 없는 마당에 무슨 여행이에요?"
+   ],"examples":[
+    {"ko":"생활비도 부족한 마당에 무슨 해외여행이에요?","vi":"Tiền sinh hoạt còn không đủ mà du lịch nước ngoài nỗi gì?"},
+    {"ko":"모두 허리띠를 졸라매는 마당에 혼자 새 차를 샀다.","vi":"Trong lúc ai nấy đều thắt lưng buộc bụng, một mình anh ta lại mua xe mới."},
+    {"ko":"이미 계약이 끝난 마당에 불평해도 소용없다.","vi":"Hợp đồng đã xong xuôi rồi thì có phàn nàn cũng vô ích."}
+   ]},
+  {"pattern":"V-느니 차라리","meaning":"Thà... còn hơn là...","explanation":"So sánh hai hành động đều chẳng hay ho gì và chọn hành động ở vế sau, vì hành động ở vế trước còn tệ hơn. Chú ý thứ tự ngược tiếng Việt: điều bị loại đứng trước -느니, điều được chọn đứng sau 차라리. Vế sau thường kết bằng -겠다, -는 게 낫다, -고 싶다. Chỉ dùng với động từ, không gắn -았/었- hay -겠- trước -느니. Gần nghĩa với -(으)ㄹ 바에야 ở bài trước, nhưng -느니 chỉ thuần túy so sánh hai lựa chọn, không có cách nói kiểu 어차피 할 바에야 (đằng nào cũng phải làm).","rules":[
+    {"condition":"Mọi động từ","form":"V + 느니 차라리","sample":"빌리다 → 빌리느니 차라리, 참다 → 참느니 차라리"},
+    {"condition":"Động từ có patchim ㄹ (bỏ ㄹ)","form":"V (bỏ ㄹ) + 느니 차라리","sample":"살다 → 사느니 차라리, 팔다 → 파느니 차라리"}
+   ],"mistakes":[
+    "Đảo ngược thứ tự: muốn nói “thà đi bộ còn hơn đi taxi” ❌ 걸어가느니 차라리 택시를 타겠다. → ✅ 택시를 타느니 차라리 걸어가겠다.",
+    "Dùng sau quá khứ: ❌ 빌렸느니 차라리 안 사겠다. → ✅ 빌리느니 차라리 안 사겠다."
+   ],"examples":[
+    {"ko":"비싼 이자를 내느니 차라리 차를 안 사겠다.","vi":"Thà không mua xe còn hơn phải trả lãi cao."},
+    {"ko":"매달 적자를 보느니 차라리 가게를 정리하는 게 낫다.","vi":"Thà dẹp cửa hàng còn hơn tháng nào cũng lỗ."},
+    {"ko":"빚을 지고 사느니 차라리 아껴 쓰면서 살고 싶어요.","vi":"Tôi thà sống tằn tiện còn hơn sống trong nợ nần."}
+   ]}
+ ],
+ "dialogue": {"title":"Cuốn sổ chi tiêu cuối tháng","context":"Tối cuối tháng, vợ chồng Eun-ju và Nam cùng xem lại sổ chi tiêu gia đình.","speakers":{"A":{"name":"Eun-ju","nameKo":"은주","gender":"female"},"B":{"name":"Nam","nameKo":"남","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"여보, 이번 달 가계부 좀 보세요. 지출이 소득을 넘을락 말락 해요.","vi":"Anh ơi, xem sổ chi tiêu tháng này đi. Tiền chi sắp vượt cả thu nhập rồi."},
+  {"speaker":"B","ko":"그럴 리가 없는데요. 이번 달에는 외식도 거의 안 했잖아요.","vi":"Làm gì có chuyện đó. Tháng này mình gần như không đi ăn ngoài mà."},
+  {"speaker":"A","ko":"물가가 오른 데다가 대출 이자까지 올랐어요. 공과금도 지난달보다 많이 나왔고요.","vi":"Giá cả đã tăng, lại thêm lãi vay cũng tăng. Tiền điện nước cũng nhiều hơn tháng trước."},
+  {"speaker":"B","ko":"그럼 자동차 바꾸는 건 어떻게 할까요? 할부로 사면 괜찮을 것 같은데요.","vi":"Thế chuyện đổi xe thì tính sao? Anh thấy mua trả góp chắc cũng ổn."},
+  {"speaker":"A","ko":"생활비도 빠듯한 마당에 새 차라니요. 매달 할부금을 내느니 차라리 지하철을 타겠어요.","vi":"Tiền sinh hoạt còn eo hẹp mà xe mới gì chứ. Thà em đi tàu điện ngầm còn hơn tháng nào cũng trả tiền góp."},
+  {"speaker":"B","ko":"당신 말이 맞네요. 그런데 이 십만 원은 뭐예요? 내가 쓴 기억이 없는데.","vi":"Em nói đúng. Nhưng khoản một trăm nghìn won này là gì? Anh không nhớ là mình đã tiêu."},
+  {"speaker":"A","ko":"세일한다고 해서 제가 그만 충동구매를 했어요. 미안해요.","vi":"Thấy bảo giảm giá nên em lỡ mua bốc đồng mất rồi. Em xin lỗi."},
+  {"speaker":"B","ko":"괜찮아요. 우리 둘 다 당분간 허리띠를 졸라매야겠네요.","vi":"Không sao. Chắc cả hai mình phải thắt lưng buộc bụng một thời gian thôi."},
+  {"speaker":"A","ko":"티끌 모아 태산이라고 하잖아요. 하루에 커피 한 잔 값씩이라도 모아 봐요.","vi":"Người ta bảo góp gió thành bão mà. Mình thử để dành mỗi ngày dù chỉ bằng tiền một ly cà phê xem."},
+  {"speaker":"B","ko":"좋아요. 이자만 갚지 말고 원금도 조금씩 갚아 나갑시다.","vi":"Được đấy. Mình đừng chỉ trả lãi mà trả dần cả tiền gốc nữa."}
+ ]},
+ "exercises": [
+  {"id":"s6u9-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"장사가 안돼서 월세도 못 ___ 무슨 직원을 더 뽑아요?","sentenceVi":"Buôn bán ế ẩm, tiền thuê nhà còn không trả nổi mà tuyển thêm nhân viên nỗi gì?","options":["내는 덕분에","내는 마당에","내기 위해서","내자마자"],"answer":1,"explanation":"Tình thế khó khăn + câu hỏi tu từ “무슨 ...?” → V-는 마당에: 못 내는 마당에."},
+  {"id":"s6u9-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"그는 한 번도 카드값이 연체된 적이 없으니까 신용이 ___.","sentenceVi":"Anh ấy chưa lần nào trễ hạn tiền thẻ nên không lý nào tín dụng lại xấu.","options":["나쁠 만하다","나쁘기 십상이다","나쁜 셈이다","나쁠 리가 없다"],"answer":3,"explanation":"Dựa vào căn cứ (chưa từng trễ hạn) để bác bỏ hẳn một khả năng → -(으)ㄹ 리가 없다: 나쁠 리가 없다."},
+  {"id":"s6u9-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"비싼 이자를 내면서 돈을 ___ 차라리 여행을 포기하겠다.","sentenceVi":"Thà tôi bỏ chuyến du lịch còn hơn vay tiền với lãi cao.","options":["빌리느니","빌리느라고","빌리고 나서","빌린 김에"],"answer":0,"explanation":"So sánh hai lựa chọn, có 차라리 và -겠다 → V-느니 차라리: 빌리느니."},
+  {"id":"s6u9-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"허리띠를 졸라매다","vi":"thắt lưng buộc bụng"},{"ko":"빚더미에 앉다","vi":"ngập trong nợ"},{"ko":"적자가 나다","vi":"bị thâm hụt, bị lỗ"},{"ko":"대출을 갚다","vi":"trả khoản vay"},{"ko":"티끌 모아 태산","vi":"góp gió thành bão"}],"explanation":"적자 là chữ đỏ (lỗ), trái với 흑자 là chữ đen (lãi). 허리띠를 졸라매다 và 빚더미에 앉다 là quán dụng ngữ, 티끌 모아 태산 là tục ngữ."},
+  {"id":"s6u9-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"뉴스에서 금리가 오른다는 말이 나오면 많은 사람이 자기와 상관없는 일이라고 여긴다. 하지만 금리는 우리 생활과 가깝다. 금리가 오르면 은행에 저축한 돈에 붙는 이자가 많아진다. 반대로 대출을 받은 사람은 갚아야 할 이자가 늘어나 부담이 커진다. 이자를 내고 나면 쓸 돈이 줄어드니 사람들은 소비를 줄이게 된다. 물건이 덜 팔리면 기업도 새로운 투자를 망설인다. 이처럼 금리는 저축하는 사람과 빌리는 사람에게 서로 다른 영향을 준다. 경제 뉴스를 볼 때 내가 어느 쪽에 서 있는지 먼저 생각해 보아야 하는 이유이다.","passageVi":"Khi thời sự nói lãi suất tăng, nhiều người cho rằng đó là việc chẳng liên quan đến mình. Nhưng lãi suất rất gần với đời sống của ta. Lãi suất tăng thì tiền lãi cho khoản tiết kiệm ở ngân hàng nhiều lên. Ngược lại, người đi vay phải trả thêm lãi nên gánh nặng lớn hơn. Trả lãi xong, tiền để tiêu còn ít đi nên người ta giảm tiêu dùng. Hàng bán được ít hơn thì doanh nghiệp cũng chần chừ với các khoản đầu tư mới. Như vậy, lãi suất ảnh hưởng khác nhau đến người gửi tiết kiệm và người đi vay. Đó là lý do khi xem tin kinh tế, trước hết ta nên nghĩ xem mình đang đứng ở phía nào.","question":"금리가 오를 때 일어나는 일로 이 글의 내용과 같은 것은 무엇입니까?","options":["저축에 붙는 이자가 줄어든다.","대출을 받은 사람의 부담이 커진다.","사람들이 소비를 늘린다.","기업이 투자를 크게 늘린다."],"answer":1,"explanation":"“대출을 받은 사람은 갚아야 할 이자가 늘어나 부담이 커진다.” Lãi tiết kiệm tăng, tiêu dùng giảm, doanh nghiệp chần chừ đầu tư."},
+  {"id":"s6u9-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"나는 오랫동안 돈을 모으지 못하는 이유가 월급이 적기 때문이라고 믿었다. 그런데 가계부를 한 달 동안 써 보고 깜짝 놀랐다. 하루에 두 잔씩 마신 커피와 밤마다 시킨 배달 음식이 지출의 큰 부분을 차지하고 있었다. 하나하나는 적은 돈이라서 이렇게 많이 썼을 리가 없다고 생각했던 것이다. 세일이라는 말에 산 뒤 한 번도 입지 않은 옷도 여러 벌이었다. 그날부터 나는 물건을 사기 전에 하루를 기다리기로 했다. 다음 날에도 여전히 필요하다고 느껴지는 물건은 생각보다 많지 않았다. 월급은 그대로인데 석 달 뒤 통장에는 처음으로 돈이 남았다.","passageVi":"Suốt một thời gian dài, tôi tin rằng lý do mình không để dành được tiền là vì lương thấp. Nhưng ghi sổ chi tiêu thử một tháng, tôi giật mình. Cà phê mỗi ngày hai ly và đồ ăn gọi về mỗi đêm chiếm một phần lớn chi tiêu. Từng khoản đều nhỏ nên tôi đã nghĩ không lý nào mình lại tiêu nhiều đến thế. Cũng có mấy bộ quần áo mua vì nghe nói giảm giá rồi chưa mặc lần nào. Từ hôm đó, tôi quyết định chờ một ngày trước khi mua đồ. Những món mà hôm sau vẫn thấy cần không nhiều như tôi tưởng. Lương vẫn như cũ, vậy mà ba tháng sau, lần đầu tiên trong tài khoản còn dư tiền.","question":"Nhờ đâu người viết để dành được tiền?","options":["Được tăng lương","Làm thêm vào ban đêm","Chờ một ngày trước khi quyết định mua","Bán lại quần áo không mặc"],"answer":2,"explanation":"“물건을 사기 전에 하루를 기다리기로 했다” = quyết định chờ một ngày trước khi mua. Lương thì vẫn như cũ (월급은 그대로인데)."},
+  {"id":"s6u9-e7","type":"listen-choice","skill":"listening","prompt":"Nghe lời kể của chủ quán và cho biết tình hình của quán hiện nay.","audio":"작년까지는 계속 흑자였는데 올해는 경기 침체로 손님이 크게 줄었어요. 매달 적자가 날락 말락 해서 걱정이지만 아직 문을 닫을 생각은 없습니다.","voice":"male","options":["Chưa lỗ hẳn nhưng mấp mé lỗ","Đang lãi nhiều hơn năm ngoái","Đã quyết định đóng cửa","Đông khách hơn trước"],"answer":0,"explanation":"“적자가 날락 말락 해서” = mấp mé thua lỗ, tức là chưa lỗ hẳn. Năm ngoái có lãi, năm nay khách giảm, nhưng chưa định đóng cửa."},
+  {"id":"s6u9-e8","type":"listen-choice","skill":"listening","prompt":"Nghe lời khuyên và cho biết người nói cảnh báo điều gì.","audio":"원금은 절대 잃지 않고 한 달 만에 두 배로 벌 수 있다는 광고를 보셨습니까? 그런 투자가 있을 리가 없습니다. 이런 광고를 믿고 돈을 보내시면 안 됩니다.","voice":"female","options":["Lãi suất ngân hàng sắp tăng","Không nên trả góp","Phải trả nợ đúng hạn","Quảng cáo hứa lãi gấp đôi là không đáng tin"],"answer":3,"explanation":"“그런 투자가 있을 리가 없습니다” = không lý nào có khoản đầu tư như thế; người nói khuyên đừng tin quảng cáo mà gửi tiền."},
+  {"id":"s6u9-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"아내는 들릴락 말락 한 목소리로 대답했습니다.","voice":"male","words":["아내는","들릴락","말락","한","목소리로","대답했습니다."],"translation":"Vợ tôi trả lời bằng giọng nhỏ đến mức gần như không nghe thấy.","explanation":"들릴락 말락 한 làm định ngữ cho 목소리: giọng nói lúc nghe được lúc không."},
+  {"id":"s6u9-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"빚을 지고 사느니 차라리 아껴 쓰면서 살고 싶어요.","voice":"female","words":["빚을","지고","사느니","차라리","아껴","쓰면서","살고","싶어요."],"translation":"Tôi thà sống tằn tiện còn hơn sống trong nợ nần.","explanation":"살다 bỏ ㄹ trước -느니: 사느니. Điều bị loại đứng trước, điều được chọn đứng sau 차라리."}
+ ]
+}

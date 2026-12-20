@@ -1,0 +1,89 @@
+{
+ "vocab": [
+  {"ko":"광고주","vi":"bên đặt quảng cáo, chủ quảng cáo","roman":"gwanggoju","note":"광고주 = quảng cáo chủ.","example":"광고주의 요구에 따라 광고 내용을 바꾸었다.","exampleVi":"Chúng tôi đã đổi nội dung quảng cáo theo yêu cầu của bên đặt quảng cáo."},
+  {"ko":"공익 광고","vi":"quảng cáo công ích, quảng cáo vì cộng đồng","roman":"gongik gwanggo","note":"공익 = công ích.","example":"물을 아껴 쓰자는 공익 광고를 보았다.","exampleVi":"Tôi đã xem quảng cáo công ích kêu gọi tiết kiệm nước."},
+  {"ko":"소비자","vi":"người tiêu dùng","roman":"sobija","note":"소비 = tiêu phí (tiêu dùng), 자 = giả (người).","example":"소비자는 광고만 믿지 말고 제품을 비교해 봐야 한다.","exampleVi":"Người tiêu dùng không nên chỉ tin quảng cáo mà phải so sánh sản phẩm."},
+  {"ko":"광고 문구","vi":"câu chữ quảng cáo, khẩu hiệu quảng cáo","roman":"gwanggo mungu","note":"문구 = văn cú; đọc là [문꾸].","example":"짧고 재미있는 광고 문구는 기억에 오래 남는다.","exampleVi":"Câu quảng cáo ngắn và thú vị sẽ đọng lại lâu trong trí nhớ."},
+  {"ko":"눈길을 끌다","vi":"thu hút ánh nhìn","roman":"nungireul kkeulda","note":"눈길 đọc là [눈낄].","example":"색깔이 화려한 포스터가 사람들의 눈길을 끌었다.","exampleVi":"Tấm áp phích màu sắc rực rỡ đã thu hút ánh nhìn của mọi người."},
+  {"ko":"호기심을 자극하다","vi":"kích thích trí tò mò","roman":"hogisimeul jageukada","note":"호기심 = hiếu kỳ tâm, 자극 = thích kích (kích thích); 자극하다 đọc là [자그카다].","example":"제품을 보여 주지 않는 광고가 오히려 호기심을 자극한다.","exampleVi":"Quảng cáo không cho thấy sản phẩm lại càng kích thích trí tò mò."},
+  {"ko":"구매 욕구","vi":"ham muốn mua sắm","roman":"gumae yokgu","note":"구매 = mua, 욕구 = dục cầu (nhu cầu, ham muốn).","example":"맛있게 먹는 장면은 시청자의 구매 욕구를 높인다.","exampleVi":"Cảnh ăn uống ngon lành làm tăng ham muốn mua của khán giả."},
+  {"ko":"충동구매","vi":"mua sắm bốc đồng","roman":"chungdonggumae","note":"충동 = xung động.","example":"할인 광고를 보고 충동구매를 한 적이 있어요.","exampleVi":"Tôi từng mua bốc đồng sau khi xem quảng cáo giảm giá."},
+  {"ko":"과장 광고","vi":"quảng cáo phóng đại","roman":"gwajang gwanggo","note":"과장 = khoa trương.","example":"하루 만에 살이 빠진다는 말은 과장 광고이다.","exampleVi":"Nói rằng giảm cân chỉ trong một ngày là quảng cáo phóng đại."},
+  {"ko":"허위","vi":"sự giả dối, sai sự thật","roman":"heowi","note":"허위 = hư ngụy. Hay gặp: 허위 정보, 허위 사실.","example":"허위 정보를 올린 회사는 소비자에게 사과했다.","exampleVi":"Công ty đăng thông tin sai sự thật đã xin lỗi người tiêu dùng."},
+  {"ko":"매출","vi":"doanh thu, doanh số","roman":"maechul","note":"매출 = mại xuất (bán ra).","example":"새 광고가 나간 후에 매출이 크게 늘었다.","exampleVi":"Sau khi quảng cáo mới lên sóng, doanh thu tăng mạnh."},
+  {"ko":"홍보하다","vi":"quảng bá, tuyên truyền","roman":"hongbohada","example":"지역 축제를 홍보하기 위해서 영상을 만들었다.","exampleVi":"Chúng tôi làm video để quảng bá lễ hội địa phương."},
+  {"ko":"간접 광고","vi":"quảng cáo gián tiếp (cài sản phẩm vào phim, chương trình)","roman":"ganjeop gwanggo","note":"간접 = gián tiếp.","example":"드라마 주인공이 마시는 커피도 간접 광고인 경우가 많다.","exampleVi":"Cà phê mà nhân vật chính trong phim uống nhiều khi cũng là quảng cáo gián tiếp."},
+  {"ko":"대중 매체","vi":"phương tiện truyền thông đại chúng","roman":"daejung maeche","note":"대중 = đại chúng, 매체 = môi thể (phương tiện truyền tải).","example":"텔레비전은 오랫동안 대표적인 대중 매체였다.","exampleVi":"Ti vi trong thời gian dài là phương tiện đại chúng tiêu biểu."},
+  {"ko":"입소문","vi":"lời truyền miệng","roman":"ipsomun","note":"Phát âm [입쏘문]. Hay gặp: 입소문이 나다.","example":"그 식당은 입소문이 나서 광고를 안 해도 손님이 많다.","exampleVi":"Quán đó được truyền miệng nên không quảng cáo vẫn đông khách."},
+  {"ko":"현혹되다","vi":"bị mê hoặc, bị lóa mắt (vì lời ngon ngọt)","roman":"hyeonhokdoeda","note":"현혹 = huyễn hoặc; phát âm [현혹뙤다]. Đi với N에.","example":"무료라는 말에 현혹되지 않도록 주의하세요.","exampleVi":"Hãy chú ý để không bị mê hoặc bởi chữ “miễn phí”."},
+  {"ko":"신뢰도","vi":"độ tin cậy","roman":"silloedo","note":"신뢰 = tín lại (tin cậy); phát âm [실뢰도].","example":"거짓말을 하면 회사의 신뢰도가 떨어진다.","exampleVi":"Nếu nói dối thì độ tin cậy của công ty sẽ giảm."},
+  {"ko":"상업적","vi":"mang tính thương mại","roman":"sangeopjeok","note":"상업 = thương nghiệp; phát âm [상업쩍].","example":"이 사진은 상업적인 목적으로 사용할 수 없습니다.","exampleVi":"Không được dùng bức ảnh này cho mục đích thương mại."},
+  {"ko":"전달하다","vi":"truyền đạt, chuyển đến","roman":"jeondalhada","note":"전달 = truyền đạt.","example":"좋은 광고는 짧은 시간에 내용을 정확하게 전달한다.","exampleVi":"Quảng cáo tốt truyền đạt nội dung chính xác trong thời gian ngắn."},
+  {"ko":"노출되다","vi":"bị phơi ra, tiếp xúc với (quảng cáo, thông tin)","roman":"nochuldoeda","note":"Đi với N에.","example":"아이들이 하루 종일 광고에 노출되는 것은 좋지 않다.","exampleVi":"Trẻ em tiếp xúc với quảng cáo cả ngày là điều không tốt."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄹ 테니까","meaning":"Tôi sẽ... nên (bạn hãy...); chắc là... nên...","explanation":"Mẫu này đã học ở Sơ cấp 2; nay ta phân biệt rõ hai nghĩa. Nghĩa thứ nhất là ý chí, lời hứa của người nói: chủ ngữ vế trước là 나, 저, 우리 và chỉ dùng với động từ. Nghĩa thứ hai là phỏng đoán khá chắc chắn: chủ ngữ thường là ngôi khác hoặc sự vật, dùng được với tính từ và có thể thêm -았/었- để đoán việc đã xảy ra. Vế sau thường là mệnh lệnh, rủ rê hoặc ý định của người nói; không kể lại việc đã xong ở quá khứ. So với -(으)ㄹ 텐데 chỉ nêu bối cảnh kèm lo lắng, -(으)ㄹ 테니까 nêu rõ lý do để người nghe làm theo.","rules":[
+    {"condition":"Thân từ không patchim hoặc patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 테니까","sample":"준비하다 → 준비할 테니까, 만들다 → 만들 테니까"},
+    {"condition":"Thân từ có patchim","form":"V/A + 을 테니까","sample":"찾다 → 찾을 테니까, 많다 → 많을 테니까"},
+    {"condition":"Phỏng đoán việc đã xảy ra","form":"V/A + 았/었을 테니까","sample":"도착하다 → 도착했을 테니까, 먹다 → 먹었을 테니까"},
+    {"condition":"Danh từ (phỏng đoán)","form":"N + 일 테니까","sample":"휴일 → 휴일일 테니까"}
+   ],"mistakes":[
+    "Vế sau kể việc đã xong: ❌ 제가 문구를 쓸 테니까 롱 씨가 사진을 찍었어요. → ✅ 제가 문구를 쓸 테니까 롱 씨가 사진을 찍어 주세요.",
+    "Dùng cho lý do đã rõ ràng, không phải phỏng đoán: ❌ 지금 비가 올 테니까 우산을 쓰세요. (trời đang mưa) → ✅ 지금 비가 오니까 우산을 쓰세요."
+   ],"examples":[
+    {"ko":"자료는 제가 찾을 테니까 발표를 맡아 주세요.","vi":"Tài liệu thì tôi sẽ tìm, nên anh đảm nhận phần thuyết trình nhé."},
+    {"ko":"주말에는 백화점이 복잡할 테니까 평일에 갑시다.","vi":"Cuối tuần trung tâm thương mại chắc đông lắm nên ta đi ngày thường đi."},
+    {"ko":"광고주도 벌써 결과를 들었을 테니까 걱정하지 마세요.","vi":"Chắc bên đặt quảng cáo cũng đã nghe kết quả rồi nên đừng lo."}
+   ]},
+  {"pattern":"V/A-(으)ㄴ/는가 하면","meaning":"Có... thì cũng có..., một mặt... mặt khác...","explanation":"Nối hai sự việc trái ngược hoặc khác nhau cùng tồn tại trong một hiện tượng, cho thấy bức tranh đa dạng. Khuôn hay gặp nhất là ... 는 사람이 있는가 하면 ... 는 사람도 있다; vế sau thường có tiểu từ 도. Đây là lối viết của bài luận, phóng sự, hơi trang trọng. So với -는 반면(에) nhấn vào sự đối lập, -는가 하면 thiên về liệt kê song song “có cái này, lại có cái kia”. Hai vế phải cùng loại để so được với nhau. Dù có 하면, mẫu này không mang nghĩa điều kiện.","rules":[
+    {"condition":"Động từ, 있다/없다 (bỏ ㄹ)","form":"V + 는가 하면","sample":"있다 → 있는가 하면, 팔리다 → 팔리는가 하면, 만들다 → 만드는가 하면"},
+    {"condition":"Tính từ; danh từ + 이다","form":"A + (으)ㄴ가 하면 / N + 인가 하면","sample":"크다 → 큰가 하면, 많다 → 많은가 하면, 장점 → 장점인가 하면"},
+    {"condition":"Quá khứ","form":"V/A + 았/었는가 하면","sample":"성공하다 → 성공했는가 하면"}
+   ],"mistakes":[
+    "Hiểu nhầm là điều kiện: ❌ 시간이 있는가 하면 전화해 주세요. → ✅ 시간이 있으면 전화해 주세요.",
+    "Gắn -는 vào tính từ: ❌ 값이 싸는가 하면 → ✅ 값이 싼가 하면."
+   ],"examples":[
+    {"ko":"웃음을 주는 광고가 있는가 하면 눈물을 흘리게 하는 광고도 있다.","vi":"Có quảng cáo đem lại tiếng cười thì cũng có quảng cáo làm ta rơi nước mắt."},
+    {"ko":"어떤 제품은 광고 없이도 잘 팔리는가 하면 어떤 제품은 광고를 해도 안 팔린다.","vi":"Có sản phẩm không cần quảng cáo vẫn bán chạy, lại có sản phẩm quảng cáo rồi vẫn ế."},
+    {"ko":"이 동네에는 비싼 식당이 많은가 하면 싸고 맛있는 분식집도 있다.","vi":"Khu này có nhiều nhà hàng đắt, nhưng cũng có quán ăn bình dân vừa rẻ vừa ngon."}
+   ]},
+  {"pattern":"V/A-(ㄴ/는)단 말이에요?, N(이)란 말이에요?","meaning":"Ý anh là... thật sao? Chẳng lẽ...?","explanation":"Là dạng rút gọn của -(ㄴ/는)다는 말이에요?. Người nói nhắc lại điều vừa nghe để xác nhận vì ngạc nhiên, khó tin hoặc bất bình, nên thường đi với 그럼, 정말, 아니. So với -다고요? (hỏi lại vì chưa nghe rõ hoặc ngạc nhiên), mẫu này nhấn vào hàm ý “hóa ra là như vậy ư?”. Tùy loại câu được nhắc lại mà đổi dạng: câu hỏi -냔, mệnh lệnh -(으)란, rủ rê -잔 + 말이에요?. Đây là văn nói; với người trên dễ nghe như trách móc nên cần dùng cẩn thận, lịch sự hơn thì nói -다는 말씀이세요?.","rules":[
+    {"condition":"Động từ hiện tại","form":"V + ㄴ/는단 말이에요?","sample":"가다 → 간단 말이에요?, 믿다 → 믿는단 말이에요?"},
+    {"condition":"Tính từ, 있다/없다; quá khứ; tương lai","form":"A + 단 / V/A + 았/었단 / (으)ㄹ 거란 말이에요?","sample":"비싸다 → 비싸단 말이에요?, 팔리다 → 팔렸단 말이에요?, 오다 → 올 거란 말이에요?"},
+    {"condition":"Danh từ","form":"N + (이)란 말이에요?","sample":"광고 → 광고란 말이에요?, 거짓말 → 거짓말이란 말이에요?"},
+    {"condition":"Nhắc lại mệnh lệnh, rủ rê","form":"V + (으)란 / 잔 말이에요?","sample":"바꾸다 → 바꾸란 말이에요?, 기다리다 → 기다리잔 말이에요?"}
+   ],"mistakes":[
+    "Dùng -단 với danh từ: ❌ 그게 광고단 말이에요? → ✅ 그게 광고란 말이에요?",
+    "Quên ㄴ/는 với động từ hiện tại: ❌ 혼자 다 하단 말이에요? → ✅ 혼자 다 한단 말이에요?",
+    "Dùng để hỏi thông tin mới, chưa ai nhắc tới: ❌ 실례지만 이름이 뭐란 말이에요? → ✅ 실례지만 이름이 뭐예요?"
+   ],"examples":[
+    {"ko":"그럼 이 후기가 전부 광고란 말이에요?","vi":"Vậy ý anh là toàn bộ bài đánh giá này đều là quảng cáo sao?"},
+    {"ko":"그 비싼 가방이 하루 만에 다 팔렸단 말이에요?","vi":"Cái túi đắt thế mà bán hết sạch chỉ trong một ngày thật sao?"},
+    {"ko":"오늘 안에 문구를 다시 쓰란 말이에요?","vi":"Ý anh là bảo tôi phải viết lại câu quảng cáo trong hôm nay sao?"}
+   ]}
+ ],
+ "dialogue": {"title":"Chỉ còn ba ngày","context":"Ở một công ty quảng cáo, trưởng nhóm Su-a và anh Long bàn gấp về quảng cáo nước trái cây mới.","speakers":{"A":{"name":"Trưởng nhóm Su-a","nameKo":"수아","gender":"female"},"B":{"name":"Anh Long","nameKo":"롱","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"롱 씨, 광고주가 주스 광고를 처음부터 다시 만들어 달라고 했어요.","vi":"Anh Long, bên đặt quảng cáo yêu cầu làm lại quảng cáo nước trái cây từ đầu."},
+  {"speaker":"B","ko":"네? 발표가 사흘밖에 안 남았는데 처음부터 다시 만들어 달란 말이에요?","vi":"Sao ạ? Chỉ còn ba ngày là thuyết trình mà họ bảo làm lại từ đầu thật sao?"},
+  {"speaker":"A","ko":"‘마시면 건강해집니다’라는 문구가 과장 광고로 보일 수 있다고 하더라고요.","vi":"Họ nói câu “Uống vào là khỏe mạnh” có thể bị xem là quảng cáo phóng đại."},
+  {"speaker":"B","ko":"하긴 요즘은 그런 말에 현혹되는 소비자가 있는가 하면 오히려 의심하는 소비자도 많지요.","vi":"Cũng phải, dạo này có người tiêu dùng bị mê hoặc bởi những lời đó, nhưng cũng nhiều người lại đâm ra nghi ngờ."},
+  {"speaker":"A","ko":"맞아요. 한번 신뢰도가 떨어지면 매출에도 영향을 주니까 신중해야 해요.","vi":"Đúng thế. Độ tin cậy mà giảm thì ảnh hưởng cả doanh thu, nên phải thận trọng."},
+  {"speaker":"B","ko":"그럼 과일을 키우는 농부의 하루를 보여 주면 어떨까요? 호기심도 자극하고 믿음도 줄 수 있을 거예요.","vi":"Vậy mình cho thấy một ngày của người nông dân trồng trái cây thì sao ạ? Vừa kích thích tò mò vừa tạo được niềm tin."},
+  {"speaker":"A","ko":"좋은데요! 유명한 모델이 없어도 눈길을 끌 수 있겠어요.","vi":"Hay đấy! Không cần người mẫu nổi tiếng vẫn thu hút được ánh nhìn."},
+  {"speaker":"B","ko":"제가 오늘 밤까지 새 문구를 쓸 테니까 팀장님은 촬영할 농장을 알아봐 주세요.","vi":"Tôi sẽ viết câu quảng cáo mới xong trong tối nay, nên trưởng nhóm tìm giúp nông trại để quay nhé."},
+  {"speaker":"A","ko":"그럴게요. 주말에는 길이 막힐 테니까 금요일 아침에 일찍 출발합시다.","vi":"Được. Cuối tuần chắc tắc đường nên ta xuất phát sớm vào sáng thứ Sáu nhé."},
+  {"speaker":"B","ko":"알겠습니다. 이번에는 광고주 마음에 꼭 들었으면 좋겠네요.","vi":"Vâng. Mong là lần này bên đặt quảng cáo sẽ ưng ý."}
+ ]},
+ "exercises": [
+  {"id":"s5u8-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"포스터는 제가 ___ 롱 씨는 문구를 좀 써 주세요.","sentenceVi":"Áp phích thì tôi sẽ làm, nên anh Long viết giúp câu quảng cáo nhé.","options":["만들 테니까","만들까 봐","만드는 바람에","만드는 척하면서"],"answer":0,"explanation":"Ý chí, lời hứa của người nói (제가) làm lý do cho lời nhờ ở vế sau → -(으)ㄹ 테니까: 만들 테니까."},
+  {"id":"s5u8-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"유익한 정보를 주는 광고가 ___ 허위 정보로 소비자를 속이는 광고도 있다.","sentenceVi":"Có quảng cáo cung cấp thông tin hữu ích thì cũng có quảng cáo lừa người tiêu dùng bằng thông tin sai sự thật.","options":["있자마자","있도록","있느라고","있는가 하면"],"answer":3,"explanation":"Hai loại khác nhau cùng tồn tại, vế sau có 도 → -는가 하면: 있는가 하면."},
+  {"id":"s5u8-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để hoàn thành câu trả lời.","sentence":"가: 이 가방은 하루 만에 다 팔렸어요. 나: 네? 그렇게 비싼 가방이 벌써 다 ___?","sentenceVi":"A: Mẫu túi này bán hết chỉ trong một ngày. B: Sao? Cái túi đắt thế mà đã bán hết rồi thật ư?","options":["팔릴 테니까요","팔려던 참이에요","팔렸단 말이에요","팔리면 좋겠어요"],"answer":2,"explanation":"Nhắc lại điều vừa nghe với vẻ khó tin → -았/었단 말이에요?: 팔렸단 말이에요?"},
+  {"id":"s5u8-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"입소문이 나다","vi":"được truyền miệng"},{"ko":"눈길을 끌다","vi":"thu hút ánh nhìn"},{"ko":"충동구매를 하다","vi":"mua sắm bốc đồng"},{"ko":"광고에 노출되다","vi":"tiếp xúc với quảng cáo"},{"ko":"신뢰도가 떨어지다","vi":"độ tin cậy giảm"}],"explanation":"입소문이 나다 = được truyền miệng, 눈길을 끌다 = thu hút ánh nhìn, 충동구매 = mua bốc đồng, 노출되다 = tiếp xúc với, 신뢰도 = độ tin cậy."},
+  {"id":"s5u8-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"우리는 하루 종일 광고에 노출되어 살아간다. 텔레비전이나 신문 같은 대중 매체뿐만 아니라 휴대 전화를 켜는 순간에도 광고를 만난다. 광고는 새로운 제품에 대한 정보를 전달해 준다는 점에서 도움이 된다. 그러나 모든 광고를 그대로 믿을 수는 없다. 사실을 정확하게 알리는 광고가 있는가 하면 효과를 크게 과장하는 광고도 있기 때문이다. 특히 ‘오늘만 할인’ 같은 문구는 구매 욕구를 자극하여 충동구매를 하게 만든다. 물건을 사기 전에 정말 필요한 것인지 스스로에게 물어보는 습관이 필요하다. 현명한 소비자는 광고에 현혹되지 않고 여러 제품을 비교한 후에 결정한다.","passageVi":"Chúng ta sống và tiếp xúc với quảng cáo cả ngày. Không chỉ trên phương tiện đại chúng như ti vi hay báo, mà cả lúc bật điện thoại ta cũng gặp quảng cáo. Quảng cáo có ích ở chỗ truyền đạt cho ta thông tin về sản phẩm mới. Thế nhưng không thể tin nguyên si mọi quảng cáo. Bởi vì có quảng cáo cho biết sự thật một cách chính xác thì cũng có quảng cáo phóng đại hiệu quả lên nhiều. Đặc biệt những câu như “chỉ giảm giá hôm nay” kích thích ham muốn mua, khiến ta mua bốc đồng. Cần có thói quen tự hỏi mình xem món đồ có thật sự cần không trước khi mua. Người tiêu dùng khôn ngoan không bị quảng cáo mê hoặc mà quyết định sau khi so sánh nhiều sản phẩm.","question":"이 글의 중심 생각은 무엇입니까?","options":["광고는 소비자에게 아무 도움이 되지 않는다.","소비자는 광고를 그대로 믿지 말고 신중하게 물건을 사야 한다.","할인하는 물건은 빨리 사는 것이 좋다.","대중 매체에서 광고를 모두 없애야 한다."],"answer":1,"explanation":"Câu cuối: người tiêu dùng khôn ngoan không bị mê hoặc mà so sánh rồi mới quyết định. Bài vẫn công nhận quảng cáo có ích về thông tin."},
+  {"id":"s5u8-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"모든 광고가 물건을 팔기 위해서 만들어지는 것은 아니다. 공익 광고는 상업적인 목적이 아니라 사회 전체의 이익을 위해 만들어진다. 환경 보호, 교통안전, 이웃에 대한 배려 등이 대표적인 주제이다. 공익 광고는 사람들의 행동을 바꾸는 것을 목표로 한다. 표현하는 방법도 다양하다. 사고 장면을 보여 주어 충격을 주는 광고가 있는가 하면 따뜻한 이야기로 감동을 주는 광고도 있다. 광고 한 편이 세상을 갑자기 바꿀 수는 없을 것이다. 그러나 여러 사람이 함께 보고 생각함으로써 작은 변화가 시작될 수 있다.","passageVi":"Không phải quảng cáo nào cũng được làm ra để bán hàng. Quảng cáo công ích được làm không vì mục đích thương mại mà vì lợi ích của toàn xã hội. Bảo vệ môi trường, an toàn giao thông, quan tâm đến hàng xóm... là những chủ đề tiêu biểu. Quảng cáo công ích đặt mục tiêu thay đổi hành vi của con người. Cách thể hiện cũng đa dạng. Có quảng cáo gây sốc bằng cảnh tai nạn thì cũng có quảng cáo gây xúc động bằng câu chuyện ấm áp. Một quảng cáo hẳn không thể đột ngột thay đổi thế giới. Nhưng thông qua việc nhiều người cùng xem và suy nghĩ, một thay đổi nhỏ có thể bắt đầu.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["공익 광고의 목적은 매출을 높이는 것이다.","공익 광고는 언제나 충격적인 장면을 사용한다.","공익 광고 한 편으로 세상이 바로 달라진다.","공익 광고는 사람들의 행동을 바꾸려고 한다."],"answer":3,"explanation":"“사람들의 행동을 바꾸는 것을 목표로 한다.” Mục đích không phải thương mại, cách thể hiện đa dạng, và một quảng cáo không thể đổi thế giới ngay."},
+  {"id":"s5u8-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao người phụ nữ ngạc nhiên.","audio":"드라마에서 주인공이 매일 마시던 커피가 간접 광고란 말이에요? 저는 그냥 배우가 커피를 좋아하는 줄 알았어요. 정말 자연스러워서 전혀 몰랐네요.","voice":"female","options":["Vì cà phê trong phim hóa ra là quảng cáo","Vì diễn viên không uống được cà phê","Vì bộ phim đã kết thúc","Vì giá cà phê quá đắt"],"answer":0,"explanation":"“커피가 간접 광고란 말이에요?” = hóa ra cà phê ấy là quảng cáo gián tiếp ư? Cô ấy cứ tưởng diễn viên thích cà phê."},
+  {"id":"s5u8-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói nhờ người nghe làm gì.","audio":"내일 회의 자료는 제가 정리할 테니까 지은 씨는 광고주에게 전화해서 회의 시간을 다시 확인해 주세요. 점심은 회의가 끝난 다음에 같이 먹읍시다.","voice":"male","options":["Sắp xếp tài liệu họp","Đặt nhà hàng cho bữa trưa","Gọi cho khách xác nhận giờ họp","Viết câu quảng cáo mới"],"answer":2,"explanation":"“광고주에게 전화해서 회의 시간을 다시 확인해 주세요.” Tài liệu thì người nói tự làm (제가 정리할 테니까)."},
+  {"id":"s5u8-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"주말에는 백화점이 복잡할 테니까 평일에 가는 게 어때요?","voice":"female","words":["주말에는","백화점이","복잡할","테니까","평일에","가는 게","어때요?"],"translation":"Cuối tuần trung tâm thương mại chắc đông lắm, hay là mình đi ngày thường nhé?","explanation":"복잡할 테니까 = phỏng đoán “chắc là đông nên...”, vế sau là lời đề nghị."},
+  {"id":"s5u8-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"웃음을 주는 광고가 있는가 하면 눈물을 흘리게 하는 광고도 있다.","voice":"male","words":["웃음을","주는 광고가","있는가","하면","눈물을","흘리게 하는","광고도","있다."],"translation":"Có quảng cáo đem lại tiếng cười thì cũng có quảng cáo làm ta rơi nước mắt.","explanation":"Khuôn ... 이/가 있는가 하면 ... 도 있다: nêu hai loại cùng tồn tại."}
+ ]
+}

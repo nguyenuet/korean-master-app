@@ -1,27 +1,28 @@
+const v = (name) => `rgb(var(--${name}) / <alpha-value>)`;
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Be Vietnam Pro"', '"Pretendard Variable"', 'system-ui', 'sans-serif'],
-        ko: ['"Pretendard Variable"', '"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+        sans: ['Manrope', '"Pretendard Variable"', 'system-ui', 'sans-serif'],
+        ko: ['"Pretendard Variable"', 'Manrope', 'system-ui', 'sans-serif'],
       },
       colors: {
-        // Celadon green: the one accent of the interface
-        brand: {
-          50: '#eff7f4', 100: '#dbede6', 200: '#b8dacd', 300: '#86bda9', 400: '#4f9a82',
-          500: '#2f7f67', 600: '#1f6a54', 700: '#195644', 800: '#164539', 900: '#12382f',
-        },
-        // Persimmon: only for the study streak
-        ember: { 50: '#fef4ee', 100: '#fde5d8', 300: '#f5a67e', 500: '#e8682f', 700: '#ad4418' },
-        ink: { DEFAULT: '#15211d', soft: '#465550', mute: '#697772' },
-        paper: '#f6f8f7',
-        line: '#e2e8e5',
+        ink: { DEFAULT: '#16171d', soft: '#4a4d59', mute: '#70737f' },
+        canvas: '#f7f7f8',
+        line: '#e7e7ea',
+        // The colour of the level on screen, set by <Accent>
+        accent: { DEFAULT: v('accent'), soft: v('accent-soft'), text: v('accent-text') },
+        good: { DEFAULT: '#12865a', soft: '#e7f6ef' },
+        bad: { DEFAULT: '#d0344c', soft: '#fdeef0' },
+        flame: '#f4623a',
       },
       boxShadow: {
-        card: '0 1px 2px rgb(21 33 29 / 0.04)',
-        lift: '0 8px 24px -10px rgb(21 33 29 / 0.18)',
+        card: '0 1px 2px rgb(22 23 29 / 0.05)',
+        lift: '0 2px 4px rgb(22 23 29 / 0.04), 0 14px 30px -12px rgb(22 23 29 / 0.18)',
+        pop: '0 24px 64px -16px rgb(22 23 29 / 0.35)',
       },
       keyframes: {
         wave: { '0%,100%': { transform: 'scaleY(0.35)' }, '50%': { transform: 'scaleY(1)' } },

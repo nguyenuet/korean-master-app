@@ -3,7 +3,7 @@ import { Check, X } from 'lucide-react';
 export function Mark({ ok }: { ok: boolean }) {
   const Icon = ok ? Check : X;
   return (
-    <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-full text-white ${ok ? 'bg-brand-500' : 'bg-rose-500'}`}>
+    <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-full text-white ${ok ? 'bg-good' : 'bg-bad'}`}>
       <Icon className="h-3.5 w-3.5" strokeWidth={3.5} aria-label={ok ? 'Đúng' : 'Sai'} />
     </span>
   );
@@ -26,11 +26,11 @@ export function OptionGrid({
     <div className="grid gap-2.5 sm:grid-cols-2">
       {options.map((opt, i) => {
         const selected = choice === i;
-        let style = 'border-line bg-white hover:border-brand-300 hover:bg-brand-50';
-        if (!submitted && selected) style = 'border-brand-600 bg-brand-50 text-brand-800';
+        let style = 'border-line bg-white hover:border-ink/30';
+        if (!submitted && selected) style = 'border-accent bg-accent-soft';
         else if (submitted) {
-          if (i === answer) style = 'border-brand-500 bg-brand-50';
-          else if (selected) style = 'border-rose-400 bg-rose-50';
+          if (i === answer) style = 'border-good bg-good-soft';
+          else if (selected) style = 'border-bad bg-bad-soft';
           else style = 'border-line bg-white text-ink-mute';
         }
         return (
@@ -39,9 +39,17 @@ export function OptionGrid({
             disabled={submitted}
             aria-pressed={selected}
             onClick={() => onSelect(i)}
-            className={`flex min-h-[56px] items-center justify-between gap-2 rounded-xl border-2 px-4 py-3 text-left font-ko text-lg font-medium transition-colors ${style}`}
+            className={`flex min-h-[60px] items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left font-ko text-lg font-medium transition-colors ${style}`}
           >
-            <span>{opt}</span>
+            {!submitted && (
+              <span
+                className={`hidden h-7 w-7 shrink-0 place-items-center rounded-lg text-sm font-bold lg:grid ${selected ? 'bg-accent text-white' : 'bg-ink/[0.06] text-ink-mute'}`}
+                aria-hidden="true"
+              >
+                {i + 1}
+              </span>
+            )}
+            <span className="flex-1">{opt}</span>
             {submitted && (i === answer || selected) && <Mark ok={i === answer} />}
           </button>
         );
@@ -84,7 +92,7 @@ export function MatchBoard({
               <div className="grid flex-1 gap-x-4 sm:grid-cols-2">
                 <span className="font-ko text-lg font-medium">{p.ko}</span>
                 <span className="text-base">
-                  <span className="font-medium text-brand-700">{p.vi}</span>
+                  <span className="font-medium text-accent-text">{p.vi}</span>
                   {!ok && (
                     <span className="block text-sm text-ink-mute">
                       {picked === undefined ? (
@@ -107,7 +115,7 @@ export function MatchBoard({
 
   const badge = 'grid h-6 w-6 shrink-0 place-items-center rounded-full text-xs font-semibold';
   const item =
-    'flex min-h-[60px] w-full items-center gap-2 rounded-xl border-2 px-3 py-2 text-left transition-colors sm:gap-3 sm:px-4';
+    'flex min-h-[60px] w-full items-center gap-2 rounded-2xl border-2 px-3 py-2 text-left transition-colors sm:gap-3 sm:px-4';
 
   return (
     <div>
@@ -124,14 +132,14 @@ export function MatchBoard({
                 onClick={() => onSelectKo(i)}
                 className={`${item} font-ko text-base font-medium sm:text-lg ${
                   active
-                    ? 'border-brand-600 bg-brand-600 text-white'
+                    ? 'border-accent bg-accent text-white'
                     : paired
-                      ? 'border-brand-200 bg-brand-50'
-                      : 'border-line bg-white hover:border-brand-300'
+                      ? 'border-accent/30 bg-accent-soft'
+                      : 'border-line bg-white hover:border-ink/30'
                 }`}
               >
                 <span
-                  className={`${badge} ${active ? 'bg-white/20' : paired ? 'bg-brand-600 text-white' : 'bg-ink/5 text-ink-mute'}`}
+                  className={`${badge} ${active ? 'bg-white/20' : paired ? 'bg-accent text-white' : 'bg-ink/5 text-ink-mute'}`}
                 >
                   {i + 1}
                 </span>
@@ -149,10 +157,10 @@ export function MatchBoard({
                 disabled={selected === null}
                 onClick={() => selected !== null && onPick(selected, r.orig)}
                 className={`${item} text-sm font-medium sm:text-base ${
-                  k !== null ? 'border-brand-200 bg-brand-50' : 'border-line bg-white'
-                } ${selected !== null ? 'hover:border-brand-400' : ''}`}
+                  k !== null ? 'border-accent/30 bg-accent-soft' : 'border-line bg-white'
+                } ${selected !== null ? 'hover:border-accent' : ''}`}
               >
-                {k !== null && <span className={`${badge} bg-brand-600 text-white`}>{k + 1}</span>}
+                {k !== null && <span className={`${badge} bg-accent text-white`}>{k + 1}</span>}
                 {r.vi}
               </button>
             );

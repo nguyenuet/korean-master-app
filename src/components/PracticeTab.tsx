@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { ArrowLeft, ArrowRight, ChevronRight, RotateCcw, Undo2 } from 'lucide-react';
 import type { Exercise } from '../types';
@@ -110,7 +110,7 @@ export function PracticeTab({
     progressStore.completeUnit(unitId, score);
     if (score >= 60) {
       try {
-        void confetti({ particleCount: 100, spread: 75, origin: { y: 0.6 }, colors: ['#1f6a54', '#86bda9', '#e8682f', '#f5a67e'], disableForReducedMotion: true });
+        void confetti({ particleCount: 100, spread: 75, origin: { y: 0.6 }, colors: ['#f4623a', '#ffc23d', '#2f5bea', '#1c9a74', '#f59cba'], disableForReducedMotion: true });
       } catch {
         /* ignore */
       }
@@ -126,16 +126,29 @@ export function PracticeTab({
     setMatchSel(null);
   };
 
+  // Keyboard: arrows move between questions, 1-4 pick an option
+  useEffect(() => {
+    if (view === 'summary') return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey || (e.target as HTMLElement).closest('input, [role=dialog]')) return;
+      if (e.key === 'ArrowRight') goTo(idx + 1);
+      else if (e.key === 'ArrowLeft') goTo(idx - 1);
+      else if ('options' in ex && ex.options[Number(e.key) - 1] !== undefined) setAns({ choice: Number(e.key) - 1 });
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
+
   // ---------------- Summary after submission ----------------
   if (submitted && view === 'summary') {
     const passed = score >= 60;
     return (
       <div className="animate-pop">
-        <div className="py-6 text-center">
-          <p className={`text-6xl font-bold tabular-nums tracking-tight ${passed ? 'text-brand-600' : 'text-ink'}`}>
+        <div className={`rounded-[28px] px-6 py-10 text-center ${passed ? 'bg-accent-soft' : 'bg-canvas'}`}>
+          <p className={'text-7xl font-extrabold tabular-nums tracking-tight'}>
             {correctCount}/{exercises.length}
           </p>
-          <h2 className="mt-3 text-xl font-bold">{passed ? 'Hoàn thành bài học' : 'Chưa đạt, làm lại nhé'}</h2>
+          <h2 className="mt-3 text-2xl font-extrabold">{passed ? 'Hoàn thành bài học' : 'Chưa đạt, làm lại nhé'}</h2>
           <p className="mt-1 text-sm text-ink-mute">
             {correctCount === exercises.length
               ? 'Đúng hết cả bài.'
@@ -159,12 +172,12 @@ export function PracticeTab({
           </div>
         </div>
 
-        <ul className="card mt-4 divide-y divide-line overflow-hidden">
+        <ul className="mt-6 divide-y divide-line border-y border-line">
           {exercises.map((e, i) => (
             <li key={e.id}>
               <button
                 onClick={() => goTo(i)}
-                className="flex min-h-[56px] w-full items-center gap-3 px-4 text-left transition-colors hover:bg-brand-50"
+                className="flex min-h-[56px] w-full items-center gap-3 px-2 text-left transition-colors hover:bg-canvas"
               >
                 <Mark ok={results[i]} />
                 <span className="w-14 shrink-0 text-sm font-semibold">Câu {i + 1}</span>
@@ -188,8 +201,8 @@ export function PracticeTab({
       <nav className="grid grid-cols-10 gap-1 sm:gap-1.5" aria-label="Chọn câu hỏi">
         {exercises.map((e, i) => {
           let bar = 'bg-ink/10';
-          if (submitted) bar = results[i] ? 'bg-brand-500' : 'bg-rose-500';
-          else if (isAnswered(e, answers[i])) bar = 'bg-brand-300';
+          if (submitted) bar = results[i] ? 'bg-good' : 'bg-bad';
+          else if (isAnswered(e, answers[i])) bar = 'bg-accent';
           return (
             <button
               key={e.id}
@@ -209,19 +222,19 @@ export function PracticeTab({
         })}
       </nav>
 
-      <div className="card mt-4 space-y-5 p-5 sm:p-8">
-        <p className="text-base font-medium text-ink-soft">{ex.prompt}</p>
+      <div className="mt-7 space-y-6">
+        <p className="text-lg font-bold">{ex.prompt}</p>
 
         {ex.type === 'fill' && (
           <>
             <div>
-              <p className="font-ko text-2xl font-semibold leading-relaxed">
+              <p className="font-ko text-2xl font-semibold leading-relaxed sm:text-[28px]">
                 {ex.sentence.split('___').map((part, i) => (
                   <span key={i}>
                     {i > 0 && (
                       <span
                         className={`mx-0.5 inline-block min-w-[4rem] border-b-2 px-1 text-center ${
-                          ans.choice === undefined ? 'border-ink/25' : 'border-brand-500 text-brand-700'
+                          ans.choice === undefined ? 'border-ink/25' : 'border-accent text-accent-text'
                         }`}
                       >
                         {ans.choice === undefined ? '\u00a0' : ex.options[ans.choice]}
@@ -239,7 +252,7 @@ export function PracticeTab({
 
         {ex.type === 'reading' && (
           <>
-            <div className="rounded-xl bg-paper p-4 sm:p-5">
+            <div className="rounded-3xl bg-canvas p-5 sm:p-7">
               <p className="whitespace-pre-line font-ko text-lg leading-loose">{ex.passage}</p>
               {submitted && ex.passageVi && (
                 <p className="mt-3 border-t border-line pt-3 text-sm leading-relaxed text-ink-soft">{ex.passageVi}</p>
@@ -252,7 +265,7 @@ export function PracticeTab({
 
         {ex.type === 'listen-choice' && (
           <>
-            <div className="flex flex-col items-center gap-3 rounded-xl bg-paper px-4 py-8 text-center">
+            <div className="flex flex-col items-center gap-3 rounded-3xl bg-canvas px-4 py-12 text-center">
               <SpeakButton text={ex.audio} id={`lc:${ex.id}`} voice={ex.voice} label="Nghe" />
               {submitted && <p className="font-ko text-lg font-semibold">{ex.audio}</p>}
             </div>
@@ -262,7 +275,7 @@ export function PracticeTab({
 
         {ex.type === 'listen-order' && (
           <>
-            <div className="flex flex-col items-center gap-3 rounded-xl bg-paper px-4 py-6 text-center">
+            <div className="flex flex-col items-center gap-3 rounded-3xl bg-canvas px-4 py-8 text-center">
               <SpeakButton text={ex.audio} id={`lo:${ex.id}`} voice={ex.voice} label="Nghe" />
               <p className="text-base text-ink-soft">{ex.translation}</p>
             </div>
@@ -278,7 +291,7 @@ export function PracticeTab({
                   key={pos}
                   disabled={submitted}
                   onClick={() => setAns({ order: order.filter((_, i) => i !== pos) })}
-                  className="min-h-[44px] rounded-xl bg-brand-600 px-4 font-ko text-lg font-medium text-white"
+                  className="min-h-[44px] rounded-2xl bg-accent px-4 font-ko text-lg font-medium text-white"
                 >
                   {sh.words[sIdx].w}
                 </button>
@@ -286,7 +299,7 @@ export function PracticeTab({
               {!submitted && order.length > 0 && (
                 <button
                   onClick={() => setAns({ order: [] })}
-                  className="ml-auto grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-brand-50"
+                  className="ml-auto grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-ink/5"
                   aria-label="Xếp lại từ đầu"
                 >
                   <Undo2 className="h-5 w-5" />
@@ -303,8 +316,8 @@ export function PracticeTab({
                       key={sIdx}
                       disabled={used}
                       onClick={() => setAns({ order: [...order, sIdx] })}
-                      className={`min-h-[44px] rounded-xl border px-4 font-ko text-lg font-medium transition-colors ${
-                        used ? 'border-line bg-paper text-transparent' : 'border-line bg-white hover:border-brand-400 hover:bg-brand-50'
+                      className={`min-h-[44px] rounded-2xl border-2 px-4 font-ko text-lg font-medium transition-colors ${
+                        used ? 'border-line bg-canvas text-transparent' : 'border-line bg-white hover:border-ink/30'
                       }`}
                     >
                       {item.w}
@@ -316,7 +329,7 @@ export function PracticeTab({
 
             {submitted && !correctHere && (
               <p className="text-base">
-                Đáp án: <span className="font-ko font-semibold text-brand-700">{ex.words.join(' ')}</span>
+                Đáp án: <span className="font-ko font-semibold text-good">{ex.words.join(' ')}</span>
               </p>
             )}
           </>
@@ -349,20 +362,20 @@ export function PracticeTab({
         )}
 
         {submitted && (
-          <div className={`flex gap-3 rounded-xl p-4 ${correctHere ? 'bg-brand-50' : 'bg-rose-50'}`}>
+          <div className={`flex gap-3 rounded-3xl p-5 ${correctHere ? 'bg-good-soft' : 'bg-bad-soft'}`}>
             <Mark ok={correctHere} />
             <div>
               <p className="font-semibold">
                 {correctHere ? 'Đúng rồi' : isAnswered(ex, answers[idx]) ? 'Chưa đúng' : 'Bạn bỏ trống câu này'}
               </p>
-              <p className="mt-1 text-sm leading-relaxed text-ink-soft">{ex.explanation}</p>
+              <p className="mt-1 text-[15px] leading-relaxed text-ink-soft">{ex.explanation}</p>
             </div>
           </div>
         )}
       </div>
 
       {confirming && (
-        <div role="alert" className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-ember-50 p-4">
+        <div role="alert" className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-3xl bg-accent-soft p-4 pl-6">
           <p className="text-sm font-medium">Còn {exercises.length - answeredCount} câu chưa trả lời. Vẫn nộp bài?</p>
           <div className="flex gap-2">
             <button onClick={() => setConfirming(false)} className="btn-quiet">
@@ -375,10 +388,18 @@ export function PracticeTab({
         </div>
       )}
 
-      <div className="mt-5 flex items-center justify-between gap-3">
+      <div className="sticky bottom-0 mt-8 flex items-center justify-between gap-3 border-t border-line bg-white py-3">
         <button disabled={idx === 0} onClick={() => goTo(idx - 1)} className="btn-quiet">
           <ArrowLeft className="h-4 w-4" /> Câu trước
         </button>
+        {!last && (
+          <button
+            onClick={submitted ? () => setView('summary') : submit}
+            className="min-h-[44px] whitespace-nowrap px-1 text-[15px] font-semibold text-ink-soft hover:text-ink"
+          >
+            {submitted ? 'Kết quả' : 'Nộp bài'}
+          </button>
+        )}
         {!last ? (
           <button onClick={() => goTo(idx + 1)} className="btn-primary">
             Câu sau <ArrowRight className="h-4 w-4" />
@@ -389,17 +410,6 @@ export function PracticeTab({
           </button>
         )}
       </div>
-
-      {!last && (
-        <div className="mt-3 text-center">
-          <button
-            onClick={submitted ? () => setView('summary') : submit}
-            className="min-h-[44px] px-3 text-sm font-medium text-ink-mute underline-offset-4 hover:text-brand-700 hover:underline"
-          >
-            {submitted ? 'Xem kết quả' : 'Nộp bài luôn'}
-          </button>
-        </div>
-      )}
     </div>
   );
 }

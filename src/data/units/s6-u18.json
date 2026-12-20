@@ -1,0 +1,88 @@
+{
+ "vocab": [
+  {"ko":"세계화","vi":"toàn cầu hóa","roman":"segyehwa","note":"세계화 = thế giới hóa.","example":"세계화로 나라 사이의 거리가 가까워졌다.","exampleVi":"Nhờ toàn cầu hóa, khoảng cách giữa các nước đã gần lại."},
+  {"ko":"이주민","vi":"người di cư, người nhập cư","roman":"ijumin","note":"이주민 = di trú dân.","example":"이 동네에는 여러 나라에서 온 이주민이 모여 산다.","exampleVi":"Khu này tập trung nhiều người di cư đến từ nhiều nước."},
+  {"ko":"정착하다","vi":"định cư, ổn định cuộc sống","roman":"jeongchakada","note":"Dùng với 에: 한국에 정착하다. Phát âm [정차카다].","example":"그는 한국에 정착한 지 십 년이 되었다.","exampleVi":"Anh ấy định cư ở Hàn Quốc đã được mười năm."},
+  {"ko":"귀화하다","vi":"nhập quốc tịch","roman":"gwihwahada","note":"귀화 = quy hóa.","example":"그 선수는 한국으로 귀화해서 국가 대표가 되었다.","exampleVi":"Vận động viên đó đã nhập quốc tịch Hàn Quốc và trở thành tuyển thủ quốc gia."},
+  {"ko":"체류하다","vi":"lưu trú, cư trú tạm thời","roman":"cheryuhada","note":"Hay dùng: 체류 기간, 체류 자격 (tư cách lưu trú).","example":"연구를 위해 이 년간 해외에 체류했다.","exampleVi":"Tôi đã lưu trú ở nước ngoài hai năm để nghiên cứu."},
+  {"ko":"국적","vi":"quốc tịch","roman":"gukjeok","note":"국적 = quốc tịch; phát âm [국쩍].","example":"우리 팀원들은 국적이 모두 다르다.","exampleVi":"Các thành viên nhóm tôi mỗi người một quốc tịch."},
+  {"ko":"정체성","vi":"bản sắc, căn tính","roman":"jeongcheseong","note":"Phát âm [정체썽]. Hay dùng: 정체성을 지키다, 정체성의 혼란.","example":"언어는 개인의 정체성과 깊은 관계가 있다.","exampleVi":"Ngôn ngữ có quan hệ sâu sắc với bản sắc của cá nhân."},
+  {"ko":"이중 언어","vi":"song ngữ","roman":"ijung eoneo","note":"이중 = nhị trùng, 언어 = ngôn ngữ.","example":"그 아이는 이중 언어 환경에서 자랐다.","exampleVi":"Đứa trẻ đó lớn lên trong môi trường song ngữ."},
+  {"ko":"고유하다","vi":"vốn có, riêng có","roman":"goyuhada","note":"고유 = cố hữu. Hay dùng: 고유한 문화, 고유의 전통.","example":"각 지역에는 고유한 풍습이 남아 있다.","exampleVi":"Mỗi vùng vẫn còn lưu giữ phong tục riêng."},
+  {"ko":"고정 관념","vi":"quan niệm cố hữu, khuôn mẫu","roman":"gojeong gwannyeom","note":"고정 관념 = cố định quan niệm.","example":"이 광고는 성별에 대한 고정 관념을 깼다.","exampleVi":"Quảng cáo này đã phá vỡ khuôn mẫu về giới tính."},
+  {"ko":"문화 충격","vi":"sốc văn hóa","roman":"munhwa chunggyeok","note":"충격 = xung kích (cú sốc). Hay dùng: 문화 충격을 받다.","example":"유학 첫해에는 작은 일에도 문화 충격을 받았다.","exampleVi":"Năm đầu du học, tôi bị sốc văn hóa cả vì những việc nhỏ."},
+  {"ko":"배타적이다","vi":"bài ngoại, khép kín với người ngoài","roman":"baetajeogida","note":"배타 = bài tha (bài xích người khác).","example":"처음에는 마을 분위기가 배타적이라고 느꼈다.","exampleVi":"Lúc đầu tôi cảm thấy không khí trong làng khép kín với người ngoài."},
+  {"ko":"포용하다","vi":"bao dung, tiếp nhận","roman":"poyonghada","note":"포용 = bao dung.","example":"서로의 차이를 포용하는 사회가 건강한 사회이다.","exampleVi":"Xã hội biết bao dung khác biệt của nhau là xã hội lành mạnh."},
+  {"ko":"협력하다","vi":"hợp tác","roman":"hyeomnyeokada","note":"협력 = hiệp lực; phát âm [혐녀카다].","example":"두 도시는 관광 분야에서 협력하고 있다.","exampleVi":"Hai thành phố đang hợp tác trong lĩnh vực du lịch."},
+  {"ko":"융합되다","vi":"được dung hợp, hòa trộn","roman":"yunghapdoeda","note":"융합 = dung hợp.","example":"두 나라의 음식 문화가 융합되어 새로운 요리가 탄생했다.","exampleVi":"Văn hóa ẩm thực hai nước hòa trộn, tạo ra món ăn mới."},
+  {"ko":"획일화되다","vi":"bị đồng nhất hóa, rập khuôn","roman":"hoegilhwadoeda","note":"획일 = hoạch nhất; phát âm [회길화되다].","example":"거리의 모습이 어디나 획일화되고 있다.","exampleVi":"Diện mạo đường phố ở đâu cũng đang trở nên rập khuôn."},
+  {"ko":"이질감","vi":"cảm giác xa lạ, khác biệt","roman":"ijilgam","note":"이질감 = dị chất cảm.","example":"낯선 문화에 이질감을 느끼는 것은 자연스러운 일이다.","exampleVi":"Cảm thấy xa lạ trước một nền văn hóa mới là chuyện tự nhiên."},
+  {"ko":"우호적이다","vi":"thân thiện, hữu hảo","roman":"uhojeogida","note":"우호 = hữu hảo.","example":"주민들은 새로 온 이웃에게 우호적이었다.","exampleVi":"Người dân thân thiện với hàng xóm mới đến."},
+  {"ko":"상호 존중","vi":"tôn trọng lẫn nhau","roman":"sangho jonjung","note":"상호 = tương hỗ, 존중 = tôn trọng.","example":"모든 교류는 상호 존중에서 시작된다.","exampleVi":"Mọi sự giao lưu đều bắt đầu từ tôn trọng lẫn nhau."},
+  {"ko":"사회 통합","vi":"hòa nhập xã hội, gắn kết xã hội","roman":"sahoe tonghap","note":"통합 = thống hợp.","example":"언어 교육은 사회 통합의 첫걸음이다.","exampleVi":"Giáo dục ngôn ngữ là bước đầu tiên của hòa nhập xã hội."}
+ ],
+ "grammar": [
+  {"pattern":"V-(으)ㄴ 이래(로)","meaning":"Kể từ khi... đến nay","explanation":"Lấy một sự kiện trong quá khứ làm mốc và nói rằng từ đó đến nay một trạng thái, một sự thay đổi vẫn tiếp diễn. Động từ trước 이래 luôn ở dạng -(으)ㄴ; danh từ thì ghép trực tiếp: 개교 이래, 유사 이래. Vế sau thường có 계속, 꾸준히, 지금까지, 처음, 가장 và không phải là một hành động xảy ra một lần rồi hết. Không dùng vế sau là mệnh lệnh, rủ rê hay kế hoạch tương lai. Đây là văn viết, tin tức. So sánh: -(으)ㄴ 지 phải đi với khoảng thời gian (온 지 3년이 되었다), còn -(으)ㄴ 이래 đi với điều tiếp diễn.","rules":[
+    {"condition":"Động từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V + ㄴ 이래(로)","sample":"시작하다 → 시작한 이래, 만들다 → 만든 이래로"},
+    {"condition":"Động từ có patchim","form":"V + 은 이래(로)","sample":"맺다 → 맺은 이래, 듣다 → 들은 이래로"},
+    {"condition":"Danh từ chỉ sự kiện","form":"N + 이래(로)","sample":"창립 → 창립 이래, 개교 → 개교 이래로"}
+   ],"mistakes":[
+    "Vế sau là khoảng thời gian: ❌ 한국에 온 이래 3년이 되었다. → ✅ 한국에 온 지 3년이 되었다.",
+    "Vế sau là việc xảy ra một lần: ❌ 졸업한 이래 친구를 한 번 만났다. → ✅ 졸업한 후에 친구를 한 번 만났다.",
+    "Dùng định ngữ -는: ❌ 교류를 시작하는 이래 → ✅ 교류를 시작한 이래."
+   ],"examples":[
+    {"ko":"두 나라는 외교 관계를 맺은 이래 꾸준히 교류를 넓혀 왔다.","vi":"Kể từ khi thiết lập quan hệ ngoại giao, hai nước đã không ngừng mở rộng giao lưu."},
+    {"ko":"한국에 정착한 이래로 한 번도 이 동네를 떠난 적이 없다.","vi":"Từ khi định cư ở Hàn Quốc, tôi chưa một lần rời khu phố này."},
+    {"ko":"센터 설립 이래 가장 많은 이주민이 한국어 수업에 등록했다.","vi":"Số người di cư đăng ký lớp tiếng Hàn đông nhất từ khi trung tâm thành lập đến nay."}
+   ]},
+  {"pattern":"V/A-(으)ㄴ/는 가운데","meaning":"Trong lúc..., giữa bối cảnh...","explanation":"Nêu bối cảnh hay tình trạng đang diễn ra, trong đó sự việc ở vế sau xảy ra. Đây là lối viết của tin tức và báo cáo, trang trọng hơn -는 동안 và -(으)면서. Khác với -(으)면서 (hai vế cùng một chủ ngữ), -는 가운데 thường nối hai chủ ngữ khác nhau: bối cảnh chung và sự kiện. Động từ ở dạng -는 chỉ việc đang diễn ra; dạng -(으)ㄴ chỉ trạng thái đã hình thành và đang giữ nguyên (모두가 모인 가운데). Vế sau thường là câu trần thuật, ít dùng mệnh lệnh. Gốc của 가운데 là “ở giữa”, nên mẫu còn gợi cảm giác “bất chấp hoàn cảnh ấy”.","rules":[
+    {"condition":"Động từ, việc đang diễn ra","form":"V + 는 가운데","sample":"늘어나다 → 늘어나는 가운데, 논의가 이어지다 → 논의가 이어지는 가운데"},
+    {"condition":"Động từ, trạng thái đã hình thành","form":"V + (으)ㄴ 가운데","sample":"참석하다 → 참석한 가운데, 모이다 → 모인 가운데"},
+    {"condition":"Tính từ","form":"A + (으)ㄴ 가운데","sample":"바쁘다 → 바쁜 가운데, 어렵다 → 어려운 가운데"}
+   ],"mistakes":[
+    "Dùng cho hai hành động cùng lúc của một người trong đời thường: ❌ 저는 음악을 듣는 가운데 밥을 먹어요. → ✅ 저는 음악을 들으면서 밥을 먹어요.",
+    "Dùng -는 với tính từ: ❌ 바쁘는 가운데 와 주셔서 감사합니다. → ✅ 바쁜 가운데 와 주셔서 감사합니다."
+   ],"examples":[
+    {"ko":"외국인 주민이 늘어나는 가운데 시청은 새로운 지원 정책을 발표했다.","vi":"Trong bối cảnh cư dân nước ngoài tăng lên, tòa thị chính đã công bố chính sách hỗ trợ mới."},
+    {"ko":"많은 주민이 참석한 가운데 다문화 축제가 열렸다.","vi":"Lễ hội đa văn hóa đã diễn ra với sự tham dự của đông đảo người dân."},
+    {"ko":"어려운 가운데서도 그들은 서로 돕는 것을 잊지 않았다.","vi":"Ngay cả trong lúc khó khăn, họ cũng không quên giúp đỡ lẫn nhau."}
+   ]},
+  {"pattern":"N을/를 계기로","meaning":"Nhân..., từ dịp..., lấy... làm bước ngoặt","explanation":"계기 (khế cơ) là sự việc làm bước ngoặt hoặc cú hích cho một thay đổi. Mẫu này nói rằng nhờ sự kiện N mà một thay đổi, một hành động mới bắt đầu. N phải là danh từ chỉ sự kiện, trải nghiệm (올림픽, 사고, 만남, 유학), không phải người hay đồ vật. Muốn dùng mệnh đề thì nói V-(으)ㄴ 것을 계기로. Vế sau nêu sự khởi đầu hay chuyển biến: -게 되다, 시작하다, 바뀌다, 높아지다; cũng có thể là lời đề nghị trang trọng. So với N(으)로 인해 chỉ nêu nguyên nhân (thường là xấu), N을 계기로 nhấn mạnh bước ngoặt và thường hướng tới kết quả tích cực.","rules":[
+    {"condition":"Danh từ có patchim","form":"N + 을 계기로","sample":"만남 → 만남을 계기로, 축제 준비 과정 → 축제 준비 과정을 계기로"},
+    {"condition":"Danh từ không có patchim","form":"N + 를 계기로","sample":"사고 → 사고를 계기로"},
+    {"condition":"Mệnh đề","form":"V + (으)ㄴ 것을 계기로","sample":"유학을 가다 → 유학을 간 것을 계기로"}
+   ],"mistakes":[
+    "Dùng với danh từ chỉ người: ❌ 친구를 계기로 한국어를 배우게 되었다. → ✅ 친구의 권유를 계기로 한국어를 배우게 되었다.",
+    "Dùng cho nguyên nhân trực tiếp của kết quả xấu, không có bước ngoặt: ❌ 비를 계기로 옷이 젖었다. → ✅ 비 때문에 옷이 젖었다.",
+    "Gắn thẳng vào động từ: ❌ 유학을 가는 계기로 → ✅ 유학을 간 것을 계기로."
+   ],"examples":[
+    {"ko":"이번 행사를 계기로 이주민에 대한 편견이 많이 줄었다.","vi":"Nhân sự kiện lần này, định kiến về người di cư đã giảm đi nhiều."},
+    {"ko":"한국 친구를 사귄 것을 계기로 한국 문화에 관심을 가지게 되었다.","vi":"Từ dịp kết bạn với người Hàn, tôi bắt đầu quan tâm đến văn hóa Hàn Quốc."},
+    {"ko":"오늘 모임을 계기로 앞으로 더 자주 교류합시다.","vi":"Nhân buổi gặp hôm nay, từ nay chúng ta hãy giao lưu thường xuyên hơn."}
+   ]}
+ ],
+ "dialogue": {"title":"Lễ hội láng giềng","context":"Phóng viên Ha-eun phỏng vấn anh Quân, trưởng ban tổ chức lễ hội đa văn hóa ở một khu phố.","speakers":{"A":{"name":"Phóng viên Ha-eun","nameKo":"하은","gender":"female"},"B":{"name":"Anh Quân","nameKo":"꾸언","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"주민 수백 명이 참석한 가운데 축제가 성공적으로 끝났습니다. 소감이 어떠십니까?","vi":"Lễ hội đã kết thúc thành công với sự tham dự của hàng trăm người dân. Cảm nghĩ của anh thế nào ạ?"},
+  {"speaker":"B","ko":"감격스럽기 그지없습니다. 축제를 시작한 이래 이렇게 많은 분이 오신 것은 처음입니다.","vi":"Tôi vô cùng xúc động. Kể từ khi bắt đầu lễ hội, đây là lần đầu tiên có đông người đến như vậy."},
+  {"speaker":"A","ko":"처음부터 분위기가 이렇게 좋았습니까?","vi":"Ngay từ đầu không khí đã tốt thế này sao ạ?"},
+  {"speaker":"B","ko":"아니요. 처음에는 서로 이질감을 느껴서 인사조차 하지 않았습니다.","vi":"Không. Lúc đầu mọi người cảm thấy xa lạ với nhau nên đến chào hỏi cũng không."},
+  {"speaker":"A","ko":"그럼 무엇을 계기로 달라졌습니까?","vi":"Vậy điều gì đã là bước ngoặt làm thay đổi?"},
+  {"speaker":"B","ko":"함께 음식을 만드는 작은 모임을 계기로 이웃 사이에 유대감이 생겼습니다.","vi":"Từ một buổi gặp nhỏ cùng nhau nấu ăn, sự gắn kết giữa láng giềng đã nảy sinh."},
+  {"speaker":"A","ko":"국적이 다른 사람들이 함께 일하다 보면 갈등도 있었을 텐데요.","vi":"Những người khác quốc tịch cùng làm việc thì chắc cũng có mâu thuẫn."},
+  {"speaker":"B","ko":"물론입니다. 그래도 상호 존중을 원칙으로 삼고 끝까지 대화했습니다.","vi":"Tất nhiên rồi. Nhưng chúng tôi lấy tôn trọng lẫn nhau làm nguyên tắc và đối thoại đến cùng."},
+  {"speaker":"A","ko":"자녀들은 어떻습니까? 정체성 때문에 고민하는 아이들도 있지요?","vi":"Còn con cái thì sao ạ? Cũng có những em băn khoăn về bản sắc của mình chứ ạ?"},
+  {"speaker":"B","ko":"네, 그래서 이중 언어 교실을 열었습니다. 두 문화가 공존하는 것이 장점이라고 가르치고 싶습니다.","vi":"Vâng, nên chúng tôi đã mở lớp học song ngữ. Chúng tôi muốn dạy các em rằng hai nền văn hóa cùng tồn tại là một thế mạnh."}
+ ]},
+ "exercises": [
+  {"id":"s6u18-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이 학교는 문을 ___ 지금까지 다양한 국적의 학생을 받아 왔다.","sentenceVi":"Kể từ khi mở cửa đến nay, trường này luôn tiếp nhận học sinh thuộc nhiều quốc tịch.","options":["여는 바람에","열 겸","연 이래","열다 못해"],"answer":2,"explanation":"Mốc quá khứ + điều tiếp diễn đến nay (지금까지, -아/어 왔다) → V-(으)ㄴ 이래. 열다 bỏ ㄹ: 연 이래."},
+  {"id":"s6u18-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"많은 관객이 ___ 두 나라의 전통 공연이 시작되었다.","sentenceVi":"Buổi biểu diễn truyền thống của hai nước bắt đầu trong lúc đông đảo khán giả theo dõi.","options":["지켜볼 테니까","지켜보는 가운데","지켜보기는커녕","지켜보고자"],"answer":1,"explanation":"Nêu bối cảnh đang diễn ra khi sự kiện xảy ra → V-는 가운데. -고자 = để, -기는커녕 = nói gì đến, đều sai nghĩa."},
+  {"id":"s6u18-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"그는 교환 학생 경험___ 다문화 교육에 관심을 가지게 되었다.","sentenceVi":"Từ trải nghiệm sinh viên trao đổi, anh ấy bắt đầu quan tâm đến giáo dục đa văn hóa.","options":["을 계기로","은 고사하고","을 막론하고","치고는"],"answer":0,"explanation":"Một trải nghiệm làm bước ngoặt cho thay đổi (-게 되었다) → N을 계기로. 은 고사하고 = nói gì đến, 을 막론하고 = bất kể."},
+  {"id":"s6u18-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"편견을 깨다","vi":"phá bỏ định kiến"},{"ko":"유대감이 생기다","vi":"nảy sinh sự gắn kết"},{"ko":"차이를 포용하다","vi":"bao dung khác biệt"},{"ko":"정체성을 지키다","vi":"giữ gìn bản sắc"},{"ko":"차별을 받다","vi":"bị phân biệt đối xử"}],"explanation":"편견 = định kiến, 유대감 = cảm giác gắn kết, 포용 = bao dung, 정체성 = bản sắc, 차별 = phân biệt đối xử."},
+  {"id":"s6u18-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"세계화는 우리 생활을 편리하게 만들었다. 어느 나라에서나 같은 커피를 마시고 같은 옷을 살 수 있다. 그러나 편리함이 커지는 가운데 도시의 모습은 점점 획일화되고 있다. 오래된 시장과 작은 가게가 사라진 자리에 어디서나 볼 수 있는 상점이 들어선다. 세계화를 막자는 말은 아니다. 다만 지역의 고유한 문화를 지키려는 노력이 함께 필요하다는 것이다. 서로 다른 문화가 있어야 교류도 의미가 있다. 다양성이 사라진 세계에서는 나눌 이야기도 없을 것이다.","passageVi":"Toàn cầu hóa đã làm cuộc sống của chúng ta tiện lợi. Ở nước nào ta cũng có thể uống cùng loại cà phê, mua cùng kiểu quần áo. Nhưng trong lúc sự tiện lợi tăng lên, diện mạo các thành phố ngày càng trở nên rập khuôn. Nơi những khu chợ lâu đời và cửa hàng nhỏ biến mất, những cửa hiệu ở đâu cũng thấy mọc lên. Tôi không có ý nói phải ngăn chặn toàn cầu hóa. Chỉ là cần song song nỗ lực gìn giữ văn hóa riêng của từng vùng. Phải có những nền văn hóa khác nhau thì giao lưu mới có ý nghĩa. Trong một thế giới mất đi sự đa dạng, có lẽ cũng chẳng còn chuyện gì để chia sẻ.","question":"글쓴이의 주장으로 알맞은 것은 무엇입니까?","options":["세계화를 하루빨리 막아야 한다.","오래된 시장을 새 상점으로 바꾸어야 한다.","생활의 편리함을 가장 중요하게 생각해야 한다.","세계화 속에서도 지역 고유의 문화를 지켜야 한다."],"answer":3,"explanation":"“지역의 고유한 문화를 지키려는 노력이 함께 필요하다.” Tác giả nói rõ không có ý ngăn toàn cầu hóa."},
+  {"id":"s6u18-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"베트남에서 온 란 씨는 한국에 정착한 이래 십 년째 작은 식당을 운영하고 있다. 처음에는 말이 서툴러 손님과 대화하는 것이 두려웠다. 그러던 중 이웃 할머니의 김치 담그는 일을 도운 것을 계기로 동네 사람들과 가까워졌다. 할머니는 한국어를 가르쳐 주었고 란 씨는 베트남 음식을 대접했다. 지금 이 식당의 대표 메뉴는 두 나라의 맛이 융합된 김치 쌀국수이다. 주말이면 란 씨는 새로 온 이주민들에게 요리와 한국어를 가르친다. 받은 도움을 돌려주고 싶기 때문이다. 그의 식당은 이제 동네 사람들이 모이는 장소가 되었다.","passageVi":"Chị Lan đến từ Việt Nam, kể từ khi định cư ở Hàn Quốc, đã mười năm nay điều hành một quán ăn nhỏ. Ban đầu chị nói chưa thạo nên sợ trò chuyện với khách. Rồi từ dịp giúp bà hàng xóm muối kim chi, chị trở nên gần gũi với người trong khu phố. Bà dạy chị tiếng Hàn, còn chị đãi bà món ăn Việt Nam. Hiện nay món tiêu biểu của quán là phở kim chi, món hòa trộn hương vị hai nước. Cuối tuần, chị Lan dạy nấu ăn và tiếng Hàn cho những người di cư mới đến. Vì chị muốn đáp lại sự giúp đỡ mình đã nhận. Quán của chị giờ đã trở thành nơi tụ họp của người dân trong khu.","question":"란 씨가 동네 사람들과 가까워진 계기는 무엇입니까?","options":["이웃 할머니가 김치 담그는 것을 도운 일","이주민들에게 한국어를 가르친 일","새로운 쌀국수를 개발한 일","동네 축제에서 음식을 판 일"],"answer":0,"explanation":"“이웃 할머니의 김치 담그는 일을 도운 것을 계기로 동네 사람들과 가까워졌다.” Việc dạy người di cư và món phở kim chi đến sau."},
+  {"id":"s6u18-e7","type":"listen-choice","skill":"listening","prompt":"Nghe bản tin và chọn ý đúng.","audio":"외국인 주민이 빠르게 늘어나는 가운데 시청은 다음 달부터 무료 이중 언어 교실을 운영하기로 했습니다. 국적과 관계없이 누구나 신청할 수 있습니다.","voice":"female","options":["Lớp học chỉ dành cho người Hàn Quốc.","Học viên phải đóng học phí.","Lớp song ngữ miễn phí sẽ mở từ tháng sau.","Số cư dân nước ngoài đang giảm."],"answer":2,"explanation":"“다음 달부터 무료 이중 언어 교실을 운영하기로 했습니다” = mở lớp song ngữ miễn phí từ tháng sau; ai cũng đăng ký được, bất kể quốc tịch."},
+  {"id":"s6u18-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết điều gì đã thay đổi người nói.","audio":"저는 사실 외국 문화에 편견이 좀 있었어요. 그런데 지난해 봉사 활동을 계기로 여러 나라 친구를 사귀면서 생각이 완전히 바뀌었습니다.","voice":"male","options":["Một chuyến du lịch với gia đình","Hoạt động tình nguyện năm ngoái","Một cuốn sách về văn hóa nước ngoài","Công việc ở công ty nước ngoài"],"answer":1,"explanation":"“지난해 봉사 활동을 계기로” = từ hoạt động tình nguyện năm ngoái, suy nghĩ của người nói thay đổi hoàn toàn."},
+  {"id":"s6u18-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"두 도시는 교류를 시작한 이래 꾸준히 협력해 왔습니다.","voice":"female","words":["두","도시는","교류를","시작한","이래","꾸준히","협력해","왔습니다."],"translation":"Kể từ khi bắt đầu giao lưu, hai thành phố đã không ngừng hợp tác.","explanation":"시작하다 → 시작한 이래 làm mốc; vế sau là điều tiếp diễn đến nay: 꾸준히 협력해 왔다."},
+  {"id":"s6u18-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"이번 만남을 계기로 서로에 대한 편견이 사라졌습니다.","voice":"male","words":["이번","만남을","계기로","서로에","대한","편견이","사라졌습니다."],"translation":"Nhân cuộc gặp lần này, định kiến về nhau đã biến mất.","explanation":"만남을 계기로 nêu bước ngoặt; 서로에 대한 bổ nghĩa cho 편견."}
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {"ko":"대가족","vi":"đại gia đình","roman":"daegajok","note":"대가족 = đại gia tộc.","example":"할아버지 댁은 열 명이 함께 사는 대가족이다.","exampleVi":"Nhà ông tôi là một đại gia đình mười người sống chung."},
+  {"ko":"핵가족","vi":"gia đình hạt nhân (chỉ có bố mẹ và con)","roman":"haekgajok","note":"핵 = hạch (hạt nhân); phát âm [핵까족].","example":"요즘은 핵가족이 가장 흔한 가족 형태가 되었다.","exampleVi":"Ngày nay gia đình hạt nhân đã trở thành hình thái gia đình phổ biến nhất."},
+  {"ko":"가부장적","vi":"mang tính gia trưởng","roman":"gabujangjeok","note":"가부장 = gia phụ trưởng. Dùng 가부장적이다, 가부장적인 N.","example":"요즘은 가부장적인 태도를 환영하는 사람이 드물다.","exampleVi":"Ngày nay hiếm ai hoan nghênh thái độ gia trưởng."},
+  {"ko":"가장","vi":"trụ cột gia đình, người chủ gia đình","roman":"gajang","note":"가장 = gia trưởng. Đồng âm với phó từ 가장 (nhất).","example":"아버지가 돌아가신 뒤 형이 가장의 역할을 했다.","exampleVi":"Sau khi bố mất, anh trai tôi đã đảm nhận vai trò trụ cột gia đình."},
+  {"ko":"장남","vi":"con trai trưởng","roman":"jangnam","note":"장남 = trưởng nam. Con gái trưởng là 장녀.","example":"그는 장남이라는 부담을 늘 느끼며 자랐다.","exampleVi":"Anh ấy lớn lên, lúc nào cũng cảm thấy gánh nặng của người con trai trưởng."},
+  {"ko":"대를 잇다","vi":"nối dõi; kế tục nghề nhà","roman":"daereul itda","note":"대 = đại (đời). 잇다 bất quy tắc ㅅ: 대를 이어, 대를 이으면.","example":"삼 형제가 대를 이어 작은 빵집을 운영하고 있다.","exampleVi":"Ba anh em nối nghiệp gia đình, điều hành một tiệm bánh nhỏ."},
+  {"ko":"족보","vi":"gia phả","roman":"jokbo","note":"족보 = tộc phổ; phát âm [족뽀].","example":"할아버지는 우리 집안의 족보를 소중하게 보관하고 계신다.","exampleVi":"Ông tôi đang giữ gìn cẩn thận cuốn gia phả của dòng họ."},
+  {"ko":"촌수","vi":"bậc quan hệ họ hàng (tính theo “chon”)","roman":"chonsu","note":"Phát âm [촌쑤]. Bố mẹ và con là 1촌, anh chị em ruột là 2촌, chú bác là 3촌.","example":"친척이 너무 많아서 촌수를 따지기가 어렵다.","exampleVi":"Họ hàng đông quá nên khó tính được bậc quan hệ."},
+  {"ko":"시댁","vi":"nhà chồng","roman":"sidaek","note":"댁 là kính ngữ của 집; cách nói thường là 시집.","example":"명절에는 시댁 어른들을 뵈러 부산에 간다.","exampleVi":"Dịp lễ Tết tôi về Busan thăm các bậc trên bên nhà chồng."},
+  {"ko":"처가","vi":"nhà vợ","roman":"cheoga","note":"처가 = thê gia. Cũng nói 처갓집; cách nói kính trọng: 처가댁.","example":"남편은 처가 식구들과도 아주 가깝게 지낸다.","exampleVi":"Chồng tôi cũng rất thân thiết với gia đình nhà vợ."},
+  {"ko":"혈연","vi":"quan hệ huyết thống","roman":"hyeoryeon","note":"혈연 = huyết duyên; phát âm [혀련].","example":"혈연보다 함께 보낸 시간이 더 중요할 때도 있다.","exampleVi":"Cũng có khi thời gian ở bên nhau quan trọng hơn huyết thống."},
+  {"ko":"부양하다","vi":"phụng dưỡng, chu cấp nuôi (người phụ thuộc)","roman":"buyanghada","note":"부양 = phù dưỡng. Hay gặp: 부모를 부양하다, 부양가족.","example":"그는 혼자 벌어 다섯 식구를 부양하고 있다.","exampleVi":"Một mình anh ấy kiếm tiền nuôi cả gia đình năm người."},
+  {"ko":"양육","vi":"sự nuôi dạy con cái","roman":"yangyuk","note":"양육 = dưỡng dục. Hay gặp: 자녀 양육, 양육비.","example":"자녀 양육은 부모 두 사람 모두의 책임이다.","exampleVi":"Nuôi dạy con cái là trách nhiệm của cả bố lẫn mẹ."},
+  {"ko":"상속","vi":"sự thừa kế","roman":"sangsok","note":"상속 = tương tục. Động từ: 상속하다, 상속받다 (được thừa kế).","example":"형제들은 상속 문제로 오랫동안 연락을 끊고 지냈다.","exampleVi":"Vì chuyện thừa kế mà anh em họ đã cắt liên lạc suốt một thời gian dài."},
+  {"ko":"입양하다","vi":"nhận con nuôi","roman":"ibyanghada","note":"입양 = nhập dưỡng. Bị động: 입양되다 (được nhận nuôi).","example":"그 부부는 두 아이를 입양하여 사랑으로 키웠다.","exampleVi":"Cặp vợ chồng ấy nhận nuôi hai đứa trẻ và nuôi dạy bằng tình yêu thương."},
+  {"ko":"규모","vi":"quy mô","roman":"gyumo","note":"규모 = quy mô.","example":"가족의 규모는 점점 작아지고 있다.","exampleVi":"Quy mô gia đình đang ngày càng nhỏ lại."},
+  {"ko":"권위","vi":"quyền uy, uy quyền","roman":"gwonwi","note":"권위 = quyền uy. 권위적이다: độc đoán, ra vẻ bề trên.","example":"아버지의 권위는 말이 아니라 행동에서 나온다.","exampleVi":"Uy quyền của người cha đến từ hành động chứ không phải từ lời nói."},
+  {"ko":"평등하다","vi":"bình đẳng","roman":"pyeongdeunghada","note":"평등 = bình đẳng.","example":"부부는 서로에게 평등한 동반자가 되어야 한다.","exampleVi":"Vợ chồng phải là những người bạn đời bình đẳng của nhau."},
+  {"ko":"해체되다","vi":"bị tan rã, giải thể","roman":"haechedoeda","note":"해체 = giải thể.","example":"경제 위기 때 해체된 가정이 적지 않았다.","exampleVi":"Vào thời khủng hoảng kinh tế, không ít gia đình đã tan vỡ."},
+  {"ko":"화목하다","vi":"hòa thuận, êm ấm","roman":"hwamokada","note":"화목 = hòa mục; phát âm [화모카다].","example":"그 집은 식구가 많아도 늘 화목하다.","exampleVi":"Nhà ấy dù đông người nhưng lúc nào cũng hòa thuận."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄴ 나머지","meaning":"Vì quá... nên rốt cuộc...","explanation":"Diễn tả hành động hoặc trạng thái ở vế trước đã đi quá mức, dẫn đến kết quả ở vế sau. Vế trước hay đi với 너무, 지나치게; vế sau thường là kết quả không hay hoặc ngoài dự tính. Cả động từ lẫn tính từ đều dùng -(으)ㄴ, không gắn -았/었- hay -겠- trước 나머지. Vế sau là việc đã xảy ra hoặc là tình trạng thực tế, nên không dùng câu mệnh lệnh, rủ rê. Mẫu này hơi thiên về văn viết; so với -아/어서, nó nhấn mạnh “quá mức” chứ không chỉ nêu lý do.","rules":[
+    {"condition":"Thân từ không có patchim","form":"V/A + ㄴ 나머지","sample":"무리하다 → 무리한 나머지, 기쁘다 → 기쁜 나머지"},
+    {"condition":"Thân từ có patchim","form":"V/A + 은 나머지","sample":"참다 → 참은 나머지, 굶다 → 굶은 나머지"},
+    {"condition":"Bất quy tắc ㅂ và patchim ㄹ","form":"ㅂ → 우 + ㄴ; bỏ ㄹ + ㄴ","sample":"무섭다 → 무서운 나머지, 힘들다 → 힘든 나머지"}
+   ],"mistakes":[
+    "Gắn quá khứ trước 나머지: ❌ 너무 놀랐은 나머지 → ✅ 너무 놀란 나머지. Bản thân -(으)ㄴ đã đủ.",
+    "Vế sau là mệnh lệnh: ❌ 너무 피곤한 나머지 일찍 주무세요. → ✅ 너무 피곤하시면 일찍 주무세요.",
+    "Dùng cho lý do bình thường, không có gì quá mức: ❌ 오늘은 일요일인 나머지 쉰다. → ✅ 오늘은 일요일이라서 쉰다."
+   ],"examples":[
+    {"ko":"동생은 긴장한 나머지 자기 이름도 제대로 말하지 못했다.","vi":"Em tôi căng thẳng quá nên đến tên mình cũng không nói cho rõ được."},
+    {"ko":"부모가 지나치게 간섭한 나머지 아이는 스스로 결정하는 법을 배우지 못했다.","vi":"Vì bố mẹ can thiệp quá mức nên đứa trẻ không học được cách tự quyết định."},
+    {"ko":"합격 소식을 듣고 기쁜 나머지 모르는 사람을 안을 뻔했다.","vi":"Nghe tin đỗ, tôi vui quá suýt nữa thì ôm cả người lạ."}
+   ]},
+  {"pattern":"A-기 짝이 없다","meaning":"Vô cùng..., ... hết chỗ nói","explanation":"Nhấn mạnh mức độ của một trạng thái là không gì sánh bằng. 짝 là “đôi, cặp”, 짝이 없다 tức là không có gì để sánh cùng. Chỉ đi với tính từ, phần lớn là tính từ tiêu cực như 부끄럽다, 답답하다, 한심하다, 귀찮다 (phiền phức), 억울하다, 초라하다, 위험하다. Sắc thái mạnh, dùng để bày tỏ cảm xúc hoặc phê phán, thường gặp trong văn viết và lời nói trang trọng. Thì được chia ở 없다 (짝이 없었다), không chia ở tính từ.","rules":[
+    {"condition":"Mọi tính từ","form":"A + 기 짝이 없다","sample":"부끄럽다 → 부끄럽기 짝이 없다, 위험하다 → 위험하기 짝이 없다"},
+    {"condition":"Quá khứ","form":"A + 기 짝이 없었다","sample":"답답하다 → 답답하기 짝이 없었다, 귀찮다 → 귀찮기 짝이 없었다"},
+    {"condition":"Định ngữ","form":"A + 기 짝이 없는 N","sample":"무책임하다 → 무책임하기 짝이 없는 행동"}
+   ],"mistakes":[
+    "Đi với động từ: ❌ 아이가 울기 짝이 없다. → ✅ 아이가 쉬지 않고 운다.",
+    "Chia quá khứ ở tính từ: ❌ 억울했기 짝이 없다 → ✅ 억울하기 짝이 없었다."
+   ],"examples":[
+    {"ko":"아이 앞에서 화를 낸 일을 생각하면 부끄럽기 짝이 없다.","vi":"Nghĩ lại chuyện nổi nóng trước mặt con, tôi xấu hổ vô cùng."},
+    {"ko":"아무도 제 말을 믿어 주지 않아서 억울하기 짝이 없었어요.","vi":"Không ai chịu tin lời tôi nên tôi oan ức hết chỗ nói."},
+    {"ko":"부모를 모시지 않고 상속만 바라는 것은 이기적이기 짝이 없는 태도이다.","vi":"Không phụng dưỡng bố mẹ mà chỉ mong thừa kế là thái độ ích kỷ hết sức."}
+   ]},
+  {"pattern":"V/A-았/었더라면 (nâng cao)","meaning":"Giá như đã..., nếu hồi đó đã...","explanation":"Mẫu này đã học ở Cao cấp 5: giả định một điều trái với sự thật trong quá khứ. Ở mức nâng cao, hãy chú ý ba cách dùng. Thứ nhất, hệ quả có thể nằm ở hiện tại: ...았/었더라면 지금쯤 -(으)ㄹ 것이다. Thứ hai, đi với 조금만 và -(으)ㄹ 뻔했다 để nói một chuyện xấu đã suýt xảy ra. Thứ ba, bỏ lửng hoặc kết bằng 얼마나 좋았을까, 어땠을까 để bày tỏ tiếc nuối. Khác với -(으)면 và -다면, mẫu này không dùng cho điều còn có thể xảy ra trong tương lai, vế sau cũng không dùng mệnh lệnh, rủ rê.","rules":[
+    {"condition":"Thân từ có nguyên âm ㅏ, ㅗ","form":"V/A + 았더라면","sample":"알다 → 알았더라면, 만나다 → 만났더라면"},
+    {"condition":"Các nguyên âm khác / 하다","form":"V/A + 었더라면 / 했더라면","sample":"늦다 → 늦었더라면, 의논하다 → 의논했더라면"},
+    {"condition":"Danh từ","form":"N + 이었더라면/였더라면","sample":"장남이었더라면, 부자였더라면"},
+    {"condition":"Vế sau hay gặp","form":"-았/었을 것이다, -았/었을 텐데, -(으)ㄹ 뻔했다","sample":"조금만 늦었더라면 큰일 날 뻔했다."}
+   ],"mistakes":[
+    "Dùng cho tương lai: ❌ 내일 비가 왔더라면 집에 있을 거예요. → ✅ 내일 비가 오면 집에 있을 거예요.",
+    "Vế sau là chuyện đã thật sự xảy ra: ❌ 열심히 공부했더라면 합격했다. → ✅ 열심히 공부했더라면 합격했을 것이다. Vế sau phải là giả định."
+   ],"examples":[
+    {"ko":"그때 부모님 말씀을 들었더라면 지금쯤 고향에서 살고 있을 것이다.","vi":"Giá như hồi đó nghe lời bố mẹ thì có lẽ giờ này tôi đang sống ở quê."},
+    {"ko":"조금만 늦게 발견했더라면 아이가 크게 다칠 뻔했다.","vi":"Chỉ cần phát hiện muộn chút nữa là đứa bé đã suýt bị thương nặng."},
+    {"ko":"할머니가 살아 계셨더라면 얼마나 기뻐하셨을까요?","vi":"Giá như bà còn sống thì bà đã vui biết bao!"}
+   ]},
+  {"pattern":"N더러, N보고","meaning":"Với ai, bảo ai (người nghe của lời nói)","explanation":"Hai tiểu từ này gắn sau danh từ chỉ người nghe khi thuật lại lời nói, thường đi với -(으)라고 하다, -냐고 하다/묻다, -다고 하다. Đây là cách nói khẩu ngữ; trong văn viết trang trọng dùng 에게. Chỉ dùng cho người hoặc đối tượng được coi như người, và chỉ dùng với hành động “nói, hỏi, sai bảo”. Không dùng với 주다, 보내다, 전화하다 như 에게/한테. Với người cần tôn kính ở vị trí người nghe thì dùng 께. 더러 đi tự nhiên nhất với người ngang hàng hoặc dưới (나, 저, 너, 동생).","rules":[
+    {"condition":"Danh từ chỉ người, có hay không có patchim","form":"N + 더러 / 보고","sample":"나더러, 저더러, 동생더러, 친구보고, 누구보고"},
+    {"condition":"Kèm câu gián tiếp","form":"N더러/보고 + -(으)라고, -냐고, -다고 하다","sample":"저더러 오라고 했다, 나보고 누구냐고 물었다"}
+   ],"mistakes":[
+    "Dùng với động từ cho, gửi: ❌ 동생더러 선물을 주었다. → ✅ 동생에게 선물을 주었다.",
+    "Dùng với người bề trên là người nghe: ❌ 할아버지더러 말씀드렸다. → ✅ 할아버지께 말씀드렸다.",
+    "Dùng cho tổ chức, đồ vật: ❌ 회사보고 편지를 보냈다. → ✅ 회사에 편지를 보냈다."
+   ],"examples":[
+    {"ko":"시어머니가 저더러 이제 좀 쉬라고 하셨어요.","vi":"Mẹ chồng bảo tôi bây giờ nghỉ một chút đi."},
+    {"ko":"사람들이 나보고 아버지를 꼭 닮았다고 한다.","vi":"Mọi người bảo tôi giống hệt bố."},
+    {"ko":"누가 너더러 그 일을 혼자 다 하라고 했어?","vi":"Ai bảo cậu làm hết việc đó một mình thế?"}
+   ]}
+ ],
+ "dialogue": {"title":"Gánh nặng của người con trưởng","context":"Anh Min-ho đến trung tâm tư vấn gia đình, trò chuyện với chuyên viên tư vấn Lan.","speakers":{"A":{"name":"Chuyên viên Lan","nameKo":"란","gender":"female"},"B":{"name":"Anh Min-ho","nameKo":"민호","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"민호 씨, 지난주보다 많이 지쳐 보이시네요. 무슨 일이 있으셨어요?","vi":"Anh Min-ho, trông anh mệt hơn tuần trước nhiều. Có chuyện gì vậy ạ?"},
+  {"speaker":"B","ko":"회사 일에 부모님 부양 문제까지 겹쳐서 너무 무리한 나머지 결국 몸살이 났어요.","vi":"Việc công ty lại thêm chuyện phụng dưỡng bố mẹ dồn vào một lúc, tôi gắng sức quá nên rốt cuộc đổ ốm."},
+  {"speaker":"A","ko":"많이 힘드셨겠어요. 부모님께서는 아직도 장남이 모셔야 한다고 생각하세요?","vi":"Chắc anh vất vả lắm. Bố mẹ anh vẫn nghĩ con trai trưởng phải là người phụng dưỡng ạ?"},
+  {"speaker":"B","ko":"네, 저더러 고향으로 내려와서 대를 이어 가게를 맡으라고 하세요.","vi":"Vâng, bố mẹ bảo tôi về quê nối nghiệp nhà, tiếp quản cửa hàng."},
+  {"speaker":"A","ko":"아내분은 뭐라고 하세요?","vi":"Vợ anh nói sao ạ?"},
+  {"speaker":"B","ko":"저보고 왜 혼자 다 결정하느냐고 화를 냈어요. 제가 가부장적인 남편이 된 것 같아서 부끄럽기 짝이 없습니다.","vi":"Cô ấy giận, hỏi tôi sao lại tự quyết hết mọi việc. Tôi thấy mình như thành ông chồng gia trưởng, xấu hổ vô cùng."},
+  {"speaker":"A","ko":"처음부터 아내분과 의논하셨더라면 갈등이 이렇게 커지지는 않았을 거예요.","vi":"Giá như anh bàn với vợ ngay từ đầu thì mâu thuẫn đã không lớn đến thế này."},
+  {"speaker":"B","ko":"맞습니다. 그때 솔직하게 말했더라면 좋았을 텐데 정말 후회가 됩니다.","vi":"Đúng vậy. Giá mà lúc đó tôi nói thật lòng thì đã tốt, tôi hối hận lắm."},
+  {"speaker":"A","ko":"지금도 늦지 않았어요. 형제들과 역할을 분담하는 방법도 함께 찾아보세요.","vi":"Bây giờ vẫn chưa muộn đâu. Anh hãy cùng tìm cách chia sẻ vai trò với các anh em nữa nhé."},
+  {"speaker":"B","ko":"네, 이번 주말에 온 가족이 모여서 평등하게 의견을 나눠 보겠습니다.","vi":"Vâng, cuối tuần này cả nhà tôi sẽ họp lại và trao đổi ý kiến một cách bình đẳng."}
+ ]},
+ "exercises": [
+  {"id":"s6u1-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"아이를 잃어버린 줄 알고 너무 ___ 그 자리에서 울어 버렸다.","sentenceVi":"Tưởng lạc mất con, tôi hoảng quá nên đã bật khóc ngay tại chỗ.","options":["놀라려고","놀란 나머지","놀랄수록","놀라더라도"],"answer":1,"explanation":"Trạng thái quá mức (너무) dẫn đến kết quả ngoài ý muốn → -(으)ㄴ 나머지: 놀라다 → 놀란 나머지."},
+  {"id":"s6u1-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"부모님께 거짓말을 한 일을 생각하면 ___.","sentenceVi":"Nghĩ lại chuyện đã nói dối bố mẹ, tôi xấu hổ vô cùng.","options":["부끄러워도 된다","부끄러울 뻔했다","부끄러울 필요가 없다","부끄럽기 짝이 없다"],"answer":3,"explanation":"“Vô cùng, hết chỗ nói” với tính từ tiêu cực → A-기 짝이 없다: 부끄럽기 짝이 없다."},
+  {"id":"s6u1-e3","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"어머니가 ___ 동생의 양육을 좀 도와주라고 하셨어요.","sentenceVi":"Mẹ bảo tôi giúp em một tay trong việc nuôi con.","options":["저더러","저조차","저치고는","저에 비해서"],"answer":0,"explanation":"Người nghe của lời sai bảo (-(으)라고 하다) → N더러: 저더러."},
+  {"id":"s6u1-e4","type":"match","skill":"reading","prompt":"Nối từ, cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"대를 잇다","vi":"nối dõi, kế tục nghề nhà"},{"ko":"족보","vi":"gia phả"},{"ko":"상속","vi":"sự thừa kế"},{"ko":"유대감","vi":"cảm giác gắn kết"},{"ko":"해체되다","vi":"bị tan rã"}],"explanation":"대를 잇다 = nối dõi, kế tục nghề nhà; 족보 = gia phả; 상속 = sự thừa kế; 유대감 = cảm giác gắn kết; 해체되다 = bị tan rã."},
+  {"id":"s6u1-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"예전의 대가족 사회에서는 할아버지부터 아이들까지 같은 집에 사는 일이 흔했다. 집안의 중요한 일은 가장이 혼자 결정했고, 다른 가족은 그 권위를 따라야 했다. 그러나 사람들이 도시로 떠나면서 부모와 자녀만 사는 핵가족이 늘어났다. 가족의 규모가 작아지자 집안일과 양육을 부부가 분담하는 모습도 자연스러워졌다. 하지만 모든 변화가 반가운 것은 아니다. 회사 일로 너무 바쁜 나머지 가족끼리 얼굴을 볼 시간조차 없다는 사람이 적지 않다. 같은 집에 살면서도 대화가 없다면 유대감은 약해질 수밖에 없다. 가족의 힘은 크기가 아니라 서로에 대한 관심에서 나온다.","passageVi":"Trong xã hội đại gia đình ngày trước, việc từ ông đến con cháu sống chung một nhà là rất phổ biến. Việc quan trọng trong nhà do người chủ gia đình quyết định một mình, những người khác phải theo uy quyền ấy. Nhưng khi người dân rời lên thành phố, gia đình hạt nhân chỉ có bố mẹ và con cái tăng lên. Khi quy mô gia đình nhỏ lại, việc vợ chồng chia sẻ việc nhà và nuôi dạy con cũng trở nên tự nhiên. Thế nhưng không phải thay đổi nào cũng đáng mừng. Không ít người nói rằng vì quá bận việc công ty mà đến thời gian gặp mặt người nhà cũng không có. Dù sống cùng một nhà, nếu không trò chuyện thì sự gắn kết tất yếu sẽ yếu đi. Sức mạnh của gia đình không đến từ quy mô mà từ sự quan tâm dành cho nhau.","question":"이 글의 중심 생각은 무엇입니까?","options":["가장의 권위를 다시 높여야 한다.","대가족으로 돌아가야 문제가 해결된다.","가족에게 중요한 것은 서로에 대한 관심이다.","양육은 한 사람이 맡는 것이 좋다."],"answer":2,"explanation":"Câu cuối là ý chính: “가족의 힘은 크기가 아니라 서로에 대한 관심에서 나온다.” Bài không kêu gọi quay lại đại gia đình hay đề cao uy quyền của chủ gia đình."},
+  {"id":"s6u1-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"나는 세 살 때 지금의 부모님께 입양되었다. 중학생 때 그 사실을 알고 너무 놀란 나머지 며칠 동안 방에서 나오지 않았다. 그때 아버지는 나더러 무리해서 이해하려고 하지 말라고 하셨다. 대신 매일 저녁 방문 앞에 따뜻한 밥을 놓아 주셨다. 일주일쯤 지나자 나는 스스로 문을 열고 나왔다. 지금 생각해 보면 조용히 기다려 주신 부모님께 죄송하기 짝이 없다. 두 분을 만나지 못했더라면 오늘의 나도 없었을 것이다. 가족을 만드는 것은 혈연만이 아니라 함께한 시간이라고 나는 믿는다.","passageVi":"Năm ba tuổi, tôi được bố mẹ bây giờ nhận nuôi. Hồi học cấp hai biết chuyện, tôi sốc quá nên mấy ngày liền không ra khỏi phòng. Lúc đó bố bảo tôi đừng cố ép mình phải hiểu. Thay vào đó, tối nào bố cũng đặt cơm nóng trước cửa phòng tôi. Khoảng một tuần sau, tôi tự mở cửa bước ra. Giờ nghĩ lại, tôi thấy vô cùng có lỗi với bố mẹ đã lặng lẽ chờ tôi. Giá như không gặp được hai người thì cũng không có tôi của ngày hôm nay. Tôi tin rằng thứ làm nên gia đình không chỉ là huyết thống mà còn là thời gian ở bên nhau.","question":"Khi người viết bị sốc, người bố đã làm gì?","options":["Mắng và bắt con ra khỏi phòng","Kể lại chi tiết chuyện nhận con nuôi","Đưa con đi gặp bố mẹ ruột","Để cơm trước cửa và lặng lẽ chờ đợi"],"answer":3,"explanation":"“매일 저녁 방문 앞에 따뜻한 밥을 놓아 주셨다” và “조용히 기다려 주신 부모님” → bố để cơm trước cửa và chờ con."},
+  {"id":"s6u1-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao gia đình quyết định chia nhau làm việc nhà.","audio":"작년 명절에 어머니가 혼자 음식을 준비하시다가 너무 무리하신 나머지 병이 나셨어요. 그래서 올해부터는 온 가족이 일을 분담하기로 했어요.","voice":"female","options":["Vì mẹ làm quá sức nên đổ bệnh","Vì năm nay khách đến đông hơn","Vì bố muốn học nấu ăn","Vì mẹ không về quê ăn Tết"],"answer":0,"explanation":"“너무 무리하신 나머지 병이 나셨어요” = mẹ làm quá sức nên đổ bệnh; vì thế từ năm nay cả nhà chia việc (분담하기로 했어요)."},
+  {"id":"s6u1-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết hiện nay người nói nghĩ gì về cuốn gia phả.","audio":"할아버지는 저보고 장남이니까 족보를 잘 보관하라고 하셨어요. 그때는 귀찮기 짝이 없었지만 지금은 집안의 역사를 알려 주는 소중한 보물이라고 생각해요.","voice":"male","options":["Vẫn thấy phiền phức","Muốn đem tặng cho bảo tàng","Coi đó là báu vật quý giá","Nghĩ rằng nên để em trai giữ"],"answer":2,"explanation":"Trước kia thấy phiền (귀찮기 짝이 없었지만), nhưng 지금은 “소중한 보물이라고 생각해요” = coi là báu vật quý."},
+  {"id":"s6u1-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"조금만 일찍 출발했더라면 시댁 어른들을 뵐 수 있었을 텐데요.","voice":"female","words":["조금만","일찍","출발했더라면","시댁","어른들을","뵐 수","있었을","텐데요."],"translation":"Giá như xuất phát sớm hơn một chút thì đã gặp được các bậc trên bên nhà chồng rồi.","explanation":"출발했더라면 giả định trái với quá khứ; vế sau là -았/었을 텐데요, diễn tả sự tiếc nuối."},
+  {"id":"s6u1-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"아내가 저보고 주말에는 처가에 좀 다녀오라고 했어요.","voice":"male","words":["아내가","저보고","주말에는","처가에","좀","다녀오라고","했어요."],"translation":"Vợ bảo tôi cuối tuần về thăm nhà vợ một chút.","explanation":"저보고 = “với tôi, bảo tôi”, đi với lời sai bảo gián tiếp 다녀오라고 했어요."}
+ ]
+}

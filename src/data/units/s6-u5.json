@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {"ko":"문화유산","vi":"di sản văn hóa","roman":"munhwayusan","note":"문화유산 = văn hóa di sản.","example":"문화유산은 다음 세대에게 물려주어야 할 보물이다.","exampleVi":"Di sản văn hóa là báu vật phải truyền lại cho thế hệ sau."},
+  {"ko":"원본","vi":"bản gốc, nguyên bản","roman":"wonbon","note":"원본 = nguyên bản. Trái nghĩa: 복사본.","example":"박물관에는 복사본만 있고 원본은 따로 보관한다.","exampleVi":"Bảo tàng chỉ trưng bản sao, còn bản gốc được cất giữ riêng."},
+  {"ko":"복원하다","vi":"phục dựng, khôi phục nguyên trạng","roman":"bogwonhada","note":"복원 = phục nguyên.","example":"불에 탄 건물을 옛 모습대로 복원했다.","exampleVi":"Người ta đã phục dựng tòa nhà bị cháy theo đúng dáng vẻ xưa."},
+  {"ko":"제자","vi":"học trò, đệ tử","roman":"jeja","note":"제자 = đệ tử. Người thầy: 스승.","example":"스승은 제자에게 평생 배운 기술을 모두 가르쳤다.","exampleVi":"Người thầy đã dạy cho học trò toàn bộ kỹ thuật học được cả đời."},
+  {"ko":"등재되다","vi":"được ghi danh, được đưa vào danh sách","roman":"deungjaedoeda","note":"Dùng với 유네스코 세계 유산에/으로 등재되다.","example":"불국사와 석굴암은 1995년에 세계 유산으로 등재되었다.","exampleVi":"Chùa Bulguksa và động Seokguram được ghi danh là di sản thế giới năm 1995."},
+  {"ko":"새기다","vi":"khắc, chạm; khắc ghi","roman":"saegida","note":"Hay gặp: 글을 새기다, 마음에 새기다 (khắc ghi trong lòng).","example":"옛사람들은 돌에 이름을 새겼다.","exampleVi":"Người xưa khắc tên lên đá."},
+  {"ko":"무형유산","vi":"di sản phi vật thể","roman":"muhyeongyusan","note":"무형 = vô hình. Ví dụ: pansori, tục muối kim chi mùa đông.","example":"김장 문화는 유네스코 무형유산이다.","exampleVi":"Văn hóa muối kim chi là di sản phi vật thể của UNESCO."},
+  {"ko":"석탑","vi":"tháp đá","roman":"seoktap","note":"석탑 = thạch tháp.","example":"절 마당에는 천 년이 넘은 석탑이 서 있다.","exampleVi":"Giữa sân chùa sừng sững một ngọn tháp đá hơn nghìn năm tuổi."},
+  {"ko":"왕릉","vi":"lăng vua, vương lăng","roman":"wangneung","note":"왕릉 = vương lăng; phát âm [왕능].","example":"경주에서는 시내에서도 신라의 왕릉을 볼 수 있다.","exampleVi":"Ở Gyeongju, ngay trong nội thành cũng thấy được lăng vua Silla."},
+  {"ko":"사찰","vi":"chùa (cách nói trang trọng)","roman":"sachal","note":"Trang trọng hơn 절.","example":"산속의 오래된 사찰에서 하룻밤을 묵었다.","exampleVi":"Tôi đã nghỉ một đêm ở ngôi chùa cổ trong núi."},
+  {"ko":"불상","vi":"tượng Phật","roman":"bulsang","note":"불상 = Phật tượng; phát âm [불쌍].","example":"이 불상은 부드러운 미소로 유명하다.","exampleVi":"Pho tượng Phật này nổi tiếng với nụ cười hiền hòa."},
+  {"ko":"청자","vi":"gốm men ngọc, sứ men xanh","roman":"cheongja","note":"Nổi tiếng nhất là 고려청자 (thời Goryeo).","example":"고려청자의 푸른빛은 지금 보아도 신비롭다.","exampleVi":"Sắc xanh của gốm men ngọc Goryeo đến nay nhìn vẫn thấy huyền ảo."},
+  {"ko":"발굴하다","vi":"khai quật","roman":"balgulhada","note":"발굴 = phát quật. Nghĩa bóng: phát hiện (nhân tài).","example":"바다 밑에서 옛 배를 발굴하는 작업이 시작되었다.","exampleVi":"Công việc khai quật con thuyền cổ dưới đáy biển đã bắt đầu."},
+  {"ko":"유물","vi":"di vật, hiện vật","roman":"yumul","note":"유물 = di vật.","example":"박물관에서 백제 시대의 유물을 전시하고 있다.","exampleVi":"Bảo tàng đang trưng bày các di vật thời Baekje."},
+  {"ko":"장인","vi":"nghệ nhân, thợ thủ công bậc thầy","roman":"jangin","note":"Đồng âm với 장인 (bố vợ). 장인 정신: tinh thần nghệ nhân.","example":"그 장인은 작은 작업실에서 평생 전통 활만 만들어 왔다.","exampleVi":"Nghệ nhân ấy cả đời ở trong xưởng nhỏ chỉ làm cung truyền thống."},
+  {"ko":"계승하다","vi":"kế thừa","roman":"gyeseunghada","note":"계승 = kế thừa.","example":"전통을 계승하는 일은 쉽지 않지만 꼭 필요하다.","exampleVi":"Kế thừa truyền thống không dễ nhưng rất cần thiết."},
+  {"ko":"정교하다","vi":"tinh xảo","roman":"jeonggyohada","note":"정교 = tinh xảo.","example":"금관의 장식이 놀라울 만큼 정교하다.","exampleVi":"Hoa văn trên vương miện vàng tinh xảo đến kinh ngạc."},
+  {"ko":"목판","vi":"mộc bản, ván khắc gỗ","roman":"mokpan","note":"목판 = mộc bản.","example":"해인사에는 팔만 장이 넘는 목판이 보관되어 있다.","exampleVi":"Chùa Haeinsa lưu giữ hơn tám vạn tấm mộc bản."},
+  {"ko":"웅장하다","vi":"hùng tráng, nguy nga","roman":"ungjanghada","note":"웅장 = hùng tráng.","example":"궁궐의 정문은 멀리서 보아도 웅장하다.","exampleVi":"Cổng chính cung điện nhìn từ xa cũng thấy nguy nga."},
+  {"ko":"금속 활자","vi":"chữ rời bằng kim loại (để in)","roman":"geumsok hwalja","note":"활자 = hoạt tự; phát âm [활짜].","example":"고려 사람들은 금속 활자로 책을 인쇄했다.","exampleVi":"Người Goryeo đã in sách bằng chữ rời kim loại."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-기는커녕, N은/는커녕","meaning":"Đừng nói tới..., ... còn chẳng; không những không... mà còn...","explanation":"Phủ nhận hoàn toàn vế trước, rồi nói rằng ngay cả điều dễ hơn, tối thiểu hơn ở vế sau cũng không có, hoặc kết quả lại còn ngược lại. Vế sau thường đi với 도, 조차, 오히려 và mang nghĩa tiêu cực. Thì không chia ở vế trước: luôn là -기는커녕. Danh từ dùng 은/는커녕. Không dùng trong câu mệnh lệnh, rủ rê. Cùng ở dạng “không những”, nhưng -(으)ㄹ 뿐만 아니라 cộng thêm hai điều cùng hướng, còn -기는커녕 bác bỏ điều thứ nhất. Viết liền 는커녕, không có dấu cách.","rules":[
+    {"condition":"Động từ, tính từ","form":"V/A + 기는커녕","sample":"쉬다 → 쉬기는커녕, 좋다 → 좋기는커녕"},
+    {"condition":"Danh từ có patchim","form":"N + 은커녕","sample":"밥 → 밥은커녕, 칭찬 → 칭찬은커녕"},
+    {"condition":"Danh từ không có patchim","form":"N + 는커녕","sample":"인사 → 인사는커녕, 휴가 → 휴가는커녕"}
+   ],"mistakes":[
+    "Chia quá khứ ở vế trước: ❌ 고마워했기는커녕 화를 냈다. → ✅ 고마워하기는커녕 화를 냈다.",
+    "Viết rời: ❌ 밥은 커녕 → ✅ 밥은커녕.",
+    "Vế sau dễ hơn mà lại làm được: ❌ 한자는커녕 한글은 읽을 수 있다. → ✅ 한자는커녕 한글도 못 읽는다."
+   ],"examples":[
+    {"ko":"사과를 하기는커녕 오히려 큰소리를 쳤다.","vi":"Anh ta không những không xin lỗi mà còn lớn tiếng."},
+    {"ko":"바빠서 여행은커녕 산책할 시간도 없다.","vi":"Tôi bận đến mức đừng nói du lịch, thời gian đi dạo còn không có."},
+    {"ko":"관람객이 많기는커녕 안내하는 사람조차 없었다.","vi":"Đừng nói là đông khách tham quan, đến người hướng dẫn cũng không có."}
+   ]},
+  {"pattern":"V/A-(으)니만큼","meaning":"Vì... (đến mức ấy) nên...","explanation":"Nêu lý do mà người nói thừa nhận là rõ ràng, có sức nặng; vế sau là điều tương xứng với lý do đó. Cao cấp 5 đã học -(으)ㄴ/는 만큼, vừa chỉ mức độ vừa chỉ lý do; -(으)니만큼 chỉ dùng cho lý do và nhấn mạnh hơn. Vế sau rất hay là lời khuyên, đề nghị, mệnh lệnh, nghĩa vụ (-아/어야 하다), đây là điểm khác với -기 때문에 và -아/어서. Động từ hiện tại thường dùng -느니만큼; quá khứ dùng -았/었으니만큼. Sắc thái trang trọng, hợp với bài phát biểu, văn viết.","rules":[
+    {"condition":"Tính từ; động từ (cũng dùng được)","form":"A/V + (으)니만큼","sample":"중요하다 → 중요하니만큼, 많다 → 많으니만큼"},
+    {"condition":"Động từ, 있다/없다 ở hiện tại","form":"V + 느니만큼","sample":"기대하다 → 기대하느니만큼, 있다 → 있느니만큼"},
+    {"condition":"Quá khứ","form":"V/A + 았/었으니만큼","sample":"준비하다 → 준비했으니만큼"},
+    {"condition":"Danh từ","form":"N + (이)니만큼","sample":"유산 → 유산이니만큼, 첫 회의 → 첫 회의니만큼"}
+   ],"mistakes":[
+    "Viết rời hoặc thiếu 니: ❌ 중요하만큼 조심하세요. → ✅ 중요하니만큼 조심하세요.",
+    "Dùng để so sánh mức độ: ❌ 동생은 형이니만큼 크다. → ✅ 동생은 형만큼 크다."
+   ],"examples":[
+    {"ko":"귀한 유물이니만큼 조심해서 다뤄 주십시오.","vi":"Vì đây là hiện vật quý nên xin hãy cầm nắm cẩn thận."},
+    {"ko":"오래 준비했으니만큼 좋은 결과가 있을 거예요.","vi":"Đã chuẩn bị lâu như vậy thì chắc chắn sẽ có kết quả tốt."},
+    {"ko":"많은 사람이 기대하느니만큼 책임감을 느낍니다.","vi":"Vì nhiều người kỳ vọng nên tôi cảm thấy trách nhiệm."}
+   ]},
+  {"pattern":"V/A-(으)ㄹ 따름이다","meaning":"Chỉ... mà thôi","explanation":"Nghĩa là ngoài điều đó ra không có gì khác, gần như -(으)ㄹ 뿐이다 (Cao cấp 5) nhưng trang trọng và thiên về văn viết hơn. Hay gặp nhất là các cụm bày tỏ cảm xúc trong phát biểu, thư từ: 감사할 따름이다, 죄송할 따름이다, 놀라울 따름이다, nhấn mạnh rằng cảm xúc đó choán hết tâm trí. Ngoài ra dùng để khiêm tốn: 할 일을 했을 따름이다 (chỉ làm việc phải làm). Hay đi với 그저, 단지, 다만. Khác với -(으)ㄹ 뿐, 따름 hầu như chỉ đứng ở cuối câu và không đứng ngay sau danh từ; N phải thêm 이다: N일 따름이다.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ","form":"V/A + ㄹ 따름이다","sample":"감사하다 → 감사할 따름이다, 놀랍다 → 놀라울 따름이다"},
+    {"condition":"Thân từ có patchim","form":"V/A + 을 따름이다","sample":"듣다 → 들을 따름이다, 믿다 → 믿을 따름이다"},
+    {"condition":"Quá khứ","form":"V/A + 았/었을 따름이다","sample":"하다 → 했을 따름이다, 돕다 → 도왔을 따름이다"},
+    {"condition":"Danh từ","form":"N + 일 따름이다","sample":"소문 → 소문일 따름이다"}
+   ],"mistakes":[
+    "Gắn thẳng vào danh từ: ❌ 그것은 소문 따름이다. → ✅ 그것은 소문일 따름이다.",
+    "Dùng -는: ❌ 그저 감사하는 따름입니다. → ✅ 그저 감사할 따름입니다."
+   ],"examples":[
+    {"ko":"바쁘신데 이렇게 와 주셔서 감사할 따름입니다.","vi":"Quý vị bận rộn mà vẫn đến, tôi chỉ biết cảm ơn."},
+    {"ko":"천 년 전에 이런 기술이 있었다니 놀라울 따름이다.","vi":"Một nghìn năm trước đã có kỹ thuật như thế này, thật chỉ biết kinh ngạc."},
+    {"ko":"저는 맡은 일을 했을 따름입니다.","vi":"Tôi chỉ làm việc được giao mà thôi."}
+   ]},
+  {"pattern":"V-는 수가 있다","meaning":"Có khi..., cũng có trường hợp... (thường là chuyện không hay)","explanation":"Nói rằng một việc tuy không thường xuyên nhưng thỉnh thoảng vẫn xảy ra, phần lớn là việc không mong muốn. Vì vậy mẫu này hay dùng để cảnh báo, nhắc nhở: -다가는, -(으)면 ... -는 수가 있다. Chỉ đi với động từ, luôn dùng -는, không chia quá khứ hay tương lai trước 수. Phân biệt với -(으)ㄹ 수 있다: -(으)ㄹ 수 있다 nói khả năng, năng lực nói chung; -는 수가 있다 nói “đôi khi lại xảy ra thật đấy”. Dùng nhiều trong lời nói; khi cảnh báo người dưới có thể mang sắc thái đe dọa nhẹ.","rules":[
+    {"condition":"Động từ","form":"V + 는 수가 있다","sample":"깨지다 → 깨지는 수가 있다, 찢어지다 → 찢어지는 수가 있다"},
+    {"condition":"Động từ có patchim ㄹ (bỏ ㄹ)","form":"V + 는 수가 있다","sample":"틀다 → 트는 수가 있다, 졸다 → 조는 수가 있다"}
+   ],"mistakes":[
+    "Dùng để nói năng lực: ❌ 저는 한국어를 하는 수가 있어요. → ✅ 저는 한국어를 할 수 있어요.",
+    "Dùng với tính từ: ❌ 가격이 비싼 수가 있다. → ✅ 가격이 비쌀 수도 있다."
+   ],"examples":[
+    {"ko":"서두르다가는 오히려 실수하는 수가 있다.","vi":"Vội vàng thì có khi lại mắc lỗi."},
+    {"ko":"햇빛을 오래 받으면 그림의 색이 변하는 수가 있어요.","vi":"Để dưới nắng lâu thì có khi màu tranh bị biến đổi."},
+    {"ko":"그렇게 뛰어다니면 넘어지는 수가 있으니까 조심해.","vi":"Chạy nhảy thế là có khi ngã đấy, cẩn thận nhé."}
+   ]}
+ ],
+ "dialogue": {"title":"Phía sau pho tượng Phật","context":"Đức, nhà nghiên cứu ở một bảo tàng Việt Nam, đến thăm phòng bảo tồn của một bảo tàng Hàn Quốc; chuyên viên Ji-u hướng dẫn anh.","speakers":{"A":{"name":"Chuyên viên Ji-u","nameKo":"지우","gender":"female"},"B":{"name":"Nghiên cứu viên Đức","nameKo":"득","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"득 연구원님, 먼 길 오시느라고 고생하셨어요. 이쪽이 보존실이에요.","vi":"Anh Đức, anh đi đường xa vất vả rồi. Đây là phòng bảo tồn ạ."},
+  {"speaker":"B","ko":"천 년 전의 불상을 이렇게 가까이에서 볼 수 있어서 감사할 따름입니다.","vi":"Được ngắm pho tượng Phật nghìn năm tuổi gần thế này, tôi chỉ biết cảm ơn."},
+  {"speaker":"A","ko":"삼 년 전에 발굴한 유물인데, 처음에는 전시는커녕 옮기기도 어려울 만큼 훼손된 상태였어요.","vi":"Đây là hiện vật khai quật ba năm trước, ban đầu hư hại đến mức đừng nói trưng bày, di chuyển cũng khó."},
+  {"speaker":"B","ko":"그런데 이렇게 정교하게 복원하셨군요. 정말 놀라울 따름이에요.","vi":"Vậy mà các chị phục dựng được tinh xảo thế này. Thật chỉ biết kinh ngạc."},
+  {"speaker":"A","ko":"장인들이 애써 주신 덕분이지요. 귀한 문화유산이니만큼 모든 과정을 기록으로 남겼어요.","vi":"Nhờ các nghệ nhân đã dốc sức đấy ạ. Vì là di sản văn hóa quý nên chúng tôi ghi chép lại toàn bộ quá trình."},
+  {"speaker":"B","ko":"혹시 사진을 찍어도 됩니까?","vi":"Tôi chụp ảnh được không ạ?"},
+  {"speaker":"A","ko":"네, 하지만 플래시는 꺼 주세요. 강한 빛을 받으면 색이 변하는 수가 있거든요.","vi":"Được ạ, nhưng anh tắt đèn flash giúp. Gặp ánh sáng mạnh thì có khi màu bị biến đổi."},
+  {"speaker":"B","ko":"알겠습니다. 온도나 습도도 늘 확인하셔야겠네요.","vi":"Tôi hiểu rồi. Chắc nhiệt độ, độ ẩm chị cũng phải kiểm tra thường xuyên."},
+  {"speaker":"A","ko":"그럼요. 전시가 시작되면 쉬기는커녕 밤에도 나와서 확인해요.","vi":"Vâng. Khi triển lãm bắt đầu thì đừng nói nghỉ ngơi, ban đêm chúng tôi cũng phải ra kiểm tra."},
+  {"speaker":"B","ko":"이렇게 힘들게 지켜 오셨으니만큼 저도 베트남에 널리 알리겠습니다.","vi":"Các chị đã vất vả gìn giữ như vậy nên tôi cũng sẽ giới thiệu rộng rãi ở Việt Nam."}
+ ]},
+ "exercises": [
+  {"id":"s6u5-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"잘못된 공사 때문에 석탑은 ___ 오히려 더 훼손되었다.","sentenceVi":"Vì thi công sai, ngọn tháp đá không những không được phục dựng mà còn hư hại thêm.","options":["복원되자마자","복원된 덕분에","복원되기는커녕","복원되도록"],"answer":2,"explanation":"Bác bỏ vế trước và kết quả lại ngược lại (오히려) → -기는커녕: 복원되기는커녕."},
+  {"id":"s6u5-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"세계 유산으로 ___ 보존을 위해 더 노력해야 한다.","sentenceVi":"Vì đã được ghi danh là di sản thế giới nên càng phải nỗ lực bảo tồn hơn.","options":["등재되었으니만큼","등재되기는커녕","등재될까 봐","등재되느라고"],"answer":0,"explanation":"Lý do rõ ràng, vế sau là nghĩa vụ tương xứng (-아/어야 한다) → -았/었으니만큼."},
+  {"id":"s6u5-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"오래된 책은 함부로 만지면 종이가 ___.","sentenceVi":"Sách cổ mà sờ vào tùy tiện thì có khi giấy bị rách.","options":["찢어지기로 했다","찢어지는 수가 있다","찢어진 적이 없다","찢어질 필요가 있다"],"answer":1,"explanation":"Cảnh báo việc không hay đôi khi xảy ra → V-는 수가 있다: 찢어지는 수가 있다."},
+  {"id":"s6u5-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"금속 활자","vi":"chữ rời bằng kim loại"},{"ko":"무형유산","vi":"di sản phi vật thể"},{"ko":"왕릉","vi":"lăng vua"},{"ko":"발굴하다","vi":"khai quật"},{"ko":"계승하다","vi":"kế thừa"}],"explanation":"금속 활자 = chữ rời bằng kim loại; 무형유산 = di sản phi vật thể; 왕릉 = lăng vua; 발굴하다 = khai quật; 계승하다 = kế thừa."},
+  {"id":"s6u5-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"직지는 1377년에 청주의 한 사찰에서 금속 활자로 인쇄한 책이다. 지금까지 남아 있는 금속 활자 책 가운데 가장 오래된 것으로 알려져 있다. 나무에 글을 새기는 목판은 한 가지 책만 찍을 수 있지만, 금속 활자는 글자를 다시 맞추어 다른 책도 찍을 수 있다. 고려 시대에 이런 기술이 있었다는 사실이 놀라울 따름이다. 그런데 이 책의 원본은 지금 프랑스의 한 도서관에 있다. 그래서 한국 사람들은 원본을 직접 만져 보기는커녕 보기도 쉽지 않다. 인류의 소중한 기록이니만큼 어디에 있든지 잘 보존되어야 할 것이다.","passageVi":"Jikji là cuốn sách được in bằng chữ rời kim loại năm 1377 tại một ngôi chùa ở Cheongju. Đây được biết đến là cuốn sách in chữ rời kim loại cổ nhất còn lại đến nay. Mộc bản khắc chữ trên gỗ chỉ in được một cuốn sách, còn chữ rời kim loại có thể xếp lại chữ để in cả sách khác. Việc thời Goryeo đã có kỹ thuật như thế thật chỉ biết kinh ngạc. Thế nhưng bản gốc của cuốn sách hiện nằm ở một thư viện ở Pháp. Vì vậy người Hàn Quốc đừng nói được tự tay chạm vào bản gốc, được nhìn cũng không dễ. Vì là tư liệu quý giá của nhân loại nên dù ở đâu nó cũng phải được bảo tồn tốt.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["직지의 원본은 청주의 사찰에 있다.","직지는 나무에 글을 새겨서 찍은 책이다.","목판 하나로 여러 가지 책을 찍을 수 있다.","금속 활자는 글자를 다시 맞추어 쓸 수 있다."],"answer":3,"explanation":"“금속 활자는 글자를 다시 맞추어 다른 책도 찍을 수 있다.” Bản gốc đang ở Pháp; Jikji in bằng chữ rời kim loại, không phải mộc bản."},
+  {"id":"s6u5-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"김영호 씨는 사십 년째 청자를 만드는 장인이다. 젊었을 때는 돈을 벌기는커녕 재료를 살 돈도 부족했다. 불의 온도가 조금만 달라져도 그릇이 깨지는 수가 있어서 밤을 새우는 날이 많았다. 그래도 그는 일을 그만두지 않았다. 스승의 기술을 계승해야 한다고 믿었기 때문이다. 요즘은 외국인 제자들도 그의 작업실을 찾아온다. 제자들이 존경한다고 말할 때마다 그는 할 일을 했을 따름이라며 웃는다. 그의 소원은 제자들이 자기보다 더 아름다운 청자를 만드는 것이다.","passageVi":"Ông Kim Yeong-ho là nghệ nhân đã làm gốm men ngọc bốn mươi năm nay. Hồi trẻ, đừng nói kiếm được tiền, đến tiền mua nguyên liệu ông cũng thiếu. Chỉ cần nhiệt độ lửa chênh một chút là có khi đồ gốm bị vỡ, nên nhiều đêm ông thức trắng. Dù vậy ông vẫn không bỏ nghề. Vì ông tin rằng mình phải kế thừa kỹ thuật của thầy. Dạo này cả học trò người nước ngoài cũng tìm đến xưởng của ông. Mỗi lần học trò nói rằng họ kính trọng ông, ông lại cười bảo mình chỉ làm việc phải làm mà thôi. Mong ước của ông là học trò làm ra những món gốm men ngọc đẹp hơn cả của ông.","question":"Vì sao ông Kim không bỏ nghề dù khó khăn?","options":["Vì nghề này kiếm được nhiều tiền","Vì muốn nổi tiếng ở nước ngoài","Vì tin rằng phải kế thừa kỹ thuật của thầy","Vì gia đình không cho ông đổi nghề"],"answer":2,"explanation":"“스승의 기술을 계승해야 한다고 믿었기 때문이다” = vì tin rằng phải kế thừa kỹ thuật của thầy. Hồi trẻ ông còn thiếu cả tiền mua nguyên liệu."},
+  {"id":"s6u5-e7","type":"listen-choice","skill":"listening","prompt":"Nghe thông báo và cho biết khách tham quan được yêu cầu làm gì.","audio":"관람객 여러분, 안내 말씀 드립니다. 이곳의 불상은 매우 오래된 유물이니만큼 손으로 만지지 마시고 눈으로만 감상해 주시기 바랍니다.","voice":"female","options":["Không chạm tay, chỉ ngắm bằng mắt","Không nói chuyện trong phòng trưng bày","Gửi túi xách ở cửa vào","Rời khỏi bảo tàng trước giờ đóng cửa"],"answer":0,"explanation":"“손으로 만지지 마시고 눈으로만 감상해 주시기 바랍니다” = đừng chạm tay, chỉ ngắm bằng mắt; lý do là tượng Phật rất cổ (유물이니만큼)."},
+  {"id":"s6u5-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói thấy ngôi chùa thế nào.","audio":"유명한 사찰이라기에 사람이 많을까 봐 걱정했어요. 그런데 복잡하기는커녕 아주 조용해서 웅장한 건물과 석탑을 천천히 볼 수 있었어요.","voice":"male","options":["Đông đúc, ồn ào","Yên tĩnh nên ngắm được thong thả","Đang sửa chữa nên không vào được","Nhỏ và không có gì đáng xem"],"answer":1,"explanation":"“복잡하기는커녕 아주 조용해서 ... 천천히 볼 수 있었어요” = không những không đông mà còn rất yên tĩnh, ngắm được thong thả."},
+  {"id":"s6u5-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"문화유산을 지켜 주신 분들께 그저 감사할 따름입니다.","voice":"female","words":["문화유산을","지켜","주신","분들께","그저","감사할","따름입니다."],"translation":"Tôi chỉ biết cảm ơn những người đã gìn giữ di sản văn hóa.","explanation":"감사할 따름이다 = chỉ biết cảm ơn; 그저 nhấn mạnh “chỉ”. 문화유산을 지켜 주신 bổ nghĩa cho 분들."},
+  {"id":"s6u5-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"발굴한 유물을 급하게 옮기면 깨지는 수가 있습니다.","voice":"male","words":["발굴한","유물을","급하게","옮기면","깨지는","수가","있습니다."],"translation":"Di chuyển hiện vật khai quật được một cách vội vàng thì có khi bị vỡ.","explanation":"Điều kiện 옮기면 + cảnh báo 깨지는 수가 있습니다 (có khi bị vỡ)."}
+ ]
+}

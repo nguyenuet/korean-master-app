@@ -3,7 +3,7 @@ import { LogOut, RefreshCw, X } from 'lucide-react';
 import { progressStore, useProgress } from '../services/progress';
 
 const FIELD =
-  'mt-1.5 h-12 w-full rounded-xl border border-line bg-white px-4 text-base outline-none transition-colors focus:border-brand-500 focus:ring-2 focus:ring-brand-100';
+  'mt-1.5 h-12 w-full rounded-2xl border border-line bg-white px-4 text-base outline-none transition-colors focus:border-ink';
 
 export function SyncModal({ onClose }: { onClose: () => void }) {
   const { progress, sync } = useProgress();
@@ -34,24 +34,24 @@ export function SyncModal({ onClose }: { onClose: () => void }) {
         role="dialog"
         aria-modal="true"
         aria-labelledby="sync-title"
-        className="max-h-full w-full animate-pop overflow-y-auto rounded-t-3xl bg-white p-6 sm:max-w-md sm:rounded-3xl sm:p-8"
+        className="max-h-full w-full animate-pop overflow-y-auto rounded-t-[28px] bg-white p-6 shadow-pop sm:max-w-md sm:rounded-[28px] sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3">
-          <h2 id="sync-title" className="text-xl font-bold tracking-tight">
+          <h2 id="sync-title" className="text-2xl font-extrabold tracking-tight">
             Đồng bộ tiến độ
           </h2>
           <button
             onClick={onClose}
             aria-label="Đóng"
-            className="-mr-2 -mt-2 grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-brand-50"
+            className="-mr-2 -mt-2 grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-ink/5"
           >
             <X className="h-5 w-5" />
           </button>
         </div>
 
         {progress.username ? (
-          <div className="mt-3 flex items-center justify-between gap-3 rounded-xl bg-brand-50 py-3 pl-4 pr-2">
+          <div className="mt-3 flex items-center justify-between gap-3 rounded-2xl bg-canvas py-3 pl-4 pr-2">
             <div className="min-w-0 text-sm">
               <div className="truncate font-semibold">{progress.username}</div>
               <div className="text-ink-mute">
@@ -67,7 +67,7 @@ export function SyncModal({ onClose }: { onClose: () => void }) {
                 onClick={() => void progressStore.syncNow()}
                 title="Đồng bộ ngay"
                 aria-label="Đồng bộ ngay"
-                className="grid h-11 w-11 place-items-center rounded-full text-brand-700 hover:bg-white"
+                className="grid h-11 w-11 place-items-center rounded-full text-ink-soft hover:bg-white"
               >
                 <RefreshCw className={`h-5 w-5 ${sync.status === 'syncing' ? 'animate-spin' : ''}`} />
               </button>
@@ -76,7 +76,7 @@ export function SyncModal({ onClose }: { onClose: () => void }) {
                 onClick={() => progressStore.logout()}
                 title="Thoát tài khoản trên máy này"
                 aria-label="Thoát tài khoản trên máy này"
-                className="grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-white hover:text-rose-700"
+                className="grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-white hover:text-bad"
               >
                 <LogOut className="h-5 w-5" />
               </button>
@@ -118,12 +118,12 @@ export function SyncModal({ onClose }: { onClose: () => void }) {
           </label>
 
           {feedback && (
-            <p role="status" className={`text-sm font-medium ${feedback.ok ? 'text-brand-700' : 'text-rose-700'}`}>
+            <p role="status" className={`text-sm font-medium ${feedback.ok ? 'text-good' : 'text-bad'}`}>
               {feedback.text}
             </p>
           )}
 
-          <button type="submit" disabled={busy || pin.length !== 4 || username.trim().length < 2} className="btn-primary w-full">
+          <button type="submit" disabled={busy || pin.length !== 4 || username.trim().length < 2} className="btn-primary min-h-[52px] w-full text-base">
             {busy ? (
               <RefreshCw className="h-4 w-4 animate-spin" />
             ) : progress.username ? (

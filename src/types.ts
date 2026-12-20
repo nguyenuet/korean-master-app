@@ -125,7 +125,7 @@ export type Exercise =
 
 export interface Unit {
   id: string; // e.g. "s1-u1"
-  level: number; // 1..4
+  level: number; // 1..6
   number: number; // unit number inside level
   title: string; // Vietnamese title
   titleKo: string;

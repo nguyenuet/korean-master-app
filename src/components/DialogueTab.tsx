@@ -8,63 +8,70 @@ export function DialogueTab({ dialogue, unitId }: { dialogue: Dialogue; unitId: 
   const [showVi, setShowVi] = useState(true);
   const audio = useAudioState();
 
-  const seqIds = dialogue.lines.map((_, i) => `dlg:${unitId}:${i}`);
-  const isPlayingAll = audio.playingId !== null && seqIds.includes(audio.playingId);
+  const ids = dialogue.lines.map((_, i) => `dlg:${unitId}:${i}`);
+  const at = audio.playingId ? ids.indexOf(audio.playingId) : -1;
+  const playing = at >= 0;
 
   const playAll = () => {
-    if (isPlayingAll) {
-      AudioService.stop();
-      return;
-    }
+    if (playing) return AudioService.stop();
     void AudioService.playSequence(
-      dialogue.lines.map((l, i) => ({
-        text: l.ko,
-        voice: dialogue.speakers[l.speaker].gender,
-        id: `dlg:${unitId}:${i}`,
-      })),
+      dialogue.lines.map((l, i) => ({ text: l.ko, voice: dialogue.speakers[l.speaker].gender, id: ids[i] })),
     );
   };
 
   return (
     <div>
-      <h2 className="text-xl font-bold tracking-tight">{dialogue.title}</h2>
-      <p className="mt-1 text-base text-ink-soft">{dialogue.context}</p>
+      <h2 className="text-2xl font-extrabold tracking-tight">{dialogue.title}</h2>
+      <p className="mt-1.5 max-w-[68ch] text-base leading-relaxed text-ink-soft">{dialogue.context}</p>
 
-      <div className="mt-4 flex flex-wrap items-center gap-2.5">
+      {/* Player: stays in reach while the conversation scrolls */}
+      <div className="sticky top-[7.5rem] z-[5] -mx-4 mt-4 bg-white px-4 py-2 sm:mx-0 sm:px-0">
+        <div className="flex items-center gap-3 rounded-full border border-line bg-white p-1.5 pr-5 shadow-lift sm:gap-5">
         <button onClick={playAll} className="btn-primary">
-          {isPlayingAll ? <Square className="h-4 w-4 fill-current" /> : <Play className="h-4 w-4 fill-current" />}
-          {isPlayingAll ? 'Dừng' : 'Nghe cả bài'}
+          {playing ? <Square className="h-4 w-4 fill-current" /> : <Play className="h-4 w-4 fill-current" />}
+          {playing ? 'Dừng' : 'Nghe cả bài'}
         </button>
-        <button onClick={() => setShowVi((s) => !s)} className="btn-quiet">
-          {showVi ? 'Ẩn tiếng Việt' : 'Hiện tiếng Việt'}
+        <div className="flex h-1.5 min-w-0 flex-1 gap-1" aria-hidden="true">
+          {ids.map((id, i) => (
+            <span key={id} className={`flex-1 rounded-full transition-colors ${playing && i <= at ? 'bg-accent' : 'bg-ink/10'}`} />
+          ))}
+        </div>
+        <button onClick={() => setShowVi((s) => !s)} className="min-h-[44px] whitespace-nowrap text-[15px] font-semibold text-ink-soft hover:text-ink">
+          {showVi ? 'Ẩn dịch' : 'Hiện dịch'}
         </button>
+        </div>
       </div>
 
-      <ol className="mt-7 space-y-5">
+      <ol className="mt-8 space-y-6">
         {dialogue.lines.map((line, i) => {
           const isA = line.speaker === 'A';
           const sp = dialogue.speakers[line.speaker];
-          const lineId = `dlg:${unitId}:${i}`;
-          const active = audio.playingId === lineId;
-          const sameAsPrev = i > 0 && dialogue.lines[i - 1].speaker === line.speaker;
-
+          const active = audio.playingId === ids[i];
           return (
-            <li key={i} className={`flex flex-col ${isA ? 'items-start' : 'items-end'}`}>
-              {!sameAsPrev && (
-                <div className="mb-1.5 px-1 text-sm text-ink-mute">
-                  <span className="font-medium text-ink-soft">{sp.name}</span> <span className="font-ko">{sp.nameKo}</span>
-                </div>
-              )}
-              <div
-                className={`flex max-w-[92%] items-start gap-2 rounded-2xl border py-3 pl-4 pr-2 transition-colors sm:max-w-[80%] ${
-                  isA ? 'rounded-tl-md bg-white' : 'rounded-tr-md bg-brand-100/70'
-                } ${active ? 'border-brand-500' : isA ? 'border-line' : 'border-brand-100'}`}
+            <li key={i} className={`flex gap-3 ${isA ? '' : 'flex-row-reverse'}`}>
+              <span
+                aria-hidden="true"
+                className={`mt-7 grid h-11 w-11 shrink-0 place-items-center rounded-full font-ko text-lg font-bold ${
+                  isA ? 'bg-ink text-white' : 'bg-accent-soft text-accent-text'
+                }`}
               >
-                <div className="min-w-0 py-0.5">
-                  <p className="font-ko text-lg font-medium leading-snug">{line.ko}</p>
-                  {showVi && <p className="mt-1 text-sm text-ink-soft">{line.vi}</p>}
+                {sp.nameKo[0]}
+              </span>
+              <div className={`flex min-w-0 max-w-[85%] flex-col sm:max-w-[75%] ${isA ? 'items-start' : 'items-end'}`}>
+                <p className="mb-1 px-1 text-sm text-ink-mute">
+                  <span className="font-semibold text-ink-soft">{sp.name}</span> <span className="font-ko">{sp.nameKo}</span>
+                </p>
+                <div
+                  className={`flex items-start gap-1 rounded-3xl py-3 pl-5 pr-2 ring-2 transition-shadow ${
+                    isA ? 'rounded-tl-lg bg-canvas' : 'rounded-tr-lg bg-accent-soft'
+                  } ${active ? 'ring-accent' : 'ring-transparent'}`}
+                >
+                  <div className="min-w-0 py-1">
+                    <p className="font-ko text-lg font-medium leading-snug">{line.ko}</p>
+                    {showVi && <p className="mt-1 text-[15px] leading-relaxed text-ink-mute">{line.vi}</p>}
+                  </div>
+                  <SpeakButton text={line.ko} id={ids[i]} voice={sp.gender} size="sm" />
                 </div>
-                <SpeakButton text={line.ko} id={lineId} voice={sp.gender} size="sm" />
               </div>
             </li>
           );

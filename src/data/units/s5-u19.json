@@ -1,0 +1,90 @@
+{
+ "vocab": [
+  {"ko":"여론","vi":"dư luận","roman":"yeoron","note":"여론 = dư luận.","example":"정책을 정할 때는 여론을 살펴야 한다.","exampleVi":"Khi quyết định chính sách cần xem xét dư luận."},
+  {"ko":"여론 조사","vi":"thăm dò dư luận","roman":"yeoron josa","note":"조사 = điều tra.","example":"신문사가 교육 제도에 대한 여론 조사를 실시했다.","exampleVi":"Tòa báo đã tiến hành thăm dò dư luận về chế độ giáo dục."},
+  {"ko":"설문 조사","vi":"khảo sát bằng bảng hỏi","roman":"seolmun josa","note":"Cụm: 설문 조사를 하다/실시하다, 설문 조사에 응하다.","example":"학생들을 대상으로 설문 조사를 했다.","exampleVi":"Chúng tôi đã khảo sát bằng bảng hỏi với đối tượng là học sinh."},
+  {"ko":"응답자","vi":"người trả lời (khảo sát)","roman":"eungdapja","note":"응답 = ứng đáp; phát âm [응답짜].","example":"응답자의 절반이 만족한다고 대답했다.","exampleVi":"Một nửa số người trả lời nói rằng họ hài lòng."},
+  {"ko":"조사 대상","vi":"đối tượng khảo sát","roman":"josa daesang","note":"대상 = đối tượng. N을/를 대상으로 = với đối tượng là N.","example":"이번 조사 대상은 서울에 사는 직장인이다.","exampleVi":"Đối tượng khảo sát lần này là người đi làm sống ở Seoul."},
+  {"ko":"표본","vi":"mẫu (thống kê)","roman":"pyobon","note":"표본 = tiêu bản.","example":"표본이 작으면 결과를 믿기 어렵다.","exampleVi":"Nếu mẫu nhỏ thì khó tin vào kết quả."},
+  {"ko":"통계","vi":"thống kê, số liệu thống kê","roman":"tonggye","note":"통계 = thống kê.","example":"이 통계는 해마다 새로 발표된다.","exampleVi":"Số liệu thống kê này được công bố mới hằng năm."},
+  {"ko":"수치","vi":"con số, trị số","roman":"suchi","note":"수 = số, 치 = trị.","example":"보고서에는 정확한 수치를 써야 한다.","exampleVi":"Trong báo cáo phải ghi con số chính xác."},
+  {"ko":"연령대","vi":"nhóm tuổi, độ tuổi","roman":"yeollyeongdae","note":"연령 = niên linh (tuổi); phát âm [열령대]. 연령대별 = theo từng nhóm tuổi.","example":"연령대에 따라 좋아하는 방송이 다르다.","exampleVi":"Chương trình yêu thích khác nhau tùy độ tuổi."},
+  {"ko":"과반수","vi":"quá bán, hơn một nửa","roman":"gwabansu","note":"과반수 = quá bán số; đã có nghĩa “quá” nên không cần thêm 이상.","example":"회원의 과반수가 찬성했다.","exampleVi":"Quá bán số hội viên đã tán thành."},
+  {"ko":"격차","vi":"khoảng cách, độ chênh lệch","roman":"gyeokcha","note":"Cụm: 격차가 크다, 격차를 줄이다, 소득 격차.","example":"도시와 농촌의 소득 격차를 줄여야 한다.","exampleVi":"Cần thu hẹp khoảng cách thu nhập giữa thành thị và nông thôn."},
+  {"ko":"추이","vi":"diễn biến, chiều hướng thay đổi","roman":"chui","note":"Cụm: 추이를 지켜보다, 추이를 살펴보다.","example":"당분간 물가의 추이를 지켜보기로 했다.","exampleVi":"Chúng tôi quyết định theo dõi diễn biến giá cả một thời gian."},
+  {"ko":"신뢰도","vi":"độ tin cậy","roman":"silloedo","note":"도 = độ; phát âm [실뢰도].","example":"질문이 애매하면 조사의 신뢰도가 떨어진다.","exampleVi":"Nếu câu hỏi mơ hồ thì độ tin cậy của khảo sát giảm đi."},
+  {"ko":"차지하다","vi":"chiếm, chiếm giữ","roman":"chajihada","note":"Cụm: 절반을 차지하다, 1위를 차지하다.","example":"이십 대가 전체 응답자의 절반을 차지했다.","exampleVi":"Nhóm hai mươi mấy tuổi chiếm một nửa tổng số người trả lời."},
+  {"ko":"상승하다","vi":"tăng lên, đi lên","roman":"sangseunghada","note":"상승 = thượng thăng. Trang trọng hơn 오르다.","example":"기온이 빠르게 상승하고 있다.","exampleVi":"Nhiệt độ đang tăng nhanh."},
+  {"ko":"하락하다","vi":"giảm xuống, sụt","roman":"harakada","note":"하락 = hạ lạc; phát âm [하라카다]. Trái nghĩa: 상승하다.","example":"집값이 조금씩 하락하고 있다.","exampleVi":"Giá nhà đang giảm dần."},
+  {"ko":"급증하다","vi":"tăng vọt","roman":"geupjeunghada","note":"급 = cấp (gấp), 증 = tăng; phát âm [급쯩하다]. Trái nghĩa: 급감하다.","example":"온라인 주문이 급증했다.","exampleVi":"Đơn hàng trực tuyến đã tăng vọt."},
+  {"ko":"웃돌다","vi":"vượt, cao hơn (một mức)","roman":"utdolda","note":"Phát âm [욷똘다]. Trái nghĩa: 밑돌다 (thấp hơn mức).","example":"신청자가 예상을 크게 웃돌았다.","exampleVi":"Số người đăng ký vượt xa dự kiến."},
+  {"ko":"반영하다","vi":"phản ánh","roman":"banyeonghada","note":"반영 = phản ánh.","example":"이 결과는 시민들의 의견을 잘 반영하고 있다.","exampleVi":"Kết quả này phản ánh đúng ý kiến người dân."},
+  {"ko":"분석하다","vi":"phân tích","roman":"bunseokada","note":"분석 = phân tích; phát âm [분서카다].","example":"자료를 분석하는 데 한 달이 걸렸다.","exampleVi":"Mất một tháng để phân tích tài liệu."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄴ/는 한편","meaning":"Một mặt..., mặt khác (đồng thời) cũng...","explanation":"Diễn tả bên cạnh việc này còn có một việc khác diễn ra song song. Thường gặp nhất là một chủ thể (chính phủ, công ty, cơ quan) cùng lúc làm hai việc bổ sung cho nhau. Đây là văn phong trang trọng của báo chí, báo cáo; khi trò chuyện thì dùng -(으)면서. Thì được chia ở vế sau, trước 한편 không gắn -았/었-. Khác với -(으)ㄴ/는 반면(에) và -는 데 반해 nhấn vào sự đối lập, -는 한편 chủ yếu là “thêm vào”. Đứng riêng ở đầu câu, 한편 nghĩa là “mặt khác, trong khi đó”, dùng để chuyển sang ý khác.","rules":[
+    {"condition":"Động từ; 있다/없다","form":"V + 는 한편","sample":"조사하다 → 조사하는 한편, 늘리다 → 늘리는 한편, 만들다 → 만드는 한편"},
+    {"condition":"Tính từ","form":"A + (으)ㄴ 한편","sample":"기쁘다 → 기쁜 한편"}
+   ],"mistakes":[
+    "Gắn quá khứ trước 한편: ❌ 자료를 모았는 한편 전문가를 만났다. → ✅ 자료를 모으는 한편 전문가를 만났다.",
+    "Dùng để so sánh hai người, hai vật trái ngược: ❌ 형은 키가 큰 한편 동생은 작다. → ✅ 형은 키가 큰 데 반해 동생은 작다.",
+    "Dùng cho việc thường ngày khi trò chuyện: ❌ 밥을 먹는 한편 텔레비전을 봐요. → ✅ 밥을 먹으면서 텔레비전을 봐요."
+   ],"examples":[
+    {"ko":"정부는 원인을 조사하는 한편 피해자를 돕고 있다.","vi":"Chính phủ một mặt điều tra nguyên nhân, mặt khác đang giúp đỡ người bị hại."},
+    {"ko":"회사는 비용을 줄이는 한편 새로운 시장을 찾고 있다.","vi":"Công ty vừa cắt giảm chi phí, vừa tìm kiếm thị trường mới."},
+    {"ko":"졸업을 하게 되어 기쁜 한편 걱정도 된다.","vi":"Được tốt nghiệp, tôi vui nhưng đồng thời cũng lo."}
+   ]},
+  {"pattern":"V/A-(으)ㄴ/는 것으로 나타나다","meaning":"(Kết quả) cho thấy là...","explanation":"Dùng để nêu kết quả của một cuộc khảo sát, nghiên cứu, thống kê một cách khách quan. Đây là mẫu tiêu biểu của tin tức và bài viết mô tả biểu đồ trong TOPIK; thường mở đầu bằng 조사 결과. Câu hầu như luôn kết thúc ở quá khứ: 나타났다. Thì của nội dung được chia ở định ngữ trước 것. Không dùng cho việc người nói trực tiếp trải qua. Cùng kiểu còn có -는 것으로 조사되다, 밝혀지다; nếu là dự đoán thì đổi thành -(으)ㄹ 것으로 보이다.","rules":[
+    {"condition":"Động từ hiện tại; 있다/없다","form":"V + 는 것으로 나타나다","sample":"늘다 → 느는 것으로 나타났다, 없다 → 없는 것으로 나타났다"},
+    {"condition":"Động từ quá khứ","form":"V + (으)ㄴ 것으로 나타나다","sample":"증가하다 → 증가한 것으로 나타났다"},
+    {"condition":"Tính từ","form":"A + (으)ㄴ 것으로 나타나다","sample":"높다 → 높은 것으로 나타났다"},
+    {"condition":"Danh từ","form":"N + 인 것으로 나타나다","sample":"원인 → 원인인 것으로 나타났다"}
+   ],"mistakes":[
+    "Dùng sai tiểu từ: ❌ 가격이 상승한 것을 나타났다. → ✅ 가격이 상승한 것으로 나타났다.",
+    "Dùng cho chuyện của bản thân: ❌ 저는 어제 늦게 잔 것으로 나타났어요. → ✅ 저는 어제 늦게 잤어요.",
+    "Lấy người khảo sát làm chủ ngữ của 나타나다: ❌ 연구팀은 잠이 부족한 것으로 나타났다고 조사했다. → ✅ 연구팀의 조사 결과 잠이 부족한 것으로 나타났다."
+   ],"examples":[
+    {"ko":"조사 결과 직장인의 과반수가 야근을 하는 것으로 나타났다.","vi":"Kết quả khảo sát cho thấy quá bán người đi làm phải làm thêm giờ."},
+    {"ko":"지난해보다 물가가 상승한 것으로 나타났습니다.","vi":"Số liệu cho thấy giá cả đã tăng so với năm ngoái."},
+    {"ko":"연령대가 높을수록 신문을 자주 읽는 것으로 나타났다.","vi":"Kết quả cho thấy tuổi càng cao thì càng hay đọc báo."}
+   ]},
+  {"pattern":"V/A-(으)므로","meaning":"Vì..., do...","explanation":"Nêu lý do, căn cứ một cách trang trọng, lập luận chặt chẽ. Chủ yếu dùng trong văn viết: luận văn, thông báo, hợp đồng, bài phát biểu; hầu như không dùng khi nói chuyện thân mật. Trước nó có thể gắn -았/었- và -겠-. Trong thông báo chính thức, vế sau có thể là lời yêu cầu như -(으)시기 바랍니다. So với -기에 (cũng là văn viết), -(으)므로 thiên về căn cứ khách quan và cho phép lời yêu cầu ở vế sau. Đừng nhầm với -(으)ㅁ으로(써) nghĩa là “bằng cách”. Từ 그러므로 (do đó) ở đầu câu cũng từ mẫu này.","rules":[
+    {"condition":"Không có patchim hoặc có patchim ㄹ (giữ ㄹ)","form":"V/A + 므로","sample":"중요하다 → 중요하므로, 만들다 → 만들므로"},
+    {"condition":"Có patchim","form":"V/A + 으므로","sample":"많다 → 많으므로, 없다 → 없으므로; bất quy tắc ㅂ: 덥다 → 더우므로"},
+    {"condition":"Quá khứ","form":"V/A + 았/었으므로","sample":"급증하다 → 급증했으므로"},
+    {"condition":"Danh từ","form":"N + (이)므로","sample":"휴일 → 휴일이므로, 자료 → 자료이므로"}
+   ],"mistakes":[
+    "Dùng khi nói với bạn bè: ❌ 배고프므로 밥 먹자. → ✅ 배고프니까 밥 먹자.",
+    "Nhầm với -(으)ㅁ으로써: ❌ 매일 운동하므로써 건강해졌다. → ✅ 매일 운동함으로써 건강해졌다.",
+    "Dùng 므로 sau patchim: ❌ 자료가 많므로 → ✅ 자료가 많으므로."
+   ],"examples":[
+    {"ko":"표본이 작으므로 결과를 그대로 믿기는 어렵다.","vi":"Vì mẫu nhỏ nên khó tin hoàn toàn vào kết quả."},
+    {"ko":"내일은 휴일이므로 도서관을 열지 않습니다.","vi":"Do ngày mai là ngày nghỉ nên thư viện không mở cửa."},
+    {"ko":"자리가 많지 않으므로 미리 신청하시기 바랍니다.","vi":"Do chỗ có hạn, kính mong quý vị đăng ký trước."}
+   ]}
+ ],
+ "dialogue": {"title":"Trước giờ lên báo","context":"Trong tòa soạn, trưởng ban Sang-hun kiểm tra bài viết về kết quả thăm dò dư luận của phóng viên Phương.","speakers":{"A":{"name":"Trưởng ban Sang-hun","nameKo":"상훈","gender":"male"},"B":{"name":"Phóng viên Phương","nameKo":"프엉","gender":"female"}},"lines":[
+  {"speaker":"A","ko":"프엉 기자, 버스 요금에 대한 여론 조사 결과가 나왔지요?","vi":"Phương này, có kết quả thăm dò dư luận về giá vé xe buýt rồi chứ?"},
+  {"speaker":"B","ko":"네. 응답자의 과반수가 요금을 올리는 데 반대하는 것으로 나타났습니다.","vi":"Vâng. Kết quả cho thấy quá bán người trả lời phản đối việc tăng giá vé."},
+  {"speaker":"A","ko":"연령대에 따라 차이가 있습니까?","vi":"Có khác biệt theo độ tuổi không?"},
+  {"speaker":"B","ko":"이십 대에서는 반대가 많은 데 반해 육십 대 이상에서는 찬성과 반대가 비슷합니다.","vi":"Ở nhóm hai mươi mấy tuổi thì phản đối nhiều, trong khi từ sáu mươi trở lên thì tán thành và phản đối ngang nhau."},
+  {"speaker":"A","ko":"조사 대상은 몇 명이었나요? 표본이 작으면 신뢰도가 떨어지므로 기사에 꼭 밝혀야 합니다.","vi":"Đối tượng khảo sát là bao nhiêu người? Mẫu nhỏ thì độ tin cậy giảm, nên nhất thiết phải nêu rõ trong bài."},
+  {"speaker":"B","ko":"전국의 성인 천 명입니다. 조사 기간과 방법도 표 아래에 적어 두었습니다.","vi":"Một nghìn người trưởng thành trên cả nước ạ. Thời gian và phương pháp khảo sát em cũng đã ghi dưới bảng."},
+  {"speaker":"A","ko":"좋습니다. 그럼 그래프는 어떻게 할 계획이에요?","vi":"Tốt. Vậy biểu đồ cô định làm thế nào?"},
+  {"speaker":"B","ko":"최근 오 년 동안의 추이를 그래프로 보여 주는 한편 시민들의 목소리도 함께 실으려고 합니다.","vi":"Em định vừa dùng biểu đồ để cho thấy diễn biến trong năm năm gần đây, vừa đăng kèm tiếng nói của người dân."},
+  {"speaker":"A","ko":"그런데 제목의 “시민 대부분”이라는 표현은 빼세요. 반대가 52퍼센트인데 그렇게 쓰면 여론을 잘못 반영하게 됩니다.","vi":"Nhưng cô bỏ cụm “hầu hết người dân” trong tiêu đề đi. Phản đối là 52 phần trăm mà viết vậy thì sẽ phản ánh sai dư luận."},
+  {"speaker":"B","ko":"알겠습니다. 수치를 그대로 쓰고 제목도 다시 고치겠습니다.","vi":"Em hiểu rồi ạ. Em sẽ ghi đúng con số và sửa lại cả tiêu đề."}
+ ]},
+ "exercises": [
+  {"id":"s5u19-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"조사 결과 직장인 열 명 중 네 명이 아침을 먹지 ___.","sentenceVi":"Kết quả khảo sát cho thấy cứ mười người đi làm thì có bốn người không ăn sáng.","options":["않을 뻔했다","않으려던 참이다","않는 것으로 나타났다","않을 지경이었다"],"answer":2,"explanation":"Nêu kết quả khảo sát một cách khách quan (조사 결과) → -는 것으로 나타났다."},
+  {"id":"s5u19-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"시에서는 통계 자료를 ___ 시민들의 의견도 직접 듣고 있다.","sentenceVi":"Thành phố một mặt phân tích số liệu thống kê, mặt khác cũng trực tiếp lắng nghe ý kiến người dân.","options":["분석하는 한편","분석할까 봐","분석하는 바람에","분석하려던"],"answer":0,"explanation":"Một chủ thể làm song song hai việc bổ sung cho nhau → -는 한편."},
+  {"id":"s5u19-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"응답 내용은 연구에만 ___ 솔직하게 답해 주시기 바랍니다.","sentenceVi":"Nội dung trả lời chỉ được dùng cho nghiên cứu, do đó kính mong quý vị trả lời thành thật.","options":["사용되느라고","사용되려면","사용될까 봐","사용되므로"],"answer":3,"explanation":"Nêu lý do trang trọng trong thông báo, vế sau là lời yêu cầu (-기 바랍니다) → -(으)므로."},
+  {"id":"s5u19-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"절반을 차지하다","vi":"chiếm một nửa"},{"ko":"예상을 웃돌다","vi":"vượt dự kiến"},{"ko":"격차를 줄이다","vi":"thu hẹp khoảng cách"},{"ko":"추이를 지켜보다","vi":"theo dõi diễn biến"},{"ko":"여론을 반영하다","vi":"phản ánh dư luận"}],"explanation":"절반을 차지하다 = chiếm một nửa, 예상을 웃돌다 = vượt dự kiến, 격차를 줄이다 = thu hẹp khoảng cách, 추이를 지켜보다 = theo dõi diễn biến, 여론을 반영하다 = phản ánh dư luận."},
+  {"id":"s5u19-e5","type":"reading","skill":"reading","prompt":"Đọc bài báo của một tờ báo sinh viên và trả lời câu hỏi.","passage":"우리 대학교 신문사는 재학생 오백 명을 대상으로 독서 습관에 대한 설문 조사를 했다. 조사 결과 한 달에 책을 한 권 이상 읽는 학생이 과반수를 차지했다. 그런데 종이책보다 전자책을 더 자주 읽는 학생이 많은 것으로 나타났다. 책을 읽지 않는 이유로는 시간이 부족하다는 대답이 가장 많았다. 도서관 이용 방법을 잘 모른다는 학생도 적지 않았다. 이에 따라 도서관은 이용 시간을 늘리는 한편 신입생을 위한 안내 행사를 열기로 했다. 신문사는 내년에도 같은 조사를 해서 추이를 살펴볼 계획이다.","passageVi":"Tòa báo trường ta đã khảo sát về thói quen đọc sách với đối tượng là năm trăm sinh viên đang theo học. Kết quả, số sinh viên mỗi tháng đọc từ một cuốn trở lên chiếm quá bán. Tuy nhiên, kết quả cho thấy nhiều sinh viên đọc sách điện tử thường xuyên hơn sách giấy. Về lý do không đọc sách, câu trả lời nhiều nhất là thiếu thời gian. Số sinh viên nói không rõ cách sử dụng thư viện cũng không ít. Theo đó, thư viện quyết định một mặt kéo dài giờ phục vụ, mặt khác tổ chức buổi hướng dẫn cho sinh viên mới. Tòa báo dự định sang năm cũng làm khảo sát tương tự để xem diễn biến.","question":"Sau khảo sát, thư viện quyết định làm gì?","options":["Chỉ mua thêm sách giấy","Kéo dài giờ phục vụ và mở buổi hướng dẫn cho sinh viên mới","Thu phí sinh viên không đọc sách","Giảm giờ phục vụ để tiết kiệm chi phí"],"answer":1,"explanation":"“도서관은 이용 시간을 늘리는 한편 신입생을 위한 안내 행사를 열기로 했다” = vừa kéo dài giờ phục vụ, vừa tổ chức buổi hướng dẫn cho sinh viên mới."},
+  {"id":"s5u19-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"통계는 늘 정확한 사실처럼 보인다. 하지만 같은 수치도 보여 주는 방법에 따라 전혀 다른 느낌을 준다. 예를 들어 찬성 비율이 40퍼센트에서 44퍼센트로 올랐을 때 “조금 상승했다”고 쓸 수도 있고 “크게 상승했다”고 쓸 수도 있다. 그래프를 그리는 방법에 따라 작은 격차가 커 보이기도 한다. 질문의 표현이 대답에 영향을 주는 경우도 있다. 그러므로 독자는 결과만 보지 말고 누가, 언제, 누구를 대상으로 조사했는지 확인해야 한다. 표본이 너무 작으면 전체의 의견을 반영한다고 보기 어렵기 때문이다. 숫자를 한 번 더 살펴보는 태도가 필요하다.","passageVi":"Thống kê lúc nào trông cũng như sự thật chính xác. Nhưng cùng một con số, tùy cách trình bày mà cho cảm giác hoàn toàn khác. Chẳng hạn khi tỉ lệ tán thành tăng từ 40 lên 44 phần trăm, có thể viết là “tăng nhẹ” mà cũng có thể viết là “tăng mạnh”. Tùy cách vẽ biểu đồ mà chênh lệch nhỏ trông lại thành lớn. Cũng có khi cách diễn đạt câu hỏi ảnh hưởng đến câu trả lời. Do đó người đọc không nên chỉ xem kết quả mà phải kiểm tra ai khảo sát, khi nào, với đối tượng nào. Bởi nếu mẫu quá nhỏ thì khó coi là phản ánh ý kiến của toàn thể. Cần có thái độ xem kỹ con số thêm một lần nữa.","question":"Người viết muốn nói điều gì nhất?","options":["Không nên dùng biểu đồ trong bài báo","Thống kê lúc nào cũng sai nên không cần đọc","Khảo sát càng ít người thì càng chính xác","Cần xem cả cách khảo sát chứ không chỉ kết quả"],"answer":3,"explanation":"“결과만 보지 말고 누가, 언제, 누구를 대상으로 조사했는지 확인해야 한다” = đừng chỉ xem kết quả mà phải kiểm tra cả việc khảo sát được thực hiện thế nào."},
+  {"id":"s5u19-e7","type":"listen-choice","skill":"listening","prompt":"Nghe bản tin và chọn ý đúng.","audio":"지난달 청년 취업률이 조금 상승한 것으로 나타났습니다. 그러나 대도시와 지방의 격차는 여전히 큽니다. 전문가들은 추이를 더 지켜봐야 한다고 말합니다.","voice":"female","options":["Tỉ lệ có việc làm của thanh niên tăng nhẹ.","Khoảng cách giữa đô thị lớn và địa phương đã hết.","Các chuyên gia cho rằng không cần theo dõi thêm.","Tỉ lệ có việc làm của thanh niên sụt mạnh."],"answer":0,"explanation":"“청년 취업률이 조금 상승한 것으로 나타났습니다” = tỉ lệ có việc làm của thanh niên tăng nhẹ; chênh lệch vẫn lớn và cần theo dõi thêm."},
+  {"id":"s5u19-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao kết quả khảo sát khó coi là ý kiến của toàn thể người dân.","audio":"이번 조사는 응답자가 서른 명밖에 되지 않고 대부분 이십 대였습니다. 표본이 작고 연령대도 다양하지 않으므로 전체 시민의 의견으로 보기는 어렵습니다.","voice":"male","options":["Vì câu hỏi quá dài","Vì khảo sát đã làm từ lâu","Vì mẫu nhỏ và hầu hết cùng một độ tuổi","Vì nhiều người trả lời không thành thật"],"answer":2,"explanation":"“표본이 작고 연령대도 다양하지 않으므로” = vì mẫu nhỏ và độ tuổi không đa dạng (chỉ ba mươi người, hầu hết hai mươi mấy tuổi)."},
+  {"id":"s5u19-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"신청자가 급증했으므로 접수를 하루 일찍 마감합니다.","voice":"female","words":["신청자가","급증했으므로","접수를","하루","일찍","마감합니다."],"translation":"Do số người đăng ký tăng vọt, chúng tôi kết thúc tiếp nhận sớm một ngày.","explanation":"급증하다 + -았/었으므로 nêu lý do trang trọng; 하루 일찍 = sớm một ngày, đứng trước động từ."},
+  {"id":"s5u19-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"올해 쌀값이 작년보다 하락한 것으로 나타났습니다.","voice":"male","words":["올해","쌀값이","작년보다","하락한","것으로","나타났습니다."],"translation":"Số liệu cho thấy giá gạo năm nay giảm so với năm ngoái.","explanation":"하락하다 (quá khứ) → 하락한 것으로 나타났습니다."}
+ ]
+}

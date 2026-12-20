@@ -1,46 +1,62 @@
 import { useEffect, useState } from 'react';
-import { Cloud, Flame, LoaderCircle } from 'lucide-react';
-import { hasUnit, loadUnit } from './data/curriculum';
-import { Dashboard } from './components/Dashboard';
-import { UnitView } from './components/UnitView';
+import { LoaderCircle } from 'lucide-react';
+import { LEVELS, hasUnit, loadUnit } from './data/curriculum';
+import { Home } from './components/Home';
+import { LevelPage } from './components/LevelPage';
+import { SearchDialog } from './components/SearchDialog';
+import { Sidebar, TopBar } from './components/Shell';
 import { SyncModal } from './components/SyncModal';
-import { useProgress } from './services/progress';
-import type { Unit } from './types';
+import { UnitView } from './components/UnitView';
 import { AudioService } from './services/audio';
+import { accentOf } from './theme';
+import type { Unit } from './types';
 
 const LAST_UNIT = 'km_last_unit';
 
-const unitFromHash = () => {
-  const h = window.location.hash.replace('#', '');
-  return hasUnit(h) ? h : null;
+/** '' = home, 'level-4' = a level, 's4-u1' = a lesson */
+const pageFromHash = () => {
+  const h = window.location.hash.slice(1);
+  return hasUnit(h) || LEVELS.some((l) => `level-${l.id}` === h) ? h : '';
 };
 
 export function App() {
-  const [unitId, setUnitId] = useState<string | null>(unitFromHash);
+  const [page, setPage] = useState(pageFromHash);
   const [lastUnit, setLastUnit] = useState<string | null>(() => localStorage.getItem(LAST_UNIT));
   const [showSync, setShowSync] = useState(false);
-  const { progress, sync } = useProgress();
+  const [showSearch, setShowSearch] = useState(false);
 
   useEffect(() => {
     const onNav = () => {
       AudioService.stop();
-      setUnitId(unitFromHash());
+      setPage(pageFromHash());
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setShowSearch((s) => !s);
+      }
     };
     window.addEventListener('hashchange', onNav);
     window.addEventListener('popstate', onNav);
+    window.addEventListener('keydown', onKey);
     return () => {
       window.removeEventListener('hashchange', onNav);
       window.removeEventListener('popstate', onNav);
+      window.removeEventListener('keydown', onKey);
     };
   }, []);
 
-  const openUnit = (id: string | null) => {
+  const go = (to: string) => {
     AudioService.stop();
-    if (id) window.location.hash = id;
+    setShowSearch(false);
+    if (to) window.location.hash = to;
     else history.pushState('', document.title, window.location.pathname);
-    setUnitId(id);
+    setPage(to);
     window.scrollTo({ top: 0 });
   };
+
+  const unitId = hasUnit(page) ? page : null;
+  const level = page ? Number(page.match(/\d/)![0]) : null;
 
   const [unit, setUnit] = useState<Unit | null>(null);
   const [loadError, setLoadError] = useState(false);
@@ -61,57 +77,36 @@ export function App() {
   }, [unitId]);
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <header className="border-b border-line bg-white">
-        <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-3 px-4 sm:px-6">
-          <button onClick={() => openUnit(null)} className="flex shrink-0 items-center gap-2.5 whitespace-nowrap rounded-lg">
-            <span className="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 font-ko text-lg font-bold text-white">한</span>
-            <span className="text-base font-bold tracking-tight">Korean Master</span>
-          </button>
+    <div className="min-h-screen lg:pl-64" style={level ? accentOf(level) : undefined}>
+      <Sidebar level={level} onGo={go} onOpenSync={() => setShowSync(true)} />
+      <TopBar page={page} onGo={go} onOpenSearch={() => setShowSearch(true)} onOpenSync={() => setShowSync(true)} />
 
-          <div className="flex min-w-0 items-center gap-1.5">
-            <span
-              title="Chuỗi ngày học liên tiếp"
-              aria-label={`Chuỗi ${progress.streak} ngày học liên tiếp`}
-              className="inline-flex h-10 items-center gap-1.5 px-2.5 text-sm font-semibold tabular-nums text-ember-700"
-            >
-              <Flame className="h-[18px] w-[18px] fill-ember-500 text-ember-500" />
-              {progress.streak}
-            </span>
-            <button
-              onClick={() => setShowSync(true)}
-              className="inline-flex h-10 min-w-0 items-center gap-2 rounded-xl border border-line px-3 text-sm font-medium text-ink-soft transition-colors hover:border-brand-300 hover:text-ink"
-            >
-              <Cloud
-                className={`h-[18px] w-[18px] shrink-0 ${progress.username ? 'text-brand-600' : ''} ${sync.status === 'syncing' ? 'animate-pulse' : ''}`}
-              />
-              <span className="max-w-[120px] truncate">{progress.username ?? 'Đồng bộ'}</span>
-            </button>
-          </div>
-        </div>
-      </header>
-
-      <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 sm:py-10">
-        {unit ? (
-          <UnitView key={unit.id} unit={unit} onBack={() => openUnit(null)} onOpen={openUnit} />
-        ) : unitId ? (
-          <div className="grid place-items-center py-32 text-sm text-ink-mute" role="status">
-            {loadError ? (
-              <div className="space-y-4 text-center">
-                <p>Không tải được bài học. Kiểm tra mạng rồi thử lại nhé.</p>
-                <button onClick={() => window.location.reload()} className="btn-quiet">
-                  Thử lại
-                </button>
-              </div>
-            ) : (
-              <LoaderCircle className="h-6 w-6 animate-spin text-brand-500" aria-label="Đang tải bài học" />
-            )}
-          </div>
+      <main className="mx-auto w-full max-w-6xl px-4 pb-20 pt-5 sm:px-8 sm:pt-8">
+        {unitId ? (
+          unit ? (
+            <UnitView key={unit.id} unit={unit} onGo={go} />
+          ) : (
+            <div className="grid min-h-[60vh] place-items-center text-sm text-ink-mute" role="status">
+              {loadError ? (
+                <div className="space-y-4 text-center">
+                  <p>Không tải được bài học. Kiểm tra mạng rồi thử lại nhé.</p>
+                  <button onClick={() => window.location.reload()} className="btn-quiet">
+                    Thử lại
+                  </button>
+                </div>
+              ) : (
+                <LoaderCircle className="h-6 w-6 animate-spin" aria-label="Đang tải bài học" />
+              )}
+            </div>
+          )
+        ) : level ? (
+          <LevelPage level={LEVELS[level - 1]} onGo={go} />
         ) : (
-          <Dashboard lastUnit={lastUnit} onSelectUnit={openUnit} onOpenSync={() => setShowSync(true)} />
+          <Home lastUnit={lastUnit} onGo={go} onOpenSync={() => setShowSync(true)} />
         )}
       </main>
 
+      {showSearch && <SearchDialog onClose={() => setShowSearch(false)} onGo={go} />}
       {showSync && <SyncModal onClose={() => setShowSync(false)} />}
     </div>
   );

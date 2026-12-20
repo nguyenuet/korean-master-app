@@ -1,0 +1,88 @@
+{
+ "vocab": [
+  {"ko":"비평","vi":"phê bình (nghệ thuật, văn học)","roman":"bipyeong","note":"비평 = phê bình: phân tích, đánh giá giá trị. Khác 비판 (phê phán).","example":"좋은 비평은 작품을 보는 새로운 눈을 열어 준다.","exampleVi":"Một bài phê bình hay mở ra cách nhìn mới về tác phẩm."},
+  {"ko":"호평을 받다","vi":"được đánh giá tốt, được khen ngợi","roman":"hopyeongeul batda","note":"호평 = hảo bình.","example":"그의 첫 전시는 국내외에서 호평을 받았다.","exampleVi":"Triển lãm đầu tiên của anh ấy được khen ngợi cả trong và ngoài nước."},
+  {"ko":"혹평","vi":"lời phê bình gay gắt","roman":"hokpyeong","note":"혹평 = khốc bình. Trái nghĩa: 호평.","example":"감독은 혹평을 듣고도 자기 방식을 바꾸지 않았다.","exampleVi":"Dù nghe lời chê gay gắt, đạo diễn vẫn không đổi cách làm của mình."},
+  {"ko":"걸작","vi":"kiệt tác","roman":"geoljak","note":"걸작 = kiệt tác; phát âm [걸짝].","example":"이 그림은 화가가 남긴 최고의 걸작으로 꼽힌다.","exampleVi":"Bức tranh này được xem là kiệt tác lớn nhất họa sĩ để lại."},
+  {"ko":"거장","vi":"bậc thầy, nghệ sĩ lớn","roman":"geojang","note":"거장 = cự tượng.","example":"세계적인 거장의 공연을 직접 보게 되어 영광이었다.","exampleVi":"Thật vinh dự khi được tận mắt xem buổi diễn của một bậc thầy tầm thế giới."},
+  {"ko":"안목","vi":"con mắt thẩm định, khả năng đánh giá","roman":"anmok","note":"안목 = nhãn mục. Hay dùng: 안목이 있다, 안목을 기르다.","example":"작품을 자주 접해야 예술을 보는 안목이 생긴다.","exampleVi":"Phải tiếp xúc thường xuyên với tác phẩm thì mới có con mắt nghệ thuật."},
+  {"ko":"영감","vi":"cảm hứng","roman":"yeonggam","note":"영감 = linh cảm, nhưng ở đây nghĩa là “cảm hứng sáng tác”.","example":"작가는 고향의 바다에서 영감을 얻었다고 한다.","exampleVi":"Nghe nói tác giả lấy cảm hứng từ vùng biển quê nhà."},
+  {"ko":"색채","vi":"màu sắc, sắc thái","roman":"saekchae","note":"색채 = sắc thái. Trang trọng hơn 색.","example":"화려한 색채가 관객의 시선을 끈다.","exampleVi":"Màu sắc rực rỡ thu hút ánh nhìn của khán giả."},
+  {"ko":"구도","vi":"bố cục (tranh, ảnh)","roman":"gudo","example":"구도가 안정되어 있어 보는 사람의 마음이 편안해진다.","exampleVi":"Bố cục ổn định nên người xem thấy lòng nhẹ nhàng."},
+  {"ko":"추상화","vi":"tranh trừu tượng","roman":"chusanghwa","note":"추상화 = trừu tượng họa.","example":"추상화는 아는 만큼 보인다는 말이 있다.","exampleVi":"Có câu nói rằng với tranh trừu tượng, ta hiểu đến đâu thì thấy đến đó."},
+  {"ko":"조각","vi":"điêu khắc, tác phẩm điêu khắc","roman":"jogak","note":"조각 = điêu khắc. Từ đồng âm 조각 còn nghĩa là “mảnh”.","example":"공원 입구에 돌로 만든 조각이 서 있다.","exampleVi":"Ở lối vào công viên có đặt một tác phẩm điêu khắc bằng đá."},
+  {"ko":"여운이 남다","vi":"còn đọng lại dư âm","roman":"yeouni namda","note":"여운 = dư vận (dư âm).","example":"영화가 끝난 뒤에도 오랫동안 여운이 남았다.","exampleVi":"Phim kết thúc rồi mà dư âm vẫn đọng lại rất lâu."},
+  {"ko":"심금을 울리다","vi":"làm rung động lòng người","roman":"simgeumeul ullida","note":"심금 = tâm cầm (dây đàn trong lòng).","example":"가수의 떨리는 목소리가 관객의 심금을 울렸다.","exampleVi":"Giọng hát run run của ca sĩ làm rung động lòng khán giả."},
+  {"ko":"독창적이다","vi":"độc đáo, có tính sáng tạo riêng","roman":"dokchangjeogida","note":"독창 = độc sáng.","example":"심사 위원들은 그의 표현 방식이 독창적이라고 평가했다.","exampleVi":"Ban giám khảo đánh giá cách thể hiện của anh ấy rất độc đáo."},
+  {"ko":"난해하다","vi":"khó hiểu, hóc búa","roman":"nanhaehada","note":"난해 = nan giải. Hay nói về tác phẩm, văn chương.","example":"현대 미술은 난해하다는 인상을 주기 쉽다.","exampleVi":"Mỹ thuật hiện đại dễ gây ấn tượng là khó hiểu."},
+  {"ko":"섬세하다","vi":"tinh tế, tỉ mỉ","roman":"seomsehada","example":"배우는 인물의 감정을 섬세하게 표현했다.","exampleVi":"Diễn viên đã thể hiện cảm xúc nhân vật một cách tinh tế."},
+  {"ko":"생동감","vi":"sự sống động","roman":"saengdonggam","note":"생동감 = sinh động cảm. Hay dùng: 생동감이 넘치다.","example":"말이 달리는 모습에서 생동감이 넘친다.","exampleVi":"Hình ảnh ngựa phi tràn đầy sự sống động."},
+  {"ko":"재해석하다","vi":"diễn giải lại, làm mới","roman":"jaehaeseokada","note":"재해석 = tái giải thích; phát âm [재해서카다].","example":"이 연극은 고전을 현대적으로 재해석했다.","exampleVi":"Vở kịch này đã diễn giải lại tác phẩm kinh điển theo lối hiện đại."},
+  {"ko":"파격적이다","vi":"phá cách, vượt khuôn khổ","roman":"pagyeokjeogida","note":"파격 = phá cách; phát âm [파격쩌기다].","example":"무대 장치가 너무 파격적이어서 평가가 엇갈렸다.","exampleVi":"Thiết kế sân khấu quá phá cách nên ý kiến đánh giá trái ngược nhau."},
+  {"ko":"관람객","vi":"người xem, khách tham quan","roman":"gwallamgaek","note":"관람객 = quan lãm khách; phát âm [괄람객].","example":"주말이라 미술관은 관람객으로 붐볐다.","exampleVi":"Vì là cuối tuần nên bảo tàng mỹ thuật đông nghịt khách."}
+ ],
+ "grammar": [
+  {"pattern":"A-기 그지없다","meaning":"Vô cùng..., ... không sao kể xiết","explanation":"그지없다 nghĩa là “không có giới hạn”, nên cả mẫu nhấn mạnh mức độ cực cao của một trạng thái hay cảm xúc. Chỉ gắn với tính từ, nhất là tính từ cảm xúc và đánh giá: 아름답다, 슬프다, 안타깝다, 감사하다, 초라하다. Dùng trong văn viết, diễn văn, lời cảm ơn trang trọng; nói thường ngày thì dùng 정말, 너무. So với -기 짝이 없다 (chủ yếu dùng cho điều tiêu cực), -기 그지없다 dùng được cho cả điều tốt lẫn điều xấu. Thì quá khứ chia ở 그지없다, không chia ở tính từ. Trong câu không thêm 아주, 매우 nữa vì nghĩa đã là cực độ.","rules":[
+    {"condition":"Mọi tính từ (có hay không có patchim)","form":"A + 기 그지없다","sample":"아름답다 → 아름답기 그지없다, 슬프다 → 슬프기 그지없다"},
+    {"condition":"Thì quá khứ","form":"A + 기 그지없었다","sample":"초라하다 → 초라하기 그지없었다"},
+    {"condition":"Định ngữ trước danh từ","form":"A + 기 그지없는 N","sample":"평범하다 → 평범하기 그지없는 풍경"}
+   ],"mistakes":[
+    "Dùng với động từ chỉ hành động: ❌ 관객이 많이 웃기 그지없다. → ✅ 관객이 무척 즐거워했다.",
+    "Chia quá khứ ở tính từ: ❌ 무대가 화려했기 그지없다. → ✅ 무대가 화려하기 그지없었다.",
+    "Thêm phó từ mức độ: ❌ 매우 안타깝기 그지없다. → ✅ 안타깝기 그지없다."
+   ],"examples":[
+    {"ko":"이렇게 귀한 자리에 초대해 주셔서 감사하기 그지없습니다.","vi":"Tôi vô cùng biết ơn vì được mời đến buổi gặp quý giá này."},
+    {"ko":"평범하기 그지없는 골목도 그의 사진에서는 새롭게 보인다.","vi":"Ngay cả con ngõ hết sức bình thường, trong ảnh của anh ấy cũng trở nên mới mẻ."},
+    {"ko":"뛰어난 작품이 사라져 안타깝기 그지없었다.","vi":"Một tác phẩm xuất sắc đã biến mất, thật vô cùng đáng tiếc."}
+   ]},
+  {"pattern":"V/A-다 못해","meaning":"Không... nổi nữa nên...; ... đến mức còn hơn thế","explanation":"Mẫu này có hai cách dùng. Với động từ, nó nói rằng chủ ngữ đã làm hay chịu đựng đến giới hạn, không tiếp tục được nữa nên chuyển sang hành động khác; hay gặp nhất là 견디다 못해, 참다못해, 듣다못해 (hai từ sau đã thành từ cố định nên viết liền). Với tính từ, nó nói mức độ vượt quá A, đạt tới trạng thái mạnh hơn nêu ở vế sau: 희다 못해 푸르다 (trắng đến ngả xanh). Cả hai cách dùng đều nối bằng dạng -다, không dùng -(ㄴ/는)다, và không chia thì ở vế trước. Vế sau không dùng mệnh lệnh hay rủ rê.","rules":[
+    {"condition":"Động từ: chịu đến giới hạn rồi làm việc khác","form":"V + 다 못해","sample":"견디다 → 견디다 못해 떠났다, 참다 → 참다못해 말했다"},
+    {"condition":"Tính từ: vượt quá mức A","form":"A + 다 못해 + mức mạnh hơn","sample":"조용하다 → 조용하다 못해 쓸쓸하다"}
+   ],"mistakes":[
+    "Dùng dạng -ㄴ/는다: ❌ 더위를 견딘다 못해 밖으로 나갔다. → ✅ 더위를 견디다 못해 밖으로 나갔다.",
+    "Nhầm với -지 못해 (vì không thể): ❌ 표를 구하다 못해 공연을 못 봤다. → ✅ 표를 구하지 못해 공연을 못 봤다.",
+    "Vế sau yếu hơn vế trước: ❌ 그림이 훌륭하다 못해 괜찮다. → ✅ 그림이 훌륭하다 못해 완벽하다."
+   ],"examples":[
+    {"ko":"끝없는 혹평을 견디다 못해 그는 잠시 무대를 떠났다.","vi":"Không chịu nổi những lời chê bai bất tận, anh ấy đã tạm rời sân khấu."},
+    {"ko":"옆 사람의 전화 소리를 참다못해 직원을 불렀다.","vi":"Không chịu nổi tiếng điện thoại của người bên cạnh, tôi đã gọi nhân viên."},
+    {"ko":"무대는 조용하다 못해 숨소리까지 들릴 정도였다.","vi":"Sân khấu yên tĩnh đến mức nghe được cả tiếng thở."}
+   ]},
+  {"pattern":"A-(으)ㄹ 나위가 없다","meaning":"Không còn gì để... hơn nữa","explanation":"나위 là danh từ phụ thuộc chỉ “phần cần thiết, khoảng còn lại để làm thêm”, nên -(으)ㄹ 나위(가) 없다 nghĩa là không còn chỗ, không cần phải... nữa. Thực tế mẫu này không ghép tự do mà sống trong vài cụm cố định. Quan trọng nhất là 더할 나위(가) 없다 (tốt đến mức không thể hơn) và 더할 나위 없이 + tính từ (vô cùng...). Ngoài ra có 말할 나위가 없다 (khỏi phải nói, hiển nhiên) và 의심할 나위가 없다 (không còn gì phải nghi ngờ). Văn phong trang trọng, thường mang nghĩa khen hoặc khẳng định chắc chắn; chủ yếu dùng ở văn viết và lời nhận xét. Luôn ở dạng phủ định, không có “나위가 있다” trong câu khẳng định thông thường.","rules":[
+    {"condition":"Làm vị ngữ, khen ngợi","form":"더할 나위(가) 없다","sample":"오늘 공연은 더할 나위가 없었다"},
+    {"condition":"Bổ nghĩa cho tính từ, động từ","form":"더할 나위 없이 + A/V","sample":"더할 나위 없이 아름답다, 더할 나위 없이 기쁘다"},
+    {"condition":"Điều hiển nhiên","form":"N은/는 말할 나위(가) 없다 / -(으)ㅁ은 말할 나위가 없다","sample":"연습이 중요함은 말할 나위가 없다"}
+   ],"mistakes":[
+    "Dùng ở dạng khẳng định: ❌ 이 공연은 더할 나위가 있다. → ✅ 이 공연은 더할 나위가 없다.",
+    "Dùng định ngữ -는: ❌ 더하는 나위 없이 훌륭하다. → ✅ 더할 나위 없이 훌륭하다.",
+    "Hiểu nhầm 더할 나위 없다 là lời chê: đây là lời khen “không thể tốt hơn”. ❌ 음식이 맛없어서 더할 나위 없었다. → ✅ 음식이 맛있어서 더할 나위 없었다."
+   ],"examples":[
+    {"ko":"배우들의 호흡은 더할 나위가 없었다.","vi":"Sự phối hợp giữa các diễn viên không thể tốt hơn được nữa."},
+    {"ko":"첫 전시를 무사히 마쳐 더할 나위 없이 기쁩니다.","vi":"Tôi vô cùng vui mừng vì triển lãm đầu tiên đã kết thúc suôn sẻ."},
+    {"ko":"비평가에게 안목이 필요함은 말할 나위가 없다.","vi":"Nhà phê bình cần có con mắt thẩm định là điều khỏi phải nói."}
+   ]}
+ ],
+ "dialogue": {"title":"Phòng tranh sau ngày khai mạc","context":"Nhà phê bình Seo-yeon và phóng viên văn hóa Minh trò chuyện sau khi xem triển lãm của một họa sĩ trẻ.","speakers":{"A":{"name":"Nhà phê bình Seo-yeon","nameKo":"서연","gender":"female"},"B":{"name":"Phóng viên Minh","nameKo":"민","gender":"male"}},"lines":[
+  {"speaker":"B","ko":"서연 씨, 이번 전시를 어떻게 보셨습니까? 관람객의 반응은 아주 뜨겁던데요.","vi":"Chị Seo-yeon, chị thấy triển lãm lần này thế nào? Phản ứng của khách xem rất nồng nhiệt."},
+  {"speaker":"A","ko":"색채가 아름답기 그지없더군요. 특히 마지막 방에 있는 추상화는 여운이 오래 남았어요.","vi":"Màu sắc đẹp vô cùng. Đặc biệt bức tranh trừu tượng ở phòng cuối để lại dư âm rất lâu."},
+  {"speaker":"B","ko":"저는 그 그림이 좀 난해했습니다. 배경이 어둡다 못해 답답하게 느껴졌거든요.","vi":"Tôi thì thấy bức đó hơi khó hiểu. Nền tranh tối đến mức cho tôi cảm giác ngột ngạt."},
+  {"speaker":"A","ko":"그럴 수 있어요. 그런데 어두운 배경 덕분에 가운데의 작은 빛이 더 섬세하게 살아나지 않았나요?","vi":"Có thể lắm. Nhưng chính nhờ nền tối mà đốm sáng nhỏ ở giữa hiện lên tinh tế hơn, phải không?"},
+  {"speaker":"B","ko":"듣고 보니 그렇네요. 역시 작품을 보는 안목이 다르십니다.","vi":"Nghe chị nói thì đúng vậy thật. Quả là con mắt thẩm định của chị khác hẳn."},
+  {"speaker":"A","ko":"화가가 무명 시절에 혹평을 견디다 못해 고향으로 돌아갔다는 이야기를 아세요?","vi":"Anh có biết chuyện thời chưa nổi tiếng, họa sĩ không chịu nổi những lời chê gay gắt nên đã về quê không?"},
+  {"speaker":"B","ko":"네, 고향의 바다에서 영감을 얻어 다시 붓을 들었다고 들었습니다.","vi":"Vâng, tôi nghe nói anh ấy lấy cảm hứng từ biển quê nhà rồi cầm cọ trở lại."},
+  {"speaker":"A","ko":"맞아요. 그 경험을 알고 보면 구도 하나하나가 다르게 보일 거예요.","vi":"Đúng vậy. Biết trải nghiệm đó rồi xem, anh sẽ thấy từng bố cục khác hẳn."},
+  {"speaker":"B","ko":"그럼 첫 개인전으로서는 성공이라고 할 수 있겠군요.","vi":"Vậy thì với tư cách triển lãm cá nhân đầu tiên, có thể nói là thành công rồi nhỉ."},
+  {"speaker":"A","ko":"더할 나위 없는 출발이지요. 제 비평에도 그렇게 쓸 생각이에요.","vi":"Một khởi đầu không thể tốt hơn. Tôi cũng định viết như vậy trong bài phê bình của mình."}
+ ]},
+ "exercises": [
+  {"id":"s6u17-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"바쁘신데도 전시회에 와 주셔서 ___.","sentenceVi":"Tôi vô cùng biết ơn vì dù bận rộn mọi người vẫn đến dự triển lãm.","options":["감사할 리가 없습니다","감사한 척했습니다","감사하기 그지없습니다","감사할락 말락 합니다"],"answer":2,"explanation":"Nhấn mạnh cảm xúc ở mức cực cao, trang trọng → A-기 그지없다. -(으)ㄹ 리가 없다 = không lẽ nào, trái nghĩa câu."},
+  {"id":"s6u17-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"관람객의 시끄러운 소리를 ___ 직원이 조용히 해 달라고 부탁했다.","sentenceVi":"Không chịu nổi tiếng ồn của khách xem, nhân viên đã yêu cầu giữ yên lặng.","options":["견디다 못해","견디는 김에","견디고자","견딜 겸"],"answer":0,"explanation":"Chịu đựng đến giới hạn rồi hành động → 견디다 못해. -는 김에 = nhân tiện, -고자 = để, -(으)ㄹ 겸 = kiêm, đều sai nghĩa."},
+  {"id":"s6u17-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"오늘 공연은 연주도 무대도 완벽해서 더할 ___ 없었다.","sentenceVi":"Buổi diễn hôm nay cả phần biểu diễn lẫn sân khấu đều hoàn hảo, không thể tốt hơn được nữa.","options":["바람이","법이","셈이","나위가"],"answer":3,"explanation":"더할 나위가 없다 = không thể hơn được nữa, cụm cố định để khen. 바람, 법, 셈 không ghép được với 더할 ... 없다 theo nghĩa này."},
+  {"id":"s6u17-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"심금을 울리다","vi":"làm rung động lòng người"},{"ko":"호평을 받다","vi":"được khen ngợi"},{"ko":"여운이 남다","vi":"còn đọng lại dư âm"},{"ko":"영감을 얻다","vi":"có được cảm hứng"},{"ko":"안목을 기르다","vi":"rèn con mắt thẩm định"}],"explanation":"심금 = dây đàn trong lòng, 호평 = lời khen, 여운 = dư âm, 영감 = cảm hứng, 안목 = con mắt đánh giá."},
+  {"id":"s6u17-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"추상화 앞에서 당황하는 사람이 많다. 무엇을 그렸는지 알 수 없기 때문이다. 그러나 추상화를 볼 때 꼭 정답을 찾을 필요는 없다. 먼저 제목과 설명을 읽지 말고 색채와 구도가 주는 느낌에 집중해 보자. 어떤 사람은 같은 그림에서 기쁨을 느끼고, 어떤 사람은 외로움을 느낀다. 그 차이야말로 추상화가 주는 즐거움이다. 설명은 그다음에 읽어도 늦지 않다. 자기 느낌을 믿고 여러 작품을 만나다 보면 안목은 저절로 자란다.","passageVi":"Nhiều người lúng túng trước tranh trừu tượng. Bởi họ không biết tranh vẽ gì. Nhưng khi xem tranh trừu tượng, không nhất thiết phải tìm đáp án đúng. Trước tiên, hãy thử đừng đọc tên tranh và phần giới thiệu mà tập trung vào cảm giác do màu sắc và bố cục mang lại. Cùng một bức tranh, có người thấy niềm vui, có người thấy cô đơn. Chính sự khác biệt ấy là niềm vui mà tranh trừu tượng mang lại. Phần giới thiệu đọc sau đó cũng chưa muộn. Cứ tin vào cảm nhận của mình và gặp gỡ nhiều tác phẩm, con mắt thẩm định sẽ tự lớn lên.","question":"글쓴이가 추상화를 볼 때 먼저 하라고 권한 것은 무엇입니까?","options":["제목과 설명을 자세히 읽는 것","색채와 구도가 주는 느낌에 집중하는 것","전문가에게 작품의 정답을 묻는 것","다른 사람과 같은 느낌을 찾는 것"],"answer":1,"explanation":"“먼저 제목과 설명을 읽지 말고 색채와 구도가 주는 느낌에 집중해 보자.” Phần giới thiệu để đọc sau."},
+  {"id":"s6u17-e6","type":"reading","skill":"reading","prompt":"Đọc bài phê bình và trả lời câu hỏi.","passage":"지난주에 막을 올린 이 연극은 널리 알려진 고전을 재해석한 작품이다. 무대는 단순하다 못해 텅 비어 있다. 의자 하나와 조명이 전부이다. 이 파격적인 무대 덕분에 관객은 배우의 표정과 목소리에 집중하게 된다. 주인공을 맡은 배우의 연기는 더할 나위 없이 섬세했다. 다만 후반부의 대사가 지나치게 길어 긴장감이 떨어지는 점은 아쉽다. 그럼에도 불구하고 마지막 장면은 관객의 심금을 울리기에 충분했다. 고전이 어렵다고 생각하는 사람에게 권하고 싶은 작품이다.","passageVi":"Vở kịch công diễn tuần trước này là tác phẩm diễn giải lại một tác phẩm kinh điển nổi tiếng. Sân khấu đơn giản đến mức trống trơn. Chỉ có một chiếc ghế và ánh đèn. Nhờ sân khấu phá cách này, khán giả tập trung vào nét mặt và giọng nói của diễn viên. Diễn xuất của diễn viên chính tinh tế không thể hơn. Chỉ tiếc là lời thoại ở nửa sau quá dài khiến sự căng thẳng giảm đi. Dù vậy, cảnh cuối vẫn đủ làm rung động lòng người xem. Đây là tác phẩm tôi muốn giới thiệu cho những ai nghĩ rằng kinh điển là khó.","question":"글쓴이가 아쉽다고 평가한 점은 무엇입니까?","options":["무대 장치가 너무 화려한 점","주인공의 연기가 섬세하지 않은 점","마지막 장면이 감동을 주지 못한 점","후반부의 대사가 너무 긴 점"],"answer":3,"explanation":"“후반부의 대사가 지나치게 길어 긴장감이 떨어지는 점은 아쉽다.” Sân khấu thì trống trơn, diễn xuất và cảnh cuối được khen."},
+  {"id":"s6u17-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói thấy thế nào về bộ phim.","audio":"처음에는 이야기가 좀 난해해서 지루했어요. 그런데 마지막 십 분은 정말 아름답기 그지없더라고요. 집에 와서도 계속 생각날 만큼 여운이 남았어요.","voice":"female","options":["Ban đầu chán nhưng phần kết rất đẹp và đọng lại dư âm.","Hay ở đoạn đầu nhưng phần kết gây thất vọng.","Dễ hiểu từ đầu đến cuối.","Quá dài nên bỏ về giữa chừng."],"answer":0,"explanation":"Ban đầu 난해해서 지루했어요, nhưng “마지막 십 분은 정말 아름답기 그지없더라고요” và 여운이 남았어요."},
+  {"id":"s6u17-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao nghệ sĩ rời thành phố.","audio":"그 조각가는 도시의 소음을 견디다 못해 산속 마을로 작업실을 옮겼습니다. 그곳의 돌과 나무에서 영감을 얻어 만든 작품이 큰 호평을 받았습니다.","voice":"male","options":["Vì tác phẩm bị chê gay gắt","Vì được mời mở triển lãm","Vì không chịu nổi tiếng ồn","Vì thiếu đá và gỗ để làm việc"],"answer":2,"explanation":"“도시의 소음을 견디다 못해” = không chịu nổi tiếng ồn thành phố. Tác phẩm của ông được khen (호평)."},
+  {"id":"s6u17-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"주인공의 연기는 더할 나위 없이 훌륭했습니다.","voice":"female","words":["주인공의","연기는","더할","나위","없이","훌륭했습니다."],"translation":"Diễn xuất của nhân vật chính xuất sắc không thể hơn.","explanation":"더할 나위 없이 đứng trước tính từ 훌륭하다 để nhấn mạnh mức cao nhất."},
+  {"id":"s6u17-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"그 걸작이 사라졌다니 안타깝기 그지없다.","voice":"male","words":["그","걸작이","사라졌다니","안타깝기","그지없다."],"translation":"Kiệt tác đó đã biến mất, thật vô cùng đáng tiếc.","explanation":"안타깝다 → 안타깝기 그지없다 = vô cùng đáng tiếc."}
+ ]
+}

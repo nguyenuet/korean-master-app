@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {"ko":"생활 체육","vi":"thể thao quần chúng, thể dục đời thường","roman":"saenghwal cheyuk","note":"생활 = sinh hoạt, 체육 = thể dục. Đối lập với 엘리트 체육 (thể thao thành tích cao).","example":"시에서는 생활 체육 시설을 늘리고 있다.","exampleVi":"Thành phố đang tăng thêm các cơ sở thể thao quần chúng."},
+  {"ko":"대중화","vi":"đại chúng hóa, sự phổ biến rộng rãi","roman":"daejunghwa","note":"대중화 = đại chúng hóa.","example":"골프는 장비가 비싼 종목이지만 대중화로 젊은 이용객이 많아졌다.","exampleVi":"Golf là môn có dụng cụ đắt tiền, nhưng nhờ được phổ biến rộng rãi nên khách trẻ đã đông lên."},
+  {"ko":"상업화","vi":"thương mại hóa","roman":"sangeophwa","note":"상업 = thương nghiệp, 화 = hóa.","example":"지나친 상업화를 걱정하는 팬들도 있다.","exampleVi":"Cũng có người hâm mộ lo ngại việc thương mại hóa quá mức."},
+  {"ko":"승부","vi":"sự thắng thua, trận phân định thắng bại","roman":"seungbu","note":"승부 = thắng phụ. Hay gặp: 승부를 가리다, 승부욕 (máu ăn thua).","example":"연장전까지 갔지만 승부를 가리지 못했다.","exampleVi":"Dù đá đến hiệp phụ, hai đội vẫn không phân được thắng bại."},
+  {"ko":"기량","vi":"kỹ năng, trình độ thi đấu","roman":"giryang","note":"Hay gặp: 기량을 펼치다 (thể hiện hết khả năng).","example":"선수들은 그동안 갈고닦은 기량을 마음껏 펼쳤다.","exampleVi":"Các vận động viên đã thể hiện hết khả năng rèn luyện bấy lâu."},
+  {"ko":"심판","vi":"trọng tài","roman":"simpan","note":"심판 = thẩm phán; trong thể thao nghĩa là trọng tài.","example":"선수는 심판의 말에 따라야 한다.","exampleVi":"Vận động viên phải nghe theo lời trọng tài."},
+  {"ko":"판정","vi":"phán định, quyết định của trọng tài","roman":"panjeong","note":"판정 = phán định.","example":"감독은 심판의 판정을 받아들였다.","exampleVi":"Huấn luyện viên đã chấp nhận quyết định của trọng tài."},
+  {"ko":"반칙","vi":"lỗi, sự phạm luật","roman":"banchik","note":"반칙 = phản tắc (trái quy tắc).","example":"그 선수는 반칙을 두 번 해서 퇴장을 당했다.","exampleVi":"Cầu thủ đó phạm lỗi hai lần nên bị truất quyền thi đấu."},
+  {"ko":"관중","vi":"khán giả (tại sân)","roman":"gwanjung","note":"관중 = quan chúng.","example":"역전 골이 터지자 관중이 모두 일어났다.","exampleVi":"Bàn thắng lội ngược dòng vừa nổ ra, toàn bộ khán giả đứng bật dậy."},
+  {"ko":"역전승","vi":"chiến thắng lội ngược dòng","roman":"yeokjeonseung","note":"역전 = nghịch chuyển, 승 = thắng; phát âm [역쩐승].","example":"우리 팀은 마지막 1분을 남기고 역전승을 거두었다.","exampleVi":"Đội chúng tôi đã lội ngược dòng giành chiến thắng khi chỉ còn một phút."},
+  {"ko":"부상","vi":"chấn thương","roman":"busang","note":"부상 = phụ thương. Hay gặp: 부상을 입다, 부상을 당하다.","example":"그는 무릎 부상으로 대회에 나가지 못했다.","exampleVi":"Anh ấy không dự giải được vì chấn thương đầu gối."},
+  {"ko":"약물 복용","vi":"việc dùng thuốc (doping)","roman":"yangmul bogyong","note":"약물 = dược vật, 복용 = phục dụng; phát âm [양물 보굥].","example":"약물 복용이 드러나 그의 기록은 취소되었다.","exampleVi":"Việc dùng doping bị phát hiện nên thành tích của anh ta bị hủy."},
+  {"ko":"출전하다","vi":"ra thi đấu, tham dự giải","roman":"chuljeonhada","note":"출전 = xuất chiến; phát âm [출쩐하다].","example":"그 선수에게는 이번이 세 번째로 출전하는 올림픽이다.","exampleVi":"Đây là kỳ Olympic thứ ba vận động viên ấy tham dự."},
+  {"ko":"은퇴하다","vi":"giải nghệ, về hưu","roman":"euntoehada","note":"은퇴 = ẩn thoái.","example":"그는 은퇴한 뒤 어린 선수들을 가르치고 있다.","exampleVi":"Sau khi giải nghệ, anh ấy dạy các vận động viên nhỏ tuổi."},
+  {"ko":"후원하다","vi":"tài trợ, bảo trợ","roman":"huwonhada","note":"후원 = hậu viện.","example":"여러 기업이 이번 마라톤 대회를 후원한다.","exampleVi":"Nhiều doanh nghiệp tài trợ cho giải marathon lần này."},
+  {"ko":"중계권","vi":"bản quyền truyền hình trực tiếp","roman":"junggyegwon","note":"중계 = trung kế (tiếp sóng), 권 = quyền; phát âm [중계꿘].","example":"방송사들은 월드컵 중계권을 얻으려고 경쟁한다.","exampleVi":"Các đài truyền hình cạnh tranh để giành bản quyền phát sóng World Cup."},
+  {"ko":"공정하다","vi":"công bằng, công tâm","roman":"gongjeonghada","note":"공정 = công chính.","example":"모든 선수에게 공정한 기회를 주어야 한다.","exampleVi":"Phải trao cơ hội công bằng cho mọi vận động viên."},
+  {"ko":"과열되다","vi":"bị đẩy lên quá nóng, quá đà","roman":"gwayeoldoeda","note":"과열 = quá nhiệt.","example":"응원 경쟁이 과열되어 싸움까지 벌어졌다.","exampleVi":"Cuộc đua cổ vũ bị đẩy lên quá đà tới mức xảy ra ẩu đả."},
+  {"ko":"지구력","vi":"sức bền","roman":"jiguryeok","note":"지구력 = trì cửu lực.","example":"오래달리기는 지구력을 기르는 데 좋다.","exampleVi":"Chạy đường dài rất tốt cho việc rèn sức bền."},
+  {"ko":"유종의 미를 거두다","vi":"kết thúc tốt đẹp, có cái kết trọn vẹn","roman":"yujongui mireul geoduda","note":"유종의 미 = hữu chung chi mỹ (có cái đẹp ở lúc kết thúc).","example":"그는 마지막 경기에서 이겨 유종의 미를 거두었다.","exampleVi":"Anh ấy thắng trận cuối cùng, khép lại sự nghiệp một cách trọn vẹn."}
+ ],
+ "grammar": [
+  {"pattern":"V-기 십상이다","meaning":"Rất dễ..., thế nào cũng...","explanation":"Diễn tả rằng trong hoàn cảnh như thế, khả năng xảy ra kết quả xấu là rất cao. 십상 là rút gọn của 십상팔구 (mười phần thì tám chín phần). Vế trước thường là điều kiện hoặc tình huống: -(으)면, -다가는, -아/어서. Mẫu này là lời cảnh báo hay nhận định về khả năng, nên kết quả gần như luôn tiêu cực: 다치다, 실패하다, 오해를 받다, 지치다. Không gắn -았/었- trước -기, không dùng cho một việc đã xảy ra một lần. So với -기 쉽다, sắc thái khẳng định mạnh hơn và chỉ hướng về điều không hay.","rules":[
+    {"condition":"Mọi động từ","form":"V + 기 십상이다","sample":"다치다 → 다치기 십상이다, 잃다 → 잃기 십상이다"},
+    {"condition":"Trong văn nói lịch sự","form":"V + 기 십상이에요","sample":"지치다 → 지치기 십상이에요"}
+   ],"mistakes":[
+    "Dùng cho kết quả tốt: ❌ 열심히 연습하면 우승하기 십상이다. → ✅ 열심히 연습하면 우승할 수 있다.",
+    "Gắn thì quá khứ trước -기: ❌ 무리하면 다쳤기 십상이다. → ✅ 무리하면 다치기 십상이다."
+   ],"examples":[
+    {"ko":"준비 운동을 하지 않고 뛰면 부상을 입기 십상이다.","vi":"Chạy mà không khởi động thì rất dễ bị chấn thương."},
+    {"ko":"처음부터 속도를 내면 금방 지치기 십상이에요.","vi":"Tăng tốc ngay từ đầu thì thế nào cũng chóng mệt."},
+    {"ko":"승부에만 매달리면 운동의 즐거움을 잃기 십상이다.","vi":"Nếu chỉ chăm chăm vào thắng thua thì rất dễ đánh mất niềm vui thể thao."}
+   ]},
+  {"pattern":"V/A-(으)ㄹ뿐더러","meaning":"Không những... mà còn...","explanation":"Nối hai điều cùng hướng, điều sau bồi thêm cho điều trước; vế sau thường có trợ từ 도, 까지. Nghĩa gần như -(으)ㄹ 뿐만 아니라 đã học, nhưng -(으)ㄹ뿐더러 là một vĩ tố nên viết liền hoàn toàn, và thiên về văn viết hoặc phát biểu trang trọng. Hai vế phải cùng tích cực hoặc cùng tiêu cực. Việc đã qua thì dùng -았/었을뿐더러. Câu thường là trần thuật, không kết thúc bằng mệnh lệnh hay rủ rê.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ뿐더러","sample":"간단하다 → 간단할뿐더러, 힘들다 → 힘들뿐더러"},
+    {"condition":"Thân từ có patchim khác","form":"V/A + 을뿐더러","sample":"높다 → 높을뿐더러, 재미있다 → 재미있을뿐더러"},
+    {"condition":"Danh từ","form":"N + 일뿐더러","sample":"운동 → 운동일뿐더러, 선수 → 선수일뿐더러"}
+   ],"mistakes":[
+    "Viết tách: ❌ 그 선수는 빠를 뿐더러 지구력도 좋다. → ✅ 그 선수는 빠를뿐더러 지구력도 좋다.",
+    "Nối hai ý trái hướng: ❌ 수영은 건강에 좋을뿐더러 돈이 많이 든다. → ✅ 수영은 건강에 좋을뿐더러 스트레스도 풀어 준다."
+   ],"examples":[
+    {"ko":"걷기는 돈이 들지 않을뿐더러 누구나 쉽게 시작할 수 있다.","vi":"Đi bộ không những không tốn tiền mà ai cũng bắt đầu dễ dàng."},
+    {"ko":"그 선수는 기량이 뛰어날뿐더러 예의도 바르다.","vi":"Vận động viên ấy không những trình độ xuất sắc mà còn lễ độ."},
+    {"ko":"약물 복용은 규칙에 어긋날뿐더러 건강까지 해친다.","vi":"Dùng doping không những trái luật mà còn hủy hoại cả sức khỏe."}
+   ]},
+  {"pattern":"V/A-(ㄴ/는)다거나","meaning":"Nào là... nào là..., chẳng hạn như... hoặc...","explanation":"Dùng để nêu ra một vài ví dụ tiêu biểu cho hành động, trạng thái, trong số nhiều khả năng. Thường lặp lại hai lần rồi khép bằng 하다, 하는 N, hoặc 하는 식으로: -다거나 -다거나 하는. Vì là dẫn ví dụ nên thường không chỉ một lựa chọn duy nhất. So với -거나 (hoặc) chỉ đơn giản nối hai lựa chọn, -다거나 mang sắc thái “đại loại như” và hay có lời khái quát đi kèm như 여러 가지, 이런 식으로. Trong văn nói cũng gặp -(ㄴ/는)다든가, -(ㄴ/는)다든지 với nghĩa tương tự.","rules":[
+    {"condition":"Động từ, hiện tại","form":"không patchim / ㄹ: V + ㄴ다거나; có patchim: V + 는다거나","sample":"뛰다 → 뛴다거나, 만들다 → 만든다거나, 걷다 → 걷는다거나"},
+    {"condition":"Tính từ, 있다/없다, quá khứ","form":"A + 다거나, V/A + 았/었다거나","sample":"아프다 → 아프다거나, 다쳤다 → 다쳤다거나"},
+    {"condition":"Danh từ","form":"N + (이)라거나","sample":"축구 → 축구라거나, 수영 → 수영이라거나"}
+   ],"mistakes":[
+    "Quên chia động từ theo lối văn viết: ❌ 산책하다거나 수영하다거나 하면 좋다. → ✅ 산책한다거나 수영한다거나 하면 좋다.",
+    "Dùng -다거나 sau danh từ: ❌ 축구다거나 야구다거나 → ✅ 축구라거나 야구라거나."
+   ],"examples":[
+    {"ko":"계단을 오른다거나 가까운 거리는 걷는다거나 하는 것도 좋은 운동이다.","vi":"Leo cầu thang hay đi bộ những quãng gần, đại loại như vậy, cũng là vận động tốt."},
+    {"ko":"무릎이 아프다거나 숨이 차다거나 하면 바로 멈추세요.","vi":"Nếu thấy đau đầu gối hay khó thở chẳng hạn thì hãy dừng ngay."},
+    {"ko":"심판에게 소리를 지른다거나 물건을 던진다거나 하는 관중은 퇴장을 당한다.","vi":"Những khán giả la hét trọng tài hay ném đồ vật sẽ bị mời ra khỏi sân."}
+   ]},
+  {"pattern":"V/A-(으)ㄹ지라도, -(으)ㄹ지언정","meaning":"Dù cho... thì cũng...; thà... chứ không...","explanation":"Cả hai đều là nhượng bộ trang trọng, chủ yếu trong văn viết, diễn văn, và hay đi với 비록, 아무리. -(으)ㄹ지라도 giả định hoặc thừa nhận một hoàn cảnh bất lợi rồi khẳng định rằng vế sau không bị ảnh hưởng; vế sau có thể là trần thuật, quyết tâm hoặc lời kêu gọi. Nghĩa gần với -더라도 đã học nhưng trang trọng và mạnh hơn. -(으)ㄹ지언정 nêu hẳn một tình huống cực đoan để nhấn mạnh rằng người nói nhất quyết không làm điều còn lại, nên vế sau rất hay ở dạng phủ định (굶을지언정 훔치지는 않겠다). Việc đã qua dùng -았/었을지라도, -았/었을지언정.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ지라도 / ㄹ지언정","sample":"지다 → 질지라도, 힘들다 → 힘들지라도, 쓰러지다 → 쓰러질지언정"},
+    {"condition":"Thân từ có patchim khác","form":"V/A + 을지라도 / 을지언정","sample":"늦다 → 늦을지라도, 굶다 → 굶을지언정"},
+    {"condition":"Danh từ","form":"N + 일지라도 / 일지언정","sample":"꼴찌 → 꼴찌일지라도, 패배 → 패배일지언정"}
+   ],"mistakes":[
+    "Viết tách: ❌ 비록 질 지라도 → ✅ 비록 질지라도.",
+    "Sau -(으)ㄹ지언정 lại nêu kết quả tự nhiên: ❌ 연습을 많이 할지언정 실력이 늘었다. → ✅ 경기에 질지언정 반칙은 하지 않겠다."
+   ],"examples":[
+    {"ko":"비록 메달을 따지 못할지라도 끝까지 최선을 다합시다.","vi":"Dù không giành được huy chương, chúng ta hãy cố gắng hết sức đến cùng."},
+    {"ko":"경기에 질지언정 약물에 손을 대지는 않겠다.","vi":"Thà thua trận chứ tôi không đụng đến doping."},
+    {"ko":"아무리 실력이 뛰어날지라도 규칙을 어기면 존경받지 못한다.","vi":"Dù tài giỏi đến đâu, nếu phạm luật thì cũng không được kính trọng."}
+   ]}
+ ],
+ "dialogue": {"title":"Thắng thua hay niềm vui?","context":"Lan, nhân viên văn phòng, vừa vào câu lạc bộ chạy bộ và trò chuyện với huấn luyện viên Sang-ho, một cựu vận động viên marathon.","speakers":{"A":{"name":"Lan","nameKo":"란","gender":"female"},"B":{"name":"Huấn luyện viên Sang-ho","nameKo":"상호","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"코치님, 저도 가을 마라톤 대회에 출전하고 싶은데 두 달이면 준비할 수 있을까요?","vi":"Thưa huấn luyện viên, em cũng muốn dự giải marathon mùa thu, liệu hai tháng có chuẩn bị kịp không ạ?"},
+  {"speaker":"B","ko":"의욕은 좋은데 처음부터 무리하면 부상을 입기 십상이에요. 우선 10킬로미터부터 도전해 보세요.","vi":"Có quyết tâm là tốt, nhưng mới đầu mà quá sức thì rất dễ chấn thương. Trước hết em thử cự ly 10 cây số đi."},
+  {"speaker":"A","ko":"매일 달리면 지구력이 금방 생기나요?","vi":"Chạy mỗi ngày thì sẽ nhanh có sức bền hả thầy?"},
+  {"speaker":"B","ko":"아니요, 가볍게 걷는다거나 수영을 한다거나 하면서 몸을 쉬게 해 줘야 해요.","vi":"Không, em phải cho cơ thể nghỉ ngơi bằng cách đi bộ nhẹ nhàng hay bơi lội chẳng hạn."},
+  {"speaker":"A","ko":"그렇군요. 그런데 코치님은 왜 선수 생활을 그만두셨어요?","vi":"Ra vậy. Nhưng sao thầy lại thôi sự nghiệp vận động viên ạ?"},
+  {"speaker":"B","ko":"무릎을 크게 다쳤어요. 그래도 은퇴 경기에서 완주해서 유종의 미는 거두었지요.","vi":"Thầy bị chấn thương đầu gối nặng. Dù vậy ở giải giã từ sự nghiệp thầy đã chạy hết quãng đường nên cũng có cái kết trọn vẹn."},
+  {"speaker":"A","ko":"요즘은 성적 때문에 약물을 복용하는 선수도 있다던데, 그런 유혹은 없으셨어요?","vi":"Nghe nói bây giờ có cả vận động viên dùng doping vì thành tích, thầy có từng bị cám dỗ như vậy không?"},
+  {"speaker":"B","ko":"있었지만 꼴찌를 할지언정 그런 짓은 하지 않겠다고 결심했어요. 반칙일뿐더러 몸까지 망치니까요.","vi":"Có chứ, nhưng thầy đã quyết rằng thà về bét chứ không làm chuyện đó. Vì nó không những là gian lận mà còn hủy hoại cả cơ thể."},
+  {"speaker":"A","ko":"비록 기록이 나쁠지라도 공정하게 뛰는 게 진짜 스포츠 정신이네요.","vi":"Dù thành tích có kém, chạy một cách công bằng mới đúng là tinh thần thể thao thầy nhỉ."},
+  {"speaker":"B","ko":"맞아요. 란 씨도 승부보다 달리는 즐거움을 먼저 느껴 보세요.","vi":"Đúng vậy. Lan cũng hãy cảm nhận niềm vui chạy bộ trước đã, rồi hẵng tính chuyện hơn thua."}
+ ]},
+ "exercises": [
+  {"id":"s6u7-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"더운 날 물도 마시지 않고 무리하게 뛰면 ___.","sentenceVi":"Ngày nóng mà chạy quá sức, nước cũng không uống thì rất dễ ngất xỉu.","options":["쓰러질 만하다","쓰러지는 셈이다","쓰러지기 십상이다","쓰러지려던 참이다"],"answer":2,"explanation":"Cảnh báo kết quả xấu có khả năng rất cao → V-기 십상이다: 쓰러지기 십상이다."},
+  {"id":"s6u7-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"배드민턴은 규칙이 ___ 장비도 비싸지 않아 누구나 즐길 수 있다.","sentenceVi":"Cầu lông không những luật đơn giản mà dụng cụ cũng không đắt nên ai cũng chơi được.","options":["간단할뿐더러","간단하기는커녕","간단할까 봐","간단하려면"],"answer":0,"explanation":"Hai ưu điểm cùng hướng, vế sau có 도 → -(으)ㄹ뿐더러: 간단할뿐더러 (viết liền)."},
+  {"id":"s6u7-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"나는 경기에 ___ 반칙은 절대로 하지 않겠다.","sentenceVi":"Thà thua trận chứ tôi tuyệt đối không chơi phạm luật.","options":["지자마자","질지언정","지느라고","진 덕분에"],"answer":1,"explanation":"Chấp nhận tình huống xấu nhất để nhấn mạnh điều nhất quyết không làm → -(으)ㄹ지언정: 질지언정."},
+  {"id":"s6u7-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"승부를 가리다","vi":"phân định thắng bại"},{"ko":"기량을 펼치다","vi":"thể hiện hết khả năng"},{"ko":"부상을 입다","vi":"bị chấn thương"},{"ko":"역전승을 거두다","vi":"lội ngược dòng giành chiến thắng"},{"ko":"유종의 미를 거두다","vi":"kết thúc trọn vẹn, tốt đẹp"}],"explanation":"거두다 (gặt hái) đi với cả 승리, 역전승 và 유종의 미. 입다 đi với 부상, 피해."},
+  {"id":"s6u7-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"현대 스포츠는 기업의 후원 없이는 유지되기 어렵다. 기업은 선수와 대회를 후원하고, 방송사는 큰돈을 내고 중계권을 산다. 이 돈 덕분에 선수들은 훈련에만 집중할 수 있고 관중은 수준 높은 경기를 즐긴다. 그러나 상업화가 지나치면 문제도 생긴다. 광고 시간에 맞추어 경기 시간을 바꾼다거나 인기 종목에만 돈이 몰린다거나 하는 일이 그 예이다. 그렇게 되면 선수의 건강은 뒤로 밀리기 십상이다. 돈은 스포츠를 키우는 힘이 될 수 있지만 스포츠의 주인이 되어서는 안 된다.","passageVi":"Thể thao hiện đại khó duy trì nếu không có tài trợ của doanh nghiệp. Doanh nghiệp tài trợ cho vận động viên và giải đấu, còn đài truyền hình bỏ số tiền lớn mua bản quyền phát sóng. Nhờ số tiền này, vận động viên có thể chuyên tâm tập luyện và khán giả được xem những trận đấu đẳng cấp cao. Nhưng thương mại hóa quá mức cũng sinh ra vấn đề. Ví dụ như đổi giờ thi đấu cho khớp với giờ quảng cáo, hay tiền chỉ đổ về các môn được ưa chuộng. Khi đó, sức khỏe của vận động viên rất dễ bị đẩy xuống hàng sau. Tiền có thể là sức mạnh nuôi lớn thể thao, nhưng không được trở thành chủ nhân của thể thao.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["방송사는 중계권을 무료로 얻는다.","기업의 후원은 선수에게 전혀 도움이 되지 않는다.","모든 종목이 똑같이 후원을 받는다.","상업화가 지나치면 선수의 건강이 뒤로 밀릴 수 있다."],"answer":3,"explanation":"“그렇게 되면 선수의 건강은 뒤로 밀리기 십상이다” = khi thương mại hóa quá mức, sức khỏe vận động viên rất dễ bị xem nhẹ. Đài truyền hình phải trả nhiều tiền, và tiền tài trợ dồn vào các môn được ưa chuộng."},
+  {"id":"s6u7-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"예전에는 스포츠라고 하면 텔레비전으로 보는 것을 떠올리는 사람이 많았다. 하지만 생활 체육이 대중화되면서 직접 땀을 흘리는 사람이 늘었다. 동네마다 체육 시설이 생겼을뿐더러 퇴근 후에 모여 운동하는 동호회도 많아졌다. 사람들은 이곳에서 건강만 얻는 것이 아니다. 나이도 직업도 다른 사람들이 함께 뛰면서 이웃이 되고 친구가 된다. 물론 운동에 서툴러서 망설이는 사람도 있을 것이다. 그러나 생활 체육의 목적은 이기는 데 있지 않다. 비록 실력이 부족할지라도 함께 즐길 마음만 있으면 충분하다.","passageVi":"Trước đây, nhắc đến thể thao, nhiều người nghĩ tới việc xem trên ti vi. Nhưng khi thể thao quần chúng trở nên phổ biến, số người trực tiếp đổ mồ hôi đã tăng lên. Không những khu phố nào cũng có cơ sở thể thao mà các câu lạc bộ tập trung tập luyện sau giờ làm cũng nhiều lên. Ở đây người ta không chỉ có được sức khỏe. Những người khác nhau về tuổi tác và nghề nghiệp cùng chạy với nhau rồi trở thành hàng xóm, bạn bè. Tất nhiên cũng sẽ có người chần chừ vì chơi thể thao còn vụng. Nhưng mục đích của thể thao quần chúng không nằm ở chiến thắng. Dù trình độ còn kém, chỉ cần có lòng muốn vui cùng nhau là đủ.","question":"Tác giả muốn nói điều gì với người còn chần chừ vì chơi chưa giỏi?","options":["Hãy luyện giỏi rồi mới tham gia","Chỉ cần muốn vui cùng mọi người là đủ","Nên xem trên ti vi thì hơn","Hãy chọn môn dễ giành chiến thắng"],"answer":1,"explanation":"Câu cuối: “실력이 부족할지라도 함께 즐길 마음만 있으면 충분하다” = dù trình độ kém, chỉ cần muốn vui cùng nhau là đủ."},
+  {"id":"s6u7-e7","type":"listen-choice","skill":"listening","prompt":"Nghe lời khuyên và cho biết người nói khuyên điều gì.","audio":"운동할 시간이 없다고 하시는 분들이 많은데요. 엘리베이터 대신 계단을 이용한다거나 한 정거장 먼저 내려서 걷는다거나 하는 것만으로도 충분히 운동이 됩니다.","voice":"female","options":["Đăng ký phòng tập gần nhà","Tập ít nhất một tiếng mỗi ngày","Vận động ngay trong sinh hoạt hằng ngày","Đi thang máy để giữ sức"],"answer":2,"explanation":"Người nói nêu ví dụ bằng -다거나 -다거나 하는 것: đi cầu thang bộ, xuống xe sớm một bến rồi đi bộ, tức là vận động trong sinh hoạt thường ngày."},
+  {"id":"s6u7-e8","type":"listen-choice","skill":"listening","prompt":"Nghe cuộc phỏng vấn vận động viên và chọn ý đúng.","audio":"심판의 판정이 아쉽기는 했지만 받아들이기로 했습니다. 비록 결승에는 오르지 못했을지라도 끝까지 공정하게 싸웠으니까 후회는 없습니다.","voice":"male","options":["Anh ấy chấp nhận quyết định của trọng tài.","Anh ấy đã vào trận chung kết.","Anh ấy đòi thi đấu lại.","Anh ấy hối hận vì đã phạm luật."],"answer":0,"explanation":"“받아들이기로 했습니다” = đã quyết định chấp nhận. Anh không vào được chung kết nhưng không hối hận (후회는 없습니다)."},
+  {"id":"s6u7-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"승부에만 매달리면 운동의 즐거움을 잃기 십상입니다.","voice":"male","words":["승부에만","매달리면","운동의","즐거움을","잃기","십상입니다."],"translation":"Nếu chỉ chăm chăm vào thắng thua thì rất dễ đánh mất niềm vui thể thao.","explanation":"-(으)면 ... -기 십상이다: nếu... thì rất dễ xảy ra điều không hay."},
+  {"id":"s6u7-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"그 선수는 기량이 뛰어날뿐더러 예의도 바릅니다.","voice":"female","words":["그","선수는","기량이","뛰어날뿐더러","예의도","바릅니다."],"translation":"Vận động viên ấy không những trình độ xuất sắc mà còn lễ độ.","explanation":"-(으)ㄹ뿐더러 viết liền, nối hai ưu điểm cùng hướng; vế sau có 도."}
+ ]
+}

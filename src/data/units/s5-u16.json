@@ -1,0 +1,89 @@
+{
+ "vocab": [
+  {"ko":"발효 식품","vi":"thực phẩm lên men","roman":"balhyo sikpum","note":"식품 = thực phẩm.","example":"된장과 김치는 대표적인 발효 식품이다.","exampleVi":"Tương đậu và kimchi là những thực phẩm lên men tiêu biểu."},
+  {"ko":"숙성되다","vi":"chín, ngấu (nhờ ủ lâu)","roman":"sukseongdoeda","note":"숙성 = thục thành; phát âm [숙썽되다].","example":"이 간장은 오 년 동안 숙성된 것이다.","exampleVi":"Loại xì dầu này đã được ủ suốt năm năm."},
+  {"ko":"식재료","vi":"nguyên liệu nấu ăn","roman":"sikjaeryo","note":"Ghép từ 식 (= thực) và 재료 (nguyên liệu); phát âm [식째료].","example":"신선한 식재료를 쓰면 양념을 많이 할 필요가 없다.","exampleVi":"Nếu dùng nguyên liệu tươi thì không cần nêm nếm nhiều."},
+  {"ko":"향신료","vi":"gia vị tạo mùi thơm, cay","roman":"hyangsinnyo","note":"향 = hương, 료 = liệu; phát âm [향신뇨].","example":"인도 음식에는 여러 가지 향신료가 들어간다.","exampleVi":"Món ăn Ấn Độ có nhiều loại gia vị thơm."},
+  {"ko":"조미료","vi":"chất nêm, gia vị điều vị","roman":"jomiryo","note":"조미료 = điều vị liệu.","example":"이 식당은 인공 조미료를 전혀 쓰지 않는다.","exampleVi":"Quán này hoàn toàn không dùng chất nêm nhân tạo."},
+  {"ko":"조리법","vi":"cách chế biến, công thức nấu","roman":"joribeop","note":"법 = pháp (phương pháp); phát âm [조리뻡].","example":"같은 생선이라도 조리법에 따라 맛이 달라진다.","exampleVi":"Dù cùng là một loại cá, vị sẽ khác đi tùy cách chế biến."},
+  {"ko":"주식","vi":"lương thực chính, món ăn chính","roman":"jusik","note":"주식 = chủ thực. Từ đồng âm 주식 còn nghĩa là “cổ phiếu”.","example":"한국과 베트남은 모두 쌀을 주식으로 한다.","exampleVi":"Hàn Quốc và Việt Nam đều lấy gạo làm lương thực chính."},
+  {"ko":"식습관","vi":"thói quen ăn uống","roman":"sikseupgwan","note":"습관 = tập quán (thói quen); phát âm [식씁꽌].","example":"어릴 때의 식습관은 어른이 되어서도 잘 바뀌지 않는다.","exampleVi":"Thói quen ăn uống thời nhỏ khó thay đổi ngay cả khi đã lớn."},
+  {"ko":"상차림","vi":"cách bày mâm cơm, mâm cỗ","roman":"sangcharim","note":"Từ cụm 상을 차리다 (dọn mâm, bày bàn ăn).","example":"명절 상차림은 지역마다 조금씩 다르다.","exampleVi":"Cách bày mâm cỗ ngày lễ mỗi vùng hơi khác nhau."},
+  {"ko":"제철 음식","vi":"món ăn đúng mùa","roman":"jecheol eumsik","note":"제철 = đúng mùa, đúng vụ.","example":"제철 음식은 맛도 좋고 영양도 풍부하다.","exampleVi":"Món ăn đúng mùa vừa ngon vừa giàu dinh dưỡng."},
+  {"ko":"향토 음식","vi":"món đặc sản địa phương","roman":"hyangto eumsik","note":"향토 = hương thổ (quê hương, đất quê).","example":"여행을 가면 꼭 그 지역의 향토 음식을 먹어 본다.","exampleVi":"Đi du lịch tôi nhất định ăn thử món đặc sản của vùng đó."},
+  {"ko":"보양식","vi":"món ăn bồi bổ sức khỏe","roman":"boyangsik","example":"한국에서는 여름에 삼계탕을 보양식으로 즐겨 먹는다.","exampleVi":"Ở Hàn Quốc, mùa hè người ta hay ăn gà hầm sâm làm món bồi bổ."},
+  {"ko":"별미","vi":"món ngon đặc biệt, vị ngon lạ","roman":"byeolmi","note":"별미 = biệt vị.","example":"겨울에 먹는 차가운 국수는 정말 별미다.","exampleVi":"Mì lạnh ăn vào mùa đông đúng là món ngon khác lạ."},
+  {"ko":"감칠맛","vi":"vị ngọt đậm đà, vị umami","roman":"gamchilmat","note":"Phát âm [감칠맏].","example":"멸치를 넣고 끓이면 국물에 감칠맛이 난다.","exampleVi":"Cho cá cơm khô vào nấu thì nước dùng có vị ngọt đậm đà."},
+  {"ko":"담백하다","vi":"thanh đạm, ít béo","roman":"dambaekada","note":"담백 = đạm bạch; phát âm [담배카다].","example":"흰 살 생선은 맛이 담백하다.","exampleVi":"Cá thịt trắng có vị thanh đạm."},
+  {"ko":"얼큰하다","vi":"cay nồng, cay ấm người","roman":"eolkeunhada","note":"Thường nói về nước canh, món hầm.","example":"비가 오는 날에는 얼큰한 찌개가 생각난다.","exampleVi":"Ngày mưa lại thèm món canh hầm cay nồng."},
+  {"ko":"곁들이다","vi":"ăn kèm, dọn kèm","roman":"gyeotdeurida","note":"Phát âm [겯뜨리다]. Hay dùng: N에 N을/를 곁들이다.","example":"고기에 신선한 채소를 곁들여 먹었다.","exampleVi":"Tôi ăn thịt kèm rau tươi."},
+  {"ko":"입맛에 맞다","vi":"hợp khẩu vị","roman":"immase matda","note":"Phát âm [임마세 맏따].","example":"이 음식은 외국인의 입맛에도 잘 맞는다.","exampleVi":"Món này hợp cả khẩu vị người nước ngoài."},
+  {"ko":"김장","vi":"việc muối kimchi cho mùa đông","roman":"gimjang","note":"Cụm hay dùng: 김장을 하다, 김장을 담그다.","example":"우리 가족은 해마다 십일월에 김장을 한다.","exampleVi":"Gia đình tôi năm nào cũng muối kimchi vào tháng mười một."},
+  {"ko":"유래하다","vi":"bắt nguồn từ","roman":"yuraehada","note":"유래 = do lai. Hay dùng: N에서 유래하다.","example":"이 음식의 이름은 지역 이름에서 유래했다.","exampleVi":"Tên món ăn này bắt nguồn từ tên địa phương."}
+ ],
+ "grammar": [
+  {"pattern":"N은/는 물론(이고)","meaning":"N thì tất nhiên, mà cả... cũng...","explanation":"Nêu N là điều hiển nhiên, rồi thêm một điều nữa cũng như vậy. Danh từ ở vế sau thường đi với 도 hoặc 까지 để nhấn mạnh phần thêm vào. 물론 và 물론이고 có nghĩa như nhau; 물론 gọn hơn, hay gặp trong văn viết, còn 물론이고 dùng được cả khi nói lẫn khi viết. Mẫu này chỉ gắn với danh từ; với động từ, tính từ thì dùng -(으)ㄹ 뿐만 아니라 đã học ở Trung cấp 4. Cả hai điều phải cùng chiều: cùng tốt hoặc cùng xấu.","rules":[
+    {"condition":"Danh từ có patchim","form":"N + 은 물론(이고)","sample":"맛 → 맛은 물론(이고)"},
+    {"condition":"Danh từ không có patchim","form":"N + 는 물론(이고)","sample":"김치 → 김치는 물론(이고)"},
+    {"condition":"Danh từ đã có tiểu từ 에, 에서, 에게","form":"N + 에(서)/에게 + 는 물론(이고)","sample":"한국에서 → 한국에서는 물론(이고), 아이에게 → 아이에게는 물론(이고)"}
+   ],"mistakes":[
+    "Gắn vào động từ, tính từ: ❌ 이 집은 맛있는 물론이고 값도 싸다. → ✅ 이 집은 맛은 물론이고 값도 싸다. (hoặc 맛있을 뿐만 아니라)",
+    "Quên 도/까지 ở vế sau: ❌ 어른은 물론이고 아이가 좋아한다. → ✅ 어른은 물론이고 아이도 좋아한다.",
+    "Hai điều trái chiều nhau: ❌ 맛은 물론이고 값은 비싸다. → ✅ 맛은 좋지만 값이 비싸다."
+   ],"examples":[
+    {"ko":"이 반찬은 어른은 물론이고 아이들도 잘 먹는다.","vi":"Món này người lớn thì tất nhiên, cả trẻ con cũng ăn ngon lành."},
+    {"ko":"김치는 한국에서는 물론 해외에서도 인기가 많다.","vi":"Kimchi được ưa chuộng không chỉ ở Hàn Quốc mà cả ở nước ngoài."},
+    {"ko":"그 요리사는 조리법은 물론이고 재료의 역사까지 잘 안다.","vi":"Đầu bếp ấy rành cách nấu là lẽ tất nhiên, đến cả lịch sử của nguyên liệu cũng biết rõ."}
+   ]},
+  {"pattern":"N을/를 비롯해(서)","meaning":"Tiêu biểu là N, kể từ N cho đến...","explanation":"Đưa N ra làm đại diện tiêu biểu nhất, rồi nói đến cả nhóm mà N thuộc về. Vì vậy vế sau phải có từ chỉ nhóm hay số nhiều như 여러, 많은, 모든, 등. Đây là cách nói trang trọng, hay gặp trong bài báo, bài phát biểu, lời giới thiệu. Khi bổ nghĩa cho danh từ đứng sau thì dùng N을/를 비롯한 N. Khác với N은/는 물론: 물론 nhấn rằng N là điều hiển nhiên, còn 비롯해서 chỉ nêu N làm ví dụ đứng đầu.","rules":[
+    {"condition":"Danh từ có patchim","form":"N + 을 비롯해(서)","sample":"비빔밥 → 비빔밥을 비롯해(서)"},
+    {"condition":"Danh từ không có patchim","form":"N + 를 비롯해(서)","sample":"불고기 → 불고기를 비롯해(서)"},
+    {"condition":"Bổ nghĩa cho danh từ phía sau","form":"N + 을/를 비롯한 N","sample":"김치 → 김치를 비롯한 발효 식품"}
+   ],"mistakes":[
+    "Dùng sai tiểu từ: ❌ 김치에 비롯해서 → ✅ 김치를 비롯해서.",
+    "Dùng định ngữ hiện tại: ❌ 쌀을 비롯하는 식재료 → ✅ 쌀을 비롯한 식재료.",
+    "N không thuộc nhóm ở vế sau: ❌ 김치를 비롯해서 여러 과일을 샀다. → ✅ 사과를 비롯해서 여러 과일을 샀다."
+   ],"examples":[
+    {"ko":"비빔밥을 비롯해서 여러 한국 음식이 세계에 알려졌다.","vi":"Nhiều món ăn Hàn Quốc, tiêu biểu là bibimbap, đã được thế giới biết đến."},
+    {"ko":"사장님을 비롯해 모든 직원이 행사에 참석했다.","vi":"Toàn thể nhân viên, đứng đầu là giám đốc, đã tham dự sự kiện."},
+    {"ko":"간장을 비롯한 발효 식품에는 감칠맛이 있다.","vi":"Các thực phẩm lên men, tiêu biểu là xì dầu, có vị ngọt đậm đà."}
+   ]},
+  {"pattern":"N치고(는)","meaning":"So với N thì (khác thường); đã là N thì không ai/không gì là không...","explanation":"Có hai cách dùng. (1) N치고(는): lấy mức bình thường của N làm chuẩn rồi nói rằng trường hợp này là ngoại lệ, khác với điều người ta chờ đợi. (2) N치고: nói rằng mọi N đều như vậy, không có ngoại lệ; vế sau phải là câu phủ định hoặc câu hỏi tu từ như 없다, 드물다, 어디 있어요?. Ở cách dùng (2) thường không thêm 는. So với N에 비해서 đã học, N에 비해서 so sánh được hai thứ bất kỳ, còn ở N치고는 chủ thể phải chính là một thành viên của nhóm N. Dùng được cả khi nói và khi viết.","rules":[
+    {"condition":"Ngoại lệ so với mức chung của N","form":"N + 치고(는) + điều khác mong đợi","sample":"겨울 → 겨울치고는 따뜻하다"},
+    {"condition":"Mọi N đều vậy","form":"N + 치고 + 안/못/모르는 ... 없다","sample":"한국 사람 → 한국 사람치고 김치를 모르는 사람은 없다"},
+    {"condition":"Sau động từ, tính từ (thêm 것)","form":"V/A + (으)ㄴ/는 것치고(는)","sample":"처음 만들다 → 처음 만든 것치고는 맛있다"}
+   ],"mistakes":[
+    "Vế sau đúng như lẽ thường: ❌ 겨울치고는 춥다. → ✅ 겨울치고는 춥지 않다.",
+    "Dùng câu khẳng định cho nghĩa “mọi N”: ❌ 한국 사람치고 김치를 먹는다. → ✅ 한국 사람치고 김치를 안 먹는 사람은 거의 없다.",
+    "Chủ thể không thuộc nhóm N: ❌ 형은 동생치고 키가 작다. → ✅ 형은 동생에 비해서 키가 작다."
+   ],"examples":[
+    {"ko":"이 국은 한국 음식치고는 맵지 않은 편이다.","vi":"Món canh này so với món Hàn thì thuộc loại không cay."},
+    {"ko":"아이들치고 단 음식을 싫어하는 아이는 드물다.","vi":"Đã là trẻ con thì hiếm đứa nào ghét đồ ngọt."},
+    {"ko":"처음 만든 것치고는 아주 맛있네요.","vi":"Lần đầu làm mà được thế này thì ngon quá."}
+   ]}
+ ],
+ "dialogue": {"title":"Phỏng vấn ở nhà hàng món địa phương","context":"Lan, phóng viên chuyên mục ẩm thực, phỏng vấn bếp trưởng Do-yun tại một nhà hàng ở Jeonju.","speakers":{"A":{"name":"Phóng viên Lan","nameKo":"란","gender":"female"},"B":{"name":"Bếp trưởng Do-yun","nameKo":"도윤","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"셰프님, 오늘 소개해 주실 상차림은 어떤 특징이 있나요?","vi":"Thưa bếp trưởng, mâm cơm anh giới thiệu hôm nay có gì đặc biệt ạ?"},
+  {"speaker":"B","ko":"비빔밥을 비롯해서 전주의 향토 음식으로 차린 상입니다. 식재료는 모두 제철에 나온 것만 썼습니다.","vi":"Đây là mâm gồm các món địa phương của Jeonju, tiêu biểu là bibimbap. Nguyên liệu tôi chỉ dùng toàn đồ đúng mùa."},
+  {"speaker":"A","ko":"정말 화려하네요. 그런데 한국 음식치고는 별로 맵지 않은데요?","vi":"Đẹp mắt quá. Nhưng so với món Hàn thì không cay mấy nhỉ?"},
+  {"speaker":"B","ko":"네, 고춧가루를 줄이고 간장과 된장으로 감칠맛을 냈습니다. 그래서 어린이는 물론이고 외국인의 입맛에도 잘 맞습니다.","vi":"Vâng, tôi giảm bột ớt và tạo vị đậm đà bằng xì dầu và tương đậu. Vì vậy trẻ em thì tất nhiên, cả người nước ngoài ăn cũng hợp khẩu vị."},
+  {"speaker":"A","ko":"베트남에도 느억맘을 비롯한 발효 식품이 많아서 그런지 저한테도 맛이 낯설지 않아요.","vi":"Chắc vì Việt Nam cũng có nhiều thực phẩm lên men, tiêu biểu là nước mắm, nên với tôi vị này không lạ."},
+  {"speaker":"B","ko":"그렇지요. 한국 사람치고 된장을 안 먹어 본 사람은 없을 겁니다. 발효는 두 나라 음식 문화의 공통점이지요.","vi":"Đúng vậy. Đã là người Hàn thì chắc không ai chưa từng ăn tương đậu. Lên men là điểm chung của văn hóa ẩm thực hai nước."},
+  {"speaker":"A","ko":"이 된장은 얼마나 오래 숙성된 건가요?","vi":"Tương này đã được ủ bao lâu rồi ạ?"},
+  {"speaker":"B","ko":"삼 년 정도 됐습니다. 오래 숙성될수록 맛이 깊어지지요.","vi":"Khoảng ba năm rồi. Ủ càng lâu thì vị càng sâu."},
+  {"speaker":"A","ko":"집에서 직접 만들어 보고 싶어 하는 독자도 많을 것 같아요.","vi":"Chắc sẽ có nhiều độc giả muốn tự làm ở nhà."},
+  {"speaker":"B","ko":"그럼 기사에 조리법은 물론 재료를 고르는 요령까지 실어 주세요. 제가 자세히 적어 드리겠습니다.","vi":"Vậy trong bài báo, ngoài công thức nấu, chị hãy đăng cả bí quyết chọn nguyên liệu nhé. Tôi sẽ ghi lại chi tiết cho chị."}
+ ]},
+ "exercises": [
+  {"id":"s5u16-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이 식당은 ___ 서비스도 좋아서 늘 손님이 많다.","sentenceVi":"Quán này món ngon thì khỏi nói, phục vụ cũng tốt nên lúc nào cũng đông khách.","options":["맛치고는","맛으로 인해","맛은 물론이고","맛조차"],"answer":2,"explanation":"Nêu một điều hiển nhiên (맛) rồi thêm điều cùng chiều với 도 (서비스도) → N은/는 물론이고."},
+  {"id":"s5u16-e2","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"불고기를 ___ 여러 한국 음식이 해외에서 사랑받고 있다.","sentenceVi":"Nhiều món ăn Hàn Quốc, tiêu biểu là bulgogi, đang được yêu thích ở nước ngoài.","options":["비롯해서","위해서","통해서","향해서"],"answer":0,"explanation":"불고기 là đại diện của nhóm 여러 한국 음식 → N을/를 비롯해서 (tiêu biểu là)."},
+  {"id":"s5u16-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"민호 씨는 요리를 처음 배우는 ___ 칼을 아주 잘 쓴다.","sentenceVi":"So với người mới học nấu ăn thì Min-ho dùng dao rất giỏi.","options":["사람을 비롯해서","사람치고는","사람으로 인해","사람조차"],"answer":1,"explanation":"Người mới học mà dùng dao giỏi là ngoại lệ so với mức chung → N치고는."},
+  {"id":"s5u16-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"입맛에 맞다","vi":"hợp khẩu vị"},{"ko":"담백하다","vi":"thanh đạm"},{"ko":"곁들이다","vi":"ăn kèm"},{"ko":"유래하다","vi":"bắt nguồn"},{"ko":"얼큰하다","vi":"cay nồng"}],"explanation":"입맛에 맞다 = hợp khẩu vị, 담백하다 = thanh đạm, 곁들이다 = ăn kèm, 유래하다 = bắt nguồn, 얼큰하다 = cay nồng."},
+  {"id":"s5u16-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"김장은 겨울 동안 먹을 김치를 한꺼번에 담그는 일이다. 채소를 구하기 어려웠던 시절에 김치는 겨울철의 중요한 음식이었다. 김장은 손이 많이 가는 일이기 때문에 가족은 물론이고 이웃까지 모여 함께 일했다. 일이 끝나면 새로 담근 김치에 삶은 돼지고기를 곁들여 먹으며 이야기를 나누었다. 김장은 음식을 준비하는 일이면서 정을 나누는 행사이기도 했다. 2013년에는 김장 문화가 유네스코 인류무형문화유산에 올랐다. 요즘은 김치를 사 먹는 집이 많아져서 김장하는 모습을 보기가 어려워졌다. 그래도 함께 담그고 나누는 마음은 여러 봉사 행사를 통해 이어지고 있다.","passageVi":"Gimjang là việc muối một lượt số kimchi sẽ ăn trong suốt mùa đông. Vào thời khó kiếm rau, kimchi là món ăn quan trọng của mùa đông. Vì gimjang là việc tốn nhiều công nên không chỉ gia đình mà cả hàng xóm cũng tụ lại cùng làm. Xong việc, mọi người ăn kimchi mới muối kèm thịt lợn luộc và trò chuyện. Gimjang vừa là việc chuẩn bị thức ăn, vừa là dịp chia sẻ tình cảm. Năm 2013, văn hóa gimjang được đưa vào danh sách di sản văn hóa phi vật thể của nhân loại của UNESCO. Ngày nay nhiều nhà mua kimchi về ăn nên khó thấy cảnh muối kimchi hơn. Dù vậy, tinh thần cùng muối và cùng chia sẻ vẫn được tiếp nối qua nhiều hoạt động tình nguyện.","question":"Theo bài viết, ý nghĩa của gimjang là gì?","options":["Là cách kiếm thêm thu nhập trong mùa đông","Là nghi lễ chỉ dành cho người trong nhà","Là cuộc thi nấu ăn giữa các làng","Vừa chuẩn bị thức ăn, vừa gắn kết mọi người"],"answer":3,"explanation":"“음식을 준비하는 일이면서 정을 나누는 행사이기도 했다” = vừa là việc chuẩn bị thức ăn, vừa là dịp chia sẻ tình cảm; hàng xóm cũng cùng tham gia."},
+  {"id":"s5u16-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"음식 문화는 그 지역의 기후와 깊은 관계가 있다. 더운 지역에서는 음식이 쉽게 상하기 때문에 향신료를 쓰거나 음식을 짜게 만드는 일이 많았다. 겨울이 긴 지역에서는 채소를 오래 두고 먹기 위해 소금에 절여 발효시켰다. 주식도 마찬가지다. 비가 많고 따뜻한 지역에서는 쌀을, 건조하고 서늘한 지역에서는 밀을 주로 심었다. 그러나 교통이 발달하면서 이런 차이는 점점 줄어들고 있다. 이제는 어느 나라에서나 쌀과 밀은 물론 먼 나라의 향신료까지 쉽게 살 수 있다. 그래도 어릴 때 익숙해진 입맛은 쉽게 바뀌지 않는 법이다.","passageVi":"Văn hóa ẩm thực có quan hệ sâu sắc với khí hậu của vùng đó. Ở vùng nóng, thức ăn dễ hỏng nên người ta thường dùng gia vị thơm hoặc làm món ăn mặn. Ở vùng có mùa đông dài, người ta ướp muối rồi cho rau lên men để ăn được lâu. Lương thực chính cũng vậy. Vùng mưa nhiều và ấm chủ yếu trồng lúa gạo, vùng khô và mát chủ yếu trồng lúa mì. Tuy nhiên, giao thông phát triển khiến sự khác biệt này ngày càng thu hẹp. Giờ đây ở nước nào cũng dễ dàng mua được gạo và lúa mì, thậm chí cả gia vị của những nước xa xôi. Dẫu vậy, khẩu vị đã quen từ nhỏ vốn không dễ thay đổi.","question":"Theo bài viết, vì sao vùng có mùa đông dài lại cho rau lên men?","options":["Để món ăn có vị cay hơn","Để giữ rau ăn được lâu","Để bán sang các nước khác","Để thay thế gạo và lúa mì"],"answer":1,"explanation":"“채소를 오래 두고 먹기 위해 소금에 절여 발효시켰다” = ướp muối cho rau lên men để ăn được lâu."},
+  {"id":"s5u16-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết chương trình tuần này sẽ làm gì.","audio":"이번 주 방송에서는 여름철 보양식을 소개합니다. 삼계탕은 물론이고 지역마다 다른 별미까지, 집에서 쉽게 따라 할 수 있는 조리법을 알려 드리겠습니다.","voice":"female","options":["Giới thiệu các quán gà hầm sâm nổi tiếng","Hướng dẫn cách nấu các món bồi bổ mùa hè tại nhà","Tổ chức cuộc thi nấu món địa phương","Khuyên mọi người ăn ít vào mùa hè"],"answer":1,"explanation":"Chương trình giới thiệu 여름철 보양식 (món bồi bổ mùa hè) và 집에서 쉽게 따라 할 수 있는 조리법 (cách nấu dễ làm theo ở nhà)."},
+  {"id":"s5u16-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng về người nói.","audio":"저는 한국 음식치고 안 먹어 본 게 거의 없어요. 그중에서도 담백한 음식이 제 입맛에 맞아요. 얼큰한 찌개는 맛있기는 한데 먹고 나면 속이 불편해서 자주 안 먹어요.","voice":"male","options":["Hầu như chưa ăn món Hàn bao giờ.","Ngày nào cũng ăn canh hầm cay.","Cho rằng món thanh đạm thì nhạt nhẽo.","Hợp với những món thanh đạm."],"answer":3,"explanation":"“담백한 음식이 제 입맛에 맞아요” = món thanh đạm hợp khẩu vị tôi. Người này gần như món Hàn nào cũng đã ăn và không hay ăn canh hầm cay."},
+  {"id":"s5u16-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"저희 식당은 쌀을 비롯해서 모든 식재료를 시장에서 직접 고릅니다.","voice":"male","words":["저희 식당은","쌀을","비롯해서","모든","식재료를","시장에서","직접","고릅니다."],"translation":"Nhà hàng chúng tôi trực tiếp chọn mọi nguyên liệu ở chợ, kể từ gạo trở đi.","explanation":"쌀을 비롯해서 nêu đại diện, 모든 식재료를 là cả nhóm; động từ 고릅니다 đứng cuối."},
+  {"id":"s5u16-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"처음 만든 것치고는 국물이 아주 시원하네요.","voice":"female","words":["처음","만든","것치고는","국물이","아주","시원하네요."],"translation":"Lần đầu nấu mà nước dùng thanh ngọt quá.","explanation":"처음 만든 것치고는 = so với việc mới nấu lần đầu; 시원하다 nói về nước canh nghĩa là thanh, dễ chịu."}
+ ]
+}

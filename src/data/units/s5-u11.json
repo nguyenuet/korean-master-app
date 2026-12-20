@@ -1,0 +1,89 @@
+{
+ "vocab": [
+  {"ko":"명소","vi":"danh thắng, địa điểm nổi tiếng","roman":"myeongso","note":"명소 = danh sở (nơi có tiếng). Hay gặp: 관광 명소.","example":"이 다리는 야경이 아름다워서 새로운 명소가 되었다.","exampleVi":"Cây cầu này có cảnh đêm đẹp nên đã trở thành một địa điểm nổi tiếng mới."},
+  {"ko":"유적지","vi":"khu di tích","roman":"yujeokji","note":"유적 = di tích, 지 = địa; phát âm [유적찌].","example":"경주에는 신라 시대의 유적지가 많이 남아 있다.","exampleVi":"Ở Gyeongju còn lại nhiều khu di tích thời Silla."},
+  {"ko":"문화 해설사","vi":"thuyết minh viên văn hóa","roman":"munhwa haeseolsa","note":"해설 = giải thuyết (giải thích, thuyết minh).","example":"문화 해설사의 설명을 들으니까 역사가 더 재미있게 느껴졌다.","exampleVi":"Nghe thuyết minh viên giải thích, tôi thấy lịch sử thú vị hơn hẳn."},
+  {"ko":"숙박 시설","vi":"cơ sở lưu trú","roman":"sukbak siseol","note":"시설 = thi thiết (cơ sở, trang thiết bị); phát âm [숙빡 시설].","example":"축제 기간에는 근처 숙박 시설의 예약이 일찍 마감된다.","exampleVi":"Trong thời gian lễ hội, các cơ sở lưu trú gần đó hết chỗ từ sớm."},
+  {"ko":"당일치기","vi":"đi về trong ngày","roman":"dangilchigi","note":"당일 = đương nhật (ngay trong ngày hôm đó). Hay dùng: 당일치기로 다녀오다.","example":"주말에 부산을 당일치기로 다녀왔더니 좀 피곤하다.","exampleVi":"Cuối tuần tôi đi Busan rồi về ngay trong ngày nên hơi mệt."},
+  {"ko":"성수기","vi":"mùa cao điểm","roman":"seongsugi","note":"성수기 = thịnh nhu kỳ (thời kỳ nhu cầu cao).","example":"성수기에는 비행기표 값이 두 배로 오르기도 한다.","exampleVi":"Vào mùa cao điểm, giá vé máy bay có khi tăng gấp đôi."},
+  {"ko":"비수기","vi":"mùa thấp điểm","roman":"bisugi","note":"비 = phi (không phải). Trái nghĩa: 성수기.","example":"비수기에 여행하면 조용하고 비용도 적게 든다.","exampleVi":"Đi du lịch mùa thấp điểm thì vừa yên tĩnh vừa ít tốn kém."},
+  {"ko":"바가지요금","vi":"giá chặt chém","roman":"bagajiyogeum","note":"Liên quan đến thành ngữ 바가지를 쓰다 (bị chặt chém).","example":"바가지요금 때문에 그 관광지의 이미지가 나빠졌다.","exampleVi":"Vì nạn chặt chém mà hình ảnh của điểm du lịch đó xấu đi."},
+  {"ko":"경유하다","vi":"quá cảnh, đi qua (một điểm)","roman":"gyeongyuhada","note":"경유 = kinh do. Trái nghĩa với 직항 (bay thẳng).","example":"이 비행기는 방콕을 경유해서 서울로 간다.","exampleVi":"Chuyến bay này quá cảnh ở Bangkok rồi đến Seoul."},
+  {"ko":"세계 유산","vi":"di sản thế giới","roman":"segye yusan","note":"세계 = thế giới, 유산 = di sản.","example":"하롱베이는 유네스코 세계 유산이다.","exampleVi":"Vịnh Hạ Long là di sản thế giới UNESCO."},
+  {"ko":"보존되다","vi":"được bảo tồn","roman":"bojondoeda","note":"보존 = bảo tồn. Dạng chủ động: 보존하다.","example":"이 마을에는 옛날 집이 그대로 보존되어 있다.","exampleVi":"Ở ngôi làng này, những ngôi nhà xưa được bảo tồn nguyên vẹn."},
+  {"ko":"소요되다","vi":"tốn, mất (thời gian, chi phí)","roman":"soyodoeda","note":"Trang trọng hơn 걸리다, 들다; hay gặp trong thông báo, hướng dẫn.","example":"박물관 관람에는 약 두 시간이 소요됩니다.","exampleVi":"Tham quan bảo tàng mất khoảng hai tiếng."},
+  {"ko":"인파","vi":"biển người, dòng người","roman":"inpa","note":"인파 = nhân ba (sóng người). Hay dùng: 인파가 몰리다.","example":"불꽃 축제를 보러 온 인파로 길이 막혔다.","exampleVi":"Đường tắc vì dòng người đến xem lễ hội pháo hoa."},
+  {"ko":"발길이 끊이지 않다","vi":"khách đến không ngớt","roman":"balgiri kkeuniji anta","note":"Cụm cố định. 발길 phát âm [발낄].","example":"그 시장에는 외국인 관광객의 발길이 끊이지 않는다.","exampleVi":"Khách nước ngoài đến khu chợ đó không ngớt."},
+  {"ko":"절경","vi":"tuyệt cảnh, cảnh đẹp tuyệt vời","roman":"jeolgyeong","note":"절경 = tuyệt cảnh.","example":"배를 타고 바다 위의 절경을 감상했다.","exampleVi":"Chúng tôi đi thuyền ngắm tuyệt cảnh trên biển."},
+  {"ko":"출입을 통제하다","vi":"hạn chế, kiểm soát ra vào","roman":"churibeul tongjehada","note":"출입 = xuất nhập, 통제 = thống chế.","example":"안전을 위해서 저녁 여덟 시 이후에는 산 출입을 통제한다.","exampleVi":"Vì an toàn, sau tám giờ tối người ta không cho vào núi."},
+  {"ko":"유의하다","vi":"lưu ý","roman":"yuuihada","note":"유의 = lưu ý. Thường dùng: N에 유의하다.","example":"바닥이 미끄러우니 안전에 유의하시기 바랍니다.","exampleVi":"Sàn trơn, xin quý khách lưu ý an toàn."},
+  {"ko":"집결하다","vi":"tập trung, tập kết","roman":"jipgyeolhada","note":"집결 = tập kết; phát âm [집껼하다]. Điểm tập trung: 집결 장소.","example":"내일 아침 여덟 시까지 호텔 앞에 집결해 주십시오.","exampleVi":"Xin quý khách tập trung trước khách sạn trước tám giờ sáng mai."},
+  {"ko":"한눈에 내려다보이다","vi":"nhìn xuống thấy trọn trong tầm mắt","roman":"hannune naeryeodaboida","example":"전망대에 올라가면 도시가 한눈에 내려다보인다.","exampleVi":"Lên đài quan sát thì cả thành phố thu trọn vào tầm mắt."},
+  {"ko":"이색적이다","vi":"độc đáo, khác lạ","roman":"isaekjeogida","note":"이색 = dị sắc; phát âm [이색쩌기다].","example":"동굴 안에서 열린 음악회는 아주 이색적이었다.","exampleVi":"Buổi hòa nhạc tổ chức trong hang động rất độc đáo."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄴ/는데도","meaning":"Mặc dù..., dù... mà vẫn...","explanation":"Nêu một sự việc có thật ở vế trước, rồi kết quả ở vế sau trái với điều người ta chờ đợi. Vế trước phải là sự thật đã biết, khác với -아/어도 có thể dùng cho cả giả định (비가 와도 = dù có mưa, 비가 오는데도 = đang mưa thật mà vẫn). Vế sau là lời tường thuật hoặc câu hỏi, không dùng mệnh lệnh hay rủ rê. Trước đuôi này dùng được quá khứ -았/었-. Có thể thêm 불구하고 để nhấn mạnh; so với -(으)ㅁ에도 불구하고 rất trang trọng thì -(으)ㄴ/는데도 dùng tốt cả khi nói lẫn khi viết.","rules":[
+    {"condition":"Động từ; 있다, 없다","form":"V + 는데도","sample":"먹다 → 먹는데도, 살다 → 사는데도, 없다 → 없는데도"},
+    {"condition":"Tính từ","form":"A + (으)ㄴ데도","sample":"비싸다 → 비싼데도, 많다 → 많은데도, 춥다 → 추운데도"},
+    {"condition":"Quá khứ (cả động từ và tính từ)","form":"V/A + 았/었는데도","sample":"예약하다 → 예약했는데도, 좋다 → 좋았는데도"},
+    {"condition":"Danh từ","form":"N + 인데도","sample":"비수기 → 비수기인데도, 평일 → 평일인데도"}
+   ],"mistakes":[
+    "Vế sau là mệnh lệnh: ❌ 비가 오는데도 출발하세요. → ✅ 비가 와도 출발하세요. (-(으)ㄴ/는데도 chỉ dùng để tường thuật.)",
+    "Dùng cho điều chưa xảy ra: ❌ 내일 비가 오는데도 갈 거예요. → ✅ 내일 비가 와도 갈 거예요.",
+    "Chia tính từ như động từ: ❌ 비싸는데도 → ✅ 비싼데도."
+   ],"examples":[
+    {"ko":"평일인데도 유적지에 관람객이 많았다.","vi":"Dù là ngày thường, khu di tích vẫn đông khách tham quan."},
+    {"ko":"지도를 보면서 갔는데도 길을 잃어버렸어요.","vi":"Tôi vừa đi vừa xem bản đồ mà vẫn bị lạc."},
+    {"ko":"숙박 시설이 부족한데도 축제를 찾는 사람은 해마다 늘고 있다.","vi":"Mặc dù thiếu cơ sở lưu trú, số người tìm đến lễ hội vẫn tăng hằng năm."}
+   ]},
+  {"pattern":"V/A-(으)ㄴ/는 셈이다","meaning":"Coi như là, có thể xem là","explanation":"Diễn tả rằng sự việc không hoàn toàn đúng như thế, nhưng tính ra, xét kỹ thì gần như vậy. 셈 vốn nghĩa là “phép tính”, nên trước đó thường có căn cứ như con số, so sánh. Hay đi với 거의, 결국, 이 정도면. Không dùng cho sự thật hiển nhiên, đúng y nguyên. Chú ý: -(으)ㄹ 셈이다 lại có nghĩa khác là “định làm gì”. Dùng được cả khi nói và khi viết.","rules":[
+    {"condition":"Động từ, việc đang diễn ra hoặc lặp lại","form":"V + 는 셈이다","sample":"매일 만나다 → 매일 만나는 셈이다"},
+    {"condition":"Động từ, việc đã xong","form":"V + (으)ㄴ 셈이다","sample":"끝나다 → 끝난 셈이다, 다 읽다 → 다 읽은 셈이다"},
+    {"condition":"Tính từ","form":"A + (으)ㄴ 셈이다","sample":"싸다 → 싼 셈이다, 좋다 → 좋은 셈이다"},
+    {"condition":"Danh từ","form":"N + 인 셈이다","sample":"고향 → 고향인 셈이다"}
+   ],"mistakes":[
+    "Dùng cho sự thật hiển nhiên: ❌ 저는 베트남에서 태어났으니까 베트남 사람인 셈이에요. → ✅ 저는 한국에서 20년을 살았으니까 한국이 고향인 셈이에요.",
+    "Nhầm với -(으)ㄹ 셈이다: ❌ 열 개 중에서 아홉 개를 했으니 거의 다 할 셈이다. → ✅ 거의 다 한 셈이다. (할 셈이다 = định làm.)"
+   ],"examples":[
+    {"ko":"숙소와 식사가 포함되어 있으니 이 정도면 싼 셈이에요.","vi":"Đã gồm chỗ ở và bữa ăn nên giá này coi như là rẻ."},
+    {"ko":"주말마다 산에 가니까 한 달에 네 번은 가는 셈이다.","vi":"Cuối tuần nào tôi cũng đi núi, nên tính ra mỗi tháng đi bốn lần."},
+    {"ko":"마지막 유적지까지 봤으니 오늘 일정은 다 끝난 셈입니다.","vi":"Đã xem đến khu di tích cuối cùng rồi nên lịch trình hôm nay coi như đã xong."}
+   ]},
+  {"pattern":"여간 V/A-지 않다","meaning":"Không phải... bình thường đâu, vô cùng...","explanation":"Hình thức là phủ định nhưng nghĩa là khẳng định mạnh: 여간 어렵지 않다 = rất khó. Phó từ 여간 nghĩa là “vừa phải, bình thường”, và luôn phải đi với vế phủ định. Chủ yếu dùng với tính từ, hoặc động từ chỉ trạng thái, mức độ như 힘들다, 신경 쓰이다. Biến thể cùng nghĩa: 여간 A-(으)ㄴ 것이 아니다, 여간 A-(으)ㄴ N이/가 아니다. Thì được chia ở 않다 (않았다). Không dùng trong mệnh lệnh, rủ rê.","rules":[
+    {"condition":"Động từ, tính từ","form":"여간 + V/A + 지 않다","sample":"힘들다 → 여간 힘들지 않다, 아름답다 → 여간 아름답지 않다"},
+    {"condition":"Quá khứ","form":"여간 + V/A + 지 않았다","sample":"춥다 → 여간 춥지 않았다"},
+    {"condition":"Biến thể với 것, danh từ","form":"여간 A-(으)ㄴ 것이/N이 아니다","sample":"어렵다 → 여간 어려운 것이 아니다, 여간 어려운 일이 아니다"}
+   ],"mistakes":[
+    "Thiếu vế phủ định: ❌ 표를 구하기가 여간 어렵다. → ✅ 표를 구하기가 여간 어렵지 않다.",
+    "Hiểu sai nghĩa: 여간 친절하지 않다 không phải là “không thân thiện”, mà là “thân thiện vô cùng”."
+   ],"examples":[
+    {"ko":"성수기에 방을 구하는 것은 여간 어렵지 않다.","vi":"Tìm phòng vào mùa cao điểm khó vô cùng."},
+    {"ko":"겨울 산에서 본 해가 여간 아름답지 않았어요.","vi":"Mặt trời nhìn từ ngọn núi mùa đông đẹp vô cùng."},
+    {"ko":"많은 손님을 안내하는 것은 여간 힘든 일이 아니다.","vi":"Hướng dẫn đông khách không phải là việc nhẹ nhàng gì."}
+   ]}
+ ],
+ "dialogue": {"title":"Khảo sát tour Gyeongju","context":"Tuấn, nhân viên một công ty du lịch Việt Nam, đến chùa Bulguksa khảo sát và được thuyết minh viên Ji-yeon hướng dẫn.","speakers":{"A":{"name":"Thuyết minh viên Ji-yeon","nameKo":"지연","gender":"female"},"B":{"name":"Tuấn","nameKo":"뚜언","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"안녕하세요? 오늘 불국사를 안내해 드릴 문화 해설사 박지연입니다.","vi":"Xin chào anh. Tôi là Park Ji-yeon, thuyết minh viên văn hóa sẽ hướng dẫn anh tham quan chùa Bulguksa hôm nay."},
+  {"speaker":"B","ko":"베트남 여행사에서 온 뚜언입니다. 비수기인데도 관광객이 정말 많네요.","vi":"Tôi là Tuấn, đến từ một công ty du lịch Việt Nam. Dù là mùa thấp điểm mà khách du lịch vẫn đông thật."},
+  {"speaker":"A","ko":"네, 일 년 내내 발길이 끊이지 않는 명소거든요. 특히 가을에는 인파가 몰려서 사진을 찍기가 여간 힘들지 않습니다.","vi":"Vâng, đây là danh thắng quanh năm khách đến không ngớt mà. Đặc biệt vào mùa thu, người đổ về đông nên chụp ảnh vất vả vô cùng."},
+  {"speaker":"B","ko":"저희 손님들은 서울에서 당일치기로 오실 예정인데, 하루에 다 볼 수 있을까요?","vi":"Khách của chúng tôi dự định từ Seoul xuống rồi về trong ngày, liệu một ngày có xem hết được không ạ?"},
+  {"speaker":"A","ko":"불국사와 석굴암만 보시면 가능합니다. 하지만 경주는 도시 전체가 박물관인 셈이라서 이틀은 필요해요.","vi":"Nếu chỉ xem Bulguksa và Seokguram thì được. Nhưng Gyeongju thì cả thành phố coi như là một bảo tàng nên cần hai ngày."},
+  {"speaker":"B","ko":"그렇군요. 그러면 숙박 시설도 알아봐야겠네요. 성수기에는 방을 구하기가 어렵지요?","vi":"Ra vậy. Thế thì tôi cũng phải tìm hiểu chỗ lưu trú thôi. Mùa cao điểm khó tìm phòng đúng không ạ?"},
+  {"speaker":"A","ko":"네, 여간 어렵지 않아요. 적어도 한두 달 전에 예약하시는 게 좋습니다.","vi":"Vâng, khó vô cùng. Anh nên đặt trước ít nhất một hai tháng."},
+  {"speaker":"B","ko":"석굴암까지는 얼마나 걸립니까?","vi":"Đến Seokguram thì mất bao lâu ạ?"},
+  {"speaker":"A","ko":"버스로 이십 분 정도 소요됩니다. 날씨가 맑으면 산 위에서 동해가 한눈에 내려다보여요.","vi":"Đi xe buýt mất khoảng hai mươi phút. Nếu trời trong thì từ trên núi nhìn xuống thấy trọn biển Đông của Hàn Quốc."},
+  {"speaker":"B","ko":"천 년이 넘은 탑인데도 이렇게 잘 보존되어 있네요. 손님들께 꼭 소개하고 싶습니다.","vi":"Tháp đã hơn một nghìn năm mà vẫn được bảo tồn tốt thế này. Tôi rất muốn giới thiệu với khách của mình."}
+ ]},
+ "exercises": [
+  {"id":"s5u11-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"그 섬은 교통이 ___ 관광객의 발길이 끊이지 않는다.","sentenceVi":"Mặc dù giao thông bất tiện, khách du lịch vẫn đến hòn đảo đó không ngớt.","options":["불편하려면","불편한데도","불편할까 봐","불편하든지"],"answer":1,"explanation":"Sự thật ở vế trước trái với kết quả ở vế sau → -(으)ㄴ/는데도. 불편하다 là tính từ nên thành 불편한데도."},
+  {"id":"s5u11-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"명소 열 곳 중에서 아홉 곳을 봤으니 거의 다 ___.","sentenceVi":"Đã xem chín trong mười danh thắng nên coi như là xem gần hết rồi.","options":["볼 뻔했다","볼 줄 모른다","본 적이 없다","본 셈이다"],"answer":3,"explanation":"Tính ra thì gần như đã xem hết → -(으)ㄴ 셈이다: 본 셈이다. 볼 뻔했다 = suýt xem, 본 적이 없다 = chưa từng xem."},
+  {"id":"s5u11-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"산 위에서 내려다보이는 절경이 여간 ___.","sentenceVi":"Tuyệt cảnh nhìn từ trên núi xuống đẹp vô cùng.","options":["아름답지 않다","아름답다","아름다울 것이다","아름다운 편이다"],"answer":0,"explanation":"여간 luôn đi với vế phủ định nhưng mang nghĩa khẳng định mạnh: 여간 아름답지 않다 = đẹp vô cùng."},
+  {"id":"s5u11-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"발길이 끊이지 않다","vi":"khách đến không ngớt"},{"ko":"출입을 통제하다","vi":"hạn chế ra vào"},{"ko":"바가지요금","vi":"giá chặt chém"},{"ko":"당일치기","vi":"đi về trong ngày"},{"ko":"세계 유산","vi":"di sản thế giới"}],"explanation":"발길이 끊이지 않다 = khách đến không ngớt, 출입을 통제하다 = hạn chế ra vào, 바가지요금 = giá chặt chém, 당일치기 = đi về trong ngày, 세계 유산 = di sản thế giới."},
+  {"id":"s5u11-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"나는 여행을 좋아하지만 성수기에는 거의 떠나지 않는다. 유명한 관광지는 인파 때문에 걷기가 여간 힘들지 않기 때문이다. 또 이 시기에는 바가지요금을 받는 가게도 있다. 그래서 나는 주로 비수기에 여행을 간다. 작년 11월에는 조용한 바닷가 마을에서 일주일을 보냈다. 방값이 여름의 절반이었으니 같은 돈으로 두 배를 즐긴 셈이다. 문을 닫은 식당이 많아서 조금 불편하기는 했다. 그런데도 나는 그 여행을 가장 좋은 추억으로 기억하고 있다.","passageVi":"Tôi thích du lịch nhưng hầu như không đi vào mùa cao điểm. Đó là vì các điểm du lịch nổi tiếng đông nghịt, đi lại vất vả vô cùng. Thêm vào đó, thời kỳ này còn có những cửa hàng lấy giá chặt chém. Vì vậy tôi chủ yếu đi du lịch vào mùa thấp điểm. Tháng 11 năm ngoái, tôi đã ở một ngôi làng ven biển yên tĩnh một tuần. Giá phòng chỉ bằng một nửa mùa hè, nên coi như cùng một số tiền mà được tận hưởng gấp đôi. Nhiều quán ăn đóng cửa nên cũng hơi bất tiện. Dù vậy, tôi vẫn nhớ chuyến đi đó là kỷ niệm đẹp nhất.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["여름에는 방값이 더 쌌다.","이 사람은 주로 성수기에 여행한다.","바닷가 마을에는 문을 닫은 식당이 많았다.","이 사람은 작년 여행을 후회하고 있다."],"answer":2,"explanation":"“문을 닫은 식당이 많아서 조금 불편하기는 했다.” Giá phòng tháng 11 chỉ bằng nửa mùa hè, tác giả đi mùa thấp điểm và nhớ chuyến đi là kỷ niệm đẹp nhất."},
+  {"id":"s5u11-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"관광객이 많아지는 것이 항상 좋은 일은 아니다. 산 위에 있는 한 작은 마을은 벽에 그린 이색적인 그림으로 유명해졌다. 그 후 평일인데도 하루에 수백 명이 마을을 찾아온다. 주민들은 소음과 쓰레기 때문에 생활이 여간 불편하지 않다고 말한다. 조용히 해 달라는 안내문을 붙였는데도 상황은 달라지지 않았다. 결국 마을에서는 저녁 여섯 시 이후에 관광객의 출입을 통제하기로 했다. 관광지는 누군가가 살고 있는 집이기도 하다. 여행을 즐기는 것만큼 주민을 생각하는 마음도 중요하다.","passageVi":"Khách du lịch tăng lên không phải lúc nào cũng là điều tốt. Một ngôi làng nhỏ trên núi đã nổi tiếng nhờ những bức bích họa độc đáo. Sau đó, dù là ngày thường, mỗi ngày vẫn có hàng trăm người tìm đến làng. Người dân nói rằng cuộc sống bất tiện vô cùng vì tiếng ồn và rác. Dù đã dán thông báo xin giữ yên lặng, tình hình vẫn không thay đổi. Cuối cùng làng quyết định hạn chế khách du lịch ra vào sau sáu giờ tối. Điểm du lịch cũng là nhà của ai đó đang sống. Biết nghĩ cho người dân cũng quan trọng như việc tận hưởng chuyến đi.","question":"Vì sao ngôi làng quyết định hạn chế ra vào buổi tối?","options":["Vì các bức bích họa cần được vẽ lại","Vì đường lên núi ban đêm nguy hiểm","Vì lượng khách đã giảm mạnh","Vì tiếng ồn và rác làm người dân khổ sở"],"answer":3,"explanation":"“소음과 쓰레기 때문에 생활이 여간 불편하지 않다” = cuộc sống bất tiện vô cùng vì tiếng ồn và rác; dán thông báo không có tác dụng nên làng mới hạn chế ra vào."},
+  {"id":"s5u11-e7","type":"listen-choice","skill":"listening","prompt":"Nghe hướng dẫn viên thông báo và cho biết khách phải làm gì lúc bốn giờ.","audio":"지금부터 두 시간 동안 자유롭게 유적지를 구경하시고, 네 시까지 입구 앞에 집결해 주십시오. 바닥이 미끄러우니 안전에 유의하시기 바랍니다.","voice":"female","options":["Lên xe về khách sạn","Tập trung trước lối vào","Bắt đầu tham quan tự do","Mua vé vào khu di tích"],"answer":1,"explanation":"“네 시까지 입구 앞에 집결해 주십시오” = xin tập trung trước lối vào trước bốn giờ."},
+  {"id":"s5u11-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng với lời người nói.","audio":"직항 표가 너무 비싸서 홍콩을 경유하는 비행기를 탔어요. 시간은 네 시간이나 더 걸렸지만 삼십만 원을 아꼈으니 잘한 셈이에요.","voice":"male","options":["Anh ấy hài lòng với lựa chọn của mình.","Anh ấy đã bay thẳng.","Chuyến bay đến sớm hơn dự kiến.","Anh ấy phải trả thêm ba trăm nghìn won."],"answer":0,"explanation":"“삼십만 원을 아꼈으니 잘한 셈이에요” = tiết kiệm được ba trăm nghìn won nên coi như làm vậy là đúng. Anh ấy bay quá cảnh Hồng Kông và mất thêm bốn tiếng."},
+  {"id":"s5u11-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"두 달 전에 예약했는데도 좋은 방을 구하지 못했다.","voice":"female","words":["두 달 전에","예약했는데도","좋은","방을","구하지","못했다."],"translation":"Dù đã đặt trước hai tháng, tôi vẫn không tìm được phòng tốt.","explanation":"예약했는데도 là dạng quá khứ của -(으)ㄴ/는데도; vế sau nêu kết quả trái với mong đợi."},
+  {"id":"s5u11-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"성수기에 숙박 시설을 예약하기가 여간 어렵지 않습니다.","voice":"male","words":["성수기에","숙박 시설을","예약하기가","여간","어렵지","않습니다."],"translation":"Đặt chỗ lưu trú vào mùa cao điểm khó vô cùng.","explanation":"여간 đứng ngay trước 어렵지 않습니다; cả cụm nghĩa là “khó vô cùng”."}
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {"ko":"표준어","vi":"tiếng chuẩn, ngôn ngữ chuẩn","roman":"pyojuneo","note":"표준어 = tiêu chuẩn ngữ.","example":"뉴스를 진행하는 사람은 표준어를 써야 한다.","exampleVi":"Người dẫn bản tin phải dùng tiếng chuẩn."},
+  {"ko":"사투리","vi":"tiếng địa phương, phương ngữ","roman":"saturi","note":"Từ trang trọng hơn: 방언 (phương ngôn).","example":"할머니는 서울에 사시면서도 고향 사투리를 쓰신다.","exampleVi":"Bà tôi sống ở Seoul nhưng vẫn nói tiếng địa phương quê nhà."},
+  {"ko":"외래어","vi":"từ ngoại lai, từ vay mượn","roman":"oeraeeo","note":"외래어 = ngoại lai ngữ. Ví dụ: 버스, 컴퓨터, 라디오.","example":"‘커피’는 이제 누구나 쓰는 외래어이다.","exampleVi":"“커피” giờ là từ ngoại lai mà ai cũng dùng."},
+  {"ko":"신조어","vi":"từ mới (mới được tạo ra)","roman":"sinjoeo","note":"신조어 = tân tạo ngữ.","example":"해마다 수많은 신조어가 생겼다가 사라진다.","exampleVi":"Hằng năm vô số từ mới ra đời rồi lại biến mất."},
+  {"ko":"줄임말","vi":"từ viết tắt, từ rút gọn","roman":"jurimmal","note":"Từ động từ 줄이다 (rút ngắn) + 말. Ví dụ: 아르바이트 → 알바.","example":"줄임말을 많이 쓰면 부모님이 잘 못 알아들으신다.","exampleVi":"Dùng nhiều từ rút gọn thì bố mẹ khó mà hiểu được."},
+  {"ko":"순화하다","vi":"làm trong sáng, thanh lọc (ngôn ngữ)","roman":"sunhwahada","note":"순화 = thuần hóa (làm cho trong sạch). Hay gặp: 언어 순화, 쉬운 말로 순화하다.","example":"어려운 행정 용어를 쉬운 말로 순화하고 있다.","exampleVi":"Người ta đang chuyển các thuật ngữ hành chính khó sang lời lẽ dễ hiểu."},
+  {"ko":"모국어","vi":"tiếng mẹ đẻ","roman":"mogugeo","note":"모국어 = mẫu quốc ngữ.","example":"외국에서 오래 살더라도 모국어를 잊어서는 안 된다.","exampleVi":"Dù sống lâu ở nước ngoài cũng không được quên tiếng mẹ đẻ."},
+  {"ko":"의사소통","vi":"sự giao tiếp, trao đổi ý kiến","roman":"uisasotong","note":"Hay gặp: 의사소통이 되다, 의사소통 능력.","example":"표정과 몸짓도 중요한 의사소통 방법이다.","exampleVi":"Nét mặt và cử chỉ cũng là phương tiện giao tiếp quan trọng."},
+  {"ko":"은어","vi":"tiếng lóng (trong một nhóm)","roman":"euneo","note":"은어 = ẩn ngữ: từ riêng của một nhóm để người ngoài không hiểu.","example":"십 대들이 쓰는 은어를 이해하는 부모는 많지 않다.","exampleVi":"Không nhiều bố mẹ hiểu tiếng lóng của tuổi teen."},
+  {"ko":"비속어","vi":"từ thô tục","roman":"bisogeo","note":"비속어 = ti tục ngữ.","example":"방송에서 비속어를 쓰면 시청자의 항의를 받는다.","exampleVi":"Dùng từ thô tục trên sóng sẽ bị khán giả phản đối."},
+  {"ko":"남용하다","vi":"lạm dụng","roman":"namyonghada","note":"남용 = lạm dụng; phát âm [나묭하다].","example":"광고에서 외국어를 남용하는 것은 바람직하지 않다.","exampleVi":"Lạm dụng ngoại ngữ trong quảng cáo là điều không nên."},
+  {"ko":"고유어","vi":"từ thuần (Hàn)","roman":"goyueo","note":"고유어 = cố hữu ngữ. Ví dụ: 하늘, 사람, 바다.","example":"‘하늘’과 ‘바다’는 아름다운 고유어이다.","exampleVi":"“하늘” (bầu trời) và “바다” (biển) là những từ thuần Hàn đẹp."},
+  {"ko":"한자어","vi":"từ Hán Hàn","roman":"hanjaeo","note":"Phát âm [한짜어]. Ví dụ: 학교 = học hiệu.","example":"베트남 사람은 한자어를 비교적 쉽게 배운다.","exampleVi":"Người Việt học từ Hán Hàn tương đối dễ."},
+  {"ko":"어원","vi":"từ nguyên, nguồn gốc của từ","roman":"eowon","note":"어원 = ngữ nguyên.","example":"단어의 어원을 알면 뜻을 오래 기억할 수 있다.","exampleVi":"Biết từ nguyên của từ thì nhớ nghĩa được lâu."},
+  {"ko":"창제하다","vi":"sáng chế, sáng tạo ra (chữ viết, chế độ)","roman":"changjehada","note":"창제 = sáng chế. Chủ yếu dùng với 훈민정음, 한글.","example":"세종대왕은 백성을 위해 훈민정음을 창제했다.","exampleVi":"Vua Sejong đã sáng tạo ra Huấn dân chính âm vì dân chúng."},
+  {"ko":"훈민정음","vi":"Huấn dân chính âm (tên ban đầu của chữ Hangeul)","roman":"hunminjeongeum","note":"Nghĩa là “âm đúng để dạy dân”.","example":"훈민정음은 오늘날 한글이라고 불린다.","exampleVi":"Huấn dân chính âm ngày nay được gọi là Hangeul."},
+  {"ko":"자음","vi":"phụ âm","roman":"jaeum","note":"자음 = tử âm. Từ hay đi kèm khi giải thích chữ viết: 기관 (cơ quan phát âm), 본뜨다 (mô phỏng theo).","example":"한글의 기본 자음은 모두 열네 개이다.","exampleVi":"Hangeul có tất cả mười bốn phụ âm cơ bản."},
+  {"ko":"모음","vi":"nguyên âm","roman":"moeum","note":"모음 = mẫu âm.","example":"한국어의 모음은 외국인이 발음하기 쉽지 않다.","exampleVi":"Nguyên âm tiếng Hàn không dễ phát âm với người nước ngoài."},
+  {"ko":"격식","vi":"nghi thức, sự trang trọng","roman":"gyeoksik","note":"격식 = cách thức; phát âm [격씩]. Hay gặp: 격식을 차리다, 격식에 맞다.","example":"공식적인 자리에서는 격식에 맞는 말을 써야 한다.","exampleVi":"Ở nơi chính thức phải dùng lời lẽ đúng nghi thức."},
+  {"ko":"규범","vi":"quy phạm, chuẩn mực","roman":"gyubeom","note":"규범 = quy phạm.","example":"언어 규범도 시대에 따라 조금씩 바뀐다.","exampleVi":"Chuẩn mực ngôn ngữ cũng thay đổi dần theo thời đại."}
+ ],
+ "grammar": [
+  {"pattern":"V-(으)ㄹ 겸","meaning":"Nhân thể để..., vừa để... vừa để...","explanation":"Diễn tả làm một hành động nhưng nhắm tới hai hay nhiều mục đích cùng lúc. Hay gặp ở dạng N도 V-(으)ㄹ 겸, hoặc lặp lại V-(으)ㄹ 겸 V-(으)ㄹ 겸 (해서). Danh từ nối trực tiếp: 거실 겸 서재, 아침 겸 점심. Chỉ đi với động từ, luôn dùng -(으)ㄹ, không gắn -았/었-. Vế sau có thể là câu kể, mệnh lệnh hay rủ rê. Khác với -는 김에: -는 김에 là nhân lúc làm việc này thì tiện tay làm việc khác, còn -(으)ㄹ 겸 là các mục đích đã có từ đầu.","rules":[
+    {"condition":"Động từ không có patchim hoặc có patchim ㄹ","form":"V + ㄹ 겸","sample":"배우다 → 배울 겸, 놀다 → 놀 겸"},
+    {"condition":"Động từ có patchim","form":"V + 을 겸","sample":"찾다 → 찾을 겸, 듣다 → 들을 겸"},
+    {"condition":"Danh từ","form":"N1 겸 N2","sample":"식당 겸 카페, 작가 겸 번역가"}
+   ],"mistakes":[
+    "Gắn quá khứ: ❌ 친구도 만났을 겸 서울에 갔다. → ✅ 친구도 만날 겸 서울에 갔다.",
+    "Dùng khi chỉ có một mục đích duy nhất: ❌ 시험에 합격할 겸 공부한다. → ✅ 시험에 합격하려고 공부한다."
+   ],"examples":[
+    {"ko":"바람도 쐴 겸 산책하러 나갑시다.","vi":"Ta ra ngoài đi dạo, nhân thể hóng gió luôn đi."},
+    {"ko":"한국어도 연습할 겸 한국 문화도 배울 겸 동아리에 들었어요.","vi":"Tôi vào câu lạc bộ vừa để luyện tiếng Hàn vừa để tìm hiểu văn hóa Hàn."},
+    {"ko":"늦게 일어나서 아침 겸 점심을 먹었다.","vi":"Tôi dậy muộn nên ăn sáng kiêm luôn ăn trưa."}
+   ]},
+  {"pattern":"V/A-고말고요","meaning":"Tất nhiên là... rồi, còn phải nói","explanation":"Dùng khi trả lời để khẳng định mạnh mẽ điều đối phương vừa hỏi, hoặc đồng tình, nhận lời một cách vui vẻ, dứt khoát. Đây là đuôi câu khẩu ngữ, chỉ xuất hiện trong lời đáp, không dùng để mở đầu câu chuyện hay trong văn viết. Nói thân mật bỏ 요: -고말고. Hay đi kèm 그럼요, 물론이지요, 당연하지요. Khi nói việc mình sẽ làm, vẫn dùng dạng hiện tại: 도와드리고말고요, không thêm -겠-. Chủ ngữ và thì tương đối tự do: có thể dùng -았/었고말고요.","rules":[
+    {"condition":"Động từ, tính từ","form":"V/A + 고말고요","sample":"가다 → 가고말고요, 좋다 → 좋고말고요"},
+    {"condition":"Quá khứ","form":"V/A + 았/었고말고요","sample":"읽다 → 읽었고말고요, 힘들다 → 힘들었고말고요"},
+    {"condition":"Danh từ","form":"N + (이)고말고요","sample":"친구 → 친구고말고요, 사실 → 사실이고말고요"}
+   ],"mistakes":[
+    "Thêm -겠-: ❌ 내일 꼭 가겠고말고요. → ✅ 내일 꼭 가고말고요.",
+    "Dùng để mở đầu, không phải lời đáp: ❌ 안녕하세요? 저는 학생이고말고요. → ✅ 안녕하세요? 저는 학생이에요."
+   ],"examples":[
+    {"ko":"가: 이 표현이 자연스러워요? 나: 자연스럽고말고요. 저도 자주 써요.","vi":"A: Cách nói này có tự nhiên không? B: Tất nhiên là tự nhiên rồi. Tôi cũng hay dùng."},
+    {"ko":"가: 제 부탁을 들어주실 수 있으세요? 나: 들어드리고말고요.","vi":"A: Anh giúp tôi việc này được không? B: Tất nhiên là được rồi."},
+    {"ko":"가: 그때 많이 힘드셨지요? 나: 힘들었고말고요.","vi":"A: Hồi đó chị vất vả lắm phải không? B: Vất vả chứ, còn phải nói."}
+   ]},
+  {"pattern":"V/A-(ㄴ/는)다고 (nâng cao)","meaning":"Cứ cho là... (thì cũng không hẳn...); vì nghĩ là...","explanation":"Cao cấp 5 đã học -(ㄴ/는)다고 chỉ lý do, căn cứ, như trong 바쁘다고 거절했다 (từ chối, lấy cớ bận). Ở đây ta dùng sâu hơn theo hai hướng. Thứ nhất, -다고 (해서) đi với vế sau phủ định -는 것은 아니다, -(으)면 안 되다: người nói thừa nhận vế trước nhưng phủ nhận kết luận thường được rút ra từ đó. Thứ hai, -다고 đi với câu hỏi tu từ -겠어요?, -(으)ㄹ까요? để nói “có... thì cũng đâu có...”. Trong hướng thứ nhất có thể thêm 해서 mà nghĩa không đổi. Vế sau không phải là câu khẳng định đơn thuần; nếu chỉ nêu nguyên nhân thì dùng -아/어서.","rules":[
+    {"condition":"Động từ hiện tại","form":"V + ㄴ다고 / 는다고","sample":"알다 → 안다고, 읽다 → 읽는다고"},
+    {"condition":"Tính từ; quá khứ","form":"A + 다고; V/A + 았/었다고","sample":"비싸다 → 비싸다고, 배웠다 → 배웠다고"},
+    {"condition":"Danh từ","form":"N + (이)라고","sample":"한국 사람 → 한국 사람이라고, 교수 → 교수라고"},
+    {"condition":"Vế sau thường gặp","form":"-는 것은 아니다, -(으)면 안 되다, -겠어요?","sample":"비싸다고 다 좋은 것은 아니다."}
+   ],"mistakes":[
+    "Nhầm dạng với danh từ: ❌ 외국인다고 다 모르는 것은 아니다. → ✅ 외국인이라고 다 모르는 것은 아니다.",
+    "Chỉ nêu nguyên nhân thường: ❌ 비가 온다고 길이 미끄럽다. → ✅ 비가 와서 길이 미끄럽다."
+   ],"examples":[
+    {"ko":"단어를 많이 안다고 말을 잘하는 것은 아니다.","vi":"Không phải cứ biết nhiều từ là nói giỏi."},
+    {"ko":"사투리를 쓴다고 놀리면 안 됩니다.","vi":"Không được trêu chọc người ta vì họ nói tiếng địa phương."},
+    {"ko":"하루 공부한다고 실력이 늘겠어요?","vi":"Học có một ngày thì trình độ lên được sao?"}
+   ]},
+  {"pattern":"V/A-더라도","meaning":"Dù cho... thì cũng...","explanation":"Mẫu này đã học ở Trung cấp 4: dù có thừa nhận hoặc giả định vế trước thì vế sau vẫn không đổi. Ở mức cao hơn, hãy để ý sắc thái giả định: so với -아/어도, -더라도 gợi một tình huống khó xảy ra hơn hoặc cực đoan hơn, nên hay đi với 아무리, 설사, 비록. Vế sau dùng được mệnh lệnh, rủ rê, -아/어야 하다, -(으)ㄹ 것이다. Không dùng khi vế sau chỉ là một sự việc đơn lẻ đã xảy ra trong quá khứ; lúc đó dùng -았/었지만, -(으)ㄴ/는데도. Có thể gắn sau -았/었-: 실수했더라도. Dùng được cả trong nói và viết.","rules":[
+    {"condition":"Động từ, tính từ","form":"V/A + 더라도","sample":"바쁘다 → 바쁘더라도, 듣다 → 듣더라도"},
+    {"condition":"Giả định việc đã xong","form":"V/A + 았/었더라도","sample":"알다 → 알았더라도, 끝나다 → 끝났더라도"},
+    {"condition":"Danh từ","form":"N + (이)더라도","sample":"친구 → 친구더라도, 농담 → 농담이더라도"}
+   ],"mistakes":[
+    "Nói việc đã thật sự xảy ra một lần: ❌ 어제 아프더라도 학교에 갔다. → ✅ 어제 아팠지만 학교에 갔다.",
+    "Nhầm với -더라면: ❌ 조금 비싸더라면 이 사전을 사세요. → ✅ 조금 비싸더라도 이 사전을 사세요."
+   ],"examples":[
+    {"ko":"화가 나더라도 비속어를 써서는 안 된다.","vi":"Dù có tức giận cũng không được dùng từ thô tục."},
+    {"ko":"발음이 조금 틀리더라도 자신 있게 말해 보세요.","vi":"Dù phát âm có sai chút ít, bạn cứ tự tin nói đi."},
+    {"ko":"뜻을 알았더라도 어원까지 설명하기는 어려웠을 것이다.","vi":"Dù có biết nghĩa thì chắc cũng khó mà giải thích đến cả từ nguyên."}
+   ]}
+ ],
+ "dialogue": {"title":"Từ mới và tiếng chuẩn","context":"Hương, nghiên cứu sinh ngôn ngữ học, đến đài phát thanh gặp phát thanh viên Jae-ho để nhờ giúp luận văn.","speakers":{"A":{"name":"Hương","nameKo":"흐엉","gender":"female"},"B":{"name":"Phát thanh viên Jae-ho","nameKo":"재호","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"재호 씨, 대학원에서 한국어학을 공부하신다면서요? 방송 일로도 바쁘실 텐데 대단하세요.","vi":"Anh Jae-ho, nghe nói anh đang học cao học ngành ngôn ngữ Hàn? Việc ở đài chắc cũng bận mà anh giỏi thật."},
+  {"speaker":"B","ko":"말하기 실력도 키울 겸 어원 공부도 할 겸 시작했어요. 생각보다 재미있더라고요.","vi":"Tôi bắt đầu học vừa để nâng khả năng ăn nói, vừa để tìm hiểu từ nguyên. Thú vị hơn tôi tưởng."},
+  {"speaker":"A","ko":"저도 논문 때문에 신조어를 조사하고 있는데 좀 도와주실 수 있으세요?","vi":"Em cũng đang khảo sát từ mới cho luận văn, anh giúp em một chút được không ạ?"},
+  {"speaker":"B","ko":"도와드리고말고요. 그런데 새로 생긴 말이 너무 많아서 저도 못 알아들을 때가 있어요.","vi":"Tất nhiên là được rồi. Nhưng từ mới xuất hiện nhiều quá nên có lúc tôi cũng không hiểu."},
+  {"speaker":"A","ko":"한국 사람인 재호 씨도 그러세요?","vi":"Người Hàn như anh mà cũng vậy ạ?"},
+  {"speaker":"B","ko":"그럼요. 한국 사람이라고 요즘 줄임말을 다 아는 건 아니에요.","vi":"Chứ sao. Không phải cứ là người Hàn thì biết hết các từ rút gọn bây giờ đâu."},
+  {"speaker":"A","ko":"그럼 방송에서는 신조어를 전혀 안 쓰세요?","vi":"Vậy trên sóng anh hoàn toàn không dùng từ mới ạ?"},
+  {"speaker":"B","ko":"네, 아무리 유행하는 말이더라도 뉴스에서는 표준어를 쓰는 것이 규범이에요.","vi":"Vâng, dù là từ thịnh hành đến đâu thì trong bản tin, quy phạm vẫn là dùng tiếng chuẩn."},
+  {"speaker":"A","ko":"어려운 외래어도 쉬운 말로 순화해서 말씀하시지요?","vi":"Những từ ngoại lai khó anh cũng chuyển sang lời dễ hiểu phải không ạ?"},
+  {"speaker":"B","ko":"맞아요. 자세한 이야기는 점심도 먹을 겸 밖에 나가서 할까요?","vi":"Đúng thế. Chuyện chi tiết thì ta ra ngoài, nhân thể ăn trưa rồi nói nhé?"}
+ ]},
+ "exercises": [
+  {"id":"s6u3-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"바다도 볼 겸 사투리도 ___ 부산에 다녀왔다.","sentenceVi":"Tôi đã đi Busan vừa để ngắm biển vừa để học tiếng địa phương.","options":["배운 탓에","배울 텐데","배울 뿐","배울 겸"],"answer":3,"explanation":"Một hành động nhắm tới hai mục đích, lặp V-(으)ㄹ 겸 V-(으)ㄹ 겸: 볼 겸... 배울 겸."},
+  {"id":"s6u3-e2","type":"fill","skill":"reading","prompt":"Chọn câu đáp thích hợp để điền vào chỗ trống.","sentence":"가: 제 글을 맞춤법에 맞게 좀 고쳐 주실 수 있으세요? 나: ___. 지금 보여 주세요.","sentenceVi":"A: Anh sửa giúp bài của tôi cho đúng chính tả được không? B: Tất nhiên là được rồi. Đưa tôi xem luôn đi.","options":["고쳐 드리고말고요","고쳐 드릴 뻔했어요","고쳐 드린다면서요","고쳐 드리기는요"],"answer":0,"explanation":"Nhận lời một cách vui vẻ, dứt khoát → -고말고요: 고쳐 드리고말고요. -기는요 là phản bác, trái với “지금 보여 주세요”."},
+  {"id":"s6u3-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"상대방이 먼저 반말을 ___ 공식적인 자리에서는 격식을 지켜야 한다.","sentenceVi":"Dù đối phương có nói trống không trước thì ở nơi chính thức vẫn phải giữ phép trang trọng.","options":["하는 김에","하느라고","하더라도","하고자"],"answer":2,"explanation":"Thừa nhận, giả định vế trước nhưng vế sau không đổi → -더라도: 하더라도."},
+  {"id":"s6u3-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"고유어","vi":"từ thuần Hàn"},{"ko":"한자어","vi":"từ Hán Hàn"},{"ko":"외래어","vi":"từ ngoại lai"},{"ko":"신조어","vi":"từ mới được tạo ra"},{"ko":"비속어","vi":"từ thô tục"}],"explanation":"고유어 = từ thuần Hàn; 한자어 = từ Hán Hàn; 외래어 = từ ngoại lai; 신조어 = từ mới được tạo ra; 비속어 = từ thô tục."},
+  {"id":"s6u3-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"세종대왕이 훈민정음을 창제하기 전까지 한국 사람들은 주로 한자를 빌려 글을 썼다. 그러나 한자는 글자 수가 많고 어려워서 백성들이 배우기 힘들었다. 억울한 일을 당하더라도 글로 알릴 방법이 없었다. 세종은 이런 백성들을 위해 누구나 쉽게 배울 수 있는 글자를 만들었다. 기본 자음은 소리를 내는 기관의 모양을, 기본 모음은 하늘과 땅과 사람의 모양을 본떠 만들었다. 물론 새 글자가 나왔다고 모두가 환영한 것은 아니었다. 일부 학자들은 강하게 반대했다. 그래도 훈민정음은 점점 많이 쓰이게 되어 오늘날의 한글이 되었다.","passageVi":"Trước khi vua Sejong sáng tạo ra Huấn dân chính âm, người Hàn chủ yếu mượn chữ Hán để viết. Nhưng chữ Hán nhiều và khó nên dân chúng khó học. Dù có gặp chuyện oan ức, họ cũng không có cách nào trình bày bằng chữ viết. Vì những người dân ấy, Sejong đã làm ra thứ chữ ai cũng dễ học. Các phụ âm cơ bản mô phỏng hình dáng cơ quan phát âm, các nguyên âm cơ bản mô phỏng trời, đất và người. Tất nhiên không phải cứ có chữ mới là ai cũng hoan nghênh. Một số học giả đã phản đối mạnh mẽ. Dù vậy, Huấn dân chính âm vẫn dần được dùng rộng rãi và trở thành Hangeul ngày nay.","question":"훈민정음에 대한 설명으로 맞는 것은 무엇입니까?","options":["한자의 모양을 본떠 만들었다.","기본 자음은 소리를 내는 기관의 모양을 본떴다.","모든 학자들이 새 글자를 환영했다.","백성들이 배우기 어려운 글자였다."],"answer":1,"explanation":"“기본 자음은 소리를 내는 기관의 모양을 ... 본떠 만들었다.” Một số học giả phản đối, và đây là chữ ai cũng dễ học; chữ khó học là chữ Hán."},
+  {"id":"s6u3-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"며칠 전 조카에게서 문자 메시지를 받았는데 절반도 이해하지 못했다. 짧은 글에 줄임말과 은어가 다섯 개나 들어 있었기 때문이다. 신조어가 나쁘다고만 할 수는 없다. 친구들끼리는 이런 말을 쓰면서 재미와 유대감을 느끼기도 한다. 그러나 말의 가장 중요한 목적은 의사소통이다. 듣는 사람이 알아듣지 못한다면 아무리 재미있는 말이더라도 소용이 없다. 나는 조카도 만날 겸 요즘 말도 배울 겸 주말에 식사를 하자고 했다. 조카는 내게 신조어를 가르쳐 주었고 나는 조카에게 상대에 따라 말을 골라 쓰는 법을 이야기해 주었다.","passageVi":"Mấy hôm trước tôi nhận được tin nhắn của đứa cháu mà không hiểu nổi một nửa. Vì trong đoạn tin ngắn ấy có tới năm từ rút gọn và tiếng lóng. Không thể chỉ bảo từ mới là xấu. Giữa bạn bè với nhau, dùng những từ này cũng đem lại niềm vui và sự gắn kết. Nhưng mục đích quan trọng nhất của lời nói là giao tiếp. Nếu người nghe không hiểu thì từ có thú vị đến đâu cũng vô ích. Tôi rủ cháu cuối tuần đi ăn, vừa để gặp cháu vừa để học cách nói bây giờ. Cháu dạy tôi từ mới, còn tôi kể cho cháu nghe cách chọn lời tùy theo người đối diện.","question":"Người viết nghĩ gì về từ mới?","options":["Phải cấm giới trẻ sử dụng hoàn toàn","Người lớn không cần tìm hiểu","Có mặt tốt nhưng cần dùng tùy theo người nghe","Giúp người thuộc mọi thế hệ dễ hiểu nhau"],"answer":2,"explanation":"Người viết thừa nhận từ mới đem lại niềm vui, sự gắn kết, nhưng nhấn mạnh “상대에 따라 말을 골라 쓰는 법” = chọn lời tùy theo người đối diện."},
+  {"id":"s6u3-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói khuyên điều gì.","audio":"처음 한국어를 배울 때는 실수할까 봐 말을 아끼는 사람이 많아요. 하지만 조금 틀리더라도 자꾸 말해 봐야 의사소통 능력이 늘어요.","voice":"female","options":["Học thuộc ngữ pháp trước rồi mới nói","Dù sai một chút cũng cứ nói nhiều","Chỉ nói khi đã chắc chắn đúng","Nên học ít từ vựng thôi"],"answer":1,"explanation":"“조금 틀리더라도 자꾸 말해 봐야 ... 늘어요” = dù sai chút ít cũng phải nói nhiều thì khả năng giao tiếp mới tăng."},
+  {"id":"s6u3-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói vào câu lạc bộ để làm gì.","audio":"저는 고향 사투리를 조사하는 동아리에 들었어요. 어르신들의 이야기도 들을 겸 사라져 가는 말을 글로 남길 겸 한 달에 한 번 시골에 가요.","voice":"male","options":["Nghe chuyện các cụ và ghi lại những từ đang mất dần","Dạy tiếng chuẩn cho các cụ ở quê","Giúp các cụ làm việc đồng áng","Học cách viết báo"],"answer":0,"explanation":"Hai mục đích với -(으)ㄹ 겸: 어르신들의 이야기도 들을 겸 (nghe chuyện các cụ), 사라져 가는 말을 글로 남길 겸 (ghi lại những từ đang mất dần)."},
+  {"id":"s6u3-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"한자어를 많이 안다고 글을 잘 쓰는 것은 아닙니다.","voice":"male","words":["한자어를","많이","안다고","글을","잘","쓰는","것은","아닙니다."],"translation":"Không phải cứ biết nhiều từ Hán Hàn là viết văn giỏi.","explanation":"-(ㄴ/는)다고 + -는 것은 아니다: thừa nhận vế trước nhưng phủ nhận kết luận rút ra từ đó. 알다 → 안다고."},
+  {"id":"s6u3-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"아무리 화가 나더라도 아이 앞에서 비속어를 쓰지 마세요.","voice":"female","words":["아무리","화가","나더라도","아이 앞에서","비속어를","쓰지","마세요."],"translation":"Dù tức giận đến đâu cũng đừng dùng từ thô tục trước mặt trẻ con.","explanation":"아무리 ... -더라도 = dù ... đến đâu; vế sau có thể là mệnh lệnh: 쓰지 마세요."}
+ ]
+}

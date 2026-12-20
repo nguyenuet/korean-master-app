@@ -1,7 +1,7 @@
 import type { Level, Unit, UnitContent, UnitOutline } from '../types';
 
 /**
- * Lessons 1-15 of each level follow the official tables of "Tiếng Hàn tổng hợp dành cho người Việt Nam" 1-4
+ * Lessons 1-15 of each level follow the official tables of "Tiếng Hàn tổng hợp dành cho người Việt Nam" 1-6
  * (Korea Foundation): same topics, same grammar, same order. Lessons 16-19 add points from "세종한국어" and
  * "서울대 한국어", lesson 20 is a review. Example sentences, dialogues and exercises are our own.
  */
@@ -125,6 +125,62 @@ export const LEVELS: Level[] = [
       o(4, 18, '👵', 'Biến đổi xã hội', '사회 변화', 'V/A-(으)ㅁ에 따라, V-는 추세이다, V/A-(으)ㄹ 전망이다.'),
       o(4, 19, '🎙️', 'Thảo luận và thuyết trình', '토론과 발표', 'V/A-(으)ㅁ에도 불구하고, V/A-다는 점에서, V/A-다는 것이다.'),
       o(4, 20, '📝', 'Ôn tập Trung cấp 4', '중급 4 복습', 'Ôn nguyên nhân (-느라고, -(으)로 인해, -(으)ㄹ까 봐), Ôn đối lập, nhượng bộ (-는 반면에, -더라도, -(으)ㅁ에도 불구하고), Ôn suy đoán (-나 보다, -는 모양이다, -(으)ㄹ지도 모르다).'),
+    ],
+  },
+  {
+    id: 5,
+    name: 'Cao cấp 5',
+    nameKo: '고급 5',
+    description: 'Văn hóa, báo chí, kinh tế, cách nghĩ của người Hàn.',
+    units: [
+      o(5, 1, '🌐', 'Gặp gỡ và giao lưu', '만남과 교류', 'V-게 (liên kết: để, sao cho), V/A-(으)ㄹ걸 (tiếc nuối), N(으)로 인해.'),
+      o(5, 2, '🗼', 'Seoul', '서울', 'V/A-(으)ㄴ/는 만큼, V/A-(으)ㄹ 뿐이다, N(으)로서.'),
+      o(5, 3, '🩺', 'Sức khỏe người hiện đại', '현대인의 건강', 'V-(으)ㄴ 채(로), V-(으)ㄹ 수밖에 없다, V/A-되.'),
+      o(5, 4, '🤲', 'Xã hội và tình nguyện', '사회와 봉사', 'V-아/어다가, V-았/었더니, V-자면.'),
+      o(5, 5, '🗞️', 'Tin tức và báo chí', '뉴스와 신문', 'V-고 말다, V/A-(ㄴ/는)다지요?, V-는 한.'),
+      o(5, 6, '👑', 'Nhân vật lịch sử', '역사 속의 인물', 'V-다시피, V/A-(으)ㅁ으로써, N(이)며 N(이)며, V/A-았/었더라면.'),
+      o(5, 7, '🗣️', 'Tục ngữ và thành ngữ', '속담과 관용 표현', 'V/A-(ㄴ/는)다고 (lý do, căn cứ), V/A-(으)ㄴ/는 법이다, V/A-(으)ㄴ/는 듯이.'),
+      o(5, 8, '📢', 'Quảng cáo', '광고', 'V/A-(으)ㄹ 테니까, V/A-(으)ㄴ/는가 하면, V/A-(ㄴ/는)단 말이에요?, N(이)란 말이에요?.'),
+      o(5, 9, '🏘️', 'Nhà ở và đổi thay trong đời sống', '생활의 변화와 주거', 'N(이)라도, V-는 통에, V/A-기에.'),
+      o(5, 10, '🎤', 'Văn hóa đại chúng', '대중문화', 'V/A-더니, V/A-(으)ㄹ걸요 (phỏng đoán), V-아/어 버리다.'),
+      o(5, 11, '🧭', 'Du lịch và hướng dẫn', '관광과 안내', 'V/A-(으)ㄴ/는데도, V/A-(으)ㄴ/는 셈이다, 여간 V/A-지 않다.'),
+      o(5, 12, '🏭', 'Công nghiệp và kinh tế', '산업과 경제', 'V/A-(으)ㅁ에 따라, N만 해도, V-는 대로.'),
+      o(5, 13, '🧠', 'Lối nghĩ của người Hàn', '한국인의 사고방식', 'V/A-(으)면서도, V-기가 무섭게, V/A-아/어서 그런지.'),
+      o(5, 14, '🎏', 'Một đời người Hàn Quốc', '한국인의 일생', 'V/A-(ㄴ/는)다면서요?, V/A-게 마련이다, N조차.'),
+      o(5, 15, '🎓', 'Du học Hàn Quốc', '한국 유학', 'V/A-거든 (điều kiện), V-아/어 내다, N(이)라든가.'),
+      o(5, 16, '🥢', 'Văn hóa ẩm thực', '음식 문화', 'N은/는 물론(이고), N을/를 비롯해(서), N치고(는).'),
+      o(5, 17, '🫧', 'Tâm lý và căng thẳng', '심리와 스트레스', 'V/A-(으)ㄹ 지경이다, V-고 보니, V/A-(으)ㄹ 게 뻔하다.'),
+      o(5, 18, '⚡', 'Môi trường và năng lượng', '환경과 에너지', 'N에 의해(서), V-는 데(에) (dùng vào việc), V/A-(으)ㄴ/는 데 반해.'),
+      o(5, 19, '📊', 'Dư luận và thống kê', '여론과 통계', 'V/A-(으)ㄴ/는 한편, V/A-(으)ㄴ/는 것으로 나타나다, V/A-(으)므로.'),
+      o(5, 20, '📝', 'Ôn tập Cao cấp 5', '고급 5 복습', 'Ôn nguyên nhân (-는 통에, -기에, (으)로 인해), Ôn điều kiện, giả định (-았/었더라면, -는 한, -거든, -자면), Ôn đối lập, nhượng bộ (-(으)면서도, -(으)ㄴ/는데도, -(으)ㄴ/는가 하면).'),
+    ],
+  },
+  {
+    id: 6,
+    name: 'Cao cấp 6',
+    nameKo: '고급 6',
+    description: 'Khoa học, văn học, chính trị, lịch sử, nghị luận.',
+    units: [
+      o(6, 1, '👨‍👩‍👧‍👦', 'Chế độ gia đình', '가족 제도', 'V/A-(으)ㄴ 나머지, A-기 짝이 없다, V/A-았/었더라면 (nâng cao), N더러, N보고.'),
+      o(6, 2, '🔬', 'Khoa học và tương lai', '과학과 미래', 'V-고자, V/A-(ㄴ/는)다기에, N마저, V/A-(으)ㄴ 탓(에).'),
+      o(6, 3, '🔤', 'Tiếng Hàn và xã hội', '한국어와 사회', 'V-(으)ㄹ 겸, V/A-고말고요, V/A-(ㄴ/는)다고 (nâng cao), V/A-더라도.'),
+      o(6, 4, '📖', 'Văn học Hàn Quốc', '한국 문학', 'V-고서, V/A-고요, V/A-던가요?, N(이)나 N(이)나 할 것 없이.'),
+      o(6, 5, '🏯', 'Di sản văn hóa Hàn Quốc', '한국의 문화유산', 'V/A-기는커녕, N은/는커녕, V/A-(으)니만큼, V/A-(으)ㄹ 따름이다, V-는 수가 있다.'),
+      o(6, 6, '🕊️', 'Cộng đồng quốc tế', '국제 사회', 'V/A-(으)ㄹ 법하다, N(이)나마, V/A-더라고요, V/A-(으)련마는.'),
+      o(6, 7, '🏅', 'Thể thao và xã hội hiện đại', '현대 사회와 스포츠', 'V-기 십상이다, V/A-(으)ㄹ뿐더러, V/A-(ㄴ/는)다거나, V/A-(으)ㄹ지라도, -(으)ㄹ지언정.'),
+      o(6, 8, '🗳️', 'Chế độ chính trị', '정치 제도', 'V-(으)ㄹ 바에야, V/A-(으)ㄴ/는 만큼 (nâng cao), V-고 들다, V/A-(ㄴ/는)다마는.'),
+      o(6, 9, '📈', 'Đời sống và kinh tế', '생활과 경제', 'V-(으)ㄹ락 말락 하다, V/A-(으)ㄹ 리가 없다, V/A-(으)ㄴ/는 마당에, V-느니 차라리.'),
+      o(6, 10, '🏺', 'Lịch sử Hàn Quốc', '한국의 역사', 'V-(으)랴 V-(으)랴, V-기 일쑤이다, V/A-(ㄴ/는)다는 점에서, N(으)로 말미암아.'),
+      o(6, 11, '🧬', 'Y học hiện đại', '현대의 의학', 'V/A-(으)ㄴ들, V/A-(으)면 몰라도, V/A-길래, V-기만 하면.'),
+      o(6, 12, '⛰️', 'Con người và thiên nhiên', '인간과 자연', 'V-(으)나 마나, V/A-건마는, N은/는 고사하고, V/A-거니와.'),
+      o(6, 13, '📡', 'Thông tin và truyền thông', '정보와 통신', 'V/A-(으)ㄹ 줄이야, V/A-기 마련이다, V-(으)려야 V-(으)ㄹ 수 없다, N도 V/A-(으)려니와.'),
+      o(6, 14, '🧩', 'Vấn đề của xã hội hiện đại', '현대 사회의 문제', 'N을/를 막론하고, V/A-(으)리라, V-아/어 봤자, V/A-(으)ㄹ망정.'),
+      o(6, 15, '🧑‍💼', 'Việc làm và đời sống công sở', '취업과 직장 생활', 'V-기 나름이다, V-는 김에, V-는 둥 마는 둥, V/A-(으)ㄴ/는걸요.'),
+      o(6, 16, '⚖️', 'Pháp luật và đời sống', '법과 생활', 'V/A-(으)ㄴ/는 바, N에 한해(서), V/A-(으)ㄹ 경우(에).'),
+      o(6, 17, '🎭', 'Nghệ thuật và phê bình', '예술과 비평', 'A-기 그지없다, V/A-다 못해, A-(으)ㄹ 나위가 없다.'),
+      o(6, 18, '🌏', 'Toàn cầu hóa và đa văn hóa', '세계화와 다문화', 'V-(으)ㄴ 이래(로), V/A-(으)ㄴ/는 가운데, N을/를 계기로.'),
+      o(6, 19, '🍂', 'Cuộc đời và giá trị sống', '인생과 가치관', 'V-노라면, V-(으)ㄹ세라, V/A-(으)ㄴ/는 셈 치고.'),
+      o(6, 20, '📝', 'Ôn tập Cao cấp 6', '고급 6 복습', 'Ôn nhượng bộ (-(으)ㄹ지라도, -(으)ㄹ망정, -건마는), Ôn lựa chọn và phủ định (-느니 차라리, -(으)ㄹ 바에야, -기는커녕), Ôn khuynh hướng (-기 십상이다, -기 일쑤이다, -기 마련이다).'),
     ],
   },
 ];

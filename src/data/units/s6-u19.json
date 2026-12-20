@@ -1,0 +1,87 @@
+{
+ "vocab": [
+  {"ko":"인생관","vi":"nhân sinh quan, quan niệm về cuộc đời","roman":"insaenggwan","note":"인생관 = nhân sinh quan.","example":"큰 병을 앓고 나서 인생관이 달라졌다.","exampleVi":"Sau khi mắc bệnh nặng, quan niệm về cuộc đời của tôi đã thay đổi."},
+  {"ko":"좌우명","vi":"châm ngôn sống","roman":"jwaumyeong","note":"좌우명 = tọa hữu minh (lời khắc bên chỗ ngồi).","example":"제 좌우명은 “오늘 할 일을 내일로 미루지 말자”입니다.","exampleVi":"Châm ngôn sống của tôi là “việc hôm nay chớ để ngày mai”."},
+  {"ko":"신념","vi":"niềm tin, tín niệm","roman":"sinnyeom","note":"신념 = tín niệm. Hay dùng: 신념을 지키다, 굳은 신념.","example":"그는 끝까지 자신의 신념을 지켰다.","exampleVi":"Ông ấy đã giữ vững niềm tin của mình đến cùng."},
+  {"ko":"소신","vi":"chính kiến, điều mình tin là đúng","roman":"sosin","note":"소신 = sở tín. Hay dùng: 소신껏, 소신을 밝히다.","example":"남의 눈치를 보지 말고 소신을 밝히세요.","exampleVi":"Đừng nhìn sắc mặt người khác, hãy nói rõ chính kiến của mình."},
+  {"ko":"역경","vi":"nghịch cảnh","roman":"yeokgyeong","note":"역경 = nghịch cảnh.","example":"역경은 사람을 강하게 만들기도 한다.","exampleVi":"Nghịch cảnh cũng có khi làm con người mạnh mẽ lên."},
+  {"ko":"시련을 겪다","vi":"trải qua thử thách, gian truân","roman":"siryeoneul gyeokda","note":"시련 = thí luyện.","example":"그 부부는 많은 시련을 겪으며 더 단단해졌다.","exampleVi":"Đôi vợ chồng ấy trải qua nhiều gian truân và trở nên vững vàng hơn."},
+  {"ko":"딛고 일어서다","vi":"vượt qua (thất bại, nỗi đau) mà đứng dậy","roman":"ditgo ireoseoda","note":"Phát âm [딛꼬 이러서다]. Hay dùng: 실패를 딛고 일어서다.","example":"그는 사업 실패를 딛고 일어서서 새 회사를 세웠다.","exampleVi":"Anh ấy vượt qua thất bại trong kinh doanh, đứng dậy lập công ty mới."},
+  {"ko":"성찰하다","vi":"nhìn lại, suy ngẫm về bản thân","roman":"seongchalhada","note":"성찰 = tỉnh sát.","example":"일기를 쓰면서 하루를 성찰하는 시간을 갖는다.","exampleVi":"Tôi dành thời gian viết nhật ký để nhìn lại một ngày."},
+  {"ko":"초심","vi":"tâm thế ban đầu","roman":"chosim","note":"초심 = sơ tâm. Hay dùng: 초심을 잃다, 초심으로 돌아가다.","example":"성공할수록 초심을 잃지 말아야 한다.","exampleVi":"Càng thành công càng không được đánh mất tâm thế ban đầu."},
+  {"ko":"욕심을 버리다","vi":"buông bỏ lòng tham","roman":"yoksimeul beorida","note":"욕심 = dục tâm; phát âm [욕씨믈 버리다].","example":"욕심을 버리고 나니 마음이 편해졌다.","exampleVi":"Buông bỏ lòng tham rồi, lòng tôi nhẹ nhõm hẳn."},
+  {"ko":"성취감","vi":"cảm giác thành tựu","roman":"seongchwigam","note":"성취감 = thành tựu cảm.","example":"작은 목표라도 이루면 성취감을 느낄 수 있다.","exampleVi":"Dù là mục tiêu nhỏ, đạt được rồi ta cũng thấy cảm giác thành tựu."},
+  {"ko":"덧없다","vi":"phù du, chóng qua, vô thường","roman":"deodeopda","note":"Phát âm [더덥따].","example":"돌아보면 젊은 시절은 덧없이 지나갔다.","exampleVi":"Nhìn lại, tuổi trẻ đã trôi qua chóng vánh."},
+  {"ko":"연륜","vi":"sự từng trải, bề dày kinh nghiệm","roman":"yeollyun","note":"연륜 = niên luân (vòng năm của cây); phát âm [열륜].","example":"그의 조언에서는 오랜 연륜이 느껴진다.","exampleVi":"Trong lời khuyên của ông, người ta cảm nhận được sự từng trải lâu năm."},
+  {"ko":"갈림길","vi":"ngã rẽ","roman":"gallimgil","note":"Phát âm [갈림낄]. Hay dùng: 인생의 갈림길에 서다.","example":"졸업을 앞두고 인생의 갈림길에 서 있다.","exampleVi":"Sắp tốt nghiệp, tôi đang đứng trước ngã rẽ cuộc đời."},
+  {"ko":"새옹지마","vi":"Tái ông mất ngựa: họa phúc khó lường","roman":"saeongjima","note":"새옹지마 = Tái ông chi mã.","example":"인생은 새옹지마라고 하니 너무 실망하지 마세요.","exampleVi":"Người ta nói đời là chuyện Tái ông mất ngựa, nên bạn đừng quá thất vọng."},
+  {"ko":"고진감래","vi":"khổ tận cam lai: hết khổ đến sướng","roman":"gojingamnae","note":"고진감래 = khổ tận cam lai; phát âm [고진감내].","example":"고진감래라더니 드디어 합격 소식을 들었다.","exampleVi":"Đúng là khổ tận cam lai, cuối cùng tôi đã nghe tin đỗ."},
+  {"ko":"대기만성","vi":"đại khí vãn thành: tài lớn thường thành công muộn","roman":"daegimanseong","note":"대기만성 = đại khí vãn thành.","example":"그 배우는 마흔이 넘어 이름을 알린 대기만성의 예이다.","exampleVi":"Diễn viên ấy là ví dụ của “đại khí vãn thành”, ngoài bốn mươi mới nổi danh."},
+  {"ko":"소박하다","vi":"giản dị, mộc mạc","roman":"sobakada","note":"소박 = tố phác; phát âm [소바카다].","example":"할머니는 시골에서 소박하게 사신다.","exampleVi":"Bà tôi sống giản dị ở quê."},
+  {"ko":"베풀다","vi":"ban cho, giúp đỡ hào phóng","roman":"bepulda","note":"Thân từ ㄹ: 베푸는, 베풉니다. Hay dùng: 친절을 베풀다.","example":"남에게 베푼 친절은 언젠가 돌아온다.","exampleVi":"Lòng tốt trao cho người khác rồi sẽ có ngày trở lại."},
+  {"ko":"순탄하다","vi":"suôn sẻ, êm xuôi","roman":"suntanhada","note":"순탄 = thuận thản. Hay dùng ở dạng phủ định: 순탄하지 않다.","example":"그의 삶은 결코 순탄하지 않았다.","exampleVi":"Cuộc đời ông ấy chưa bao giờ suôn sẻ."}
+ ],
+ "grammar": [
+  {"pattern":"V-노라면","meaning":"Cứ... thì (rồi sẽ)...","explanation":"Nói rằng nếu một hành động cứ tiếp diễn thì một kết quả, một cảm xúc sẽ tự nhiên đến. Nghĩa gần với -다(가) 보면 đã học, nhưng -노라면 mang sắc thái văn chương, trầm ngâm, hay gặp trong tản văn, lời bài hát, lời người lớn tuổi. Chỉ gắn với động từ, không gắn với tính từ và không chia thì trước -노라면. Vế sau thường là quy luật, dự đoán hay cảm nhận: -(으)ㄹ 것이다, -(으)ㄴ/는 법이다, -게 되다, 떠오르다; không dùng mệnh lệnh, rủ rê. Kết quả ở vế sau là điều tự đến, không phải kế hoạch của người nói.","rules":[
+    {"condition":"Động từ thường (có hay không có patchim)","form":"V + 노라면","sample":"걷다 → 걷노라면, 보다 → 보노라면, 듣다 → 듣노라면"},
+    {"condition":"Động từ có patchim ㄹ (bỏ ㄹ)","form":"V (bỏ ㄹ) + 노라면","sample":"살다 → 사노라면, 만들다 → 만드노라면"}
+   ],"mistakes":[
+    "Giữ patchim ㄹ: ❌ 살노라면 좋은 날도 온다. → ✅ 사노라면 좋은 날도 온다.",
+    "Dùng với tính từ: ❌ 마음이 슬프노라면 바다에 간다. → ✅ 마음이 슬프면 바다에 간다.",
+    "Vế sau là mệnh lệnh: ❌ 힘들게 사노라면 저를 찾아오세요. → ✅ 살다가 힘들면 저를 찾아오세요."
+   ],"examples":[
+    {"ko":"사노라면 시련을 겪는 날도 있고 웃는 날도 있다.","vi":"Cứ sống thì có ngày trải qua gian truân, cũng có ngày vui cười."},
+    {"ko":"조용한 숲길을 걷노라면 어느새 마음이 편안해진다.","vi":"Cứ đi trên con đường rừng yên tĩnh, chẳng biết từ lúc nào lòng ta thấy bình yên."},
+    {"ko":"옛 사진을 보노라면 그 시절 친구들이 떠오른다.","vi":"Cứ ngắm những tấm ảnh cũ, hình bóng bạn bè thời ấy lại hiện về."}
+   ]},
+  {"pattern":"V-(으)ㄹ세라","meaning":"Sợ rằng... nên... (cẩn thận)","explanation":"Diễn tả tâm lý lo ngại một việc không mong muốn có thể xảy ra nên phải hành động cẩn thận hoặc vội vàng. Nghĩa gần với -(으)ㄹ까 봐 nhưng -(으)ㄹ세라 thuộc văn phong văn chương, kể chuyện, và không đứng cuối câu với 걱정이다. Chủ ngữ của nỗi lo thường là ngôi thứ ba, vì câu thường là lời kể, miêu tả từ bên ngoài. Vế sau là hành động đã hoặc đang làm, không dùng mệnh lệnh, rủ rê. Hay đi với 행여, 혹시 và có cụm cố định 뒤질세라 / 질세라 (sợ thua kém, không chịu thua).","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V + ㄹ세라","sample":"깨다 → 깰세라, 놓치다 → 놓칠세라, 날아가다 → 날아갈세라"},
+    {"condition":"Thân từ có patchim","form":"V + 을세라","sample":"늦다 → 늦을세라, 잊다 → 잊을세라, 듣다 → 들을세라"}
+   ],"mistakes":[
+    "Vế sau là mệnh lệnh: ❌ 기차를 놓칠세라 빨리 가세요. → ✅ 기차를 놓칠지도 모르니까 빨리 가세요.",
+    "Dùng với 걱정이다: ❌ 시험에 떨어질세라 걱정이에요. → ✅ 시험에 떨어질까 봐 걱정이에요.",
+    "Dùng cho việc mong muốn: ❌ 합격할세라 열심히 공부했다. → ✅ 합격하려고 열심히 공부했다."
+   ],"examples":[
+    {"ko":"어머니는 아기가 깰세라 조용히 문을 닫았다.","vi":"Người mẹ sợ em bé thức giấc nên khẽ khàng đóng cửa."},
+    {"ko":"그는 중요한 말을 놓칠세라 열심히 받아 적었다.","vi":"Anh ấy chăm chú ghi chép vì sợ bỏ lỡ điều quan trọng."},
+    {"ko":"아이들은 서로 질세라 힘껏 달렸다.","vi":"Lũ trẻ không đứa nào chịu thua đứa nào, gắng hết sức chạy."}
+   ]},
+  {"pattern":"V/A-(으)ㄴ/는 셈 치고","meaning":"Coi như là... mà...","explanation":"Người nói biết sự thật không hẳn như vậy nhưng cứ tạm coi là như vậy để dễ chấp nhận hoặc để quyết định làm việc gì. 치다 ở đây nghĩa là “xem như, tính là”. Thường dùng khi an ủi, buông bỏ, thử vận may: 속는 셈 치고 (coi như bị lừa một lần), 없는 셈 치고 (coi như không có), 운동하는 셈 치고 (coi như tập thể dục). Vế sau dùng được cả mệnh lệnh, rủ rê, ý định. Phân biệt với -(으)ㄴ/는 셈이다 đã học: mẫu đó tính toán và kết luận “xét ra thì gần như là”, còn -는 셈 치고 là cố ý giả định. Cuối câu dùng -는 셈 치다.","rules":[
+    {"condition":"Động từ, việc hiện tại hoặc nói chung; 있다/없다","form":"V + 는 셈 치고","sample":"속다 → 속는 셈 치고, 없다 → 없는 셈 치고"},
+    {"condition":"Động từ, coi như đã xảy ra","form":"V + (으)ㄴ 셈 치고","sample":"잃어버리다 → 잃어버린 셈 치고, 먹다 → 먹은 셈 치고"},
+    {"condition":"Danh từ","form":"N + 인 셈 치고","sample":"선물 → 선물인 셈 치고"}
+   ],"mistakes":[
+    "Nhầm với -는 셈이다 khi kết luận thực tế: ❌ 일주일에 하루만 쉬니 거의 매일 일하는 셈 친다. → ✅ 일주일에 하루만 쉬니 거의 매일 일하는 셈이다.",
+    "Dùng định ngữ tương lai: ❌ 속을 셈 치고 한번 사 봤다. → ✅ 속는 셈 치고 한번 사 봤다.",
+    "Dùng với việc đúng là sự thật, không cần “coi như”: ❌ 저는 학생인 셈 치고 도서관에 다녀요. → ✅ 저는 학생이라서 도서관에 다녀요."
+   ],"examples":[
+    {"ko":"속는 셈 치고 제 말대로 한번 해 보세요.","vi":"Cứ coi như bị lừa một lần, bạn thử làm theo lời tôi xem."},
+    {"ko":"빌려준 돈은 잃어버린 셈 치고 잊기로 했다.","vi":"Tôi quyết định coi như số tiền cho vay đã mất và quên đi."},
+    {"ko":"운동하는 셈 치고 회사까지 걸어 다닌다.","vi":"Tôi đi bộ đến công ty, coi như tập thể dục."}
+   ]}
+ ],
+ "dialogue": {"title":"Trước ngã rẽ tuổi bốn mươi","context":"Chị Thảo định nghỉ việc để mở tiệm sách nhỏ và đến hỏi ý kiến người thầy cũ, giáo sư Oh, nay đã về hưu.","speakers":{"A":{"name":"Thảo","nameKo":"타오","gender":"female"},"B":{"name":"Giáo sư Oh","nameKo":"오 교수","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"교수님, 요즘 인생의 갈림길에 서 있는 기분이에요. 회사를 그만두고 작은 서점을 열고 싶은데 겁이 납니다.","vi":"Thưa thầy, dạo này em thấy như đang đứng trước ngã rẽ cuộc đời. Em muốn nghỉ công ty mở một tiệm sách nhỏ mà thấy sợ."},
+  {"speaker":"B","ko":"무엇이 가장 두려운가요?","vi":"Điều gì làm em sợ nhất?"},
+  {"speaker":"A","ko":"실패요. 지금까지는 남에게 뒤질세라 앞만 보고 달려왔거든요.","vi":"Thất bại ạ. Cho đến giờ em chỉ nhìn phía trước mà chạy vì sợ thua kém người khác."},
+  {"speaker":"B","ko":"나도 젊었을 때 사업에 실패한 적이 있어요. 하지만 사노라면 그런 시련이 오히려 힘이 되기도 하지요.","vi":"Hồi trẻ thầy cũng từng thất bại trong kinh doanh. Nhưng cứ sống rồi sẽ thấy, những thử thách ấy có khi lại trở thành sức mạnh."},
+  {"speaker":"A","ko":"교수님도 순탄한 길만 걸으신 게 아니군요.","vi":"Hóa ra thầy cũng không chỉ đi trên con đường suôn sẻ."},
+  {"speaker":"B","ko":"그럼요. 인생은 새옹지마예요. 그때 실패하지 않았더라면 대학으로 돌아오지 않았을 겁니다.","vi":"Tất nhiên rồi. Đời là chuyện Tái ông mất ngựa. Nếu hồi đó không thất bại thì thầy đã không trở lại trường đại học."},
+  {"speaker":"A","ko":"그 말씀을 들으니 용기가 나네요. 그런데 가족들이 반대해서요.","vi":"Nghe thầy nói vậy em thấy có thêm can đảm. Nhưng gia đình em lại phản đối."},
+  {"speaker":"B","ko":"그러면 경험을 쌓는 셈 치고 주말에만 먼저 시작해 보면 어때요?","vi":"Vậy thì coi như tích lũy kinh nghiệm, em thử bắt đầu chỉ vào cuối tuần trước xem sao?"},
+  {"speaker":"A","ko":"좋은 생각이에요. 욕심을 버리고 작게 시작하면 가족들도 이해해 줄 것 같습니다.","vi":"Ý hay quá ạ. Nếu em bỏ bớt tham vọng và bắt đầu nhỏ thôi thì chắc gia đình cũng sẽ hiểu cho."},
+  {"speaker":"B","ko":"그래요. 힘들 때마다 초심을 떠올려 보세요. 서점을 열면 내가 첫 손님이 될게요.","vi":"Đúng rồi. Mỗi khi vất vả, em hãy nhớ lại tâm thế ban đầu. Khi nào mở tiệm, thầy sẽ là vị khách đầu tiên."}
+ ]},
+ "exercises": [
+  {"id":"s6u19-e1","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"바닷가에 앉아 파도를 ___ 복잡한 생각이 저절로 사라진다.","sentenceVi":"Cứ ngồi bên bờ biển ngắm sóng, những suy nghĩ rối ren tự nhiên tan biến.","options":["보기는커녕","보느니","볼망정","보노라면"],"answer":3,"explanation":"Hành động tiếp diễn rồi cảm xúc tự đến (저절로) → V-노라면. -기는커녕 = nói gì đến, -느니 = thà... còn hơn, đều sai nghĩa."},
+  {"id":"s6u19-e2","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"할아버지는 손자가 ___ 손을 꼭 잡고 걸으셨다.","sentenceVi":"Ông sợ cháu ngã nên nắm chặt tay cháu mà đi.","options":["넘어질세라","넘어지고자","넘어질 겸","넘어지는 대로"],"answer":0,"explanation":"Lo một việc xấu có thể xảy ra nên cẩn thận → -(으)ㄹ세라. -고자 = để, -(으)ㄹ 겸 = kiêm, -는 대로 = ngay khi."},
+  {"id":"s6u19-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이번 실패는 좋은 ___ 다시 도전하겠습니다.","sentenceVi":"Tôi sẽ coi như thất bại lần này là một bài học tốt mà thử sức lại.","options":["공부를 할 리가 없고","공부를 하나 마나","공부를 한 셈 치고","공부를 하기가 무섭게"],"answer":2,"explanation":"Cố ý “coi như là” để chấp nhận và bước tiếp → -(으)ㄴ 셈 치고. -(으)나 마나 = làm cũng như không, -기가 무섭게 = vừa... xong là."},
+  {"id":"s6u19-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"새옹지마","vi":"họa phúc khó lường"},{"ko":"고진감래","vi":"hết khổ đến sướng"},{"ko":"대기만성","vi":"tài lớn thành công muộn"},{"ko":"속는 셈 치고","vi":"coi như bị lừa một lần"},{"ko":"초심을 잃다","vi":"đánh mất tâm thế ban đầu"}],"explanation":"새옹지마 = Tái ông mất ngựa, 고진감래 = khổ tận cam lai, 대기만성 = đại khí vãn thành; 속는 셈 치고 và 초심을 잃다 là cụm cố định."},
+  {"id":"s6u19-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"나는 오랫동안 성공이란 남보다 앞서는 것이라고 믿었다. 친구들에게 뒤질세라 밤늦게까지 일했고 쉬는 날에도 마음이 급했다. 그러다 건강을 잃고 나서야 걸음을 멈추었다. 병원 창밖을 보노라면 바쁘게 지나가는 사람들이 예전의 나처럼 보였다. 퇴원한 뒤에 나는 하루에 한 번 자신을 성찰하는 시간을 갖기로 했다. 욕심을 버리니 가족과 먹는 소박한 저녁이 얼마나 소중한지 알게 되었다. 이제 나에게 성공이란 남과 비교하지 않고 나의 속도로 사는 것이다. 늦게 깨달았지만 후회하지는 않는다.","passageVi":"Đã từ lâu tôi tin rằng thành công là vượt lên trên người khác. Sợ thua kém bạn bè, tôi làm việc đến khuya, ngày nghỉ lòng cũng nóng vội. Cho đến khi mất sức khỏe, tôi mới dừng bước. Cứ nhìn ra ngoài cửa sổ bệnh viện, tôi thấy những người vội vã đi qua giống hệt mình ngày trước. Sau khi xuất viện, tôi quyết định mỗi ngày dành một lần để nhìn lại bản thân. Buông bỏ lòng tham, tôi mới biết bữa tối giản dị với gia đình quý giá biết bao. Giờ đây với tôi, thành công là không so sánh với người khác mà sống theo nhịp của mình. Dù nhận ra muộn, tôi không hối hận.","question":"글쓴이의 생각은 어떻게 바뀌었습니까?","options":["일보다 친구가 더 중요하다고 생각하게 되었다.","자신의 속도로 사는 것이 성공이라고 생각하게 되었다.","남보다 앞서야 행복하다고 믿게 되었다.","건강을 위해 일을 완전히 그만두어야 한다고 믿게 되었다."],"answer":1,"explanation":"“이제 나에게 성공이란 남과 비교하지 않고 나의 속도로 사는 것이다.” Việc vượt lên trên người khác là suy nghĩ trước đây."},
+  {"id":"s6u19-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"새옹지마는 옛날 중국의 한 노인 이야기에서 나온 말이다. 어느 날 노인의 말이 멀리 달아났다. 이웃들이 위로했지만 노인은 이 일이 복이 될지도 모른다고 했다. 얼마 후 그 말은 좋은 말을 데리고 돌아왔다. 그런데 노인의 아들이 그 말을 타다가 떨어져 다리를 다쳤다. 이번에도 노인은 크게 슬퍼하지 않았다. 나중에 전쟁이 일어나 많은 젊은이가 끌려갔지만 아들은 다리 때문에 가지 않아도 되었다. 이처럼 인생의 좋은 일과 나쁜 일은 미리 알 수 없다는 뜻이다.","passageVi":"“Tái ông mất ngựa” là câu bắt nguồn từ chuyện một ông lão ở Trung Quốc xưa. Một hôm, con ngựa của ông lão chạy đi xa. Hàng xóm an ủi, nhưng ông lão nói biết đâu việc này lại thành phúc. Ít lâu sau, con ngựa dẫn theo một con ngựa tốt trở về. Thế nhưng con trai ông lão cưỡi con ngựa ấy bị ngã, bị thương ở chân. Lần này ông lão cũng không quá đau buồn. Về sau chiến tranh nổ ra, nhiều thanh niên bị bắt đi, nhưng con trai ông vì cái chân nên không phải đi. Như vậy, câu này có nghĩa là chuyện tốt, chuyện xấu trong đời không thể biết trước.","question":"노인의 아들이 전쟁에 가지 않은 이유는 무엇입니까?","options":["말을 타고 멀리 달아났기 때문에","이웃들이 아들을 숨겨 주었기 때문에","나이가 너무 어렸기 때문에","말에서 떨어져 다리를 다쳤기 때문에"],"answer":3,"explanation":"“그 말을 타다가 떨어져 다리를 다쳤다... 아들은 다리 때문에 가지 않아도 되었다.”"},
+  {"id":"s6u19-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói khuyên điều gì.","audio":"처음부터 큰돈을 쓰지 말고 속는 셈 치고 한 달만 일기를 써 보세요. 매일 자신을 성찰하다 보면 마음이 한결 편해질 거예요.","voice":"female","options":["Thử viết nhật ký trong một tháng","Đầu tư một khoản tiền lớn","Nghỉ việc một tháng để du lịch","Đừng tin lời người khác"],"answer":0,"explanation":"“속는 셈 치고 한 달만 일기를 써 보세요” = cứ coi như bị lừa một lần, thử viết nhật ký một tháng."},
+  {"id":"s6u19-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng về người cha.","audio":"아버지는 가족이 걱정할세라 회사가 어렵다는 말씀을 하지 않으셨습니다. 저는 어른이 되어서야 아버지가 얼마나 힘드셨는지 알게 되었습니다.","voice":"male","options":["Ông kể hết khó khăn cho gia đình nghe.","Ông chưa từng gặp khó khăn ở công ty.","Ông giấu khó khăn vì sợ gia đình lo lắng.","Ông muốn con tiếp quản công ty."],"answer":2,"explanation":"“가족이 걱정할세라 회사가 어렵다는 말씀을 하지 않으셨습니다” = sợ gia đình lo nên không nói công ty đang khó khăn."},
+  {"id":"s6u19-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"열심히 사노라면 언젠가 좋은 날이 올 것이다.","voice":"male","words":["열심히","사노라면","언젠가","좋은","날이","올","것이다."],"translation":"Cứ sống chăm chỉ thì một ngày nào đó điều tốt đẹp sẽ đến.","explanation":"살다 bỏ ㄹ → 사노라면; vế sau là dự đoán -(으)ㄹ 것이다."},
+  {"id":"s6u19-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"그 돈은 처음부터 없는 셈 치고 잊어버리세요.","voice":"female","words":["그","돈은","처음부터","없는","셈","치고","잊어버리세요."],"translation":"Số tiền đó, bạn hãy coi như không có ngay từ đầu mà quên đi.","explanation":"없다 → 없는 셈 치고; vế sau dùng được mệnh lệnh -(으)세요."}
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "vocab": [
+  {"ko":"통과의례","vi":"nghi lễ chuyển đổi, nghi thức đánh dấu các mốc đời người","roman":"tonggwauirye","note":"통과의례 = thông quá nghi lễ.","example":"결혼식과 장례식은 대표적인 통과의례이다.","exampleVi":"Đám cưới và đám tang là những nghi lễ đời người tiêu biểu."},
+  {"ko":"출산하다","vi":"sinh con","roman":"chulsanhada","note":"출산 = xuất sản. Trang trọng hơn 아이를 낳다.","example":"언니는 지난달에 건강한 딸을 출산했다.","exampleVi":"Tháng trước chị tôi đã sinh một bé gái khỏe mạnh."},
+  {"ko":"태몽","vi":"giấc mơ báo có thai","roman":"taemong","note":"태몽 = thai mộng.","example":"할머니가 태몽으로 큰 호랑이를 보셨다고 한다.","exampleVi":"Nghe nói bà tôi mơ thấy một con hổ lớn báo tin có thai."},
+  {"ko":"산후조리","vi":"chăm sóc, nghỉ ngơi sau sinh","roman":"sanhujori","note":"산후 = sản hậu, 조리 = điều lý (bồi dưỡng sức khỏe).","example":"산후조리를 잘해야 건강을 빨리 회복할 수 있다.","exampleVi":"Phải kiêng cữ sau sinh cẩn thận thì sức khỏe mới mau hồi phục."},
+  {"ko":"백일","vi":"ngày đầy trăm ngày (của em bé)","roman":"baegil","note":"백일 = bách nhật; phát âm [배길].","example":"아기의 백일을 축하하려고 떡을 만들었다.","exampleVi":"Chúng tôi làm bánh tteok để mừng em bé tròn trăm ngày."},
+  {"ko":"돌잔치","vi":"tiệc thôi nôi, tiệc tròn một tuổi","roman":"doljanchi","example":"조카 돌잔치에 온 친척이 모였다.","exampleVi":"Cả họ tụ họp trong tiệc thôi nôi của cháu tôi."},
+  {"ko":"돌잡이","vi":"tục bốc đồ đoán tương lai ngày thôi nôi","roman":"doljabi","example":"우리 아이는 돌잡이 때 연필을 잡았다.","exampleVi":"Lúc bốc đồ thôi nôi, con tôi đã cầm cây bút chì."},
+  {"ko":"사춘기","vi":"tuổi dậy thì","roman":"sachungi","note":"사춘기 = tư xuân kỳ.","example":"사춘기에는 작은 일에도 화를 내기 쉽다.","exampleVi":"Ở tuổi dậy thì, người ta dễ nổi giận cả vì chuyện nhỏ."},
+  {"ko":"철이 들다","vi":"trở nên chín chắn, hiểu chuyện","roman":"cheori deulda","note":"Cụm cố định. Trái nghĩa: 철이 없다.","example":"동생은 군대에 다녀온 후에 철이 들었다.","exampleVi":"Em trai tôi sau khi đi bộ đội về đã chín chắn hơn."},
+  {"ko":"입대하다","vi":"nhập ngũ","roman":"ipdaehada","note":"입대 = nhập đội; phát âm [입때하다].","example":"아들이 입대하는 날 어머니는 눈물을 보이셨다.","exampleVi":"Ngày con trai nhập ngũ, người mẹ đã rơi nước mắt."},
+  {"ko":"양육하다","vi":"nuôi dạy (con cái)","roman":"yangyukada","note":"양육 = dưỡng dục; phát âm [양유카다].","example":"아이를 양육하는 일은 부모 모두의 책임이다.","exampleVi":"Nuôi dạy con là trách nhiệm của cả bố lẫn mẹ."},
+  {"ko":"부양하다","vi":"phụng dưỡng, chu cấp (gia đình)","roman":"buyanghada","note":"부양 = phù dưỡng. Hay dùng: 가족을 부양하다, 부모를 부양하다.","example":"그는 젊었을 때부터 가족을 부양해 왔다.","exampleVi":"Anh ấy đã chu cấp cho gia đình từ khi còn trẻ."},
+  {"ko":"환갑","vi":"lễ mừng thọ 60 tuổi","roman":"hwangap","note":"환갑 = hoàn giáp (tròn một vòng 60 năm can chi).","example":"아버지의 환갑을 맞아 가족 여행을 떠났다.","exampleVi":"Nhân dịp bố tròn 60 tuổi, cả nhà đi du lịch."},
+  {"ko":"칠순","vi":"tuổi 70, lễ mừng thọ 70","roman":"chilsun","note":"칠순 = thất tuần.","example":"할아버지는 칠순이 넘었는데도 매일 등산을 하신다.","exampleVi":"Ông tôi đã ngoài 70 mà ngày nào cũng leo núi."},
+  {"ko":"정년퇴직","vi":"nghỉ hưu đúng tuổi","roman":"jeongnyeontoejik","note":"정년 = đình niên, 퇴직 = thoái chức.","example":"삼촌은 정년퇴직 후에 작은 농장을 시작하셨다.","exampleVi":"Sau khi nghỉ hưu, chú tôi bắt đầu làm một nông trại nhỏ."},
+  {"ko":"노후","vi":"tuổi già, cuộc sống về già","roman":"nohu","note":"노후 = lão hậu.","example":"노후를 준비하려고 조금씩 저축하고 있다.","exampleVi":"Tôi đang tiết kiệm từng chút để chuẩn bị cho tuổi già."},
+  {"ko":"장례식","vi":"tang lễ","roman":"jangnyesik","note":"장례식 = táng lễ thức; phát âm [장녜식].","example":"한국에서는 보통 사흘 동안 장례식을 치른다.","exampleVi":"Ở Hàn Quốc, tang lễ thường kéo dài ba ngày."},
+  {"ko":"조문하다","vi":"viếng, chia buồn","roman":"jomunhada","note":"조문 = điếu vấn.","example":"조문할 때는 어두운색 옷을 입는 것이 예의이다.","exampleVi":"Khi đi viếng, mặc đồ tối màu là phép lịch sự."},
+  {"ko":"조의금","vi":"tiền phúng viếng","roman":"jouigeum","note":"조의금 = điếu ý kim. Đối lập với 축의금 (tiền mừng).","example":"장례식에 갈 수 없어서 조의금만 보냈다.","exampleVi":"Không đến dự tang lễ được nên tôi chỉ gửi tiền phúng viếng."},
+  {"ko":"세상을 떠나다","vi":"qua đời","roman":"sesangeul tteonada","note":"Cách nói giảm của 죽다; với bậc trên dùng 세상을 떠나시다, 돌아가시다.","example":"그 작가는 젊은 나이에 세상을 떠났다.","exampleVi":"Nhà văn đó đã qua đời khi còn trẻ."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(ㄴ/는)다면서요?","meaning":"Nghe nói... đúng không?","explanation":"Mẫu này đã học ở cấp 3: hỏi lại để xác nhận điều mình nghe từ người khác. Ở cấp này cần nắm thêm dạng cho mọi loại câu và sắc thái “bắt bẻ”: khi lời người nghe nói trước đây không khớp với hiện tại, -다면서요? mang ý trách (안 온다면서요? = đã bảo không đến cơ mà?). Người nghe phải là người biết rõ sự việc. Không dùng cho điều chính mình chứng kiến. Chỉ dùng khi nói; với người thân, kém tuổi thì bỏ 요. Trong tình huống rất trang trọng nên nói -다고 들었습니다.","rules":[
+    {"condition":"Động từ hiện tại","form":"V + ㄴ/는다면서요?","sample":"입대하다 → 입대한다면서요?, 찾다 → 찾는다면서요?"},
+    {"condition":"Tính từ; quá khứ; tương lai","form":"A + 다면서요?, -았/었다면서요?, -(으)ㄹ 거라면서요?","sample":"바쁘다면서요?, 출산했다면서요?, 이사할 거라면서요?"},
+    {"condition":"Danh từ","form":"N + (이)라면서요?","sample":"환갑 → 환갑이라면서요?, 의사 → 의사라면서요?"},
+    {"condition":"Nhắc lại lời yêu cầu, rủ rê","form":"V + (으)라면서요?, V + 자면서요?","sample":"오다 → 오라면서요?, 가다 → 가자면서요?"}
+   ],"mistakes":[
+    "Danh từ dùng sai dạng: ❌ 내일이 칠순이다면서요? → ✅ 내일이 칠순이라면서요?",
+    "Dùng cho điều mình tự thấy: ❌ (방금 직접 보고) 비가 온다면서요? → ✅ 비가 오네요."
+   ],"examples":[
+    {"ko":"다음 달에 아드님이 입대한다면서요?","vi":"Nghe nói tháng sau con trai anh nhập ngũ phải không ạ?"},
+    {"ko":"어제가 아버님 환갑이셨다면서요? 축하드립니다.","vi":"Nghe nói hôm qua là lễ mừng thọ 60 của bác trai phải không? Xin chúc mừng."},
+    {"ko":"아까는 배부르다면서요? 왜 또 먹어요?","vi":"Lúc nãy bảo no rồi cơ mà? Sao lại ăn nữa?"}
+   ]},
+  {"pattern":"V/A-게 마련이다","meaning":"Lẽ thường là..., tất nhiên rồi sẽ...","explanation":"Nói rằng một việc xảy ra là lẽ đương nhiên, ai hay cái gì cũng vậy. Thường kèm một điều kiện ở trước như -(으)면, -다 보면, -아/어도. Nghĩa rất gần -(으)ㄴ/는 법이다, nhưng -는 법이다 nghiêng về chân lý, lời răn, còn -게 마련이다 nghiêng về diễn biến khó tránh trong thực tế. Không chia thì trước -게, và không dùng cho việc cụ thể xảy ra một lần. Không dùng trong mệnh lệnh, rủ rê. Dùng cả khi nói và khi viết, hay gặp trong bài luận, lời khuyên.","rules":[
+    {"condition":"Mọi động từ, tính từ","form":"V/A + 게 마련이다","sample":"늙다 → 늙게 마련이다, 힘들다 → 힘들게 마련이다, 변하다 → 변하게 마련이다"},
+    {"condition":"Kèm điều kiện","form":"V/A + (으)면 ... 게 마련이다","sample":"노력하면 성공하게 마련이다"}
+   ],"mistakes":[
+    "Dùng cho việc cụ thể, một lần: ❌ 저는 내일 친구를 만나게 마련이에요. → ✅ 저는 내일 친구를 만날 거예요.",
+    "Chia quá khứ trước -게: ❌ 사람은 누구나 늙었게 마련이다. → ✅ 사람은 누구나 늙게 마련이다."
+   ],"examples":[
+    {"ko":"사람은 누구나 나이를 먹게 마련이다.","vi":"Con người ai rồi cũng phải già đi."},
+    {"ko":"처음 아이를 양육할 때는 실수하게 마련이에요.","vi":"Lần đầu nuôi con thì tất nhiên sẽ có lúc sai sót."},
+    {"ko":"아무리 사이가 좋아도 가끔은 싸우게 마련이다.","vi":"Dù thân nhau đến mấy thì thỉnh thoảng cãi nhau cũng là lẽ thường."}
+   ]},
+  {"pattern":"N조차","meaning":"Ngay cả N (cũng không)","explanation":"Nêu điều cơ bản nhất, dễ nhất hoặc khó ngờ nhất mà cũng không được, nên câu hầu như luôn phủ định hoặc mang nghĩa tiêu cực. 도 và 까지 trung tính hơn: khen hay chê đều dùng được, còn 조차 thì không hợp với tình huống đáng mừng. 조차 thay thế 이/가, 을/를, 은/는, nhưng đứng sau các tiểu từ 에, 에서, 에게. Nó cũng gắn vào -(으)ㄹ 수 (생각할 수조차 없다) và -(으)ㄹ 생각 (할 생각조차 못 하다). Không dùng trong mệnh lệnh, rủ rê. Dùng cả khi nói và khi viết.","rules":[
+    {"condition":"Danh từ (có hay không có patchim)","form":"N + 조차","sample":"이름 → 이름조차, 친구 → 친구조차"},
+    {"condition":"Sau tiểu từ 에, 에서, 에게","form":"N + 에/에서/에게 + 조차","sample":"가족에게 → 가족에게조차, 집에서 → 집에서조차"},
+    {"condition":"Với động từ","form":"V + (으)ㄹ 수조차 없다, V + 기조차","sample":"걷다 → 걸을 수조차 없다, 말하다 → 말하기조차 싫다"}
+   ],"mistakes":[
+    "Dùng cho chuyện vui, khẳng định: ❌ 생일에 여행조차 가서 행복했다. → ✅ 생일에 여행까지 가서 행복했다.",
+    "Giữ lại 을/를: ❌ 인사를조차 하지 않았다. → ✅ 인사조차 하지 않았다."
+   ],"examples":[
+    {"ko":"너무 바빠서 물을 마실 시간조차 없었다.","vi":"Bận đến mức ngay cả thời gian uống nước cũng không có."},
+    {"ko":"그는 가족에게조차 병을 알리지 않았다.","vi":"Anh ấy không báo tin bệnh, ngay cả với gia đình."},
+    {"ko":"할머니가 돌아가실 것이라고는 상상조차 못 했어요.","vi":"Ngay cả tưởng tượng tôi cũng không nghĩ bà sẽ mất."}
+   ]}
+ ],
+ "dialogue": {"title":"Lần đầu đến tiệc thôi nôi","context":"Tại văn phòng, Lan hỏi chuyện tiền bối Sung-min sắp tổ chức tiệc thôi nôi cho con gái.","speakers":{"A":{"name":"Lan","nameKo":"란","gender":"female"},"B":{"name":"Sung-min","nameKo":"성민","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"선배님, 이번 주말에 따님 돌잔치를 하신다면서요? 축하드려요.","vi":"Tiền bối ơi, nghe nói cuối tuần này anh làm tiệc thôi nôi cho con gái phải không? Chúc mừng anh ạ."},
+  {"speaker":"B","ko":"고마워요. 아내가 엊그제 출산한 것 같은데 벌써 일 년이 됐네요. 란 씨도 꼭 오세요.","vi":"Cảm ơn em. Cứ như vợ anh mới sinh hôm kia mà đã một năm rồi. Lan cũng nhất định đến nhé."},
+  {"speaker":"A","ko":"네, 꼭 갈게요. 그런데 돌잔치에서는 돌잡이라는 것을 한다면서요?","vi":"Vâng, em nhất định sẽ đến. Mà nghe nói ở tiệc thôi nôi có làm cái gọi là “doljabi” phải không ạ?"},
+  {"speaker":"B","ko":"맞아요. 아기 앞에 돈, 실, 연필 같은 물건을 놓고 하나를 잡게 해요. 실을 잡으면 오래 산다고 하지요.","vi":"Đúng rồi. Đặt trước mặt em bé các đồ vật như tiền, cuộn chỉ, bút chì rồi cho bé chọn một thứ. Người ta nói cầm cuộn chỉ thì sống lâu."},
+  {"speaker":"A","ko":"베트남에도 비슷한 풍습이 있어요. 일 년 동안 아이를 키우느라고 힘드셨지요?","vi":"Ở Việt Nam cũng có phong tục tương tự ạ. Một năm nuôi bé chắc anh vất vả lắm ạ?"},
+  {"speaker":"B","ko":"네, 처음 몇 달은 잠조차 제대로 못 잤어요. 밥을 먹을 시간조차 없을 때도 있었어요.","vi":"Ừ, mấy tháng đầu ngay cả ngủ cũng không được yên giấc. Có lúc ngay cả thời gian ăn cơm cũng không có."},
+  {"speaker":"A","ko":"정말 고생하셨네요. 그래도 부모가 되면 강해지게 마련이라고 하잖아요.","vi":"Anh vất vả quá. Nhưng người ta vẫn nói làm cha mẹ rồi thì tất nhiên sẽ mạnh mẽ lên mà."},
+  {"speaker":"B","ko":"맞아요. 아이를 양육하면서 저도 이제야 철이 든 것 같아요. 부모님 생각도 많이 나요.","vi":"Đúng vậy. Nuôi con rồi anh mới thấy mình chín chắn hơn. Anh cũng nghĩ nhiều đến bố mẹ nữa."},
+  {"speaker":"A","ko":"부모님도 손녀의 돌을 정말 기뻐하시겠어요.","vi":"Chắc ông bà cũng vui lắm khi cháu gái tròn một tuổi."},
+  {"speaker":"B","ko":"네, 마침 올해가 어머니 칠순이라서 다 같이 모여 축하하기로 했어요.","vi":"Ừ, đúng lúc năm nay mẹ anh tròn 70 tuổi nên cả nhà định tụ họp mừng luôn."}
+ ]},
+ "exercises": [
+  {"id":"s5u14-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"가: 다음 달에 할아버지께서 ___? 나: 네, 그래서 가족 여행을 준비하고 있어요.","sentenceVi":"A: Nghe nói tháng sau ông bạn mừng thọ 70 tuổi phải không? B: Vâng, nên nhà tôi đang chuẩn bị đi du lịch gia đình.","options":["칠순이시라면서요","칠순이시거든요","칠순이셔야지요","칠순이시군요"],"answer":0,"explanation":"Hỏi lại để xác nhận điều nghe được, người nghe trả lời “네” → N(이)라면서요? Các đuôi 거든요, -아/어야지요, 군요 không dùng để hỏi “nghe nói... phải không”."},
+  {"id":"s5u14-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"시간이 지나면 슬픈 기억도 조금씩 ___.","sentenceVi":"Thời gian trôi qua thì ký ức buồn rồi tất nhiên cũng phai dần.","options":["사라진 척한다","사라지는 중이었다","사라지게 마련이다","사라진 적이 있다"],"answer":2,"explanation":"Lẽ thường khó tránh khi có điều kiện 시간이 지나면 → -게 마련이다."},
+  {"id":"s5u14-e3","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"그는 너무 놀라서 말___ 할 수 없었다.","sentenceVi":"Anh ấy kinh ngạc đến mức ngay cả nói cũng không nói được.","options":["이야말로","조차","만큼","마다"],"answer":1,"explanation":"“Ngay cả... cũng không” với điều cơ bản nhất → N조차 + phủ định."},
+  {"id":"s5u14-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"철이 들다","vi":"trở nên chín chắn"},{"ko":"세상을 떠나다","vi":"qua đời"},{"ko":"가족을 부양하다","vi":"chu cấp cho gia đình"},{"ko":"노후를 준비하다","vi":"chuẩn bị cho tuổi già"},{"ko":"환갑을 맞다","vi":"tròn 60 tuổi"}],"explanation":"철이 들다 = trở nên chín chắn, 세상을 떠나다 = qua đời, 가족을 부양하다 = chu cấp cho gia đình, 노후를 준비하다 = chuẩn bị cho tuổi già, 환갑을 맞다 = tròn 60 tuổi."},
+  {"id":"s5u14-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"한국에서는 아기가 태어난 지 백 일이 되면 백일잔치를 한다. 옛날에는 병 때문에 일찍 세상을 떠나는 아기가 많았다. 그래서 백 일 동안 건강하게 자란 것은 큰 기쁨이었다. 백일에는 하얀 떡을 만들어 이웃과 나누어 먹었다. 일 년이 되면 더 큰 돌잔치를 열고 돌잡이를 했다. 시대가 바뀌면 풍습도 달라지게 마련이다. 요즘은 가까운 가족끼리 간단하게 식사만 하는 집도 많다. 그러나 아이의 건강을 바라는 마음은 지금도 변하지 않았다.","passageVi":"Ở Hàn Quốc, khi em bé chào đời được một trăm ngày, người ta làm tiệc trăm ngày. Ngày xưa có nhiều em bé qua đời sớm vì bệnh. Vì vậy, lớn lên khỏe mạnh suốt một trăm ngày là niềm vui lớn. Vào ngày này, người ta làm bánh tteok trắng và chia cho hàng xóm cùng ăn. Khi tròn một năm thì tổ chức tiệc thôi nôi lớn hơn và cho bé bốc đồ. Thời đại thay đổi thì phong tục tất nhiên cũng khác đi. Ngày nay nhiều nhà chỉ ăn một bữa đơn giản với người thân. Nhưng tấm lòng mong con khỏe mạnh đến nay vẫn không đổi.","question":"옛날에 백일을 축하한 이유는 무엇입니까?","options":["아기의 직업을 미리 알고 싶어서","이웃에게서 선물을 받으려고","아기가 처음으로 떡을 먹는 날이어서","아기가 건강하게 자란 것이 기뻐서"],"answer":3,"explanation":"“백 일 동안 건강하게 자란 것은 큰 기쁨이었다” = em bé khỏe mạnh qua một trăm ngày là niềm vui lớn, vì ngày xưa nhiều em bé mất sớm."},
+  {"id":"s5u14-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"지난주에 회사 동료의 아버지가 세상을 떠나셨다. 나는 한국에서 장례식에 가는 것이 처음이어서 무엇을 해야 하는지조차 몰랐다. 선배는 검은색 옷을 입고 조의금을 흰 봉투에 넣으라고 알려 주었다. 장례식장에서 우리는 돌아가신 분께 절을 하고 가족을 위로했다. 그 후에는 다른 방에서 함께 식사를 했다. 동료는 이렇게 와 준 것만으로도 큰 힘이 된다고 말했다. 누구나 처음에는 실수할까 봐 걱정하게 마련이다. 그러나 중요한 것은 완벽한 예절보다 슬픔을 함께 나누려는 마음이다.","passageVi":"Tuần trước bố của đồng nghiệp tôi qua đời. Đây là lần đầu tôi đi đám tang ở Hàn Quốc nên ngay cả phải làm gì cũng không biết. Tiền bối chỉ cho tôi mặc đồ đen và bỏ tiền phúng viếng vào phong bì trắng. Ở nhà tang lễ, chúng tôi lạy người đã khuất và an ủi gia đình. Sau đó chúng tôi cùng dùng bữa ở một phòng khác. Đồng nghiệp nói chỉ riêng việc mọi người đến như thế này cũng đã là sức mạnh lớn. Lần đầu ai cũng sẽ lo mình sai sót, đó là lẽ thường. Nhưng điều quan trọng là tấm lòng muốn sẻ chia nỗi buồn, hơn là lễ nghi hoàn hảo.","question":"Theo tác giả, điều gì quan trọng nhất khi đi viếng?","options":["Tấm lòng chia sẻ nỗi buồn","Số tiền phúng viếng","Thực hiện lễ nghi hoàn hảo","Ở lại dùng bữa thật lâu"],"answer":0,"explanation":"“중요한 것은 완벽한 예절보다 슬픔을 함께 나누려는 마음이다” = điều quan trọng là tấm lòng chia sẻ nỗi buồn, hơn là lễ nghi hoàn hảo."},
+  {"id":"s5u14-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người cha làm gì sau khi nghỉ hưu.","audio":"아버지는 작년에 정년퇴직을 하셨어요. 처음에는 좀 외로워하셨는데, 요즘은 문화센터에서 그림을 배우면서 노후를 즐겁게 보내고 계세요.","voice":"female","options":["Mở một cửa hàng nhỏ","Học vẽ ở trung tâm văn hóa","Quay lại công ty cũ làm việc","Ở nhà trông cháu"],"answer":1,"explanation":"“문화센터에서 그림을 배우면서” = học vẽ ở trung tâm văn hóa và tận hưởng tuổi già."},
+  {"id":"s5u14-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng về người em trai.","audio":"제 동생은 사춘기 때 부모님께 말조차 잘 하지 않았어요. 그런데 군대에 입대한 후에는 자주 전화해서 부모님 건강을 물어봐요. 이제 철이 들었나 봐요.","voice":"male","options":["Em ấy vẫn chưa đi bộ đội.","Em ấy luôn nói nhiều với bố mẹ.","Em ấy hay gọi điện hỏi thăm bố mẹ.","Em ấy gọi điện để xin tiền."],"answer":2,"explanation":"“자주 전화해서 부모님 건강을 물어봐요” = hay gọi điện hỏi thăm sức khỏe bố mẹ, khác hẳn hồi dậy thì ít nói."},
+  {"id":"s5u14-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"아이를 키우다 보면 힘든 날도 있게 마련이에요.","voice":"female","words":["아이를","키우다 보면","힘든","날도","있게","마련이에요."],"translation":"Nuôi con thì tất nhiên cũng có những ngày vất vả.","explanation":"Điều kiện -다 보면 đứng trước, lẽ thường -게 마련이다 ở cuối: 있게 마련이에요."},
+  {"id":"s5u14-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"너무 슬퍼서 장례식 내내 눈물조차 나지 않았다.","voice":"male","words":["너무","슬퍼서","장례식 내내","눈물조차","나지","않았다."],"translation":"Buồn quá nên suốt tang lễ ngay cả nước mắt cũng không chảy ra.","explanation":"눈물이 → 눈물조차 (조차 thay thế 이/가), đi với phủ định 나지 않았다."}
+ ]
+}

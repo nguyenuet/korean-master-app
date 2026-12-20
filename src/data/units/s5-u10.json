@@ -1,0 +1,89 @@
+{
+ "vocab": [
+  {"ko":"대중문화","vi":"văn hóa đại chúng","roman":"daejungmunhwa","note":"대중문화 = đại chúng văn hóa.","example":"대중문화는 그 시대 사람들의 생각을 보여 준다.","exampleVi":"Văn hóa đại chúng cho thấy suy nghĩ của con người thời đó."},
+  {"ko":"한류","vi":"làn sóng Hàn Quốc","roman":"hallyu","note":"한류 = Hàn lưu; phát âm [할류].","example":"한류 덕분에 한국어를 배우는 사람이 많아졌다.","exampleVi":"Nhờ làn sóng Hàn Quốc mà người học tiếng Hàn nhiều lên."},
+  {"ko":"열풍","vi":"cơn sốt, trào lưu rầm rộ","roman":"yeolpung","note":"열풍 = nhiệt phong. Hay gặp: 열풍이 불다.","example":"전국에 트로트 열풍이 불었다.","exampleVi":"Cơn sốt nhạc trot đã nổi lên khắp cả nước."},
+  {"ko":"흥행하다","vi":"ăn khách, thắng lớn phòng vé","roman":"heunghaenghada","note":"흥행 = hưng hành. 흥행에 성공하다/실패하다.","example":"이 영화는 광고를 많이 하지 않았지만 크게 흥행했다.","exampleVi":"Bộ phim này không quảng cáo nhiều nhưng vẫn rất ăn khách."},
+  {"ko":"음원","vi":"bản nhạc số, nguồn âm thanh","roman":"eumwon","note":"음원 = âm nguyên. 음원 순위 là bảng xếp hạng nhạc số.","example":"새 노래가 음원 순위 1위에 올랐다.","exampleVi":"Bài hát mới đã lên hạng nhất bảng xếp hạng nhạc số."},
+  {"ko":"신인","vi":"người mới, tân binh","roman":"sinin","note":"신인 = tân nhân.","example":"감독은 유명한 배우 대신 신인을 주인공으로 뽑았다.","exampleVi":"Đạo diễn chọn một diễn viên mới làm vai chính thay vì diễn viên nổi tiếng."},
+  {"ko":"데뷔하다","vi":"ra mắt, bắt đầu sự nghiệp","roman":"debwihada","note":"Gốc tiếng Pháp début. Đi với N(으)로.","example":"그는 열아홉 살에 가수로 데뷔했다.","exampleVi":"Anh ấy ra mắt với tư cách ca sĩ năm mười chín tuổi."},
+  {"ko":"작품성","vi":"giá trị nghệ thuật của tác phẩm","roman":"jakpumseong","note":"작품성 = tác phẩm tính; phát âm [작품썽].","example":"작품성은 뛰어나지만 관객이 적은 영화도 있다.","exampleVi":"Cũng có phim giá trị nghệ thuật cao nhưng ít khán giả."},
+  {"ko":"원작","vi":"nguyên tác","roman":"wonjak","note":"원작 = nguyên tác.","example":"드라마를 본 후에 원작 소설도 읽어 보았다.","exampleVi":"Xem phim truyền hình xong tôi đọc cả tiểu thuyết nguyên tác."},
+  {"ko":"각색하다","vi":"chuyển thể, cải biên","roman":"gaksaekada","note":"Phát âm [각쌔카다]. Mẫu câu: A를 B(으)로 각색하다.","example":"인기 웹툰을 드라마로 각색하였다.","exampleVi":"Người ta đã chuyển thể webtoon ăn khách thành phim truyền hình."},
+  {"ko":"평론가","vi":"nhà phê bình","roman":"pyeongnonga","note":"평론가 = bình luận gia; phát âm [평논가].","example":"평론가들은 이 영화에 높은 점수를 주었다.","exampleVi":"Các nhà phê bình đã cho phim này điểm cao."},
+  {"ko":"호평","vi":"lời khen, đánh giá tốt","roman":"hopyeong","note":"호평 = hảo bình. Hay gặp: 호평을 받다.","example":"신인 배우의 연기가 호평을 받았다.","exampleVi":"Diễn xuất của diễn viên mới được khen ngợi."},
+  {"ko":"혹평","vi":"lời chê gay gắt","roman":"hokpyeong","note":"혹평 = khốc bình. Trái nghĩa: 호평.","example":"이야기가 지루하다는 혹평도 있었다.","exampleVi":"Cũng có lời chê gay gắt rằng câu chuyện nhàm chán."},
+  {"ko":"악성 댓글","vi":"bình luận ác ý","roman":"akseong daetgeul","note":"악성 = ác tính. Nói gọn là 악플.","example":"악성 댓글은 다른 사람에게 큰 상처를 준다.","exampleVi":"Bình luận ác ý gây tổn thương lớn cho người khác."},
+  {"ko":"공감대","vi":"sự đồng cảm chung","roman":"gonggamdae","note":"공감 = cộng cảm. Hay gặp: 공감대를 형성하다.","example":"이 드라마는 직장인들 사이에 공감대를 형성했다.","exampleVi":"Bộ phim này tạo được sự đồng cảm trong giới đi làm."},
+  {"ko":"열광하다","vi":"cuồng nhiệt, phát cuồng","roman":"yeolgwanghada","note":"열광 = nhiệt cuồng. Đi với N에/에게.","example":"관객들은 가수의 노래와 춤에 열광했다.","exampleVi":"Khán giả phát cuồng vì giọng hát và điệu nhảy của ca sĩ."},
+  {"ko":"조회 수","vi":"lượt xem","roman":"johoe su","note":"조회 수 đọc là [조회 쑤].","example":"뮤직비디오의 조회 수가 하루 만에 백만을 넘었다.","exampleVi":"Lượt xem video ca nhạc đã vượt một triệu chỉ sau một ngày."},
+  {"ko":"해외 진출","vi":"tiến ra thị trường nước ngoài","roman":"haeoe jinchul","note":"해외 = hải ngoại, 진출 = tiến xuất.","example":"그 가수는 해외 진출을 위해 외국어를 배우고 있다.","exampleVi":"Ca sĩ đó đang học ngoại ngữ để tiến ra nước ngoài."},
+  {"ko":"제작비","vi":"chi phí sản xuất","roman":"jejakbi","note":"제작비 = chế tác phí; phát âm [제작삐].","example":"제작비가 부족해서 촬영이 중단되었다.","exampleVi":"Việc quay phim bị dừng vì thiếu chi phí sản xuất."},
+  {"ko":"파급 효과","vi":"hiệu ứng lan tỏa","roman":"pageup hyogwa","note":"파급 = ba cập (lan ra), 효과 = hiệu quả.","example":"드라마 한 편의 경제적 파급 효과는 생각보다 크다.","exampleVi":"Hiệu ứng lan tỏa về kinh tế của một bộ phim lớn hơn ta tưởng."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-더니","meaning":"(Trước đó tôi thấy) ... thế mà/rồi/nên...","explanation":"Người nói nhớ lại điều mình trực tiếp thấy, nghe ở người khác hay sự vật, rồi nối sang điều xảy ra sau. Có ba quan hệ thường gặp: đối lập giữa trước và nay (어제는 춥더니 오늘은 따뜻하다), nguyên nhân và kết quả (열심히 연습하더니 데뷔했다), và tiếp diễn (문을 열더니 나갔다). Chủ ngữ hai vế phải là một, hoặc cùng một đối tượng được so sánh, và thường là ngôi thứ hai, thứ ba. Không dùng để kể hành động của chính người nói; khi đó dùng V-았/었더니 (đã học): 제가 전화했더니.... Ngôi thứ nhất chỉ gặp khi nói về cảm giác cơ thể như 머리가 아프더니. Vế sau không dùng mệnh lệnh, rủ rê hay tương lai.","rules":[
+    {"condition":"Động từ, tính từ có hay không có patchim","form":"V/A + 더니","sample":"연습하다 → 연습하더니, 적다 → 적더니, 울다 → 울더니"},
+    {"condition":"Danh từ","form":"N + (이)더니","sample":"신인 → 신인이더니, 아이 → 아이더니"},
+    {"condition":"So sánh trước và nay","form":"N은/는 V/A + 더니 N은/는 ...","sample":"작년에는 인기가 없더니 올해는 인기가 많다"}
+   ],"mistakes":[
+    "Dùng cho hành động của chính mình: ❌ 제가 열심히 공부하더니 합격했어요. → ✅ 제가 열심히 공부했더니 합격했어요.",
+    "Vế sau là tương lai hay mệnh lệnh: ❌ 아침에는 흐리더니 우산을 가져가세요. → ✅ 날씨가 흐리니까 우산을 가져가세요.",
+    "Hai chủ ngữ không liên quan: ❌ 동생이 노래하더니 제가 밥을 먹었어요. → ✅ 동생이 노래하는 동안 저는 밥을 먹었어요."
+   ],"examples":[
+    {"ko":"그 배우는 몇 년 동안 무명이더니 이 작품으로 스타가 되었다.","vi":"Diễn viên ấy mấy năm liền không tên tuổi, thế mà nhờ tác phẩm này đã thành ngôi sao."},
+    {"ko":"동생은 하루도 쉬지 않고 춤을 연습하더니 드디어 가수로 데뷔했어요.","vi":"Em tôi tập nhảy không nghỉ ngày nào, rồi cuối cùng đã ra mắt làm ca sĩ."},
+    {"ko":"아침에는 비가 오더니 오후에는 맑아졌다.","vi":"Buổi sáng trời mưa, thế mà chiều lại quang đãng."}
+   ]},
+  {"pattern":"V/A-(으)ㄹ걸요 (phỏng đoán)","meaning":"Chắc là... đấy, có lẽ...","explanation":"Người nói đưa ra phỏng đoán không chắc chắn, hoặc nhẹ nhàng nêu ý khác với điều người nghe nghĩ. Khi nói, cuối câu lên giọng: 벌써 끝났을걸요↗. Chỉ dùng trong văn nói, với người quen hoặc ngang hàng; với người trên hay trong tình huống trang trọng nên dùng -(으)ㄹ 거예요 hoặc -(으)ㄹ 것 같습니다. Nói về việc đã qua thì thêm -았/었-. Đừng nhầm với -(으)ㄹ걸 (그랬다) (đã học) diễn tả hối tiếc về việc mình đã không làm, câu đó xuống giọng và chỉ nói về chính mình. Không dùng để hỏi hay nói về dự định của bản thân.","rules":[
+    {"condition":"Thân từ không patchim hoặc patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ걸요","sample":"오다 → 올걸요, 비싸다 → 비쌀걸요, 알다 → 알걸요"},
+    {"condition":"Thân từ có patchim","form":"V/A + 을걸요","sample":"재미있다 → 재미있을걸요, 어렵다 → 어려울걸요"},
+    {"condition":"Đoán việc đã qua","form":"V/A + 았/었을걸요","sample":"끝나다 → 끝났을걸요, 보다 → 봤을걸요"},
+    {"condition":"Danh từ","form":"N + 일걸요","sample":"신인 → 신인일걸요"}
+   ],"mistakes":[
+    "Nói về kế hoạch của mình: ❌ 저는 내일 영화를 볼걸요. → ✅ 저는 내일 영화를 볼 거예요.",
+    "Viết tách hoặc thêm ㄱ: ❌ 끝났을 껄요 → ✅ 끝났을걸요. Phát âm [끈나쓸껄료] nhưng viết liền là 을걸요.",
+    "Đoán quá khứ mà quên -았/었-: ❌ 어제 공연이 벌써 끝날걸요. → ✅ 어제 공연이 벌써 끝났을걸요."
+   ],"examples":[
+    {"ko":"그 드라마는 원작이 더 재미있을걸요.","vi":"Phim đó chắc nguyên tác hay hơn đấy."},
+    {"ko":"지금 가면 표가 다 팔렸을걸요.","vi":"Giờ mà đi thì chắc vé bán hết rồi đấy."},
+    {"ko":"민수 씨도 그 가수의 팬일걸요.","vi":"Min-su chắc cũng là fan của ca sĩ đó đấy."}
+   ]},
+  {"pattern":"V-아/어 버리다","meaning":"...mất rồi, ...hết sạch, ...cho xong","explanation":"Mẫu này đã học ở Sơ cấp 2 với nghĩa hành động hoàn tất trọn vẹn. Ở đây ta chú ý sắc thái tình cảm: cùng một câu có thể là tiếc nuối (표가 다 팔려 버렸다), hoặc nhẹ nhõm vì trút được gánh nặng (숙제를 다 해 버렸다), ngữ cảnh sẽ quyết định. So với -고 말다 (đã học) nói về kết cục ngoài ý muốn dù đã cố tránh, -아/어 버리다 dùng được cả khi chủ ngữ cố ý làm. Vì vậy nó đi được với ý định, rủ rê: 오늘 끝내 버립시다. Chỉ gắn với động từ; 잊어버리다 và 잃어버리다 đã thành một từ nên luôn viết liền.","rules":[
+    {"condition":"Nguyên âm cuối ㅏ, ㅗ","form":"V + 아 버리다","sample":"가다 → 가 버리다, 놓다 → 놓아 버리다"},
+    {"condition":"Nguyên âm cuối khác; 하다","form":"V + 어 버리다 / 해 버리다","sample":"먹다 → 먹어 버리다, 지우다 → 지워 버리다, 말하다 → 말해 버리다"},
+    {"condition":"Bất quy tắc","form":"biến đổi như -아/어요","sample":"자르다 → 잘라 버리다, 끄다 → 꺼 버리다"}
+   ],"mistakes":[
+    "Gắn vào tính từ: ❌ 기분이 나빠 버렸어요. → ✅ 기분이 나빠져 버렸어요.",
+    "Dùng -고 버리다 thay cho -아/어 버리다: ❌ 결말을 말하고 버렸어요. → ✅ 결말을 말해 버렸어요."
+   ],"examples":[
+    {"ko":"친구가 영화의 결말을 말해 버려서 재미가 없어졌다.","vi":"Bạn tôi nói mất đoạn kết của phim nên chẳng còn gì thú vị."},
+    {"ko":"공연 표가 1분 만에 다 팔려 버렸어요.","vi":"Vé buổi diễn bán hết sạch chỉ trong một phút mất rồi."},
+    {"ko":"너무 재미있어서 드라마를 하룻밤에 다 봐 버렸다.","vi":"Hay quá nên tôi xem hết luôn cả bộ phim trong một đêm."}
+   ]}
+ ],
+ "dialogue": {"title":"Vì sao phim này thành công?","context":"Trong chương trình podcast về văn hóa, người dẫn Seo-yeon trò chuyện với anh Bảo, phóng viên mảng giải trí.","speakers":{"A":{"name":"Người dẫn Seo-yeon","nameKo":"서연","gender":"female"},"B":{"name":"Phóng viên Bảo","nameKo":"바오","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"바오 기자님, 요즘 웹툰을 각색한 드라마가 큰 화제인데 보셨어요?","vi":"Anh Bảo, dạo này bộ phim chuyển thể từ webtoon đang gây chú ý lớn, anh xem chưa?"},
+  {"speaker":"B","ko":"그럼요. 한 편만 보려고 했는데 너무 재미있어서 주말에 다 봐 버렸어요.","vi":"Tất nhiên rồi. Tôi định xem một tập thôi mà hay quá nên xem hết luôn trong cuối tuần."},
+  {"speaker":"A","ko":"첫 방송 때는 시청률이 낮더니 지금은 1위예요. 이유가 뭘까요?","vi":"Lúc phát tập đầu tỉ suất người xem thấp, thế mà giờ đã đứng nhất. Lý do là gì nhỉ?"},
+  {"speaker":"B","ko":"평범한 직장인의 이야기라서 여러 세대가 공감대를 형성할 수 있었던 것 같아요.","vi":"Tôi nghĩ vì là chuyện người đi làm bình thường nên nhiều thế hệ có được sự đồng cảm chung."},
+  {"speaker":"A","ko":"주인공을 맡은 배우는 신인이지요? 연기가 정말 자연스럽더라고요.","vi":"Diễn viên đóng vai chính là người mới phải không? Diễn xuất tự nhiên thật."},
+  {"speaker":"B","ko":"연극 무대에서 오랫동안 고생하더니 드디어 호평을 받네요. 저도 기뻤습니다.","vi":"Anh ấy vất vả bao lâu trên sân khấu kịch, cuối cùng cũng được khen ngợi. Tôi cũng thấy vui."},
+  {"speaker":"A","ko":"그런데 결말에 대한 혹평도 있던데요. 원작의 팬들은 실망하지 않았을까요?","vi":"Nhưng tôi thấy cũng có lời chê gay gắt về đoạn kết. Fan của nguyên tác có thất vọng không nhỉ?"},
+  {"speaker":"B","ko":"조금은 실망했을걸요. 중요한 장면을 빼 버렸거든요. 제작비 때문이라는 말도 있어요.","vi":"Chắc là có thất vọng chút đấy. Vì họ cắt mất cảnh quan trọng. Có người nói là do chi phí sản xuất."},
+  {"speaker":"A","ko":"그래도 해외에서 인기가 많으니까 다음 시즌도 나오겠지요?","vi":"Dù vậy phim được yêu thích ở nước ngoài, chắc sẽ có mùa tiếp theo chứ?"},
+  {"speaker":"B","ko":"아마 내년쯤 나올걸요. 관광이며 음식이며 파급 효과가 크니까 제작사도 기대하고 있을 거예요.","vi":"Chắc khoảng năm sau sẽ có đấy. Hiệu ứng lan tỏa lớn, nào du lịch, nào ẩm thực, nên hãng sản xuất hẳn cũng đang kỳ vọng."}
+ ]},
+ "exercises": [
+  {"id":"s5u10-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"개봉 첫날에는 관객이 ___ 지금은 표를 구하기 어려울 정도로 많아졌다.","sentenceVi":"Ngày đầu công chiếu ít khán giả, thế mà giờ đông đến mức khó kiếm vé.","options":["적을까 봐","적더니","적도록","적을 테니까"],"answer":1,"explanation":"Nhớ lại điều đã thấy rồi đối lập với hiện tại → -더니: 적더니."},
+  {"id":"s5u10-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để hoàn thành câu trả lời.","sentence":"가: 지금 출발하면 공연을 볼 수 있을까요? 나: 글쎄요, 벌써 ___.","sentenceVi":"A: Giờ đi thì có xem được buổi diễn không? B: Không biết nữa, chắc là kết thúc rồi đấy.","options":["끝낼게요","끝냅시다","끝내 주세요","끝났을걸요"],"answer":3,"explanation":"Phỏng đoán không chắc chắn về việc đã qua → -았/었을걸요: 끝났을걸요."},
+  {"id":"s5u10-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"동생이 영화의 결말을 미리 ___ 정말 속상했다.","sentenceVi":"Em tôi nói mất đoạn kết phim trước nên tôi bực mình thật sự.","options":["말해 버려서","말하기 위해서","말하려고","말하든지"],"answer":0,"explanation":"Việc đã xảy ra trọn vẹn, kèm cảm giác tiếc, bực → V-아/어 버리다 + -아/어서: 말해 버려서."},
+  {"id":"s5u10-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"호평을 받다","vi":"được khen ngợi"},{"ko":"열풍이 불다","vi":"nổi lên cơn sốt"},{"ko":"공감대를 형성하다","vi":"tạo sự đồng cảm chung"},{"ko":"소설을 드라마로 각색하다","vi":"chuyển thể tiểu thuyết thành phim truyền hình"},{"ko":"가수로 데뷔하다","vi":"ra mắt làm ca sĩ"}],"explanation":"호평을 받다 = được khen, 열풍이 불다 = nổi cơn sốt, 공감대를 형성하다 = tạo sự đồng cảm, 각색하다 = chuyển thể, 데뷔하다 = ra mắt."},
+  {"id":"s5u10-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"‘한류’는 한국의 대중문화가 해외에서 인기를 끄는 현상을 말한다. 이 말은 1990년대 후반에 널리 쓰이기 시작했다. 처음에는 드라마가 아시아에서 사랑을 받더니 곧 노래와 영화로 관심이 넓어졌다. 인터넷이 발달함에 따라 팬들은 나라와 상관없이 같은 영상을 동시에 즐길 수 있게 되었다. 한류의 파급 효과는 문화에만 머무르지 않는다. 드라마에 나온 음식을 먹어 보려고 한국을 찾는 관광객이 있는가 하면 노래의 뜻을 알고 싶어서 한국어를 배우는 학생도 있다. 그러나 비슷한 작품만 계속 만든다면 열풍은 금방 식어 버릴 수 있다. 오래 사랑받으려면 새로운 이야기를 찾는 노력이 필요하다.","passageVi":"“Hallyu” chỉ hiện tượng văn hóa đại chúng Hàn Quốc được yêu thích ở nước ngoài. Từ này bắt đầu được dùng rộng rãi vào cuối những năm 1990. Ban đầu phim truyền hình được yêu mến ở châu Á, rồi chẳng mấy chốc sự quan tâm mở rộng sang ca nhạc và điện ảnh. Cùng với sự phát triển của internet, người hâm mộ có thể cùng lúc thưởng thức một video bất kể ở nước nào. Hiệu ứng lan tỏa của Hallyu không chỉ dừng ở văn hóa. Có du khách tìm đến Hàn Quốc để thử món ăn trong phim, thì cũng có học sinh học tiếng Hàn vì muốn biết ý nghĩa bài hát. Nhưng nếu cứ làm mãi những tác phẩm na ná nhau, cơn sốt có thể nguội mất ngay. Muốn được yêu mến lâu dài, cần nỗ lực tìm kiếm câu chuyện mới.","question":"글쓴이의 생각으로 알맞은 것은 무엇입니까?","options":["한류는 노래에서 시작해서 드라마로 넓어졌다.","한류는 문화 이외의 분야에는 영향을 주지 않는다.","비슷한 작품을 많이 만들어야 열풍이 이어진다.","한류가 계속되려면 새로운 이야기를 만들어야 한다."],"answer":3,"explanation":"Câu cuối: “오래 사랑받으려면 새로운 이야기를 찾는 노력이 필요하다.” Phim truyền hình đi trước, và ảnh hưởng lan sang cả du lịch, học tiếng."},
+  {"id":"s5u10-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"소설을 영화로 각색하는 일은 생각보다 어렵다. 소설은 주인공의 마음을 여러 쪽에 걸쳐 설명할 수 있지만 영화는 두 시간 안에 모든 것을 보여 주어야 한다. 그래서 감독은 어떤 장면은 줄이고 어떤 인물은 아예 빼 버리기도 한다. 이때 원작을 아끼는 독자들은 실망하기 쉽다. 그러나 원작을 그대로 옮긴다고 좋은 영화가 되는 것은 아니다. 영화에는 영화만의 표현 방법이 있기 때문이다. 한 평론가는 각색이란 이야기를 다른 언어로 옮기는 번역과 같다고 말했다. 관객도 두 작품을 비교하기보다 각각의 매력을 즐긴다면 더 큰 재미를 느낄 수 있을 것이다.","passageVi":"Chuyển thể tiểu thuyết thành phim khó hơn ta nghĩ. Tiểu thuyết có thể diễn giải tâm trạng nhân vật chính qua nhiều trang, còn phim phải cho thấy tất cả trong hai tiếng. Vì vậy đạo diễn rút ngắn cảnh này, có khi bỏ hẳn nhân vật kia. Khi đó độc giả yêu quý nguyên tác dễ thất vọng. Thế nhưng không phải cứ bê nguyên tác sang là thành phim hay. Bởi vì điện ảnh có cách thể hiện riêng. Một nhà phê bình nói chuyển thể cũng giống như dịch thuật, đưa câu chuyện sang một ngôn ngữ khác. Khán giả nếu thưởng thức sức hấp dẫn riêng của từng tác phẩm thay vì so sánh hai bên thì hẳn sẽ thấy thú vị hơn.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["영화는 원작의 모든 장면을 보여 주어야 한다.","영화에는 소설과 다른 표현 방법이 있다.","원작을 그대로 옮기면 언제나 좋은 영화가 된다.","평론가들은 각색한 영화를 보지 말라고 한다."],"answer":1,"explanation":"“영화에는 영화만의 표현 방법이 있기 때문이다.” Bài nói rõ không phải cứ giữ nguyên tác là thành phim hay."},
+  {"id":"s5u10-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết chuyện gì đã xảy ra với người nói.","audio":"좋아하는 가수의 공연 표를 사려고 한 시간 전부터 컴퓨터 앞에서 기다렸어요. 그런데 인터넷이 끊긴 사이에 표가 다 팔려 버렸어요. 정말 속상해요.","voice":"female","options":["Cô ấy không mua được vé.","Cô ấy đến muộn buổi diễn.","Buổi diễn bị hủy.","Cô ấy làm mất vé."],"answer":0,"explanation":"“표가 다 팔려 버렸어요” = vé bán hết sạch mất rồi, nên cô ấy không mua được."},
+  {"id":"s5u10-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn điều đúng về ca sĩ này.","audio":"그 가수는 데뷔했을 때 별로 관심을 받지 못하더니 작년에 낸 노래로 음원 순위 1위에 올랐습니다. 올해는 해외 진출도 준비하고 있다고 합니다.","voice":"male","options":["Nổi tiếng ngay khi ra mắt","Đã giải nghệ từ năm ngoái","Đang chuẩn bị tiến ra nước ngoài","Chưa từng đứng đầu bảng xếp hạng"],"answer":2,"explanation":"“올해는 해외 진출도 준비하고 있다고 합니다.” Lúc ra mắt ít được chú ý, năm ngoái mới lên hạng nhất."},
+  {"id":"s5u10-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"동생은 매일 춤을 연습하더니 드디어 가수로 데뷔했어요.","voice":"female","words":["동생은","매일","춤을","연습하더니","드디어","가수로","데뷔했어요."],"translation":"Em tôi ngày nào cũng tập nhảy, rồi cuối cùng đã ra mắt làm ca sĩ.","explanation":"-더니 nối điều người nói đã chứng kiến (tập chăm chỉ) với kết quả (ra mắt)."},
+  {"id":"s5u10-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"그 드라마는 원작 소설이 훨씬 더 재미있을걸요.","voice":"male","words":["그 드라마는","원작","소설이","훨씬","더","재미있을걸요."],"translation":"Phim đó chắc tiểu thuyết nguyên tác hay hơn nhiều đấy.","explanation":"-(으)ㄹ걸요 đứng cuối câu, nêu phỏng đoán với giọng thân mật."}
+ ]
+}

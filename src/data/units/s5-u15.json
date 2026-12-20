@@ -1,0 +1,86 @@
+{
+ "vocab": [
+  {"ko":"어학연수","vi":"khóa học tiếng (ở nước ngoài)","roman":"eohangnyeonsu","note":"어학 = ngữ học, 연수 = nghiên tu; phát âm [어항년수].","example":"대학교에 들어가기 전에 일 년 동안 어학연수를 했다.","exampleVi":"Trước khi vào đại học, tôi đã học khóa tiếng một năm."},
+  {"ko":"모집 요강","vi":"thông báo tuyển sinh, quy định tuyển sinh","roman":"mojip yogang","note":"모집 = mộ tập (chiêu mộ), 요강 = yếu cương.","example":"지원하기 전에 모집 요강을 자세히 읽어야 한다.","exampleVi":"Phải đọc kỹ thông báo tuyển sinh trước khi nộp hồ sơ."},
+  {"ko":"입학 허가서","vi":"giấy báo nhập học","roman":"ipak heogaseo","note":"입학 = nhập học, 허가 = hứa khả (cho phép); phát âm [이팍 허가서].","example":"입학 허가서가 있어야 유학 비자를 신청할 수 있다.","exampleVi":"Phải có giấy báo nhập học thì mới xin được visa du học."},
+  {"ko":"학업 계획서","vi":"bản kế hoạch học tập","roman":"hageop gyehoekseo","note":"학업 = học nghiệp, 계획서 = kế hoạch thư.","example":"학업 계획서에는 공부하고 싶은 이유를 분명하게 써야 한다.","exampleVi":"Trong kế hoạch học tập phải viết rõ lý do muốn học."},
+  {"ko":"추천서","vi":"thư giới thiệu","roman":"chucheonseo","note":"추천 = thôi tiến (tiến cử).","example":"고등학교 선생님께 추천서를 부탁드렸다.","exampleVi":"Tôi đã nhờ thầy giáo cấp ba viết thư giới thiệu."},
+  {"ko":"서류 심사","vi":"xét duyệt hồ sơ","roman":"seoryu simsa","note":"서류 = thư loại (giấy tờ), 심사 = thẩm tra.","example":"서류 심사에 합격한 사람만 면접을 볼 수 있다.","exampleVi":"Chỉ người đỗ vòng hồ sơ mới được phỏng vấn."},
+  {"ko":"선발하다","vi":"tuyển chọn","roman":"seonbalhada","note":"선발 = tuyển bạt. Trang trọng hơn 뽑다.","example":"이 대학교는 해마다 장학생을 선발한다.","exampleVi":"Trường đại học này hằng năm tuyển chọn sinh viên nhận học bổng."},
+  {"ko":"지도 교수","vi":"giáo sư hướng dẫn","roman":"jido gyosu","note":"지도 = chỉ đạo, 교수 = giáo thụ.","example":"연구 주제를 정하려고 지도 교수를 찾아갔다.","exampleVi":"Tôi đến gặp giáo sư hướng dẫn để chọn đề tài nghiên cứu."},
+  {"ko":"학위를 취득하다","vi":"nhận bằng, đạt học vị","roman":"hagwireul chwideukada","note":"학위 = học vị, 취득 = thủ đắc; phát âm [취드카다].","example":"그는 한국에서 석사 학위와 박사 학위를 취득했다.","exampleVi":"Anh ấy đã lấy bằng thạc sĩ và tiến sĩ ở Hàn Quốc."},
+  {"ko":"논문","vi":"luận văn, bài nghiên cứu","roman":"nonmun","note":"논문 = luận văn.","example":"졸업을 하려면 논문을 써야 한다.","exampleVi":"Muốn tốt nghiệp thì phải viết luận văn."},
+  {"ko":"학점","vi":"tín chỉ; điểm học phần","roman":"hakjeom","note":"학점 = học điểm; phát âm [학쩜]. 학점을 따다 = lấy tín chỉ.","example":"이번 학기에는 열다섯 학점을 듣고 있다.","exampleVi":"Học kỳ này tôi đang học mười lăm tín chỉ."},
+  {"ko":"수강 신청","vi":"đăng ký môn học","roman":"sugang sincheong","note":"수강 = thụ giảng (nghe giảng).","example":"인기 있는 과목은 수강 신청이 금방 마감된다.","exampleVi":"Những môn được ưa thích hết chỗ đăng ký rất nhanh."},
+  {"ko":"휴학하다","vi":"bảo lưu, tạm nghỉ học","roman":"hyuhakada","note":"휴학 = hưu học; phát âm [휴하카다]. Trái nghĩa: 복학하다.","example":"건강이 나빠져서 한 학기 동안 휴학하기로 했다.","exampleVi":"Sức khỏe xấu đi nên tôi quyết định bảo lưu một học kỳ."},
+  {"ko":"졸업 요건","vi":"điều kiện tốt nghiệp","roman":"joreop yogeon","note":"요건 = yếu kiện; phát âm [요껀].","example":"우리 학과는 한국어 시험 성적이 졸업 요건에 들어 있다.","exampleVi":"Ở khoa tôi, điểm thi tiếng Hàn nằm trong điều kiện tốt nghiệp."},
+  {"ko":"출석률","vi":"tỉ lệ chuyên cần","roman":"chulseongnyul","note":"출석 = xuất tịch, 률 = suất; phát âm [출썽뉼].","example":"출석률이 낮으면 비자에 문제가 생길 수 있다.","exampleVi":"Tỉ lệ chuyên cần thấp thì có thể gặp rắc rối về visa."},
+  {"ko":"외국인 등록증","vi":"thẻ đăng ký người nước ngoài","roman":"oegugin deungnokjeung","note":"등록증 = đăng lục chứng; phát âm [등녹쯩].","example":"은행에서 외국인 등록증을 보여 달라고 했다.","exampleVi":"Ngân hàng yêu cầu tôi cho xem thẻ đăng ký người nước ngoài."},
+  {"ko":"발급받다","vi":"được cấp (giấy tờ)","roman":"balgeupbatda","note":"발급 = phát cấp; phát âm [발급빧따].","example":"성적 증명서는 인터넷으로 발급받을 수 있다.","exampleVi":"Bảng điểm có thể được cấp qua internet."},
+  {"ko":"체류 기간","vi":"thời hạn lưu trú","roman":"cheryu gigan","note":"체류 = trệ lưu (lưu lại), 기간 = kỳ gian.","example":"체류 기간이 끝나기 전에 비자를 연장해야 한다.","exampleVi":"Phải gia hạn visa trước khi hết thời hạn lưu trú."},
+  {"ko":"시행착오를 겪다","vi":"trải qua thử và sai, vấp váp để rút kinh nghiệm","roman":"sihaengchagoreul gyeokda","note":"시행착오 = thí hành thác ngộ; phát âm 겪다 [격따].","example":"처음에는 누구나 시행착오를 겪는다.","exampleVi":"Lúc đầu ai cũng phải vấp váp rồi mới rút được kinh nghiệm."},
+  {"ko":"향수병","vi":"nỗi nhớ nhà da diết","roman":"hyangsubyeong","note":"향수 = hương sầu, 병 = bệnh; phát âm [향수뼝].","example":"유학을 온 지 석 달쯤 지나자 향수병이 생겼다.","exampleVi":"Sang du học được chừng ba tháng thì tôi bắt đầu nhớ nhà da diết."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-거든 (điều kiện)","meaning":"Nếu, hễ khi nào... thì (hãy)...","explanation":"Nêu một điều kiện cụ thể có thể xảy ra, rồi ở vế sau đưa ra yêu cầu, mệnh lệnh, lời khuyên, đề nghị, lời hứa hay ý định của người nói. Vì vậy câu thường kết thúc bằng -(으)세요, -아/어라, -(으)ㅂ시다, -(으)ㄹ게요, -겠-. Không dùng cho chân lý, thói quen hay kết quả tất yếu; những câu đó dùng -(으)면. Cũng không dùng cho giả định trái sự thật. Cần phân biệt với đuôi kết câu -거든요 (nêu lý do): -거든 ở đây đứng giữa câu. Sắc thái hơi cổ, trịnh trọng hoặc dặn dò, hay gặp ở người lớn tuổi và trong thư, lời nhắn.","rules":[
+    {"condition":"Mọi động từ, tính từ","form":"V/A + 거든","sample":"도착하다 → 도착하거든, 힘들다 → 힘들거든, 듣다 → 듣거든"},
+    {"condition":"Việc đã hoàn thành","form":"V/A + 았/었거든","sample":"다 읽다 → 다 읽었거든, 끝나다 → 끝났거든"},
+    {"condition":"Danh từ","form":"N + (이)거든","sample":"학생 → 학생이거든, 친구 → 친구거든"}
+   ],"mistakes":[
+    "Vế sau là quy luật, sự thật: ❌ 봄이 오거든 꽃이 핀다. → ✅ 봄이 오면 꽃이 핀다.",
+    "Dùng cho giả định trái sự thật: ❌ 내가 새거든 날아갈 텐데. → ✅ 내가 새라면 날아갈 텐데."
+   ],"examples":[
+    {"ko":"한국에 도착하거든 바로 전화해라.","vi":"Hễ đến Hàn Quốc thì gọi điện ngay nhé con."},
+    {"ko":"서류를 다 준비했거든 사무실에 제출하세요.","vi":"Nếu chuẩn bị xong giấy tờ rồi thì hãy nộp cho văn phòng."},
+    {"ko":"공부가 너무 힘들거든 언제든지 저를 찾아오세요.","vi":"Nếu việc học vất vả quá thì cứ đến tìm tôi bất cứ lúc nào."}
+   ]},
+  {"pattern":"V-아/어 내다","meaning":"Làm cho bằng được, ... ra được","explanation":"Gắn vào động từ để nói rằng người ta đã hoàn thành việc đó bằng nỗ lực, vượt qua khó khăn, hoặc đã tạo ra, tìm ra một kết quả. Chỉ dùng với động từ, thường là ngoại động từ như 참다, 견디다, 이기다, 만들다, 찾다. Khác với -아/어 버리다 (xong hẳn, nhẹ nhõm hay tiếc nuối), -아/어 내다 thiên về thành quả và sự bền bỉ. Không dùng cho việc dễ dàng hằng ngày. Một số từ đã thành từ ghép nên viết liền: 해내다, 알아내다, 찾아내다, 밝혀내다. Dùng cả khi nói và khi viết.","rules":[
+    {"condition":"Thân động từ có ㅏ, ㅗ","form":"V + 아 내다","sample":"참다 → 참아 내다, 막다 → 막아 내다"},
+    {"condition":"Thân động từ có nguyên âm khác","form":"V + 어 내다","sample":"이기다 → 이겨 내다, 견디다 → 견뎌 내다, 만들다 → 만들어 내다"},
+    {"condition":"Từ ghép viết liền","form":"알아내다, 찾아내다, 밝혀내다, 해내다","sample":"하다 → 해내다: 혼자서 해냈다"}
+   ],"mistakes":[
+    "Dùng cho việc dễ, bình thường: ❌ 아침에 우유를 마셔 냈다. → ✅ 아침에 우유를 마셨다.",
+    "Dùng với tính từ: ❌ 한국어가 어려워 냈다. → ✅ 어려운 한국어 공부를 끝까지 해냈다."
+   ],"examples":[
+    {"ko":"그는 낯선 나라에서 외로움을 이겨 냈다.","vi":"Anh ấy đã vượt qua được nỗi cô đơn nơi đất khách."},
+    {"ko":"연구원들은 오랜 실험 끝에 새로운 약을 만들어 냈다.","vi":"Sau thời gian dài thí nghiệm, các nhà nghiên cứu đã tạo ra được loại thuốc mới."},
+    {"ko":"시행착오를 겪으면서도 끝까지 논문을 완성해 냈어요.","vi":"Dù phải vấp váp nhiều lần, tôi vẫn hoàn thành luận văn cho bằng được."}
+   ]},
+  {"pattern":"N(이)라든가","meaning":"Như là N, hay là N (nêu ví dụ)","explanation":"Liệt kê vài ví dụ tiêu biểu trong số nhiều thứ cùng loại, ngầm hiểu còn những thứ khác nữa. Thường lặp lại N(이)라든가 N(이)라든가, hoặc chỉ dùng một lần rồi kết bằng 같은 것, 하는 것, 등. Khác với N(이)나 “hoặc” là chọn một trong hai, (이)라든가 chỉ đưa ví dụ, không bắt buộc chọn. Không dùng khi liệt kê đủ hết mọi thứ; lúc đó dùng 와/과, 하고. Với động từ, tính từ dùng -(ㄴ/는)다든가. Hay gặp trong khẩu ngữ, khi giải thích, khuyên bảo.","rules":[
+    {"condition":"Danh từ có patchim","form":"N + 이라든가","sample":"논문 → 논문이라든가, 장학금 → 장학금이라든가"},
+    {"condition":"Danh từ không có patchim","form":"N + 라든가","sample":"추천서 → 추천서라든가, 비자 → 비자라든가"},
+    {"condition":"Lặp hai lần hoặc kèm từ tổng quát","form":"N(이)라든가 N(이)라든가 하는 것, N(이)라든가 N 같은 것","sample":"기숙사라든가 식당이라든가 하는 곳"}
+   ],"mistakes":[
+    "Dùng khi liệt kê đầy đủ: ❌ 우리 가족은 아버지라든가 어머니라든가 저, 세 명이에요. → ✅ 우리 가족은 아버지와 어머니, 저, 세 명이에요.",
+    "Sai dạng sau patchim: ❌ 등록금라든가 → ✅ 등록금이라든가."
+   ],"examples":[
+    {"ko":"학비라든가 생활비라든가 하는 문제도 미리 생각해야 한다.","vi":"Cũng phải tính trước những vấn đề như học phí hay sinh hoạt phí."},
+    {"ko":"모르는 것이 있으면 선배라든가 지도 교수님께 물어보세요.","vi":"Có gì không biết thì hãy hỏi những người như tiền bối hay giáo sư hướng dẫn."},
+    {"ko":"저는 김치찌개라든가 떡볶이 같은 매운 음식을 좋아해요.","vi":"Tôi thích những món cay như canh kimchi hay bánh gạo cay."}
+   ]}
+ ],
+ "dialogue": {"title":"Tư vấn trước khi nộp hồ sơ","context":"Đức đến văn phòng hỗ trợ sinh viên quốc tế của một trường đại học để hỏi về việc học thạc sĩ. Cô Mi-ran phụ trách tư vấn.","speakers":{"A":{"name":"Cô Mi-ran","nameKo":"미란","gender":"female"},"B":{"name":"Đức","nameKo":"득","gender":"male"}},"lines":[
+  {"speaker":"B","ko":"안녕하세요? 내년에 대학원에 지원하고 싶은데 무엇부터 준비해야 할지 모르겠습니다.","vi":"Chào cô ạ. Sang năm em muốn nộp hồ sơ cao học nhưng không biết phải chuẩn bị từ đâu."},
+  {"speaker":"A","ko":"먼저 모집 요강을 읽어 보세요. 추천서라든가 학업 계획서라든가 하는 서류는 시간이 많이 걸려요.","vi":"Trước hết em hãy đọc thông báo tuyển sinh. Những giấy tờ như thư giới thiệu hay kế hoạch học tập mất nhiều thời gian lắm."},
+  {"speaker":"B","ko":"학업 계획서는 어떻게 쓰면 됩니까?","vi":"Kế hoạch học tập thì viết thế nào ạ?"},
+  {"speaker":"A","ko":"연구하고 싶은 주제를 구체적으로 쓰세요. 다 썼거든 저한테 한번 보여 주세요.","vi":"Em hãy viết cụ thể đề tài muốn nghiên cứu. Viết xong thì cho cô xem thử nhé."},
+  {"speaker":"B","ko":"감사합니다. 그런데 제가 한국어로 논문을 완성해 낼 수 있을지 걱정입니다.","vi":"Em cảm ơn cô. Nhưng em lo không biết mình có hoàn thành được luận văn bằng tiếng Hàn không."},
+  {"speaker":"A","ko":"처음에는 다 걱정해요. 하지만 많은 유학생이 시행착오를 겪으면서도 끝까지 해냈어요.","vi":"Lúc đầu ai cũng lo cả. Nhưng nhiều du học sinh dù vấp váp vẫn làm được đến cùng."},
+  {"speaker":"B","ko":"생활비도 문제입니다. 유학생이 받을 수 있는 장학금이 있습니까?","vi":"Sinh hoạt phí cũng là vấn đề ạ. Có học bổng nào du học sinh nhận được không cô?"},
+  {"speaker":"A","ko":"네, 성적 장학금이라든가 연구 장학금 같은 것이 있어요. 서류 심사 후에 면접으로 선발합니다.","vi":"Có, như là học bổng thành tích hay học bổng nghiên cứu. Trường xét hồ sơ rồi tuyển chọn qua phỏng vấn."},
+  {"speaker":"B","ko":"그렇군요. 입학 허가서를 받은 후에는 무엇을 해야 합니까?","vi":"Ra vậy. Sau khi nhận giấy báo nhập học thì em phải làm gì ạ?"},
+  {"speaker":"A","ko":"비자를 신청하고, 한국에 도착하거든 외국인 등록증부터 발급받으세요. 궁금한 게 있거든 언제든지 연락하세요.","vi":"Em xin visa, rồi khi đến Hàn Quốc thì hãy làm thẻ đăng ký người nước ngoài trước tiên. Có gì thắc mắc thì cứ liên lạc bất cứ lúc nào nhé."}
+ ]},
+ "exercises": [
+  {"id":"s5u15-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"입학 허가서를 ___ 바로 비자를 신청하세요.","sentenceVi":"Nếu nhận được giấy báo nhập học thì hãy xin visa ngay.","options":["받더라도","받았거든","받는 바람에","받느라고"],"answer":1,"explanation":"Điều kiện + mệnh lệnh -(으)세요 → -거든; việc nhận đã hoàn thành nên dùng 받았거든."},
+  {"id":"s5u15-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"그는 향수병과 힘든 유학 생활을 끝까지 ___.","sentenceVi":"Anh ấy đã chịu đựng và vượt qua được nỗi nhớ nhà cùng cuộc sống du học vất vả đến cùng.","options":["견딜 뻔했다","견디는 척했다","견디려던 참이었다","견뎌 냈다"],"answer":3,"explanation":"Vượt qua khó khăn bằng nỗ lực, làm được đến cùng → V-아/어 내다: 견디다 → 견뎌 냈다."},
+  {"id":"s5u15-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"___ 학업 계획서 같은 서류는 미리 준비하는 것이 좋다.","sentenceVi":"Những giấy tờ như là thư giới thiệu hay kế hoạch học tập thì nên chuẩn bị trước.","options":["추천서라든가","추천서밖에","추천서조차","추천서 때문에"],"answer":0,"explanation":"Nêu ví dụ tiêu biểu, kết bằng 같은 서류 → N(이)라든가. 추천서 không có patchim nên thêm 라든가."},
+  {"id":"s5u15-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"학위를 취득하다","vi":"nhận bằng"},{"ko":"시행착오를 겪다","vi":"trải qua thử và sai"},{"ko":"체류 기간","vi":"thời hạn lưu trú"},{"ko":"서류 심사","vi":"xét duyệt hồ sơ"},{"ko":"수강 신청","vi":"đăng ký môn học"}],"explanation":"학위를 취득하다 = nhận bằng, 시행착오를 겪다 = trải qua thử và sai, 체류 기간 = thời hạn lưu trú, 서류 심사 = xét duyệt hồ sơ, 수강 신청 = đăng ký môn học."},
+  {"id":"s5u15-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"한국에 온 지 벌써 4년이 되었다. 어학연수를 할 때는 한국어에 자신이 있었다. 하지만 대학원 수업은 전혀 달랐다. 교수님의 설명이 너무 빨라서 첫 수업이 끝난 후에는 노트에 쓴 것이 거의 없었다. 나는 포기하고 싶으면서도 부모님 얼굴이 생각나서 다시 책을 폈다. 매일 선배의 노트를 빌려 읽고 모르는 말을 모두 찾아서 정리했다. 그렇게 두 학기를 보내자 조금씩 수업이 들리기 시작했다. 다음 달에 나는 드디어 석사 학위를 취득한다. 어려움을 이겨 낸 시간이 나에게 가장 큰 공부였다.","passageVi":"Tôi đến Hàn Quốc đã được bốn năm. Hồi học khóa tiếng, tôi tự tin về tiếng Hàn. Nhưng giờ học cao học thì hoàn toàn khác. Lời giảng của giáo sư quá nhanh nên sau buổi đầu tiên, trong vở hầu như chẳng ghi được gì. Tôi muốn bỏ cuộc, nhưng hình ảnh bố mẹ hiện lên nên tôi lại mở sách ra. Hằng ngày tôi mượn vở của anh chị khóa trên để đọc, tra và ghi lại toàn bộ từ không biết. Cứ thế qua hai học kỳ, tôi bắt đầu nghe hiểu bài giảng dần dần. Tháng sau, cuối cùng tôi cũng nhận bằng thạc sĩ. Quãng thời gian vượt qua khó khăn là bài học lớn nhất đối với tôi.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["이 사람은 첫 수업부터 설명을 잘 이해했다.","이 사람은 선배의 노트를 빌려서 공부했다.","이 사람은 힘들어서 대학원을 그만두었다.","이 사람은 지난달에 박사 학위를 받았다."],"answer":1,"explanation":"“매일 선배의 노트를 빌려 읽고 모르는 말을 모두 찾아서 정리했다.” Buổi đầu tác giả không theo kịp, không bỏ cuộc, và tháng sau mới nhận bằng thạc sĩ."},
+  {"id":"s5u15-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"유학을 준비하는 학생들은 보통 성적에만 신경을 쓴다. 물론 시험 점수라든가 출석률이라든가 하는 것은 중요하다. 그러나 유학 생활에서 더 필요한 것은 스스로 생활하는 힘이다. 외국에서는 병원에 가는 일도, 은행에서 통장을 만드는 일도 혼자 해내야 한다. 누구나 처음에는 시행착오를 겪게 마련이다. 문제가 생기거든 혼자 고민하지 말고 주변에 도움을 부탁하자. 학교의 유학생 사무실이라든가 선배들의 모임도 큰 힘이 된다. 도움을 부탁하는 것도 능력이다.","passageVi":"Các học sinh chuẩn bị du học thường chỉ để tâm đến thành tích. Tất nhiên, những thứ như điểm thi hay tỉ lệ chuyên cần là quan trọng. Nhưng điều cần hơn trong đời sống du học là khả năng tự lo cho mình. Ở nước ngoài, từ việc đi bệnh viện đến việc mở sổ ngân hàng đều phải một mình làm cho được. Lúc đầu ai cũng vấp váp, đó là lẽ thường. Nếu có vấn đề, đừng băn khoăn một mình mà hãy nhờ những người xung quanh giúp đỡ. Những nơi như văn phòng du học sinh của trường hay hội các anh chị khóa trên cũng là chỗ dựa lớn. Biết nhờ giúp đỡ cũng là một năng lực.","question":"Tác giả khuyên du học sinh làm gì khi gặp khó khăn?","options":["Tự mình chịu đựng, không nói với ai","Tập trung nâng điểm thi trước","Nhờ những người xung quanh giúp đỡ","Trở về nước nghỉ ngơi một thời gian"],"answer":2,"explanation":"“문제가 생기거든 혼자 고민하지 말고 주변에 도움을 부탁하자” = có vấn đề thì đừng băn khoăn một mình, hãy nhờ người xung quanh."},
+  {"id":"s5u15-e7","type":"listen-choice","skill":"listening","prompt":"Nghe thông báo và cho biết sinh viên phải đăng ký môn học trước khi nào.","audio":"유학생 여러분, 수강 신청은 이번 주 금요일에 마감됩니다. 졸업 요건을 잘 모르거든 신청하기 전에 학과 사무실에 물어보시기 바랍니다.","voice":"female","options":["Hết học kỳ này","Thứ Hai tuần sau","Trước khi tốt nghiệp","Thứ Sáu tuần này"],"answer":3,"explanation":"“수강 신청은 이번 주 금요일에 마감됩니다” = việc đăng ký môn học đóng vào thứ Sáu tuần này."},
+  {"id":"s5u15-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao người nói bảo lưu việc học.","audio":"저는 다음 학기에 휴학하려고 해요. 성적이 나빠서가 아니라 회사에서 일해 볼 기회가 생겼거든요. 일 년 후에 돌아와서 논문을 쓸 생각이에요.","voice":"male","options":["Vì có cơ hội làm việc ở công ty","Vì kết quả học tập kém","Vì không đủ tiền học phí","Vì đã viết xong luận văn"],"answer":0,"explanation":"“회사에서 일해 볼 기회가 생겼거든요” = vì có cơ hội đi làm thử ở công ty. Anh ấy nói rõ không phải vì điểm kém, và sẽ viết luận văn sau khi quay lại."},
+  {"id":"s5u15-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"서류가 부족하거든 이번 주 안에 다시 제출하세요.","voice":"female","words":["서류가","부족하거든","이번 주 안에","다시","제출하세요."],"translation":"Nếu thiếu giấy tờ thì hãy nộp lại trong tuần này.","explanation":"Điều kiện 부족하거든 đứng trước, mệnh lệnh 제출하세요 ở cuối câu."},
+  {"id":"s5u15-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"그 유학생은 어려운 논문을 삼 년 만에 완성해 냈습니다.","voice":"male","words":["그 유학생은","어려운","논문을","삼 년 만에","완성해","냈습니다."],"translation":"Du học sinh đó đã hoàn thành được luận văn khó sau ba năm.","explanation":"완성하다 → 완성해 내다: hoàn thành bằng nỗ lực."}
+ ]
+}

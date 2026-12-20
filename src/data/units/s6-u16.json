@@ -1,0 +1,90 @@
+{
+ "vocab": [
+  {"ko":"조항","vi":"điều khoản","roman":"johang","note":"조항 = điều hạng. Hay dùng: 계약 조항, 법률 조항.","example":"계약서의 마지막 조항을 다시 한번 확인하십시오.","exampleVi":"Xin kiểm tra lại một lần nữa điều khoản cuối cùng của hợp đồng."},
+  {"ko":"효력","vi":"hiệu lực","roman":"hyoryeok","note":"효력 = hiệu lực. Hay dùng: 효력이 있다, 효력을 잃다.","example":"서명이 없는 계약서는 효력을 인정받기 어렵다.","exampleVi":"Hợp đồng không có chữ ký khó được công nhận hiệu lực."},
+  {"ko":"위반하다","vi":"vi phạm","roman":"wibanhada","note":"위반 = vi phản. Dùng với quy định, luật, hợp đồng: 법을 위반하다.","example":"교통 법규를 위반하면 벌점을 받을 수 있다.","exampleVi":"Nếu vi phạm luật giao thông thì có thể bị tính điểm phạt."},
+  {"ko":"이행하다","vi":"thực hiện (nghĩa vụ, cam kết)","roman":"ihaenghada","note":"이행 = lý hành. Đi với 의무, 약속, 계약.","example":"양측은 계약 내용을 성실히 이행해야 한다.","exampleVi":"Hai bên phải thực hiện nội dung hợp đồng một cách trung thực."},
+  {"ko":"침해하다","vi":"xâm hại, xâm phạm (quyền)","roman":"chimhaehada","note":"침해 = xâm hại. Đi với 권리, 사생활.","example":"남의 사생활을 침해하는 글을 올려서는 안 된다.","exampleVi":"Không được đăng bài xâm phạm đời tư của người khác."},
+  {"ko":"시행되다","vi":"được thi hành, có hiệu lực (luật, chế độ)","roman":"sihaengdoeda","note":"시행 = thi hành.","example":"개정된 법은 다음 달부터 시행된다.","exampleVi":"Luật sửa đổi sẽ được thi hành từ tháng sau."},
+  {"ko":"임대차 계약","vi":"hợp đồng thuê (nhà, đất)","roman":"imdaecha gyeyak","note":"Văn bản pháp lý gọi bên thuê là 임차인, bên cho thuê là 임대인.","example":"어제 집주인을 만나 임대차 계약을 맺었다.","exampleVi":"Hôm qua tôi đã gặp chủ nhà và ký hợp đồng thuê nhà."},
+  {"ko":"세입자","vi":"người thuê nhà","roman":"seipja","note":"Phát âm [세입짜]. Trái nghĩa: 집주인.","example":"세입자는 집을 깨끗하게 사용할 책임이 있다.","exampleVi":"Người thuê nhà có trách nhiệm sử dụng nhà sạch sẽ."},
+  {"ko":"해지하다","vi":"chấm dứt, hủy (hợp đồng đang có hiệu lực)","roman":"haejihada","note":"해지 = giải chỉ. Hay dùng: 계약을 해지하다.","example":"인터넷 서비스를 중간에 해지하려면 절차가 필요하다.","exampleVi":"Muốn hủy dịch vụ internet giữa chừng thì cần làm thủ tục."},
+  {"ko":"위약금","vi":"tiền phạt vi phạm hợp đồng","roman":"wiyakgeum","note":"위약금 = vi ước kim; phát âm [위약끔].","example":"계약 기간을 지키지 않아 위약금을 냈다.","exampleVi":"Vì không giữ đúng thời hạn hợp đồng nên tôi đã nộp tiền phạt."},
+  {"ko":"약관","vi":"điều khoản sử dụng, điều khoản chung","roman":"yakgwan","note":"약관 = ước khoản; phát âm [약꽌].","example":"회원 가입을 하기 전에 약관을 읽어 보는 사람은 드물다.","exampleVi":"Hiếm người đọc điều khoản sử dụng trước khi đăng ký thành viên."},
+  {"ko":"서면","vi":"văn bản, giấy tờ viết","roman":"seomyeon","note":"Hay dùng: 서면으로 알리다, 서면 계약. Trái với nói miệng (구두).","example":"계약을 끝내려면 한 달 전에 서면으로 알려야 한다.","exampleVi":"Muốn chấm dứt hợp đồng thì phải báo bằng văn bản trước một tháng."},
+  {"ko":"합의하다","vi":"thỏa thuận, thống nhất ý kiến","roman":"habuihada","note":"합의 = hợp ý. Hay dùng: -기로 합의하다, 합의에 이르다 (đạt được thỏa thuận).","example":"두 회사는 비용을 반씩 부담하기로 합의했다.","exampleVi":"Hai công ty đã thỏa thuận mỗi bên chịu một nửa chi phí."},
+  {"ko":"소송을 제기하다","vi":"khởi kiện","roman":"sosongeul jegihada","note":"소송 = tố tụng, 제기 = đề khởi.","example":"피해를 본 주민들이 회사를 상대로 소송을 제기했다.","exampleVi":"Những người dân bị thiệt hại đã khởi kiện công ty."},
+  {"ko":"판결을 내리다","vi":"ra phán quyết, tuyên án","roman":"pangyeoreul naerida","note":"판결 = phán quyết.","example":"법원은 소비자에게 책임이 없다는 판결을 내렸다.","exampleVi":"Tòa án đã ra phán quyết rằng người tiêu dùng không có trách nhiệm."},
+  {"ko":"손해 배상","vi":"bồi thường thiệt hại","roman":"sonhae baesang","note":"손해 = tổn hại, 배상 = bồi thường.","example":"사고를 낸 회사에 손해 배상을 요구했다.","exampleVi":"Tôi đã yêu cầu công ty gây ra tai nạn bồi thường thiệt hại."},
+  {"ko":"증거","vi":"chứng cứ, bằng chứng","roman":"jeunggeo","note":"증거 = chứng cứ.","example":"주고받은 문자 메시지도 증거가 될 수 있다.","exampleVi":"Tin nhắn trao đổi qua lại cũng có thể trở thành chứng cứ."},
+  {"ko":"저작권","vi":"bản quyền, quyền tác giả","roman":"jeojakgwon","note":"저작권 = trước tác quyền; phát âm [저작꿘].","example":"이 사진의 저작권은 촬영한 사람에게 있다.","exampleVi":"Bản quyền của bức ảnh này thuộc về người chụp."},
+  {"ko":"처벌을 받다","vi":"bị xử phạt, bị trừng phạt","roman":"cheobeoreul batda","note":"처벌 = xử phạt.","example":"음주 운전을 하면 엄한 처벌을 받는다.","exampleVi":"Lái xe khi đã uống rượu sẽ bị xử phạt nghiêm khắc."},
+  {"ko":"과태료","vi":"tiền phạt hành chính","roman":"gwataeryo","note":"Khác 벌금: 벌금 là hình phạt hình sự, còn 과태료 là tiền phạt hành chính.","example":"금연 구역에서 담배를 피워 과태료를 냈다.","exampleVi":"Vì hút thuốc ở khu vực cấm nên tôi đã nộp phạt hành chính."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄴ/는 바","meaning":"Điều mà..., như đã...; (viết liền) vì..., xét thấy...","explanation":"바 là danh từ phụ thuộc nghĩa là “điều, việc”, dùng trong văn viết trang trọng: báo cáo, luận văn, văn bản pháp luật, phát biểu. Trong khẩu ngữ người ta nói 것. Nó thường nằm trong các cụm cố định: -(으)ㄴ/는 바와 같이 (như đã...), -(으)ㄴ/는 바에 따르면 (theo như điều...), 아는 바가 없다 (không biết gì), -(으)ㄴ 바 있다/없다 (đã từng/chưa từng). Ngoài ra có đuôi liên kết -(으)ㄴ/는바 viết liền, nêu căn cứ rồi mới đưa ra kết luận ở vế sau. Mẹo phân biệt: sau 바 có tiểu từ hoặc có 있다/없다 thì viết cách; nếu nối thẳng sang một vế câu mới thì viết liền.","rules":[
+    {"condition":"Động từ, việc hiện tại","form":"V + 는 바","sample":"알다 → 아는 바, 주장하다 → 주장하는 바"},
+    {"condition":"Động từ, việc đã xảy ra","form":"V + (으)ㄴ 바","sample":"밝히다 → 밝힌 바, 듣다 → 들은 바, 앞에서 말하다 → 앞에서 말한 바와 같이"},
+    {"condition":"Đã từng / chưa từng (trang trọng)","form":"V + (으)ㄴ 바(가) 있다/없다","sample":"논의하다 → 논의한 바 있다, 결정되다 → 결정된 바 없다"},
+    {"condition":"Đuôi liên kết nêu căn cứ (viết liền)","form":"V + (으)ㄴ/는바, A + (으)ㄴ바","sample":"규정을 위반하다 → 규정을 위반한바 과태료를 부과합니다"}
+   ],"mistakes":[
+    "Dùng trong lời nói thân mật: ❌ 엄마, 냉장고에 먹을 바 있어? → ✅ 엄마, 냉장고에 먹을 것 있어? 바 chỉ hợp với văn phong trang trọng.",
+    "Viết liền dù có tiểu từ theo sau: ❌ 위에서 말한바와 같이 → ✅ 위에서 말한 바와 같이.",
+    "Dùng thì hiện tại cho điều đã nói trước đó: ❌ 어제 보도되는 바와 같이 → ✅ 어제 보도된 바와 같이."
+   ],"examples":[
+    {"ko":"앞에서 설명한 바와 같이 이 조항은 내년부터 효력이 있다.","vi":"Như đã giải thích ở trên, điều khoản này có hiệu lực từ năm sau."},
+    {"ko":"그 소송의 결과에 대해서는 아는 바가 없습니다.","vi":"Về kết quả vụ kiện đó, tôi không biết gì cả."},
+    {"ko":"양측이 모두 합의한바 소송을 끝내기로 했다.","vi":"Xét thấy hai bên đều đã thỏa thuận, vụ kiện được quyết định chấm dứt."}
+   ]},
+  {"pattern":"N에 한해(서)","meaning":"Chỉ giới hạn ở..., chỉ áp dụng cho...","explanation":"Dùng để giới hạn phạm vi áp dụng của một quyền lợi, quy định hay ngoại lệ: chỉ N mới được, ngoài N thì không. 한 ở đây là “hạn” (giới hạn). Đây là cách nói trang trọng của thông báo, hợp đồng, quy chế; dạng trang trọng hơn nữa là N에 한하여, và cuối câu là N에 한한다. Vế sau thường là sự cho phép, cung cấp, áp dụng (가능하다, 제공하다, 허용하다, 인정하다). So với 만, mẫu này không dùng cho chuyện sinh hoạt cá nhân. Muốn gắn với một mệnh đề thì thêm danh từ 경우 hoặc 사람: 신청한 사람에 한해, 필요한 경우에 한해.","rules":[
+    {"condition":"Danh từ (có hay không có patchim)","form":"N + 에 한해(서)","sample":"회원 → 회원에 한해, 오늘 하루 → 오늘 하루에 한해서"},
+    {"condition":"Mệnh đề","form":"V + (으)ㄴ/는 + 사람/경우 + 에 한해","sample":"신청하다 → 신청한 사람에 한해, 사고가 발생하다 → 사고가 발생한 경우에 한해"},
+    {"condition":"Kết thúc câu văn bản","form":"N + 에 한한다","sample":"환불은 미사용 상품에 한한다"}
+   ],"mistakes":[
+    "Dùng cho chuyện cá nhân thường ngày: ❌ 저는 아침에 커피에 한해서 마셔요. → ✅ 저는 아침에 커피만 마셔요.",
+    "Gắn thẳng vào động từ: ❌ 미리 예약한에 한해 할인됩니다. → ✅ 미리 예약한 고객에 한해 할인됩니다.",
+    "Nhầm với 에 관해 (về, liên quan đến): ❌ 법에 한해 이야기를 나누었다. → ✅ 법에 관해 이야기를 나누었다."
+   ],"examples":[
+    {"ko":"무료 법률 상담은 사전에 예약한 분에 한해 제공됩니다.","vi":"Tư vấn pháp luật miễn phí chỉ dành cho những người đã đặt lịch trước."},
+    {"ko":"증거가 충분한 경우에 한해서 손해 배상을 받을 수 있다.","vi":"Chỉ trong trường hợp có đủ chứng cứ mới có thể được bồi thường thiệt hại."},
+    {"ko":"이 할인 혜택은 올해 안에 계약한 고객에 한한다.","vi":"Ưu đãi giảm giá này chỉ áp dụng cho khách hàng ký hợp đồng trong năm nay."}
+   ]},
+  {"pattern":"V/A-(으)ㄹ 경우(에)","meaning":"Trong trường hợp...","explanation":"Giả định một tình huống có thể xảy ra rồi nêu cách xử lý hoặc hệ quả. Đây là cách nói trang trọng, đặc trưng của hợp đồng, quy định, hướng dẫn an toàn. Vế sau có thể là quy định, dự đoán, mệnh lệnh hay đề nghị. So với -(으)면, mẫu này chỉ dùng cho việc chưa chắc xảy ra; điều hiển nhiên hoặc chắc chắn sẽ tới như “đến mùa xuân” thì dùng -(으)면. Nói về việc giả định đã hoàn thành thì dùng -았/었을 경우; với danh từ dùng N일 경우 (nếu là N) hoặc N의 경우 (trong trường hợp của N).","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 경우(에)","sample":"위반하다 → 위반할 경우, 만들다 → 만들 경우"},
+    {"condition":"Thân từ có patchim","form":"V/A + 을 경우(에)","sample":"늦다 → 늦을 경우, 돕다 → 도울 경우"},
+    {"condition":"Giả định việc đã hoàn thành","form":"V/A + 았/었을 경우(에)","sample":"잃어버리다 → 잃어버렸을 경우"},
+    {"condition":"Danh từ","form":"N + 일 경우 / N + 의 경우","sample":"미성년자 → 미성년자일 경우, 한국 → 한국의 경우"}
+   ],"mistakes":[
+    "Dùng cho việc chắc chắn xảy ra: ❌ 봄이 올 경우 꽃이 핀다. → ✅ 봄이 오면 꽃이 핀다.",
+    "Kể lại việc đã xảy ra trong quá khứ: ❌ 어렸을 경우 시골에 살았다. → ✅ 어렸을 때 시골에 살았다."
+   ],"examples":[
+    {"ko":"계약을 중간에 해지할 경우 위약금을 내야 합니다.","vi":"Trong trường hợp hủy hợp đồng giữa chừng, quý khách phải trả tiền phạt."},
+    {"ko":"신분증을 잃어버렸을 경우에는 즉시 신고하십시오.","vi":"Trong trường hợp làm mất giấy tờ tùy thân, hãy khai báo ngay."},
+    {"ko":"신청자가 많을 경우 일찍 마감될 수 있다.","vi":"Trường hợp có nhiều người đăng ký, việc nhận đơn có thể kết thúc sớm."}
+   ]}
+ ],
+ "dialogue": {"title":"Đòi lại tiền đặt cọc","context":"Anh Đức đến trung tâm tư vấn pháp luật miễn phí vì chủ nhà chưa trả lại tiền đặt cọc. Luật sư Yoon tiếp anh.","speakers":{"A":{"name":"Luật sư Yoon","nameKo":"윤 변호사","gender":"female"},"B":{"name":"Đức","nameKo":"득","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"신청서에 쓰신 바에 따르면 집주인이 보증금을 돌려주지 않고 있다고요?","vi":"Theo như anh viết trong đơn thì chủ nhà vẫn chưa trả lại tiền đặt cọc phải không ạ?"},
+  {"speaker":"B","ko":"네, 지난달에 임대차 계약이 끝났는데 다음 세입자가 들어올 때까지 기다리라고만 합니다.","vi":"Vâng, hợp đồng thuê nhà đã hết hạn từ tháng trước mà ông ấy cứ bảo chờ đến khi có người thuê mới."},
+  {"speaker":"A","ko":"계약서에 그런 조항이 있습니까?","vi":"Trong hợp đồng có điều khoản như vậy không?"},
+  {"speaker":"B","ko":"아니요, 제가 확인한 바로는 없습니다. 계약이 끝나는 날 돌려준다고 되어 있어요.","vi":"Không ạ, theo như tôi kiểm tra thì không có. Trong đó ghi là trả lại vào ngày hợp đồng kết thúc."},
+  {"speaker":"A","ko":"그렇다면 집주인이 계약을 이행하지 않은 것입니다. 우선 언제까지 돌려 달라는 내용을 서면으로 보내세요.","vi":"Vậy là chủ nhà đã không thực hiện hợp đồng. Trước hết anh hãy gửi văn bản yêu cầu trả lại trước một thời hạn cụ thể."},
+  {"speaker":"B","ko":"전화로 여러 번 말했는데 꼭 서면으로 해야 하나요?","vi":"Tôi đã nói qua điện thoại nhiều lần rồi, nhất thiết phải bằng văn bản sao ạ?"},
+  {"speaker":"A","ko":"네, 나중에 분쟁이 커질 경우 중요한 증거가 되거든요. 문자 메시지도 지우지 마세요.","vi":"Vâng, vì trong trường hợp tranh chấp lớn hơn, đó sẽ là chứng cứ quan trọng. Anh cũng đừng xóa tin nhắn nhé."},
+  {"speaker":"B","ko":"그래도 돌려주지 않으면 소송을 제기해야 합니까? 비용이 걱정됩니다.","vi":"Nếu vẫn không trả thì tôi phải khởi kiện sao? Tôi lo về chi phí."},
+  {"speaker":"A","ko":"먼저 합의를 시도해 보시고요. 저희 센터에서는 소득이 일정 기준 이하인 분에 한해 소송 비용도 지원합니다.","vi":"Trước tiên anh hãy thử thỏa thuận đã. Trung tâm chúng tôi cũng hỗ trợ chi phí kiện tụng, nhưng chỉ dành cho người có thu nhập dưới mức quy định."},
+  {"speaker":"B","ko":"정말 다행이네요. 오늘 바로 서류부터 준비하겠습니다.","vi":"May quá. Tôi sẽ chuẩn bị giấy tờ ngay hôm nay."}
+ ]},
+ "exercises": [
+  {"id":"s6u16-e1","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"앞에서 설명한 ___ 같이 서명이 없는 계약서는 효력을 인정받기 어렵다.","sentenceVi":"Như đã giải thích ở trên, hợp đồng không có chữ ký khó được công nhận hiệu lực.","options":["탓과","바와","김과","대신과"],"answer":1,"explanation":"-(으)ㄴ 바와 같이 = như đã..., cụm cố định của văn viết trang trọng. 탓, 김, 대신 không đi với 과 같이."},
+  {"id":"s6u16-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이 할인은 이번 달 안에 계약한 고객___ 적용됩니다.","sentenceVi":"Ưu đãi giảm giá này chỉ áp dụng cho khách hàng ký hợp đồng trong tháng này.","options":["에 비해","으로 말미암아","은커녕","에 한해"],"answer":3,"explanation":"Giới hạn phạm vi áp dụng (chỉ dành cho) → N에 한해. 에 비해 = so với, 으로 말미암아 = do, 은커녕 = nói gì đến."},
+  {"id":"s6u16-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"약속한 날까지 의무를 ___ 손해 배상을 해야 합니다.","sentenceVi":"Trong trường hợp không thực hiện nghĩa vụ đến ngày đã hẹn thì phải bồi thường thiệt hại.","options":["이행하지 않을 경우","이행하지 않을 겸","이행하지 않기는커녕","이행하지 않고자"],"answer":0,"explanation":"Giả định một tình huống rồi nêu hệ quả theo quy định → -(으)ㄹ 경우. -(으)ㄹ 겸 = nhân tiện, -고자 = để, đều sai nghĩa."},
+  {"id":"s6u16-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"소송을 제기하다","vi":"khởi kiện"},{"ko":"계약을 해지하다","vi":"chấm dứt hợp đồng"},{"ko":"권리를 침해하다","vi":"xâm phạm quyền lợi"},{"ko":"판결을 내리다","vi":"ra phán quyết"},{"ko":"의무를 이행하다","vi":"thực hiện nghĩa vụ"}],"explanation":"소송 = tố tụng, 해지 = chấm dứt, 침해 = xâm hại, 판결 = phán quyết, 이행 = thực hiện."},
+  {"id":"s6u16-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"집을 빌릴 때 계약서를 끝까지 읽지 않고 서명하는 사람이 의외로 많다. 널리 알려진 바와 같이 계약서는 분쟁이 생겼을 때 중요한 증거가 된다. 따라서 보증금과 월세는 물론이고 수리 비용을 누가 부담하는지도 조항으로 남겨야 한다. 말로만 한 약속은 나중에 증명하기가 어렵다. 계약하기 전에 상대방이 실제 집주인인지도 확인할 필요가 있다. 이해하기 어려운 조항이 있을 경우 서명을 미루고 전문가와 상담하는 것이 안전하다. 서명은 그 내용에 동의한다는 뜻이기 때문이다. 계약서를 읽는 삼십 분이 앞으로의 큰 고민을 막아 줄 수 있다.","passageVi":"Thật bất ngờ là có nhiều người khi thuê nhà ký tên mà không đọc hết hợp đồng. Như mọi người đều biết, hợp đồng là chứng cứ quan trọng khi xảy ra tranh chấp. Vì vậy, không chỉ tiền cọc và tiền thuê mà cả việc ai chịu chi phí sửa chữa cũng phải được ghi thành điều khoản. Lời hứa chỉ bằng miệng thì về sau khó chứng minh. Trước khi ký cũng cần xác nhận đối phương có thực sự là chủ nhà hay không. Trong trường hợp có điều khoản khó hiểu, hoãn ký và hỏi ý kiến chuyên gia là an toàn. Bởi chữ ký có nghĩa là đồng ý với nội dung đó. Ba mươi phút đọc hợp đồng có thể ngăn được nỗi lo lớn về sau.","question":"이 글의 중심 내용으로 알맞은 것은 무엇입니까?","options":["집주인과 친하면 계약서를 쓰지 않아도 된다.","수리 비용은 모두 집을 빌린 사람이 내야 한다.","서명하기 전에 계약서를 꼼꼼히 확인해야 한다.","월세를 깎으려면 전문가의 도움을 받아야 한다."],"answer":2,"explanation":"Cả bài khuyên đọc kỹ, ghi rõ điều khoản và chưa ký khi chưa hiểu, vì “서명은 그 내용에 동의한다는 뜻”."},
+  {"id":"s6u16-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"인터넷에 올라온 사진은 누구나 마음대로 써도 된다고 생각하기 쉽다. 그러나 사진이나 글을 만든 사람에게는 저작권이 있다. 허락 없이 남의 작품을 사용할 경우 그 사람의 권리를 침해하는 행위가 될 수 있다. 출처를 밝혔다고 해서 항상 문제가 없는 것도 아니다. 물론 법이 정한 조건에 한해 허락 없이 이용할 수 있는 경우도 있다. 하지만 그 범위를 개인이 판단하기는 쉽지 않다. 그러므로 사용하기 전에 이용 조건을 확인하거나 저작권을 가진 사람에게 허락을 받는 것이 바람직하다. 남의 작품을 존중할 때 나의 권리도 보호받을 수 있다.","passageVi":"Người ta dễ nghĩ rằng ảnh đăng trên internet thì ai cũng có thể tùy ý sử dụng. Nhưng người tạo ra bức ảnh hay bài viết có bản quyền. Trong trường hợp dùng tác phẩm của người khác khi chưa được phép, đó có thể là hành vi xâm phạm quyền của họ. Ghi nguồn rồi cũng không có nghĩa là luôn không có vấn đề. Tất nhiên, chỉ trong những điều kiện luật định, cũng có trường hợp được sử dụng mà không cần xin phép. Nhưng cá nhân không dễ tự phán đoán phạm vi ấy. Do đó, trước khi dùng nên kiểm tra điều kiện sử dụng hoặc xin phép người giữ bản quyền. Khi ta tôn trọng tác phẩm của người khác, quyền của ta cũng được bảo vệ.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["출처를 밝혀도 저작권 문제가 생길 수 있다.","인터넷에 올린 사진에는 저작권이 없다.","남의 작품은 어떤 경우에도 이용할 수 없다.","저작권의 범위는 누구나 쉽게 판단할 수 있다."],"answer":0,"explanation":"“출처를 밝혔다고 해서 항상 문제가 없는 것도 아니다” = ghi nguồn vẫn có thể gặp vấn đề. Bài nói có ngoại lệ theo luật và phạm vi ấy khó tự phán đoán."},
+  {"id":"s6u16-e7","type":"listen-choice","skill":"listening","prompt":"Nghe thông báo và cho biết ai được tư vấn miễn phí.","audio":"안내 말씀 드립니다. 이번 주 토요일에 무료 법률 상담을 실시합니다. 상담은 홈페이지에서 미리 예약하신 분에 한해 받으실 수 있습니다.","voice":"female","options":["Bất cứ ai đến vào thứ Bảy","Người đã đặt lịch trước trên trang web","Người đang có vụ kiện ở tòa","Nhân viên của trung tâm"],"answer":1,"explanation":"“홈페이지에서 미리 예약하신 분에 한해” = chỉ dành cho người đã đặt lịch trước trên trang web."},
+  {"id":"s6u16-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng với nội dung.","audio":"고객님, 이 서비스는 일 년 계약 상품입니다. 여섯 달 안에 해지할 경우에는 위약금을 내셔야 하지만, 그 이후에는 위약금 없이 해지하실 수 있습니다.","voice":"male","options":["Dịch vụ này không thể hủy giữa chừng.","Hợp đồng có thời hạn sáu tháng.","Hủy lúc nào cũng phải trả tiền phạt.","Sau sáu tháng thì hủy không mất tiền phạt."],"answer":3,"explanation":"Hủy trong vòng sáu tháng thì mất 위약금, “그 이후에는 위약금 없이 해지하실 수 있습니다”. Hợp đồng có thời hạn một năm."},
+  {"id":"s6u16-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"그 판결에 대해서는 아직 아는 바가 없습니다.","voice":"male","words":["그","판결에","대해서는","아직","아는","바가","없습니다."],"translation":"Về phán quyết đó, hiện tôi vẫn chưa biết gì.","explanation":"아는 바가 없다 = không biết gì (trang trọng). 바 viết cách vì có tiểu từ 가 theo sau."},
+  {"id":"s6u16-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"규정을 위반할 경우 과태료를 내야 합니다.","voice":"female","words":["규정을","위반할","경우","과태료를","내야","합니다."],"translation":"Trong trường hợp vi phạm quy định thì phải nộp tiền phạt hành chính.","explanation":"위반하다 → 위반할 경우 nêu giả định; vế sau nêu hệ quả."}
+ ]
+}

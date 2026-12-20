@@ -1,0 +1,89 @@
+{
+ "vocab": [
+  {"ko":"화석 연료","vi":"nhiên liệu hóa thạch","roman":"hwaseok yeollyo","note":"화석 = hóa thạch, 연료 = nhiên liệu; 연료 đọc là [열료].","example":"석유와 석탄은 대표적인 화석 연료이다.","exampleVi":"Dầu mỏ và than đá là nhiên liệu hóa thạch tiêu biểu."},
+  {"ko":"재생 에너지","vi":"năng lượng tái tạo","roman":"jaesaeng eneoji","note":"재생 = tái sinh.","example":"재생 에너지를 쓰는 나라가 늘고 있다.","exampleVi":"Ngày càng nhiều nước sử dụng năng lượng tái tạo."},
+  {"ko":"태양광","vi":"ánh sáng mặt trời (điện mặt trời)","roman":"taeyanggwang","note":"태양광 = thái dương quang. 태양광 발전 = phát điện mặt trời.","example":"학교 지붕에 태양광 시설을 설치했다.","exampleVi":"Người ta lắp hệ thống điện mặt trời trên mái trường."},
+  {"ko":"풍력","vi":"sức gió","roman":"pungnyeok","note":"풍력 = phong lực; phát âm [풍녁].","example":"바람이 강한 해안에서는 풍력으로 전기를 만든다.","exampleVi":"Ở vùng ven biển gió mạnh, người ta sản xuất điện bằng sức gió."},
+  {"ko":"원자력","vi":"năng lượng hạt nhân","roman":"wonjaryeok","note":"원자력 = nguyên tử lực.","example":"원자력의 안전성에 대해서는 의견이 나뉜다.","exampleVi":"Về độ an toàn của năng lượng hạt nhân, ý kiến còn chia rẽ."},
+  {"ko":"발전소","vi":"nhà máy điện","roman":"baljeonso","note":"발전소 = phát điện sở; phát âm [발쩐소].","example":"이 발전소는 근처 도시 두 곳에 전기를 보낸다.","exampleVi":"Nhà máy điện này cấp điện cho hai thành phố lân cận."},
+  {"ko":"전력","vi":"điện năng","roman":"jeollyeok","note":"전력 = điện lực; phát âm [절력].","example":"여름에는 에어컨 때문에 전력 사용이 늘어난다.","exampleVi":"Mùa hè, lượng điện sử dụng tăng lên vì máy lạnh."},
+  {"ko":"탄소 중립","vi":"trung hòa carbon","roman":"tanso jungnip","note":"중립 = trung lập; phát âm [중닙].","example":"이 회사는 탄소 중립을 목표로 삼았다.","exampleVi":"Công ty này đặt mục tiêu trung hòa carbon."},
+  {"ko":"해수면","vi":"mực nước biển","roman":"haesumyeon","note":"해수면 = hải thủy diện.","example":"해수면이 높아지면 낮은 섬이 물에 잠길 수 있다.","exampleVi":"Nếu mực nước biển dâng, các đảo thấp có thể bị ngập."},
+  {"ko":"사막화","vi":"sa mạc hóa","roman":"samakwa","note":"사막화 = sa mạc hóa; phát âm [사마콰].","example":"나무를 지나치게 베면 사막화가 빨라진다.","exampleVi":"Nếu chặt cây quá mức thì sa mạc hóa sẽ nhanh hơn."},
+  {"ko":"폐기물","vi":"chất thải","roman":"pyegimul","note":"폐 = phế, 물 = vật. Trang trọng hơn 쓰레기.","example":"공장 폐기물은 정해진 방법대로 처리해야 한다.","exampleVi":"Chất thải nhà máy phải được xử lý theo đúng cách quy định."},
+  {"ko":"친환경","vi":"thân thiện với môi trường","roman":"chinhwangyeong","note":"친 = thân, 환경 = hoàn cảnh (môi trường). Hay ghép: 친환경 제품, 친환경 소재.","example":"친환경 제품은 조금 비싸도 잘 팔린다.","exampleVi":"Sản phẩm thân thiện với môi trường dù hơi đắt vẫn bán chạy."},
+  {"ko":"대안","vi":"phương án thay thế","roman":"daean","note":"Cụm: 대안을 제시하다, 대안으로 삼다.","example":"반대만 하지 말고 대안을 제시해 주십시오.","exampleVi":"Xin đừng chỉ phản đối mà hãy đưa ra phương án thay thế."},
+  {"ko":"고갈되다","vi":"cạn kiệt","roman":"gogaldoeda","note":"고갈 = khô kiệt.","example":"지하수가 고갈되어 농사를 짓기 어렵다.","exampleVi":"Nước ngầm cạn kiệt nên khó làm nông."},
+  {"ko":"훼손되다","vi":"bị tàn phá, bị hư hại","roman":"hwesondoeda","note":"훼손 = hủy tổn. Hay đi với 자연, 문화재, 명예.","example":"도로 공사로 인해 숲이 훼손되었다.","exampleVi":"Do làm đường mà rừng bị tàn phá."},
+  {"ko":"보존하다","vi":"bảo tồn","roman":"bojonhada","note":"보존 = bảo tồn.","example":"습지를 보존하려는 노력이 계속되고 있다.","exampleVi":"Nỗ lực bảo tồn vùng đất ngập nước vẫn đang tiếp diễn."},
+  {"ko":"분해되다","vi":"phân hủy","roman":"bunhaedoeda","note":"분해 = phân giải.","example":"이 봉투는 땅속에서 빨리 분해된다.","exampleVi":"Loại túi này phân hủy nhanh trong lòng đất."},
+  {"ko":"절감하다","vi":"cắt giảm, tiết giảm (chi phí)","roman":"jeolgamhada","note":"절감 = tiết giảm. Hay đi với 비용, 에너지. Dạng bị động: 절감되다.","example":"전등을 바꿔서 전기 요금을 절감했다.","exampleVi":"Chúng tôi thay bóng đèn và giảm được tiền điện."},
+  {"ko":"공급하다","vi":"cung cấp","roman":"gonggeupada","note":"공급 = cung cấp; phát âm [공그파다]. Trái nghĩa của 공급 là 수요 (nhu cầu).","example":"이 시설은 마을 전체에 물을 공급한다.","exampleVi":"Công trình này cấp nước cho cả làng."},
+  {"ko":"지속 가능하다","vi":"bền vững, có thể duy trì lâu dài","roman":"jisok ganeunghada","note":"가능 = khả năng. Cụm: 지속 가능한 발전 = phát triển bền vững.","example":"우리에게는 지속 가능한 에너지가 필요하다.","exampleVi":"Chúng ta cần nguồn năng lượng bền vững."}
+ ],
+ "grammar": [
+  {"pattern":"N에 의해(서)","meaning":"Bởi N, do N, theo N","explanation":"Nêu chủ thể gây ra hành động, hoặc phương tiện, căn cứ làm nên kết quả. Đây là cách nói trang trọng, dùng trong bài báo, văn bản khoa học, luật lệ. Vị ngữ thường ở dạng bị động như -되다, -아/어지다, 이/히/리/기. Trong lời nói hằng ngày, chủ thể là người của câu bị động dùng 에게/한테, không dùng 에 의해. So với N(으)로 인해 đã học: (으)로 인해 chỉ nêu nguyên nhân của một kết quả (thường xấu), còn 에 의해 nêu “ai, cái gì làm ra việc đó”. Dạng định ngữ là N에 의한 N; còn N에 의하면 nghĩa là “theo N”, giống N에 따르면.","rules":[
+    {"condition":"Mọi danh từ (có hay không có patchim)","form":"N + 에 의해(서)","sample":"연구팀 → 연구팀에 의해, 과학자 → 과학자에 의해서"},
+    {"condition":"Bổ nghĩa cho danh từ phía sau","form":"N + 에 의한 N","sample":"인간 → 인간에 의한 환경 오염"}
+   ],"mistakes":[
+    "Để vị ngữ ở dạng chủ động: ❌ 이 기술은 한 연구팀에 의해 개발했다. → ✅ 이 기술은 한 연구팀에 의해 개발되었다.",
+    "Dùng trong lời nói hằng ngày: ❌ 도둑이 경찰에 의해 잡혔어요. (gượng khi trò chuyện) → ✅ 도둑이 경찰에게 잡혔어요.",
+    "Dùng cho lý do của bản thân: ❌ 감기에 의해 학교에 못 갔다. → ✅ 감기 때문에 학교에 못 갔다."
+   ],"examples":[
+    {"ko":"이 다리는 시민들에 의해 지어졌다.","vi":"Cây cầu này do người dân xây nên."},
+    {"ko":"바위가 바람과 물에 의해 조금씩 깎였다.","vi":"Tảng đá bị gió và nước bào mòn dần."},
+    {"ko":"인간에 의한 환경 오염이 갈수록 심각해지고 있다.","vi":"Ô nhiễm môi trường do con người gây ra ngày càng nghiêm trọng."}
+   ]},
+  {"pattern":"V-는 데(에)","meaning":"Vào việc..., để làm việc...","explanation":"데 là danh từ phụ thuộc, ở đây nghĩa là “việc, phần việc”. Mẫu này cho biết một thứ được dùng, cần thiết hay có ích cho việc gì. Vế sau vì thế hầu như luôn là các từ như 쓰이다, 사용하다, 필요하다, 걸리다, 들다, 도움이 되다, 효과적이다, 중요하다. Chỉ đi với động từ ở dạng -는, không gắn -았/었-. Khác với -기 위해서 nêu mục đích của người hành động, -는 데 nêu lĩnh vực mà thời gian, tiền bạc, công cụ được dùng vào. Phải viết cách 는 데, để phân biệt với đuôi nối -는데 (nhưng, mà) viết liền; có thể thêm được 에 thì đó là 는 데.","rules":[
+    {"condition":"Động từ","form":"V + 는 데(에)","sample":"줄이다 → 줄이는 데(에), 짓다 → 짓는 데(에)"},
+    {"condition":"Thân từ có patchim ㄹ (bỏ ㄹ)","form":"V + 는 데(에)","sample":"만들다 → 만드는 데(에)"},
+    {"condition":"Nhấn mạnh, đối chiếu","form":"V + 는 데(에)는 / 는 데(에)도","sample":"고치다 → 고치는 데는 시간이 걸린다"}
+   ],"mistakes":[
+    "Viết liền: ❌ 전기를 만드는데 쓰인다. → ✅ 전기를 만드는 데 쓰인다.",
+    "Dùng với vế sau là hành động có chủ ý thông thường: ❌ 환경을 지키는 데 자전거를 탄다. → ✅ 환경을 지키기 위해서 자전거를 탄다.",
+    "Gắn vào 기: ❌ 에너지를 절약하기 데 도움이 된다. → ✅ 에너지를 절약하는 데 도움이 된다."
+   ],"examples":[
+    {"ko":"나무를 심는 것은 공기를 깨끗하게 하는 데 도움이 된다.","vi":"Trồng cây giúp ích cho việc làm sạch không khí."},
+    {"ko":"이 건물을 짓는 데 삼 년이 걸렸다.","vi":"Mất ba năm để xây tòa nhà này."},
+    {"ko":"석유는 플라스틱을 만드는 데에도 쓰인다.","vi":"Dầu mỏ còn được dùng vào việc làm nhựa."}
+   ]},
+  {"pattern":"V/A-(으)ㄴ/는 데 반해","meaning":"Trong khi..., trái lại thì...","explanation":"Đặt hai sự việc trái ngược cạnh nhau để so sánh; 반해 đến từ 반하다 (ngược lại). Đây là cách nói trang trọng, hay dùng trong báo cáo, bình luận, bài viết TOPIK. Vế sau là câu trần thuật, không dùng mệnh lệnh hay rủ rê. Gần nghĩa với -(으)ㄴ/는 반면(에) đã học; tuy nhiên 반면(에) còn hay dùng cho mặt lợi và mặt hại của cùng một đối tượng, còn 데 반해 thường dùng khi so hai đối tượng hay hai số liệu với nhau. Sau danh từ có thể nói gọn N에 반해; đầu câu có thể dùng 이에 반해 (trái lại).","rules":[
+    {"condition":"Động từ hiện tại; 있다/없다","form":"V + 는 데 반해","sample":"늘다 → 느는 데 반해, 없다 → 없는 데 반해"},
+    {"condition":"Động từ quá khứ","form":"V + (으)ㄴ 데 반해","sample":"증가하다 → 증가한 데 반해"},
+    {"condition":"Tính từ","form":"A + (으)ㄴ 데 반해","sample":"비싸다 → 비싼 데 반해, 많다 → 많은 데 반해"},
+    {"condition":"Danh từ","form":"N + 인 데 반해 / N + 에 반해","sample":"무료 → 무료인 데 반해, 작년 → 작년에 반해"}
+   ],"mistakes":[
+    "Chia tính từ như động từ: ❌ 값이 비싸는 데 반해 → ✅ 값이 비싼 데 반해.",
+    "Vế sau là mệnh lệnh: ❌ 전기 요금이 비싼 데 반해 아껴 쓰세요. → ✅ 전기 요금이 비싸니까 아껴 쓰세요.",
+    "Hai vế không trái ngược: ❌ 도시는 복잡한 데 반해 시끄럽다. → ✅ 도시는 복잡한 데 반해 농촌은 한가하다."
+   ],"examples":[
+    {"ko":"전력 사용은 늘어나는 데 반해 자원은 줄어들고 있다.","vi":"Trong khi lượng điện sử dụng tăng lên thì tài nguyên lại giảm đi."},
+    {"ko":"작년에는 비가 많이 온 데 반해 올해는 거의 오지 않았다.","vi":"Năm ngoái mưa nhiều, trái lại năm nay hầu như không mưa."},
+    {"ko":"화석 연료는 양이 정해져 있는 데 반해 햇빛은 고갈되지 않는다.","vi":"Nhiên liệu hóa thạch có lượng hữu hạn, trong khi ánh nắng thì không cạn kiệt."}
+   ]}
+ ],
+ "dialogue": {"title":"Hòn đảo chạy bằng gió và nắng","context":"Thu, phóng viên một tạp chí môi trường, phỏng vấn nhà nghiên cứu Jae-hun tại trung tâm năng lượng của một hòn đảo.","speakers":{"A":{"name":"Phóng viên Thu","nameKo":"투","gender":"female"},"B":{"name":"Nhà nghiên cứu Jae-hun","nameKo":"재훈","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"연구원님, 이 섬에서는 전력을 어떻게 공급하고 있습니까?","vi":"Thưa anh, hòn đảo này đang cung cấp điện bằng cách nào ạ?"},
+  {"speaker":"B","ko":"예전에는 화석 연료에 의존했지만 지금은 풍력과 태양광으로 전력의 절반 이상을 만들고 있습니다.","vi":"Trước đây đảo phụ thuộc vào nhiên liệu hóa thạch, nhưng giờ hơn một nửa lượng điện được tạo ra từ sức gió và ánh nắng."},
+  {"speaker":"A","ko":"바람에 의해 전기가 만들어진다면 바람이 없는 날에는 어떻게 하나요?","vi":"Nếu điện được tạo ra nhờ gió thì những ngày lặng gió phải làm sao ạ?"},
+  {"speaker":"B","ko":"남는 전기를 저장해 두었다가 그런 날에 사용합니다. 저장 시설을 짓는 데 비용이 많이 들었습니다.","vi":"Chúng tôi tích trữ lượng điện dư rồi dùng vào những ngày như vậy. Việc xây hệ thống lưu trữ đã tốn khá nhiều chi phí."},
+  {"speaker":"A","ko":"화력 발전소보다 비싸다는 의견도 있던데요.","vi":"Tôi thấy cũng có ý kiến cho rằng cách này đắt hơn nhà máy nhiệt điện."},
+  {"speaker":"B","ko":"화력 발전소는 연료비가 계속 드는 데 반해 이곳은 연료비가 거의 들지 않습니다. 길게 보면 오히려 비용이 절감되는 셈입니다.","vi":"Nhà máy nhiệt điện liên tục tốn tiền nhiên liệu, còn ở đây hầu như không tốn. Nhìn về lâu dài thì xem như lại tiết kiệm được chi phí."},
+  {"speaker":"A","ko":"자연이 훼손될까 봐 걱정하는 주민도 계실 텐데요.","vi":"Chắc cũng có người dân lo thiên nhiên bị tàn phá."},
+  {"speaker":"B","ko":"네, 처음에는 반대도 있었습니다. 그래서 주민들과 의논해서 새들이 지나가는 곳을 피해 시설을 설치했습니다.","vi":"Vâng, lúc đầu cũng có phản đối. Vì vậy chúng tôi đã bàn với người dân và lắp đặt công trình tránh những nơi chim bay qua."},
+  {"speaker":"A","ko":"다른 지역에서도 이 방식을 대안으로 삼을 수 있을까요?","vi":"Các vùng khác có thể lấy cách làm này làm phương án thay thế không ạ?"},
+  {"speaker":"B","ko":"물론입니다. 다만 지역마다 환경이 다르니 조건을 조사하는 데 충분한 시간을 들여야 합니다.","vi":"Tất nhiên rồi. Có điều môi trường mỗi nơi mỗi khác nên cần dành đủ thời gian cho việc khảo sát điều kiện."}
+ ]},
+ "exercises": [
+  {"id":"s5u18-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이 기술은 한 대학교 연구팀___ 개발되었다.","sentenceVi":"Công nghệ này được phát triển bởi nhóm nghiên cứu của một trường đại học.","options":["에 비해","에 대해","에 반해","에 의해"],"answer":3,"explanation":"Vị ngữ bị động 개발되었다, 연구팀 là chủ thể làm ra → N에 의해."},
+  {"id":"s5u18-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"모은 빗물은 건물을 ___ 쓰인다.","sentenceVi":"Nước mưa thu được dùng vào việc lau dọn tòa nhà.","options":["청소하느라고","청소하는 데","청소하자마자","청소하는 반면"],"answer":1,"explanation":"Vị ngữ 쓰인다 cần “dùng vào việc gì” → V-는 데(에): 청소하는 데 쓰인다."},
+  {"id":"s5u18-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"도시의 전력 사용은 해마다 ___ 농촌의 사용은 줄고 있다.","sentenceVi":"Lượng điện sử dụng ở thành phố tăng hằng năm, trong khi ở nông thôn lại giảm.","options":["늘어나는 데 반해","늘어나기 위해서","늘어날까 봐","늘어나든지"],"answer":0,"explanation":"Hai số liệu trái ngược (tăng và giảm) đặt cạnh nhau → -는 데 반해."},
+  {"id":"s5u18-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"자원이 고갈되다","vi":"tài nguyên cạn kiệt"},{"ko":"비용을 절감하다","vi":"cắt giảm chi phí"},{"ko":"대안을 제시하다","vi":"đưa ra phương án thay thế"},{"ko":"지속 가능한 발전","vi":"phát triển bền vững"},{"ko":"자연을 보존하다","vi":"bảo tồn thiên nhiên"}],"explanation":"자원이 고갈되다 = tài nguyên cạn kiệt, 비용을 절감하다 = cắt giảm chi phí, 대안을 제시하다 = đưa ra phương án thay thế, 지속 가능한 발전 = phát triển bền vững, 자연을 보존하다 = bảo tồn thiên nhiên."},
+  {"id":"s5u18-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"플라스틱은 가볍고 튼튼해서 생활 곳곳에 쓰인다. 그러나 만드는 데는 얼마 걸리지 않는 데 반해 자연에서 분해되는 데는 아주 오랜 시간이 걸린다. 바다로 흘러간 플라스틱은 햇빛과 파도에 의해 작은 조각으로 부서진다. 이 조각을 물고기가 먹고, 그 물고기를 다시 사람이 먹는다. 결국 인간이 버린 폐기물이 인간에게 돌아오는 셈이다. 최근에는 친환경 소재가 대안으로 떠오르고 있다. 하지만 새로운 소재를 개발하는 것만으로는 충분하지 않다. 무엇보다 한 번 쓰고 버리는 습관부터 바꾸어야 한다.","passageVi":"Nhựa nhẹ và bền nên được dùng khắp nơi trong đời sống. Nhưng trong khi làm ra nó chẳng mất bao lâu thì để phân hủy trong tự nhiên lại mất rất nhiều thời gian. Nhựa trôi ra biển bị ánh nắng và sóng làm vỡ thành những mảnh nhỏ. Cá ăn các mảnh này, rồi con người lại ăn cá. Rốt cuộc, chất thải con người vứt đi xem như quay về với con người. Gần đây, vật liệu thân thiện với môi trường đang nổi lên như một phương án thay thế. Nhưng chỉ phát triển vật liệu mới thôi thì chưa đủ. Trên hết, phải thay đổi từ thói quen dùng một lần rồi vứt.","question":"Theo người viết, điều gì cần làm trước hết?","options":["Cấm đánh bắt cá ở biển","Phát triển loại nhựa bền hơn","Bỏ thói quen dùng một lần rồi vứt","Chuyển chất thải ra xa bờ biển"],"answer":2,"explanation":"“무엇보다 한 번 쓰고 버리는 습관부터 바꾸어야 한다” = trên hết phải thay đổi từ thói quen dùng một lần rồi vứt; chỉ có vật liệu mới thì chưa đủ."},
+  {"id":"s5u18-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"화석 연료는 언젠가 고갈될 자원이다. 게다가 태울 때 온실가스가 나와서 지구 온난화의 주요 원인이 된다. 이에 반해 태양광과 풍력은 고갈될 걱정이 없고 전기를 만들 때 온실가스도 거의 배출하지 않는다. 그래서 많은 나라가 탄소 중립을 목표로 재생 에너지를 늘리고 있다. 그러나 문제도 있다. 햇빛과 바람은 날씨에 따라 크게 달라지기 때문에 전력을 늘 일정하게 공급하기 어렵다. 시설을 짓다가 숲이 훼손되는 경우도 있다. 따라서 전기를 저장하는 기술을 개발하는 데 힘쓰고 시설을 지을 장소도 신중하게 골라야 한다.","passageVi":"Nhiên liệu hóa thạch là tài nguyên rồi sẽ có ngày cạn kiệt. Hơn nữa, khi đốt nó thải ra khí nhà kính nên là nguyên nhân chính của sự nóng lên toàn cầu. Trái lại, ánh nắng và sức gió không lo cạn kiệt, và hầu như không thải khí nhà kính khi phát điện. Vì vậy nhiều nước đang tăng năng lượng tái tạo với mục tiêu trung hòa carbon. Nhưng cũng có vấn đề. Nắng và gió thay đổi nhiều theo thời tiết nên khó cung cấp điện lúc nào cũng đều. Cũng có trường hợp rừng bị tàn phá khi xây công trình. Do đó cần dồn sức phát triển công nghệ lưu trữ điện và chọn nơi xây dựng một cách thận trọng.","question":"Bài viết nêu khó khăn nào của năng lượng tái tạo?","options":["Khó cung cấp điện đều đặn vì phụ thuộc thời tiết","Thải ra nhiều khí nhà kính khi phát điện","Sẽ cạn kiệt sớm hơn dầu mỏ","Chỉ một vài nước được phép sử dụng"],"answer":0,"explanation":"“날씨에 따라 크게 달라지기 때문에 전력을 늘 일정하게 공급하기 어렵다” = thay đổi theo thời tiết nên khó cung cấp điện đều đặn."},
+  {"id":"s5u18-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng.","audio":"우리 아파트는 지난해 지붕에 태양광 시설을 설치했습니다. 설치하는 데 두 달이나 걸렸지만 그 덕분에 공동 전기 요금이 크게 절감되었습니다.","voice":"female","options":["Việc lắp đặt mất hai năm.","Cư dân phản đối nên phải dừng lắp đặt.","Tiền điện chung đã giảm nhiều.","Tiền điện chung tăng sau khi lắp đặt."],"answer":2,"explanation":"“공동 전기 요금이 크게 절감되었습니다” = tiền điện chung giảm mạnh; việc lắp đặt mất hai tháng (두 달)."},
+  {"id":"s5u18-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết điều gì làm cả hai hiện tượng nặng thêm.","audio":"기온이 올라가면 빙하가 녹아 해수면이 높아집니다. 한편 비가 적은 지역에서는 사막화가 빨라집니다. 두 현상 모두 인간의 활동에 의해 더 심해지고 있습니다.","voice":"male","options":["Động đất dưới đáy biển","Hoạt động của con người","Sự gia tăng của cây rừng","Nước biển lạnh đi"],"answer":1,"explanation":"“두 현상 모두 인간의 활동에 의해 더 심해지고 있습니다” = cả hai hiện tượng đều nặng thêm do hoạt động của con người."},
+  {"id":"s5u18-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"종이를 재활용하는 데에도 많은 물이 필요합니다.","voice":"female","words":["종이를","재활용하는","데에도","많은","물이","필요합니다."],"translation":"Ngay cả việc tái chế giấy cũng cần nhiều nước.","explanation":"V-는 데에도 + 필요하다 = cần cho cả việc...; 많은 đứng trước 물이."},
+  {"id":"s5u18-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"도시는 전력이 부족한 데 반해 이곳은 남습니다.","voice":"male","words":["도시는","전력이","부족한","데","반해","이곳은","남습니다."],"translation":"Trong khi thành phố thiếu điện thì nơi này lại dư.","explanation":"부족하다 là tính từ → 부족한 데 반해; vế sau nêu tình hình trái ngược của 이곳."}
+ ]
+}

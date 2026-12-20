@@ -31,7 +31,7 @@ export function SpeakButton({ text, id, voice = 'female', label, size = 'md' }: 
   const playId = id ?? `${voice}:${text}`;
   const active = state.playingId === playId;
   const box = label
-    ? 'h-12 gap-2.5 px-6 text-base font-semibold'
+    ? 'h-14 gap-2.5 px-8 text-base font-semibold'
     : { sm: 'h-9 w-9', md: 'h-11 w-11', lg: 'h-14 w-14' }[size];
 
   return (
@@ -45,7 +45,13 @@ export function SpeakButton({ text, id, voice = 'female', label, size = 'md' }: 
       // The text itself is not announced: in listening questions it is the answer
       aria-label={label ? undefined : active ? 'Dừng' : 'Nghe'}
       className={`inline-flex shrink-0 select-none items-center justify-center rounded-full transition-colors ${box} ${
-        active || label ? 'bg-brand-600 text-white hover:bg-brand-700' : 'text-brand-600 hover:bg-brand-50'
+        label
+          ? 'bg-ink text-white hover:bg-ink/85'
+          : active
+            ? 'bg-accent text-white'
+            : size === 'sm'
+              ? 'text-ink-mute hover:bg-ink/5 hover:text-ink'
+              : 'bg-accent-soft text-accent-text hover:brightness-95'
       }`}
     >
       {active ? <SoundWave /> : <Volume2 className={size === 'lg' ? 'h-6 w-6' : 'h-5 w-5'} />}

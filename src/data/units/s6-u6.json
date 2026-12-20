@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {"ko":"국제기구","vi":"tổ chức quốc tế","roman":"gukjegigu","note":"국제 = quốc tế, 기구 = cơ cấu (機構); phát âm [국쩨기구].","example":"그녀는 대학을 졸업하고 국제기구에서 일하게 되었다.","exampleVi":"Tốt nghiệp đại học xong, cô ấy vào làm ở một tổ chức quốc tế."},
+  {"ko":"분쟁","vi":"tranh chấp, xung đột","roman":"bunjaeng","note":"분쟁 = phân tranh. Hay gặp: 분쟁 지역 (vùng xung đột), 분쟁을 해결하다.","example":"두 나라는 오랜 분쟁을 대화로 해결했다.","exampleVi":"Hai nước đã giải quyết cuộc tranh chấp lâu năm bằng đối thoại."},
+  {"ko":"난민","vi":"người tị nạn","roman":"nanmin","note":"난민 = nạn dân.","example":"전쟁을 피해 고향을 떠난 난민이 국경으로 몰려들었다.","exampleVi":"Những người tị nạn rời quê hương tránh chiến tranh đổ dồn về biên giới."},
+  {"ko":"인도적 지원","vi":"viện trợ nhân đạo","roman":"indojeok jiwon","note":"인도 = nhân đạo, 지원 = chi viện.","example":"지진 피해 지역에 대한 인도적 지원이 시작되었다.","exampleVi":"Việc viện trợ nhân đạo cho vùng bị động đất đã bắt đầu."},
+  {"ko":"협약","vi":"hiệp ước, công ước","roman":"hyeobyak","note":"협약 = hiệp ước; phát âm [혀뱍].","example":"여러 나라가 환경을 보호하기 위한 협약에 참여했다.","exampleVi":"Nhiều nước đã tham gia công ước nhằm bảo vệ môi trường."},
+  {"ko":"체결하다","vi":"ký kết","roman":"chegyeolhada","note":"체결 = đế kết. Đi với 협약, 조약, 계약.","example":"양국은 문화 교류에 관한 협약을 체결했다.","exampleVi":"Hai nước đã ký kết hiệp ước về giao lưu văn hóa."},
+  {"ko":"빈곤","vi":"nghèo đói, bần cùng","roman":"bingon","note":"빈곤 = bần khốn. Trang trọng hơn 가난.","example":"빈곤은 한 나라만의 문제가 아니다.","exampleVi":"Nghèo đói không phải là vấn đề của riêng một nước."},
+  {"ko":"기아","vi":"nạn đói","roman":"gia","note":"기아 = cơ ngạ. Hay gặp: 기아에 시달리다.","example":"가뭄이 계속되어 많은 사람이 기아에 시달리고 있다.","exampleVi":"Hạn hán kéo dài khiến nhiều người đang khổ sở vì nạn đói."},
+  {"ko":"연대","vi":"sự đoàn kết, liên đới","roman":"yeondae","note":"연대 = liên đới.","example":"국제 사회의 연대가 어느 때보다 필요하다.","exampleVi":"Sự đoàn kết của cộng đồng quốc tế cần thiết hơn bao giờ hết."},
+  {"ko":"파견하다","vi":"cử đi, phái đi","roman":"pagyeonhada","note":"파견 = phái khiển.","example":"정부는 피해 지역에 의료진을 파견했다.","exampleVi":"Chính phủ đã cử đội ngũ y tế tới vùng bị thiệt hại."},
+  {"ko":"개발 도상국","vi":"nước đang phát triển","roman":"gaebal dosangguk","note":"개발 = khai phát, 도상 = đồ thượng (trên đường), 국 = quốc. Trái nghĩa: 선진국.","example":"이 단체는 개발 도상국의 학교 건설을 돕는다.","exampleVi":"Tổ chức này hỗ trợ xây trường học ở các nước đang phát triển."},
+  {"ko":"회원국","vi":"nước thành viên","roman":"hoewonguk","note":"회원국 = hội viên quốc.","example":"회원국 대표들이 한자리에 모여 의견을 나누었다.","exampleVi":"Đại diện các nước thành viên đã họp mặt và trao đổi ý kiến."},
+  {"ko":"인권","vi":"nhân quyền, quyền con người","roman":"ingwon","note":"인권 = nhân quyền; phát âm [인꿘].","example":"인권은 국적과 상관없이 보호받아야 한다.","exampleVi":"Nhân quyền phải được bảo vệ bất kể quốc tịch."},
+  {"ko":"중재하다","vi":"làm trung gian hòa giải","roman":"jungjaehada","note":"중재 = trọng tài.","example":"양쪽의 신뢰를 얻은 이웃 나라가 갈등을 중재했다.","exampleVi":"Một nước láng giềng được cả hai bên tin cậy đã đứng ra hòa giải mâu thuẫn."},
+  {"ko":"기여하다","vi":"đóng góp, góp phần","roman":"giyeohada","note":"Dùng với tiểu từ 에: N에 기여하다.","example":"그는 평생 세계 평화에 기여했다.","exampleVi":"Ông đã cống hiến cả đời cho hòa bình thế giới."},
+  {"ko":"협상","vi":"đàm phán, thương lượng","roman":"hyeopsang","note":"협상 = hiệp thương; phát âm [협쌍].","example":"밤늦게까지 협상이 이어졌지만 결론은 나지 않았다.","exampleVi":"Cuộc đàm phán kéo dài đến khuya nhưng vẫn không có kết luận."},
+  {"ko":"합의","vi":"sự thỏa thuận, đồng thuận","roman":"habui","note":"합의 = hợp ý; phát âm [하븨] hoặc [하비]. Hay gặp: 합의에 이르다 (đi đến thỏa thuận).","example":"양측은 긴 대화 끝에 합의에 이르렀다.","exampleVi":"Sau cuộc đối thoại dài, hai bên đã đi đến thỏa thuận."},
+  {"ko":"원조","vi":"viện trợ","roman":"wonjo","note":"원조 = viện trợ. Hay gặp: 식량 원조, 원조를 받다.","example":"원조를 받던 나라가 이제는 다른 나라를 돕고 있다.","exampleVi":"Một nước từng nhận viện trợ nay đang giúp đỡ các nước khác."},
+  {"ko":"정상 회담","vi":"hội nghị thượng đỉnh","roman":"jeongsang hoedam","note":"정상 = đỉnh thượng, 회담 = hội đàm.","example":"다음 주에 중립을 지켜 온 나라에서 정상 회담이 열린다.","exampleVi":"Tuần sau hội nghị thượng đỉnh sẽ diễn ra tại một nước vẫn giữ lập trường trung lập."},
+  {"ko":"구호품","vi":"hàng cứu trợ","roman":"guhopum","note":"구호품 = cứu hộ phẩm.","example":"트럭 수십 대가 구호품을 싣고 출발했다.","exampleVi":"Hàng chục chiếc xe tải chở hàng cứu trợ đã khởi hành."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄹ 법하다","meaning":"Theo lẽ thường thì có thể..., ... cũng phải","explanation":"Diễn tả phán đoán rằng một việc có đủ lý do để xảy ra, hoặc nghe hợp lý theo lẽ thường. Có hai cách dùng chính: làm định ngữ (있을 법한 일: chuyện có thể có thật) và làm vế đối lập với trợ từ 도 (화를 낼 법도 한데 참았다: có nổi giận cũng phải, vậy mà đã nhịn). Ở cách dùng thứ hai, vế sau nêu thực tế trái với điều người ta chờ đợi. Với việc đã qua, dùng -았/었을 법하다. Khác với -(으)ㄹ 것 같다 chỉ là cảm giác cá nhân, mẫu này nhấn mạnh cái lý của tình huống, nên không dùng cho kế hoạch của chính mình, cũng không kết hợp với mệnh lệnh hay rủ rê.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 법하다","sample":"포기하다 → 포기할 법하다, 힘들다 → 힘들 법하다"},
+    {"condition":"Thân từ có patchim khác","form":"V/A + 을 법하다","sample":"있다 → 있을 법하다, 지치다(quá khứ) → 지쳤을 법하다"},
+    {"condition":"Làm định ngữ hoặc nêu đối lập","form":"-(으)ㄹ 법한 N / -(으)ㄹ 법도 한데","sample":"영화에 나올 법한 이야기, 화낼 법도 한데"}
+   ],"mistakes":[
+    "Dùng cho dự định của bản thân: ❌ 저는 내일 회의에 갈 법해요. → ✅ 저는 내일 회의에 갈 거예요.",
+    "Dùng định ngữ -는 trước 법하다: ❌ 주위에서 흔히 있는 법한 일이다. → ✅ 주위에서 흔히 있을 법한 일이다."
+   ],"examples":[
+    {"ko":"협상이 열 시간 넘게 이어져 지칠 법도 한데 대표들은 자리를 지켰다.","vi":"Đàm phán kéo dài hơn mười tiếng, có mệt cũng phải, vậy mà các đại diện vẫn không rời chỗ."},
+    {"ko":"소설에나 나올 법한 일이 실제로 일어났다.","vi":"Một chuyện tưởng chỉ có trong tiểu thuyết đã xảy ra ngoài đời thật."},
+    {"ko":"그 정도 조건이라면 상대편도 받아들일 법하다.","vi":"Với điều kiện như vậy thì phía bên kia chấp nhận cũng là điều hợp lý."}
+   ]},
+  {"pattern":"N(이)나마","meaning":"Dù chỉ là..., tuy ít ỏi nhưng cũng...","explanation":"Gắn sau danh từ hoặc phó từ để nói rằng thứ đó chưa đủ, chưa vừa ý, nhưng có được như vậy cũng là may hoặc cũng có ích. Sắc thái là khiêm tốn hoặc biết ơn, nên hay gặp trong lời chào, bài phát biểu, thư từ. Những cụm cố định nên thuộc: 조금이나마, 잠시나마, 늦게나마, 이렇게나마, 멀리서나마. So với N(이)라도 đã học: (이)라도 là chọn phương án thứ hai khi không có thứ tốt hơn (커피가 없으면 물이라도 주세요), còn (이)나마 thừa nhận phần thiếu sót của thứ đang có và đánh giá nó theo hướng tích cực.","rules":[
+    {"condition":"Danh từ có patchim","form":"N + 이나마","sample":"구호품 → 구호품이나마, 조금 → 조금이나마"},
+    {"condition":"Danh từ không có patchim","form":"N + 나마","sample":"잠시 → 잠시나마, 낡은 텐트 → 낡은 텐트나마"},
+    {"condition":"Sau phó từ, trợ từ","form":"phó từ / trợ từ + (이)나마","sample":"늦게 → 늦게나마, 멀리서 → 멀리서나마"}
+   ],"mistakes":[
+    "Dùng với thứ dồi dào, đáng tự hào: ❌ 엄청난 지원이나마 받아서 기쁘다. → ✅ 작은 지원이나마 받아서 기쁘다.",
+    "Thiếu 이 sau patchim: ❌ 조금나마 도움이 되고 싶다. → ✅ 조금이나마 도움이 되고 싶다."
+   ],"examples":[
+    {"ko":"주민들을 위해 우물 파는 일을 조금이나마 도왔다.","vi":"Tôi đã góp chút sức, dù ít ỏi, vào việc đào giếng cho người dân."},
+    {"ko":"늦게나마 두 나라가 합의에 이르러 다행이다.","vi":"Thật may là dù muộn, hai nước cũng đã đi đến thỏa thuận."},
+    {"ko":"낡은 천막이나마 있어서 비를 피할 수 있었다.","vi":"May còn có cái lều, dù cũ kỹ, nên chúng tôi tránh được mưa."}
+   ]},
+  {"pattern":"V/A-더라고요","meaning":"Tôi thấy là..., hóa ra... (kể lại điều tự mình chứng kiến)","explanation":"Mẫu này đã học ở Trung cấp 4; ở đây ta xem kỹ các giới hạn. Người nói kể lại điều chính mình trực tiếp thấy, nghe, cảm nhận trong quá khứ và mới nhận ra lúc đó. Vì là quan sát từ bên ngoài nên chủ ngữ thường không phải là “tôi”; chỉ dùng được với “tôi” khi nói về cảm xúc hoặc việc xảy ra ngoài ý muốn (눈물이 나더라고요). Với cảm xúc của người khác, đổi tính từ sang -아/어하다 (슬퍼하더라고요). -더라고요 tả việc đang diễn ra lúc quan sát, còn -았/었더라고요 tả việc đã xong và ta chỉ thấy kết quả. Chỉ dùng trong văn nói, không dùng trong báo cáo; cũng không dùng để kể điều đọc trong sách hay sự thật ai cũng biết.","rules":[
+    {"condition":"Việc đang diễn ra lúc quan sát","form":"V/A + 더라고요","sample":"기다리다 → 기다리더라고요, 심각하다 → 심각하더라고요"},
+    {"condition":"Việc đã hoàn tất lúc quan sát","form":"V/A + 았/었더라고요","sample":"떠나다 → 떠났더라고요, 끝나다 → 끝났더라고요"},
+    {"condition":"Danh từ","form":"N + (이)더라고요","sample":"의사 → 의사더라고요, 학생 → 학생이더라고요"}
+   ],"mistakes":[
+    "Kể hành động có chủ ý của chính mình: ❌ 저는 어제 난민촌에 가더라고요. → ✅ 저는 어제 난민촌에 갔어요.",
+    "Dùng tính từ cảm xúc cho người thứ ba: ❌ 아이들이 정말 기쁘더라고요. → ✅ 아이들이 정말 기뻐하더라고요."
+   ],"examples":[
+    {"ko":"현장에 가 보니까 상황이 뉴스보다 심각하더라고요.","vi":"Đến tận nơi mới thấy tình hình nghiêm trọng hơn trên thời sự."},
+    {"ko":"제가 도착했을 때 구호품은 이미 다 떨어졌더라고요.","vi":"Lúc tôi đến thì hàng cứu trợ đã hết sạch rồi."},
+    {"ko":"아이들의 편지를 읽는데 저도 모르게 눈물이 나더라고요.","vi":"Đang đọc thư của bọn trẻ thì tự nhiên tôi rơi nước mắt."}
+   ]},
+  {"pattern":"V/A-(으)련마는","meaning":"Giá mà... thì hẳn đã..., nhưng...","explanation":"Người nói phỏng đoán rằng nếu có một điều kiện nào đó thì việc ở vế trước hẳn sẽ xảy ra, nhưng thực tế lại không như vậy. Vì thế câu thường mở đầu bằng -(으)면, -았/었더라면, 조금만 더 và mang giọng tiếc nuối. Vế sau nêu thực tế trái ngược, là câu trần thuật, không dùng mệnh lệnh hay rủ rê; cũng có thể bỏ lửng vế sau. Đây là lối nói trang trọng, hơi văn chương; dạng rút gọn là -(으)련만. Trong văn nói hằng ngày người ta dùng -(으)ㄹ 텐데.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (giữ ㄹ)","form":"V/A + 련마는","sample":"끝나다 → 끝나련마는, 만들다 → 만들련마는"},
+    {"condition":"Thân từ có patchim khác","form":"V/A + 으련마는","sample":"좋다 → 좋으련마는, 받다 → 받으련마는"},
+    {"condition":"Việc đã qua","form":"V/A + 았/었으련마는","sample":"줄다 → 줄었으련마는, 막다 → 막았으련마는"}
+   ],"mistakes":[
+    "Dùng mệnh lệnh ở vế sau: ❌ 시간이 있으면 좋으련마는 빨리 오세요. → ✅ 시간이 있으면 좋으련마는 오늘은 바쁘다.",
+    "Dùng khi vế sau không trái ngược: ❌ 평화가 오면 좋으련마는 모두 행복해졌다. → ✅ 평화가 오면 좋으련마는 싸움은 계속되고 있다."
+   ],"examples":[
+    {"ko":"서로 조금만 양보하면 해결되련마는 아무도 물러서지 않는다.","vi":"Chỉ cần nhường nhau một chút là giải quyết được, nhưng chẳng ai chịu lùi."},
+    {"ko":"지원이 빨랐더라면 피해가 줄었으련마는 이미 늦었다.","vi":"Giá viện trợ đến sớm thì thiệt hại hẳn đã giảm, nhưng đã muộn rồi."},
+    {"ko":"직접 찾아뵈면 좋으련마는 멀리 있어 편지로 인사를 드립니다.","vi":"Được đến gặp tận nơi thì hay biết mấy, nhưng vì ở xa nên tôi xin gửi lời chào qua thư."}
+   ]}
+ ],
+ "dialogue": {"title":"Trở về từ trại tị nạn","context":"Phóng viên Min-seo phỏng vấn Tuấn, một nhân viên cứu trợ vừa kết thúc một năm làm việc tại trại tị nạn.","speakers":{"A":{"name":"Phóng viên Min-seo","nameKo":"민서","gender":"female"},"B":{"name":"Tuấn","nameKo":"뚜언","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"뚜언 씨, 난민촌에서 일 년이나 일하셨지요? 힘들어서 포기할 법도 한데 끝까지 남으셨네요.","vi":"Anh Tuấn đã làm việc ở trại tị nạn tới một năm phải không ạ? Vất vả như thế, có bỏ cuộc cũng là dễ hiểu, vậy mà anh đã ở lại đến cùng."},
+  {"speaker":"B","ko":"처음에는 일주일도 못 버틸 줄 알았어요. 그런데 아이들이 웃으면서 인사하는 걸 보니 힘이 나더라고요.","vi":"Lúc đầu tôi tưởng không trụ nổi một tuần. Nhưng thấy bọn trẻ cười chào mình, tôi lại thấy có sức."},
+  {"speaker":"A","ko":"직접 보신 현지 상황은 어땠습니까?","vi":"Tình hình tại chỗ mà anh tận mắt thấy ra sao ạ?"},
+  {"speaker":"B","ko":"생각보다 훨씬 심각하더라고요. 분쟁이 길어지면서 식량도 약도 크게 부족했습니다.","vi":"Nghiêm trọng hơn tôi nghĩ nhiều. Xung đột kéo dài nên cả lương thực lẫn thuốc men đều thiếu trầm trọng."},
+  {"speaker":"A","ko":"그래도 구호품이 도착한 날에는 분위기가 달라졌을 법한데요.","vi":"Nhưng hôm hàng cứu trợ đến, chắc không khí cũng phải khác đi chứ ạ."},
+  {"speaker":"B","ko":"네, 잠시나마 다들 표정이 밝아졌어요. 얼마 안 되는 음식이나마 이웃과 나누어 먹더라고요.","vi":"Vâng, dù chỉ trong chốc lát, gương mặt ai cũng tươi lên. Đồ ăn chẳng được bao nhiêu nhưng họ vẫn chia cho hàng xóm cùng ăn."},
+  {"speaker":"A","ko":"국제 사회의 인도적 지원은 충분했다고 보십니까?","vi":"Theo anh, viện trợ nhân đạo của cộng đồng quốc tế đã đủ chưa ạ?"},
+  {"speaker":"B","ko":"회원국들이 더 빨리 합의했더라면 피해가 줄었으련마는, 협상이 늦어져서 안타까웠습니다.","vi":"Giá các nước thành viên thỏa thuận sớm hơn thì thiệt hại hẳn đã giảm, nhưng đàm phán lại chậm trễ nên tôi rất tiếc."},
+  {"speaker":"A","ko":"앞으로의 계획도 듣고 싶습니다.","vi":"Tôi cũng muốn nghe về kế hoạch sắp tới của anh."},
+  {"speaker":"B","ko":"내년에 의료진을 파견하는 국제기구가 있어서 지원했습니다. 조금이나마 기여하고 싶습니다.","vi":"Có một tổ chức quốc tế sẽ cử đội ngũ y tế đi vào năm sau nên tôi đã ứng tuyển. Tôi muốn đóng góp, dù chỉ một chút."}
+ ]},
+ "exercises": [
+  {"id":"s6u6-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"오랜 분쟁으로 희망을 ___ 주민들은 서로 도우며 살아가고 있었다.","sentenceVi":"Vì xung đột kéo dài, có mất hy vọng cũng là dễ hiểu, vậy mà người dân vẫn giúp nhau mà sống.","options":["잃을 법도 한데","잃느라고","잃은 덕분에","잃으려던 참에"],"answer":0,"explanation":"Theo lẽ thường thì có thể mất hy vọng, nhưng thực tế trái lại → -(으)ㄹ 법도 한데: 잃을 법도 한데."},
+  {"id":"s6u6-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"얼마 안 되는 ___ 난민들에게 힘이 되었으면 좋겠습니다.","sentenceVi":"Tôi mong hàng cứu trợ, dù chẳng được bao nhiêu, sẽ tiếp thêm sức cho người tị nạn.","options":["구호품치고는","구호품은커녕","구호품이나마","구호품에 비해서"],"answer":2,"explanation":"Thứ đang có tuy ít ỏi nhưng vẫn được mong là có ích → N(이)나마: 구호품이나마."},
+  {"id":"s6u6-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"두 나라가 한 걸음씩만 물러서면 합의에 ___ 아무도 양보하려고 하지 않는다.","sentenceVi":"Chỉ cần mỗi nước lùi một bước là hẳn sẽ đi đến thỏa thuận, nhưng chẳng ai chịu nhường.","options":["이르자마자","이르련마는","이른 덕분에","이르기 위해서"],"answer":1,"explanation":"Có điều kiện (한 걸음씩만 물러서면) thì hẳn sẽ thành, nhưng thực tế ngược lại → -(으)련마는: 이르련마는."},
+  {"id":"s6u6-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"협약을 체결하다","vi":"ký kết hiệp ước"},{"ko":"갈등을 중재하다","vi":"hòa giải mâu thuẫn"},{"ko":"기아에 시달리다","vi":"khổ sở vì nạn đói"},{"ko":"의료진을 파견하다","vi":"cử đội ngũ y tế đi"},{"ko":"평화에 기여하다","vi":"đóng góp cho hòa bình"}],"explanation":"Đây là các kết hợp cố định hay gặp trên thời sự quốc tế. Chú ý tiểu từ: N에 시달리다, N에 기여하다."},
+  {"id":"s6u6-e5","type":"reading","skill":"reading","prompt":"Đọc bài luận và trả lời câu hỏi.","passage":"흔히 원조라고 하면 돈이나 식량을 보내는 일을 떠올린다. 물론 기아에 시달리는 사람들에게는 당장 먹을 것이 필요하다. 그러나 식량은 다 먹고 나면 없어지지만 기술과 지식은 남는다. 그래서 요즘 많은 국제기구는 물건을 나누어 주는 데 그치지 않고 개발 도상국 주민들을 교육하는 일에 힘을 쏟고 있다. 우물을 파 주는 대신 우물을 파고 고치는 방법을 가르치는 식이다. 이런 방식은 시간이 오래 걸리고 성과도 금방 눈에 띄지 않는다. 그렇지만 주민들이 스스로 문제를 해결할 힘을 기르지 못하면 빈곤은 되풀이된다. 진정한 원조란 도움이 필요 없는 날을 앞당기는 일이다.","passageVi":"Nói đến viện trợ, người ta thường nghĩ ngay tới việc gửi tiền hay lương thực. Tất nhiên, những người đang khổ vì nạn đói cần cái ăn ngay lập tức. Nhưng lương thực ăn hết là không còn, trong khi kỹ thuật và tri thức thì ở lại. Vì vậy, ngày nay nhiều tổ chức quốc tế không dừng ở việc phát đồ mà dồn sức vào việc đào tạo người dân ở các nước đang phát triển. Chẳng hạn, thay vì đào giếng hộ, họ dạy cách đào và sửa giếng. Cách làm này tốn nhiều thời gian và thành quả cũng không lộ rõ ngay. Nhưng nếu người dân không bồi đắp được khả năng tự giải quyết vấn đề thì nghèo đói sẽ lặp lại. Viện trợ đích thực là việc kéo gần lại cái ngày không còn cần đến sự giúp đỡ.","question":"이 글의 중심 생각으로 알맞은 것은 무엇입니까?","options":["원조는 빠른 성과를 내는 것이 가장 중요하다.","식량 지원은 모두 중단해야 한다.","우물을 파는 일은 국제기구가 직접 해야 한다.","원조는 주민들이 스스로 설 수 있게 돕는 것이어야 한다."],"answer":3,"explanation":"Câu kết và câu “스스로 문제를 해결할 힘을 기르지 못하면 빈곤은 되풀이된다” cho thấy tác giả coi trọng việc giúp người dân tự đứng vững. Bài vẫn thừa nhận người đói cần lương thực ngay."},
+  {"id":"s6u6-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"작은 나라는 국제 사회에서 할 수 있는 일이 별로 없다고 생각하기 쉽다. 경제력만 보면 그렇게 생각할 법도 하다. 하지만 분쟁을 중재하는 데에는 오히려 작은 나라가 유리할 때가 있다. 힘이 센 나라가 나서면 어느 한쪽은 자기에게 불리할 것이라고 의심한다. 반면에 이해관계가 적은 작은 나라는 양쪽의 신뢰를 얻을 수 있다. 실제로 중립을 지켜 온 나라에서 중요한 회담이 열리는 일이 많다. 협상 장소를 빌려주는 것만으로도 평화에 기여하는 셈이다. 나라의 크기가 역할의 크기를 결정하지는 않는다.","passageVi":"Người ta dễ nghĩ rằng một nước nhỏ chẳng làm được gì nhiều trong cộng đồng quốc tế. Nếu chỉ nhìn sức mạnh kinh tế thì nghĩ như vậy cũng phải. Nhưng trong việc hòa giải xung đột, đôi khi chính nước nhỏ lại có lợi thế. Khi một nước mạnh đứng ra, một trong hai bên sẽ nghi ngờ rằng mình bị bất lợi. Ngược lại, một nước nhỏ ít liên quan về lợi ích có thể giành được lòng tin của cả hai bên. Trên thực tế, nhiều hội đàm quan trọng được tổ chức ở những nước vẫn giữ lập trường trung lập. Chỉ riêng việc cho mượn địa điểm đàm phán cũng coi như đã góp phần cho hòa bình. Độ lớn của đất nước không quyết định độ lớn của vai trò.","question":"Theo bài viết, vì sao nước nhỏ có lợi thế khi hòa giải xung đột?","options":["Vì có quân đội mạnh","Vì có thể được cả hai bên tin tưởng","Vì có nhiều tiền để viện trợ","Vì luôn đứng về phía bên yếu hơn"],"answer":1,"explanation":"“이해관계가 적은 작은 나라는 양쪽의 신뢰를 얻을 수 있다” = nước nhỏ ít liên quan lợi ích nên được cả hai bên tin."},
+  {"id":"s6u6-e7","type":"listen-choice","skill":"listening","prompt":"Nghe lời kể và cho biết điều người nói đã tận mắt thấy.","audio":"지난달에 난민촌에 다녀왔는데요. 아이들이 천막 안에서 낡은 책 한 권을 돌려 가며 읽고 있더라고요. 책이 부족한데도 아무도 다투지 않는 걸 보고 감동했어요.","voice":"female","options":["Bọn trẻ giành nhau sách","Trại vừa xây xong trường học mới","Bọn trẻ chuyền nhau đọc một cuốn sách cũ","Bọn trẻ nhận được nhiều sách mới"],"answer":2,"explanation":"“낡은 책 한 권을 돌려 가며 읽고 있더라고요”: người nói kể lại cảnh mình chứng kiến bằng -더라고요. Không em nào tranh giành (다투지 않는)."},
+  {"id":"s6u6-e8","type":"listen-choice","skill":"listening","prompt":"Nghe bản tin và chọn ý đúng.","audio":"양국 정상은 오늘 회담을 열고 문화 교류에 관한 협약을 체결했습니다. 그러나 국경 문제는 합의에 이르지 못해 다음 달에 다시 협상하기로 했습니다.","voice":"male","options":["Hai nước đã hủy hội nghị thượng đỉnh.","Vấn đề biên giới đã được giải quyết xong.","Hiệp ước văn hóa sẽ được ký vào tháng sau.","Vấn đề biên giới sẽ được đàm phán lại vào tháng sau."],"answer":3,"explanation":"Hiệp ước văn hóa đã ký hôm nay; còn vấn đề biên giới (국경 문제) chưa thỏa thuận được nên tháng sau đàm phán lại."},
+  {"id":"s6u6-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"늦게나마 두 나라가 합의에 이르러 다행입니다.","voice":"male","words":["늦게나마","두","나라가","합의에","이르러","다행입니다."],"translation":"Thật may là dù muộn, hai nước cũng đã đi đến thỏa thuận.","explanation":"늦게나마 = dù muộn (nhưng cũng còn tốt); 합의에 이르다 = đi đến thỏa thuận."},
+  {"id":"s6u6-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"제가 도착했을 때 구호품은 이미 다 떨어졌더라고요.","voice":"female","words":["제가","도착했을","때","구호품은","이미","다","떨어졌더라고요."],"translation":"Lúc tôi đến thì hàng cứu trợ đã hết sạch rồi.","explanation":"-았/었더라고요: lúc người nói chứng kiến thì việc đã xong. 다 떨어지다 = hết sạch."}
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {"ko":"빈부 격차","vi":"khoảng cách giàu nghèo","roman":"binbu gyeokcha","note":"빈부 = bần phú (giàu nghèo).","example":"빈부 격차가 커지면 사회 갈등도 깊어진다.","exampleVi":"Khoảng cách giàu nghèo lớn lên thì mâu thuẫn xã hội cũng sâu thêm."},
+  {"ko":"양극화","vi":"sự phân cực, phân hóa hai cực","roman":"yanggeukhwa","note":"양극화 = lưỡng cực hóa; phát âm [양그콰].","example":"소득의 양극화가 심각한 문제로 떠올랐다.","exampleVi":"Sự phân hóa thu nhập đã nổi lên thành vấn đề nghiêm trọng."},
+  {"ko":"청년 실업","vi":"thất nghiệp ở thanh niên","roman":"cheongnyeon sireop","note":"실업 = thất nghiệp; phát âm [시럽].","example":"청년 실업은 결혼과 출산에도 영향을 미친다.","exampleVi":"Thất nghiệp ở thanh niên cũng ảnh hưởng đến việc kết hôn và sinh con."},
+  {"ko":"소외 계층","vi":"nhóm người yếu thế, bị gạt ra ngoài lề","roman":"sooe gyecheung","note":"소외 = sơ ngoại (bị xa lánh), 계층 = giai tầng.","example":"소외 계층을 돕는 봉사 단체가 늘고 있다.","exampleVi":"Ngày càng có nhiều tổ chức tình nguyện giúp đỡ nhóm người yếu thế."},
+  {"ko":"고독사","vi":"cái chết trong cô độc","roman":"godoksa","note":"고독사 = cô độc tử; phát âm [고독싸].","example":"이웃의 관심이 고독사를 막을 수 있다.","exampleVi":"Sự quan tâm của hàng xóm có thể ngăn những cái chết trong cô độc."},
+  {"ko":"학교 폭력","vi":"bạo lực học đường","roman":"hakgyo pongnyeok","note":"폭력 = bạo lực; phát âm [퐁녁].","example":"학교 폭력은 피해 학생에게 오래 남는 상처를 준다.","exampleVi":"Bạo lực học đường để lại vết thương lâu dài cho học sinh bị hại."},
+  {"ko":"편견","vi":"định kiến, thiên kiến","roman":"pyeongyeon","note":"편견 = thiên kiến. Hay dùng: 편견을 버리다.","example":"외국인 노동자에 대한 편견을 버려야 한다.","exampleVi":"Phải bỏ định kiến đối với lao động nước ngoài."},
+  {"ko":"차별","vi":"sự phân biệt đối xử","roman":"chabyeol","note":"차별 = sai biệt (phân biệt đối xử).","example":"나이 때문에 차별을 당하는 일이 없어야 한다.","exampleVi":"Không được để xảy ra chuyện bị phân biệt đối xử vì tuổi tác."},
+  {"ko":"이기주의","vi":"chủ nghĩa ích kỷ, thói vị kỷ","roman":"igijuui","note":"이기 = lợi kỷ (vị kỷ), 주의 = chủ nghĩa.","example":"자기 집 앞만 깨끗하면 된다는 생각은 이기주의이다.","exampleVi":"Suy nghĩ chỉ cần trước nhà mình sạch là được chính là thói ích kỷ."},
+  {"ko":"물질 만능주의","vi":"tư tưởng vật chất là trên hết","roman":"muljil manneungjuui","note":"물질 = vật chất [물찔], 만능 = vạn năng.","example":"물질 만능주의는 돈으로 무엇이든 살 수 있다고 믿게 만든다.","exampleVi":"Tư tưởng vật chất trên hết khiến người ta tin rằng có thể mua mọi thứ bằng tiền."},
+  {"ko":"무관심","vi":"sự thờ ơ, vô tâm","roman":"mugwansim","note":"무관심 = vô quan tâm.","example":"가장 무서운 것은 이웃에 대한 무관심이다.","exampleVi":"Điều đáng sợ nhất là sự thờ ơ với người xung quanh."},
+  {"ko":"공동체 의식","vi":"ý thức cộng đồng","roman":"gongdongche uisik","note":"공동체 = cộng đồng thể, 의식 = ý thức.","example":"아파트 주민들은 함께 김장을 하며 공동체 의식을 키웠다.","exampleVi":"Cư dân chung cư cùng nhau làm kim chi và vun đắp ý thức cộng đồng."},
+  {"ko":"사회 안전망","vi":"mạng lưới an sinh xã hội","roman":"sahoe anjeonmang","note":"안전망 = an toàn võng (lưới an toàn).","example":"실업자를 위한 사회 안전망이 필요하다.","exampleVi":"Cần có mạng lưới an sinh xã hội cho người thất nghiệp."},
+  {"ko":"악순환","vi":"vòng luẩn quẩn","roman":"aksunhwan","note":"악순환 = ác tuần hoàn; phát âm [악쑨환].","example":"가난 때문에 배우지 못하고 다시 가난해지는 악순환이 이어진다.","exampleVi":"Vòng luẩn quẩn cứ tiếp diễn: vì nghèo mà không được học, rồi lại nghèo."},
+  {"ko":"대책을 마련하다","vi":"đưa ra đối sách, chuẩn bị biện pháp","roman":"daechaegeul maryeonhada","note":"대책 = đối sách.","example":"정부는 청년 실업을 줄이기 위한 대책을 마련하고 있다.","exampleVi":"Chính phủ đang đưa ra biện pháp để giảm thất nghiệp ở thanh niên."},
+  {"ko":"외면하다","vi":"ngoảnh mặt làm ngơ","roman":"oemyeonhada","note":"외면 = ngoại diện (quay mặt đi).","example":"어려운 이웃을 외면해서는 안 된다.","exampleVi":"Không được ngoảnh mặt với những người xung quanh đang gặp khó khăn."},
+  {"ko":"각박하다","vi":"khắc nghiệt, lạnh lùng (tình người)","roman":"gakbakhada","note":"각박 = khắc bạc; phát âm [각빠카다].","example":"세상이 각박해졌다고 하지만 따뜻한 사람도 많다.","exampleVi":"Người ta nói cuộc đời ngày càng lạnh lùng, nhưng vẫn còn nhiều người ấm áp."},
+  {"ko":"치안","vi":"trị an, an ninh trật tự","roman":"chian","note":"치안 = trị an.","example":"이 동네는 치안이 좋아서 밤에도 안심하고 다닐 수 있다.","exampleVi":"Khu này an ninh tốt nên ban đêm cũng yên tâm đi lại."},
+  {"ko":"남녀노소","vi":"già trẻ gái trai, mọi lứa tuổi","roman":"namnyeonoso","note":"남녀노소 = nam nữ lão thiếu.","example":"이 운동에는 남녀노소 누구나 참여할 수 있다.","exampleVi":"Già trẻ gái trai ai cũng có thể tham gia phong trào này."},
+  {"ko":"소 잃고 외양간 고친다","vi":"mất bò mới lo làm chuồng","roman":"so ilko oeyanggan gochinda","note":"잃고 đọc là [일코]. 외양간 [외양깐] là chuồng bò.","example":"사고가 난 뒤에야 대책을 세우는 것은 소 잃고 외양간 고치는 일이다.","exampleVi":"Đợi tai nạn xảy ra rồi mới lập biện pháp thì chẳng khác nào mất bò mới lo làm chuồng."}
+ ],
+ "grammar": [
+  {"pattern":"N을/를 막론하고","meaning":"Bất kể N, không phân biệt N","explanation":"Nghĩa là không loại trừ hay phân biệt bất cứ ai, bất cứ trường hợp nào trong phạm vi N. Vì thế N phải là từ bao gồm nhiều loại hoặc hai mặt đối lập: 남녀노소, 동서고금 (đông tây kim cổ), 국적, 지위, 여야 (đảng cầm quyền và đối lập); hoặc 누구, 이유 여하 (lý do thế nào). Đây là cách nói trang trọng, hay dùng trong báo chí, diễn văn, quy định. Vế sau nêu điều áp dụng chung cho tất cả, thường có 누구나, 모두. Trong hội thoại nhẹ nhàng hơn có thể nói N(이)나 N(이)나 할 것 없이 đã học.","rules":[
+    {"condition":"Danh từ có patchim","form":"N + 을 막론하고","sample":"국적 → 국적을 막론하고, 동서고금 → 동서고금을 막론하고"},
+    {"condition":"Danh từ không có patchim","form":"N + 를 막론하고","sample":"남녀노소 → 남녀노소를 막론하고, 누구 → 누구를 막론하고"}
+   ],"mistakes":[
+    "Dùng với một đối tượng cụ thể: ❌ 민수를 막론하고 모두 왔다. → ✅ 민수를 포함해서 모두 왔다.",
+    "Dùng trợ từ chủ ngữ: ❌ 나이가 막론하고 참가할 수 있다. → ✅ 나이를 막론하고 참가할 수 있다."
+   ],"examples":[
+    {"ko":"범죄를 저지른 사람은 지위를 막론하고 처벌을 받아야 한다.","vi":"Người phạm tội phải bị xử phạt bất kể địa vị."},
+    {"ko":"부모의 사랑은 동서고금을 막론하고 똑같다.","vi":"Tình yêu của cha mẹ dù đông tây kim cổ đều như nhau."},
+    {"ko":"스마트폰 중독은 세대를 막론하고 나타나는 문제이다.","vi":"Nghiện điện thoại là vấn đề xuất hiện ở mọi thế hệ."}
+   ]},
+  {"pattern":"V/A-(으)리라","meaning":"(Tôi) nhất định sẽ...; hẳn là sẽ...","explanation":"Đuôi văn viết trang trọng, mang màu sắc văn chương, có hai nghĩa. Với chủ ngữ là “tôi/chúng ta” và động từ, nó thể hiện quyết tâm. Với ngôi thứ ba hay tính từ, nó là phỏng đoán chắc chắn. Rất hay đứng trước -고 trong câu dẫn: -(으)리라고 믿다/생각하다 (tin rằng hẳn sẽ), -(으)리라 다짐하다/결심하다/마음먹다 (tự nhủ, quyết tâm). Không dùng trong hội thoại thường ngày; khi nói dùng -(으)ㄹ 거예요, -겠어요. Không dùng trong câu hỏi.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ","form":"V/A + 리라","sample":"이루다 → 이루리라, 만들다 → 만들리라"},
+    {"condition":"Thân từ có patchim","form":"V/A + 으리라","sample":"잊지 않다 → 잊지 않으리라, 돕다 → 도우리라"},
+    {"condition":"Phỏng đoán về quá khứ","form":"V/A + 았/었으리라","sample":"힘들다 → 힘들었으리라"},
+    {"condition":"Danh từ","form":"N + (이)리라","sample":"시작 → 시작이리라"}
+   ],"mistakes":[
+    "Dùng trong hội thoại thân mật: ❌ 나 내일 영화 보리라. → ✅ 나 내일 영화 볼 거야.",
+    "Bỏ ㄹ của thân từ: ❌ 좋은 세상을 만드리라. → ✅ 좋은 세상을 만들리라. (ㄹ giữ nguyên trước 리)"
+   ],"examples":[
+    {"ko":"다시는 어려운 이웃을 외면하지 않으리라 다짐했다.","vi":"Tôi tự nhủ sẽ không bao giờ ngoảnh mặt với người khó khăn nữa."},
+    {"ko":"우리가 힘을 모으면 이 문제도 해결되리라고 믿는다.","vi":"Tôi tin rằng nếu chúng ta chung sức thì vấn đề này hẳn cũng sẽ được giải quyết."},
+    {"ko":"혼자 지낸 그의 겨울은 무척 외로웠으리라.","vi":"Mùa đông sống một mình của ông hẳn là rất cô đơn."}
+   ]},
+  {"pattern":"V-아/어 봤자","meaning":"Dù có... cũng chẳng (ích gì); có... cũng chỉ...","explanation":"Nói rằng dù có thử làm thì cũng vô ích, hoặc kết quả chỉ đến mức không đáng kể. Vế sau thường là 소용없다, 안 되다, 마찬가지이다, 늦었다 hoặc N밖에 안 되다, N일 뿐이다. Dùng nhiều trong khẩu ngữ, sắc thái đánh giá thấp. Dù mang hình thức 봤-, mẫu này nói về việc chưa làm hoặc đang làm, không phải kể quá khứ. Khi đi với tính từ (비싸 봤자), nghĩa là “có... thì cũng chỉ đến mức”. Vế sau không dùng câu mệnh lệnh, rủ rê, và không nêu kết quả tích cực.","rules":[
+    {"condition":"Thân từ có ㅏ, ㅗ","form":"V + 아 봤자","sample":"가다 → 가 봤자, 찾다 → 찾아 봤자"},
+    {"condition":"Các nguyên âm khác","form":"V + 어 봤자","sample":"울다 → 울어 봤자, 듣다 → 들어 봤자"},
+    {"condition":"하다","form":"해 봤자","sample":"말하다 → 말해 봤자, 후회하다 → 후회해 봤자"}
+   ],"mistakes":[
+    "Vế sau nêu kết quả tốt: ❌ 열심히 해 봤자 성공했다. → ✅ 열심히 해서 성공했다.",
+    "Vế sau là mệnh lệnh: ❌ 바빠 봤자 꼭 오세요. → ✅ 바쁘더라도 꼭 오세요."
+   ],"examples":[
+    {"ko":"이제 와서 서로를 탓해 봤자 해결되는 것은 없다.","vi":"Giờ có đổ lỗi cho nhau cũng chẳng giải quyết được gì."},
+    {"ko":"지금 뛰어가 봤자 버스는 벌써 떠났을 거예요.","vi":"Giờ có chạy đến thì xe buýt chắc cũng đi rồi."},
+    {"ko":"혼자 걱정해 봤자 소용없으니 전문가와 상담해 보세요.","vi":"Một mình lo lắng cũng vô ích, nên hãy thử trao đổi với chuyên gia."}
+   ]},
+  {"pattern":"V/A-(으)ㄹ망정","meaning":"Thà/dù... chứ không...; tuy... nhưng (vẫn)...","explanation":"Vế trước nêu một tình huống xấu, cực đoan mà người nói chấp nhận được; vế sau nhấn mạnh điều quyết không làm, hoặc điều vẫn giữ vững. Hay đi với 차라리 (굶어 죽을망정), 비록 (비록 가난할망정). Cách nói mạnh, hơi trang trọng, hợp với văn viết và lời khẳng định lập trường. Nghĩa rất gần với -(으)ㄹ지언정 đã học. Cụm -지는 못할망정 dùng để trách móc: “không... thì thôi, lại còn...”. Vế sau thường là câu trần thuật khẳng định lập trường.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ망정","sample":"가난하다 → 가난할망정, 힘들다 → 힘들망정"},
+    {"condition":"Thân từ có patchim","form":"V/A + 을망정","sample":"굶다 → 굶을망정, 작다 → 작을망정"},
+    {"condition":"Danh từ","form":"N + 일망정","sample":"아이 → 아이일망정, 적은 돈 → 적은 돈일망정"},
+    {"condition":"Trách móc","form":"V + 지는 못할망정","sample":"돕다 → 돕지는 못할망정"}
+   ],"mistakes":[
+    "Hai vế thuận chiều: ❌ 돈이 많을망정 여행을 자주 간다. → ✅ 돈이 많아서 여행을 자주 간다.",
+    "Viết rời: ❌ 굶을 망정 → ✅ 굶을망정. (-(으)ㄹ망정 là đuôi câu, viết liền)"
+   ],"examples":[
+    {"ko":"굶을망정 남의 것을 훔치지는 않겠다.","vi":"Thà nhịn đói chứ tôi không ăn cắp của người khác."},
+    {"ko":"비록 생활은 어려울망정 이웃과 나누는 마음은 잃지 않았다.","vi":"Tuy cuộc sống khó khăn nhưng họ không đánh mất tấm lòng chia sẻ với hàng xóm."},
+    {"ko":"위로하지는 못할망정 그런 말을 하면 안 되지요.","vi":"Không an ủi được thì thôi, chứ ai lại nói như thế."}
+   ]}
+ ],
+ "dialogue": {"title":"Người hàng xóm ở tầng trên","context":"Chị Mai, nhân viên công tác xã hội, và anh Tae-ho, trưởng ban quản lý chung cư, bàn về những cụ già sống một mình.","speakers":{"A":{"name":"Mai","nameKo":"마이","gender":"female"},"B":{"name":"Tae-ho","nameKo":"태호","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"지난달에 옆 동에서 고독사가 있었다는 소식을 듣고 마음이 무거웠습니다.","vi":"Nghe tin tháng trước ở tòa bên có người mất trong cô độc, lòng tôi nặng trĩu."},
+  {"speaker":"B","ko":"저도요. 같은 아파트에 살면서 며칠 동안 아무도 몰랐다니 부끄러울 뿐입니다.","vi":"Tôi cũng vậy. Sống cùng một chung cư mà mấy ngày liền không ai hay biết, thật chỉ thấy hổ thẹn."},
+  {"speaker":"A","ko":"요즘은 세대를 막론하고 혼자 사는 사람이 많아서 남의 일이 아닙니다.","vi":"Dạo này bất kể thế hệ nào cũng có nhiều người sống một mình, nên đây không phải chuyện của riêng ai."},
+  {"speaker":"B","ko":"그런데 주민 회의에서 이야기를 꺼내 봤자 관심을 보이는 사람이 별로 없을 것 같아요.","vi":"Nhưng tôi e là có đưa ra ở cuộc họp cư dân thì cũng chẳng mấy người quan tâm."},
+  {"speaker":"A","ko":"처음에는 그럴 수 있습니다. 하지만 소 잃고 외양간 고치지 않으려면 지금 대책을 마련해야 합니다.","vi":"Ban đầu có thể là vậy. Nhưng để không mất bò mới lo làm chuồng thì phải có biện pháp ngay bây giờ."},
+  {"speaker":"B","ko":"맞습니다. 도와주지는 못할망정 모른 척해서는 안 되지요. 무엇부터 하면 좋을까요?","vi":"Đúng vậy. Không giúp được thì thôi, chứ không thể làm ngơ. Nên bắt đầu từ đâu ạ?"},
+  {"speaker":"A","ko":"일주일에 한 번씩 안부 전화를 드리는 모임을 만들면 어떨까요?","vi":"Hay mình lập một nhóm gọi điện hỏi thăm mỗi tuần một lần?"},
+  {"speaker":"B","ko":"좋은 생각입니다. 저부터 참여하겠습니다. 이웃에게 너무 무관심했던 것 같아요.","vi":"Ý hay đấy. Tôi xin tham gia đầu tiên. Có lẽ trước giờ tôi đã quá thờ ơ với hàng xóm."},
+  {"speaker":"A","ko":"감사합니다. 안내문에는 이렇게 쓰려고요. “우리 동네에 더 이상 외로운 이웃이 없으리라 믿습니다.”","vi":"Cảm ơn anh. Tôi định viết trong thông báo thế này: “Chúng tôi tin rằng khu phố ta sẽ không còn người hàng xóm nào cô đơn nữa.”"},
+  {"speaker":"B","ko":"따뜻한 문장이네요. 작은 관심이 공동체 의식을 살릴 수 있을 겁니다.","vi":"Một câu thật ấm áp. Sự quan tâm nhỏ bé sẽ có thể làm sống lại ý thức cộng đồng."}
+ ]},
+ "exercises": [
+  {"id":"s6u14-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이 봉사 활동에는 ___ 누구나 참여할 수 있습니다.","sentenceVi":"Bất kể già trẻ gái trai, ai cũng có thể tham gia hoạt động tình nguyện này.","options":["남녀노소치고는","남녀노소로 말미암아","남녀노소는 고사하고","남녀노소를 막론하고"],"answer":3,"explanation":"Không phân biệt ai trong phạm vi N, vế sau có 누구나 → N을/를 막론하고."},
+  {"id":"s6u14-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"사고가 난 뒤에 서로를 ___ 아무 소용이 없다.","sentenceVi":"Sau khi tai nạn xảy ra, có đổ lỗi cho nhau cũng chẳng ích gì.","options":["탓하길래","탓해 봤자","탓하거니와","탓하고자"],"answer":1,"explanation":"Vế sau 아무 소용이 없다 → -아/어 봤자 (dù có làm cũng vô ích)."},
+  {"id":"s6u14-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"그는 차라리 회사를 ___ 손님을 속이는 일은 하지 않겠다고 했다.","sentenceVi":"Anh ấy nói thà bỏ việc chứ không làm chuyện lừa dối khách hàng.","options":["그만둘망정","그만두기만 하면","그만둘 겸","그만두길래"],"answer":0,"explanation":"차라리 + chấp nhận tình huống xấu để giữ lập trường → -(으)ㄹ망정."},
+  {"id":"s6u14-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"소 잃고 외양간 고친다","vi":"mất bò mới lo làm chuồng"},{"ko":"동서고금을 막론하고","vi":"bất kể đông tây kim cổ"},{"ko":"대책을 마련하다","vi":"đưa ra biện pháp đối phó"},{"ko":"편견을 버리다","vi":"từ bỏ định kiến"},{"ko":"악순환이 이어지다","vi":"vòng luẩn quẩn tiếp diễn"}],"explanation":"소 잃고 외양간 고친다 = mất bò mới lo làm chuồng, 동서고금을 막론하고 = bất kể đông tây kim cổ, 대책을 마련하다 = đưa ra biện pháp đối phó, 편견을 버리다 = từ bỏ định kiến, 악순환이 이어지다 = vòng luẩn quẩn tiếp diễn."},
+  {"id":"s6u14-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"빈부 격차는 시대와 나라를 막론하고 존재해 온 문제이다. 그러나 격차가 지나치게 벌어지면 사회는 건강하게 유지되기 어렵다. 특히 걱정스러운 것은 부모의 가난이 자녀에게 이어지는 악순환이다. 교육을 제대로 받지 못한 아이는 좋은 일자리를 얻기 힘들고, 그 결과 다시 가난해지기 쉽다. 이런 상황에서 개인에게 더 노력하라고 말해 봤자 문제는 풀리지 않는다. 누구에게나 배울 기회를 주는 제도가 먼저 갖추어져야 한다. 실패한 사람이 다시 일어설 수 있도록 사회 안전망도 튼튼하게 만들어야 한다. 출발선이 공정해질 때 비로소 경쟁의 결과도 존중받을 수 있으리라.","passageVi":"Khoảng cách giàu nghèo là vấn đề tồn tại bất kể thời đại và quốc gia. Nhưng nếu khoảng cách giãn ra quá mức thì xã hội khó duy trì lành mạnh. Điều đặc biệt đáng lo là vòng luẩn quẩn khi cái nghèo của cha mẹ truyền sang con cái. Đứa trẻ không được học hành tử tế sẽ khó có việc làm tốt, và kết quả là dễ nghèo trở lại. Trong tình cảnh đó, có bảo cá nhân phải cố gắng hơn thì vấn đề cũng không được giải quyết. Trước hết phải có chế độ trao cho mọi người cơ hội học tập. Cũng phải xây dựng mạng lưới an sinh vững chắc để người thất bại có thể đứng dậy. Chỉ khi vạch xuất phát trở nên công bằng thì kết quả cạnh tranh mới có thể được tôn trọng.","question":"필자의 주장으로 알맞은 것은 무엇입니까?","options":["가난은 개인이 노력하지 않은 결과이다.","경쟁은 사회에서 완전히 없어져야 한다.","누구나 배울 수 있는 제도와 안전망이 필요하다.","빈부 격차는 최근에 처음 나타난 문제이다."],"answer":2,"explanation":"Người viết yêu cầu “누구에게나 배울 기회를 주는 제도” và “사회 안전망”. Bài nói vấn đề có ở mọi thời đại và chỉ bảo cá nhân cố gắng thì không giải quyết được."},
+  {"id":"s6u14-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"며칠 전 지하철에서 한 노인이 갑자기 쓰러졌다. 처음에는 모두 놀라서 바라보기만 했다. 그때 한 고등학생이 달려가 노인의 상태를 살피고 신고를 부탁했다. 그러자 옆에 있던 사람들도 자리를 비켜 주고 물을 가져다주었다. 얼마 후 구급차가 도착했고 노인은 무사히 병원으로 옮겨졌다. 우리는 흔히 세상이 각박해졌다고 말한다. 그러나 사람들은 마음이 차가워서가 아니라 먼저 나서기가 두려워서 외면하는지도 모른다. 나는 다음에는 구경만 하지 않고 먼저 손을 내밀리라 다짐했다.","passageVi":"Mấy hôm trước trên tàu điện ngầm, một cụ già đột nhiên ngã xuống. Ban đầu ai cũng sửng sốt và chỉ đứng nhìn. Đúng lúc đó một học sinh cấp ba chạy đến xem tình trạng của cụ và nhờ người báo cấp cứu. Thế là những người bên cạnh cũng nhường chỗ và mang nước đến. Một lúc sau xe cấp cứu tới và cụ được đưa đến bệnh viện an toàn. Chúng ta hay nói cuộc đời đã trở nên lạnh lùng. Nhưng có lẽ người ta làm ngơ không phải vì trái tim lạnh giá mà vì sợ phải là người đứng ra trước. Tôi tự nhủ lần sau sẽ không chỉ đứng nhìn mà sẽ chìa tay ra trước.","question":"Người viết cho rằng vì sao mọi người thường làm ngơ?","options":["Vì sợ phải là người đứng ra đầu tiên","Vì trái tim họ lạnh lùng","Vì họ quá bận việc riêng","Vì họ không biết số điện thoại cấp cứu"],"answer":0,"explanation":"“마음이 차가워서가 아니라 먼저 나서기가 두려워서 외면하는지도 모른다” = không phải vì lạnh lùng mà vì sợ đứng ra trước."},
+  {"id":"s6u14-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết người nói đề nghị điều gì.","audio":"학교 폭력은 피해 학생 혼자서 해결할 수 없습니다. 친구가 괴롭힘을 당하는 것을 보았다면 외면하지 말고 선생님이나 부모님께 바로 알려 주세요.","voice":"female","options":["Để bạn bị hại tự giải quyết","Chuyển bạn bị hại sang trường khác","Chờ đến khi có bằng chứng rõ ràng","Báo ngay cho thầy cô hoặc bố mẹ"],"answer":3,"explanation":"“외면하지 말고 선생님이나 부모님께 바로 알려 주세요” = đừng làm ngơ, hãy báo ngay cho thầy cô hoặc bố mẹ."},
+  {"id":"s6u14-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng với lời người nói.","audio":"예전에 이 골목은 어두워서 밤에 다니기가 무서웠습니다. 그런데 주민들이 벽에 그림을 그리고 가로등을 늘린 뒤로 치안이 많이 좋아졌습니다.","voice":"male","options":["Con hẻm này vẫn rất tối vào ban đêm.","Cư dân đã cải thiện con hẻm và an ninh tốt lên.","Cảnh sát cấm đi lại trong hẻm vào ban đêm.","Cư dân phản đối việc vẽ tranh lên tường."],"answer":1,"explanation":"“주민들이 벽에 그림을 그리고 가로등을 늘린 뒤로 치안이 많이 좋아졌습니다” = cư dân vẽ tường, thêm đèn đường và an ninh tốt lên nhiều."},
+  {"id":"s6u14-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"다시는 어려운 이웃을 외면하지 않으리라 다짐했다.","voice":"female","words":["다시는","어려운","이웃을","외면하지","않으리라","다짐했다."],"translation":"Tôi tự nhủ sẽ không bao giờ ngoảnh mặt với người khó khăn nữa.","explanation":"-(으)리라 다짐하다 = tự nhủ nhất định sẽ; 않다 có patchim nên thành 않으리라."},
+  {"id":"s6u14-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"비록 형편은 어려울망정 마음만은 누구보다 따뜻하다.","voice":"male","words":["비록","형편은","어려울망정","마음만은","누구보다","따뜻하다."],"translation":"Tuy hoàn cảnh khó khăn nhưng riêng tấm lòng thì ấm áp hơn bất cứ ai.","explanation":"비록 ... -(으)ㄹ망정: thừa nhận hoàn cảnh xấu nhưng nhấn mạnh điều vẫn giữ vững; 어렵다 → 어려울망정."}
+ ]
+}

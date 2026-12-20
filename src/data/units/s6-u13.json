@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {"ko":"매체","vi":"phương tiện truyền thông","roman":"maeche","note":"매체 = môi thể. Hay dùng: 대중 매체.","example":"젊은 세대는 신문보다 새로운 매체에 익숙하다.","exampleVi":"Thế hệ trẻ quen với các phương tiện mới hơn là báo giấy."},
+  {"ko":"쌍방향 소통","vi":"giao tiếp hai chiều","roman":"ssangbanghyang sotong","note":"쌍방향 = song phương hướng, 소통 = sơ thông.","example":"인터넷 방송의 매력은 쌍방향 소통에 있다.","exampleVi":"Sức hút của phát sóng trên mạng nằm ở giao tiếp hai chiều."},
+  {"ko":"정보의 홍수","vi":"cơn lũ thông tin, sự tràn ngập thông tin","roman":"jeongboui hongsu","note":"홍수 = hồng thủy (lũ lụt).","example":"정보의 홍수 속에서 필요한 것을 고르기가 쉽지 않다.","exampleVi":"Giữa cơn lũ thông tin, chọn ra thứ mình cần không dễ."},
+  {"ko":"정보 격차","vi":"khoảng cách thông tin, khoảng cách số","roman":"jeongbo gyeokcha","note":"정보 = tình báo (thông tin), 격차 = cách sai.","example":"세대 간의 정보 격차를 줄이기 위한 교육이 필요하다.","exampleVi":"Cần có giáo dục để thu hẹp khoảng cách thông tin giữa các thế hệ."},
+  {"ko":"가짜 뉴스","vi":"tin giả","roman":"gajja nyuseu","example":"가짜 뉴스는 진짜 뉴스보다 빨리 퍼지기도 한다.","exampleVi":"Tin giả có khi lan nhanh hơn tin thật."},
+  {"ko":"검증하다","vi":"kiểm chứng","roman":"geomjeunghada","note":"검증 = kiểm chứng.","example":"기자는 기사를 쓰기 전에 사실을 검증해야 한다.","exampleVi":"Nhà báo phải kiểm chứng sự thật trước khi viết bài."},
+  {"ko":"출처","vi":"nguồn, xuất xứ (thông tin)","roman":"chulcheo","note":"출처 = xuất xứ.","example":"출처가 분명하지 않은 글은 믿지 않는 것이 좋다.","exampleVi":"Không nên tin những bài viết không rõ nguồn."},
+  {"ko":"유포하다","vi":"phát tán, tung ra","roman":"yupohada","note":"유포 = lưu bố (phát tán). Thường mang nghĩa xấu.","example":"거짓 정보를 유포한 사람이 경찰 조사를 받고 있다.","exampleVi":"Người phát tán thông tin sai đang bị cảnh sát điều tra."},
+  {"ko":"확산되다","vi":"lan rộng, khuếch tán","roman":"hwaksandoeda","note":"확산 = khuếch tán; phát âm [확싼되다].","example":"잘못된 소문이 순식간에 확산되었다.","exampleVi":"Tin đồn sai lan rộng trong nháy mắt."},
+  {"ko":"개인 정보 유출","vi":"rò rỉ thông tin cá nhân","roman":"gaein jeongbo yuchul","note":"유출 = lưu xuất (chảy ra ngoài).","example":"개인 정보 유출을 막으려면 비밀번호를 자주 바꿔야 한다.","exampleVi":"Muốn ngăn rò rỉ thông tin cá nhân thì phải đổi mật khẩu thường xuyên."},
+  {"ko":"사생활 침해","vi":"xâm phạm đời tư","roman":"sasaenghwal chimhae","note":"사생활 = tư sinh hoạt, 침해 = xâm hại.","example":"남의 사진을 허락 없이 올리는 것은 사생활 침해이다.","exampleVi":"Đăng ảnh người khác khi chưa được phép là xâm phạm đời tư."},
+  {"ko":"익명성","vi":"tính ẩn danh","roman":"ingmyeongseong","note":"익명 = nặc danh (ẩn danh); phát âm [잉명썽].","example":"익명성 뒤에 숨어 남을 비난하는 사람이 많다.","exampleVi":"Nhiều người nấp sau sự ẩn danh để chỉ trích người khác."},
+  {"ko":"악성 댓글","vi":"bình luận ác ý","roman":"akseong daetgeul","note":"악성 = ác tính [악썽]; thường rút gọn thành 악플.","example":"그 가수는 악성 댓글 때문에 큰 상처를 받았다.","exampleVi":"Ca sĩ đó đã tổn thương nặng nề vì những bình luận ác ý."},
+  {"ko":"해킹","vi":"sự tấn công mạng, hack","roman":"haeking","note":"Từ tiếng Anh “hacking”. Hay dùng: 해킹을 당하다.","example":"회사 홈페이지가 해킹을 당해 업무가 멈췄다.","exampleVi":"Trang web công ty bị tấn công mạng nên công việc đình trệ."},
+  {"ko":"보안","vi":"bảo mật, an ninh","roman":"boan","note":"보안 = bảo an.","example":"은행은 보안을 강화하기 위해 새 프로그램을 설치했다.","exampleVi":"Ngân hàng cài chương trình mới để tăng cường bảo mật."},
+  {"ko":"편향되다","vi":"thiên lệch, phiến diện","roman":"pyeonhyangdoeda","note":"편향 = thiên hướng (lệch về một phía).","example":"한쪽으로 편향된 시각은 올바른 판단을 방해한다.","exampleVi":"Cái nhìn thiên lệch về một phía cản trở phán đoán đúng đắn."},
+  {"ko":"선별하다","vi":"chọn lọc, sàng lọc","roman":"seonbyeolhada","note":"선별 = tuyển biệt (chọn lọc).","example":"쏟아지는 정보 중에서 믿을 만한 것을 선별해야 한다.","exampleVi":"Phải chọn lọc những thông tin đáng tin trong vô số thông tin ập đến."},
+  {"ko":"무심코","vi":"vô tình, không suy nghĩ","roman":"musimko","note":"무심 = vô tâm.","example":"무심코 누른 링크 때문에 컴퓨터가 고장 났다.","exampleVi":"Chỉ vì vô tình bấm vào một đường link mà máy tính bị hỏng."},
+  {"ko":"시공간을 초월하다","vi":"vượt qua thời gian và không gian","roman":"sigongganeul chowolhada","note":"시공간 = thời không gian, 초월 = siêu việt.","example":"인터넷 덕분에 시공간을 초월한 만남이 가능해졌다.","exampleVi":"Nhờ internet, những cuộc gặp vượt thời gian và không gian đã trở nên khả thi."},
+  {"ko":"발 없는 말이 천 리 간다","vi":"lời nói không chân đi ngàn dặm (tin đồn lan rất nhanh)","roman":"bal eomneun mari cheon ri ganda","note":"Tục ngữ khuyên cẩn thận lời nói. 말 ở đây là “lời nói”.","example":"발 없는 말이 천 리 간다고 하니 말을 조심해야 한다.","exampleVi":"Người ta bảo lời nói không chân đi ngàn dặm, nên phải cẩn thận lời ăn tiếng nói."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㄹ 줄이야","meaning":"Nào ngờ lại..., ai mà ngờ...","explanation":"Diễn tả sự ngạc nhiên, bàng hoàng trước một việc hoàn toàn ngoài dự đoán. Thường đứng cuối câu như lời cảm thán, có thể thêm 누가 알았겠어요?, 꿈에도 몰랐다, 상상도 못 했다. Việc được nói đến là điều đã xảy ra hoặc vừa nhận ra, dù hình thức là -(으)ㄹ. Dùng cả cho việc tốt và việc xấu. Hay đi với 이렇게, 이렇게까지, 설마. Đừng nhầm với -(으)ㄹ 줄 알다/모르다 nói về năng lực (biết/không biết làm).","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 줄이야","sample":"퍼지다 → 퍼질 줄이야, 힘들다 → 힘들 줄이야"},
+    {"condition":"Thân từ có patchim","form":"V/A + 을 줄이야","sample":"많다 → 많을 줄이야, 어렵다 → 어려울 줄이야"},
+    {"condition":"Danh từ","form":"N + 일 줄이야","sample":"거짓말 → 거짓말일 줄이야"}
+   ],"mistakes":[
+    "Dùng định ngữ -는: ❌ 여기서 만나는 줄이야! → ✅ 여기서 만날 줄이야!",
+    "Dùng cho điều đã biết trước: ❌ 예상대로 시험에 떨어질 줄이야. → ✅ 예상대로 시험에 떨어졌다. (mẫu này chỉ dùng cho điều bất ngờ)"
+   ],"examples":[
+    {"ko":"그 뉴스가 가짜일 줄이야!","vi":"Nào ngờ tin đó lại là tin giả!"},
+    {"ko":"무심코 쓴 글이 이렇게 빨리 퍼질 줄이야 누가 알았겠어요?","vi":"Ai mà ngờ bài viết vô tình lại lan nhanh đến thế?"},
+    {"ko":"내 정보까지 유출되었을 줄이야 상상도 못 했다.","vi":"Tôi không thể tưởng tượng là cả thông tin của mình cũng bị rò rỉ."}
+   ]},
+  {"pattern":"V/A-기 마련이다","meaning":"Ắt sẽ..., lẽ thường là...","explanation":"Nói rằng một việc xảy ra là đương nhiên, theo lẽ thường hay kinh nghiệm chung. Mẫu -게 마련이다 đã học ở Cao cấp 5 có nghĩa tương đương và hai dạng thay thế được cho nhau. Chủ ngữ thường là con người nói chung hoặc sự vật chung (사람은, 누구나, 무슨 일이든지), không phải một việc cụ thể xảy ra một lần. Hay đi với -(으)면, 아무리... -아/어도, 시간이 지나면. Không gắn -았/었- trước -기. Giọng điệu thường là khuyên nhủ, an ủi hoặc nêu nhận xét.","rules":[
+    {"condition":"Động từ, tính từ","form":"V/A + 기 마련이다","sample":"밝혀지다 → 밝혀지기 마련이다, 힘들다 → 힘들기 마련이다"},
+    {"condition":"Nối câu","form":"V/A + 기 마련이니까 / 기 마련인데","sample":"실수하다 → 실수하기 마련이니까"}
+   ],"mistakes":[
+    "Dùng cho một việc riêng lẻ: ❌ 민수는 어제 늦게 오기 마련이었다. → ✅ 민수는 어제 늦게 왔다.",
+    "Chia quá khứ trước -기: ❌ 거짓말은 밝혀졌기 마련이다. → ✅ 거짓말은 밝혀지기 마련이다."
+   ],"examples":[
+    {"ko":"거짓은 언젠가 밝혀지기 마련이다.","vi":"Sự dối trá rồi ắt sẽ bị phơi bày."},
+    {"ko":"새로운 기기를 처음 쓸 때는 누구나 서툴기 마련이에요.","vi":"Khi mới dùng thiết bị mới, ai cũng lóng ngóng cả."},
+    {"ko":"자극적인 제목은 사람들의 눈길을 끌기 마련이다.","vi":"Tiêu đề giật gân thì ắt thu hút ánh nhìn của mọi người."}
+   ]},
+  {"pattern":"V-(으)려야 V-(으)ㄹ 수 없다","meaning":"Có muốn... cũng không thể...","explanation":"Nhấn mạnh rằng dù có muốn hay cố gắng làm thì cũng hoàn toàn không thể. Cùng một động từ được lặp lại hai lần. Lưu ý chính tả: -(으)ㄹ래야 rất hay gặp trong lời nói, nhưng dạng chuẩn là -(으)려야 (rút gọn từ -(으)려고 하여야), nên khi viết và đi thi hãy dùng -(으)려야 -(으)ㄹ 수 없다. Các ví dụ và bài tập dưới đây dùng dạng chuẩn. Chỉ dùng với động từ. Cụm rất hay gặp: 떼려야 뗄 수 없는 관계 (quan hệ không thể tách rời).","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ","form":"V + 려야 V + ㄹ 수 없다 (khẩu ngữ: -ㄹ래야)","sample":"떼다 → 떼려야 뗄 수 없다, 만들다 → 만들려야 만들 수 없다"},
+    {"condition":"Thân từ có patchim","form":"V + 으려야 V + 을 수 없다 (khẩu ngữ: -을래야)","sample":"참다 → 참으려야 참을 수 없다, 잊다 → 잊으려야 잊을 수 없다"},
+    {"condition":"Bổ nghĩa cho danh từ","form":"V + (으)려야 V + (으)ㄹ 수 없는 N","sample":"피하다 → 피하려야 피할 수 없는 문제"}
+   ],"mistakes":[
+    "Dùng hai động từ khác nhau: ❌ 잊으려야 기억할 수 없다. → ✅ 잊으려야 잊을 수 없다.",
+    "Thêm ㄹ thừa khi viết: ❌ 뗄려야 뗄 수 없는 관계 → ✅ 떼려야 뗄 수 없는 관계."
+   ],"examples":[
+    {"ko":"스마트폰과 현대인은 떼려야 뗄 수 없는 관계이다.","vi":"Điện thoại thông minh và con người hiện đại có mối quan hệ không thể tách rời."},
+    {"ko":"한번 퍼진 사진은 지우려야 지울 수 없어요.","vi":"Ảnh đã lan ra một lần thì có muốn xóa cũng không xóa được."},
+    {"ko":"출처가 없으니 이 기사는 믿으려야 믿을 수 없다.","vi":"Không có nguồn nên bài báo này có muốn tin cũng không tin được."}
+   ]},
+  {"pattern":"N도 V/A-(으)려니와","meaning":"N đã... rồi, lại còn...; ... đã đành, mà còn...","explanation":"Người nói thừa nhận vế trước rồi thêm vế sau còn quan trọng hay nặng hơn. Đây là cách nói trang trọng, hơi cổ, hay dùng trong bài viết và bài phát biểu. Nghĩa gần với -거니와 vừa học ở bài 12, nhưng -(으)려니와 mang sắc thái người nói phỏng đoán hoặc thừa nhận một cách chủ quan. Danh từ trước thường đi với 도, và vế sau cũng có 도, 또한, 무엇보다. Hai vế cùng chiều; vế sau không dùng câu mệnh lệnh hay rủ rê.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ","form":"N도 V/A + 려니와","sample":"속도도 빠르다 → 속도도 빠르려니와, 힘도 들다 → 힘도 들려니와"},
+    {"condition":"Thân từ có patchim","form":"N도 V/A + 으려니와","sample":"질도 좋다 → 질도 좋으려니와, 양도 많다 → 양도 많으려니와"},
+    {"condition":"Danh từ","form":"N도 N + (이)려니와","sample":"돈도 문제이다 → 돈도 문제려니와"}
+   ],"mistakes":[
+    "Nối hai vế trái chiều: ❌ 화면도 크려니와 너무 무겁다. → ✅ 화면은 크지만 너무 무겁다.",
+    "Vế sau là mệnh lệnh: ❌ 값도 싸려니와 한번 써 보세요. → ✅ 값도 싸니까 한번 써 보세요."
+   ],"examples":[
+    {"ko":"이 기기는 속도도 빠르려니와 사용법도 간단하다.","vi":"Thiết bị này tốc độ đã nhanh, cách dùng lại còn đơn giản."},
+    {"ko":"해킹은 돈도 문제려니와 회사에 대한 믿음까지 무너뜨린다.","vi":"Bị tấn công mạng thì tiền bạc đã đành là vấn đề, nó còn làm sụp đổ cả niềm tin vào công ty."},
+    {"ko":"악성 댓글은 내용도 거짓이려니와 표현도 너무 지나치다.","vi":"Những bình luận ác ý đó nội dung đã sai, cách diễn đạt lại còn quá đáng."}
+   ]}
+ ],
+ "dialogue": {"title":"Bài đăng lan đi trong một đêm","context":"Tại tòa soạn một báo mạng, trưởng ban Han Ji-won và phóng viên Duy họp gấp vì một tin sai đã được chia sẻ.","speakers":{"A":{"name":"Trưởng ban Han Ji-won","nameKo":"한지원","gender":"female"},"B":{"name":"Phóng viên Duy","nameKo":"주이","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"주이 씨, 어제 올린 사진이 작년 사진이라는 제보가 들어왔어요. 확인했어요?","vi":"Duy này, có người báo rằng bức ảnh đăng hôm qua là ảnh năm ngoái. Cậu kiểm tra chưa?"},
+  {"speaker":"B","ko":"네, 사실이었습니다. 정말 죄송합니다. 하룻밤 사이에 이렇게까지 확산될 줄이야 생각도 못 했습니다.","vi":"Vâng, đúng là như vậy ạ. Em thành thật xin lỗi. Em không hề nghĩ chỉ trong một đêm mà nó lại lan rộng đến thế."},
+  {"speaker":"A","ko":"발 없는 말이 천 리 간다고 하잖아요. 자극적인 사진일수록 빨리 퍼지기 마련이에요.","vi":"Người ta vẫn nói lời không chân đi ngàn dặm mà. Ảnh càng giật gân thì càng lan nhanh là lẽ thường."},
+  {"speaker":"B","ko":"바로 삭제했지만 다른 사이트에 퍼진 것은 지우려야 지울 수 없습니다.","vi":"Em đã xóa ngay, nhưng những chỗ đã lan sang trang khác thì có muốn xóa cũng không xóa được."},
+  {"speaker":"A","ko":"사진의 출처는 검증했어요?","vi":"Nguồn của bức ảnh cậu có kiểm chứng không?"},
+  {"speaker":"B","ko":"마감이 급해서 무심코 믿었습니다. 제 잘못입니다.","vi":"Vì gấp hạn nộp nên em đã vô tình tin luôn. Đó là lỗi của em ạ."},
+  {"speaker":"A","ko":"이런 실수는 독자에게도 피해를 주려니와 신문사의 신뢰까지 떨어뜨려요.","vi":"Sai sót thế này đã gây hại cho độc giả, lại còn làm giảm cả uy tín của tòa soạn."},
+  {"speaker":"B","ko":"바로 사과문을 올리고, 잘못된 내용을 바로잡는 기사도 쓰겠습니다.","vi":"Em sẽ đăng lời xin lỗi ngay và viết cả bài đính chính nội dung sai."},
+  {"speaker":"A","ko":"그래요. 속보도 중요하지만 우리 일에서 사실 확인은 떼려야 뗄 수 없는 과정이에요.","vi":"Ừ. Tin nhanh cũng quan trọng, nhưng trong nghề chúng ta, xác minh sự thật là khâu không thể tách rời."},
+  {"speaker":"B","ko":"명심하겠습니다. 앞으로는 출처를 두 번씩 확인하겠습니다.","vi":"Em sẽ ghi nhớ ạ. Từ nay em sẽ kiểm tra nguồn hai lần."}
+ ]},
+ "exercises": [
+  {"id":"s6u13-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"믿었던 친구가 내 사진을 유포한 ___! 정말 큰 충격을 받았다.","sentenceVi":"Nào ngờ người phát tán ảnh của tôi lại chính là người bạn tôi từng tin tưởng! Tôi thật sự bị sốc nặng.","options":["사람일 줄이야","사람이기 마련이야","사람이나 마나야","사람이려던 참이야"],"answer":0,"explanation":"Bàng hoàng trước việc ngoài dự đoán → N일 줄이야."},
+  {"id":"s6u13-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"아무리 교묘하게 숨겨도 거짓은 언젠가 ___.","sentenceVi":"Dù giấu khéo đến đâu, sự dối trá rồi cũng ắt bị phơi bày.","options":["밝혀지는 척한다","밝혀질 뻔했다","밝혀지기 마련이다","밝혀질 리가 없다"],"answer":2,"explanation":"Nói lẽ đương nhiên ở đời, đi với 아무리... -아/어도, 언젠가 → -기 마련이다."},
+  {"id":"s6u13-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이 프로그램은 값도 ___ 보안 기능도 뛰어나 많은 회사가 사용한다.","sentenceVi":"Chương trình này giá đã rẻ, tính năng bảo mật lại còn xuất sắc nên nhiều công ty sử dụng.","options":["싸건마는","싸려니와","싼들","싸기는커녕"],"answer":1,"explanation":"Thêm một ưu điểm cùng chiều, khuôn N도 ... -(으)려니와 → 값도 싸려니와."},
+  {"id":"s6u13-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"떼려야 뗄 수 없는 관계","vi":"quan hệ không thể tách rời"},{"ko":"정보의 홍수","vi":"cơn lũ thông tin"},{"ko":"사생활 침해","vi":"xâm phạm đời tư"},{"ko":"발 없는 말이 천 리 간다","vi":"tin đồn lan rất nhanh"},{"ko":"출처가 분명하지 않다","vi":"không rõ nguồn"}],"explanation":"떼려야 뗄 수 없는 관계 = quan hệ không thể tách rời, 정보의 홍수 = cơn lũ thông tin, 사생활 침해 = xâm phạm đời tư, 발 없는 말이 천 리 간다 = tin đồn lan rất nhanh, 출처가 분명하지 않다 = không rõ nguồn."},
+  {"id":"s6u13-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"우리는 하루에도 수많은 정보를 접하며 정보의 홍수 속에 살고 있다. 정보가 많으면 판단도 쉬워질 것 같지만 현실은 그렇지 않다. 사람은 자신의 생각과 비슷한 정보에 먼저 손이 가기 마련이다. 게다가 인터넷 서비스는 이용자가 좋아할 만한 내용만 골라서 보여 주기도 한다. 이런 환경에서 오래 지내다 보면 자신도 모르게 편향된 시각을 갖게 된다. 그러므로 나와 다른 의견도 일부러 찾아 읽는 노력이 필요하다. 또 글을 읽을 때는 누가, 어떤 근거로 쓴 것인지를 살펴야 한다. 현대인에게 필요한 것은 정보를 많이 모으는 능력이 아니라 제대로 선별하는 능력이다.","passageVi":"Mỗi ngày chúng ta tiếp xúc với vô số thông tin và sống giữa cơn lũ thông tin. Tưởng như nhiều thông tin thì phán đoán cũng dễ hơn, nhưng thực tế không phải vậy. Lẽ thường, con người tìm đến trước những thông tin giống với suy nghĩ của mình. Thêm vào đó, các dịch vụ internet có khi chỉ chọn những nội dung người dùng có thể thích để hiển thị. Sống lâu trong môi trường như vậy, ta sẽ có cái nhìn thiên lệch mà chính mình không hay. Vì thế cần nỗ lực chủ động tìm đọc cả những ý kiến khác mình. Ngoài ra khi đọc một bài viết, phải xem ai viết và viết dựa trên căn cứ nào. Điều con người hiện đại cần không phải là khả năng thu thập thật nhiều thông tin mà là khả năng chọn lọc đúng.","question":"필자가 가장 중요하게 생각하는 능력은 무엇입니까?","options":["정보를 빨리 많이 모으는 능력","자신의 의견을 널리 알리는 능력","인터넷 서비스를 개발하는 능력","정보를 제대로 골라내는 능력"],"answer":3,"explanation":"Câu cuối: điều cần là “제대로 선별하는 능력”, tức khả năng chọn lọc đúng thông tin, không phải thu thập nhiều."},
+  {"id":"s6u13-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"통신 기술의 발달로 우리는 시공간을 초월해 누구와도 이야기할 수 있게 되었다. 그러나 편리함의 뒤편에는 어두운 면도 있다. 익명성을 이용해 남을 공격하는 악성 댓글이 대표적이다. 쓰는 사람은 장난이라고 생각할지 모르지만 당하는 사람에게는 잊으려야 잊을 수 없는 상처가 된다. 한번 퍼진 글은 완전히 지우기도 어렵다. 처벌을 강화하자는 의견도 있지만 법만으로는 문제를 해결할 수 없다. 무엇보다 화면 너머에 나와 같은 사람이 있다는 사실을 기억해야 한다. 얼굴을 보고 할 수 없는 말이라면 글로도 쓰지 않는 것이 옳다.","passageVi":"Nhờ công nghệ truyền thông phát triển, chúng ta có thể trò chuyện với bất kỳ ai, vượt qua thời gian và không gian. Nhưng sau sự tiện lợi cũng có mặt tối. Tiêu biểu là những bình luận ác ý lợi dụng tính ẩn danh để công kích người khác. Người viết có thể nghĩ đó là trò đùa, nhưng với người hứng chịu, đó là vết thương có muốn quên cũng không quên được. Bài viết đã lan ra một lần cũng khó xóa hoàn toàn. Có ý kiến cho rằng nên xử phạt nặng hơn, nhưng chỉ luật pháp thì không giải quyết được vấn đề. Trên hết, phải nhớ rằng phía sau màn hình là một con người giống như mình. Những lời không thể nói trước mặt thì cũng không nên viết ra.","question":"Theo người viết, điều gì quan trọng nhất để giảm bình luận ác ý?","options":["Cấm hoàn toàn việc bình luận trên mạng","Nhớ rằng phía sau màn hình cũng là con người","Bắt mọi người gặp mặt trực tiếp để nói chuyện","Chỉ cần tăng mức xử phạt theo pháp luật"],"answer":1,"explanation":"“무엇보다 화면 너머에 나와 같은 사람이 있다는 사실을 기억해야 한다.” Người viết còn nói chỉ luật pháp thì không giải quyết được."},
+  {"id":"s6u13-e7","type":"listen-choice","skill":"listening","prompt":"Nghe thông báo và cho biết khách hàng được yêu cầu làm gì.","audio":"고객 여러분, 최근 은행 직원이라고 속이고 비밀번호를 묻는 전화가 늘고 있습니다. 저희 은행은 전화로 비밀번호를 묻지 않으니 절대 알려 주지 마십시오.","voice":"female","options":["Không cho biết mật khẩu qua điện thoại","Đến ngân hàng để đổi thẻ mới","Gọi lại cho nhân viên để xác nhận mật khẩu","Cài chương trình bảo mật của ngân hàng"],"answer":0,"explanation":"“전화로 비밀번호를 묻지 않으니 절대 알려 주지 마십시오” = ngân hàng không hỏi mật khẩu qua điện thoại, tuyệt đối đừng cho biết."},
+  {"id":"s6u13-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và chọn ý đúng với lời người nói.","audio":"부모님은 식당에서 화면으로 주문하는 것을 어려워하십니다. 이런 정보 격차를 줄이려면 어르신들을 위한 교육도 필요하고 기계도 더 쉽게 만들어야 합니다.","voice":"male","options":["Bố mẹ người nói rất thích gọi món qua màn hình.","Nhà hàng nên bỏ hết máy móc.","Cần dạy người lớn tuổi và làm máy dễ dùng hơn.","Người trẻ cũng không biết gọi món qua màn hình."],"answer":2,"explanation":"“어르신들을 위한 교육도 필요하고 기계도 더 쉽게 만들어야 합니다” = vừa cần dạy người lớn tuổi, vừa phải làm máy dễ dùng hơn."},
+  {"id":"s6u13-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"그날의 충격은 잊으려야 잊을 수 없습니다.","voice":"female","words":["그날의","충격은","잊으려야","잊을","수","없습니다."],"translation":"Cú sốc ngày hôm đó, có muốn quên tôi cũng không thể quên.","explanation":"잊다 → 잊으려야 잊을 수 없다: lặp lại cùng một động từ, dạng chuẩn là -(으)려야."},
+  {"id":"s6u13-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"무심코 쓴 글이 이렇게 큰 문제가 될 줄이야!","voice":"male","words":["무심코","쓴","글이","이렇게","큰","문제가","될","줄이야!"],"translation":"Nào ngờ bài viết vô tình lại thành vấn đề lớn thế này!","explanation":"되다 → 될 줄이야: cảm thán trước việc ngoài dự đoán."}
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "vocab": [
+  {"ko":"주거 환경","vi":"môi trường sống, điều kiện nơi ở","roman":"jugeo hwangyeong","note":"주거 = trú cư (cư trú), 환경 = hoàn cảnh (môi trường).","example":"공원이 생긴 뒤로 주거 환경이 훨씬 좋아졌다.","exampleVi":"Từ khi có công viên, môi trường sống tốt lên hẳn."},
+  {"ko":"단독 주택","vi":"nhà riêng, nhà biệt lập","roman":"dandok jutaek","note":"단독 = đơn độc, 주택 = trú trạch (nhà ở).","example":"마당이 있는 단독 주택에서 살아 보고 싶다.","exampleVi":"Tôi muốn thử sống trong nhà riêng có sân."},
+  {"ko":"고층 아파트","vi":"chung cư cao tầng","roman":"gocheung apateu","note":"고층 = cao tầng.","example":"논과 밭이 있던 자리에 고층 아파트가 들어섰다.","exampleVi":"Chung cư cao tầng đã mọc lên ở nơi từng là ruộng đồng."},
+  {"ko":"층간 소음","vi":"tiếng ồn giữa các tầng","roman":"cheunggan soeum","note":"층간 = giữa các tầng (tầng gian).","example":"층간 소음 문제로 이웃끼리 다투는 일이 많다.","exampleVi":"Hàng xóm hay cãi nhau vì tiếng ồn giữa các tầng."},
+  {"ko":"재개발","vi":"tái phát triển, giải tỏa xây mới khu cũ","roman":"jaegaebal","note":"재 = tái, 개발 = khai phát (phát triển).","example":"우리 동네는 내년부터 재개발을 시작한다.","exampleVi":"Khu tôi ở sẽ bắt đầu tái phát triển từ năm sau."},
+  {"ko":"전세","vi":"thuê nhà kiểu đặt cọc khoản lớn, không trả tiền hằng tháng","roman":"jeonse","note":"Hình thức thuê đặc trưng của Hàn Quốc; hết hạn thì nhận lại tiền cọc. So sánh: 월세 (trả hằng tháng).","example":"신혼부부는 월세 대신 전세로 집을 얻었다.","exampleVi":"Đôi vợ chồng mới cưới thuê nhà kiểu đặt cọc thay vì trả tiền hằng tháng."},
+  {"ko":"입주하다","vi":"dọn vào ở (nhà mới, chung cư)","roman":"ipjuhada","note":"입주 = nhập trú; phát âm [입쭈하다].","example":"새 아파트에 입주하는 날 떡을 돌렸다.","exampleVi":"Hôm dọn vào chung cư mới, chúng tôi đem bánh tteok biếu hàng xóm."},
+  {"ko":"이웃사촌","vi":"hàng xóm thân như anh em họ (bà con xa không bằng láng giềng gần)","roman":"iutsachon","note":"이웃 = hàng xóm, 사촌 = anh chị em họ.","example":"이웃사촌이라고 옆집 아주머니가 아플 때 많이 도와주셨다.","exampleVi":"Đúng là láng giềng gần như ruột thịt, cô nhà bên đã giúp tôi rất nhiều khi tôi ốm."},
+  {"ko":"편의 시설","vi":"tiện ích, cơ sở tiện nghi","roman":"pyeonui siseol","note":"편의 = tiện nghi.","example":"아파트 단지 안에 편의 시설이 잘 갖추어져 있다.","exampleVi":"Trong khu chung cư có đầy đủ tiện ích."},
+  {"ko":"난방","vi":"sưởi ấm","roman":"nanbang","note":"난방 = noãn phòng. Trái nghĩa: 냉방 (làm mát).","example":"온돌은 한국의 전통적인 난방 방식이다.","exampleVi":"Ondol là phương thức sưởi ấm truyền thống của Hàn Quốc."},
+  {"ko":"임대","vi":"sự cho thuê","roman":"imdae","note":"Hay gặp: 임대 아파트, 임대하다.","example":"이 건물 1층에는 ‘임대’라고 쓴 종이가 붙어 있다.","exampleVi":"Ở tầng một tòa nhà này có dán tờ giấy ghi “cho thuê”."},
+  {"ko":"도시화","vi":"đô thị hóa","roman":"dosihwa","note":"도시화 = đô thị hóa.","example":"빠른 도시화로 농촌의 모습도 달라졌다.","exampleVi":"Đô thị hóa nhanh khiến diện mạo nông thôn cũng thay đổi."},
+  {"ko":"핵가족","vi":"gia đình hạt nhân","roman":"haekgajok","note":"핵 = hạch (hạt nhân), 가족 = gia tộc; phát âm [핵까족].","example":"핵가족이 늘면서 작은 집을 찾는 사람도 많아졌다.","exampleVi":"Gia đình hạt nhân tăng lên thì người tìm nhà nhỏ cũng nhiều hơn."},
+  {"ko":"공동체","vi":"cộng đồng","roman":"gongdongche","note":"공동 = cộng đồng, 체 = thể.","example":"예전의 농촌은 서로 돕는 공동체였다.","exampleVi":"Nông thôn ngày trước là một cộng đồng giúp đỡ lẫn nhau."},
+  {"ko":"사생활","vi":"đời tư, đời sống riêng tư","roman":"sasaenghwal","note":"사 = tư, 생활 = sinh hoạt.","example":"아파트는 사생활을 보호하기에 좋다고 생각하는 사람이 많다.","exampleVi":"Nhiều người cho rằng chung cư phù hợp để giữ sự riêng tư."},
+  {"ko":"삭막하다","vi":"lạnh lẽo, khô khan, thiếu tình người","roman":"sangmakada","note":"Phát âm [상마카다].","example":"나무 한 그루 없는 거리가 삭막해 보인다.","exampleVi":"Con phố không một bóng cây trông thật lạnh lẽo."},
+  {"ko":"아늑하다","vi":"ấm cúng","roman":"aneukada","note":"Phát âm [아느카다].","example":"할머니 댁은 작지만 아늑해서 마음이 편하다.","exampleVi":"Nhà bà nhỏ nhưng ấm cúng nên tôi thấy dễ chịu."},
+  {"ko":"철거하다","vi":"tháo dỡ, phá dỡ (công trình)","roman":"cheolgeohada","note":"철거 = triệt khứ.","example":"오래된 건물을 철거하고 공원을 만들기로 했다.","exampleVi":"Người ta quyết định dỡ tòa nhà cũ để làm công viên."},
+  {"ko":"밀집하다","vi":"tập trung dày đặc","roman":"miljipada","note":"밀집 = mật tập; phát âm [밀찌파다].","example":"이 지역에는 원룸이 밀집해 있다.","exampleVi":"Khu vực này tập trung dày đặc phòng trọ một phòng."},
+  {"ko":"내 집 마련","vi":"việc sắm được nhà riêng của mình","roman":"nae jim maryeon","note":"마련 = chuẩn bị, lo liệu; 집 마련 đọc liền là [짐마련].","example":"내 집 마련을 위해 매달 저축을 하고 있다.","exampleVi":"Tôi tiết kiệm hằng tháng để mua được nhà riêng."}
+ ],
+ "grammar": [
+  {"pattern":"N(이)라도","meaning":"Dù chỉ là..., ít ra là...; bất kể... cũng","explanation":"Bạn đã gặp mẫu này ở Trung cấp 3 với nghĩa chọn phương án tạm được khi không có thứ tốt nhất. Ở bậc cao cấp, hãy chú ý ba điểm. Một là nó gắn được sau tiểu từ khác: 에라도, 에서라도, 부터라도 (부터라도: ít ra là từ... trở đi). Hai là đi với lượng nhỏ như 조금, 한 번, 하루 để nhấn “dù chỉ một chút”. Ba là đi với từ nghi vấn 누구, 언제, 어디 thành nghĩa “bất kỳ ai, lúc nào, đâu cũng”. Vế sau thường là đề nghị, mong muốn, khuyên bảo hay khả năng; không kể một việc đã xong trong quá khứ. So với N(이)나, N(이)라도 nghe thiết tha, khiêm nhường hơn.","rules":[
+    {"condition":"Danh từ không có patchim","form":"N + 라도","sample":"커피 → 커피라도, 하루 → 하루라도"},
+    {"condition":"Danh từ có patchim","form":"N + 이라도","sample":"방 → 방이라도, 조금 → 조금이라도"},
+    {"condition":"Sau tiểu từ khác","form":"N + 에/에서/부터 + 라도","sample":"지금부터 → 지금부터라도, 꿈에서 → 꿈에서라도"},
+    {"condition":"Từ nghi vấn","form":"누구/언제/어디 + (이)라도","sample":"누구 → 누구라도, 언제 → 언제라도"}
+   ],"mistakes":[
+    "Dùng cho việc đã xảy ra: ❌ 어제 친구하고 커피라도 마셨어요. → ✅ 어제 친구하고 커피를 마셨어요. / 우리 커피라도 마실까요?",
+    "Dùng cho lựa chọn tốt nhất: ❌ 제일 좋아하는 불고기라도 먹을래요. → ✅ 제일 좋아하는 불고기를 먹을래요."
+   ],"examples":[
+    {"ko":"넓은 마당은 없지만 베란다에서라도 꽃을 키우고 싶다.","vi":"Không có sân rộng nhưng tôi vẫn muốn trồng hoa, dù chỉ ở ban công."},
+    {"ko":"바쁘더라도 이웃에게 인사라도 하고 지냅시다.","vi":"Dù bận, ít ra ta cũng nên chào hỏi hàng xóm."},
+    {"ko":"지금부터라도 저축을 시작하면 늦지 않아요.","vi":"Bắt đầu tiết kiệm dù là từ bây giờ cũng chưa muộn."}
+   ]},
+  {"pattern":"V-는 통에","meaning":"Vì cảnh... (ồn ào, rối ren) mà...","explanation":"Nêu nguyên nhân là một tình huống ồn ào, hỗn loạn, ngoài tầm kiểm soát khiến vế sau có kết quả không hay. 통 ở đây gợi hình ảnh “giữa lúc rối ren”. So với -는 바람에 (đã học, nguyên nhân bất ngờ một lần), -는 통에 hợp với tình huống kéo dài hoặc lặp đi lặp lại gây phiền như tiếng khóc, tiếng cãi nhau, chen lấn. Chỉ gắn với động từ ở dạng -는 dù việc đã qua; vế sau thường chia quá khứ và không dùng mệnh lệnh, rủ rê. Cũng gặp sau một vài danh từ chỉ sự hỗn loạn: 전쟁 통에 (giữa lúc chiến tranh).","rules":[
+    {"condition":"Động từ có hay không có patchim","form":"V + 는 통에","sample":"뛰다 → 뛰는 통에, 짖다 → 짖는 통에"},
+    {"condition":"Động từ patchim ㄹ (bỏ ㄹ)","form":"V + 는 통에","sample":"울다 → 우는 통에, 떠들다 → 떠드는 통에"},
+    {"condition":"Danh từ chỉ sự hỗn loạn","form":"N + 통에","sample":"전쟁 → 전쟁 통에, 난리 → 난리 통에"}
+   ],"mistakes":[
+    "Dùng cho kết quả tốt: ❌ 친구가 도와주는 통에 이사를 빨리 끝냈다. → ✅ 친구가 도와준 덕분에 이사를 빨리 끝냈다.",
+    "Dùng định ngữ quá khứ: ❌ 아기가 운 통에 잠을 못 잤다. → ✅ 아기가 우는 통에 잠을 못 잤다.",
+    "Vế sau là mệnh lệnh: ❌ 밖에서 떠드는 통에 창문을 닫으세요. → ✅ 밖에서 떠드니까 창문을 닫으세요."
+   ],"examples":[
+    {"ko":"위층 아이들이 밤늦게까지 뛰는 통에 한숨도 못 잤어요.","vi":"Vì bọn trẻ tầng trên chạy nhảy đến tận khuya mà tôi không chợp mắt được tí nào."},
+    {"ko":"옆 건물을 철거하는 통에 하루 종일 시끄러웠다.","vi":"Vì họ phá dỡ tòa nhà bên cạnh mà cả ngày ầm ĩ."},
+    {"ko":"사람들이 서로 먼저 타려고 미는 통에 넘어질 뻔했다.","vi":"Vì mọi người xô đẩy giành lên trước mà tôi suýt ngã."}
+   ]},
+  {"pattern":"V/A-기에","meaning":"Vì..., thấy... nên...","explanation":"Nêu lý do, căn cứ khiến người nói hành động hoặc phán đoán như ở vế sau. Đây là dạng thiên về văn viết, trang trọng và có chiều sâu hơn -아/어서. Vế trước thường là tình huống khách quan người nói nhận thấy; vế sau thường là việc người nói đã làm hoặc một nhận định. Không dùng mệnh lệnh hay rủ rê ở vế sau (khi đó dùng -(으)니까). Còn dùng với từ nghi vấn để hỏi nguyên do: 무슨 일이 있기에 ...? (có chuyện gì mà...). Khác với -기에 좋다/편하다, trong đó 기에 là danh từ hóa “để làm việc gì”.","rules":[
+    {"condition":"Động từ, tính từ, hiện tại","form":"V/A + 기에","sample":"조용하다 → 조용하기에, 좋다 → 좋기에"},
+    {"condition":"Quá khứ","form":"V/A + 았/었기에","sample":"노력하다 → 노력했기에, 늦다 → 늦었기에"},
+    {"condition":"Danh từ","form":"N + (이)기에","sample":"이웃 → 이웃이기에, 문제 → 문제이기에"}
+   ],"mistakes":[
+    "Vế sau là mệnh lệnh: ❌ 날씨가 춥기에 난방을 켜세요. → ✅ 날씨가 추우니까 난방을 켜세요.",
+    "Gắn định ngữ: ❌ 동네가 조용한기에 이사했다. → ✅ 동네가 조용하기에 이사했다."
+   ],"examples":[
+    {"ko":"집이 아늑하고 햇빛이 잘 들기에 바로 계약했다.","vi":"Thấy nhà ấm cúng, đón nắng tốt nên tôi ký hợp đồng ngay."},
+    {"ko":"오랫동안 저축했기에 내 집 마련의 꿈을 이룰 수 있었다.","vi":"Vì đã tiết kiệm suốt thời gian dài nên tôi mới thực hiện được giấc mơ có nhà riêng."},
+    {"ko":"무슨 일이 있기에 밖이 이렇게 시끄러워요?","vi":"Có chuyện gì mà bên ngoài ồn ào thế?"}
+   ]}
+ ],
+ "dialogue": {"title":"Đôi mắt thâm quầng","context":"Giờ nghỉ trưa ở công ty, anh Cường kể với chị Min-ji về chuyện nhà cửa.","speakers":{"A":{"name":"Chị Min-ji","nameKo":"민지","gender":"female"},"B":{"name":"Anh Cường","nameKo":"끄엉","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"끄엉 씨, 많이 피곤해 보여요. 무슨 일이 있기에 얼굴이 그래요?","vi":"Anh Cường, trông anh mệt lắm. Có chuyện gì mà mặt mũi thế kia?"},
+  {"speaker":"B","ko":"위층 아이들이 밤마다 뛰는 통에 며칠째 잠을 제대로 못 잤어요.","vi":"Bọn trẻ tầng trên đêm nào cũng chạy nhảy làm tôi mấy hôm nay không ngủ được tử tế."},
+  {"speaker":"A","ko":"층간 소음 때문에 고생하시는군요. 메모라도 써서 붙여 보는 게 어때요?","vi":"Hóa ra anh khổ vì tiếng ồn giữa các tầng. Hay anh thử dán ít ra là một mẩu giấy nhắn xem?"},
+  {"speaker":"B","ko":"벌써 해 봤어요. 그래도 효과가 없기에 조용한 동네로 이사할까 생각하고 있어요.","vi":"Tôi làm rồi. Nhưng thấy không hiệu quả nên tôi đang nghĩ hay là chuyển đến khu yên tĩnh."},
+  {"speaker":"A","ko":"아파트 말고 단독 주택은 어때요? 우리 부모님은 작은 마당이 있는 집에서 사시는데 정말 아늑해요.","vi":"Không ở chung cư mà ở nhà riêng thì sao? Bố mẹ tôi sống ở căn nhà có sân nhỏ, ấm cúng lắm."},
+  {"speaker":"B","ko":"저도 마당이 있는 집이 꿈이에요. 그런데 편의 시설이 부족하고 난방비가 많이 들지 않아요?","vi":"Tôi cũng mơ có nhà có sân. Nhưng chẳng phải là thiếu tiện ích và tốn tiền sưởi sao?"},
+  {"speaker":"A","ko":"좀 불편하기는 해요. 하지만 이웃끼리 서로 알고 지내서 삭막하지 않아요. 진짜 이웃사촌이죠.","vi":"Đúng là hơi bất tiện. Nhưng hàng xóm quen biết nhau nên không lạnh lẽo. Đúng là láng giềng như ruột thịt."},
+  {"speaker":"B","ko":"부럽네요. 저는 지금 사는 아파트에 입주한 지 2년이 됐는데 옆집 사람 이름도 몰라요.","vi":"Ghen tị quá. Tôi dọn vào chung cư bây giờ đã hai năm mà tên người nhà bên còn không biết."},
+  {"speaker":"A","ko":"이사하기 전에 먼저 위층에 과일이라도 들고 가서 이야기해 보세요. 얼굴을 알면 서로 조심하게 되거든요.","vi":"Trước khi chuyển nhà, anh thử mang ít hoa quả lên tầng trên nói chuyện xem. Biết mặt nhau rồi người ta sẽ giữ ý hơn đấy."},
+  {"speaker":"B","ko":"좋은 생각이에요. 오늘 저녁에라도 당장 가 봐야겠어요.","vi":"Ý hay đấy. Chắc tôi phải sang nói chuyện ngay, trong tối nay luôn."}
+ ]},
+ "exercises": [
+  {"id":"s5u9-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"위층 아이들이 밤새 ___ 한숨도 못 잤다.","sentenceVi":"Vì bọn trẻ tầng trên chạy nhảy suốt đêm mà tôi không chợp mắt được tí nào.","options":["뛰기 위해서","뛰든지","뛰는 통에","뛰려고"],"answer":2,"explanation":"Tình huống ồn ào gây kết quả xấu → V-는 통에: 뛰는 통에."},
+  {"id":"s5u9-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"교통이 편리하고 공원도 ___ 이 동네로 이사했다.","sentenceVi":"Vì giao thông thuận tiện và công viên cũng gần nên tôi đã chuyển đến khu này.","options":["가깝기에","가깝더라도","가깝도록","가깝거나"],"answer":0,"explanation":"Lý do, căn cứ của quyết định ở vế sau, văn viết → -기에: 가깝다 → 가깝기에."},
+  {"id":"s5u9-e3","type":"fill","skill":"reading","prompt":"Chọn từ thích hợp để điền vào chỗ trống.","sentence":"큰 집은 살 수 없지만 작은 ___ 하나 있으면 좋겠다.","sentenceVi":"Không mua được nhà lớn, nhưng giá mà có lấy một căn phòng, dù là nhỏ.","options":["방마다","방이라도","방보다","방처럼"],"answer":1,"explanation":"Không có thứ tốt nhất thì chọn phương án tạm được → N(이)라도: 방이라도."},
+  {"id":"s5u9-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với lời giải thích.","pairs":[{"ko":"이웃사촌","vi":"hàng xóm thân thiết như người nhà"},{"ko":"전세","vi":"thuê nhà bằng khoản cọc lớn, không trả hằng tháng"},{"ko":"층간 소음","vi":"tiếng ồn từ tầng trên hoặc tầng dưới"},{"ko":"재개발","vi":"phá khu cũ để xây dựng lại"},{"ko":"핵가족","vi":"gia đình chỉ có bố mẹ và con cái"}],"explanation":"이웃사촌 = láng giềng thân như ruột thịt, 전세 = thuê kiểu đặt cọc, 층간 소음 = tiếng ồn giữa các tầng, 재개발 = tái phát triển, 핵가족 = gia đình hạt nhân."},
+  {"id":"s5u9-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"지난 수십 년 동안 한국인의 주거 환경은 크게 변했다. 예전에는 여러 세대가 마당이 있는 집에서 함께 살았다. 그러나 도시화와 함께 핵가족이 늘어나면서 좁은 땅에 많은 사람이 살 수 있는 고층 아파트가 빠르게 늘었다. 아파트는 편리하고 사생활을 보호하기에 좋다. 반면에 이웃과 이야기를 나눌 기회는 줄어들었다. 그래도 변하지 않은 것이 있다. 바닥을 따뜻하게 하는 온돌 방식은 현대식 아파트에도 그대로 남아 있다. 신발을 벗고 따뜻한 바닥에 앉는 습관이 있기에 한국인은 바닥 난방을 포기하지 않았다.","passageVi":"Trong mấy chục năm qua, môi trường sống của người Hàn đã thay đổi lớn. Ngày trước nhiều thế hệ cùng sống trong ngôi nhà có sân. Nhưng cùng với đô thị hóa, gia đình hạt nhân tăng lên, chung cư cao tầng cho phép nhiều người sống trên mảnh đất hẹp đã tăng nhanh. Chung cư tiện lợi và tốt cho việc giữ sự riêng tư. Trái lại, cơ hội trò chuyện với hàng xóm giảm đi. Dù vậy vẫn có điều không đổi. Kiểu ondol làm ấm sàn nhà vẫn còn nguyên trong các chung cư hiện đại. Vì có thói quen cởi giày và ngồi trên sàn ấm nên người Hàn đã không từ bỏ việc sưởi sàn.","question":"이 글에서 변하지 않았다고 한 것은 무엇입니까?","options":["여러 세대가 함께 사는 가족의 모습","이웃과 자주 이야기를 나누는 생활","마당이 있는 집을 짓는 전통","바닥을 따뜻하게 하는 난방 방식"],"answer":3,"explanation":"“바닥을 따뜻하게 하는 온돌 방식은 현대식 아파트에도 그대로 남아 있다.” Ba điều kia đều đã thay đổi."},
+  {"id":"s5u9-e6","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"얼마 전까지 우리 아파트 주민들은 서로 얼굴도 몰랐다. 아이들이 뛰는 소리며 개가 짖는 소리며 불만만 점점 쌓여 갔다. 어느 날 한 주민이 1층에 작은 게시판을 만들었다. 처음에는 조용히 해 달라는 글이 많았다. 그런데 한 아이가 “시끄럽게 해서 죄송합니다. 오늘부터라도 조심할게요.”라는 편지를 붙였다. 그 편지를 본 주민들이 하나둘 따뜻한 답장을 쓰기 시작했다. 지금은 한 달에 한 번 주민들이 모여 음식을 나누어 먹는다. 삭막하던 아파트가 작은 공동체로 바뀐 것이다.","passageVi":"Cho đến cách đây không lâu, cư dân chung cư tôi còn không biết mặt nhau. Nào tiếng trẻ con chạy nhảy, nào tiếng chó sủa, chỉ có bất mãn là ngày một chất chồng. Một hôm, một cư dân làm một bảng tin nhỏ ở tầng một. Lúc đầu có nhiều mẩu giấy yêu cầu giữ yên lặng. Thế rồi một đứa trẻ dán lá thư: “Cháu xin lỗi vì đã làm ồn. Cháu sẽ ý tứ hơn, dù chỉ là từ hôm nay ạ.” Cư dân đọc thư lần lượt bắt đầu viết lời hồi đáp ấm áp. Giờ đây mỗi tháng một lần cư dân tụ họp, cùng chia sẻ đồ ăn. Khu chung cư từng lạnh lẽo đã trở thành một cộng đồng nhỏ.","question":"아파트 분위기가 바뀌기 시작한 계기는 무엇입니까?","options":["시끄러운 주민이 이사를 간 것","한 아이가 사과 편지를 붙인 것","아파트를 철거하고 새로 지은 것","주민들이 개를 키우지 않기로 한 것"],"answer":1,"explanation":"Sau khi đọc lá thư xin lỗi của đứa trẻ, cư dân “하나둘 따뜻한 답장을 쓰기 시작했다”, từ đó không khí thay đổi."},
+  {"id":"s5u9-e7","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết vì sao người nói chọn căn nhà này.","audio":"처음에는 새 아파트를 알아봤는데 값이 너무 비쌌어요. 그런데 이 집은 오래됐지만 조용하고 햇빛이 잘 들기에 보자마자 계약했습니다.","voice":"male","options":["Vì nhà mới xây xong","Vì có nhiều tiện ích","Vì ở gần công ty","Vì yên tĩnh và nhiều nắng"],"answer":3,"explanation":"“조용하고 햇빛이 잘 들기에 보자마자 계약했습니다.” Nhà này cũ (오래됐지만), không phải nhà mới."},
+  {"id":"s5u9-e8","type":"listen-choice","skill":"listening","prompt":"Nghe và cho biết chuyện gì đã xảy ra với người nói.","audio":"옆 건물을 철거하는 통에 아침부터 너무 시끄러웠어요. 집에서는 도저히 일을 할 수 없어서 결국 가까운 카페에 가서 회의 자료를 만들었어요.","voice":"female","options":["Cô ấy phải ra quán cà phê làm việc.","Cô ấy phải chuyển nhà.","Cô ấy không làm được tài liệu họp.","Cô ấy đến công ty họp từ sáng."],"answer":0,"explanation":"Vì họ phá dỡ tòa nhà bên cạnh quá ồn nên “결국 가까운 카페에 가서 회의 자료를 만들었어요”."},
+  {"id":"s5u9-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"아무리 바빠도 이웃에게 인사라도 하고 지냅시다.","voice":"female","words":["아무리","바빠도","이웃에게","인사라도","하고","지냅시다."],"translation":"Dù bận đến đâu, ít ra ta cũng nên chào hỏi hàng xóm.","explanation":"인사라도 = ít ra là lời chào; câu kết bằng lời rủ rê 지냅시다."},
+  {"id":"s5u9-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"무슨 일이 있기에 밖이 이렇게 시끄러워요?","voice":"male","words":["무슨","일이","있기에","밖이","이렇게","시끄러워요?"],"translation":"Có chuyện gì mà bên ngoài ồn ào thế?","explanation":"무슨 ... -기에 + câu hỏi: hỏi nguyên do của điều đang thấy."}
+ ]
+}

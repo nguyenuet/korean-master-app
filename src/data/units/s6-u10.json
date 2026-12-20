@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {"ko":"건국하다","vi":"lập quốc, dựng nước","roman":"geongukada","note":"건국 = kiến quốc; phát âm [건구카다].","example":"이성계는 1392년에 조선을 건국했다.","exampleVi":"Lee Seong-gye lập ra nhà Joseon năm 1392."},
+  {"ko":"왕조","vi":"vương triều, triều đại","roman":"wangjo","note":"왕조 = vương triều.","example":"조선 왕조는 500년 넘게 이어졌다.","exampleVi":"Vương triều Joseon kéo dài hơn 500 năm."},
+  {"ko":"삼국 시대","vi":"thời Tam Quốc (Goguryeo, Baekje, Silla)","roman":"samguk sidae","note":"삼국 시대 = Tam Quốc thời đại. Khác với thời Tam Quốc của Trung Quốc.","example":"삼국 시대에는 고구려, 백제, 신라가 서로 경쟁했다.","exampleVi":"Thời Tam Quốc, Goguryeo, Baekje và Silla cạnh tranh với nhau."},
+  {"ko":"왕위","vi":"ngôi vua, vương vị","roman":"wangwi","note":"왕위 = vương vị. Hay gặp: 왕위에 오르다 (lên ngôi), 왕위를 물려주다 (truyền ngôi).","example":"세종은 스물두 살에 왕위에 올랐다.","exampleVi":"Sejong lên ngôi vua năm hai mươi hai tuổi."},
+  {"ko":"유적","vi":"di tích","roman":"yujeok","note":"유적 = di tích (nơi chốn, công trình).","example":"경주는 도시 곳곳에 유적이 남아 있다.","exampleVi":"Ở Gyeongju, khắp thành phố đều còn di tích."},
+  {"ko":"사료","vi":"sử liệu, tư liệu lịch sử","roman":"saryo","note":"사료 = sử liệu.","example":"역사학자는 사료를 바탕으로 과거를 연구한다.","exampleVi":"Nhà sử học nghiên cứu quá khứ dựa trên sử liệu."},
+  {"ko":"멸망하다","vi":"diệt vong, sụp đổ","roman":"myeolmanghada","note":"멸망 = diệt vong. Trái nghĩa: 건국하다.","example":"백제는 660년에 멸망했다.","exampleVi":"Baekje sụp đổ năm 660."},
+  {"ko":"침략","vi":"sự xâm lược","roman":"chimnyak","note":"침략 = xâm lược; phát âm [침냑].","example":"고려는 여러 차례 몽골의 침략을 받았다.","exampleVi":"Goryeo nhiều lần bị Mông Cổ xâm lược."},
+  {"ko":"의병","vi":"nghĩa quân, nghĩa binh","roman":"uibyeong","note":"의병 = nghĩa binh, quân do dân tự đứng lên.","example":"임진왜란 때 전국에서 의병이 일어났다.","exampleVi":"Thời chiến tranh Nhâm Thìn (1592), nghĩa quân nổi dậy khắp cả nước."},
+  {"ko":"개혁","vi":"cải cách","roman":"gaehyeok","note":"개혁 = cải cách.","example":"젊은 관리들은 정치 개혁을 주장했다.","exampleVi":"Các quan lại trẻ chủ trương cải cách chính trị."},
+  {"ko":"신분 제도","vi":"chế độ đẳng cấp, thân phận","roman":"sinbun jedo","note":"신분 = thân phận, 제도 = chế độ.","example":"조선의 신분 제도에서 양반은 높은 신분에 속했다.","exampleVi":"Trong chế độ đẳng cấp của Joseon, yangban thuộc tầng lớp trên."},
+  {"ko":"통치하다","vi":"trị vì, cai trị","roman":"tongchihada","note":"통치 = thống trị, trong tiếng Hàn sắc thái trung tính.","example":"그 왕은 30년 넘게 나라를 통치했다.","exampleVi":"Vị vua ấy trị vì đất nước hơn 30 năm."},
+  {"ko":"반포하다","vi":"ban bố, công bố rộng rãi","roman":"banpohada","note":"반포 = ban bố.","example":"새 글자는 1446년에 백성들에게 반포되었다.","exampleVi":"Chữ viết mới được ban bố cho dân chúng năm 1446."},
+  {"ko":"백성","vi":"bách tính, dân chúng (thời xưa)","roman":"baekseong","note":"백성 = bách tính; phát âm [백썽]. Nay dùng 국민.","example":"왕은 백성의 어려움을 살펴야 했다.","exampleVi":"Nhà vua phải quan tâm tới nỗi khó khăn của bách tính."},
+  {"ko":"기록물","vi":"tư liệu ghi chép, tài liệu lưu trữ","roman":"girongmul","note":"기록 = ký lục, 물 = vật; phát âm [기롱물].","example":"실록은 조선의 역사를 보여 주는 귀중한 기록물이다.","exampleVi":"Thực lục là tư liệu quý cho thấy lịch sử Joseon."},
+  {"ko":"식민지","vi":"thuộc địa","roman":"singminji","note":"식민지 = thực dân địa; phát âm [싱민지].","example":"아시아의 많은 나라가 식민지 시대를 겪었다.","exampleVi":"Nhiều nước châu Á đã trải qua thời kỳ thuộc địa."},
+  {"ko":"독립운동","vi":"phong trào độc lập","roman":"dongnibundong","note":"독립운동 = độc lập vận động; phát âm [동니분동].","example":"그의 할아버지는 독립운동에 평생을 바쳤다.","exampleVi":"Ông của anh ấy đã hiến dâng cả đời cho phong trào độc lập."},
+  {"ko":"광복","vi":"sự giải phóng, giành lại chủ quyền","roman":"gwangbok","note":"광복 = quang phục. 광복절 = ngày 15 tháng 8.","example":"한국은 1945년 8월 15일에 광복을 맞았다.","exampleVi":"Hàn Quốc được giải phóng ngày 15 tháng 8 năm 1945."},
+  {"ko":"항쟁","vi":"cuộc kháng chiến, đấu tranh chống lại","roman":"hangjaeng","note":"항쟁 = kháng tranh.","example":"백성들은 침략에 맞서 오랫동안 항쟁을 벌였다.","exampleVi":"Dân chúng đã kháng chiến lâu dài chống lại quân xâm lược."},
+  {"ko":"왜곡하다","vi":"bóp méo, xuyên tạc","roman":"waegokada","note":"왜곡 = oai khúc; phát âm [왜고카다].","example":"역사적 사실을 왜곡해서는 안 된다.","exampleVi":"Không được bóp méo sự thật lịch sử."}
+ ],
+ "grammar": [
+  {"pattern":"V-(으)랴 V-(으)랴","meaning":"Nào phải... nào phải... (bận túi bụi)","explanation":"Liệt kê hai việc trở lên mà cùng một người phải xoay xở trong cùng một khoảng thời gian, nên rất bận rộn. Vế sau gần như cố định: 바쁘다, 정신이 없다, 쉴 틈이 없다, 고생하다. Hai động từ phải cùng chủ ngữ và đều là việc phải lo, không phải việc giải trí thong thả. Trước -(으)랴 không có -았/었-; thì được chia ở cuối câu (바빴다, 정신이 없었다). Câu không kết thúc bằng mệnh lệnh hay rủ rê. So với -(으)면서 chỉ nói hai việc đồng thời, mẫu này nhấn vào sự vất vả vì nhiều việc dồn lại.","rules":[
+    {"condition":"Động từ không có patchim hoặc có patchim ㄹ (giữ ㄹ)","form":"V + 랴","sample":"일하다 → 일하랴, 만들다 → 만들랴"},
+    {"condition":"Động từ có patchim khác","form":"V + 으랴","sample":"찾다 → 찾으랴, 읽다 → 읽으랴"},
+    {"condition":"Bất quy tắc ㄷ, ㅂ","form":"ㄷ → ㄹ + 으랴, ㅂ → 우랴","sample":"듣다 → 들으랴, 돕다 → 도우랴"}
+   ],"mistakes":[
+    "Dùng cho việc thong thả: ❌ 음악을 들으랴 커피를 마시랴 편안했다. → ✅ 음악을 들으면서 커피를 마시니 편안했다.",
+    "Thêm quá khứ trước -랴: ❌ 일했으랴 공부했으랴 바빴다. → ✅ 일하랴 공부하랴 바빴다."
+   ],"examples":[
+    {"ko":"낮에는 일하랴 밤에는 논문을 쓰랴 쉴 틈이 없다.","vi":"Ban ngày nào việc, ban đêm nào luận văn, tôi chẳng có lúc nào nghỉ."},
+    {"ko":"학생들은 설명을 들으랴 사진을 찍으랴 정신이 없었다.","vi":"Học sinh nào nghe thuyết minh, nào chụp ảnh, bận túi bụi."},
+    {"ko":"박물관 직원들은 유물을 옮기랴 손님을 맞으랴 무척 바빴다.","vi":"Nhân viên bảo tàng nào chuyển hiện vật, nào đón khách, vô cùng bận rộn."}
+   ]},
+  {"pattern":"V-기 일쑤이다","meaning":"Cứ hay..., thường xuyên... (việc không hay)","explanation":"Nói rằng một việc không tốt cứ lặp đi lặp lại thường xuyên. Chủ ngữ có thể là người nói hoặc người khác. Đi với động từ; kết quả thường tiêu cực như 잊어버리다, 늦다, 실패하다, 틀리다, nên không dùng để khen. Trước -기 không gắn -았/었-; nói chuyện đã qua thì dùng 일쑤였다. Phân biệt với -기 십상이다 đã học: 십상 cảnh báo khả năng sẽ xảy ra trong một điều kiện, còn 일쑤 tả tần suất, việc ấy đã và đang xảy ra nhiều lần. So với -곤 하다 trung tính, 일쑤 mang giọng chê trách hoặc than phiền.","rules":[
+    {"condition":"Mọi động từ, hiện tại","form":"V + 기 일쑤이다 / 일쑤다","sample":"잊다 → 잊기 일쑤이다, 틀리다 → 틀리기 일쑤다"},
+    {"condition":"Kể lại thói quen đã qua","form":"V + 기 일쑤였다","sample":"늦다 → 늦기 일쑤였다, 굶다 → 굶기 일쑤였다"}
+   ],"mistakes":[
+    "Dùng cho việc tốt: ❌ 그는 시험에서 1등을 하기 일쑤이다. → ✅ 그는 시험에서 자주 1등을 한다.",
+    "Dùng cho việc xảy ra một lần: ❌ 어제 지갑을 잃어버리기 일쑤였다. → ✅ 어제 지갑을 잃어버렸다."
+   ],"examples":[
+    {"ko":"왕 이름이 비슷해서 순서를 틀리기 일쑤이다.","vi":"Tên các vua na ná nhau nên tôi cứ hay nhầm thứ tự."},
+    {"ko":"가난한 백성들은 끼니를 거르기 일쑤였다.","vi":"Dân nghèo thường xuyên phải nhịn bữa."},
+    {"ko":"역사 드라마는 사실과 상상을 섞기 일쑤여서 주의해서 봐야 한다.","vi":"Phim cổ trang hay trộn lẫn sự thật với hư cấu nên phải xem một cách cẩn trọng."}
+   ]},
+  {"pattern":"V/A-(ㄴ/는)다는 점에서","meaning":"Ở chỗ..., xét ở điểm là...","explanation":"Mẫu này đã học ở Trung cấp 4; ở cao cấp, nó là công cụ chính để lập luận trong bài luận và bài thuyết trình. Vế trước nêu khía cạnh cụ thể làm căn cứ, vế sau đưa ra đánh giá: 의미가 있다, 가치가 있다, 중요하다, 비슷하다, 다르다, 비판을 받다. Vế sau là nhận định chứ không phải hành động, nên không dùng mệnh lệnh hay rủ rê. Hai danh từ so sánh thường đi trước: A와 B는 ...다는 점에서 비슷하다. Đây là lối nói văn viết hoặc trang trọng. Đừng nhầm với -기 때문에: -다는 점에서 giới hạn góc nhìn của đánh giá, không nêu nguyên nhân gây ra sự việc.","rules":[
+    {"condition":"Động từ, hiện tại","form":"không patchim / ㄹ: V + ㄴ다는 점에서; có patchim: V + 는다는 점에서","sample":"보여 주다 → 보여 준다는 점에서, 만들다 → 만든다는 점에서, 읽다 → 읽는다는 점에서"},
+    {"condition":"Tính từ, 있다/없다, quá khứ","form":"A + 다는 점에서, V/A + 았/었다는 점에서","sample":"새롭다 → 새롭다는 점에서, 만들었다 → 만들었다는 점에서"},
+    {"condition":"Danh từ","form":"N + (이)라는 점에서","sample":"기록 → 기록이라는 점에서, 최초 → 최초라는 점에서"}
+   ],"mistakes":[
+    "Dùng để nêu nguyên nhân một hành động: ❌ 비가 온다는 점에서 우산을 샀다. → ✅ 비가 와서 우산을 샀다.",
+    "Dùng -다는 sau danh từ: ❌ 최초의 글자다는 점에서 → ✅ 최초의 글자라는 점에서."
+   ],"examples":[
+    {"ko":"훈민정음은 백성을 위해 만들어졌다는 점에서 특별한 의미가 있다.","vi":"Huấn dân chính âm có ý nghĩa đặc biệt ở chỗ được làm ra vì dân chúng."},
+    {"ko":"두 나라는 식민지 시대를 겪었다는 점에서 비슷하다.","vi":"Hai nước giống nhau ở chỗ đều trải qua thời kỳ thuộc địa."},
+    {"ko":"이 사료는 여성이 직접 쓴 기록이라는 점에서 가치가 크다.","vi":"Sử liệu này có giá trị lớn ở chỗ là ghi chép do chính phụ nữ viết."}
+   ]},
+  {"pattern":"N(으)로 말미암아","meaning":"Do..., bởi...","explanation":"Nêu nguyên nhân của một kết quả, nghĩa như N(으)로 인해(서) đã học nhưng cổ kính và trang trọng hơn, gần như chỉ gặp trong văn viết: sách sử, xã luận, diễn văn. Chỉ gắn sau danh từ; muốn dùng với mệnh đề thì danh từ hóa trước (-(으)ㅁ으로 말미암아). Kết quả ở vế sau thường là việc nghiêm trọng, nhiều khi tiêu cực, và đã xảy ra hoặc mang tính khách quan. Vế sau không dùng mệnh lệnh, rủ rê hay dự định cá nhân. Dạng định ngữ là N(으)로 말미암은 N.","rules":[
+    {"condition":"Danh từ có patchim (trừ ㄹ)","form":"N + 으로 말미암아","sample":"전쟁 → 전쟁으로 말미암아, 침략 → 침략으로 말미암아"},
+    {"condition":"Danh từ không có patchim hoặc có patchim ㄹ","form":"N + 로 말미암아","sample":"홍수 → 홍수로 말미암아, 사고 → 사고로 말미암아, 재물 → 재물로 말미암아"},
+    {"condition":"Làm định ngữ","form":"N + (으)로 말미암은 N","sample":"전쟁으로 말미암은 피해"}
+   ],"mistakes":[
+    "Dùng cho chuyện vặt trong văn nói: ❌ 감기로 말미암아 약속에 못 가요. → ✅ 감기 때문에 약속에 못 가요.",
+    "Dùng mệnh lệnh ở vế sau: ❌ 홍수로 말미암아 조심하세요. → ✅ 홍수로 말미암아 마을이 큰 피해를 입었다."
+   ],"examples":[
+    {"ko":"오랜 전쟁으로 말미암아 많은 유적이 불에 탔다.","vi":"Do chiến tranh kéo dài, nhiều di tích đã bị thiêu rụi."},
+    {"ko":"지배층의 갈등으로 말미암아 나라가 약해졌다.","vi":"Bởi mâu thuẫn trong tầng lớp cai trị, đất nước đã suy yếu."},
+    {"ko":"개혁의 실패로 말미암아 왕조는 힘을 잃어 갔다.","vi":"Do cải cách thất bại, vương triều dần mất đi sức mạnh."}
+   ]}
+ ],
+ "dialogue": {"title":"Một buổi ở bảo tàng lịch sử","context":"Huy, du học sinh ngành sử, gặp thuyết minh viên Ji-won trước khu trưng bày về thời Joseon.","speakers":{"A":{"name":"Thuyết minh viên Ji-won","nameKo":"지원","gender":"female"},"B":{"name":"Huy","nameKo":"후이","gender":"male"}},"lines":[
+  {"speaker":"B","ko":"선생님, 설명을 들으랴 메모를 하랴 정신이 없네요. 이 책에 대해 다시 한번 말씀해 주실 수 있을까요?","vi":"Cô ơi, em vừa phải nghe thuyết minh vừa phải ghi chép, rối hết cả lên. Cô có thể nói lại về cuốn sách này được không ạ?"},
+  {"speaker":"A","ko":"그럼요. 이건 훈민정음을 설명한 책이에요. 세종대왕이 1443년에 글자를 창제하고 1446년에 반포하셨지요.","vi":"Tất nhiên rồi. Đây là sách giải thích Huấn dân chính âm. Vua Sejong sáng tạo chữ viết năm 1443 và ban bố năm 1446."},
+  {"speaker":"B","ko":"저는 두 연도를 자꾸 바꿔서 외우기 일쑤예요. 그런데 왜 새 글자가 필요했나요?","vi":"Em cứ hay nhớ lộn hai năm đó. Nhưng vì sao lại cần chữ viết mới ạ?"},
+  {"speaker":"A","ko":"한자는 배우기가 어려워서 백성들이 하고 싶은 말이 있어도 쓰지 못하기 일쑤였거든요.","vi":"Vì chữ Hán khó học nên dân chúng dù có điều muốn nói cũng thường không viết ra được."},
+  {"speaker":"B","ko":"왕이 백성을 위해 글자를 만들었다는 점에서 정말 특별하네요.","vi":"Đúng là rất đặc biệt ở chỗ nhà vua làm ra chữ viết vì dân."},
+  {"speaker":"A","ko":"맞아요. 게다가 만든 사람과 시기가 알려져 있다는 점에서도 드문 글자예요.","vi":"Đúng vậy. Hơn nữa đây cũng là loại chữ hiếm có ở chỗ người ta biết ai làm ra và làm khi nào."},
+  {"speaker":"B","ko":"그런데 조선 전기의 유물은 생각보다 적은 것 같아요.","vi":"Nhưng em thấy hiện vật đầu thời Joseon có vẻ ít hơn em tưởng."},
+  {"speaker":"A","ko":"임진왜란으로 말미암아 많은 건물과 책이 불에 탔어요. 그래서 남은 기록물이 더욱 귀중하지요.","vi":"Do chiến tranh Nhâm Thìn, nhiều công trình và sách vở đã bị thiêu rụi. Vì thế những tư liệu còn lại càng quý."},
+  {"speaker":"B","ko":"베트남도 여러 번 침략을 겪었다는 점에서 한국 역사와 비슷한 부분이 많아요.","vi":"Việt Nam cũng có nhiều điểm giống lịch sử Hàn Quốc ở chỗ nhiều lần trải qua xâm lược."},
+  {"speaker":"A","ko":"그렇게 비교하면서 보면 훨씬 재미있을 거예요. 다음 방에는 의병에 관한 사료가 있으니까 같이 가 봐요.","vi":"Vừa xem vừa so sánh như thế sẽ thú vị hơn nhiều đấy. Phòng tiếp theo có sử liệu về nghĩa quân, mình cùng qua xem nhé."}
+ ]},
+ "exercises": [
+  {"id":"s6u10-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"연구원들은 사료를 ___ 보고서를 쓰랴 쉴 틈이 없었다.","sentenceVi":"Các nhà nghiên cứu nào tìm sử liệu, nào viết báo cáo, chẳng có lúc nào nghỉ.","options":["찾느니","찾을수록","찾으랴","찾을지라도"],"answer":2,"explanation":"Hai việc dồn lại khiến người ta không nghỉ được (쉴 틈이 없었다) → V-(으)랴 V-(으)랴: 찾으랴 ... 쓰랴."},
+  {"id":"s6u10-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"학생 때 나는 왕 이름을 열심히 외웠는데도 시험을 볼 때마다 ___.","sentenceVi":"Thời học sinh, dù chăm chỉ học thuộc tên các vua, tôi vẫn cứ hay quên mỗi lần làm bài kiểm tra.","options":["잊어버리기 일쑤였다","잊어버리려던 참이었다","잊어버리는 게 나았다","잊어버릴 만했다"],"answer":0,"explanation":"Việc không hay lặp lại thường xuyên (시험을 볼 때마다) → V-기 일쑤이다, kể chuyện đã qua: 일쑤였다."},
+  {"id":"s6u10-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"이웃 나라의 ___ 수많은 백성이 고향을 떠나야 했다.","sentenceVi":"Do sự xâm lược của nước láng giềng, vô số dân chúng phải rời bỏ quê hương.","options":["침략은커녕","침략에 비해서","침략이나마","침략으로 말미암아"],"answer":3,"explanation":"Nguyên nhân khách quan gây ra hậu quả nặng nề, văn viết → N(으)로 말미암아: 침략으로 말미암아."},
+  {"id":"s6u10-e4","type":"match","skill":"reading","prompt":"Nối từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"건국하다","vi":"lập quốc, dựng nước"},{"ko":"멸망하다","vi":"diệt vong, sụp đổ"},{"ko":"통치하다","vi":"trị vì, cai trị"},{"ko":"왜곡하다","vi":"bóp méo, xuyên tạc"},{"ko":"반포하다","vi":"ban bố rộng rãi"}],"explanation":"Các từ Hán Hàn: 건국 = kiến quốc, 멸망 = diệt vong, 통치 = thống trị, 왜곡 = oai khúc, 반포 = ban bố."},
+  {"id":"s6u10-e5","type":"reading","skill":"reading","prompt":"Đọc bài viết và trả lời câu hỏi.","passage":"조선왕조실록은 조선의 역사를 왕별로 정리한 기록물이다. 이 책에는 정치뿐만 아니라 날씨, 음식, 백성들의 생활까지 담겨 있다. 기록을 맡은 관리는 왕의 잘못도 그대로 적었고, 왕이라도 그 내용을 마음대로 볼 수 없었다. 조선은 실록을 여러 벌 만들어 서로 다른 곳에 보관했다. 그러나 임진왜란으로 말미암아 전주에 있던 것을 제외하고 모두 사라졌다. 전주의 실록은 그 지역 사람들이 산속으로 옮겨 지켜 낸 덕분에 오늘날까지 전해진다. 실록은 1997년에 유네스코 세계 기록 유산으로 등재되었다. 한 왕조의 역사를 오랜 세월 꾸준히 기록했다는 점에서 그 가치가 매우 크다.","passageVi":"Triều Tiên vương triều thực lục là tư liệu ghi chép lịch sử Joseon theo từng đời vua. Sách chứa đựng không chỉ chuyện chính trị mà cả thời tiết, món ăn, đời sống dân chúng. Viên quan phụ trách ghi chép viết đúng cả những sai lầm của vua, và dù là vua cũng không được tùy ý xem nội dung. Joseon làm nhiều bộ thực lục và cất giữ ở những nơi khác nhau. Nhưng do chiến tranh Nhâm Thìn, tất cả đều mất, trừ bộ ở Jeonju. Bộ thực lục Jeonju còn truyền đến ngày nay nhờ người dân vùng đó chuyển vào núi và gìn giữ được. Năm 1997, thực lục được ghi danh là Di sản tư liệu thế giới của UNESCO. Giá trị của nó rất lớn ở chỗ đã ghi chép bền bỉ lịch sử của một vương triều suốt thời gian dài.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["왕은 언제든지 실록을 읽을 수 있었다.","전주의 실록은 지역 사람들이 지켜 냈다.","실록에는 정치 이야기만 적혀 있다.","조선은 실록을 한 벌만 만들었다."],"answer":1,"explanation":"“전주의 실록은 그 지역 사람들이 산속으로 옮겨 지켜 낸 덕분에” = bộ ở Jeonju được người dân vùng đó gìn giữ. Vua không được tùy ý xem, sách ghi cả đời sống dân chúng và được làm thành nhiều bộ."},
+  {"id":"s6u10-e6","type":"reading","skill":"reading","prompt":"Đọc bài luận và trả lời câu hỏi.","passage":"많은 학생이 역사를 연도와 이름을 외우는 과목이라고 생각한다. 그래서 시험이 끝나면 배운 것을 잊어버리기 일쑤이다. 하지만 역사를 배우는 까닭은 외우는 데 있지 않다. 나라가 왜 멸망했고 개혁이 왜 실패했는지 묻는 과정에서 우리는 오늘의 문제를 보는 눈을 얻는다. 같은 사건이라도 누가 기록했느냐에 따라 이야기가 달라진다는 것도 알게 된다. 따라서 한 가지 사료만 믿지 말고 여러 기록을 비교해야 한다. 그래야 사실을 왜곡하는 주장에 쉽게 속지 않는다. 역사는 지나간 이야기이지만 현재를 이해하게 해 준다는 점에서 살아 있는 학문이다.","passageVi":"Nhiều học sinh nghĩ lịch sử là môn học thuộc năm tháng và tên tuổi. Vì thế thi xong là các em cứ hay quên những gì đã học. Nhưng lý do học lịch sử không nằm ở việc học thuộc. Trong quá trình đặt câu hỏi vì sao đất nước diệt vong, vì sao cải cách thất bại, chúng ta có được con mắt nhìn vấn đề của hôm nay. Ta cũng hiểu rằng cùng một sự kiện nhưng câu chuyện sẽ khác đi tùy theo người ghi chép. Do đó, đừng chỉ tin vào một sử liệu mà phải so sánh nhiều ghi chép. Có vậy ta mới không dễ bị lừa bởi những luận điệu bóp méo sự thật. Lịch sử là chuyện đã qua, nhưng là một ngành học sống động ở chỗ giúp ta hiểu hiện tại.","question":"Theo bài viết, vì sao phải so sánh nhiều ghi chép?","options":["Để nhớ năm tháng được lâu hơn","Để viết bài thi được điểm cao","Để không dễ bị những luận điệu bóp méo sự thật đánh lừa","Vì các sử liệu đều giống hệt nhau"],"answer":2,"explanation":"“그래야 사실을 왜곡하는 주장에 쉽게 속지 않는다” = có so sánh mới không dễ bị lừa bởi luận điệu xuyên tạc. Câu chuyện khác đi tùy người ghi chép."},
+  {"id":"s6u10-e7","type":"listen-choice","skill":"listening","prompt":"Nghe thuyết minh ở bảo tàng và cho biết hiện vật này có giá trị vì sao.","audio":"지금 보시는 것은 독립운동을 하던 한 학생의 일기입니다. 유명한 사람의 글은 아니지만 평범한 학생이 당시의 생활을 직접 적었다는 점에서 가치가 큽니다.","voice":"female","options":["Vì do một học sinh bình thường tự tay ghi lại đời sống thời ấy","Vì do một nhân vật nổi tiếng viết","Vì được làm bằng vàng","Vì là cuốn sách cổ nhất ở Hàn Quốc"],"answer":0,"explanation":"“평범한 학생이 당시의 생활을 직접 적었다는 점에서 가치가 큽니다”: -다는 점에서 nêu khía cạnh làm nên giá trị. Đây không phải bài viết của người nổi tiếng."},
+  {"id":"s6u10-e8","type":"listen-choice","skill":"listening","prompt":"Nghe bài giảng và chọn ý đúng về nghĩa quân.","audio":"임진왜란이 일어나자 전국에서 의병이 나섰습니다. 의병은 나라의 명령을 받은 군인이 아니라 자기 고향을 지키려고 스스로 일어난 백성들이었습니다.","voice":"male","options":["Họ là lính đánh thuê nước ngoài.","Họ được nhà vua tuyển chọn.","Họ chỉ có mặt ở thủ đô.","Họ là dân chúng tự đứng lên giữ quê hương."],"answer":3,"explanation":"“자기 고향을 지키려고 스스로 일어난 백성들” = dân chúng tự đứng lên để giữ quê hương, không phải quân lính theo lệnh, và có mặt trên cả nước (전국에서)."},
+  {"id":"s6u10-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"두 나라는 식민지 시대를 겪었다는 점에서 비슷합니다.","voice":"female","words":["두","나라는","식민지","시대를","겪었다는","점에서","비슷합니다."],"translation":"Hai nước giống nhau ở chỗ đều trải qua thời kỳ thuộc địa.","explanation":"A와 B / 두 N은 ...다는 점에서 비슷하다: nêu khía cạnh giống nhau."},
+  {"id":"s6u10-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"오랜 전쟁으로 말미암아 많은 유적이 불에 탔습니다.","voice":"male","words":["오랜","전쟁으로","말미암아","많은","유적이","불에","탔습니다."],"translation":"Do chiến tranh kéo dài, nhiều di tích đã bị thiêu rụi.","explanation":"N(으)로 말미암아 nêu nguyên nhân trong văn viết trang trọng: 전쟁으로 말미암아."}
+ ]
+}

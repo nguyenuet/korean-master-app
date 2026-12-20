@@ -1,0 +1,87 @@
+{
+ "vocab": [
+  {"ko":"제조업","vi":"ngành chế tạo, sản xuất","roman":"jejoeop","note":"제조업 = chế tạo nghiệp.","example":"이 도시는 제조업을 중심으로 성장해 왔다.","exampleVi":"Thành phố này tăng trưởng với ngành chế tạo làm trung tâm."},
+  {"ko":"반도체","vi":"chất bán dẫn","roman":"bandoche","note":"반도체 = bán đạo thể.","example":"스마트폰에도 자동차에도 반도체가 들어간다.","exampleVi":"Cả điện thoại thông minh lẫn ô tô đều có chất bán dẫn bên trong."},
+  {"ko":"수출","vi":"xuất khẩu","roman":"suchul","note":"수출 = thâu xuất. Trái nghĩa: 수입 (nhập khẩu).","example":"올해는 자동차 수출이 크게 늘었다.","exampleVi":"Năm nay xuất khẩu ô tô tăng mạnh."},
+  {"ko":"무역","vi":"thương mại, mậu dịch","roman":"muyeok","note":"무역 = mậu dịch.","example":"삼촌은 베트남과 한국을 오가며 무역을 하신다.","exampleVi":"Chú tôi đi lại giữa Việt Nam và Hàn Quốc để buôn bán."},
+  {"ko":"중소기업","vi":"doanh nghiệp vừa và nhỏ","roman":"jungsogieop","note":"중소 = trung tiểu, 기업 = xí nghiệp. Đối lập: 대기업 (doanh nghiệp lớn).","example":"정부는 중소기업을 돕는 정책을 발표했다.","exampleVi":"Chính phủ đã công bố chính sách hỗ trợ doanh nghiệp vừa và nhỏ."},
+  {"ko":"투자하다","vi":"đầu tư","roman":"tujahada","note":"투자 = đầu tư. Dùng: N에 투자하다.","example":"그 회사는 새로운 기술에 많은 돈을 투자하고 있다.","exampleVi":"Công ty đó đang đầu tư nhiều tiền vào công nghệ mới."},
+  {"ko":"생산량","vi":"sản lượng","roman":"saengsannyang","note":"생산량 = sinh sản lượng; phát âm [생산냥].","example":"기계를 바꾼 후에 생산량이 두 배로 늘었다.","exampleVi":"Sau khi thay máy, sản lượng tăng gấp đôi."},
+  {"ko":"경기","vi":"tình hình kinh tế, sức mua của thị trường","roman":"gyeonggi","note":"경기 = cảnh khí. Từ đồng âm 경기 còn nghĩa là “trận đấu”.","example":"경기가 좋아지면 일자리도 늘어날 것이다.","exampleVi":"Kinh tế khá lên thì việc làm cũng sẽ tăng."},
+  {"ko":"불황","vi":"suy thoái, tình trạng làm ăn ế ẩm","roman":"bulhwang","example":"오랜 불황으로 인해 문을 닫는 가게가 많아졌다.","exampleVi":"Do suy thoái kéo dài, ngày càng nhiều cửa hàng đóng cửa."},
+  {"ko":"호황","vi":"thời kỳ làm ăn phát đạt","roman":"hohwang","note":"Trái nghĩa: 불황. Hay dùng: 호황을 누리다.","example":"관광객이 늘어서 호텔들이 호황을 누리고 있다.","exampleVi":"Khách du lịch tăng nên các khách sạn đang làm ăn phát đạt."},
+  {"ko":"고용","vi":"tuyển dụng, thuê lao động","roman":"goyong","note":"고용 = cố dụng. Động từ: 고용하다.","example":"공장이 생기면서 지역의 고용도 늘었다.","exampleVi":"Khi có nhà máy, việc làm ở địa phương cũng tăng."},
+  {"ko":"실업률","vi":"tỉ lệ thất nghiệp","roman":"sireomnyul","note":"실업 = thất nghiệp, 률 = suất; phát âm [시럼뉼].","example":"실업률이 높아지면 소비가 줄어든다.","exampleVi":"Tỉ lệ thất nghiệp tăng thì tiêu dùng giảm."},
+  {"ko":"원자재","vi":"nguyên vật liệu","roman":"wonjajae","note":"원자재 = nguyên tư tài.","example":"원자재 가격이 올라서 제품 값도 올릴 수밖에 없다.","exampleVi":"Giá nguyên vật liệu tăng nên không còn cách nào khác là tăng giá sản phẩm."},
+  {"ko":"경쟁력","vi":"sức cạnh tranh","roman":"gyeongjaengnyeok","note":"경쟁력 = cạnh tranh lực; phát âm [경쟁녁].","example":"품질이 좋아야 세계 시장에서 경쟁력을 가질 수 있다.","exampleVi":"Chất lượng phải tốt thì mới có sức cạnh tranh trên thị trường thế giới."},
+  {"ko":"흑자","vi":"lãi, thặng dư","roman":"heukja","note":"흑자 = hắc tự (chữ đen); phát âm [흑짜].","example":"그 식당은 문을 연 지 일 년 만에 흑자를 냈다.","exampleVi":"Nhà hàng đó có lãi chỉ sau một năm mở cửa."},
+  {"ko":"적자","vi":"lỗ, thâm hụt","roman":"jeokja","note":"적자 = xích tự (chữ đỏ); phát âm [적짜]. Trái nghĩa: 흑자.","example":"손님이 줄어서 석 달 동안 적자가 계속되었다.","exampleVi":"Khách giảm nên lỗ kéo dài suốt ba tháng."},
+  {"ko":"매출","vi":"doanh thu, doanh số","roman":"maechul","note":"매출 = mại xuất.","example":"온라인 판매를 시작하고 나서 매출이 크게 올랐다.","exampleVi":"Sau khi bắt đầu bán trực tuyến, doanh thu tăng mạnh."},
+  {"ko":"산업화","vi":"công nghiệp hóa","roman":"saneophwa","note":"산업 = sản nghiệp, 화 = hóa; phát âm [사너퐈].","example":"산업화 이후 많은 사람이 농촌에서 도시로 이동했다.","exampleVi":"Sau công nghiệp hóa, nhiều người đã chuyển từ nông thôn lên thành thị."},
+  {"ko":"공장을 가동하다","vi":"vận hành nhà máy","roman":"gongjangeul gadonghada","note":"가동 = giá động (cho máy móc hoạt động).","example":"주문이 많아서 밤에도 공장을 가동하고 있다.","exampleVi":"Đơn hàng nhiều nên ban đêm nhà máy cũng vận hành."},
+  {"ko":"타격을 입다","vi":"chịu thiệt hại, bị giáng đòn","roman":"tagyeogeul ipda","note":"타격 = đả kích. Cụm cố định: 큰 타격을 입다.","example":"태풍 때문에 지역 농업이 큰 타격을 입었다.","exampleVi":"Nông nghiệp địa phương chịu thiệt hại lớn vì bão."}
+ ],
+ "grammar": [
+  {"pattern":"V/A-(으)ㅁ에 따라","meaning":"Cùng với việc..., theo đà...","explanation":"Mẫu này đã gặp ở cấp 4; ở đây ta dùng nó như văn phong báo cáo, bài báo kinh tế. Vế trước thay đổi thì vế sau thay đổi theo, nên cả hai vế đều nên có từ chỉ biến đổi (늘다, 오르다, 감소하다, -아/어지다). Nó vừa nêu nguyên nhân vừa nêu tiến trình, khác với N(으)로 인해 chỉ nêu nguyên nhân. Nghĩa thứ hai: “căn cứ theo” một quyết định, quy định (계획이 변경됨에 따라). Vế sau là câu tường thuật, không dùng mệnh lệnh, rủ rê thân mật. Trong hội thoại thường nói -(으)면서 thay thế.","rules":[
+    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ","form":"V/A + ㅁ에 따라","sample":"오르다 → 오름에 따라, 줄다 → 줆에 따라 (thường dùng 줄어듦에 따라)"},
+    {"condition":"Thân từ có patchim khác","form":"V/A + 음에 따라","sample":"높다 → 높음에 따라 (thường dùng 높아짐에 따라)"},
+    {"condition":"Việc đã xảy ra, là căn cứ cho vế sau","form":"V + 았/었음에 따라, hoặc vẫn dùng -(으)ㅁ에 따라","sample":"결정되다 → 결정됨에 따라, 결정되었음에 따라"},
+    {"condition":"Danh từ","form":"N + 에 따라","sample":"변화 → 변화에 따라, 증가 → 증가에 따라"}
+   ],"mistakes":[
+    "Dùng cho lý do cá nhân, không có biến đổi kéo theo: ❌ 머리가 아픔에 따라 약을 먹었다. → ✅ 머리가 아파서 약을 먹었다.",
+    "Sai cách danh từ hóa thân có ㄹ: ❌ 주문이 줄어들음에 따라 → ✅ 주문이 줄어듦에 따라."
+   ],"examples":[
+    {"ko":"원자재 가격이 오름에 따라 제품의 가격도 인상되었다.","vi":"Theo đà giá nguyên vật liệu tăng, giá sản phẩm cũng được nâng lên."},
+    {"ko":"수출이 증가함에 따라 새로운 일자리가 생겨나고 있다.","vi":"Cùng với việc xuất khẩu gia tăng, việc làm mới đang xuất hiện."},
+    {"ko":"공장 이전이 결정됨에 따라 주민 설명회가 열릴 예정이다.","vi":"Theo quyết định di dời nhà máy, dự kiến sẽ có buổi giải thích cho người dân."}
+   ]},
+  {"pattern":"N만 해도","meaning":"Chỉ riêng N thôi cũng..., mới N thôi mà...","explanation":"Có hai cách dùng. Một là đưa ra một ví dụ tiêu biểu để chứng minh: chỉ xét riêng N đã đủ thấy điều vừa nói. Hai là gắn với danh từ thời gian (작년, 어제, 몇 년 전까지) để nhấn mạnh sự thay đổi: lúc đó vẫn còn thế này, bây giờ đã khác hẳn. Ở cách dùng thứ hai, vế đầu ở thì quá khứ, rồi nối bằng -는데 hay 하지만 với tình hình hiện tại. 해도 là dạng cố định, không đổi thành 하면, 해서. Dùng được cả khi nói và viết.","rules":[
+    {"condition":"Nêu ví dụ tiêu biểu, con số","form":"N + 만 해도","sample":"우리 회사 → 우리 회사만 해도, 교통비 → 교통비만 해도"},
+    {"condition":"Danh từ thời gian, tương phản với hiện tại","form":"N(까지) + 만 해도","sample":"작년 → 작년만 해도, 10년 전 → 10년 전까지만 해도"},
+    {"condition":"Sau tiểu từ nơi chốn","form":"N + 에(서)만 해도","sample":"이 동네에 → 이 동네에만 해도"}
+   ],"mistakes":[
+    "Đổi dạng 해도: ❌ 작년만 하면 가게가 많았는데 → ✅ 작년만 해도 가게가 많았는데.",
+    "Dùng thời gian mà không có sự đổi khác: ❌ 작년만 해도 비쌌는데 지금도 비싸다. → ✅ 작년만 해도 쌌는데 지금은 비싸다."
+   ],"examples":[
+    {"ko":"요즘 취업이 어렵다. 내 친구들만 해도 절반이 아직 일자리를 찾고 있다.","vi":"Dạo này xin việc khó. Chỉ riêng bạn bè tôi thôi cũng có một nửa vẫn đang tìm việc."},
+    {"ko":"몇 년 전까지만 해도 이곳은 논이었는데 지금은 공장이 가득하다.","vi":"Mới mấy năm trước thôi nơi này còn là ruộng, vậy mà giờ đầy nhà máy."},
+    {"ko":"이 건물에만 해도 중소기업이 스무 개나 있어요.","vi":"Chỉ riêng tòa nhà này thôi cũng có tới hai mươi doanh nghiệp vừa và nhỏ."}
+   ]},
+  {"pattern":"V-는 대로","meaning":"Ngay khi...; theo đúng như..., hễ... là...","explanation":"Bạn đã học mẫu này ở cấp 3; ở đây phân biệt kỹ các nghĩa. Nghĩa “ngay khi” đi với hiện tại -는 kể cả việc chưa xảy ra, và vế sau thường là dự định, hứa hẹn, yêu cầu, mệnh lệnh. Vì vậy nó không hợp với việc tình cờ ngoài ý muốn, lúc đó phải dùng -자마자. Nghĩa “theo đúng như” thì dùng được cả quá khứ -(으)ㄴ 대로 (들은 대로, 말씀하신 대로). Nghĩa “hễ bao nhiêu thì hết bấy nhiêu” gặp ở cụm 버는 대로, 생기는 대로. Nghĩa “ngay khi” rất hay dùng trong công việc, thư từ trang trọng.","rules":[
+    {"condition":"“Ngay khi”: động từ, luôn dùng hiện tại","form":"V + 는 대로","sample":"도착하다 → 도착하는 대로, 끝나다 → 끝나는 대로, 만들다 → 만드는 대로"},
+    {"condition":"“Theo đúng như”: hiện tại hoặc lặp lại","form":"V + 는 대로","sample":"시키다 → 시키는 대로, 알다 → 아는 대로"},
+    {"condition":"“Theo đúng như”: việc đã xảy ra","form":"V + (으)ㄴ 대로","sample":"듣다 → 들은 대로, 계획하다 → 계획한 대로"}
+   ],"mistakes":[
+    "Dùng “ngay khi” với việc ngoài ý muốn: ❌ 집에서 나가는 대로 넘어졌다. → ✅ 집에서 나가자마자 넘어졌다.",
+    "Chia quá khứ khi muốn nói “ngay khi”: ❌ 회의가 끝난 대로 전화하겠습니다. → ✅ 회의가 끝나는 대로 전화하겠습니다."
+   ],"examples":[
+    {"ko":"검사 결과가 나오는 대로 바로 보고드리겠습니다.","vi":"Ngay khi có kết quả kiểm tra tôi sẽ báo cáo ngay ạ."},
+    {"ko":"제가 설명하는 대로 기계를 작동해 보세요.","vi":"Anh hãy thử vận hành máy theo đúng như tôi giải thích."},
+    {"ko":"그는 돈을 버는 대로 다 써 버린다.","vi":"Anh ta làm ra được bao nhiêu tiền là tiêu hết bấy nhiêu."}
+   ]}
+ ],
+ "dialogue": {"title":"Phỏng vấn giám đốc nhà máy","context":"Phóng viên kinh tế Yoon-seo phỏng vấn ông Minh, giám đốc một doanh nghiệp linh kiện vừa và nhỏ tại Hàn Quốc.","speakers":{"A":{"name":"Phóng viên Yoon-seo","nameKo":"윤서","gender":"female"},"B":{"name":"Giám đốc Minh","nameKo":"민","gender":"male"}},"lines":[
+  {"speaker":"A","ko":"사장님, 요즘 제조업 경기가 안 좋다고 하는데 현장에서는 어떻게 느끼십니까?","vi":"Thưa giám đốc, nghe nói dạo này tình hình ngành chế tạo không tốt, tại nhà máy ông cảm nhận thế nào ạ?"},
+  {"speaker":"B","ko":"많이 힘듭니다. 우리 회사만 해도 작년보다 주문이 삼십 퍼센트나 줄었습니다.","vi":"Vất vả lắm. Chỉ riêng công ty chúng tôi thôi, đơn hàng cũng đã giảm tới ba mươi phần trăm so với năm ngoái."},
+  {"speaker":"A","ko":"가장 큰 원인이 무엇이라고 생각하십니까?","vi":"Theo ông, nguyên nhân lớn nhất là gì?"},
+  {"speaker":"B","ko":"원자재 가격이 오름에 따라 생산 비용도 크게 늘었습니다. 우리 같은 중소기업이 더 큰 타격을 입지요.","vi":"Theo đà giá nguyên vật liệu tăng, chi phí sản xuất cũng tăng mạnh. Những doanh nghiệp vừa và nhỏ như chúng tôi chịu thiệt hại lớn hơn."},
+  {"speaker":"A","ko":"재작년만 해도 흑자였다고 들었습니다.","vi":"Tôi nghe nói mới năm kia thôi công ty vẫn còn có lãi."},
+  {"speaker":"B","ko":"네, 그때는 밤에도 공장을 가동했는데 지금은 적자입니다.","vi":"Vâng, hồi đó ban đêm nhà máy cũng chạy, còn bây giờ thì đang lỗ."},
+  {"speaker":"A","ko":"그럼 앞으로 어떤 계획을 가지고 계십니까?","vi":"Vậy sắp tới ông có kế hoạch gì ạ?"},
+  {"speaker":"B","ko":"신제품 개발이 끝나는 대로 베트남 시장에 수출할 생각입니다. 기술에 계속 투자해야 경쟁력이 생기니까요.","vi":"Ngay khi phát triển xong sản phẩm mới, tôi định xuất khẩu sang thị trường Việt Nam. Vì phải liên tục đầu tư vào công nghệ thì mới có sức cạnh tranh."},
+  {"speaker":"A","ko":"직원도 더 고용하실 예정입니까?","vi":"Ông có dự định tuyển thêm nhân viên không ạ?"},
+  {"speaker":"B","ko":"물론입니다. 계획한 대로 매출이 오르면 내년에 열 명을 더 뽑으려고 합니다.","vi":"Tất nhiên rồi. Nếu doanh thu tăng đúng như kế hoạch, sang năm tôi định tuyển thêm mười người."}
+ ]},
+ "exercises": [
+  {"id":"s5u12-e1","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"반도체 수출이 ___ 부품 회사의 매출도 크게 늘었다.","sentenceVi":"Cùng với việc xuất khẩu chất bán dẫn gia tăng, doanh thu của các công ty linh kiện cũng tăng mạnh.","options":["증가할까 봐","증가하려고","증가함에 따라","증가하는 척하며"],"answer":2,"explanation":"Vế trước biến đổi kéo theo vế sau biến đổi → -(으)ㅁ에 따라: 증가하다 → 증가함에 따라."},
+  {"id":"s5u12-e2","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"___ 이 공장은 적자였는데 올해는 흑자로 바뀌었다.","sentenceVi":"Mới năm ngoái thôi nhà máy này vẫn còn lỗ, vậy mà năm nay đã chuyển sang có lãi.","options":["작년만 해도","작년만큼","작년 대신에","작년 덕분에"],"answer":0,"explanation":"Danh từ thời gian + 만 해도 nhấn mạnh tình hình lúc đó khác hẳn bây giờ."},
+  {"id":"s5u12-e3","type":"fill","skill":"reading","prompt":"Chọn cụm từ thích hợp để điền vào chỗ trống.","sentence":"계약서가 ___ 이메일로 보내 드리겠습니다.","sentenceVi":"Ngay khi có hợp đồng, tôi sẽ gửi cho ông qua email.","options":["준비되느라고","준비되는 반면에","준비된 척하고","준비되는 대로"],"answer":3,"explanation":"“Ngay khi..., tôi sẽ...” với lời hứa ở vế sau → V-는 대로: 준비되는 대로."},
+  {"id":"s5u12-e4","type":"match","skill":"reading","prompt":"Nối cụm từ tiếng Hàn với nghĩa tiếng Việt.","pairs":[{"ko":"타격을 입다","vi":"chịu thiệt hại"},{"ko":"공장을 가동하다","vi":"vận hành nhà máy"},{"ko":"호황을 누리다","vi":"làm ăn phát đạt"},{"ko":"실업률이 높다","vi":"tỉ lệ thất nghiệp cao"},{"ko":"흑자를 내다","vi":"có lãi"}],"explanation":"타격을 입다 = chịu thiệt hại, 공장을 가동하다 = vận hành nhà máy, 호황을 누리다 = làm ăn phát đạt, 실업률이 높다 = tỉ lệ thất nghiệp cao, 흑자를 내다 = có lãi."},
+  {"id":"s5u12-e5","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"한국은 자원이 많지 않은 나라이다. 1950년대까지만 해도 국민 대부분이 농사를 지었다. 그러나 1960년대부터 산업화가 빠르게 진행되었다. 처음에는 옷이나 신발 같은 가벼운 제품을 만들어 수출했다. 그 후 기술이 발전함에 따라 배, 자동차, 전자 제품이 중요한 수출품이 되었다. 요즘은 반도체가 한국 경제에서 아주 중요한 제품이다. 물론 빠른 성장에는 문제도 있었다. 도시에 사람이 몰리면서 집이 부족해졌고 환경도 오염되었다.","passageVi":"Hàn Quốc là một nước không có nhiều tài nguyên. Mới đến những năm 1950 thôi, phần lớn người dân vẫn làm nông. Nhưng từ những năm 1960, công nghiệp hóa diễn ra nhanh chóng. Ban đầu nước này làm và xuất khẩu các sản phẩm nhẹ như quần áo hay giày dép. Sau đó, cùng với sự phát triển của công nghệ, tàu thuyền, ô tô, đồ điện tử trở thành mặt hàng xuất khẩu quan trọng. Ngày nay, chất bán dẫn là sản phẩm rất quan trọng trong nền kinh tế Hàn Quốc. Tất nhiên, tăng trưởng nhanh cũng có vấn đề. Người dân đổ về thành phố khiến nhà ở thiếu và môi trường cũng bị ô nhiễm.","question":"이 글의 내용과 같은 것은 무엇입니까?","options":["한국은 자원이 풍부해서 빨리 성장했다.","산업화가 시작되었을 때 옷과 신발을 수출했다.","1950년대에는 공장에서 일하는 사람이 가장 많았다.","빠른 성장에는 아무 문제도 없었다."],"answer":1,"explanation":"“처음에는 옷이나 신발 같은 가벼운 제품을 만들어 수출했다.” Hàn Quốc không nhiều tài nguyên, những năm 1950 đa số làm nông, và tăng trưởng nhanh kéo theo thiếu nhà, ô nhiễm."},
+  {"id":"s5u12-e6","type":"reading","skill":"reading","prompt":"Đọc đoạn văn và trả lời câu hỏi.","passage":"경기가 나빠지면 많은 회사가 가장 먼저 직원을 줄인다. 하지만 다른 방법을 찾은 중소기업도 있다. 가구를 만드는 한 회사는 불황으로 큰 타격을 입었다. 주문이 줄어듦에 따라 공장도 일주일에 사흘만 가동했다. 그런데도 사장은 직원을 한 명도 줄이지 않았다. 대신 남는 시간에 모든 직원에게 새 기술을 가르쳤다. 경기가 다시 좋아지자 이 회사는 높은 품질로 시장의 관심을 끌었다. 사장은 가장 좋은 투자는 사람에 대한 투자라고 말한다.","passageVi":"Khi kinh tế xấu đi, nhiều công ty cắt giảm nhân viên trước tiên. Nhưng cũng có doanh nghiệp vừa và nhỏ tìm ra cách khác. Một công ty làm đồ nội thất đã chịu thiệt hại lớn vì suy thoái. Theo đà đơn hàng giảm, nhà máy cũng chỉ chạy ba ngày một tuần. Dù vậy, giám đốc không cắt giảm một nhân viên nào. Thay vào đó, ông dạy kỹ thuật mới cho toàn bộ nhân viên trong thời gian rảnh. Khi kinh tế tốt trở lại, công ty này thu hút sự quan tâm của thị trường bằng chất lượng cao. Giám đốc nói rằng khoản đầu tư tốt nhất là đầu tư vào con người.","question":"Khi đơn hàng giảm, giám đốc công ty nội thất đã làm gì?","options":["Cắt giảm một nửa nhân viên","Đóng cửa hẳn nhà máy","Đào tạo kỹ thuật mới cho nhân viên","Hạ giá sản phẩm để bán nhanh"],"answer":2,"explanation":"“남는 시간에 모든 직원에게 새 기술을 가르쳤다” = dạy kỹ thuật mới cho toàn bộ nhân viên. Ông không cho ai nghỉ và nhà máy vẫn chạy ba ngày một tuần."},
+  {"id":"s5u12-e7","type":"listen-choice","skill":"listening","prompt":"Nghe bản tin và chọn ý đúng.","audio":"경제 소식입니다. 지난달 자동차 수출은 크게 늘었지만 원자재 수입도 함께 늘어서 무역 적자가 계속되었습니다.","voice":"female","options":["Cán cân thương mại vẫn thâm hụt.","Xuất khẩu ô tô đã giảm.","Nhập khẩu nguyên vật liệu giảm mạnh.","Thương mại chuyển sang thặng dư."],"answer":0,"explanation":"“무역 적자가 계속되었습니다” = thâm hụt thương mại vẫn tiếp diễn, dù xuất khẩu ô tô tăng, vì nhập khẩu nguyên vật liệu cũng tăng."},
+  {"id":"s5u12-e8","type":"listen-choice","skill":"listening","prompt":"Nghe cuộc gọi và cho biết khi nào hàng được gửi đi.","audio":"부장님, 지금 공장에서 제품을 검사하고 있습니다. 검사가 끝나는 대로 바로 배로 보내겠습니다. 늦어도 금요일에는 출발할 겁니다.","voice":"male","options":["Sau khi nhận được tiền hàng","Ngay khi kiểm tra xong","Trước khi kiểm tra","Sang tuần sau"],"answer":1,"explanation":"“검사가 끝나는 대로 바로 배로 보내겠습니다” = ngay khi kiểm tra xong sẽ gửi bằng tàu, muộn nhất là thứ Sáu."},
+  {"id":"s5u12-e9","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"십 년 전까지만 해도 이 지역에는 공장이 하나도 없었다.","voice":"male","words":["십 년 전까지만 해도","이 지역에는","공장이","하나도","없었다."],"translation":"Mới mười năm trước thôi, khu vực này vẫn chưa có một nhà máy nào.","explanation":"N까지만 해도 mở đầu câu, nêu tình hình trước đây khác với bây giờ; 하나도 đi với phủ định 없었다."},
+  {"id":"s5u12-e10","type":"listen-order","skill":"listening","prompt":"Nghe và sắp xếp các từ theo đúng thứ tự.","audio":"경기가 나빠짐에 따라 실업률도 점점 높아지고 있습니다.","voice":"female","words":["경기가","나빠짐에","따라","실업률도","점점","높아지고","있습니다."],"translation":"Cùng với việc kinh tế xấu đi, tỉ lệ thất nghiệp cũng đang tăng dần.","explanation":"나빠지다 → 나빠짐에 따라; vế sau nêu sự thay đổi kéo theo."}
+ ]
+}
