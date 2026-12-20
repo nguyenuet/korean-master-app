@@ -1,4 +1,4 @@
-import { Bookmark, Brain, Cloud, CloudOff, House } from 'lucide-react';
+import { Bookmark, Brain, Cloud, CloudOff, Headphones, House } from 'lucide-react';
 import { LEVELS } from '../../data/curriculum';
 import { paths, type Route } from '../../routes';
 import { useProgress } from '../../services/progress';
@@ -32,6 +32,13 @@ export function Sidebar({ route, onGo, onOpenSync }: { route: Route; onGo: (to: 
         >
           <Brain className="h-5 w-5" /> Ôn từ
           {due > 0 && <span className="ml-auto rounded-full bg-flame px-2 py-0.5 text-xs font-bold tabular-nums text-night">{due}</span>}
+        </button>
+        <button
+          onClick={() => onGo(paths.dictation())}
+          aria-current={route.name === 'dictation' ? 'page' : undefined}
+          className={`${item} ${tone(route.name === 'dictation')}`}
+        >
+          <Headphones className="h-5 w-5" /> Nghe chép
         </button>
         <button
           onClick={() => onGo(paths.hangul)}

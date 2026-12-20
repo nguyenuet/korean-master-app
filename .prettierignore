@@ -3,3 +3,4 @@ dist
 package-lock.json
 src/data/units
 *.md
+src/data/dictation/

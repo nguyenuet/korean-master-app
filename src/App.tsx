@@ -6,8 +6,10 @@ import { SyncDialog } from './components/layout/SyncDialog';
 import { TopBar } from './components/layout/TopBar';
 import { Loading } from './components/ui/Loading';
 import { LEVELS } from './data/curriculum';
+import { DICTATION_LEVELS } from './data/dictation';
 import { CollectionPage } from './pages/CollectionPage';
 import { CollectionsPage } from './pages/CollectionsPage';
+import { DictationPage } from './pages/DictationPage';
 import { ExamPage } from './pages/ExamPage';
 import { HangulPage } from './pages/HangulPage';
 import { HomePage } from './pages/HomePage';
@@ -31,6 +33,7 @@ export function App() {
   const [showSync, setShowSync] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
   const route = parseRoute(path);
+  const colors = 'level' in route ? route.level : route.name === 'dictation' ? DICTATION_LEVELS[route.group - 1].theme : null;
   useEnrollWords();
 
   useEffect(() => {
@@ -64,7 +67,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen lg:pl-64" style={'level' in route ? accentOf(route.level, dark) : undefined}>
+    <div className="min-h-screen lg:pl-64" style={colors ? accentOf(colors, dark) : undefined}>
       <Sidebar route={route} onGo={go} onOpenSync={() => setShowSync(true)} />
       <TopBar route={route} onGo={go} onOpenSearch={() => setShowSearch(true)} onOpenSync={() => setShowSync(true)} />
 
@@ -96,6 +99,8 @@ function Page({ route, onGo, onOpenSync }: { route: Route; onGo: (to: string) =>
       return <ReviewPage onGo={onGo} />;
     case 'hangul':
       return <HangulPage onGo={onGo} />;
+    case 'dictation':
+      return <DictationPage level={route.group} number={route.number} onGo={onGo} />;
     case 'collections':
       return <CollectionsPage onGo={onGo} />;
     case 'home':

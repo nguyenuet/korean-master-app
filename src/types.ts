@@ -160,7 +160,7 @@ export interface ProgressState {
   streak: number;
   last_active_date: string | null; // YYYY-MM-DD
   activity: string[]; // all YYYY-MM-DD active dates (full multi-year history)
-  /** Lessons (s1-u3) and level exams (s1-exam) */
+  /** Lessons (s1-u3), level exams (s1-exam) and dictations (dictation-1-3) */
   units: Record<string, UnitProgress>;
   collections: Collection[];
   /** Spaced review of words, see shared/reviews.ts */

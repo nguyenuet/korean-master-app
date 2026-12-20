@@ -8,6 +8,7 @@ Bản đang chạy: https://korean-master-app.pages.dev
 - **Bài học** gồm 4 phần: Từ vựng (danh sách, che nghĩa, thẻ lật), Ngữ pháp, Hội thoại nam/nữ, Luyện tập (10 câu: điền từ, nối cặp, đọc hiểu, nghe chọn đáp án, nghe xếp câu). Chấm một lần khi nộp, đúng từ 60% là hoàn thành.
 - **Bảng chữ Hangul:** chữ cái có âm thanh, cách ghép âm tiết, phụ âm cuối và bài luyện đọc.
 - **Ôn từ:** từ của các bài đã nộp luyện tập tự vào lịch ôn. Nhớ thì lần sau cách xa hơn (1, 3, 7, 14, 30, 60, 120 ngày), quên thì mai ôn lại. Từ đã thuộc được hỏi ngược từ tiếng Việt. Quẹt phải là nhớ, quẹt trái là chưa nhớ; có nút quay lại từ trước (hoàn tác cả lịch ôn).
+- **Nghe chép:** nghe hội thoại rồi điền chỗ trống, ba cấp (sơ, trung, cao), chấm khi nộp, không tính dấu cách. Có bàn phím tiếng Hàn trên màn hình.
 - **Đóng vai hội thoại:** web đọc lời một người, người học nói lời người kia rồi mở tiếng Hàn ra so.
 - **Kiểm tra cuối cấp:** mỗi lần một đề 30 câu, bài nào trong cấp cũng có câu hỏi. Đúng trên 80% là đạt. Làm dở thì lần sau làm tiếp.
 - **Bộ sưu tập:** lưu từ và câu bài tập vào các bộ tự đặt tên để ôn riêng.
@@ -56,6 +57,7 @@ src/
   data/
     curriculum.ts         tên, chủ đề, ngữ pháp của 120 bài
     hangul.ts             bảng chữ và câu hỏi luyện đọc
+    dictation/1.json      hội thoại nghe chép của một cấp, chỗ trống đặt trong [ ]
     units/s1-u1.json      nội dung từng bài, chỉ tải khi mở bài
   pages/                mỗi trang một file
   components/
@@ -78,6 +80,7 @@ src/
 | Sửa nội dung một bài | `src/data/units/s{cấp}-u{bài}.json`, rồi `npm run check:units` |
 | Đổi tên, thứ tự bài | `src/data/curriculum.ts` |
 | Đổi điểm đạt | `lessonPassed`, `examPassed` trong `src/lib/grading.ts` (kèm dòng chữ báo điểm ở `UnitPage.tsx`, `ExamPage.tsx`) |
+| Thêm hội thoại nghe chép | thêm vào **cuối** `src/data/dictation/1.json` đến `3.json` (kết quả lưu theo số thứ tự) |
 | Đổi lịch ôn từ, số từ mỗi lượt | `GAPS` trong `src/shared/reviews.ts`, `SESSION` trong `src/services/reviews.ts` |
 | Đổi số câu, tỉ lệ dạng bài của đề thi | `EXAM_SIZE`, `MIX` trong `src/services/exam.ts` (tổng của `MIX` phải bằng `EXAM_SIZE`) |
 | Thêm một dạng bài tập | `types.ts` → `lib/grading.ts` (cách chấm) → `practice/Question.tsx` (cách hiện) → `KIND`, `preview` trong `pages/CollectionPage.tsx` → `scripts/check-units.mjs`. Muốn có trong đề thi thì thêm vào `MIX` |

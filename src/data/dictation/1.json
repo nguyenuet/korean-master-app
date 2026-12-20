@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Ở quán cà phê",
+    "titleKo": "커피숍에서",
+    "topic": "Ăn uống",
+    "speakers": {"A": {"name": "Nhân viên", "nameKo": "직원", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "어서 오세요. 뭐 [드릴까요]?", "vi": "Xin mời vào. Anh dùng gì ạ?"},
+      {"speaker": "B", "ko": "아이스커피 [한 잔] 주세요.", "vi": "Cho tôi một ly cà phê đá."},
+      {"speaker": "A", "ko": "[다른] 건 필요 없으세요?", "vi": "Anh có cần gì khác không ạ?"},
+      {"speaker": "B", "ko": "치즈 케이크도 [하나] 주세요. 모두 [얼마예요]?", "vi": "Cho tôi thêm một bánh phô mai. Tất cả bao nhiêu tiền?"},
+      {"speaker": "A", "ko": "모두 [구천오백] 원입니다.", "vi": "Tất cả là 9.500 won."},
+      {"speaker": "B", "ko": "[카드로] 계산할게요.", "vi": "Tôi sẽ thanh toán bằng thẻ."},
+      {"speaker": "A", "ko": "네, 잠시만 [기다려] 주세요.", "vi": "Vâng, anh chờ một chút ạ."},
+      {"speaker": "B", "ko": "네, [감사합니다].", "vi": "Vâng, cảm ơn."}
+    ]
+  },
+  {
+    "title": "Ngày đầu ở công ty mới",
+    "titleKo": "새 회사",
+    "topic": "Công việc",
+    "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "남 씨, 새 회사는 [어때요]?", "vi": "Nam ơi, công ty mới thế nào?"},
+      {"speaker": "B", "ko": "[일이] 많지만 재미있어요.", "vi": "Nhiều việc nhưng vui."},
+      {"speaker": "A", "ko": "아침에 [몇 시까지] 가요?", "vi": "Buổi sáng cậu phải đến trước mấy giờ?"},
+      {"speaker": "B", "ko": "아홉 시까지 가요. 그래서 [일곱 시에] 일어나요.", "vi": "Trước 9 giờ. Nên mình dậy lúc 7 giờ."},
+      {"speaker": "A", "ko": "점심은 [어디에서] 먹어요?", "vi": "Cậu ăn trưa ở đâu?"},
+      {"speaker": "B", "ko": "회사 [식당에서] 먹어요. [싸고] 맛있어요.", "vi": "Mình ăn ở nhà ăn công ty. Vừa rẻ vừa ngon."},
+      {"speaker": "A", "ko": "회사 사람들은 [친절해요]?", "vi": "Mọi người ở công ty có thân thiện không?"},
+      {"speaker": "B", "ko": "네, 아주 좋아요. 오늘은 [같이] 저녁을 [먹을 거예요].", "vi": "Có, tốt lắm. Hôm nay bọn mình sẽ ăn tối cùng nhau."}
+    ]
+  },
+  {
+    "title": "Hỏi đường",
+    "titleKo": "길 묻기",
+    "topic": "Đi lại",
+    "speakers": {"A": {"name": "Nam", "nameKo": "남", "gender": "male"}, "B": {"name": "Người đi đường", "nameKo": "행인", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "실례합니다. 이 근처에 [은행이] 있어요?", "vi": "Xin lỗi. Gần đây có ngân hàng không ạ?"},
+      {"speaker": "B", "ko": "네, 저기 [우체국이] 보이지요?", "vi": "Có, anh thấy bưu điện đằng kia không?"},
+      {"speaker": "A", "ko": "네, [보여요].", "vi": "Vâng, tôi thấy."},
+      {"speaker": "B", "ko": "우체국 앞에서 [오른쪽으로] 가세요. 은행은 약국 [옆에] 있어요.", "vi": "Đến trước bưu điện thì rẽ phải. Ngân hàng ở cạnh hiệu thuốc."},
+      {"speaker": "A", "ko": "여기에서 [멀어요]?", "vi": "Có xa đây không ạ?"},
+      {"speaker": "B", "ko": "아니요, [걸어서] 오 분쯤 걸려요.", "vi": "Không, đi bộ mất khoảng 5 phút."},
+      {"speaker": "A", "ko": "정말 [고맙습니다].", "vi": "Cảm ơn chị nhiều."},
+      {"speaker": "B", "ko": "아니에요. [안녕히] 가세요.", "vi": "Không có gì. Anh đi nhé."}
+    ]
+  },
+  {
+    "title": "Ở cửa hàng quần áo",
+    "titleKo": "옷 가게에서",
+    "topic": "Mua sắm",
+    "speakers": {"A": {"name": "Nhân viên", "nameKo": "직원", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "어서 오세요. 뭘 [찾으세요]?", "vi": "Xin mời vào. Anh tìm gì ạ?"},
+      {"speaker": "B", "ko": "[바지를] 좀 보여 주세요.", "vi": "Cho tôi xem quần với."},
+      {"speaker": "A", "ko": "이 바지는 어떠세요? 요즘 [인기가] 많아요.", "vi": "Chiếc quần này thì sao ạ? Dạo này được ưa chuộng lắm."},
+      {"speaker": "B", "ko": "색깔은 예쁜데 좀 [작아요]. 더 [큰] 사이즈 있어요?", "vi": "Màu thì đẹp nhưng hơi nhỏ. Có cỡ lớn hơn không?"},
+      {"speaker": "A", "ko": "네, 여기 있습니다. 한번 [입어 보세요].", "vi": "Có, đây ạ. Anh mặc thử xem."},
+      {"speaker": "B", "ko": "잘 맞네요. [얼마예요]?", "vi": "Vừa quá. Bao nhiêu tiền?"},
+      {"speaker": "A", "ko": "삼만 오천 원인데 오늘은 [삼만 원에] 드릴게요.", "vi": "35.000 won nhưng hôm nay tôi bán cho anh 30.000 won."},
+      {"speaker": "B", "ko": "좋아요. [이걸로] 주세요.", "vi": "Được. Cho tôi cái này."}
+    ]
+  },
+  {
+    "title": "Ở phòng khám",
+    "titleKo": "병원에서",
+    "topic": "Sức khỏe",
+    "speakers": {"A": {"name": "Bác sĩ", "nameKo": "의사", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "어디가 [아프세요]?", "vi": "Anh đau ở đâu?"},
+      {"speaker": "B", "ko": "[어제부터] 목이 아프고 열이 나요.", "vi": "Từ hôm qua tôi đau họng và bị sốt."},
+      {"speaker": "A", "ko": "[기침도] 해요?", "vi": "Anh có ho không?"},
+      {"speaker": "B", "ko": "네, 많이 해요. 그래서 밤에 잠을 잘 [못 잤어요].", "vi": "Có, ho nhiều. Vì thế đêm qua tôi không ngủ ngon."},
+      {"speaker": "A", "ko": "감기네요. 이 약을 [하루에] 세 번 드세요.", "vi": "Anh bị cảm rồi. Uống thuốc này ngày ba lần."},
+      {"speaker": "B", "ko": "[언제] 먹어요?", "vi": "Uống lúc nào ạ?"},
+      {"speaker": "A", "ko": "[식사 후에] 드세요. 그리고 [따뜻한] 물을 많이 드세요.", "vi": "Uống sau bữa ăn. Và uống nhiều nước ấm nhé."},
+      {"speaker": "B", "ko": "네, [알겠습니다].", "vi": "Vâng, tôi hiểu rồi."}
+    ]
+  },
+  {
+    "title": "Điện thoại mới",
+    "titleKo": "새 휴대폰",
+    "topic": "Công nghệ",
+    "speakers": {"A": {"name": "Lan", "nameKo": "란", "gender": "female"}, "B": {"name": "Minsu", "nameKo": "민수", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "민수 씨, 휴대폰을 [새로] 샀어요?", "vi": "Minsu, anh mới mua điện thoại à?"},
+      {"speaker": "B", "ko": "네, [어제] 샀어요. 사진이 아주 [잘 나와요].", "vi": "Ừ, tôi mua hôm qua. Chụp ảnh đẹp lắm."},
+      {"speaker": "A", "ko": "와, [예쁘네요]. 비싸요?", "vi": "Ồ, đẹp nhỉ. Có đắt không?"},
+      {"speaker": "B", "ko": "조금 비싸지만 [마음에 들어요].", "vi": "Hơi đắt nhưng tôi thích."},
+      {"speaker": "A", "ko": "이 앱은 [뭐예요]?", "vi": "Ứng dụng này là gì?"},
+      {"speaker": "B", "ko": "한국어 [사전이에요]. 모르는 단어를 [찾을 수 있어요].", "vi": "Từ điển tiếng Hàn đấy. Có thể tra từ không biết."},
+      {"speaker": "A", "ko": "저도 쓰고 싶어요. [어떻게] 해요?", "vi": "Tôi cũng muốn dùng. Làm thế nào?"},
+      {"speaker": "B", "ko": "제가 [가르쳐 줄게요]. 휴대폰을 주세요.", "vi": "Để tôi chỉ cho. Đưa điện thoại đây."}
+    ]
+  },
+  {
+    "title": "Kế hoạch kỳ nghỉ",
+    "titleKo": "방학 계획",
+    "topic": "Du lịch",
+    "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "남 씨, 이번 [방학에] 뭐 할 거예요?", "vi": "Nam ơi, kỳ nghỉ này cậu sẽ làm gì?"},
+      {"speaker": "B", "ko": "[고향에] 갈 거예요. 부모님이 [보고 싶어요].", "vi": "Mình sẽ về quê. Mình nhớ bố mẹ."},
+      {"speaker": "A", "ko": "비행기 표는 [샀어요]?", "vi": "Cậu mua vé máy bay chưa?"},
+      {"speaker": "B", "ko": "네, [지난주에] 샀어요. 지영 씨는요?", "vi": "Rồi, mình mua tuần trước. Còn Jiyeong?"},
+      {"speaker": "A", "ko": "저는 친구하고 [제주도에] 가려고 해요.", "vi": "Mình định đi đảo Jeju với bạn."},
+      {"speaker": "B", "ko": "와, 좋겠네요. [얼마나] 있을 거예요?", "vi": "Ồ, thích nhỉ. Cậu ở đó bao lâu?"},
+      {"speaker": "A", "ko": "[일주일쯤] 있을 거예요.", "vi": "Khoảng một tuần."},
+      {"speaker": "B", "ko": "[사진을] 많이 찍으세요.", "vi": "Chụp nhiều ảnh nhé."}
+    ]
+  },
+  {
+    "title": "Ảnh gia đình",
+    "titleKo": "가족사진",
+    "topic": "Gia đình",
+    "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "이거 남 씨 [가족사진이에요]?", "vi": "Đây là ảnh gia đình Nam à?"},
+      {"speaker": "B", "ko": "네, 작년에 [고향에서] 찍었어요.", "vi": "Ừ, mình chụp ở quê năm ngoái."},
+      {"speaker": "A", "ko": "이분은 [누구세요]?", "vi": "Vị này là ai?"},
+      {"speaker": "B", "ko": "우리 [할머니세요]. [올해] 여든이세요.", "vi": "Bà mình. Năm nay bà 80 tuổi."},
+      {"speaker": "A", "ko": "아버지는 [무슨 일을] 하세요?", "vi": "Bố cậu làm nghề gì?"},
+      {"speaker": "B", "ko": "[병원에서] 일하세요. 어머니는 [선생님이세요].", "vi": "Bố làm ở bệnh viện. Mẹ mình là giáo viên."},
+      {"speaker": "A", "ko": "이 사람은 [동생이에요]?", "vi": "Người này là em cậu à?"},
+      {"speaker": "B", "ko": "네, 여동생이에요. 지금 [대학교에] 다녀요.", "vi": "Ừ, em gái mình. Giờ em đang học đại học."}
+    ]
+  },
+  {
+    "title": "Quà sinh nhật",
+    "titleKo": "생일 선물",
+    "topic": "Bạn bè",
+    "speakers": {"A": {"name": "Minsu", "nameKo": "민수", "gender": "male"}, "B": {"name": "Lan", "nameKo": "란", "gender": "female"}},
+    "lines": [
+      {"speaker": "A", "ko": "란 씨, 내일이 지영 씨 [생일이에요].", "vi": "Lan ơi, mai là sinh nhật Jiyeong."},
+      {"speaker": "B", "ko": "그래요? [몰랐어요]. 선물을 샀어요?", "vi": "Thế à? Tôi không biết. Anh mua quà chưa?"},
+      {"speaker": "A", "ko": "아니요, [아직] 안 샀어요. 뭐가 [좋을까요]?", "vi": "Chưa. Mua gì thì tốt nhỉ?"},
+      {"speaker": "B", "ko": "지영 씨는 [음악을] 좋아하니까 콘서트 표가 어때요?", "vi": "Jiyeong thích âm nhạc nên vé hòa nhạc thì sao?"},
+      {"speaker": "A", "ko": "표는 너무 [비싸요].", "vi": "Vé đắt quá."},
+      {"speaker": "B", "ko": "그럼 [꽃하고] 케이크를 사요.", "vi": "Vậy mua hoa và bánh kem đi."},
+      {"speaker": "A", "ko": "좋아요. 케이크는 제가 [만들게요].", "vi": "Được. Bánh thì tôi sẽ làm."},
+      {"speaker": "B", "ko": "정말요? 그럼 저는 [내일 아침에] 꽃을 살게요.", "vi": "Thật à? Vậy sáng mai tôi sẽ mua hoa."}
+    ]
+  },
+  {
+    "title": "Nhà mới",
+    "titleKo": "새집",
+    "topic": "Nhà ở",
+    "speakers": {"A": {"name": "Jiyeong", "nameKo": "지영", "gender": "female"}, "B": {"name": "Nam", "nameKo": "남", "gender": "male"}},
+    "lines": [
+      {"speaker": "A", "ko": "남 씨, [이사했어요]?", "vi": "Nam chuyển nhà rồi à?"},
+      {"speaker": "B", "ko": "네, [지난 주말에] 했어요.", "vi": "Ừ, mình chuyển cuối tuần trước."},
+      {"speaker": "A", "ko": "새집은 [어때요]?", "vi": "Nhà mới thế nào?"},
+      {"speaker": "B", "ko": "방은 좀 작지만 아주 [깨끗해요].", "vi": "Phòng hơi nhỏ nhưng rất sạch."},
+      {"speaker": "A", "ko": "학교에서 [가까워요]?", "vi": "Có gần trường không?"},
+      {"speaker": "B", "ko": "네, [버스로] 십 분 걸려요. 그리고 근처에 [시장도] 있어요.", "vi": "Có, đi xe buýt mất 10 phút. Gần đó còn có chợ nữa."},
+      {"speaker": "A", "ko": "[월세는] 비싸요?", "vi": "Tiền thuê có đắt không?"},
+      {"speaker": "B", "ko": "아니요, [별로] 안 비싸요. 이번 주말에 [놀러] 오세요.", "vi": "Không, không đắt lắm. Cuối tuần này đến chơi nhé."}
+    ]
+  }
+]

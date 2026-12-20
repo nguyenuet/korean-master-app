@@ -8,7 +8,7 @@ export function DialogueBubble({
   active,
   children,
 }: {
-  dialogue: Dialogue;
+  dialogue: Pick<Dialogue, 'speakers'>;
   line: DialogueLine;
   active: boolean;
   children: ReactNode;
@@ -30,7 +30,7 @@ export function DialogueBubble({
           <span className="font-semibold text-ink-soft">{sp.name}</span> <span className="font-ko">{sp.nameKo}</span>
         </p>
         <div
-          className={`flex items-start gap-1 rounded-3xl py-3 pl-5 pr-2 ring-2 transition-shadow ${
+          className={`flex max-w-full items-start gap-1 rounded-3xl py-3 pl-5 pr-2 ring-2 transition-shadow ${
             isA ? 'rounded-tl-lg bg-canvas' : 'rounded-tr-lg bg-accent-soft'
           } ${active ? 'ring-accent' : 'ring-transparent'}`}
         >

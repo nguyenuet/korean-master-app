@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import { Play, Square } from 'lucide-react';
 import { AudioService } from '../../services/audio';
 import type { Dialogue } from '../../types';
 import { SpeakButton, useAudioState } from '../ui/SpeakButton';
 import { DialogueBubble } from './DialogueBubble';
+import { DialoguePlayer } from './DialoguePlayer';
 import { RolePlay } from './RolePlay';
 
 export function DialogueTab({ dialogue, unitId }: { dialogue: Dialogue; unitId: string }) {
@@ -12,13 +12,6 @@ export function DialogueTab({ dialogue, unitId }: { dialogue: Dialogue; unitId: 
   const audio = useAudioState();
 
   const ids = dialogue.lines.map((_, i) => `dlg:${unitId}:${i}`);
-  const at = audio.playingId ? ids.indexOf(audio.playingId) : -1;
-  const playing = at >= 0;
-
-  const playAll = () => {
-    if (playing) return AudioService.stop();
-    void AudioService.playSequence(dialogue.lines.map((l, i) => ({ text: l.ko, voice: dialogue.speakers[l.speaker].gender, id: ids[i] })));
-  };
 
   const choose = (next: 'A' | 'B' | null) => {
     AudioService.stop();
@@ -49,23 +42,14 @@ export function DialogueTab({ dialogue, unitId }: { dialogue: Dialogue; unitId: 
         <>
           {/* Player: stays in reach while the conversation scrolls */}
           <div className="sticky top-[7.5rem] z-[5] -mx-4 mt-4 bg-surface px-4 py-2 sm:mx-0 sm:px-0">
-            <div className="flex items-center gap-3 rounded-full border border-line bg-surface p-1.5 pr-5 shadow-lift sm:gap-5">
-              <button onClick={playAll} className="btn-primary">
-                {playing ? <Square className="h-4 w-4 fill-current" /> : <Play className="h-4 w-4 fill-current" />}
-                {playing ? 'Dừng' : 'Nghe cả bài'}
-              </button>
-              <div className="flex h-1.5 min-w-0 flex-1 gap-1" aria-hidden="true">
-                {ids.map((id, i) => (
-                  <span key={id} className={`flex-1 rounded-full transition-colors ${playing && i <= at ? 'bg-accent' : 'bg-ink/10'}`} />
-                ))}
-              </div>
+            <DialoguePlayer dialogue={dialogue} ids={ids}>
               <button
                 onClick={() => setShowVi((s) => !s)}
                 className="min-h-[44px] whitespace-nowrap text-[15px] font-semibold text-ink-soft hover:text-ink"
               >
                 {showVi ? 'Ẩn dịch' : 'Hiện dịch'}
               </button>
-            </div>
+            </DialoguePlayer>
           </div>
 
           <ol className="mt-8 space-y-6">
