@@ -8,7 +8,8 @@ import { VocabTab } from './VocabTab';
 import { GrammarTab } from './GrammarTab';
 import { DialogueTab } from './DialogueTab';
 import { PracticeTab } from './PracticeTab';
-import { useProgress } from '../services/progress';
+import { vocabKey } from '../services/collections';
+import { progressStore, useProgress } from '../services/progress';
 import { LEVELS } from '../data/curriculum';
 
 type Tab = 'vocab' | 'grammar' | 'dialogue' | 'practice';
@@ -79,15 +80,20 @@ export function UnitView({ unit, onGo }: { unit: Unit; onGo: (to: string) => voi
       </div>
 
       <div className="pt-6 sm:pt-8" role="tabpanel">
-        {tab === 'vocab' && <VocabTab vocab={unit.vocab} unitId={unit.id} />}
+        {tab === 'vocab' && <VocabTab words={unit.vocab.map((vocab) => ({ key: vocabKey(unit.id, vocab.ko), vocab }))} />}
         {tab === 'grammar' && <GrammarTab grammar={unit.grammar} unitId={unit.id} />}
         {tab === 'dialogue' && <DialogueTab dialogue={unit.dialogue} unitId={unit.id} />}
         {tab === 'practice' && (
           <PracticeTab
             exercises={unit.exercises}
-            unitId={unit.id}
-            onFinish={() => onGo(`level-${unit.level}`)}
-            onNextUnit={nextUnit && (() => onGo(nextUnit.id))}
+            onSubmit={(score) => progressStore.completeUnit(unit.id, score)}
+            texts={{ pass: 'Hoàn thành bài học', fail: 'Chưa đạt, làm lại nhé', need: 'Đúng từ 6 câu là hoàn thành bài.' }}
+            back={{ label: 'Về lộ trình', run: () => onGo(`level-${unit.level}`) }}
+            next={
+              nextUnit?.level === unit.level
+                ? { label: 'Bài tiếp theo', run: () => onGo(nextUnit.id) }
+                : { label: 'Kiểm tra cuối cấp', run: () => onGo(`exam-${unit.level}`) }
+            }
           />
         )}
       </div>

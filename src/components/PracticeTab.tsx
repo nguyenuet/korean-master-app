@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
-import { ArrowLeft, ArrowRight, ChevronRight, RotateCcw, Undo2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Bookmark, ChevronRight, RotateCcw, Undo2 } from 'lucide-react';
 import type { Exercise } from '../types';
 import { Mark, MatchBoard, OptionGrid } from './PracticeParts';
+import { SaveButton } from './SaveButton';
 import { SpeakButton } from './SpeakButton';
 import { AudioService } from '../services/audio';
-import { progressStore } from '../services/progress';
+import { exerciseKey, outlineOf, saveUi } from '../services/collections';
 
-interface Answer {
+export interface Answer {
   choice?: number;
   order?: number[]; // indices into shuffled word list
   match?: Record<number, number>; // ko index -> original vi index
@@ -24,6 +25,11 @@ function shuffle<T>(arr: T[], seed: string): T[] {
   }
   return out;
 }
+
+const sourceOf = (ex: Exercise) => {
+  const u = outlineOf(exerciseKey(ex.id));
+  return u ? `Bài ${u.number}: ${u.title}` : '';
+};
 
 function isAnswered(ex: Exercise, a?: Answer): boolean {
   if (!a) return false;
@@ -45,23 +51,46 @@ function isCorrect(ex: Exercise, a: Answer | undefined, words: { w: string }[]):
   return a.choice === ex.answer;
 }
 
+interface Action {
+  label: string;
+  run: () => void;
+}
+
+/** A set of questions answered freely and marked only when handed in: a lesson, a level exam or a collection */
 export function PracticeTab({
   exercises,
-  unitId,
-  onFinish,
-  onNextUnit,
+  initialAnswers = {},
+  onAnswers,
+  onSubmit,
+  texts,
+  showSource,
+  restart: newRound,
+  back,
+  next,
 }: {
   exercises: Exercise[];
-  unitId: string;
-  onFinish: () => void;
-  onNextUnit?: () => void;
+  initialAnswers?: Record<number, Answer>;
+  onAnswers?: (answers: Record<number, Answer>) => void;
+  onSubmit: (score: number) => void;
+  /** Result headings, and the line shown below a failed one */
+  texts: { pass: string; fail: string; need: string };
+  /** Name the lesson each question comes from, once handed in */
+  showSource?: boolean;
+  /** Replaces starting the same questions over */
+  restart?: Action;
+  back: Action;
+  next?: Action;
 }) {
   const [idx, setIdx] = useState(0);
-  const [answers, setAnswers] = useState<Record<number, Answer>>({});
+  const [answers, setAnswers] = useState<Record<number, Answer>>(initialAnswers);
   const [submitted, setSubmitted] = useState(false);
   const [view, setView] = useState<'quiz' | 'summary'>('quiz');
   const [matchSel, setMatchSel] = useState<number | null>(null);
   const [confirming, setConfirming] = useState(false);
+
+  useEffect(() => {
+    if (!submitted) onAnswers?.(answers);
+  }, [answers]);
 
   // Deterministic shuffles per exercise
   const shuffled = useMemo(
@@ -107,7 +136,7 @@ export function PracticeTab({
     AudioService.stop();
     setSubmitted(true);
     setView('summary');
-    progressStore.completeUnit(unitId, score);
+    onSubmit(score);
     if (score >= 60) {
       try {
         void confetti({ particleCount: 100, spread: 75, origin: { y: 0.6 }, colors: ['#f4623a', '#ffc23d', '#2f5bea', '#1c9a74', '#f59cba'], disableForReducedMotion: true });
@@ -119,6 +148,7 @@ export function PracticeTab({
 
   const restart = () => {
     AudioService.stop();
+    if (newRound) return newRound.run();
     setAnswers({});
     setSubmitted(false);
     setView('quiz');
@@ -142,37 +172,49 @@ export function PracticeTab({
   // ---------------- Summary after submission ----------------
   if (submitted && view === 'summary') {
     const passed = score >= 60;
+    const wrong = exercises.filter((_, i) => !results[i]);
     return (
       <div className="animate-pop">
         <div className={`rounded-[28px] px-6 py-10 text-center ${passed ? 'bg-accent-soft' : 'bg-canvas'}`}>
           <p className={'text-7xl font-extrabold tabular-nums tracking-tight'}>
             {correctCount}/{exercises.length}
           </p>
-          <h2 className="mt-3 text-2xl font-extrabold">{passed ? 'Hoàn thành bài học' : 'Chưa đạt, làm lại nhé'}</h2>
+          <h2 className="mt-3 text-2xl font-extrabold">{passed ? texts.pass : texts.fail}</h2>
           <p className="mt-1 text-sm text-ink-mute">
             {correctCount === exercises.length
-              ? 'Đúng hết cả bài.'
+              ? 'Đúng hết tất cả.'
               : passed
                 ? 'Bấm vào câu sai để xem đáp án và giải thích.'
-                : 'Đúng từ 6 câu là hoàn thành bài.'}
+                : texts.need}
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-2.5">
             <button onClick={restart} className={passed ? 'btn-quiet' : 'btn-primary'}>
-              <RotateCcw className="h-4 w-4" /> Làm lại
+              <RotateCcw className="h-4 w-4" /> {newRound?.label ?? 'Làm lại'}
             </button>
-            {passed && onNextUnit ? (
-              <button onClick={onNextUnit} className="btn-primary">
-                Bài tiếp theo <ArrowRight className="h-4 w-4" />
+            {passed && next ? (
+              <button onClick={next.run} className="btn-primary">
+                {next.label} <ArrowRight className="h-4 w-4" />
               </button>
             ) : (
-              <button onClick={onFinish} className="btn-quiet">
-                Về lộ trình
+              <button onClick={back.run} className="btn-quiet">
+                {back.label}
               </button>
             )}
           </div>
         </div>
 
-        <ul className="mt-6 divide-y divide-line border-y border-line">
+        {wrong.length > 0 && (
+          <div className="mt-4 flex justify-end">
+            <button
+              onClick={() => saveUi.pick(wrong.map((e) => exerciseKey(e.id)))}
+              className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-accent-text hover:text-ink"
+            >
+              <Bookmark className="h-5 w-5" /> Lưu {wrong.length} câu sai để ôn lại
+            </button>
+          </div>
+        )}
+
+        <ul className="mt-2 divide-y divide-line border-y border-line">
           {exercises.map((e, i) => (
             <li key={e.id}>
               <button
@@ -181,7 +223,7 @@ export function PracticeTab({
               >
                 <Mark ok={results[i]} />
                 <span className="w-14 shrink-0 text-sm font-semibold">Câu {i + 1}</span>
-                <span className="flex-1 truncate text-sm text-ink-mute">{isAnswered(e, answers[i]) ? e.prompt : 'Bỏ trống'}</span>
+                <span className="flex-1 truncate text-sm text-ink-mute">{showSource ? sourceOf(e) : isAnswered(e, answers[i]) ? e.prompt : 'Bỏ trống'}</span>
                 <ChevronRight className="h-4 w-4 shrink-0 text-ink-mute" />
               </button>
             </li>
@@ -223,7 +265,10 @@ export function PracticeTab({
       </nav>
 
       <div className="mt-7 space-y-6">
-        <p className="text-lg font-bold">{ex.prompt}</p>
+        <div className="flex items-start justify-between gap-4">
+          <p className="pt-2 text-lg font-bold">{ex.prompt}</p>
+          <SaveButton itemKey={exerciseKey(ex.id)} label />
+        </div>
 
         {ex.type === 'fill' && (
           <>
@@ -369,6 +414,7 @@ export function PracticeTab({
                 {correctHere ? 'Đúng rồi' : isAnswered(ex, answers[idx]) ? 'Chưa đúng' : 'Bạn bỏ trống câu này'}
               </p>
               <p className="mt-1 text-[15px] leading-relaxed text-ink-soft">{ex.explanation}</p>
+              {showSource && <p className="mt-2 text-sm font-semibold text-ink-mute">{sourceOf(ex)}</p>}
             </div>
           </div>
         )}

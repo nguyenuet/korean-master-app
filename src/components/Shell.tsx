@@ -1,4 +1,4 @@
-import { ChevronLeft, Cloud, CloudOff, Flame, House, Search } from 'lucide-react';
+import { Bookmark, ChevronLeft, Cloud, CloudOff, Flame, House, Search } from 'lucide-react';
 import { LEVELS, hasUnit } from '../data/curriculum';
 import { useProgress } from '../services/progress';
 import { themeOf } from '../theme';
@@ -7,16 +7,18 @@ function Logo({ onClick }: { onClick: () => void }) {
   return (
     <button onClick={onClick} className="flex shrink-0 items-center gap-2.5 whitespace-nowrap rounded-xl">
       <span className="grid h-9 w-9 place-items-center rounded-[11px] bg-ink pb-px font-ko text-lg font-extrabold text-white">한</span>
-      <span className="text-[17px] font-extrabold tracking-tight">Korean Master</span>
+      <span className="hidden text-[17px] font-extrabold tracking-tight min-[430px]:block">Korean Master</span>
     </button>
   );
 }
 
 export function Sidebar({
+  page,
   level,
   onGo,
   onOpenSync,
 }: {
+  page: string;
   level: number | null;
   onGo: (to: string) => void;
   onOpenSync: () => void;
@@ -32,8 +34,15 @@ export function Sidebar({
       </div>
 
       <nav className="mt-6 flex-1 space-y-1 overflow-y-auto" aria-label="Điều hướng">
-        <button onClick={() => onGo('')} aria-current={level === null ? 'page' : undefined} className={`${item} ${tone(level === null)}`}>
+        <button onClick={() => onGo('')} aria-current={page === '' ? 'page' : undefined} className={`${item} ${tone(page === '')}`}>
           <House className="h-5 w-5" /> Trang chủ
+        </button>
+        <button
+          onClick={() => onGo('bo-suu-tap')}
+          aria-current={page.startsWith('bo-') ? 'page' : undefined}
+          className={`${item} ${tone(page.startsWith('bo-'))}`}
+        >
+          <Bookmark className="h-5 w-5" /> Bộ sưu tập
         </button>
         <p className="px-3 pb-1 pt-6 text-[13px] font-semibold text-ink-mute">Cấp độ</p>
         {LEVELS.map((l) => (
@@ -80,7 +89,8 @@ export function TopBar({
   onOpenSync: () => void;
 }) {
   const { progress } = useProgress();
-  const up = hasUnit(page) ? `level-${page[1]}` : '';
+  const inside = hasUnit(page) ? page[1] : page.startsWith('exam-') ? page[5] : null;
+  const up = inside ? `level-${inside}` : page.startsWith('bo-') && page !== 'bo-suu-tap' ? 'bo-suu-tap' : '';
 
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-white">
@@ -89,7 +99,7 @@ export function TopBar({
           {page ? (
             <button onClick={() => onGo(up)} className="-ml-2 inline-flex h-11 items-center gap-1 rounded-full pl-1.5 pr-3 text-[15px] font-semibold text-ink-soft hover:bg-ink/5 hover:text-ink">
               <ChevronLeft className="h-5 w-5" />
-              {up ? LEVELS[Number(page[1]) - 1].name : 'Trang chủ'}
+              {inside ? LEVELS[Number(inside) - 1].name : up ? 'Bộ sưu tập' : 'Trang chủ'}
             </button>
           ) : (
             <>
@@ -120,6 +130,9 @@ export function TopBar({
             <Flame className={`h-5 w-5 ${progress.streak > 0 ? 'fill-flame text-flame' : 'text-ink-mute'}`} />
             {progress.streak}
           </span>
+          <button onClick={() => onGo('bo-suu-tap')} className="icon-btn lg:hidden" aria-label="Bộ sưu tập">
+            <Bookmark className="h-5 w-5" />
+          </button>
           <button onClick={onOpenSync} className="icon-btn lg:hidden" aria-label="Đồng bộ tiến độ">
             <Cloud className={`h-5 w-5 ${progress.username ? 'text-good' : ''}`} />
           </button>

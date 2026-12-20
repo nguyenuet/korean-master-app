@@ -1,13 +1,15 @@
 import { useEffect, useState } from 'react';
-import { ArrowLeft, ArrowRight, Eye, EyeOff, Layers, List } from 'lucide-react';
-import type { Vocab } from '../types';
+import { ArrowLeft, ArrowRight, Eye, EyeOff, Bookmark, Layers, List } from 'lucide-react';
+import { saveUi, type SavedWord } from '../services/collections';
+import { SaveButton } from './SaveButton';
 import { SpeakButton } from './SpeakButton';
 import { AudioService } from '../services/audio';
 
-export function VocabTab({ vocab, unitId }: { vocab: Vocab[]; unitId: string }) {
+/** `within`: shown inside this collection, so the save buttons take words out of it */
+export function VocabTab({ words, within }: { words: SavedWord[]; within?: string }) {
   const [mode, setMode] = useState<'list' | 'flashcard'>('list');
   const [covered, setCovered] = useState(false);
-  const [shown, setShown] = useState<Set<number>>(new Set());
+  const [shown, setShown] = useState<Set<string>>(new Set());
 
   return (
     <div>
@@ -21,29 +23,39 @@ export function VocabTab({ vocab, unitId }: { vocab: Vocab[]; unitId: string }) 
           </button>
         </div>
         {mode === 'list' && (
-          <button
-            onClick={() => {
-              setCovered((c) => !c);
-              setShown(new Set());
-            }}
-            aria-pressed={covered}
-            className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-ink-soft hover:text-ink"
-          >
-            {covered ? <Eye className="h-[18px] w-[18px]" /> : <EyeOff className="h-[18px] w-[18px]" />}
-            {covered ? 'Hiện nghĩa' : 'Che nghĩa'}
-          </button>
+          <div className="flex flex-wrap items-center gap-x-5">
+            {!within && (
+              <button
+                onClick={() => saveUi.pick(words.map((w) => w.key))}
+                className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-ink-soft hover:text-ink"
+              >
+                <Bookmark className="h-[18px] w-[18px]" /> Lưu cả bài
+              </button>
+            )}
+            <button
+              onClick={() => {
+                setCovered((c) => !c);
+                setShown(new Set());
+              }}
+              aria-pressed={covered}
+              className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-ink-soft hover:text-ink"
+            >
+              {covered ? <Eye className="h-[18px] w-[18px]" /> : <EyeOff className="h-[18px] w-[18px]" />}
+              {covered ? 'Hiện nghĩa' : 'Che nghĩa'}
+            </button>
+          </div>
         )}
       </div>
 
       {mode === 'flashcard' ? (
-        <Flashcards vocab={vocab} />
+        <Flashcards words={words} within={within} />
       ) : (
         <ul className="divide-y divide-line border-y border-line">
-          {vocab.map((v, i) => {
-            const hidden = covered && !shown.has(i);
+          {words.map(({ key, vocab: v }) => {
+            const hidden = covered && !shown.has(key);
             return (
-              <li key={`${unitId}-v-${i}`} className="flex items-start gap-3 py-4 sm:gap-5">
-                <SpeakButton text={v.ko} id={`v:${unitId}:${i}`} />
+              <li key={key} className="flex items-start gap-2 py-4 sm:gap-5">
+                <SpeakButton text={v.ko} id={key} />
                 <div className="grid min-w-0 flex-1 gap-x-8 gap-y-3 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
                   <div className="min-w-0">
                     <p className="flex flex-wrap items-baseline gap-x-2.5">
@@ -52,7 +64,7 @@ export function VocabTab({ vocab, unitId }: { vocab: Vocab[]; unitId: string }) 
                     </p>
                     {hidden ? (
                       <button
-                        onClick={() => setShown((s) => new Set(s).add(i))}
+                        onClick={() => setShown((s) => new Set(s).add(key))}
                         className="mt-1.5 h-8 rounded-lg bg-accent-soft px-4 text-sm font-semibold text-accent-text"
                       >
                         Xem nghĩa
@@ -69,9 +81,10 @@ export function VocabTab({ vocab, unitId }: { vocab: Vocab[]; unitId: string }) 
                       <p className="font-ko text-[17px] leading-relaxed">{v.example}</p>
                       {!hidden && <p className="text-sm leading-relaxed text-ink-mute">{v.exampleVi}</p>}
                     </div>
-                    <SpeakButton text={v.example} id={`ve:${unitId}:${i}`} size="sm" />
+                    <SpeakButton text={v.example} id={`x${key}`} size="sm" />
                   </div>
                 </div>
+                <SaveButton itemKey={key} within={within} />
               </li>
             );
           })}
@@ -81,16 +94,17 @@ export function VocabTab({ vocab, unitId }: { vocab: Vocab[]; unitId: string }) 
   );
 }
 
-function Flashcards({ vocab }: { vocab: Vocab[] }) {
-  const [idx, setIdx] = useState(0);
+function Flashcards({ words, within }: { words: SavedWord[]; within?: string }) {
+  const [at, setIdx] = useState(0);
+  const idx = Math.min(at, words.length - 1); // the last card may have just been taken out
   const [flipped, setFlipped] = useState(false);
-  const card = vocab[idx];
+  const { key, vocab: card } = words[idx];
 
   const go = (delta: number) => {
-    const next = (idx + delta + vocab.length) % vocab.length;
+    const next = (idx + delta + words.length) % words.length;
     setFlipped(false);
     setIdx(next);
-    void AudioService.play(vocab[next].ko, { id: `fc:${vocab[next].ko}` });
+    void AudioService.play(words[next].vocab.ko, { id: `fc:${words[next].vocab.ko}` });
   };
 
   useEffect(() => {
@@ -112,15 +126,16 @@ function Flashcards({ vocab }: { vocab: Vocab[] }) {
     <div className="mx-auto max-w-2xl">
       <div className="mb-4 flex items-center gap-4">
         <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-ink/[0.07]">
-          <div className="h-full rounded-full bg-accent transition-[width]" style={{ width: `${((idx + 1) / vocab.length) * 100}%` }} />
+          <div className="h-full rounded-full bg-accent transition-[width]" style={{ width: `${((idx + 1) / words.length) * 100}%` }} />
         </div>
         <span className="text-sm font-semibold tabular-nums text-ink-mute">
-          {idx + 1}/{vocab.length}
+          {idx + 1}/{words.length}
         </span>
+        <SaveButton itemKey={key} within={within} />
       </div>
 
       {/* key: a new card starts face up instead of showing its back while turning */}
-      <div key={idx} className="flip cursor-pointer select-none" onClick={() => setFlipped((f) => !f)}>
+      <div key={key} className="flip cursor-pointer select-none" onClick={() => setFlipped((f) => !f)}>
         <div className={`flip-inner ${flipped ? 'flipped' : ''}`}>
           <div className={`${face} bg-accent-soft ${flipped ? 'pointer-events-none' : ''}`} aria-hidden={flipped}>
             <div className="font-ko text-5xl font-extrabold tracking-tight sm:text-7xl">{card.ko}</div>

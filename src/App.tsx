@@ -1,22 +1,26 @@
 import { useEffect, useState } from 'react';
-import { LoaderCircle } from 'lucide-react';
 import { LEVELS, hasUnit, loadUnit } from './data/curriculum';
+import { CollectionPage, CollectionsPage } from './components/CollectionsPage';
+import { ExamPage } from './components/ExamPage';
 import { Home } from './components/Home';
 import { LevelPage } from './components/LevelPage';
+import { Loading } from './components/Loading';
+import { SaveLayer } from './components/SavePicker';
 import { SearchDialog } from './components/SearchDialog';
 import { Sidebar, TopBar } from './components/Shell';
 import { SyncModal } from './components/SyncModal';
 import { UnitView } from './components/UnitView';
 import { AudioService } from './services/audio';
+import { useCollections } from './services/collections';
 import { accentOf } from './theme';
 import type { Unit } from './types';
 
 const LAST_UNIT = 'km_last_unit';
 
-/** '' = home, 'level-4' = a level, 's4-u1' = a lesson */
+/** '' = home, 'level-4' = a level, 's4-u1' = a lesson, 'exam-4' = its exam, 'bo-suu-tap' = collections, 'bo-<id>' = one of them */
 const pageFromHash = () => {
   const h = window.location.hash.slice(1);
-  return hasUnit(h) || LEVELS.some((l) => `level-${l.id}` === h) ? h : '';
+  return hasUnit(h) || LEVELS.some((l) => `level-${l.id}` === h || `exam-${l.id}` === h) || /^bo-(suu-tap|[a-z0-9]{6,24})$/.test(h) ? h : '';
 };
 
 export function App() {
@@ -56,7 +60,9 @@ export function App() {
   };
 
   const unitId = hasUnit(page) ? page : null;
-  const level = page ? Number(page.match(/\d/)![0]) : null;
+  const level = page && !page.startsWith('bo-') ? Number(page.match(/\d/)![0]) : null;
+  const list = useCollections();
+  const collection = list.find((c) => `bo-${c.id}` === page);
 
   const [unit, setUnit] = useState<Unit | null>(null);
   const [loadError, setLoadError] = useState(false);
@@ -78,7 +84,7 @@ export function App() {
 
   return (
     <div className="min-h-screen lg:pl-64" style={level ? accentOf(level) : undefined}>
-      <Sidebar level={level} onGo={go} onOpenSync={() => setShowSync(true)} />
+      <Sidebar page={page} level={level} onGo={go} onOpenSync={() => setShowSync(true)} />
       <TopBar page={page} onGo={go} onOpenSearch={() => setShowSearch(true)} onOpenSync={() => setShowSync(true)} />
 
       <main className="mx-auto w-full max-w-6xl px-4 pb-20 pt-5 sm:px-8 sm:pt-8">
@@ -86,19 +92,14 @@ export function App() {
           unit ? (
             <UnitView key={unit.id} unit={unit} onGo={go} />
           ) : (
-            <div className="grid min-h-[60vh] place-items-center text-sm text-ink-mute" role="status">
-              {loadError ? (
-                <div className="space-y-4 text-center">
-                  <p>Không tải được bài học. Kiểm tra mạng rồi thử lại nhé.</p>
-                  <button onClick={() => window.location.reload()} className="btn-quiet">
-                    Thử lại
-                  </button>
-                </div>
-              ) : (
-                <LoaderCircle className="h-6 w-6 animate-spin" aria-label="Đang tải bài học" />
-              )}
-            </div>
+            <Loading failed={loadError} what="bài học" />
           )
+        ) : page.startsWith('exam-') ? (
+          <ExamPage key={page} level={LEVELS[level! - 1]} onGo={go} />
+        ) : collection ? (
+          <CollectionPage key={page} collection={collection} onGo={go} />
+        ) : page.startsWith('bo-') ? (
+          <CollectionsPage onGo={go} />
         ) : level ? (
           <LevelPage level={LEVELS[level - 1]} onGo={go} />
         ) : (
@@ -107,6 +108,7 @@ export function App() {
       </main>
 
       {showSearch && <SearchDialog onClose={() => setShowSearch(false)} onGo={go} />}
+      <SaveLayer />
       {showSync && <SyncModal onClose={() => setShowSync(false)} />}
     </div>
   );

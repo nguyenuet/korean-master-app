@@ -1,3 +1,5 @@
+import type { Collection } from './shared/collections';
+
 // ===== Curriculum types =====
 
 export type Voice = 'female' | 'male';
@@ -172,6 +174,8 @@ export interface ProgressState {
   streak: number;
   last_active_date: string | null; // YYYY-MM-DD
   activity: string[]; // all YYYY-MM-DD active dates (full multi-year history)
+  /** Lessons (s1-u3) and level exams (s1-exam) */
   units: Record<string, UnitProgress>;
+  collections: Collection[];
   lastSyncedAt: string | null;
 }

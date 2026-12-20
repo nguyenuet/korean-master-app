@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import { cleanCollections, mergeCollections, type Collection } from '../shared/collections';
 import type { ProgressState, UnitProgress } from '../types';
 
 /**
@@ -33,6 +34,7 @@ const defaultState: ProgressState = {
   last_active_date: null,
   activity: [],
   units: {},
+  collections: [],
   lastSyncedAt: null,
 };
 
@@ -55,6 +57,7 @@ function load(): ProgressState {
       last_active_date: parsed.last_active_date ?? null,
       activity: Array.isArray(parsed.activity) ? parsed.activity : [],
       units: parsed.units ?? {},
+      collections: cleanCollections(parsed.collections),
       lastSyncedAt: parsed.lastSyncedAt ?? null,
     };
   } catch {
@@ -158,6 +161,10 @@ export const progressStore = {
     });
   },
 
+  updateCollections(fn: (list: Collection[]) => Collection[]) {
+    setProgress((p) => ({ ...p, collections: fn(p.collections) }));
+  },
+
   /** Link (or create) a cloud account and merge progress */
   async login(username: string, pin: string): Promise<{ ok: boolean; message: string; created?: boolean }> {
     const r = await callApi(username, pin);
@@ -212,6 +219,7 @@ async function callApi(
           last_active_date: p.last_active_date,
           activity: p.activity,
           units: Object.values(p.units),
+          collections: p.collections,
         },
       }),
     });
@@ -239,6 +247,7 @@ async function callApi(
         last_active_date: body.user.last_active_date,
         activity: body.user.activity as string[],
         units,
+        collections: mergeCollections(cur.collections, cleanCollections(body.collections)),
         lastSyncedAt: body.syncedAt,
       };
       return cur.activity.includes(todayStr()) ? markActive(next) : next;

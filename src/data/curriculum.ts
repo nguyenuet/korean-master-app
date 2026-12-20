@@ -185,7 +185,7 @@ export const LEVELS: Level[] = [
   },
 ];
 
-const OUTLINES = new Map(LEVELS.flatMap((l) => l.units).map((u) => [u.id, u]));
+export const OUTLINES = new Map(LEVELS.flatMap((l) => l.units).map((u) => [u.id, u]));
 
 /** Lesson bodies are separate chunks, downloaded only when a lesson is opened */
 const bodies = import.meta.glob<UnitContent>('./units/*.json', { import: 'default' });

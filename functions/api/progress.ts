@@ -9,6 +9,8 @@
  *        and returns the merged state.
  */
 
+import { cleanCollections, mergeCollections } from '../../src/shared/collections';
+
 interface Env {
   DB: D1Database;
 }
@@ -26,6 +28,7 @@ interface ClientData {
   daily_goal?: number;
   activity?: string[];
   units?: UnitRow[];
+  collections?: unknown;
 }
 
 interface UserRow {
@@ -165,6 +168,21 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   }
 
   try {
+    // ---- Merge collections (latest change of each item wins) ----
+    const saved = await env.DB.prepare('SELECT data FROM collections WHERE username = ?').bind(username).first<{ data: string }>();
+    const stored = cleanCollections(saved ? JSON.parse(saved.data) : []);
+    const collections = mergeCollections(stored, cleanCollections(data.collections));
+    const text = JSON.stringify(collections);
+    if (text.length > 600_000) return json({ error: 'Bộ sưu tập quá lớn để đồng bộ. Hãy xóa bớt.' }, 413);
+    if (text !== JSON.stringify(stored)) {
+      stmts.push(
+        env.DB.prepare(
+          `INSERT INTO collections (username, data) VALUES (?, ?)
+           ON CONFLICT(username) DO UPDATE SET data = excluded.data, updated_at = datetime('now')`,
+        ).bind(username, text),
+      );
+    }
+
     await env.DB.batch(stmts);
     const { results } = await env.DB.prepare(
       'SELECT unit_id, completed, best_score FROM progress WHERE username = ?',
@@ -181,6 +199,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
         completed: !!r.completed,
         best_score: r.best_score,
       })),
+      collections,
       syncedAt: new Date().toISOString(),
     });
   } catch (e) {
