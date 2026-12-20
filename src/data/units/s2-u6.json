@@ -5,14 +5,14 @@
    "vi": "ngã tư",
    "roman": "sageori",
    "note": "사 (bốn) + 거리 (phố). 삼거리 = ngã ba.",
-   "example": "사거리에서 오른쪽으로 가세요.",
+   "example": "[사거리]에서 오른쪽으로 가세요.",
    "exampleVi": "Đến ngã tư thì rẽ phải."
   },
   {
    "ko": "횡단보도",
    "vi": "vạch sang đường cho người đi bộ",
    "roman": "hoengdanbodo",
-   "example": "횡단보도 앞에서 만나요.",
+   "example": "[횡단보도] 앞에서 만나요.",
    "exampleVi": "Gặp nhau trước vạch sang đường nhé."
   },
   {
@@ -20,7 +20,7 @@
    "vi": "đèn giao thông",
    "roman": "sinhodeung",
    "note": "Gốc Hán: 신호등 = tín hiệu đăng.",
-   "example": "신호등 앞에 차가 많아요.",
+   "example": "[신호등] 앞에 차가 많아요.",
    "exampleVi": "Trước đèn giao thông có nhiều xe."
   },
   {
@@ -28,7 +28,7 @@
    "vi": "cầu vượt cho người đi bộ",
    "roman": "yukgyo",
    "note": "[육꾜].",
-   "example": "학교 앞에 육교가 있어요.",
+   "example": "학교 앞에 [육교]가 있어요.",
    "exampleVi": "Trước trường có cầu vượt."
   },
   {
@@ -36,7 +36,7 @@
    "vi": "phía đối diện, bên kia đường",
    "roman": "geonneopyeon",
    "note": "Cùng gốc với 건너다 (băng qua).",
-   "example": "은행은 학교 건너편에 있어요.",
+   "example": "은행은 학교 [건너편]에 있어요.",
    "exampleVi": "Ngân hàng ở đối diện trường học."
   },
   {
@@ -44,7 +44,7 @@
    "vi": "lối ra, cửa ra",
    "roman": "chulgu",
    "note": "Trái nghĩa: 입구 (lối vào).",
-   "example": "3번 출구로 나오세요.",
+   "example": "3번 [출구]로 나오세요.",
    "exampleVi": "Hãy ra ở cửa số 3."
   },
   {
@@ -52,7 +52,7 @@
    "vi": "băng qua, sang (đường, cầu)",
    "roman": "geonneoda",
    "note": "Mẫu: 길을 건너다. Dạng 어요: 건너요.",
-   "example": "여기에서 길을 건너세요.",
+   "example": "여기에서 길을 [건너세요].",
    "exampleVi": "Hãy sang đường ở đây."
   },
   {
@@ -60,14 +60,14 @@
    "vi": "rẽ, quay",
    "roman": "dolda",
    "note": "Patchim ㄹ: 도세요, 도는. Mẫu: 왼쪽으로 돌다.",
-   "example": "은행 앞에서 왼쪽으로 도세요.",
+   "example": "은행 앞에서 왼쪽으로 [도세요].",
    "exampleVi": "Đến trước ngân hàng thì rẽ trái."
   },
   {
    "ko": "지나다",
    "vi": "đi qua, qua khỏi",
    "roman": "jinada",
-   "example": "병원을 지나서 오른쪽으로 가세요.",
+   "example": "병원을 [지나서] 오른쪽으로 가세요.",
    "exampleVi": "Đi qua bệnh viện rồi rẽ phải."
   },
   {
@@ -75,7 +75,7 @@
    "vi": "thẳng",
    "roman": "ttokbaro",
    "note": "[똑빠로]. Nghĩa gần giống 쭉.",
-   "example": "이 길로 똑바로 가세요.",
+   "example": "이 길로 [똑바로] 가세요.",
    "exampleVi": "Hãy đi thẳng đường này."
   },
   {
@@ -83,7 +83,7 @@
    "vi": "lạc đường",
    "roman": "gireul ilta",
    "note": "잃다 đọc [일타]; 잃었어요 [이러써요].",
-   "example": "명동에서 길을 잃었어요.",
+   "example": "명동에서 [길을 잃었어요].",
    "exampleVi": "Tôi bị lạc đường ở Myeong-dong."
   },
   {
@@ -91,7 +91,7 @@
    "vi": "hỏi, hỏi thử",
    "roman": "mureoboda",
    "note": "Mẫu: N에게/께 물어보다.",
-   "example": "길을 모르면 저에게 물어보세요.",
+   "example": "길을 모르면 저에게 [물어보세요].",
    "exampleVi": "Nếu không biết đường thì hãy hỏi tôi."
   },
   {
@@ -99,7 +99,7 @@
    "vi": "tuyến số ... (tàu điện ngầm)",
    "roman": "hoseon",
    "note": "Đứng sau số Hán Hàn: 1호선 [일호선], 2호선 [이호선].",
-   "example": "서울역에서 4호선을 타세요.",
+   "example": "서울역에서 4[호선]을 타세요.",
    "exampleVi": "Hãy đi tuyến số 4 ở ga Seoul."
   },
   {
@@ -107,7 +107,7 @@
    "vi": "sơ đồ tuyến (tàu, xe buýt)",
    "roman": "noseondo",
    "note": "Gốc Hán: 노선도 = lộ tuyến đồ.",
-   "example": "역에서 지하철 노선도를 봤어요.",
+   "example": "역에서 지하철 [노선도]를 봤어요.",
    "exampleVi": "Tôi đã xem sơ đồ tuyến tàu điện ngầm ở ga."
   },
   {
@@ -115,7 +115,7 @@
    "vi": "ga chuyển tuyến",
    "roman": "hwanseungnyeok",
    "note": "[환승녁]. 환승하다 = 갈아타다 (đổi tàu, đổi xe).",
-   "example": "시청역은 환승역이에요.",
+   "example": "시청역은 [환승역]이에요.",
    "exampleVi": "Ga Tòa thị chính là ga chuyển tuyến."
   },
   {
@@ -123,7 +123,7 @@
    "vi": "xe buýt cao tốc, xe khách đường dài",
    "roman": "gosokbeoseu",
    "note": "고속 (高速) = cao tốc.",
-   "example": "부산까지 고속버스로 갔어요.",
+   "example": "부산까지 [고속버스]로 갔어요.",
    "exampleVi": "Tôi đã đi đến Busan bằng xe khách cao tốc."
   }
  ],
@@ -156,15 +156,15 @@
    ],
    "examples": [
     {
-     "ko": "카페에 가서 친구를 만났어요.",
+     "ko": "카페에 [가서] 친구를 만났어요.",
      "vi": "Tôi đến quán cà phê rồi gặp bạn."
     },
     {
-     "ko": "우리는 주말에 만나서 같이 운동해요.",
+     "ko": "우리는 주말에 만[나서] 같이 운동해요.",
      "vi": "Cuối tuần chúng tôi gặp nhau rồi cùng tập thể dục."
     },
     {
-     "ko": "꽃을 사서 선생님께 드렸어요.",
+     "ko": "꽃을 [사서] 선생님께 드렸어요.",
      "vi": "Tôi mua hoa rồi tặng cô giáo."
     }
    ]
@@ -197,15 +197,15 @@
    ],
    "examples": [
     {
-     "ko": "민수 씨지요?",
-     "vi": "Anh là Minsu phải không?"
+     "ko": "민수 씨[지요]?",
+     "vi": "Anh là Min-su phải không?"
     },
     {
-     "ko": "오늘 날씨가 좋지요?",
+     "ko": "오늘 날씨가 좋[지요]?",
      "vi": "Hôm nay thời tiết đẹp nhỉ?"
     },
     {
-     "ko": "이 버스가 시청에 가지요?",
+     "ko": "이 버스가 시청에 가[지요]?",
      "vi": "Xe buýt này đi tòa thị chính phải không?"
     }
    ]
@@ -243,15 +243,15 @@
    ],
    "examples": [
     {
-     "ko": "첫 번째 사거리에서 왼쪽으로 도세요.",
+     "ko": "[첫 번째] 사거리에서 왼쪽으로 도세요.",
      "vi": "Đến ngã tư thứ nhất thì rẽ trái."
     },
     {
-     "ko": "여기에서 세 번째 역이 서울역이에요.",
+     "ko": "여기에서 [세 번째] 역이 서울역이에요.",
      "vi": "Ga thứ ba tính từ đây là ga Seoul."
     },
     {
-     "ko": "두 번째 건물이 우리 학교예요.",
+     "ko": "[두 번째] 건물이 우리 학교예요.",
      "vi": "Tòa nhà thứ hai là trường tôi."
     }
    ]

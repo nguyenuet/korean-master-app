@@ -1,21 +1,21 @@
 {
  "vocab": [
-  {"ko": "학교", "vi": "trường học", "roman": "hakgyo", "note": "[학꾜] – Gốc Hán: 學校 (học hiệu).", "example": "여기는 학교입니다.", "exampleVi": "Đây là trường học."},
-  {"ko": "교실", "vi": "lớp học, phòng học", "roman": "gyosil", "note": "Gốc Hán: 敎室 (giáo thất).", "example": "교실에 시계가 있습니다.", "exampleVi": "Trong lớp học có đồng hồ."},
-  {"ko": "도서관", "vi": "thư viện", "roman": "doseogwan", "note": "Gốc Hán: 圖書館 (đồ thư quán).", "example": "저기가 도서관입니다.", "exampleVi": "Đằng kia là thư viện."},
-  {"ko": "식당", "vi": "nhà ăn, quán ăn", "roman": "sikdang", "note": "[식땅] – Gốc Hán: 食堂 (thực đường).", "example": "학교에 식당이 있습니다.", "exampleVi": "Trong trường có nhà ăn."},
-  {"ko": "화장실", "vi": "nhà vệ sinh", "roman": "hwajangsil", "example": "화장실이 어디에 있습니까?", "exampleVi": "Nhà vệ sinh ở đâu?"},
-  {"ko": "책", "vi": "sách", "roman": "chaek", "note": "책이 đọc nối âm thành [채기].", "example": "이것은 책입니다.", "exampleVi": "Đây là quyển sách."},
-  {"ko": "공책", "vi": "vở", "roman": "gongchaek", "example": "그것은 제 공책입니다.", "exampleVi": "Đó là quyển vở của tôi."},
-  {"ko": "연필", "vi": "bút chì", "roman": "yeonpil", "note": "연필이 đọc nối âm thành [연피리].", "example": "연필이 있습니까?", "exampleVi": "Bạn có bút chì không?"},
-  {"ko": "볼펜", "vi": "bút bi", "roman": "bolpen", "note": "Từ gốc tiếng Anh: ball pen.", "example": "저것은 볼펜이 아닙니다.", "exampleVi": "Kia không phải là bút bi."},
-  {"ko": "가방", "vi": "cặp, túi xách", "roman": "gabang", "example": "가방에 책이 있습니다.", "exampleVi": "Trong cặp có sách."},
-  {"ko": "책상", "vi": "bàn học, bàn làm việc", "roman": "chaeksang", "note": "[책쌍]", "example": "교실에 책상이 있습니다.", "exampleVi": "Trong lớp học có bàn."},
-  {"ko": "의자", "vi": "ghế", "roman": "uija", "example": "저것은 의자입니다.", "exampleVi": "Kia là cái ghế."},
-  {"ko": "시계", "vi": "đồng hồ", "roman": "sigye", "note": "Thường đọc là [시게].", "example": "이것은 제 시계입니다.", "exampleVi": "Đây là đồng hồ của tôi."},
-  {"ko": "컴퓨터", "vi": "máy tính", "roman": "keompyuteo", "note": "Từ gốc tiếng Anh: computer.", "example": "도서관에 컴퓨터가 있습니다.", "exampleVi": "Trong thư viện có máy tính."},
-  {"ko": "무엇", "vi": "cái gì", "roman": "mueot", "note": "무엇입니까? đọc nối âm thành [무어심니까].", "example": "이것은 무엇입니까?", "exampleVi": "Cái này là cái gì?"},
-  {"ko": "어디", "vi": "đâu, ở đâu", "roman": "eodi", "example": "여기는 어디입니까?", "exampleVi": "Đây là đâu?"}
+  {"ko": "학교", "vi": "trường học", "roman": "hakgyo", "note": "[학꾜] – Gốc Hán: 學校 (học hiệu).", "example": "여기는 [학교]입니다.", "exampleVi": "Đây là trường học."},
+  {"ko": "교실", "vi": "lớp học, phòng học", "roman": "gyosil", "note": "Gốc Hán: 敎室 (giáo thất).", "example": "[교실]에 시계가 있습니다.", "exampleVi": "Trong lớp học có đồng hồ."},
+  {"ko": "도서관", "vi": "thư viện", "roman": "doseogwan", "note": "Gốc Hán: 圖書館 (đồ thư quán).", "example": "저기가 [도서관]입니다.", "exampleVi": "Đằng kia là thư viện."},
+  {"ko": "식당", "vi": "nhà ăn, quán ăn", "roman": "sikdang", "note": "[식땅] – Gốc Hán: 食堂 (thực đường).", "example": "학교에 [식당]이 있습니다.", "exampleVi": "Trong trường có nhà ăn."},
+  {"ko": "화장실", "vi": "nhà vệ sinh", "roman": "hwajangsil", "example": "[화장실]이 어디에 있습니까?", "exampleVi": "Nhà vệ sinh ở đâu?"},
+  {"ko": "책", "vi": "sách", "roman": "chaek", "note": "책이 đọc nối âm thành [채기].", "example": "이것은 [책]입니다.", "exampleVi": "Đây là quyển sách."},
+  {"ko": "공책", "vi": "vở", "roman": "gongchaek", "example": "그것은 제 [공책]입니다.", "exampleVi": "Đó là quyển vở của tôi."},
+  {"ko": "연필", "vi": "bút chì", "roman": "yeonpil", "note": "연필이 đọc nối âm thành [연피리].", "example": "[연필]이 있습니까?", "exampleVi": "Bạn có bút chì không?"},
+  {"ko": "볼펜", "vi": "bút bi", "roman": "bolpen", "note": "Từ gốc tiếng Anh: ball pen.", "example": "저것은 [볼펜]이 아닙니다.", "exampleVi": "Kia không phải là bút bi."},
+  {"ko": "가방", "vi": "cặp, túi xách", "roman": "gabang", "example": "[가방]에 책이 있습니다.", "exampleVi": "Trong cặp có sách."},
+  {"ko": "책상", "vi": "bàn học, bàn làm việc", "roman": "chaeksang", "note": "[책쌍]", "example": "교실에 [책상]이 있습니다.", "exampleVi": "Trong lớp học có bàn."},
+  {"ko": "의자", "vi": "ghế", "roman": "uija", "example": "저것은 [의자]입니다.", "exampleVi": "Kia là cái ghế."},
+  {"ko": "시계", "vi": "đồng hồ", "roman": "sigye", "note": "Thường đọc là [시게].", "example": "이것은 제 [시계]입니다.", "exampleVi": "Đây là đồng hồ của tôi."},
+  {"ko": "컴퓨터", "vi": "máy tính", "roman": "keompyuteo", "note": "Từ gốc tiếng Anh: computer.", "example": "도서관에 [컴퓨터]가 있습니다.", "exampleVi": "Trong thư viện có máy tính."},
+  {"ko": "무엇", "vi": "cái gì", "roman": "mueot", "note": "무엇입니까? đọc nối âm thành [무어심니까].", "example": "이것은 [무엇]입니까?", "exampleVi": "Cái này là cái gì?"},
+  {"ko": "어디", "vi": "đâu, ở đâu", "roman": "eodi", "example": "여기는 [어디]입니까?", "exampleVi": "Đây là đâu?"}
  ],
  "grammar": [
   {
@@ -29,9 +29,9 @@
    ],
    "mistakes": ["❌ 이것는 → ✅ 이것은 (이것 có patchim ㅅ, đọc nối âm thành [이거슨]).", "❌ 이것은 교실입니다 → ✅ 여기는 교실입니다 (giới thiệu nơi mình đang đứng thì dùng 여기).", "Người kia cầm bút và hỏi 이것은 무엇입니까?: ❌ 이것은 연필입니다 → ✅ 그것은 연필입니다 (bút ở gần người nghe, không gần bạn)."],
    "examples": [
-    {"ko": "이것은 무엇입니까?", "vi": "Cái này là cái gì?"},
-    {"ko": "그것은 제 가방입니다.", "vi": "Đó là cặp của tôi."},
-    {"ko": "저기는 화장실입니다.", "vi": "Đằng kia là nhà vệ sinh."}
+    {"ko": "[이것]은 무엇입니까?", "vi": "Cái này là cái gì?"},
+    {"ko": "[그것]은 제 가방입니다.", "vi": "Đó là cặp của tôi."},
+    {"ko": "[저기]는 화장실입니다.", "vi": "Đằng kia là nhà vệ sinh."}
    ]
   },
   {
@@ -45,9 +45,9 @@
    ],
    "mistakes": ["❌ 의자이 있습니다 → ✅ 의자가 있습니다 (의자 không có patchim).", "❌ 책가 있습니다 → ✅ 책이 있습니다 (책 có patchim ㄱ).", "❌ 저가 란입니다 → ✅ 제가 란입니다 (저 + 가 đổi thành 제가)."],
    "examples": [
-    {"ko": "책이 있습니다.", "vi": "Có sách."},
-    {"ko": "저기가 도서관입니다.", "vi": "Đằng kia là thư viện."},
-    {"ko": "누가 선생님입니까? 유나 씨가 선생님입니다.", "vi": "Ai là giáo viên? Yuna là giáo viên."}
+    {"ko": "책[이] 있습니다.", "vi": "Có sách."},
+    {"ko": "저기[가] 도서관입니다.", "vi": "Đằng kia là thư viện."},
+    {"ko": "누[가] 선생님입니까? 유나 씨[가] 선생님입니다.", "vi": "Ai là giáo viên? Yuna là giáo viên."}
    ]
   },
   {
@@ -62,9 +62,9 @@
    ],
    "mistakes": ["❌ 란 씨는 도서관입니다 (muốn nói “Lan ở thư viện”) → ✅ 란 씨는 도서관에 있습니다 (입니다 là “là”, không phải “ở”).", "❌ 학교 식당이 있습니다 (muốn nói “trong trường có nhà ăn”) → ✅ 학교에 식당이 있습니다 (nơi chốn phải có 에).", "❌ 이것은 책이 있습니다 → ✅ 이것은 책입니다 (“là” dùng 입니다, “có” mới dùng 있습니다)."],
    "examples": [
-    {"ko": "화장실이 어디에 있습니까?", "vi": "Nhà vệ sinh ở đâu?"},
-    {"ko": "민수 씨는 교실에 있습니다.", "vi": "Minsu ở trong lớp học."},
-    {"ko": "가방에 볼펜이 없습니다.", "vi": "Trong cặp không có bút bi."}
+    {"ko": "화장실이 어디[에 있습니까]?", "vi": "Nhà vệ sinh ở đâu?"},
+    {"ko": "민수 씨는 교실[에 있습니다].", "vi": "Minsu ở trong lớp học."},
+    {"ko": "가방[에] 볼펜이 [없습니다].", "vi": "Trong cặp không có bút bi."}
    ]
   }
  ],

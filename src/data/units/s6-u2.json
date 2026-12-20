@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"획기적","vi":"mang tính bước ngoặt, đột phá","roman":"hoekgijeok","note":"Phát âm [획끼적]. Dùng 획기적이다, 획기적인 N, 획기적으로.","example":"이 약은 암 치료에 획기적인 변화를 가져왔다.","exampleVi":"Loại thuốc này đã đem lại thay đổi mang tính bước ngoặt trong điều trị ung thư."},
-  {"ko":"상용화되다","vi":"được thương mại hóa, đưa vào sử dụng rộng rãi","roman":"sangyonghwadoeda","note":"상용화 = thương dụng hóa.","example":"접는 화면은 오랜 연구 끝에 상용화되었다.","exampleVi":"Màn hình gập đã được thương mại hóa sau một thời gian dài nghiên cứu."},
-  {"ko":"유전자","vi":"gen","roman":"yujeonja","note":"유전 = di truyền.","example":"눈 색깔은 부모에게서 받은 유전자의 영향을 받는다.","exampleVi":"Màu mắt chịu ảnh hưởng của gen nhận từ bố mẹ."},
-  {"ko":"복제하다","vi":"nhân bản, sao chép","roman":"bokjehada","note":"복제 = phức chế; phát âm [복쩨하다].","example":"과학자들은 1996년에 양을 복제하는 데 성공했다.","exampleVi":"Năm 1996, các nhà khoa học đã nhân bản cừu thành công."},
-  {"ko":"생명 윤리","vi":"đạo đức sinh học","roman":"saengmyeong yulli","note":"생명 = sinh mệnh, 윤리 = luân lý; 윤리 phát âm [율리].","example":"새로운 치료법은 생명 윤리의 문제를 함께 안고 있다.","exampleVi":"Phương pháp điều trị mới mang theo cả vấn đề đạo đức sinh học."},
-  {"ko":"우주 탐사","vi":"thám hiểm vũ trụ","roman":"uju tamsa","note":"우주 = vũ trụ.","example":"우주 탐사에는 엄청난 시간과 비용이 든다.","exampleVi":"Thám hiểm vũ trụ tốn vô cùng nhiều thời gian và chi phí."},
-  {"ko":"가상 현실","vi":"thực tế ảo","roman":"gasang hyeonsil","note":"가상 = giả tưởng, 현실 = hiện thực.","example":"의대생들은 가상 현실로 수술을 연습한다.","exampleVi":"Sinh viên y khoa luyện tập phẫu thuật bằng thực tế ảo."},
-  {"ko":"오류","vi":"lỗi, sai sót","roman":"oryu","note":"Hay gặp: 오류가 발생하다, 오류를 바로잡다.","example":"프로그램에 오류가 발생해서 작업이 중단되었다.","exampleVi":"Chương trình phát sinh lỗi nên công việc bị gián đoạn."},
-  {"ko":"검증하다","vi":"kiểm chứng","roman":"geomjeunghada","note":"검증 = kiểm chứng.","example":"실험 결과는 여러 번 검증해야 믿을 수 있다.","exampleVi":"Kết quả thí nghiệm phải kiểm chứng nhiều lần mới đáng tin."},
-  {"ko":"부작용","vi":"tác dụng phụ","roman":"bujagyong","note":"부작용 = phó tác dụng; phát âm [부자굥].","example":"약을 먹기 전에 부작용을 꼭 확인하세요.","exampleVi":"Trước khi uống thuốc nhớ kiểm tra tác dụng phụ."},
-  {"ko":"통제하다","vi":"kiểm soát, khống chế","roman":"tongjehada","note":"통제 = thống chế.","example":"기계가 스스로 판단하면 사람이 통제하기 어려워진다.","exampleVi":"Nếu máy móc tự phán đoán, con người sẽ khó kiểm soát hơn."},
-  {"ko":"예측하다","vi":"dự đoán","roman":"yecheukada","note":"Phát âm [예츠카다].","example":"이 프로그램은 일주일 뒤의 날씨를 예측한다.","exampleVi":"Chương trình này dự đoán thời tiết của một tuần sau."},
-  {"ko":"도입하다","vi":"đưa vào áp dụng, du nhập","roman":"doipada","note":"도입 = đạo nhập; phát âm [도이파다].","example":"병원은 수술용 로봇을 새로 도입했다.","exampleVi":"Bệnh viện mới đưa robot phẫu thuật vào sử dụng."},
-  {"ko":"가설","vi":"giả thuyết","roman":"gaseol","note":"가설 = giả thuyết. Hay gặp: 가설을 세우다.","example":"연구는 작은 가설을 세우는 일에서 시작된다.","exampleVi":"Nghiên cứu bắt đầu từ việc lập một giả thuyết nhỏ."},
-  {"ko":"인류","vi":"nhân loại, loài người","roman":"illyu","note":"인류 = nhân loại; phát âm [일류].","example":"전기의 발견은 인류의 생활을 완전히 바꾸었다.","exampleVi":"Việc phát hiện ra điện đã thay đổi hoàn toàn đời sống nhân loại."},
-  {"ko":"양날의 검","vi":"con dao hai lưỡi","roman":"yangnarui geom","note":"Nghĩa đen: gươm hai lưỡi. Dùng khi một thứ vừa có lợi vừa có hại.","example":"인터넷은 편리하지만 양날의 검이 될 수도 있다.","exampleVi":"Internet tiện lợi nhưng cũng có thể trở thành con dao hai lưỡi."},
-  {"ko":"사생활 침해","vi":"xâm phạm đời tư","roman":"sasaenghwal chimhae","note":"침해 = xâm hại.","example":"곳곳에 설치된 카메라가 사생활 침해라는 의견도 있다.","exampleVi":"Cũng có ý kiến cho rằng camera lắp khắp nơi là xâm phạm đời tư."},
-  {"ko":"난치병","vi":"bệnh nan y","roman":"nanchibyeong","note":"난치 = nan trị; phát âm [난치뼝].","example":"그는 난치병을 앓으면서도 연구를 계속했다.","exampleVi":"Dù mắc bệnh nan y, ông ấy vẫn tiếp tục nghiên cứu."},
-  {"ko":"무인","vi":"không người (vận hành)","roman":"muin","note":"무인 = vô nhân. Đứng trước danh từ: 무인 매장, 무인 비행기.","example":"동네에 무인 편의점이 세 군데나 생겼다.","exampleVi":"Khu tôi đã mọc lên tới ba cửa hàng tiện lợi không người bán."},
-  {"ko":"경각심","vi":"ý thức cảnh giác","roman":"gyeonggaksim","note":"경각심 = cảnh giác tâm; phát âm [경각씸]. Hay gặp: 경각심을 가지다, 경각심을 높이다.","example":"이번 사고는 안전에 대한 경각심을 높여 주었다.","exampleVi":"Sự cố lần này đã nâng cao ý thức cảnh giác về an toàn."}
+  {"ko":"획기적","vi":"mang tính bước ngoặt, đột phá","roman":"hoekgijeok","note":"Phát âm [획끼적]. Dùng 획기적이다, 획기적인 N, 획기적으로.","example":"이 약은 암 치료에 [획기적]인 변화를 가져왔다.","exampleVi":"Loại thuốc này đã đem lại thay đổi mang tính bước ngoặt trong điều trị ung thư."},
+  {"ko":"상용화되다","vi":"được thương mại hóa, đưa vào sử dụng rộng rãi","roman":"sangyonghwadoeda","note":"상용화 = thương dụng hóa.","example":"접는 화면은 오랜 연구 끝에 [상용화되었다].","exampleVi":"Màn hình gập đã được thương mại hóa sau một thời gian dài nghiên cứu."},
+  {"ko":"유전자","vi":"gen","roman":"yujeonja","note":"유전 = di truyền.","example":"눈 색깔은 부모에게서 받은 [유전자]의 영향을 받는다.","exampleVi":"Màu mắt chịu ảnh hưởng của gen nhận từ bố mẹ."},
+  {"ko":"복제하다","vi":"nhân bản, sao chép","roman":"bokjehada","note":"복제 = phức chế; phát âm [복쩨하다].","example":"과학자들은 1996년에 양을 [복제하는] 데 성공했다.","exampleVi":"Năm 1996, các nhà khoa học đã nhân bản cừu thành công."},
+  {"ko":"생명 윤리","vi":"đạo đức sinh học","roman":"saengmyeong yulli","note":"생명 = sinh mệnh, 윤리 = luân lý; 윤리 phát âm [율리].","example":"새로운 치료법은 [생명 윤리]의 문제를 함께 안고 있다.","exampleVi":"Phương pháp điều trị mới mang theo cả vấn đề đạo đức sinh học."},
+  {"ko":"우주 탐사","vi":"thám hiểm vũ trụ","roman":"uju tamsa","note":"우주 = vũ trụ.","example":"[우주 탐사]에는 엄청난 시간과 비용이 든다.","exampleVi":"Thám hiểm vũ trụ tốn vô cùng nhiều thời gian và chi phí."},
+  {"ko":"가상 현실","vi":"thực tế ảo","roman":"gasang hyeonsil","note":"가상 = giả tưởng, 현실 = hiện thực.","example":"의대생들은 [가상 현실]로 수술을 연습한다.","exampleVi":"Sinh viên y khoa luyện tập phẫu thuật bằng thực tế ảo."},
+  {"ko":"오류","vi":"lỗi, sai sót","roman":"oryu","note":"Hay gặp: 오류가 발생하다, 오류를 바로잡다.","example":"프로그램에 [오류]가 발생해서 작업이 중단되었다.","exampleVi":"Chương trình phát sinh lỗi nên công việc bị gián đoạn."},
+  {"ko":"검증하다","vi":"kiểm chứng","roman":"geomjeunghada","note":"검증 = kiểm chứng.","example":"실험 결과는 여러 번 [검증해야] 믿을 수 있다.","exampleVi":"Kết quả thí nghiệm phải kiểm chứng nhiều lần mới đáng tin."},
+  {"ko":"부작용","vi":"tác dụng phụ","roman":"bujagyong","note":"부작용 = phó tác dụng; phát âm [부자굥].","example":"약을 먹기 전에 [부작용]을 꼭 확인하세요.","exampleVi":"Trước khi uống thuốc nhớ kiểm tra tác dụng phụ."},
+  {"ko":"통제하다","vi":"kiểm soát, khống chế","roman":"tongjehada","note":"통제 = thống chế.","example":"기계가 스스로 판단하면 사람이 [통제하기] 어려워진다.","exampleVi":"Nếu máy móc tự phán đoán, con người sẽ khó kiểm soát hơn."},
+  {"ko":"예측하다","vi":"dự đoán","roman":"yecheukada","note":"Phát âm [예츠카다].","example":"이 프로그램은 일주일 뒤의 날씨를 [예측한다].","exampleVi":"Chương trình này dự đoán thời tiết của một tuần sau."},
+  {"ko":"도입하다","vi":"đưa vào áp dụng, du nhập","roman":"doipada","note":"도입 = đạo nhập; phát âm [도이파다].","example":"병원은 수술용 로봇을 새로 [도입했다].","exampleVi":"Bệnh viện mới đưa robot phẫu thuật vào sử dụng."},
+  {"ko":"가설","vi":"giả thuyết","roman":"gaseol","note":"가설 = giả thuyết. Hay gặp: 가설을 세우다.","example":"연구는 작은 [가설]을 세우는 일에서 시작된다.","exampleVi":"Nghiên cứu bắt đầu từ việc lập một giả thuyết nhỏ."},
+  {"ko":"인류","vi":"nhân loại, loài người","roman":"illyu","note":"인류 = nhân loại; phát âm [일류].","example":"전기의 발견은 [인류]의 생활을 완전히 바꾸었다.","exampleVi":"Việc phát hiện ra điện đã thay đổi hoàn toàn đời sống nhân loại."},
+  {"ko":"양날의 검","vi":"con dao hai lưỡi","roman":"yangnarui geom","note":"Nghĩa đen: gươm hai lưỡi. Dùng khi một thứ vừa có lợi vừa có hại.","example":"인터넷은 편리하지만 [양날의 검]이 될 수도 있다.","exampleVi":"Internet tiện lợi nhưng cũng có thể trở thành con dao hai lưỡi."},
+  {"ko":"사생활 침해","vi":"xâm phạm đời tư","roman":"sasaenghwal chimhae","note":"침해 = xâm hại.","example":"곳곳에 설치된 카메라가 [사생활 침해]라는 의견도 있다.","exampleVi":"Cũng có ý kiến cho rằng camera lắp khắp nơi là xâm phạm đời tư."},
+  {"ko":"난치병","vi":"bệnh nan y","roman":"nanchibyeong","note":"난치 = nan trị; phát âm [난치뼝].","example":"그는 [난치병]을 앓으면서도 연구를 계속했다.","exampleVi":"Dù mắc bệnh nan y, ông ấy vẫn tiếp tục nghiên cứu."},
+  {"ko":"무인","vi":"không người (vận hành)","roman":"muin","note":"무인 = vô nhân. Đứng trước danh từ: 무인 매장, 무인 비행기.","example":"동네에 [무인] 편의점이 세 군데나 생겼다.","exampleVi":"Khu tôi đã mọc lên tới ba cửa hàng tiện lợi không người bán."},
+  {"ko":"경각심","vi":"ý thức cảnh giác","roman":"gyeonggaksim","note":"경각심 = cảnh giác tâm; phát âm [경각씸]. Hay gặp: 경각심을 가지다, 경각심을 높이다.","example":"이번 사고는 안전에 대한 [경각심]을 높여 주었다.","exampleVi":"Sự cố lần này đã nâng cao ý thức cảnh giác về an toàn."}
  ],
  "grammar": [
   {"pattern":"V-고자","meaning":"Nhằm, để (làm gì)","explanation":"Nêu ý định, mục đích của chủ ngữ; vế sau là hành động thực hiện để đạt mục đích đó. Đây là cách nói trang trọng, dùng trong bài phát biểu, báo cáo, thư xin việc, văn bản; khi nói chuyện thường ngày dùng -(으)려고. Bạn đã học -고자 하다 ở Trung cấp 4 (ý định làm vị ngữ); ở đây -고자 nối hai vế câu. Chủ ngữ hai vế phải giống nhau. Chỉ đi với động từ, không gắn -았/었- hay -겠- phía trước, và vế sau không dùng câu mệnh lệnh, rủ rê.","rules":[
@@ -30,9 +30,9 @@
     "Khác chủ ngữ: ❌ 아이가 잘 자라고자 부모가 노력한다. → ✅ 아이가 잘 자라도록 부모가 노력한다.",
     "Gắn quá khứ: ❌ 문제를 해결했고자 회의를 열었다. → ✅ 문제를 해결하고자 회의를 열었다."
    ],"examples":[
-    {"ko":"연구진은 새로운 가설을 검증하고자 실험을 시작했다.","vi":"Nhóm nghiên cứu bắt đầu thí nghiệm nhằm kiểm chứng giả thuyết mới."},
-    {"ko":"시민 여러분의 의견을 듣고자 이 자리를 마련했습니다.","vi":"Chúng tôi tổ chức buổi này để lắng nghe ý kiến của quý vị."},
-    {"ko":"에너지를 아끼고자 건물의 조명을 모두 바꾸었다.","vi":"Nhằm tiết kiệm năng lượng, toàn bộ đèn trong tòa nhà đã được thay."}
+    {"ko":"연구진은 새로운 가설을 검증하[고자] 실험을 시작했다.","vi":"Nhóm nghiên cứu bắt đầu thí nghiệm nhằm kiểm chứng giả thuyết mới."},
+    {"ko":"시민 여러분의 의견을 듣[고자] 이 자리를 마련했습니다.","vi":"Chúng tôi tổ chức buổi này để lắng nghe ý kiến của quý vị."},
+    {"ko":"에너지를 아끼[고자] 건물의 조명을 모두 바꾸었다.","vi":"Nhằm tiết kiệm năng lượng, toàn bộ đèn trong tòa nhà đã được thay."}
    ]},
   {"pattern":"V/A-(ㄴ/는)다기에","meaning":"Vì nghe nói là... nên...","explanation":"Là dạng rút gọn của -(ㄴ/는)다고 하기에: người nói nghe được một thông tin và lấy đó làm lý do cho hành động của mình. Vế sau thường là việc người nói đã làm (quá khứ), hiếm khi là tương lai. Vế sau không dùng câu mệnh lệnh, rủ rê; khi đó dùng -다고 하니까, -다니까. Câu được nghe là câu hỏi, mệnh lệnh, rủ rê thì đổi thành -(으)냐기에/-느냐기에, -(으)라기에, -자기에. Sắc thái thiên về văn viết hoặc lời nói chững chạc.","rules":[
     {"condition":"Động từ hiện tại","form":"V + ㄴ다기에 / 는다기에","sample":"열리다 → 열린다기에, 찾다 → 찾는다기에"},
@@ -43,9 +43,9 @@
     "Vế sau là mệnh lệnh: ❌ 비가 온다기에 우산을 가져가세요. → ✅ 비가 온다니까 우산을 가져가세요.",
     "Nhầm dạng của tính từ: ❌ 그 영화가 재미있는다기에 봤다. → ✅ 그 영화가 재미있다기에 봤다."
    ],"examples":[
-    {"ko":"가상 현실 체험관이 생겼다기에 주말에 가 보았다.","vi":"Nghe nói có khu trải nghiệm thực tế ảo mới mở nên cuối tuần tôi đã đến thử."},
-    {"ko":"부작용이 거의 없다기에 이 약을 먹기 시작했어요.","vi":"Nghe nói thuốc này hầu như không có tác dụng phụ nên tôi đã bắt đầu uống."},
-    {"ko":"연구실로 오라기에 하던 일을 멈추고 갔다.","vi":"Nghe bảo đến phòng nghiên cứu nên tôi bỏ dở việc đang làm mà đi."}
+    {"ko":"가상 현실 체험관이 생[겼다기에] 주말에 가 보았다.","vi":"Nghe nói có khu trải nghiệm thực tế ảo mới mở nên cuối tuần tôi đã đến thử."},
+    {"ko":"부작용이 거의 없[다기에] 이 약을 먹기 시작했어요.","vi":"Nghe nói thuốc này hầu như không có tác dụng phụ nên tôi đã bắt đầu uống."},
+    {"ko":"연구실로 오[라기에] 하던 일을 멈추고 갔다.","vi":"Nghe bảo đến phòng nghiên cứu nên tôi bỏ dở việc đang làm mà đi."}
    ]},
   {"pattern":"N마저","meaning":"Đến cả..., nốt cả... (cái cuối cùng)","explanation":"Diễn tả rằng sau những thứ khác, đến cái cuối cùng còn lại cũng bị bao gồm vào. Câu thường mang nghĩa xấu: mất mát, thất vọng, tuyệt vọng. Cao cấp 5 đã học N조차: 조차 nhấn vào điều cơ bản nhất, ít ngờ tới nhất và hay đi với câu phủ định; 마저 nhấn vào cái sau cùng bị mất hoặc bị kéo theo, đi được với cả câu khẳng định lẫn phủ định. 마저 thay thế 이/가, 을/를; có thể đứng sau tiểu từ khác như 에서마저, 에게마저. Không dùng cho việc vui, việc tốt thông thường; khi đó dùng 도, 까지.","rules":[
     {"condition":"Danh từ có hay không có patchim","form":"N + 마저","sample":"친구 → 친구마저, 희망 → 희망마저"},
@@ -54,9 +54,9 @@
     "Dùng cho điều tốt đẹp: ❌ 생일에 친구가 케이크마저 사 줬어요. → ✅ 생일에 친구가 케이크까지 사 줬어요.",
     "Giữ lại 이/가, 을/를: ❌ 너가마저 나를 안 믿어? → ✅ 너마저 나를 안 믿어?"
    ],"examples":[
-    {"ko":"마지막으로 남은 배터리마저 떨어져서 연락할 방법이 없었다.","vi":"Đến cục pin cuối cùng còn lại cũng hết nên không còn cách nào liên lạc."},
-    {"ko":"믿었던 동료마저 그 가설이 틀렸다고 했다.","vi":"Đến cả người đồng nghiệp tôi tin tưởng cũng nói giả thuyết đó sai."},
-    {"ko":"그 사고로 집을 잃고 건강마저 잃었다.","vi":"Sau tai nạn đó, ông ấy mất nhà rồi mất nốt cả sức khỏe."}
+    {"ko":"마지막으로 남은 배터리[마저] 떨어져서 연락할 방법이 없었다.","vi":"Đến cục pin cuối cùng còn lại cũng hết nên không còn cách nào liên lạc."},
+    {"ko":"믿었던 동료[마저] 그 가설이 틀렸다고 했다.","vi":"Đến cả người đồng nghiệp tôi tin tưởng cũng nói giả thuyết đó sai."},
+    {"ko":"그 사고로 집을 잃고 건강[마저] 잃었다.","vi":"Sau tai nạn đó, ông ấy mất nhà rồi mất nốt cả sức khỏe."}
    ]},
   {"pattern":"V/A-(으)ㄴ 탓(에)","meaning":"Tại vì..., do... (kết quả xấu)","explanation":"Nêu nguyên nhân dẫn đến kết quả xấu, kèm ý đổ lỗi, quy trách nhiệm cho nguyên nhân đó. Trái nghĩa với -(으)ㄴ 덕분에 (kết quả tốt). Động từ: việc đã xảy ra dùng -(으)ㄴ 탓에, việc lặp lại hay đang diễn ra dùng -는 탓에; tính từ dùng -(으)ㄴ 탓에; danh từ dùng N 탓에. Khi làm vị ngữ: -(으)ㄴ 탓이다; “đổ lỗi cho...” là N 탓으로 돌리다, N 탓을 하다. Vế sau không dùng mệnh lệnh, rủ rê. So với -기 때문에 trung tính, 탓에 luôn mang sắc thái tiêu cực.","rules":[
     {"condition":"Động từ (đã xảy ra)","form":"V + (으)ㄴ 탓에","sample":"무리하다 → 무리한 탓에, 먹다 → 먹은 탓에, 놀다 → 논 탓에"},
@@ -67,9 +67,9 @@
     "Dùng cho kết quả tốt: ❌ 선생님이 도와주신 탓에 합격했어요. → ✅ 선생님이 도와주신 덕분에 합격했어요.",
     "Vế sau là mệnh lệnh: ❌ 길이 막히는 탓에 지하철을 타세요. → ✅ 길이 막히니까 지하철을 타세요."
    ],"examples":[
-    {"ko":"제대로 검증하지 않은 탓에 큰 오류가 생겼다.","vi":"Tại không kiểm chứng kỹ nên đã xảy ra lỗi lớn."},
-    {"ko":"연구비가 부족한 탓에 우주 탐사 계획이 미루어졌다.","vi":"Do thiếu kinh phí nghiên cứu nên kế hoạch thám hiểm vũ trụ bị hoãn lại."},
-    {"ko":"실패를 남의 탓으로 돌리지 마세요.","vi":"Đừng đổ lỗi thất bại cho người khác."}
+    {"ko":"제대로 검증하지 않[은 탓에] 큰 오류가 생겼다.","vi":"Tại không kiểm chứng kỹ nên đã xảy ra lỗi lớn."},
+    {"ko":"연구비가 부족[한 탓에] 우주 탐사 계획이 미루어졌다.","vi":"Do thiếu kinh phí nghiên cứu nên kế hoạch thám hiểm vũ trụ bị hoãn lại."},
+    {"ko":"실패를 남의 [탓으로 돌리지] 마세요.","vi":"Đừng đổ lỗi thất bại cho người khác."}
    ]}
  ],
  "dialogue": {"title":"Trí tuệ nhân tạo: thuốc hay dao hai lưỡi?","context":"Trong một chương trình phát thanh về khoa học, người dẫn Hye-rin phỏng vấn tiến sĩ Nam, nhà nghiên cứu trí tuệ nhân tạo trong y tế.","speakers":{"A":{"name":"Người dẫn Hye-rin","nameKo":"혜린","gender":"female"},"B":{"name":"Tiến sĩ Nam","nameKo":"남","gender":"male"}},"lines":[

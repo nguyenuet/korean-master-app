@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"사고방식","vi":"lối suy nghĩ, cách tư duy","roman":"sagobangsik","note":"사고 = tư khảo (suy nghĩ), 방식 = phương thức.","example":"나라마다 사고방식이 다르다는 것을 이해해야 한다.","exampleVi":"Cần hiểu rằng mỗi nước có lối suy nghĩ khác nhau."},
-  {"ko":"공동체 의식","vi":"ý thức cộng đồng","roman":"gongdongche uisik","note":"공동체 = cộng đồng thể, 의식 = ý thức.","example":"마을 사람들이 함께 농사를 지으면서 공동체 의식이 강해졌다.","exampleVi":"Dân làng cùng nhau làm nông nên ý thức cộng đồng trở nên mạnh mẽ."},
-  {"ko":"집단주의","vi":"chủ nghĩa tập thể","roman":"jipdanjuui","note":"집단 = tập đoàn, 주의 = chủ nghĩa; phát âm [집딴주의].","example":"집단주의 사회에서는 개인보다 전체의 이익을 먼저 생각한다.","exampleVi":"Trong xã hội theo chủ nghĩa tập thể, người ta nghĩ đến lợi ích chung trước cá nhân."},
-  {"ko":"개인주의","vi":"chủ nghĩa cá nhân","roman":"gaeinjuui","note":"개인주의 = cá nhân chủ nghĩa. Khác với 이기주의 (tính ích kỷ).","example":"개인주의가 꼭 나쁜 것은 아니다.","exampleVi":"Chủ nghĩa cá nhân không hẳn là xấu."},
-  {"ko":"체면을 차리다","vi":"giữ thể diện, giữ ý","roman":"chemyeoneul charida","note":"체면 = thể diện.","example":"배가 고팠지만 체면을 차리느라고 조금만 먹었다.","exampleVi":"Tôi đói nhưng vì giữ ý nên chỉ ăn một chút."},
-  {"ko":"정이 들다","vi":"nảy sinh tình cảm, trở nên gắn bó","roman":"jeongi deulda","note":"정 = tình.","example":"5년 동안 살아서 이 동네에 정이 많이 들었다.","exampleVi":"Sống ở đây năm năm nên tôi đã rất gắn bó với khu này."},
-  {"ko":"유교","vi":"Nho giáo","roman":"yugyo","note":"유교 = Nho giáo.","example":"한국의 예절에는 유교의 영향이 많이 남아 있다.","exampleVi":"Trong lễ nghi Hàn Quốc còn lại nhiều ảnh hưởng của Nho giáo."},
-  {"ko":"서열","vi":"thứ bậc, ngôi thứ","roman":"seoyeol","note":"서열 = tự liệt.","example":"요즘은 서열보다 능력을 중요하게 보는 회사가 많다.","exampleVi":"Ngày nay nhiều công ty coi trọng năng lực hơn thứ bậc."},
-  {"ko":"연장자","vi":"người lớn tuổi hơn, bậc trên","roman":"yeonjangja","note":"연장자 = niên trưởng giả.","example":"한국에서는 연장자가 먼저 수저를 든 후에 식사를 시작한다.","exampleVi":"Ở Hàn Quốc, người lớn tuổi cầm thìa đũa trước rồi mới bắt đầu ăn."},
-  {"ko":"겸손하다","vi":"khiêm tốn","roman":"gyeomsonhada","note":"겸손 = khiêm tốn.","example":"그 선수는 우승한 후에도 늘 겸손하다.","exampleVi":"Vận động viên đó sau khi vô địch vẫn luôn khiêm tốn."},
-  {"ko":"속마음","vi":"lòng thật, suy nghĩ trong lòng","roman":"songmaeum","note":"Phát âm [송마음].","example":"친한 친구에게도 속마음을 다 말하기는 어렵다.","exampleVi":"Ngay cả với bạn thân cũng khó nói hết lòng mình."},
-  {"ko":"직설적이다","vi":"thẳng thắn, nói thẳng","roman":"jikseoljeogida","note":"직설 = trực thuyết; phát âm [직썰쩌기다].","example":"그의 말은 직설적이지만 틀린 말은 아니다.","exampleVi":"Lời anh ấy thẳng thừng nhưng không sai."},
-  {"ko":"돌려서 말하다","vi":"nói vòng, nói khéo","roman":"dollyeoseo malhada","note":"Trái nghĩa: 직설적으로 말하다.","example":"거절할 때는 보통 돌려서 말한다.","exampleVi":"Khi từ chối, người ta thường nói vòng."},
-  {"ko":"고정관념","vi":"định kiến, quan niệm cố hữu","roman":"gojeonggwannyeom","note":"고정관념 = cố định quan niệm.","example":"외국 생활을 하면서 여러 가지 고정관념이 깨졌다.","exampleVi":"Sống ở nước ngoài, nhiều định kiến của tôi đã bị phá vỡ."},
-  {"ko":"소속감","vi":"cảm giác thuộc về (một tập thể)","roman":"sosokgam","note":"소속 = sở thuộc, 감 = cảm; phát âm [소속깜].","example":"동호회에 들어간 후로 소속감을 느끼게 되었다.","exampleVi":"Từ khi vào câu lạc bộ, tôi bắt đầu có cảm giác thuộc về tập thể."},
-  {"ko":"유대감","vi":"cảm giác gắn kết","roman":"yudaegam","note":"Hay dùng: 유대감을 느끼다, 유대감이 깊어지다.","example":"함께 밥을 먹으면 유대감이 깊어진다.","exampleVi":"Cùng ăn cơm thì sự gắn kết trở nên sâu sắc hơn."},
-  {"ko":"조급하다","vi":"nóng vội, sốt ruột","roman":"jogeupada","note":"Phát âm [조그파다].","example":"마음이 조급하면 실수하기 쉽다.","exampleVi":"Nóng vội thì dễ mắc sai lầm."},
-  {"ko":"우선시하다","vi":"đặt lên hàng đầu, ưu tiên","roman":"useonsihada","note":"우선시 = ưu tiên thị (coi là ưu tiên).","example":"젊은 직원들은 월급보다 개인 시간을 우선시한다.","exampleVi":"Nhân viên trẻ đặt thời gian cá nhân lên trên tiền lương."},
-  {"ko":"사양하다","vi":"khách sáo từ chối, khước từ","roman":"sayanghada","note":"사양 = từ nhượng; từ chối một cách lịch sự điều người khác mời.","example":"사양하지 말고 많이 드세요.","exampleVi":"Đừng khách sáo, mời anh ăn nhiều vào."},
-  {"ko":"빨리빨리 문화","vi":"văn hóa “nhanh nhanh”","roman":"ppallippalli munhwa","note":"Cách gọi thói quen làm gì cũng nhanh của người Hàn Quốc.","example":"속도를 중요하게 생각하는 빨리빨리 문화 덕분에 배달 서비스가 크게 발전했다.","exampleVi":"Nhờ văn hóa “nhanh nhanh” coi trọng tốc độ, dịch vụ giao hàng đã phát triển mạnh."}
+  {"ko":"사고방식","vi":"lối suy nghĩ, cách tư duy","roman":"sagobangsik","note":"사고 = tư khảo (suy nghĩ), 방식 = phương thức.","example":"나라마다 [사고방식]이 다르다는 것을 이해해야 한다.","exampleVi":"Cần hiểu rằng mỗi nước có lối suy nghĩ khác nhau."},
+  {"ko":"공동체 의식","vi":"ý thức cộng đồng","roman":"gongdongche uisik","note":"공동체 = cộng đồng thể, 의식 = ý thức.","example":"마을 사람들이 함께 농사를 지으면서 [공동체 의식]이 강해졌다.","exampleVi":"Dân làng cùng nhau làm nông nên ý thức cộng đồng trở nên mạnh mẽ."},
+  {"ko":"집단주의","vi":"chủ nghĩa tập thể","roman":"jipdanjuui","note":"집단 = tập đoàn, 주의 = chủ nghĩa; phát âm [집딴주의].","example":"[집단주의] 사회에서는 개인보다 전체의 이익을 먼저 생각한다.","exampleVi":"Trong xã hội theo chủ nghĩa tập thể, người ta nghĩ đến lợi ích chung trước cá nhân."},
+  {"ko":"개인주의","vi":"chủ nghĩa cá nhân","roman":"gaeinjuui","note":"개인주의 = cá nhân chủ nghĩa. Khác với 이기주의 (tính ích kỷ).","example":"[개인주의]가 꼭 나쁜 것은 아니다.","exampleVi":"Chủ nghĩa cá nhân không hẳn là xấu."},
+  {"ko":"체면을 차리다","vi":"giữ thể diện, giữ ý","roman":"chemyeoneul charida","note":"체면 = thể diện.","example":"배가 고팠지만 [체면을 차리느라고] 조금만 먹었다.","exampleVi":"Tôi đói nhưng vì giữ ý nên chỉ ăn một chút."},
+  {"ko":"정이 들다","vi":"nảy sinh tình cảm, trở nên gắn bó","roman":"jeongi deulda","note":"정 = tình.","example":"5년 동안 살아서 이 동네에 [정이 많이 들었다].","exampleVi":"Sống ở đây năm năm nên tôi đã rất gắn bó với khu này."},
+  {"ko":"유교","vi":"Nho giáo","roman":"yugyo","note":"유교 = Nho giáo.","example":"한국의 예절에는 [유교]의 영향이 많이 남아 있다.","exampleVi":"Trong lễ nghi Hàn Quốc còn lại nhiều ảnh hưởng của Nho giáo."},
+  {"ko":"서열","vi":"thứ bậc, ngôi thứ","roman":"seoyeol","note":"서열 = tự liệt.","example":"요즘은 [서열]보다 능력을 중요하게 보는 회사가 많다.","exampleVi":"Ngày nay nhiều công ty coi trọng năng lực hơn thứ bậc."},
+  {"ko":"연장자","vi":"người lớn tuổi hơn, bậc trên","roman":"yeonjangja","note":"연장자 = niên trưởng giả.","example":"한국에서는 [연장자]가 먼저 수저를 든 후에 식사를 시작한다.","exampleVi":"Ở Hàn Quốc, người lớn tuổi cầm thìa đũa trước rồi mới bắt đầu ăn."},
+  {"ko":"겸손하다","vi":"khiêm tốn","roman":"gyeomsonhada","note":"겸손 = khiêm tốn.","example":"그 선수는 우승한 후에도 늘 [겸손하다].","exampleVi":"Vận động viên đó sau khi vô địch vẫn luôn khiêm tốn."},
+  {"ko":"속마음","vi":"lòng thật, suy nghĩ trong lòng","roman":"songmaeum","note":"Phát âm [송마음].","example":"친한 친구에게도 [속마음]을 다 말하기는 어렵다.","exampleVi":"Ngay cả với bạn thân cũng khó nói hết lòng mình."},
+  {"ko":"직설적이다","vi":"thẳng thắn, nói thẳng","roman":"jikseoljeogida","note":"직설 = trực thuyết; phát âm [직썰쩌기다].","example":"그의 말은 [직설적이지만] 틀린 말은 아니다.","exampleVi":"Lời anh ấy thẳng thừng nhưng không sai."},
+  {"ko":"돌려서 말하다","vi":"nói vòng, nói khéo","roman":"dollyeoseo malhada","note":"Trái nghĩa: 직설적으로 말하다.","example":"거절할 때는 보통 [돌려서 말한다].","exampleVi":"Khi từ chối, người ta thường nói vòng."},
+  {"ko":"고정관념","vi":"định kiến, quan niệm cố hữu","roman":"gojeonggwannyeom","note":"고정관념 = cố định quan niệm.","example":"외국 생활을 하면서 여러 가지 [고정관념]이 깨졌다.","exampleVi":"Sống ở nước ngoài, nhiều định kiến của tôi đã bị phá vỡ."},
+  {"ko":"소속감","vi":"cảm giác thuộc về (một tập thể)","roman":"sosokgam","note":"소속 = sở thuộc, 감 = cảm; phát âm [소속깜].","example":"동호회에 들어간 후로 [소속감]을 느끼게 되었다.","exampleVi":"Từ khi vào câu lạc bộ, tôi bắt đầu có cảm giác thuộc về tập thể."},
+  {"ko":"유대감","vi":"cảm giác gắn kết","roman":"yudaegam","note":"Hay dùng: 유대감을 느끼다, 유대감이 깊어지다.","example":"함께 밥을 먹으면 [유대감]이 깊어진다.","exampleVi":"Cùng ăn cơm thì sự gắn kết trở nên sâu sắc hơn."},
+  {"ko":"조급하다","vi":"nóng vội, sốt ruột","roman":"jogeupada","note":"Phát âm [조그파다].","example":"마음이 [조급하면] 실수하기 쉽다.","exampleVi":"Nóng vội thì dễ mắc sai lầm."},
+  {"ko":"우선시하다","vi":"đặt lên hàng đầu, ưu tiên","roman":"useonsihada","note":"우선시 = ưu tiên thị (coi là ưu tiên).","example":"젊은 직원들은 월급보다 개인 시간을 [우선시한다].","exampleVi":"Nhân viên trẻ đặt thời gian cá nhân lên trên tiền lương."},
+  {"ko":"사양하다","vi":"khách sáo từ chối, khước từ","roman":"sayanghada","note":"사양 = từ nhượng; từ chối một cách lịch sự điều người khác mời.","example":"[사양하지] 말고 많이 드세요.","exampleVi":"Đừng khách sáo, mời anh ăn nhiều vào."},
+  {"ko":"빨리빨리 문화","vi":"văn hóa “nhanh nhanh”","roman":"ppallippalli munhwa","note":"Cách gọi thói quen làm gì cũng nhanh của người Hàn Quốc.","example":"속도를 중요하게 생각하는 [빨리빨리 문화] 덕분에 배달 서비스가 크게 발전했다.","exampleVi":"Nhờ văn hóa “nhanh nhanh” coi trọng tốc độ, dịch vụ giao hàng đã phát triển mạnh."}
  ],
  "grammar": [
   {"pattern":"V/A-(으)면서도","meaning":"Tuy... nhưng đồng thời lại..., dù... mà vẫn...","explanation":"Diễn tả hai hành động hay tính chất trái ngược nhau cùng tồn tại ở một chủ thể. Hai vế phải cùng chủ ngữ; nếu khác chủ ngữ thì dùng -(으)ㄴ/는데도. Khác với -(으)면서 “vừa... vừa...” chỉ nêu hai việc đồng thời, 도 thêm sắc thái mâu thuẫn. Có thể mang ý khen (싸면서도 좋다) hoặc chê (알면서도 말하지 않다). Vế sau là câu tường thuật hoặc câu hỏi, không dùng mệnh lệnh, rủ rê. Dùng cả khi nói và khi viết.","rules":[
@@ -31,9 +31,9 @@
     "Hai vế khác chủ ngữ: ❌ 형은 돈이 많으면서도 동생은 가난하다. → ✅ 형은 돈이 많은데도 동생은 가난하다.",
     "Hai vế không trái ngược: ❌ 노래를 부르면서도 춤을 춘다. → ✅ 노래를 부르면서 춤을 춘다."
    ],"examples":[
-    {"ko":"그 사람은 사실을 알면서도 모르는 척했다.","vi":"Người đó biết sự thật mà vẫn giả vờ không biết."},
-    {"ko":"선생님의 말씀은 부드러우면서도 힘이 있었다.","vi":"Lời của thầy mềm mỏng nhưng đồng thời lại có sức nặng."},
-    {"ko":"민수는 배가 고프면서도 괜찮다고 사양했다.","vi":"Min-su đói mà vẫn khách sáo nói là không sao."}
+    {"ko":"그 사람은 사실을 알[면서도] 모르는 척했다.","vi":"Người đó biết sự thật mà vẫn giả vờ không biết."},
+    {"ko":"선생님의 말씀은 부드러[우면서도] 힘이 있었다.","vi":"Lời của thầy mềm mỏng nhưng đồng thời lại có sức nặng."},
+    {"ko":"민수는 배가 고프[면서도] 괜찮다고 사양했다.","vi":"Min-su đói mà vẫn khách sáo nói là không sao."}
    ]},
   {"pattern":"V-기가 무섭게","meaning":"Vừa mới... là lập tức..., chưa kịp... đã...","explanation":"Nhấn mạnh rằng ngay khi việc trước vừa xong thì việc sau xảy ra tức khắc, nhanh đến mức đáng ngạc nhiên. Nghĩa gần -자마자 nhưng mang tính cường điệu, không trung tính như -자마자. Chỉ đi với động từ, không chia thì trước -기, không dùng với phủ định. Vế sau thường là việc đã xảy ra hoặc lặp lại theo thói quen; ít khi là mệnh lệnh, rủ rê. Trong khẩu ngữ có thể bỏ 가: -기 무섭게.","rules":[
     {"condition":"Mọi động từ, có hay không có patchim","form":"V + 기가 무섭게","sample":"끝나다 → 끝나기가 무섭게, 앉다 → 앉기가 무섭게"},
@@ -43,9 +43,9 @@
     "Dùng với mệnh lệnh: ❌ 도착하기가 무섭게 전화하세요. → ✅ 도착하는 대로 전화하세요.",
     "Dùng với tính từ: ❌ 날씨가 춥기가 무섭게 → ✅ 날씨가 추워지기가 무섭게."
    ],"examples":[
-    {"ko":"자리에 앉기가 무섭게 반찬이 나왔다.","vi":"Vừa ngồi xuống là món ăn kèm được dọn ra ngay."},
-    {"ko":"신제품은 나오기가 무섭게 다 팔려 버렸다.","vi":"Sản phẩm mới vừa ra mắt đã bán hết veo."},
-    {"ko":"동생은 집에 오기가 무섭게 냉장고 문부터 연다.","vi":"Em tôi cứ vừa về đến nhà là mở cửa tủ lạnh trước tiên."}
+    {"ko":"자리에 앉[기가 무섭게] 반찬이 나왔다.","vi":"Vừa ngồi xuống là món ăn kèm được dọn ra ngay."},
+    {"ko":"신제품은 나오[기가 무섭게] 다 팔려 버렸다.","vi":"Sản phẩm mới vừa ra mắt đã bán hết veo."},
+    {"ko":"동생은 집에 오[기가 무섭게] 냉장고 문부터 연다.","vi":"Em tôi cứ vừa về đến nhà là mở cửa tủ lạnh trước tiên."}
    ]},
   {"pattern":"V/A-아/어서 그런지","meaning":"Có lẽ vì... hay sao mà...","explanation":"Người nói đoán nguyên nhân, không khẳng định chắc chắn, còn kết quả ở vế sau là điều mình quan sát thấy thật. Nếu chắc chắn về nguyên nhân thì dùng -아/어서. Vì vế sau là sự thật nên không dùng mệnh lệnh, rủ rê hay dự định. Giống -아/어서, trước 그런지 không thêm -았/었- dù việc đã xảy ra. Dùng nhiều khi nói; khi viết có thể rút gọn thành -아/어서인지. Nếu nguyên nhân đã nói ở câu trước thì bắt đầu bằng 그래서 그런지.","rules":[
     {"condition":"Thân từ có ㅏ, ㅗ","form":"V/A + 아서 그런지","sample":"많다 → 많아서 그런지, 오다 → 와서 그런지"},
@@ -55,9 +55,9 @@
     "Vế sau là mệnh lệnh: ❌ 길이 막혀서 그런지 지하철을 타세요. → ✅ 길이 막히니까 지하철을 타세요.",
     "Thêm quá khứ trước 서: ❌ 어제 늦게 잤어서 그런지 → ✅ 어제 늦게 자서 그런지."
    ],"examples":[
-    {"ko":"유교의 영향을 받아서 그런지 두 나라의 예절이 비슷하다.","vi":"Có lẽ vì chịu ảnh hưởng của Nho giáo mà lễ nghi hai nước giống nhau."},
-    {"ko":"성격이 조급해서 그런지 그는 기다리는 것을 싫어한다.","vi":"Không biết có phải do tính nóng vội không mà anh ấy ghét chờ đợi."},
-    {"ko":"월요일이라서 그런지 사무실이 조용하네요.","vi":"Chắc vì là thứ Hai hay sao mà văn phòng yên ắng nhỉ."}
+    {"ko":"유교의 영향을 받[아서 그런지] 두 나라의 예절이 비슷하다.","vi":"Có lẽ vì chịu ảnh hưởng của Nho giáo mà lễ nghi hai nước giống nhau."},
+    {"ko":"성격이 조급[해서 그런지] 그는 기다리는 것을 싫어한다.","vi":"Không biết có phải do tính nóng vội không mà anh ấy ghét chờ đợi."},
+    {"ko":"월요일[이라서 그런지] 사무실이 조용하네요.","vi":"Chắc vì là thứ Hai hay sao mà văn phòng yên ắng nhỉ."}
    ]}
  ],
  "dialogue": {"title":"“Không sao” có nghĩa là gì?","context":"Giờ nghỉ trưa ở một công ty tại Seoul, Hương kể với đồng nghiệp Jun-ho về những điều cô thấy lạ trong cách nghĩ của người Hàn.","speakers":{"A":{"name":"Hương","nameKo":"흐엉","gender":"female"},"B":{"name":"Jun-ho","nameKo":"준호","gender":"male"}},"lines":[

@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest';
-import { loadDictations, partsOf, sameByEar, spokenText } from '../src/data/dictation';
+import { loadDictations, partsOf, sameByEar } from '../src/data/dictation';
+import { plainText } from '../src/lib/marks';
 import { STAGES, TOPIC_GROUPS } from '../src/data/topics';
 import { eraseLetter, letterOfKey, typeLetter } from '../src/lib/hangulInput';
 
@@ -51,7 +52,7 @@ test('every conversation can be completed', async () => {
       expect(d.speakers.A.gender).not.toBe(d.speakers.B.gender);
       // Digits and Latin letters could be written several ways
       for (const g of gaps) expect(g.text).toMatch(/^[가-힣 ]+$/);
-      for (const l of d.lines) expect(spokenText(l.ko)).not.toMatch(/[[\]]/);
+      for (const l of d.lines) expect(plainText(l.ko)).not.toMatch(/[[\]]/);
     }
   }
 });

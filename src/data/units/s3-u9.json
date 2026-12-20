@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "이사하다", "vi": "chuyển nhà", "roman": "isahada", "note": "Đi với (으)로: 새집으로 이사하다. Cũng nói 이사 가다 / 이사 오다.", "example": "다음 달에 학교 근처로 이사해요.", "exampleVi": "Tháng sau tôi chuyển nhà đến gần trường."},
-  {"ko": "이삿짐", "vi": "đồ đạc chuyển nhà", "roman": "isatjim", "note": "[이삳찜].", "example": "이삿짐이 생각보다 많네요.", "exampleVi": "Đồ chuyển nhà nhiều hơn tôi nghĩ."},
-  {"ko": "짐을 싸다", "vi": "gói ghém, đóng đồ", "roman": "jimeul ssada", "note": "Trái nghĩa: 짐을 풀다 (dỡ đồ).", "example": "어젯밤 늦게까지 짐을 쌌어요.", "exampleVi": "Tối qua tôi đóng đồ đến khuya."},
-  {"ko": "포장하다", "vi": "đóng gói", "roman": "pojanghada", "note": "Hán Việt: bao trang.", "example": "그릇은 신문지로 포장하세요.", "exampleVi": "Bát đĩa thì hãy gói bằng giấy báo."},
-  {"ko": "옮기다", "vi": "dời, chuyển (đồ, chỗ)", "roman": "omgida", "note": "[옴기다].", "example": "책상을 창문 옆으로 옮겼어요.", "exampleVi": "Tôi đã dời bàn ra cạnh cửa sổ."},
-  {"ko": "정리하다", "vi": "sắp xếp, dọn gọn", "roman": "jeongnihada", "note": "[정니하다]. Hán Việt: chỉnh lý.", "example": "이사한 후에 일주일 동안 짐을 정리했어요.", "exampleVi": "Sau khi chuyển nhà, tôi sắp xếp đồ đạc suốt một tuần."},
-  {"ko": "가구", "vi": "đồ nội thất", "roman": "gagu", "note": "Hán Việt: gia cụ.", "example": "방에 큰 가구가 하나도 없어요.", "exampleVi": "Trong phòng không có món đồ nội thất lớn nào."},
-  {"ko": "계약하다", "vi": "ký hợp đồng", "roman": "gyeyakada", "note": "[계야카다]. Hán Việt: khế ước.", "example": "어제 마음에 드는 집을 계약했어요.", "exampleVi": "Hôm qua tôi đã ký hợp đồng căn nhà ưng ý."},
-  {"ko": "보증금", "vi": "tiền đặt cọc", "roman": "bojeunggeum", "note": "Hán Việt: bảo chứng kim.", "example": "보증금은 이사 나갈 때 돌려받아요.", "exampleVi": "Tiền đặt cọc sẽ được trả lại khi dọn đi."},
-  {"ko": "월세", "vi": "tiền thuê nhà hằng tháng", "roman": "wolse", "note": "[월쎄]. 월 (月) là nguyệt: tháng.", "example": "월세는 매달 1일에 내면 돼요.", "exampleVi": "Tiền thuê nhà trả vào ngày 1 hằng tháng là được."},
-  {"ko": "집주인", "vi": "chủ nhà", "roman": "jipjuin", "note": "[집쭈인].", "example": "집주인 아주머니가 아주 친절하세요.", "exampleVi": "Bác chủ nhà rất tử tế."},
-  {"ko": "동네", "vi": "khu phố, khu mình ở", "roman": "dongne", "example": "우리 동네는 조용하고 깨끗해요.", "exampleVi": "Khu tôi ở yên tĩnh và sạch sẽ."},
-  {"ko": "주변", "vi": "xung quanh", "roman": "jubyeon", "note": "Hán Việt: chu biên.", "example": "집 주변에 식당이 많아요.", "exampleVi": "Xung quanh nhà có nhiều quán ăn."},
-  {"ko": "시설", "vi": "cơ sở vật chất, trang thiết bị", "roman": "siseol", "note": "Hán Việt: thi thiết.", "example": "이 건물은 오래됐지만 시설이 좋아요.", "exampleVi": "Tòa nhà này cũ nhưng trang thiết bị tốt."},
-  {"ko": "소음", "vi": "tiếng ồn", "roman": "soeum", "example": "도로 옆이라서 소음이 심해요.", "exampleVi": "Vì ở cạnh đường lớn nên rất ồn."},
-  {"ko": "설치하다", "vi": "lắp đặt", "roman": "seolchihada", "note": "Hán Việt: thiết trí.", "example": "새집에 에어컨을 설치했어요.", "exampleVi": "Tôi đã lắp điều hòa ở nhà mới."},
-  {"ko": "집들이", "vi": "tiệc tân gia", "roman": "jipdeuri", "note": "[집뜨리].", "example": "토요일에 집들이를 하니까 꼭 오세요.", "exampleVi": "Thứ Bảy tôi làm tân gia nên nhớ đến nhé."},
-  {"ko": "엘리베이터", "vi": "thang máy", "roman": "ellibeiteo", "example": "엘리베이터가 없어서 짐을 들고 올라갔어요.", "exampleVi": "Không có thang máy nên tôi phải bê đồ lên."}
+  {"ko": "이사하다", "vi": "chuyển nhà", "roman": "isahada", "note": "Đi với (으)로: 새집으로 이사하다. Cũng nói 이사 가다 / 이사 오다.", "example": "다음 달에 학교 근처로 [이사해요].", "exampleVi": "Tháng sau tôi chuyển nhà đến gần trường."},
+  {"ko": "이삿짐", "vi": "đồ đạc chuyển nhà", "roman": "isatjim", "note": "[이삳찜].", "example": "[이삿짐]이 생각보다 많네요.", "exampleVi": "Đồ chuyển nhà nhiều hơn tôi nghĩ."},
+  {"ko": "짐을 싸다", "vi": "gói ghém, đóng đồ", "roman": "jimeul ssada", "note": "Trái nghĩa: 짐을 풀다 (dỡ đồ).", "example": "어젯밤 늦게까지 [짐을 쌌어요].", "exampleVi": "Tối qua tôi đóng đồ đến khuya."},
+  {"ko": "포장하다", "vi": "đóng gói", "roman": "pojanghada", "note": "Hán Việt: bao trang.", "example": "그릇은 신문지로 [포장하세요].", "exampleVi": "Bát đĩa thì hãy gói bằng giấy báo."},
+  {"ko": "옮기다", "vi": "dời, chuyển (đồ, chỗ)", "roman": "omgida", "note": "[옴기다].", "example": "책상을 창문 옆으로 [옮겼어요].", "exampleVi": "Tôi đã dời bàn ra cạnh cửa sổ."},
+  {"ko": "정리하다", "vi": "sắp xếp, dọn gọn", "roman": "jeongnihada", "note": "[정니하다]. Hán Việt: chỉnh lý.", "example": "이사한 후에 일주일 동안 짐을 [정리했어요].", "exampleVi": "Sau khi chuyển nhà, tôi sắp xếp đồ đạc suốt một tuần."},
+  {"ko": "가구", "vi": "đồ nội thất", "roman": "gagu", "note": "Hán Việt: gia cụ.", "example": "방에 큰 [가구]가 하나도 없어요.", "exampleVi": "Trong phòng không có món đồ nội thất lớn nào."},
+  {"ko": "계약하다", "vi": "ký hợp đồng", "roman": "gyeyakada", "note": "[계야카다]. Hán Việt: khế ước.", "example": "어제 마음에 드는 집을 [계약했어요].", "exampleVi": "Hôm qua tôi đã ký hợp đồng căn nhà ưng ý."},
+  {"ko": "보증금", "vi": "tiền đặt cọc", "roman": "bojeunggeum", "note": "Hán Việt: bảo chứng kim.", "example": "[보증금]은 이사 나갈 때 돌려받아요.", "exampleVi": "Tiền đặt cọc sẽ được trả lại khi dọn đi."},
+  {"ko": "월세", "vi": "tiền thuê nhà hằng tháng", "roman": "wolse", "note": "[월쎄]. 월 (月) là nguyệt: tháng.", "example": "[월세]는 매달 1일에 내면 돼요.", "exampleVi": "Tiền thuê nhà trả vào ngày 1 hằng tháng là được."},
+  {"ko": "집주인", "vi": "chủ nhà", "roman": "jipjuin", "note": "[집쭈인].", "example": "[집주인] 아주머니가 아주 친절하세요.", "exampleVi": "Bác chủ nhà rất tử tế."},
+  {"ko": "동네", "vi": "khu phố, khu mình ở", "roman": "dongne", "example": "우리 [동네]는 조용하고 깨끗해요.", "exampleVi": "Khu tôi ở yên tĩnh và sạch sẽ."},
+  {"ko": "주변", "vi": "xung quanh", "roman": "jubyeon", "note": "Hán Việt: chu biên.", "example": "집 [주변]에 식당이 많아요.", "exampleVi": "Xung quanh nhà có nhiều quán ăn."},
+  {"ko": "시설", "vi": "cơ sở vật chất, trang thiết bị", "roman": "siseol", "note": "Hán Việt: thi thiết.", "example": "이 건물은 오래됐지만 [시설]이 좋아요.", "exampleVi": "Tòa nhà này cũ nhưng trang thiết bị tốt."},
+  {"ko": "소음", "vi": "tiếng ồn", "roman": "soeum", "example": "도로 옆이라서 [소음]이 심해요.", "exampleVi": "Vì ở cạnh đường lớn nên rất ồn."},
+  {"ko": "설치하다", "vi": "lắp đặt", "roman": "seolchihada", "note": "Hán Việt: thiết trí.", "example": "새집에 에어컨을 [설치했어요].", "exampleVi": "Tôi đã lắp điều hòa ở nhà mới."},
+  {"ko": "집들이", "vi": "tiệc tân gia", "roman": "jipdeuri", "note": "[집뜨리].", "example": "토요일에 [집들이]를 하니까 꼭 오세요.", "exampleVi": "Thứ Bảy tôi làm tân gia nên nhớ đến nhé."},
+  {"ko": "엘리베이터", "vi": "thang máy", "roman": "ellibeiteo", "example": "[엘리베이터]가 없어서 짐을 들고 올라갔어요.", "exampleVi": "Không có thang máy nên tôi phải bê đồ lên."}
  ],
  "grammar": [
   {"pattern": "V-(으)ㄹ 줄 알다/모르다", "meaning": "biết / không biết cách làm …", "explanation": "Nói về kỹ năng, phương pháp mà người ta đã học và biết làm. Khác với -(으)ㄹ 수 있다/없다, vốn nói chung về khả năng hoặc điều kiện cho phép: 운전할 줄 알지만 오늘은 술을 마셔서 운전할 수 없어요. Không dùng cho việc chẳng cần học cách làm, ví dụ đi đến chỗ hẹn. Phân biệt với -(으)ㄴ/는 줄 알았다 (tưởng là), trong đó 알다 ở quá khứ và nói về sự nhầm lẫn.", "rules": [
@@ -28,9 +28,9 @@
    "❌ 저는 한글을 읽는 줄 알아요. → ✅ 저는 한글을 읽을 줄 알아요. (kỹ năng dùng -(으)ㄹ 줄 알다)",
    "❌ 오늘 바빠서 모임에 갈 줄 몰라요. → ✅ 오늘 바빠서 모임에 갈 수 없어요. (nói về điều kiện, không phải kỹ năng)"
   ], "examples": [
-   {"ko": "저는 운전할 줄 몰라요.", "vi": "Tôi không biết lái xe."},
-   {"ko": "에어컨을 설치할 줄 아세요?", "vi": "Anh có biết lắp điều hòa không ạ?"},
-   {"ko": "동생은 김치찌개를 끓일 줄 알아요.", "vi": "Em tôi biết nấu canh kim chi."}
+   {"ko": "저는 운전[할 줄 몰라요].", "vi": "Tôi không biết lái xe."},
+   {"ko": "에어컨을 설치[할 줄 아세요]?", "vi": "Anh có biết lắp điều hòa không ạ?"},
+   {"ko": "동생은 김치찌개를 끓[일 줄 알아요].", "vi": "Em tôi biết nấu canh kim chi."}
   ]},
   {"pattern": "V-기 바라다", "meaning": "mong (ai đó) …, xin hãy …", "explanation": "Diễn tả mong muốn một việc sẽ xảy ra, thường là mong cho người khác. Dạng -기 바랍니다 rất hay gặp trong thông báo, thư từ, lời chúc trang trọng và mang nghĩa “xin hãy …”. So với -(으)면 좋겠다 (ước, mong, dùng nhiều khi nói chuyện), -기 바라다 trang trọng hơn. Có thể thêm 를: -기를 바랍니다. Dạng chuẩn khi chia là 바라요, không phải 바래요, dù người Hàn hay nói sai như vậy.", "rules": [
    {"condition": "Động từ có hay không có patchim", "form": "V + 기 바라다", "sample": "오다 → 오기 바랍니다, 찾다 → 찾기 바랍니다"},
@@ -40,9 +40,9 @@
    "❌ 건강하시기 바래요. → ✅ 건강하시기 바라요. (바라다 + 아요 = 바라요)",
    "❌ 저는 새집으로 이사하기 바라요. → ✅ 저는 새집으로 이사하고 싶어요. (việc chính mình muốn làm thì dùng -고 싶다)"
   ], "examples": [
-   {"ko": "새집에서 행복하게 사시기 바랍니다.", "vi": "Chúc anh chị sống hạnh phúc ở nhà mới."},
-   {"ko": "쓰레기는 저녁에 버려 주시기 바랍니다.", "vi": "Xin vui lòng đổ rác vào buổi tối."},
-   {"ko": "친구가 좋은 집을 구하기를 바라요.", "vi": "Tôi mong bạn tôi tìm được căn nhà tốt."}
+   {"ko": "새집에서 행복하게 사[시기 바랍니다].", "vi": "Chúc anh chị sống hạnh phúc ở nhà mới."},
+   {"ko": "쓰레기는 저녁에 버려 주[시기 바랍니다].", "vi": "Xin vui lòng đổ rác vào buổi tối."},
+   {"ko": "친구가 좋은 집을 구하[기를 바라요].", "vi": "Tôi mong bạn tôi tìm được căn nhà tốt."}
   ]},
   {"pattern": "N에 비해서", "meaning": "so với …", "explanation": "Lấy danh từ phía trước làm mốc để so sánh. 서 có thể bỏ: N에 비해. Nghĩa gần với N보다, nhưng 에 비해서 còn dùng được để nói một điều trái với mức người ta chờ đợi ở danh từ đó: 가격에 비해서 품질이 좋아요 (chất lượng tốt so với giá), khi đó không thay bằng 보다 được. Đi với câu so sánh nên vế sau thường có tính từ.", "rules": [
    {"condition": "Danh từ có hay không có patchim", "form": "N + 에 비해(서)", "sample": "작년 → 작년에 비해서, 크기 → 크기에 비해서"},
@@ -52,9 +52,9 @@
    "❌ 서울을 비해서 조용해요. → ✅ 서울에 비해서 조용해요. (비해서 đi với 에)",
    "❌ 이 집은 월세보다 시설이 좋아요. → ✅ 이 집은 월세에 비해서 시설이 좋아요. (tiền thuê và trang thiết bị không so trực tiếp được)"
   ], "examples": [
-   {"ko": "이 동네는 시내에 비해서 월세가 싸요.", "vi": "Khu này tiền thuê rẻ hơn so với trung tâm."},
-   {"ko": "새집은 옛날 집에 비해서 훨씬 밝아요.", "vi": "Nhà mới sáng sủa hơn hẳn so với nhà cũ."},
-   {"ko": "이 가구는 가격에 비해서 품질이 좋아요.", "vi": "Món nội thất này chất lượng tốt so với giá tiền."}
+   {"ko": "이 동네는 시내[에 비해서] 월세가 싸요.", "vi": "Khu này tiền thuê rẻ hơn so với trung tâm."},
+   {"ko": "새집은 옛날 집[에 비해서] 훨씬 밝아요.", "vi": "Nhà mới sáng sủa hơn hẳn so với nhà cũ."},
+   {"ko": "이 가구는 가격[에 비해서] 품질이 좋아요.", "vi": "Món nội thất này chất lượng tốt so với giá tiền."}
   ]},
   {"pattern": "아무 N(이)나", "meaning": "bất cứ … nào (cũng được)", "explanation": "Diễn tả rằng chọn cái nào, người nào, lúc nào cũng được, không phân biệt. Vế sau là câu khẳng định: 괜찮다, 되다, hoặc câu mời, yêu cầu. Một số dạng hay dùng: 아무나 (bất cứ ai), 아무거나 (bất cứ thứ gì), 아무 때나 (bất cứ lúc nào), 아무 데나 (bất cứ đâu). Ngược lại, 아무도, 아무것도, 아무 데도 đi với phủ định và nghĩa là “không … nào cả”.", "rules": [
    {"condition": "Danh từ không có patchim", "form": "아무 + N + 나", "sample": "때 → 아무 때나, 가수 → 아무 가수나"},
@@ -64,9 +64,9 @@
    "❌ 저는 아무거나 안 먹었어요. (ý là chưa ăn gì) → ✅ 저는 아무것도 안 먹었어요. (câu phủ định dùng 아무것도)",
    "❌ 아무 책나 빌려 주세요. → ✅ 아무 책이나 빌려 주세요. (책 có patchim)"
   ], "examples": [
-   {"ko": "궁금한 것이 있으면 아무 때나 전화하세요.", "vi": "Có gì thắc mắc thì cứ gọi bất cứ lúc nào."},
-   {"ko": "짐은 아무 데나 놓으세요.", "vi": "Đồ đạc anh cứ để đâu cũng được."},
-   {"ko": "저는 아무 음식이나 잘 먹어요.", "vi": "Món nào tôi cũng ăn được."}
+   {"ko": "궁금한 것이 있으면 [아무 때나] 전화하세요.", "vi": "Có gì thắc mắc thì cứ gọi bất cứ lúc nào."},
+   {"ko": "짐은 [아무 데나] 놓으세요.", "vi": "Đồ đạc anh cứ để đâu cũng được."},
+   {"ko": "저는 [아무 음식이나] 잘 먹어요.", "vi": "Món nào tôi cũng ăn được."}
   ]}
  ],
  "dialogue": {

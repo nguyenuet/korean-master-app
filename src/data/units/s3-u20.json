@@ -5,7 +5,7 @@
    "vi": "ôn tập, ôn bài",
    "roman": "bokseupada",
    "note": "[복쓰파다]. 복습 = phục tập (từ Hán Hàn).",
-   "example": "집에 오면 오늘 배운 것을 복습해요.",
+   "example": "집에 오면 오늘 배운 것을 [복습해요].",
    "exampleVi": "Về đến nhà là tôi ôn lại những gì đã học hôm nay."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "chuẩn bị bài trước",
    "roman": "yeseupada",
    "note": "[예스파다]. Trái nghĩa với 복습하다.",
-   "example": "수업 전에 단어를 예습하면 이해하기 쉬워요.",
+   "example": "수업 전에 단어를 [예습하면] 이해하기 쉬워요.",
    "exampleVi": "Nếu xem trước từ vựng trước giờ học thì dễ hiểu bài."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "được nâng cao, tiến bộ",
    "roman": "hyangsangdoeda",
    "note": "Khẩu ngữ hay dùng 늘다: 실력이 늘다.",
-   "example": "매일 들었더니 듣기 실력이 향상되었어요.",
+   "example": "매일 들었더니 듣기 실력이 [향상되었어요].",
    "exampleVi": "Ngày nào tôi cũng nghe nên khả năng nghe đã tiến bộ."
   },
   {
@@ -29,7 +29,7 @@
    "vi": "từ vựng",
    "roman": "eohwi",
    "note": "어휘 = ngữ vựng (từ Hán Hàn). 어휘력 = vốn từ.",
-   "example": "어휘를 많이 알면 글을 더 잘 쓸 수 있어요.",
+   "example": "[어휘]를 많이 알면 글을 더 잘 쓸 수 있어요.",
    "exampleVi": "Nếu biết nhiều từ vựng thì có thể viết tốt hơn."
   },
   {
@@ -37,7 +37,7 @@
    "vi": "ngữ điệu",
    "roman": "eogyang",
    "note": "[어걍]",
-   "example": "억양이 자연스러우면 듣기 좋아요.",
+   "example": "[억양]이 자연스러우면 듣기 좋아요.",
    "exampleVi": "Ngữ điệu tự nhiên thì nghe hay."
   },
   {
@@ -45,7 +45,7 @@
    "vi": "thành tích, điểm số",
    "roman": "seongjeok",
    "note": "성적 = thành tích (từ Hán Hàn).",
-   "example": "이번 학기 성적이 좋아서 기뻐요.",
+   "example": "이번 학기 [성적]이 좋아서 기뻐요.",
    "exampleVi": "Điểm học kỳ này tốt nên tôi vui."
   },
   {
@@ -53,14 +53,14 @@
    "vi": "phạm vi ôn thi, phạm vi đề thi",
    "roman": "siheom beomwi",
    "note": "범위 = phạm vi (từ Hán Hàn).",
-   "example": "시험 범위가 너무 넓어요.",
+   "example": "[시험 범위]가 너무 넓어요.",
    "exampleVi": "Phạm vi ôn thi rộng quá."
   },
   {
    "ko": "모의시험",
    "vi": "kỳ thi thử",
    "roman": "mouisiheom",
-   "example": "토픽 시험 전에 모의시험을 세 번 봤어요.",
+   "example": "토픽 시험 전에 [모의시험]을 세 번 봤어요.",
    "exampleVi": "Trước kỳ thi TOPIK tôi đã làm ba lần thi thử."
   },
   {
@@ -68,7 +68,7 @@
    "vi": "học nhồi sát ngày thi",
    "roman": "byeorakchigi",
    "note": "벼락 = sấm sét. 벼락치기를 하다 = nước đến chân mới nhảy.",
-   "example": "시험 전날에 벼락치기를 하면 금방 잊어버려요.",
+   "example": "시험 전날에 [벼락치기]를 하면 금방 잊어버려요.",
    "exampleVi": "Học nhồi vào hôm trước ngày thi thì quên ngay."
   },
   {
@@ -76,14 +76,14 @@
    "vi": "đáp án đúng",
    "roman": "jeongdap",
    "note": "Trái nghĩa: 오답 (câu trả lời sai).",
-   "example": "정답을 보지 말고 먼저 풀어 보세요.",
+   "example": "[정답]을 보지 말고 먼저 풀어 보세요.",
    "exampleVi": "Đừng xem đáp án, hãy thử giải trước."
   },
   {
    "ko": "오답 노트",
    "vi": "sổ ghi lại câu sai",
    "roman": "odap noteu",
-   "example": "틀린 문제는 오답 노트에 써요.",
+   "example": "틀린 문제는 [오답 노트]에 써요.",
    "exampleVi": "Câu làm sai thì tôi ghi vào sổ câu sai."
   },
   {
@@ -91,7 +91,7 @@
    "vi": "học thuộc lòng, ghi nhớ",
    "roman": "amgihada",
    "note": "Trang trọng hơn 외우다.",
-   "example": "단어를 암기할 때 큰 소리로 읽어요.",
+   "example": "단어를 [암기할] 때 큰 소리로 읽어요.",
    "exampleVi": "Khi học thuộc từ, tôi đọc to thành tiếng."
   },
   {
@@ -99,7 +99,7 @@
    "vi": "khả năng tập trung",
    "roman": "jipjungnyeok",
    "note": "[집쭝녁]",
-   "example": "잠을 못 자면 집중력이 떨어져요.",
+   "example": "잠을 못 자면 [집중력]이 떨어져요.",
    "exampleVi": "Nếu thiếu ngủ thì khả năng tập trung giảm."
   },
   {
@@ -107,7 +107,7 @@
    "vi": "bị lẫn, nhầm lẫn",
    "roman": "hetgallida",
    "note": "[헫깔리다]",
-   "example": "두 문법이 비슷해서 자꾸 헷갈려요.",
+   "example": "두 문법이 비슷해서 자꾸 [헷갈려요].",
    "exampleVi": "Hai ngữ pháp giống nhau nên tôi cứ bị lẫn."
   },
   {
@@ -115,7 +115,7 @@
    "vi": "giải (bài), làm (đề)",
    "roman": "pulda",
    "note": "문제를 풀다 = giải bài. Thân từ có ㄹ: 푸는, 풉니다. Còn có nghĩa “tháo, gỡ”.",
-   "example": "매일 시험 문제를 열 개씩 풀어요.",
+   "example": "매일 시험 문제를 열 개씩 [풀어요].",
    "exampleVi": "Mỗi ngày tôi giải mười câu hỏi thi."
   },
   {
@@ -123,14 +123,14 @@
    "vi": "chấm điểm, chấm bài",
    "roman": "chaejeomhada",
    "note": "[채쩜하다]",
-   "example": "시험을 보고 나서 직접 채점해 봤어요.",
+   "example": "시험을 보고 나서 직접 [채점해] 봤어요.",
    "exampleVi": "Làm bài thi xong, tôi đã tự chấm thử."
   },
   {
    "ko": "요령",
    "vi": "mẹo, bí quyết (làm gì)",
    "roman": "yoryeong",
-   "example": "선배가 문제를 푸는 요령을 가르쳐 줬어요.",
+   "example": "선배가 문제를 푸는 [요령]을 가르쳐 줬어요.",
    "exampleVi": "Đàn anh đã chỉ cho tôi mẹo giải bài."
   },
   {
@@ -138,7 +138,7 @@
    "vi": "hoàn hảo",
    "roman": "wanbyeokada",
    "note": "[완벼카다]",
-   "example": "처음부터 완벽한 사람은 없어요.",
+   "example": "처음부터 [완벽한] 사람은 없어요.",
    "exampleVi": "Không ai hoàn hảo ngay từ đầu."
   }
  ],
@@ -176,15 +176,15 @@
    ],
    "examples": [
     {
-     "ko": "친구가 시험 범위가 어디까지냐고 했어요.",
+     "ko": "친구가 시험 범위가 어디까지[냐고 했어요].",
      "vi": "Bạn hỏi phạm vi ôn thi đến đâu."
     },
     {
-     "ko": "선생님이 벼락치기를 하지 말라고 하셨어요.",
+     "ko": "선생님이 벼락치기를 하[지 말라고 하셨어요].",
      "vi": "Thầy bảo đừng học nhồi sát ngày thi."
     },
     {
-     "ko": "동생이 주말에 같이 도서관에 가자고 했어요.",
+     "ko": "동생이 주말에 같이 도서관에 가[자고 했어요].",
      "vi": "Em tôi rủ cuối tuần cùng đến thư viện."
     }
    ]
@@ -217,15 +217,15 @@
    ],
    "examples": [
     {
-     "ko": "컴퓨터가 고장 나는 바람에 숙제를 못 냈어요.",
+     "ko": "컴퓨터가 고장 나[는 바람에] 숙제를 못 냈어요.",
      "vi": "Tại máy tính hỏng nên tôi không nộp được bài tập."
     },
     {
-     "ko": "매일 복습한 덕분에 성적이 올랐어요.",
+     "ko": "매일 복습[한 덕분에] 성적이 올랐어요.",
      "vi": "Nhờ ôn bài mỗi ngày mà điểm số của tôi đã tăng."
     },
     {
-     "ko": "요즘 좀 바빠요. 다음 주에 모의시험을 보거든요.",
+     "ko": "요즘 좀 바빠요. 다음 주에 모의시험을 보[거든요].",
      "vi": "Dạo này tôi hơi bận. Vì tuần sau tôi thi thử mà."
     }
    ]
@@ -258,15 +258,15 @@
    ],
    "examples": [
     {
-     "ko": "좋은 성적을 받으려면 꾸준히 복습하세요.",
+     "ko": "좋은 성적을 받[으려면] 꾸준히 복습하세요.",
      "vi": "Muốn được điểm tốt thì hãy ôn bài đều đặn."
     },
     {
-     "ko": "문제를 많이 풀다가 보면 요령이 생겨요.",
+     "ko": "문제를 많이 풀[다가 보면] 요령이 생겨요.",
      "vi": "Cứ giải nhiều bài thì rồi sẽ có mẹo."
     },
     {
-     "ko": "시험 전에 이 단어를 다 외우지 않으면 안 돼요.",
+     "ko": "시험 전에 이 단어를 다 외우[지 않으면 안 돼요].",
      "vi": "Trước khi thi nhất định phải học thuộc hết những từ này."
     }
    ]

@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"주거 환경","vi":"môi trường sống, điều kiện nơi ở","roman":"jugeo hwangyeong","note":"주거 = trú cư (cư trú), 환경 = hoàn cảnh (môi trường).","example":"공원이 생긴 뒤로 주거 환경이 훨씬 좋아졌다.","exampleVi":"Từ khi có công viên, môi trường sống tốt lên hẳn."},
-  {"ko":"단독 주택","vi":"nhà riêng, nhà biệt lập","roman":"dandok jutaek","note":"단독 = đơn độc, 주택 = trú trạch (nhà ở).","example":"마당이 있는 단독 주택에서 살아 보고 싶다.","exampleVi":"Tôi muốn thử sống trong nhà riêng có sân."},
-  {"ko":"고층 아파트","vi":"chung cư cao tầng","roman":"gocheung apateu","note":"고층 = cao tầng.","example":"논과 밭이 있던 자리에 고층 아파트가 들어섰다.","exampleVi":"Chung cư cao tầng đã mọc lên ở nơi từng là ruộng đồng."},
-  {"ko":"층간 소음","vi":"tiếng ồn giữa các tầng","roman":"cheunggan soeum","note":"층간 = giữa các tầng (tầng gian).","example":"층간 소음 문제로 이웃끼리 다투는 일이 많다.","exampleVi":"Hàng xóm hay cãi nhau vì tiếng ồn giữa các tầng."},
-  {"ko":"재개발","vi":"tái phát triển, giải tỏa xây mới khu cũ","roman":"jaegaebal","note":"재 = tái, 개발 = khai phát (phát triển).","example":"우리 동네는 내년부터 재개발을 시작한다.","exampleVi":"Khu tôi ở sẽ bắt đầu tái phát triển từ năm sau."},
-  {"ko":"전세","vi":"thuê nhà kiểu đặt cọc khoản lớn, không trả tiền hằng tháng","roman":"jeonse","note":"Hình thức thuê đặc trưng của Hàn Quốc; hết hạn thì nhận lại tiền cọc. So sánh: 월세 (trả hằng tháng).","example":"신혼부부는 월세 대신 전세로 집을 얻었다.","exampleVi":"Đôi vợ chồng mới cưới thuê nhà kiểu đặt cọc thay vì trả tiền hằng tháng."},
-  {"ko":"입주하다","vi":"dọn vào ở (nhà mới, chung cư)","roman":"ipjuhada","note":"입주 = nhập trú; phát âm [입쭈하다].","example":"새 아파트에 입주하는 날 떡을 돌렸다.","exampleVi":"Hôm dọn vào chung cư mới, chúng tôi đem bánh tteok biếu hàng xóm."},
-  {"ko":"이웃사촌","vi":"hàng xóm thân như anh em họ (bà con xa không bằng láng giềng gần)","roman":"iutsachon","note":"이웃 = hàng xóm, 사촌 = anh chị em họ.","example":"이웃사촌이라고 내가 아플 때 옆집 아주머니가 많이 도와주셨다.","exampleVi":"Đúng là láng giềng gần như ruột thịt, cô nhà bên đã giúp tôi rất nhiều khi tôi ốm."},
-  {"ko":"편의 시설","vi":"tiện ích, cơ sở tiện nghi","roman":"pyeonui siseol","note":"편의 = tiện nghi.","example":"아파트 단지 안에 편의 시설이 잘 갖추어져 있다.","exampleVi":"Trong khu chung cư có đầy đủ tiện ích."},
-  {"ko":"난방","vi":"sưởi ấm","roman":"nanbang","note":"난방 = noãn phòng. Trái nghĩa: 냉방 (làm mát).","example":"온돌은 한국의 전통적인 난방 방식이다.","exampleVi":"Ondol là phương thức sưởi ấm truyền thống của Hàn Quốc."},
-  {"ko":"임대","vi":"sự cho thuê","roman":"imdae","note":"Hay gặp: 임대 아파트, 임대하다.","example":"이 건물 1층에는 ‘임대’라고 쓴 종이가 붙어 있다.","exampleVi":"Ở tầng một tòa nhà này có dán tờ giấy ghi “cho thuê”."},
-  {"ko":"도시화","vi":"đô thị hóa","roman":"dosihwa","note":"도시화 = đô thị hóa.","example":"빠른 도시화로 농촌의 모습도 달라졌다.","exampleVi":"Đô thị hóa nhanh khiến diện mạo nông thôn cũng thay đổi."},
-  {"ko":"핵가족","vi":"gia đình hạt nhân","roman":"haekgajok","note":"핵 = hạch (hạt nhân), 가족 = gia tộc; phát âm [핵까족].","example":"핵가족이 늘면서 작은 집을 찾는 사람도 많아졌다.","exampleVi":"Gia đình hạt nhân tăng lên thì người tìm nhà nhỏ cũng nhiều hơn."},
-  {"ko":"공동체","vi":"cộng đồng","roman":"gongdongche","note":"공동 = cộng đồng, 체 = thể.","example":"예전의 농촌은 서로 돕는 공동체였다.","exampleVi":"Nông thôn ngày trước là một cộng đồng giúp đỡ lẫn nhau."},
-  {"ko":"사생활","vi":"đời tư, đời sống riêng tư","roman":"sasaenghwal","note":"사 = tư, 생활 = sinh hoạt.","example":"아파트는 사생활을 보호하기에 좋다고 생각하는 사람이 많다.","exampleVi":"Nhiều người cho rằng chung cư phù hợp để giữ sự riêng tư."},
-  {"ko":"삭막하다","vi":"lạnh lẽo, khô khan, thiếu tình người","roman":"sangmakada","note":"Phát âm [상마카다].","example":"나무 한 그루 없는 거리가 삭막해 보인다.","exampleVi":"Con phố không một bóng cây trông thật lạnh lẽo."},
-  {"ko":"아늑하다","vi":"ấm cúng","roman":"aneukada","note":"Phát âm [아느카다].","example":"할머니 댁은 작지만 아늑해서 마음이 편하다.","exampleVi":"Nhà bà nhỏ nhưng ấm cúng nên tôi thấy dễ chịu."},
-  {"ko":"철거하다","vi":"tháo dỡ, phá dỡ (công trình)","roman":"cheolgeohada","note":"철거 = triệt khứ.","example":"오래된 건물을 철거하고 공원을 만들기로 했다.","exampleVi":"Người ta quyết định dỡ tòa nhà cũ để làm công viên."},
-  {"ko":"밀집하다","vi":"tập trung dày đặc","roman":"miljipada","note":"밀집 = mật tập; phát âm [밀찌파다].","example":"이 지역에는 원룸이 밀집해 있다.","exampleVi":"Khu vực này tập trung dày đặc phòng trọ một phòng."},
-  {"ko":"내 집 마련","vi":"việc sắm được nhà riêng của mình","roman":"nae jim maryeon","note":"마련 = chuẩn bị, lo liệu; 집 마련 đọc liền là [짐마련].","example":"내 집 마련을 위해 매달 저축을 하고 있다.","exampleVi":"Tôi tiết kiệm hằng tháng để mua được nhà riêng."}
+  {"ko":"주거 환경","vi":"môi trường sống, điều kiện nơi ở","roman":"jugeo hwangyeong","note":"주거 = trú cư (cư trú), 환경 = hoàn cảnh (môi trường).","example":"공원이 생긴 뒤로 [주거 환경]이 훨씬 좋아졌다.","exampleVi":"Từ khi có công viên, môi trường sống tốt lên hẳn."},
+  {"ko":"단독 주택","vi":"nhà riêng, nhà biệt lập","roman":"dandok jutaek","note":"단독 = đơn độc, 주택 = trú trạch (nhà ở).","example":"마당이 있는 [단독 주택]에서 살아 보고 싶다.","exampleVi":"Tôi muốn thử sống trong nhà riêng có sân."},
+  {"ko":"고층 아파트","vi":"chung cư cao tầng","roman":"gocheung apateu","note":"고층 = cao tầng.","example":"논과 밭이 있던 자리에 [고층 아파트]가 들어섰다.","exampleVi":"Chung cư cao tầng đã mọc lên ở nơi từng là ruộng đồng."},
+  {"ko":"층간 소음","vi":"tiếng ồn giữa các tầng","roman":"cheunggan soeum","note":"층간 = giữa các tầng (tầng gian).","example":"[층간 소음] 문제로 이웃끼리 다투는 일이 많다.","exampleVi":"Hàng xóm hay cãi nhau vì tiếng ồn giữa các tầng."},
+  {"ko":"재개발","vi":"tái phát triển, giải tỏa xây mới khu cũ","roman":"jaegaebal","note":"재 = tái, 개발 = khai phát (phát triển).","example":"우리 동네는 내년부터 [재개발]을 시작한다.","exampleVi":"Khu tôi ở sẽ bắt đầu tái phát triển từ năm sau."},
+  {"ko":"전세","vi":"thuê nhà kiểu đặt cọc khoản lớn, không trả tiền hằng tháng","roman":"jeonse","note":"Hình thức thuê đặc trưng của Hàn Quốc; hết hạn thì nhận lại tiền cọc. So sánh: 월세 (trả hằng tháng).","example":"신혼부부는 월세 대신 [전세]로 집을 얻었다.","exampleVi":"Đôi vợ chồng mới cưới thuê nhà kiểu đặt cọc thay vì trả tiền hằng tháng."},
+  {"ko":"입주하다","vi":"dọn vào ở (nhà mới, chung cư)","roman":"ipjuhada","note":"입주 = nhập trú; phát âm [입쭈하다].","example":"새 아파트에 [입주하는] 날 떡을 돌렸다.","exampleVi":"Hôm dọn vào chung cư mới, chúng tôi đem bánh tteok biếu hàng xóm."},
+  {"ko":"이웃사촌","vi":"hàng xóm thân như anh em họ (bà con xa không bằng láng giềng gần)","roman":"iutsachon","note":"이웃 = hàng xóm, 사촌 = anh chị em họ.","example":"[이웃사촌]이라고 내가 아플 때 옆집 아주머니가 많이 도와주셨다.","exampleVi":"Đúng là láng giềng gần như ruột thịt, cô nhà bên đã giúp tôi rất nhiều khi tôi ốm."},
+  {"ko":"편의 시설","vi":"tiện ích, cơ sở tiện nghi","roman":"pyeonui siseol","note":"편의 = tiện nghi.","example":"아파트 단지 안에 [편의 시설]이 잘 갖추어져 있다.","exampleVi":"Trong khu chung cư có đầy đủ tiện ích."},
+  {"ko":"난방","vi":"sưởi ấm","roman":"nanbang","note":"난방 = noãn phòng. Trái nghĩa: 냉방 (làm mát).","example":"온돌은 한국의 전통적인 [난방] 방식이다.","exampleVi":"Ondol là phương thức sưởi ấm truyền thống của Hàn Quốc."},
+  {"ko":"임대","vi":"sự cho thuê","roman":"imdae","note":"Hay gặp: 임대 아파트, 임대하다.","example":"이 건물 1층에는 ‘[임대]’라고 쓴 종이가 붙어 있다.","exampleVi":"Ở tầng một tòa nhà này có dán tờ giấy ghi “cho thuê”."},
+  {"ko":"도시화","vi":"đô thị hóa","roman":"dosihwa","note":"도시화 = đô thị hóa.","example":"빠른 [도시화]로 농촌의 모습도 달라졌다.","exampleVi":"Đô thị hóa nhanh khiến diện mạo nông thôn cũng thay đổi."},
+  {"ko":"핵가족","vi":"gia đình hạt nhân","roman":"haekgajok","note":"핵 = hạch (hạt nhân), 가족 = gia tộc; phát âm [핵까족].","example":"[핵가족]이 늘면서 작은 집을 찾는 사람도 많아졌다.","exampleVi":"Gia đình hạt nhân tăng lên thì người tìm nhà nhỏ cũng nhiều hơn."},
+  {"ko":"공동체","vi":"cộng đồng","roman":"gongdongche","note":"공동 = cộng đồng, 체 = thể.","example":"예전의 농촌은 서로 돕는 [공동체]였다.","exampleVi":"Nông thôn ngày trước là một cộng đồng giúp đỡ lẫn nhau."},
+  {"ko":"사생활","vi":"đời tư, đời sống riêng tư","roman":"sasaenghwal","note":"사 = tư, 생활 = sinh hoạt.","example":"아파트는 [사생활]을 보호하기에 좋다고 생각하는 사람이 많다.","exampleVi":"Nhiều người cho rằng chung cư phù hợp để giữ sự riêng tư."},
+  {"ko":"삭막하다","vi":"lạnh lẽo, khô khan, thiếu tình người","roman":"sangmakada","note":"Phát âm [상마카다].","example":"나무 한 그루 없는 거리가 [삭막해] 보인다.","exampleVi":"Con phố không một bóng cây trông thật lạnh lẽo."},
+  {"ko":"아늑하다","vi":"ấm cúng","roman":"aneukada","note":"Phát âm [아느카다].","example":"할머니 댁은 작지만 [아늑해서] 마음이 편하다.","exampleVi":"Nhà bà nhỏ nhưng ấm cúng nên tôi thấy dễ chịu."},
+  {"ko":"철거하다","vi":"tháo dỡ, phá dỡ (công trình)","roman":"cheolgeohada","note":"철거 = triệt khứ.","example":"오래된 건물을 [철거하고] 공원을 만들기로 했다.","exampleVi":"Người ta quyết định dỡ tòa nhà cũ để làm công viên."},
+  {"ko":"밀집하다","vi":"tập trung dày đặc","roman":"miljipada","note":"밀집 = mật tập; phát âm [밀찌파다].","example":"이 지역에는 원룸이 [밀집해] 있다.","exampleVi":"Khu vực này tập trung dày đặc phòng trọ một phòng."},
+  {"ko":"내 집 마련","vi":"việc sắm được nhà riêng của mình","roman":"nae jim maryeon","note":"마련 = chuẩn bị, lo liệu; 집 마련 đọc liền là [짐마련].","example":"[내 집 마련]을 위해 매달 저축을 하고 있다.","exampleVi":"Tôi tiết kiệm hằng tháng để mua được nhà riêng."}
  ],
  "grammar": [
   {"pattern":"N(이)라도","meaning":"Dù chỉ là..., ít ra là...; bất kể... cũng","explanation":"Bạn đã gặp mẫu này ở Trung cấp 3 với nghĩa chọn phương án tạm được khi không có thứ tốt nhất. Ở bậc cao cấp, hãy chú ý ba điểm. Một là nó gắn được sau tiểu từ khác: 에라도, 에서라도, 부터라도 (부터라도: ít ra là từ... trở đi). Hai là đi với lượng nhỏ như 조금, 한 번, 하루 để nhấn “dù chỉ một chút”. Ba là đi với từ nghi vấn 누구, 언제, 어디 thành nghĩa “bất kỳ ai, lúc nào, đâu cũng”. Vế sau thường là đề nghị, mong muốn, khuyên bảo hay khả năng; không kể một việc đã xong trong quá khứ. So với N(이)나, N(이)라도 nghe thiết tha, khiêm nhường hơn.","rules":[
@@ -31,9 +31,9 @@
     "Dùng cho việc đã xảy ra: ❌ 어제 친구하고 커피라도 마셨어요. → ✅ 어제 친구하고 커피를 마셨어요. / 우리 커피라도 마실까요?",
     "Dùng cho lựa chọn tốt nhất: ❌ 제일 좋아하는 불고기라도 먹을래요. → ✅ 제일 좋아하는 불고기를 먹을래요."
    ],"examples":[
-    {"ko":"넓은 마당은 없지만 베란다에서라도 꽃을 키우고 싶다.","vi":"Không có sân rộng nhưng tôi vẫn muốn trồng hoa, dù chỉ ở ban công."},
-    {"ko":"바쁘더라도 이웃에게 인사라도 하고 지냅시다.","vi":"Dù bận, ít ra ta cũng nên chào hỏi hàng xóm."},
-    {"ko":"지금부터라도 저축을 시작하면 늦지 않아요.","vi":"Bắt đầu tiết kiệm dù là từ bây giờ cũng chưa muộn."}
+    {"ko":"넓은 마당은 없지만 베란다에서[라도] 꽃을 키우고 싶다.","vi":"Không có sân rộng nhưng tôi vẫn muốn trồng hoa, dù chỉ ở ban công."},
+    {"ko":"바쁘더라도 이웃에게 인사[라도] 하고 지냅시다.","vi":"Dù bận, ít ra ta cũng nên chào hỏi hàng xóm."},
+    {"ko":"지금부터[라도] 저축을 시작하면 늦지 않아요.","vi":"Bắt đầu tiết kiệm dù là từ bây giờ cũng chưa muộn."}
    ]},
   {"pattern":"V-는 통에","meaning":"Vì cảnh... (ồn ào, rối ren) mà...","explanation":"Nêu nguyên nhân là một tình huống ồn ào, hỗn loạn, ngoài tầm kiểm soát khiến vế sau có kết quả không hay. 통 ở đây gợi hình ảnh “giữa lúc rối ren”. So với -는 바람에 (đã học, nguyên nhân bất ngờ một lần), -는 통에 hợp với tình huống kéo dài hoặc lặp đi lặp lại gây phiền như tiếng khóc, tiếng cãi nhau, chen lấn. Chỉ gắn với động từ ở dạng -는 dù việc đã qua; vế sau thường chia quá khứ và không dùng mệnh lệnh, rủ rê. Cũng gặp sau một vài danh từ chỉ sự hỗn loạn: 전쟁 통에 (giữa lúc chiến tranh).","rules":[
     {"condition":"Động từ có hay không có patchim","form":"V + 는 통에","sample":"뛰다 → 뛰는 통에, 짖다 → 짖는 통에"},
@@ -44,9 +44,9 @@
     "Dùng định ngữ quá khứ: ❌ 아기가 운 통에 잠을 못 잤다. → ✅ 아기가 우는 통에 잠을 못 잤다.",
     "Vế sau là mệnh lệnh: ❌ 밖에서 떠드는 통에 창문을 닫으세요. → ✅ 밖에서 떠드니까 창문을 닫으세요."
    ],"examples":[
-    {"ko":"위층 아이들이 밤늦게까지 뛰는 통에 한숨도 못 잤어요.","vi":"Vì bọn trẻ tầng trên chạy nhảy đến tận khuya mà tôi không chợp mắt được tí nào."},
-    {"ko":"옆 건물을 철거하는 통에 하루 종일 시끄러웠다.","vi":"Vì họ phá dỡ tòa nhà bên cạnh mà cả ngày ầm ĩ."},
-    {"ko":"사람들이 서로 먼저 타려고 미는 통에 넘어질 뻔했다.","vi":"Vì mọi người xô đẩy giành lên trước mà tôi suýt ngã."}
+    {"ko":"위층 아이들이 밤늦게까지 뛰[는 통에] 한숨도 못 잤어요.","vi":"Vì bọn trẻ tầng trên chạy nhảy đến tận khuya mà tôi không chợp mắt được tí nào."},
+    {"ko":"옆 건물을 철거하[는 통에] 하루 종일 시끄러웠다.","vi":"Vì họ phá dỡ tòa nhà bên cạnh mà cả ngày ầm ĩ."},
+    {"ko":"사람들이 서로 먼저 타려고 미[는 통에] 넘어질 뻔했다.","vi":"Vì mọi người xô đẩy giành lên trước mà tôi suýt ngã."}
    ]},
   {"pattern":"V/A-기에","meaning":"Vì..., thấy... nên...","explanation":"Nêu lý do, căn cứ khiến người nói hành động hoặc phán đoán như ở vế sau. Đây là dạng thiên về văn viết, trang trọng và có chiều sâu hơn -아/어서. Vế trước thường là tình huống khách quan người nói nhận thấy; vế sau thường là việc người nói đã làm hoặc một nhận định. Không dùng mệnh lệnh hay rủ rê ở vế sau (khi đó dùng -(으)니까). Còn dùng với từ nghi vấn để hỏi nguyên do: 무슨 일이 있기에 ...? (có chuyện gì mà...). Khác với -기에 좋다/편하다, trong đó 기에 là danh từ hóa “để làm việc gì”.","rules":[
     {"condition":"Động từ, tính từ, hiện tại","form":"V/A + 기에","sample":"조용하다 → 조용하기에, 좋다 → 좋기에"},
@@ -56,9 +56,9 @@
     "Vế sau là mệnh lệnh: ❌ 날씨가 춥기에 난방을 켜세요. → ✅ 날씨가 추우니까 난방을 켜세요.",
     "Gắn định ngữ: ❌ 동네가 조용한기에 이사했다. → ✅ 동네가 조용하기에 이사했다."
    ],"examples":[
-    {"ko":"집이 아늑하고 햇빛이 잘 들기에 바로 계약했다.","vi":"Thấy nhà ấm cúng, đón nắng tốt nên tôi ký hợp đồng ngay."},
-    {"ko":"오랫동안 저축했기에 내 집 마련의 꿈을 이룰 수 있었다.","vi":"Vì đã tiết kiệm suốt thời gian dài nên tôi mới thực hiện được giấc mơ có nhà riêng."},
-    {"ko":"무슨 일이 있기에 밖이 이렇게 시끄러워요?","vi":"Có chuyện gì mà bên ngoài ồn ào thế?"}
+    {"ko":"집이 아늑하고 햇빛이 잘 들[기에] 바로 계약했다.","vi":"Thấy nhà ấm cúng, đón nắng tốt nên tôi ký hợp đồng ngay."},
+    {"ko":"오랫동안 저축[했기에] 내 집 마련의 꿈을 이룰 수 있었다.","vi":"Vì đã tiết kiệm suốt thời gian dài nên tôi mới thực hiện được giấc mơ có nhà riêng."},
+    {"ko":"무슨 일이 있[기에] 밖이 이렇게 시끄러워요?","vi":"Có chuyện gì mà bên ngoài ồn ào thế?"}
    ]}
  ],
  "dialogue": {"title":"Đôi mắt thâm quầng","context":"Giờ nghỉ trưa ở công ty, anh Cường kể với chị Min-ji về chuyện nhà cửa.","speakers":{"A":{"name":"Chị Min-ji","nameKo":"민지","gender":"female"},"B":{"name":"Anh Cường","nameKo":"끄엉","gender":"male"}},"lines":[

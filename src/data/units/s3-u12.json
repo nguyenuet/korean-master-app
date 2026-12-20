@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "검색하다", "vi": "tìm kiếm (thông tin)", "roman": "geomsaekada", "note": "[검새카다]. Khác 찾다 (tìm nói chung): 검색하다 dùng khi tra trên mạng, trong máy.", "example": "모르는 단어를 인터넷에서 검색했어요.", "exampleVi": "Tôi đã tìm từ không biết trên mạng."},
-  {"ko": "사이트", "vi": "trang web", "roman": "saiteu", "note": "Viết đầy đủ: 웹사이트. Trang chủ của một tổ chức thường gọi là 홈페이지.", "example": "이 사이트에는 한국어 자료가 많아요.", "exampleVi": "Trang web này có nhiều tài liệu tiếng Hàn."},
-  {"ko": "접속하다", "vi": "truy cập, kết nối", "roman": "jeopsokada", "note": "[접쏘카다]. N에 접속하다.", "example": "사람이 너무 많아서 사이트에 접속할 수 없어요.", "exampleVi": "Vì quá đông người nên không truy cập được vào trang web."},
-  {"ko": "회원 가입", "vi": "đăng ký thành viên", "roman": "hoewon gaip", "note": "Động từ: 회원 가입을 하다, 가입하다.", "example": "회원 가입을 하면 할인을 받을 수 있어요.", "exampleVi": "Nếu đăng ký thành viên thì được giảm giá."},
-  {"ko": "아이디", "vi": "tên đăng nhập, tài khoản (ID)", "roman": "aidi", "example": "아이디와 비밀번호를 입력해 주세요.", "exampleVi": "Vui lòng nhập tên đăng nhập và mật khẩu."},
-  {"ko": "입력하다", "vi": "nhập (dữ liệu)", "roman": "imnyeokada", "note": "[임녀카다]", "example": "여기에 이름과 전화번호를 입력하세요.", "exampleVi": "Hãy nhập tên và số điện thoại vào đây."},
-  {"ko": "개인 정보", "vi": "thông tin cá nhân", "roman": "gaein jeongbo", "note": "개인 = cá nhân, 정보 = thông tin (từ Hán Hàn).", "example": "모르는 사람에게 개인 정보를 알려 주면 안 돼요.", "exampleVi": "Không được cho người lạ biết thông tin cá nhân."},
-  {"ko": "게시판", "vi": "bảng tin, diễn đàn", "roman": "gesipan", "example": "질문이 있으면 게시판에 쓰세요.", "exampleVi": "Nếu có câu hỏi thì hãy viết lên bảng tin."},
-  {"ko": "댓글", "vi": "bình luận", "roman": "daetgeul", "note": "[대끌]. 댓글을 달다 = viết bình luận.", "example": "친구의 사진에 댓글을 달았어요.", "exampleVi": "Tôi đã bình luận vào ảnh của bạn."},
-  {"ko": "올리다", "vi": "đăng lên, đưa lên", "roman": "ollida", "note": "Nghĩa gốc: nâng lên. 사진을 올리다, 글을 올리다 = đăng ảnh, đăng bài.", "example": "여행 사진을 인터넷에 올렸어요.", "exampleVi": "Tôi đã đăng ảnh du lịch lên mạng."},
-  {"ko": "내려받다", "vi": "tải xuống", "roman": "naeryeobatda", "note": "[내려받따]. Từ đồng nghĩa trong khẩu ngữ: 다운로드하다.", "example": "수업 자료를 내려받았어요.", "exampleVi": "Tôi đã tải tài liệu bài học xuống."},
-  {"ko": "파일", "vi": "tệp, tập tin", "roman": "pail", "example": "파일 이름을 바꿔 주세요.", "exampleVi": "Hãy đổi tên tệp giúp tôi."},
-  {"ko": "첨부하다", "vi": "đính kèm", "roman": "cheombuhada", "note": "파일을 첨부하다 = đính kèm tệp.", "example": "이메일에 사진을 첨부했어요.", "exampleVi": "Tôi đã đính kèm ảnh vào email."},
-  {"ko": "저장하다", "vi": "lưu", "roman": "jeojanghada", "example": "파일을 저장하고 컴퓨터를 끄세요.", "exampleVi": "Hãy lưu tệp rồi tắt máy tính."},
-  {"ko": "삭제하다", "vi": "xóa", "roman": "sakjehada", "note": "[삭쩨하다]. Từ thuần Hàn cùng nghĩa: 지우다.", "example": "필요 없는 파일은 삭제하세요.", "exampleVi": "Tệp không cần thiết thì hãy xóa đi."},
-  {"ko": "공유하다", "vi": "chia sẻ", "roman": "gongyuhada", "example": "좋은 정보를 친구들과 공유했어요.", "exampleVi": "Tôi đã chia sẻ thông tin hay với bạn bè."},
-  {"ko": "화면", "vi": "màn hình", "roman": "hwamyeon", "example": "화면을 오래 보면 눈이 아파요.", "exampleVi": "Nhìn màn hình lâu thì đau mắt."},
-  {"ko": "중독", "vi": "sự nghiện", "roman": "jungdok", "note": "인터넷 중독 = nghiện internet, 게임 중독 = nghiện game. Cũng có nghĩa “trúng độc”.", "example": "게임 중독은 건강에 안 좋아요.", "exampleVi": "Nghiện game không tốt cho sức khỏe."}
+  {"ko": "검색하다", "vi": "tìm kiếm (thông tin)", "roman": "geomsaekada", "note": "[검새카다]. Khác 찾다 (tìm nói chung): 검색하다 dùng khi tra trên mạng, trong máy.", "example": "모르는 단어를 인터넷에서 [검색했어요].", "exampleVi": "Tôi đã tìm từ không biết trên mạng."},
+  {"ko": "사이트", "vi": "trang web", "roman": "saiteu", "note": "Viết đầy đủ: 웹사이트. Trang chủ của một tổ chức thường gọi là 홈페이지.", "example": "이 [사이트]에는 한국어 자료가 많아요.", "exampleVi": "Trang web này có nhiều tài liệu tiếng Hàn."},
+  {"ko": "접속하다", "vi": "truy cập, kết nối", "roman": "jeopsokada", "note": "[접쏘카다]. N에 접속하다.", "example": "사람이 너무 많아서 사이트에 [접속할] 수 없어요.", "exampleVi": "Vì quá đông người nên không truy cập được vào trang web."},
+  {"ko": "회원 가입", "vi": "đăng ký thành viên", "roman": "hoewon gaip", "note": "Động từ: 회원 가입을 하다, 가입하다.", "example": "[회원 가입]을 하면 할인을 받을 수 있어요.", "exampleVi": "Nếu đăng ký thành viên thì được giảm giá."},
+  {"ko": "아이디", "vi": "tên đăng nhập, tài khoản (ID)", "roman": "aidi", "example": "[아이디]와 비밀번호를 입력해 주세요.", "exampleVi": "Vui lòng nhập tên đăng nhập và mật khẩu."},
+  {"ko": "입력하다", "vi": "nhập (dữ liệu)", "roman": "imnyeokada", "note": "[임녀카다]", "example": "여기에 이름과 전화번호를 [입력하세요].", "exampleVi": "Hãy nhập tên và số điện thoại vào đây."},
+  {"ko": "개인 정보", "vi": "thông tin cá nhân", "roman": "gaein jeongbo", "note": "개인 = cá nhân, 정보 = thông tin (từ Hán Hàn).", "example": "모르는 사람에게 [개인 정보]를 알려 주면 안 돼요.", "exampleVi": "Không được cho người lạ biết thông tin cá nhân."},
+  {"ko": "게시판", "vi": "bảng tin, diễn đàn", "roman": "gesipan", "example": "질문이 있으면 [게시판]에 쓰세요.", "exampleVi": "Nếu có câu hỏi thì hãy viết lên bảng tin."},
+  {"ko": "댓글", "vi": "bình luận", "roman": "daetgeul", "note": "[대끌]. 댓글을 달다 = viết bình luận.", "example": "친구의 사진에 [댓글]을 달았어요.", "exampleVi": "Tôi đã bình luận vào ảnh của bạn."},
+  {"ko": "올리다", "vi": "đăng lên, đưa lên", "roman": "ollida", "note": "Nghĩa gốc: nâng lên. 사진을 올리다, 글을 올리다 = đăng ảnh, đăng bài.", "example": "여행 사진을 인터넷에 [올렸어요].", "exampleVi": "Tôi đã đăng ảnh du lịch lên mạng."},
+  {"ko": "내려받다", "vi": "tải xuống", "roman": "naeryeobatda", "note": "[내려받따]. Từ đồng nghĩa trong khẩu ngữ: 다운로드하다.", "example": "수업 자료를 [내려받았어요].", "exampleVi": "Tôi đã tải tài liệu bài học xuống."},
+  {"ko": "파일", "vi": "tệp, tập tin", "roman": "pail", "example": "[파일] 이름을 바꿔 주세요.", "exampleVi": "Hãy đổi tên tệp giúp tôi."},
+  {"ko": "첨부하다", "vi": "đính kèm", "roman": "cheombuhada", "note": "파일을 첨부하다 = đính kèm tệp.", "example": "이메일에 사진을 [첨부했어요].", "exampleVi": "Tôi đã đính kèm ảnh vào email."},
+  {"ko": "저장하다", "vi": "lưu", "roman": "jeojanghada", "example": "파일을 [저장하고] 컴퓨터를 끄세요.", "exampleVi": "Hãy lưu tệp rồi tắt máy tính."},
+  {"ko": "삭제하다", "vi": "xóa", "roman": "sakjehada", "note": "[삭쩨하다]. Từ thuần Hàn cùng nghĩa: 지우다.", "example": "필요 없는 파일은 [삭제하세요].", "exampleVi": "Tệp không cần thiết thì hãy xóa đi."},
+  {"ko": "공유하다", "vi": "chia sẻ", "roman": "gongyuhada", "example": "좋은 정보를 친구들과 [공유했어요].", "exampleVi": "Tôi đã chia sẻ thông tin hay với bạn bè."},
+  {"ko": "화면", "vi": "màn hình", "roman": "hwamyeon", "example": "[화면]을 오래 보면 눈이 아파요.", "exampleVi": "Nhìn màn hình lâu thì đau mắt."},
+  {"ko": "중독", "vi": "sự nghiện", "roman": "jungdok", "note": "인터넷 중독 = nghiện internet, 게임 중독 = nghiện game. Cũng có nghĩa “trúng độc”.", "example": "게임 [중독]은 건강에 안 좋아요.", "exampleVi": "Nghiện game không tốt cho sức khỏe."}
  ],
  "grammar": [
   {
@@ -36,9 +36,9 @@
     "❌ 오늘 수업 없음이에요. → ✅ 오늘 수업 없음. (Trong thông báo, -(으)ㅁ đã kết thúc câu, không thêm 이에요.)"
    ],
    "examples": [
-    {"ko": "내일 회의 없음.", "vi": "Ngày mai không có cuộc họp. (ghi chú)"},
-    {"ko": "그 글이 거짓말임을 알았습니다.", "vi": "Tôi đã biết bài viết đó là lời nói dối."},
-    {"ko": "비밀번호는 매달 바꿔야 함.", "vi": "Mật khẩu phải đổi hằng tháng. (thông báo)"}
+    {"ko": "내일 회의 없[음].", "vi": "Ngày mai không có cuộc họp. (ghi chú)"},
+    {"ko": "그 글이 거짓말[임]을 알았습니다.", "vi": "Tôi đã biết bài viết đó là lời nói dối."},
+    {"ko": "비밀번호는 매달 바꿔야 [함].", "vi": "Mật khẩu phải đổi hằng tháng. (thông báo)"}
    ]
   },
   {
@@ -57,9 +57,9 @@
     "❌ 친구가 자기한테 전화해 주라고 했어요. → ✅ 친구가 자기한테 전화해 달라고 했어요. (Người nhờ cũng là người nhận thì dùng 달라고.)"
    ],
    "examples": [
-    {"ko": "의사가 저에게 물을 많이 마시라고 했어요.", "vi": "Bác sĩ bảo tôi uống nhiều nước."},
-    {"ko": "엄마가 동생한테 게임을 하지 말라고 하셨어요.", "vi": "Mẹ bảo em tôi đừng chơi game."},
-    {"ko": "친구가 저한테 사진을 보내 달라고 했어요.", "vi": "Bạn nhờ tôi gửi ảnh cho bạn ấy."}
+    {"ko": "의사가 저에게 물을 많이 마시[라고 했어요].", "vi": "Bác sĩ bảo tôi uống nhiều nước."},
+    {"ko": "엄마가 동생한테 게임을 하[지 말라고 하셨어요].", "vi": "Mẹ bảo em tôi đừng chơi game."},
+    {"ko": "친구가 저한테 사진을 보내 [달라고 했어요].", "vi": "Bạn nhờ tôi gửi ảnh cho bạn ấy."}
    ]
   },
   {
@@ -77,9 +77,9 @@
     "❌ 안 사자고 했어요. → ✅ 사지 말자고 했어요. (Phủ định của lời rủ là -지 말자고.)"
    ],
    "examples": [
-    {"ko": "지우 씨가 주말에 같이 등산하자고 했어요.", "vi": "Ji-u rủ cuối tuần cùng đi leo núi."},
-    {"ko": "동생이 점심에 냉면을 먹자고 해요.", "vi": "Em tôi rủ trưa nay ăn mì lạnh."},
-    {"ko": "비가 와서 친구가 오늘은 나가지 말자고 했어요.", "vi": "Vì trời mưa nên bạn tôi bảo hôm nay đừng ra ngoài."}
+    {"ko": "지우 씨가 주말에 같이 등산하[자고 했어요].", "vi": "Ji-u rủ cuối tuần cùng đi leo núi."},
+    {"ko": "동생이 점심에 냉면을 먹[자고 해요].", "vi": "Em tôi rủ trưa nay ăn mì lạnh."},
+    {"ko": "비가 와서 친구가 오늘은 나가[지 말자고 했어요].", "vi": "Vì trời mưa nên bạn tôi bảo hôm nay đừng ra ngoài."}
    ]
   }
  ],

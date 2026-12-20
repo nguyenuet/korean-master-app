@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko":"인구","vi":"dân số","roman":"ingu","note":"인구 = nhân khẩu.","example":"이 도시의 인구는 해마다 늘고 있다.","exampleVi":"Dân số thành phố này tăng lên hằng năm."},
-  {"ko":"고령화","vi":"già hóa (dân số)","roman":"goryeonghwa","note":"고령 = cao linh (tuổi cao), 화 = hóa.","example":"고령화 때문에 일할 사람이 부족해지고 있다.","exampleVi":"Do già hóa dân số, người lao động đang trở nên thiếu hụt."},
-  {"ko":"저출산","vi":"tỉ lệ sinh thấp","roman":"jeochulsan","note":"저 = đê (thấp), 출산 = xuất sản (sinh con).","example":"저출산 문제를 해결하려고 여러 나라가 노력하고 있다.","exampleVi":"Nhiều nước đang nỗ lực giải quyết vấn đề sinh ít con."},
-  {"ko":"1인 가구","vi":"hộ gia đình một người","roman":"irin gagu","note":"Đọc là 일인 가구 [이린 가구].","example":"1인 가구를 위한 작은 냉장고가 잘 팔린다.","exampleVi":"Tủ lạnh nhỏ dành cho hộ một người bán rất chạy."},
-  {"ko":"맞벌이 부부","vi":"vợ chồng cùng đi làm","roman":"matbeori bubu","note":"Phát âm [맏뻐리].","example":"맞벌이 부부에게는 어린이집이 꼭 필요하다.","exampleVi":"Nhà trẻ rất cần thiết đối với các cặp vợ chồng cùng đi làm."},
-  {"ko":"다문화 가정","vi":"gia đình đa văn hóa","roman":"damunhwa gajeong","note":"다문화 = đa văn hóa, 가정 = gia đình.","example":"우리 반에는 다문화 가정의 학생이 세 명 있다.","exampleVi":"Lớp tôi có ba học sinh thuộc gia đình đa văn hóa."},
-  {"ko":"세대 차이","vi":"khác biệt thế hệ","roman":"sedae chai","note":"세대 = thế đại (thế hệ).","example":"세대 차이 때문에 부모님과 갈등이 생겼어요.","exampleVi":"Vì khác biệt thế hệ mà tôi nảy sinh mâu thuẫn với bố mẹ."},
-  {"ko":"가치관","vi":"giá trị quan, quan niệm sống","roman":"gachigwan","note":"가치관 = giá trị quan.","example":"두 사람은 가치관이 비슷해서 잘 지낸다.","exampleVi":"Hai người có quan niệm sống giống nhau nên rất hợp."},
-  {"ko":"재택근무","vi":"làm việc tại nhà","roman":"jaetaekgeunmu","note":"Phát âm [재택끈무].","example":"저는 일주일에 이틀은 재택근무를 해요.","exampleVi":"Mỗi tuần tôi làm việc tại nhà hai ngày."},
-  {"ko":"노동력","vi":"sức lao động, lực lượng lao động","roman":"nodongnyeok","note":"노동 = lao động; phát âm [노동녁].","example":"농촌에서는 노동력이 부족하다.","exampleVi":"Ở nông thôn đang thiếu lao động."},
-  {"ko":"복지","vi":"phúc lợi","roman":"bokji","note":"복지 = phúc chỉ; phát âm [복찌].","example":"노인을 위한 복지를 늘려야 한다.","exampleVi":"Cần tăng phúc lợi cho người cao tuổi."},
-  {"ko":"정책","vi":"chính sách","roman":"jeongchaek","note":"정책 = chính sách.","example":"정부는 새로운 교육 정책을 발표했다.","exampleVi":"Chính phủ đã công bố chính sách giáo dục mới."},
-  {"ko":"비율","vi":"tỉ lệ","roman":"biyul","note":"비율 = tỉ suất.","example":"우리 회사는 여자 직원의 비율이 높다.","exampleVi":"Công ty tôi có tỉ lệ nhân viên nữ cao."},
-  {"ko":"증가하다","vi":"gia tăng","roman":"jeunggahada","note":"Trang trọng hơn 늘다.","example":"외국인 관광객이 크게 증가했다.","exampleVi":"Khách du lịch nước ngoài đã tăng mạnh."},
-  {"ko":"감소하다","vi":"giảm, suy giảm","roman":"gamsohada","note":"감소 = giảm thiểu. Trái nghĩa: 증가하다.","example":"학생 수가 감소해서 문을 닫는 학교도 있다.","exampleVi":"Số học sinh giảm nên có cả trường phải đóng cửa."},
-  {"ko":"확대되다","vi":"được mở rộng","roman":"hwakdaedoeda","note":"확대 = khuếch đại; phát âm [확때되다].","example":"무료 교육이 전국으로 확대되었다.","exampleVi":"Giáo dục miễn phí đã được mở rộng ra cả nước."},
-  {"ko":"빈집","vi":"nhà trống, nhà không có người ở","roman":"binjip","example":"농촌에는 아무도 살지 않는 빈집이 많다.","exampleVi":"Ở nông thôn có nhiều nhà trống không ai ở."},
-  {"ko":"전문가","vi":"chuyên gia","roman":"jeonmunga","note":"전문가 = chuyên môn gia.","example":"전문가에 따르면 이런 변화는 계속될 것이라고 한다.","exampleVi":"Theo chuyên gia, sự thay đổi này sẽ còn tiếp tục."}
+  {"ko":"인구","vi":"dân số","roman":"ingu","note":"인구 = nhân khẩu.","example":"이 도시의 [인구]는 해마다 늘고 있다.","exampleVi":"Dân số thành phố này tăng lên hằng năm."},
+  {"ko":"고령화","vi":"già hóa (dân số)","roman":"goryeonghwa","note":"고령 = cao linh (tuổi cao), 화 = hóa.","example":"[고령화] 때문에 일할 사람이 부족해지고 있다.","exampleVi":"Do già hóa dân số, người lao động đang trở nên thiếu hụt."},
+  {"ko":"저출산","vi":"tỉ lệ sinh thấp","roman":"jeochulsan","note":"저 = đê (thấp), 출산 = xuất sản (sinh con).","example":"[저출산] 문제를 해결하려고 여러 나라가 노력하고 있다.","exampleVi":"Nhiều nước đang nỗ lực giải quyết vấn đề sinh ít con."},
+  {"ko":"1인 가구","vi":"hộ gia đình một người","roman":"irin gagu","note":"Đọc là 일인 가구 [이린 가구].","example":"[1인 가구]를 위한 작은 냉장고가 잘 팔린다.","exampleVi":"Tủ lạnh nhỏ dành cho hộ một người bán rất chạy."},
+  {"ko":"맞벌이 부부","vi":"vợ chồng cùng đi làm","roman":"matbeori bubu","note":"Phát âm [맏뻐리].","example":"[맞벌이 부부]에게는 어린이집이 꼭 필요하다.","exampleVi":"Nhà trẻ rất cần thiết đối với các cặp vợ chồng cùng đi làm."},
+  {"ko":"다문화 가정","vi":"gia đình đa văn hóa","roman":"damunhwa gajeong","note":"다문화 = đa văn hóa, 가정 = gia đình.","example":"우리 반에는 [다문화 가정]의 학생이 세 명 있다.","exampleVi":"Lớp tôi có ba học sinh thuộc gia đình đa văn hóa."},
+  {"ko":"세대 차이","vi":"khác biệt thế hệ","roman":"sedae chai","note":"세대 = thế đại (thế hệ).","example":"[세대 차이] 때문에 부모님과 갈등이 생겼어요.","exampleVi":"Vì khác biệt thế hệ mà tôi nảy sinh mâu thuẫn với bố mẹ."},
+  {"ko":"가치관","vi":"giá trị quan, quan niệm sống","roman":"gachigwan","note":"가치관 = giá trị quan.","example":"두 사람은 [가치관]이 비슷해서 잘 지낸다.","exampleVi":"Hai người có quan niệm sống giống nhau nên rất hợp."},
+  {"ko":"재택근무","vi":"làm việc tại nhà","roman":"jaetaekgeunmu","note":"Phát âm [재택끈무].","example":"저는 일주일에 이틀은 [재택근무]를 해요.","exampleVi":"Mỗi tuần tôi làm việc tại nhà hai ngày."},
+  {"ko":"노동력","vi":"sức lao động, lực lượng lao động","roman":"nodongnyeok","note":"노동 = lao động; phát âm [노동녁].","example":"농촌에서는 [노동력]이 부족하다.","exampleVi":"Ở nông thôn đang thiếu lao động."},
+  {"ko":"복지","vi":"phúc lợi","roman":"bokji","note":"복지 = phúc chỉ; phát âm [복찌].","example":"노인을 위한 [복지]를 늘려야 한다.","exampleVi":"Cần tăng phúc lợi cho người cao tuổi."},
+  {"ko":"정책","vi":"chính sách","roman":"jeongchaek","note":"정책 = chính sách.","example":"정부는 새로운 교육 [정책]을 발표했다.","exampleVi":"Chính phủ đã công bố chính sách giáo dục mới."},
+  {"ko":"비율","vi":"tỉ lệ","roman":"biyul","note":"비율 = tỉ suất.","example":"우리 회사는 여자 직원의 [비율]이 높다.","exampleVi":"Công ty tôi có tỉ lệ nhân viên nữ cao."},
+  {"ko":"증가하다","vi":"gia tăng","roman":"jeunggahada","note":"Trang trọng hơn 늘다.","example":"외국인 관광객이 크게 [증가했다].","exampleVi":"Khách du lịch nước ngoài đã tăng mạnh."},
+  {"ko":"감소하다","vi":"giảm, suy giảm","roman":"gamsohada","note":"감소 = giảm thiểu. Trái nghĩa: 증가하다.","example":"학생 수가 [감소해서] 문을 닫는 학교도 있다.","exampleVi":"Số học sinh giảm nên có cả trường phải đóng cửa."},
+  {"ko":"확대되다","vi":"được mở rộng","roman":"hwakdaedoeda","note":"확대 = khuếch đại; phát âm [확때되다].","example":"무료 교육이 전국으로 [확대되었다].","exampleVi":"Giáo dục miễn phí đã được mở rộng ra cả nước."},
+  {"ko":"빈집","vi":"nhà trống, nhà không có người ở","roman":"binjip","example":"농촌에는 아무도 살지 않는 [빈집]이 많다.","exampleVi":"Ở nông thôn có nhiều nhà trống không ai ở."},
+  {"ko":"전문가","vi":"chuyên gia","roman":"jeonmunga","note":"전문가 = chuyên môn gia.","example":"[전문가]에 따르면 이런 변화는 계속될 것이라고 한다.","exampleVi":"Theo chuyên gia, sự thay đổi này sẽ còn tiếp tục."}
  ],
  "grammar": [
   {"pattern":"V/A-(으)ㅁ에 따라","meaning":"Cùng với việc..., theo đà...","explanation":"Diễn tả vế trước thay đổi thì kéo theo vế sau thay đổi theo. Vế trước thường là từ chỉ biến đổi như 늘어나다, 증가하다, 변하다, -아/어지다. Đây là cách nói trang trọng, hay gặp trong tin tức, báo cáo. Mẫu N에 따라(서) đã học đi với danh từ (나라에 따라 다르다); muốn dùng với động từ, tính từ thì danh từ hóa bằng -(으)ㅁ. Có thể thêm 서: -(으)ㅁ에 따라서.","rules":[
@@ -28,9 +28,9 @@
     "Gắn thẳng 에 따라 vào thân từ: ❌ 인구가 증가하에 따라 → ✅ 인구가 증가함에 따라.",
     "Dùng cho lý do một lần, không có sự biến đổi kéo theo: ❌ 배가 아픔에 따라 병원에 갔다. → ✅ 배가 아파서 병원에 갔다."
    ],"examples":[
-    {"ko":"사회가 변함에 따라 가족의 모습도 달라졌다.","vi":"Cùng với sự thay đổi của xã hội, hình ảnh gia đình cũng khác đi."},
-    {"ko":"나이가 들어 감에 따라 건강의 중요성을 느낀다.","vi":"Càng có tuổi, tôi càng cảm nhận được tầm quan trọng của sức khỏe."},
-    {"ko":"인터넷이 발달함에 따라 재택근무가 가능해졌다.","vi":"Cùng với sự phát triển của internet, việc làm ở nhà đã trở nên khả thi."}
+    {"ko":"사회가 변[함에 따라] 가족의 모습도 달라졌다.","vi":"Cùng với sự thay đổi của xã hội, hình ảnh gia đình cũng khác đi."},
+    {"ko":"나이가 들어 [감에 따라] 건강의 중요성을 느낀다.","vi":"Càng có tuổi, tôi càng cảm nhận được tầm quan trọng của sức khỏe."},
+    {"ko":"인터넷이 발달[함에 따라] 재택근무가 가능해졌다.","vi":"Cùng với sự phát triển của internet, việc làm ở nhà đã trở nên khả thi."}
    ]},
   {"pattern":"V-는 추세이다","meaning":"Đang có xu hướng...","explanation":"Diễn tả một hiện tượng trong xã hội đang dần tiến theo một chiều hướng nhất định. 추세 nghĩa là “xu thế”. Chủ ngữ phải là hiện tượng chung (số lượng, thị trường, lối sống...), không phải hành động riêng của một người. Thường đi với các động từ biến đổi như 늘다, 줄다, 증가하다, 감소하다, 바뀌다 và phó từ 점점, 계속, 최근. Muốn dùng tính từ thì đổi thành động từ bằng -아/어지다 trước.","rules":[
     {"condition":"Động từ","form":"V + 는 추세이다","sample":"증가하다 → 증가하는 추세이다, 늘다 → 느는 추세이다, 줄어들다 → 줄어드는 추세이다"},
@@ -39,9 +39,9 @@
     "Dùng tính từ trực tiếp: ❌ 결혼하는 나이가 높은 추세이다. → ✅ 결혼하는 나이가 높아지는 추세이다.",
     "Dùng cho việc cá nhân: ❌ 저는 요즘 일찍 일어나는 추세예요. → ✅ 저는 요즘 일찍 일어나는 편이에요."
    ],"examples":[
-    {"ko":"혼자 사는 사람이 점점 늘어나는 추세이다.","vi":"Người sống một mình đang có xu hướng ngày càng tăng."},
-    {"ko":"종이 신문을 읽는 사람은 계속 줄어드는 추세이다.","vi":"Số người đọc báo giấy đang có xu hướng giảm liên tục."},
-    {"ko":"결혼하는 나이가 높아지는 추세예요.","vi":"Tuổi kết hôn đang có xu hướng tăng lên."}
+    {"ko":"혼자 사는 사람이 점점 늘어나[는 추세이다].","vi":"Người sống một mình đang có xu hướng ngày càng tăng."},
+    {"ko":"종이 신문을 읽는 사람은 계속 줄어드[는 추세이다].","vi":"Số người đọc báo giấy đang có xu hướng giảm liên tục."},
+    {"ko":"결혼하는 나이가 높아지[는 추세예요].","vi":"Tuổi kết hôn đang có xu hướng tăng lên."}
    ]},
   {"pattern":"V/A-(으)ㄹ 전망이다","meaning":"Dự kiến sẽ..., triển vọng là...","explanation":"Dùng để đưa ra dự báo khách quan về tương lai, dựa trên số liệu, tình hình hay ý kiến chuyên gia. Rất hay gặp trong tin tức về kinh tế, thời tiết, xã hội. Không dùng cho kế hoạch hay ý định cá nhân; khi đó dùng -(으)ㄹ 거예요 hoặc -(으)ㄹ 생각이다. So với -는 추세이다 nói về xu hướng đang diễn ra, -(으)ㄹ 전망이다 nói về điều sẽ xảy ra.","rules":[
     {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 전망이다","sample":"오르다 → 오를 전망이다, 늘다 → 늘 전망이다"},
@@ -51,9 +51,9 @@
     "Dùng cho kế hoạch cá nhân: ❌ 저는 내일 영화를 볼 전망이에요. → ✅ 저는 내일 영화를 볼 거예요.",
     "Dùng định ngữ -는: ❌ 물가가 계속 오르는 전망이다. → ✅ 물가가 계속 오를 전망이다."
    ],"examples":[
-    {"ko":"내년에는 취업이 더 어려워질 전망이다.","vi":"Dự kiến năm sau việc xin việc sẽ khó hơn."},
-    {"ko":"주말까지 추운 날씨가 계속될 전망입니다.","vi":"Dự báo thời tiết lạnh sẽ kéo dài đến cuối tuần."},
-    {"ko":"전문가들은 노인 인구가 더 증가할 전망이라고 말한다.","vi":"Các chuyên gia nói rằng dân số cao tuổi dự kiến sẽ tiếp tục tăng."}
+    {"ko":"내년에는 취업이 더 어려워[질 전망이다].","vi":"Dự kiến năm sau việc xin việc sẽ khó hơn."},
+    {"ko":"주말까지 추운 날씨가 계속[될 전망입니다].","vi":"Dự báo thời tiết lạnh sẽ kéo dài đến cuối tuần."},
+    {"ko":"전문가들은 노인 인구가 더 증가[할 전망이]라고 말한다.","vi":"Các chuyên gia nói rằng dân số cao tuổi dự kiến sẽ tiếp tục tăng."}
    ]}
  ],
  "dialogue": {"title":"Vì sao ngày càng nhiều người sống một mình?","context":"Phóng viên Na-young phỏng vấn tiến sĩ xã hội học Hải trong một chương trình thời sự.","speakers":{"A":{"name":"Phóng viên Na-young","nameKo":"나영","gender":"female"},"B":{"name":"Tiến sĩ Hải","nameKo":"하이","gender":"male"}},"lines":[

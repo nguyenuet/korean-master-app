@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "고민", "vi": "nỗi trăn trở, điều băn khoăn", "roman": "gomin", "note": "Động từ: 고민하다. Hay dùng: 고민이 있다, 고민이 많다.", "example": "요즘 고민이 많아서 잠을 잘 못 자요.", "exampleVi": "Dạo này tôi có nhiều điều trăn trở nên ngủ không ngon."},
-  {"ko": "조언", "vi": "lời khuyên", "roman": "joeon", "note": "Động từ: 조언하다 (khuyên bảo). 조언을 듣다 = nghe lời khuyên, 조언을 구하다 = xin lời khuyên.", "example": "선배의 조언이 큰 도움이 되었어요.", "exampleVi": "Lời khuyên của đàn anh đã giúp tôi rất nhiều."},
-  {"ko": "걱정되다", "vi": "thấy lo, lo lắng", "roman": "geokjeongdoeda", "note": "[걱쩡되다]. N이/가 걱정되다 = lo về việc gì; N을/를 걱정하다 = lo cho ai, lo việc gì.", "example": "내일 발표가 걱정돼요.", "exampleVi": "Tôi lo về bài thuyết trình ngày mai."},
-  {"ko": "털어놓다", "vi": "giãi bày, thổ lộ", "roman": "teoreonota", "note": "[터러노타]. Hay đi với 고민, 비밀 (bí mật).", "example": "친구에게 고민을 털어놓았어요.", "exampleVi": "Tôi đã giãi bày nỗi trăn trở với bạn."},
-  {"ko": "진로", "vi": "hướng đi tương lai, định hướng nghề nghiệp", "roman": "jillo", "note": "[질로] – ㄴ gặp ㄹ đọc thành ㄹㄹ.", "example": "졸업 후 진로를 생각하고 있어요.", "exampleVi": "Tôi đang suy nghĩ về hướng đi sau khi tốt nghiệp."},
-  {"ko": "결정하다", "vi": "quyết định", "roman": "gyeoljeonghada", "note": "[결쩡하다]. 결정 = quyết định (từ Hán Hàn).", "example": "졸업 후의 진로를 아직 결정하지 못했어요.", "exampleVi": "Tôi vẫn chưa quyết định được hướng đi sau khi tốt nghiệp."},
-  {"ko": "위로하다", "vi": "an ủi", "roman": "wirohada", "note": "위로를 받다 = được an ủi.", "example": "친구가 울고 있어서 위로해 줬어요.", "exampleVi": "Bạn tôi đang khóc nên tôi đã an ủi bạn ấy."},
-  {"ko": "망설이다", "vi": "do dự, chần chừ", "roman": "mangseorida", "note": "[망서리다]", "example": "망설이지 말고 말해 보세요.", "exampleVi": "Đừng do dự, bạn hãy nói thử đi."},
-  {"ko": "자신감", "vi": "sự tự tin", "roman": "jasingam", "note": "자신감이 있다/없다 = tự tin / không tự tin; 자신감이 생기다 = trở nên tự tin.", "example": "발표를 잘해서 자신감이 생겼어요.", "exampleVi": "Vì thuyết trình tốt nên tôi đã tự tin hơn."},
-  {"ko": "용기", "vi": "dũng khí, lòng can đảm", "roman": "yonggi", "note": "용기를 내다 = lấy can đảm.", "example": "용기를 내서 먼저 인사했어요.", "exampleVi": "Tôi đã lấy can đảm chào trước."},
-  {"ko": "우울하다", "vi": "buồn bã, u uất", "roman": "uulhada", "example": "시험에 떨어져서 하루 종일 우울했어요.", "exampleVi": "Vì thi trượt nên cả ngày tôi buồn bã."},
-  {"ko": "불안하다", "vi": "bất an", "roman": "buranhada", "note": "[부란하다]. 불안 = bất an (từ Hán Hàn).", "example": "시험 결과를 기다리는 동안 너무 불안했어요.", "exampleVi": "Trong lúc chờ kết quả thi, tôi rất bất an."},
-  {"ko": "답답하다", "vi": "bức bối, ngột ngạt", "roman": "dapdapada", "note": "[답따파다]. Dùng cho cả tâm trạng và không khí, phòng ốc.", "example": "말이 안 통해서 답답해요.", "exampleVi": "Vì bất đồng ngôn ngữ nên tôi thấy bức bối."},
-  {"ko": "힘내다", "vi": "cố lên, lấy lại tinh thần", "roman": "himnaeda", "note": "Câu động viên quen thuộc: 힘내세요! / 힘내!", "example": "다음에는 잘될 거예요. 힘내세요!", "exampleVi": "Lần sau sẽ ổn thôi. Cố lên nhé!"},
-  {"ko": "해결하다", "vi": "giải quyết", "roman": "haegyeolhada", "note": "문제를 해결하다 = giải quyết vấn đề.", "example": "두 사람이 이야기해서 문제를 해결했어요.", "exampleVi": "Hai người đã nói chuyện và giải quyết được vấn đề."},
-  {"ko": "긴장하다", "vi": "căng thẳng, hồi hộp", "roman": "ginjanghada", "note": "긴장 = khẩn trương (từ Hán Hàn), nhưng nghĩa thường gặp là “căng thẳng, hồi hộp”.", "example": "면접을 볼 때 많이 긴장했어요.", "exampleVi": "Lúc phỏng vấn tôi đã rất căng thẳng."},
-  {"ko": "상담하다", "vi": "tư vấn, trao đổi để xin tư vấn", "roman": "sangdamhada", "note": "N와/과 상담하다 = trao đổi, xin tư vấn với ai.", "example": "진로 문제로 선생님과 상담했어요.", "exampleVi": "Tôi đã trao đổi với thầy về vấn đề định hướng nghề nghiệp."},
-  {"ko": "실패하다", "vi": "thất bại", "roman": "silpaehada", "note": "실패 = thất bại (từ Hán Hàn).", "example": "한 번 실패했지만 다시 해 볼 거예요.", "exampleVi": "Tôi đã thất bại một lần nhưng sẽ thử lại."}
+  {"ko": "고민", "vi": "nỗi trăn trở, điều băn khoăn", "roman": "gomin", "note": "Động từ: 고민하다. Hay dùng: 고민이 있다, 고민이 많다.", "example": "요즘 [고민]이 많아서 잠을 잘 못 자요.", "exampleVi": "Dạo này tôi có nhiều điều trăn trở nên ngủ không ngon."},
+  {"ko": "조언", "vi": "lời khuyên", "roman": "joeon", "note": "Động từ: 조언하다 (khuyên bảo). 조언을 듣다 = nghe lời khuyên, 조언을 구하다 = xin lời khuyên.", "example": "선배의 [조언]이 큰 도움이 되었어요.", "exampleVi": "Lời khuyên của đàn anh đã giúp tôi rất nhiều."},
+  {"ko": "걱정되다", "vi": "thấy lo, lo lắng", "roman": "geokjeongdoeda", "note": "[걱쩡되다]. N이/가 걱정되다 = lo về việc gì; N을/를 걱정하다 = lo cho ai, lo việc gì.", "example": "내일 발표가 [걱정돼요].", "exampleVi": "Tôi lo về bài thuyết trình ngày mai."},
+  {"ko": "털어놓다", "vi": "giãi bày, thổ lộ", "roman": "teoreonota", "note": "[터러노타]. Hay đi với 고민, 비밀 (bí mật).", "example": "친구에게 고민을 [털어놓았어요].", "exampleVi": "Tôi đã giãi bày nỗi trăn trở với bạn."},
+  {"ko": "진로", "vi": "hướng đi tương lai, định hướng nghề nghiệp", "roman": "jillo", "note": "[질로] – ㄴ gặp ㄹ đọc thành ㄹㄹ.", "example": "졸업 후 [진로]를 생각하고 있어요.", "exampleVi": "Tôi đang suy nghĩ về hướng đi sau khi tốt nghiệp."},
+  {"ko": "결정하다", "vi": "quyết định", "roman": "gyeoljeonghada", "note": "[결쩡하다]. 결정 = quyết định (từ Hán Hàn).", "example": "졸업 후의 진로를 아직 [결정하지] 못했어요.", "exampleVi": "Tôi vẫn chưa quyết định được hướng đi sau khi tốt nghiệp."},
+  {"ko": "위로하다", "vi": "an ủi", "roman": "wirohada", "note": "위로를 받다 = được an ủi.", "example": "친구가 울고 있어서 [위로해] 줬어요.", "exampleVi": "Bạn tôi đang khóc nên tôi đã an ủi bạn ấy."},
+  {"ko": "망설이다", "vi": "do dự, chần chừ", "roman": "mangseorida", "note": "[망서리다]", "example": "[망설이지] 말고 말해 보세요.", "exampleVi": "Đừng do dự, bạn hãy nói thử đi."},
+  {"ko": "자신감", "vi": "sự tự tin", "roman": "jasingam", "note": "자신감이 있다/없다 = tự tin / không tự tin; 자신감이 생기다 = trở nên tự tin.", "example": "발표를 잘해서 [자신감]이 생겼어요.", "exampleVi": "Vì thuyết trình tốt nên tôi đã tự tin hơn."},
+  {"ko": "용기", "vi": "dũng khí, lòng can đảm", "roman": "yonggi", "note": "용기를 내다 = lấy can đảm.", "example": "[용기]를 내서 먼저 인사했어요.", "exampleVi": "Tôi đã lấy can đảm chào trước."},
+  {"ko": "우울하다", "vi": "buồn bã, u uất", "roman": "uulhada", "example": "시험에 떨어져서 하루 종일 [우울했어요].", "exampleVi": "Vì thi trượt nên cả ngày tôi buồn bã."},
+  {"ko": "불안하다", "vi": "bất an", "roman": "buranhada", "note": "[부란하다]. 불안 = bất an (từ Hán Hàn).", "example": "시험 결과를 기다리는 동안 너무 [불안했어요].", "exampleVi": "Trong lúc chờ kết quả thi, tôi rất bất an."},
+  {"ko": "답답하다", "vi": "bức bối, ngột ngạt", "roman": "dapdapada", "note": "[답따파다]. Dùng cho cả tâm trạng và không khí, phòng ốc.", "example": "말이 안 통해서 [답답해요].", "exampleVi": "Vì bất đồng ngôn ngữ nên tôi thấy bức bối."},
+  {"ko": "힘내다", "vi": "cố lên, lấy lại tinh thần", "roman": "himnaeda", "note": "Câu động viên quen thuộc: 힘내세요! / 힘내!", "example": "다음에는 잘될 거예요. [힘내세요]!", "exampleVi": "Lần sau sẽ ổn thôi. Cố lên nhé!"},
+  {"ko": "해결하다", "vi": "giải quyết", "roman": "haegyeolhada", "note": "문제를 해결하다 = giải quyết vấn đề.", "example": "두 사람이 이야기해서 문제를 [해결했어요].", "exampleVi": "Hai người đã nói chuyện và giải quyết được vấn đề."},
+  {"ko": "긴장하다", "vi": "căng thẳng, hồi hộp", "roman": "ginjanghada", "note": "긴장 = khẩn trương (từ Hán Hàn), nhưng nghĩa thường gặp là “căng thẳng, hồi hộp”.", "example": "면접을 볼 때 많이 [긴장했어요].", "exampleVi": "Lúc phỏng vấn tôi đã rất căng thẳng."},
+  {"ko": "상담하다", "vi": "tư vấn, trao đổi để xin tư vấn", "roman": "sangdamhada", "note": "N와/과 상담하다 = trao đổi, xin tư vấn với ai.", "example": "진로 문제로 선생님과 [상담했어요].", "exampleVi": "Tôi đã trao đổi với thầy về vấn đề định hướng nghề nghiệp."},
+  {"ko": "실패하다", "vi": "thất bại", "roman": "silpaehada", "note": "실패 = thất bại (từ Hán Hàn).", "example": "한 번 [실패했지만] 다시 해 볼 거예요.", "exampleVi": "Tôi đã thất bại một lần nhưng sẽ thử lại."}
  ],
  "grammar": [
   {"pattern": "Nói thân mật 반말: V/A-아/어, N(이)야", "meaning": "Đuôi câu thân mật với bạn bè, người nhỏ tuổi hơn", "explanation": "반말 là lối nói bỏ 요, dùng với bạn thân, em nhỏ, người trong nhà kém tuổi. Hầu hết chỉ cần bỏ 요: 가요 → 가, 먹었어요 → 먹었어, 할게요 → 할게. Riêng 이에요/예요 đổi thành 이야/야 và -(으)ㄹ 거예요 đổi thành -(으)ㄹ 거야. Đại từ và câu đáp cũng đổi: 저 → 나, 제가 → 내가, 네 → 응, 아니요 → 아니; người nghe là 너, 네가 (thường đọc [니가]). Với người mới quen hoặc lớn tuổi hơn thì không dùng 반말, trừ khi được đồng ý.", "rules": [
@@ -30,9 +30,9 @@
    "❌ 나는 학생이에. → ✅ 나는 학생이야. (이에요 không bỏ 요 đơn thuần mà đổi thành 이야.)",
    "❌ (nói với thầy cô) 선생님, 밥 먹었어? → ✅ 선생님, 식사하셨어요? (Với người trên phải dùng kính ngữ.)"
   ], "examples": [
-   {"ko": "나 요즘 고민이 많아.", "vi": "Dạo này tớ có nhiều điều trăn trở."},
-   {"ko": "이 사람은 내 룸메이트야.", "vi": "Người này là bạn cùng phòng của tớ."},
-   {"ko": "나는 내일 선생님과 상담할 거야. 너는?", "vi": "Mai tớ sẽ trao đổi với thầy. Còn cậu?"}
+   {"ko": "나 요즘 고민이 많[아].", "vi": "Dạo này tớ có nhiều điều trăn trở."},
+   {"ko": "이 사람은 내 룸메이트[야].", "vi": "Người này là bạn cùng phòng của tớ."},
+   {"ko": "나는 내일 선생님과 상담[할 거야]. 너는?", "vi": "Mai tớ sẽ trao đổi với thầy. Còn cậu?"}
   ]},
   {"pattern": "N아/야 (gọi tên)", "meaning": "… ơi, … à", "explanation": "Gắn sau tên để gọi bạn thân, người nhỏ tuổi hơn; luôn đi cùng 반말. Tên có patchim dùng 아, không có patchim dùng 야. Không dùng với người lớn tuổi, người mới quen, và không gắn sau 씨 hay chức danh. Tên người nước ngoài thường gọi trống, không thêm 아/야: 린, 뭐 해? Đừng nhầm với đuôi câu N(이)야 (là N): 지수야, 안녕? là gọi tên, còn 내 친구는 지수야 là “bạn tớ là Ji-su”.", "rules": [
    {"condition": "Tên có patchim", "form": "tên + 아", "sample": "민준 → 민준아, 하은 → 하은아"},
@@ -43,9 +43,9 @@
    "❌ 지수 씨야, 밥 먹었어? → ✅ 지수야, 밥 먹었어? (Không gắn 야 sau 씨.)",
    "❌ 지수야, 어디 가세요? → ✅ 지수야, 어디 가? (Gọi bằng 아/야 thì câu cũng phải là 반말.)"
   ], "examples": [
-   {"ko": "지수야, 무슨 고민이 있어?", "vi": "Ji-su à, cậu có chuyện gì trăn trở à?"},
-   {"ko": "하은아, 힘내!", "vi": "Ha-eun ơi, cố lên!"},
-   {"ko": "민준아, 너무 걱정하지 마.", "vi": "Min-jun à, đừng lo quá."}
+   {"ko": "지수[야], 무슨 고민이 있어?", "vi": "Ji-su à, cậu có chuyện gì trăn trở à?"},
+   {"ko": "하은[아], 힘내!", "vi": "Ha-eun ơi, cố lên!"},
+   {"ko": "민준[아], 너무 걱정하지 마.", "vi": "Min-jun à, đừng lo quá."}
   ]},
   {"pattern": "V + 다(가) 보면", "meaning": "Cứ ... thì rồi sẽ ...", "explanation": "Diễn tả: nếu cứ tiếp tục hoặc lặp lại một hành động thì về sau sẽ có kết quả, hoặc sẽ nhận ra điều gì đó. Có thể bỏ 가, nói gọn là -다 보면. Vế sau nói về kết quả chưa xảy ra hoặc sự thật chung nên thường dùng -(으)ㄹ 거예요, -게 되다, -(으)ㄹ 수 있다, không dùng quá khứ. Rất hay gặp khi khuyên nhủ, động viên. Nếu chỉ làm một lần thì dùng -(으)면.", "rules": [
    {"condition": "Mọi động từ, có hay không có patchim", "form": "V + 다(가) 보면", "sample": "만나다 → 만나다 보면, 읽다 → 읽다 보면"},
@@ -56,9 +56,9 @@
    "❌ 연습했다 보면 → ✅ 연습하다 보면. (Không gắn quá khứ trước -다 보면.)",
    "❌ 버튼을 한 번 누르다 보면 문이 열려요. → ✅ 버튼을 한 번 누르면 문이 열려요. (Hành động chỉ làm một lần thì dùng -(으)면.)"
   ], "examples": [
-   {"ko": "한국 노래를 자주 듣다 보면 발음이 좋아질 거예요.", "vi": "Cứ nghe nhạc Hàn thường xuyên thì rồi phát âm sẽ tốt lên."},
-   {"ko": "살다 보면 힘든 일도 있고 좋은 일도 있어요.", "vi": "Sống ở đời thì có lúc gặp chuyện khó khăn, cũng có lúc gặp chuyện vui."},
-   {"ko": "이 길로 계속 가다 보면 오른쪽에 은행이 있어요.", "vi": "Cứ đi tiếp đường này thì sẽ thấy ngân hàng ở bên phải."}
+   {"ko": "한국 노래를 자주 듣[다 보면] 발음이 좋아질 거예요.", "vi": "Cứ nghe nhạc Hàn thường xuyên thì rồi phát âm sẽ tốt lên."},
+   {"ko": "살[다 보면] 힘든 일도 있고 좋은 일도 있어요.", "vi": "Sống ở đời thì có lúc gặp chuyện khó khăn, cũng có lúc gặp chuyện vui."},
+   {"ko": "이 길로 계속 가[다 보면] 오른쪽에 은행이 있어요.", "vi": "Cứ đi tiếp đường này thì sẽ thấy ngân hàng ở bên phải."}
   ]}
  ],
  "dialogue": {

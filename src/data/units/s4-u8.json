@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "여가 생활", "vi": "hoạt động giải trí, cách dùng thời gian rảnh", "roman": "yeoga saenghwal", "note": "여가 = thời gian rảnh. 여가 생활을 즐기다: tận hưởng thời gian rảnh.", "example": "일이 많아서 여가 생활을 즐길 시간이 없어요.", "exampleVi": "Nhiều việc quá nên tôi không có thời gian giải trí."},
-  {"ko": "공연", "vi": "buổi biểu diễn", "roman": "gongyeon", "note": "Hanja 公演 = công diễn.", "example": "토요일 저녁에 공연을 보러 가요.", "exampleVi": "Tối thứ Bảy tôi đi xem biểu diễn."},
-  {"ko": "연주회", "vi": "buổi hòa nhạc", "roman": "yeonjuhoe", "note": "Hanja 演奏會 = diễn tấu hội.", "example": "친구의 피아노 연주회에 갔다 왔어요.", "exampleVi": "Tôi đã đi xem buổi biểu diễn piano của bạn."},
-  {"ko": "축제", "vi": "lễ hội", "roman": "chukje", "note": "[축쩨]", "example": "가을에는 여러 도시에서 축제가 열려요.", "exampleVi": "Mùa thu, lễ hội được tổ chức ở nhiều thành phố."},
-  {"ko": "관람하다", "vi": "xem, tham quan (biểu diễn, triển lãm, trận đấu)", "roman": "gwallamhada", "note": "[괄람하다]. Hanja 觀覽 = quan lãm. Trang trọng hơn 보다.", "example": "공연을 관람할 때는 휴대폰을 꺼 주세요.", "exampleVi": "Khi xem biểu diễn xin hãy tắt điện thoại."},
-  {"ko": "관객", "vi": "khán giả", "roman": "gwangaek", "note": "Hanja 觀客 = quan khách.", "example": "공연이 끝나자마자 관객들이 일어나서 박수를 쳤어요.", "exampleVi": "Buổi diễn vừa kết thúc, khán giả liền đứng dậy vỗ tay."},
-  {"ko": "입장료", "vi": "tiền vé vào cửa", "roman": "ipjangnyo", "note": "[입짱뇨]", "example": "이 박물관은 입장료가 무료예요.", "exampleVi": "Bảo tàng này vào cửa miễn phí."},
-  {"ko": "매진되다", "vi": "bán hết (vé)", "roman": "maejindoeda", "example": "공연 표가 벌써 매진됐어요.", "exampleVi": "Vé xem biểu diễn đã bán hết rồi."},
-  {"ko": "야외", "vi": "ngoài trời", "roman": "yaoe", "note": "Hanja 野外 = dã ngoại.", "example": "날씨가 좋아서 야외에서 점심을 먹었어요.", "exampleVi": "Trời đẹp nên chúng tôi ăn trưa ngoài trời."},
-  {"ko": "실내", "vi": "trong nhà", "roman": "sillae", "note": "[실래]. Trái nghĩa: 실외, 야외.", "example": "비가 오는 날에는 실내에서 운동해요.", "exampleVi": "Ngày mưa tôi tập thể dục trong nhà."},
-  {"ko": "체험하다", "vi": "trải nghiệm, tự mình làm thử", "roman": "cheheomhada", "note": "Hanja 體驗 = thể nghiệm.", "example": "축제에서 한국 전통문화를 체험했어요.", "exampleVi": "Tôi đã trải nghiệm văn hóa truyền thống Hàn Quốc ở lễ hội."},
-  {"ko": "동호회", "vi": "hội những người cùng sở thích", "roman": "donghohoe", "note": "Hanja 同好會 = đồng hiếu hội.", "example": "저는 회사 테니스 동호회에 가입했어요.", "exampleVi": "Tôi đã tham gia hội tennis của công ty."},
-  {"ko": "볼거리", "vi": "thứ đáng xem, cảnh để ngắm", "roman": "bolgeori", "note": "[볼꺼리]. Tương tự: 먹을거리 (đồ ăn).", "example": "이 시장은 볼거리가 많아요.", "exampleVi": "Khu chợ này có nhiều thứ để xem."},
-  {"ko": "감동적이다", "vi": "cảm động", "roman": "gamdongjeogida", "note": "감동적인 N: 감동적인 이야기.", "example": "영화의 마지막 장면이 감동적이었어요.", "exampleVi": "Cảnh cuối của bộ phim rất cảm động."},
-  {"ko": "인상적이다", "vi": "gây ấn tượng", "roman": "insangjeogida", "note": "Hanja 印象 = ấn tượng.", "example": "그 배우의 목소리가 인상적이었어요.", "exampleVi": "Giọng nói của diễn viên đó rất ấn tượng."},
-  {"ko": "기대하다", "vi": "mong chờ, kỳ vọng", "roman": "gidaehada", "example": "이번 공연을 많이 기대하고 있어요.", "exampleVi": "Tôi đang rất mong chờ buổi biểu diễn lần này."},
-  {"ko": "빠지다", "vi": "mê, say mê (cái gì)", "roman": "ppajida", "note": "N에 빠지다 = mê N. Nghĩa gốc: rơi vào, chìm vào.", "example": "동생은 요즘 기타에 빠졌어요.", "exampleVi": "Em tôi dạo này mê chơi ghi-ta."},
-  {"ko": "재충전하다", "vi": "nạp lại năng lượng, nghỉ ngơi lấy sức", "roman": "jaechungjeonhada", "note": "재 (再) = lại, 충전하다 = sạc.", "example": "주말에는 푹 쉬면서 재충전해요.", "exampleVi": "Cuối tuần tôi nghỉ ngơi thoải mái để nạp lại năng lượng."}
+  {"ko": "여가 생활", "vi": "hoạt động giải trí, cách dùng thời gian rảnh", "roman": "yeoga saenghwal", "note": "여가 = thời gian rảnh. 여가 생활을 즐기다: tận hưởng thời gian rảnh.", "example": "일이 많아서 [여가 생활]을 즐길 시간이 없어요.", "exampleVi": "Nhiều việc quá nên tôi không có thời gian giải trí."},
+  {"ko": "공연", "vi": "buổi biểu diễn", "roman": "gongyeon", "note": "Hanja 公演 = công diễn.", "example": "토요일 저녁에 [공연]을 보러 가요.", "exampleVi": "Tối thứ Bảy tôi đi xem biểu diễn."},
+  {"ko": "연주회", "vi": "buổi hòa nhạc", "roman": "yeonjuhoe", "note": "Hanja 演奏會 = diễn tấu hội.", "example": "친구의 피아노 [연주회]에 갔다 왔어요.", "exampleVi": "Tôi đã đi xem buổi biểu diễn piano của bạn."},
+  {"ko": "축제", "vi": "lễ hội", "roman": "chukje", "note": "[축쩨]", "example": "가을에는 여러 도시에서 [축제]가 열려요.", "exampleVi": "Mùa thu, lễ hội được tổ chức ở nhiều thành phố."},
+  {"ko": "관람하다", "vi": "xem, tham quan (biểu diễn, triển lãm, trận đấu)", "roman": "gwallamhada", "note": "[괄람하다]. Hanja 觀覽 = quan lãm. Trang trọng hơn 보다.", "example": "공연을 [관람할] 때는 휴대폰을 꺼 주세요.", "exampleVi": "Khi xem biểu diễn xin hãy tắt điện thoại."},
+  {"ko": "관객", "vi": "khán giả", "roman": "gwangaek", "note": "Hanja 觀客 = quan khách.", "example": "공연이 끝나자마자 [관객]들이 일어나서 박수를 쳤어요.", "exampleVi": "Buổi diễn vừa kết thúc, khán giả liền đứng dậy vỗ tay."},
+  {"ko": "입장료", "vi": "tiền vé vào cửa", "roman": "ipjangnyo", "note": "[입짱뇨]", "example": "이 박물관은 [입장료]가 무료예요.", "exampleVi": "Bảo tàng này vào cửa miễn phí."},
+  {"ko": "매진되다", "vi": "bán hết (vé)", "roman": "maejindoeda", "example": "공연 표가 벌써 [매진됐어요].", "exampleVi": "Vé xem biểu diễn đã bán hết rồi."},
+  {"ko": "야외", "vi": "ngoài trời", "roman": "yaoe", "note": "Hanja 野外 = dã ngoại.", "example": "날씨가 좋아서 [야외]에서 점심을 먹었어요.", "exampleVi": "Trời đẹp nên chúng tôi ăn trưa ngoài trời."},
+  {"ko": "실내", "vi": "trong nhà", "roman": "sillae", "note": "[실래]. Trái nghĩa: 실외, 야외.", "example": "비가 오는 날에는 [실내]에서 운동해요.", "exampleVi": "Ngày mưa tôi tập thể dục trong nhà."},
+  {"ko": "체험하다", "vi": "trải nghiệm, tự mình làm thử", "roman": "cheheomhada", "note": "Hanja 體驗 = thể nghiệm.", "example": "축제에서 한국 전통문화를 [체험했어요].", "exampleVi": "Tôi đã trải nghiệm văn hóa truyền thống Hàn Quốc ở lễ hội."},
+  {"ko": "동호회", "vi": "hội những người cùng sở thích", "roman": "donghohoe", "note": "Hanja 同好會 = đồng hiếu hội.", "example": "저는 회사 테니스 [동호회]에 가입했어요.", "exampleVi": "Tôi đã tham gia hội tennis của công ty."},
+  {"ko": "볼거리", "vi": "thứ đáng xem, cảnh để ngắm", "roman": "bolgeori", "note": "[볼꺼리]. Tương tự: 먹을거리 (đồ ăn).", "example": "이 시장은 [볼거리]가 많아요.", "exampleVi": "Khu chợ này có nhiều thứ để xem."},
+  {"ko": "감동적이다", "vi": "cảm động", "roman": "gamdongjeogida", "note": "감동적인 N: 감동적인 이야기.", "example": "영화의 마지막 장면이 [감동적이었어요].", "exampleVi": "Cảnh cuối của bộ phim rất cảm động."},
+  {"ko": "인상적이다", "vi": "gây ấn tượng", "roman": "insangjeogida", "note": "Hanja 印象 = ấn tượng.", "example": "그 배우의 목소리가 [인상적이었어요].", "exampleVi": "Giọng nói của diễn viên đó rất ấn tượng."},
+  {"ko": "기대하다", "vi": "mong chờ, kỳ vọng", "roman": "gidaehada", "example": "이번 공연을 많이 [기대하고] 있어요.", "exampleVi": "Tôi đang rất mong chờ buổi biểu diễn lần này."},
+  {"ko": "빠지다", "vi": "mê, say mê (cái gì)", "roman": "ppajida", "note": "N에 빠지다 = mê N. Nghĩa gốc: rơi vào, chìm vào.", "example": "동생은 요즘 기타에 [빠졌어요].", "exampleVi": "Em tôi dạo này mê chơi ghi-ta."},
+  {"ko": "재충전하다", "vi": "nạp lại năng lượng, nghỉ ngơi lấy sức", "roman": "jaechungjeonhada", "note": "재 (再) = lại, 충전하다 = sạc.", "example": "주말에는 푹 쉬면서 [재충전해요].", "exampleVi": "Cuối tuần tôi nghỉ ngơi thoải mái để nạp lại năng lượng."}
  ],
  "grammar": [
   {
@@ -35,9 +35,9 @@
     "❌ 영화관에 갔는데 표가 벌써 매진되더라고요. → ✅ 표가 벌써 매진됐더라고요. (Lúc mình thấy thì vé đã hết rồi nên dùng -았/었더라고요.)"
    ],
    "examples": [
-    {"ko": "그 가수는 노래도 잘하고 춤도 잘 추더라고요.", "vi": "Tôi thấy ca sĩ đó hát cũng hay mà nhảy cũng giỏi."},
-    {"ko": "주말에 박물관에 갔는데 사람이 정말 많더라고요.", "vi": "Cuối tuần tôi đến bảo tàng thì thấy đông người lắm."},
-    {"ko": "공연장에 갔더니 공연이 벌써 시작했더라고요.", "vi": "Tôi đến chỗ biểu diễn thì thấy buổi diễn đã bắt đầu rồi."}
+    {"ko": "그 가수는 노래도 잘하고 춤도 잘 추[더라고요].", "vi": "Tôi thấy ca sĩ đó hát cũng hay mà nhảy cũng giỏi."},
+    {"ko": "주말에 박물관에 갔는데 사람이 정말 많[더라고요].", "vi": "Cuối tuần tôi đến bảo tàng thì thấy đông người lắm."},
+    {"ko": "공연장에 갔더니 공연이 벌써 시작했[더라고요].", "vi": "Tôi đến chỗ biểu diễn thì thấy buổi diễn đã bắt đầu rồi."}
    ]
   },
   {
@@ -53,9 +53,9 @@
     "❌ 저야말로 어제 밥을 먹었어요. → ✅ 저는 어제 밥을 먹었어요. (Câu kể bình thường không dùng 야말로.)"
    ],
    "examples": [
-    {"ko": "독서야말로 가장 좋은 취미예요.", "vi": "Chính đọc sách mới là sở thích tốt nhất."},
-    {"ko": "가족이야말로 가장 소중한 선물이에요.", "vi": "Gia đình mới chính là món quà quý giá nhất."},
-    {"ko": "아니에요. 저야말로 감사합니다.", "vi": "Không đâu ạ. Chính tôi mới là người phải cảm ơn."}
+    {"ko": "독서[야말로] 가장 좋은 취미예요.", "vi": "Chính đọc sách mới là sở thích tốt nhất."},
+    {"ko": "가족[이야말로] 가장 소중한 선물이에요.", "vi": "Gia đình mới chính là món quà quý giá nhất."},
+    {"ko": "아니에요. 저[야말로] 감사합니다.", "vi": "Không đâu ạ. Chính tôi mới là người phải cảm ơn."}
    ]
   },
   {
@@ -73,9 +73,9 @@
     "❌ 부산에 가 볼 만하는 곳이 많아요. → ✅ 부산에 가 볼 만한 곳이 많아요. (만하다 chia như tính từ.)"
    ],
    "examples": [
-    {"ko": "이 축제는 볼거리가 많아서 가 볼 만해요.", "vi": "Lễ hội này có nhiều thứ để xem nên đáng đi lắm."},
-    {"ko": "요즘 읽을 만한 책이 있으면 알려 주세요.", "vi": "Nếu dạo này có cuốn sách nào đáng đọc thì cho tôi biết nhé."},
-    {"ko": "시장 음식이 싸고 먹을 만했어요.", "vi": "Đồ ăn ở chợ rẻ và cũng đáng ăn."}
+    {"ko": "이 축제는 볼거리가 많아서 가 [볼 만해요].", "vi": "Lễ hội này có nhiều thứ để xem nên đáng đi lắm."},
+    {"ko": "요즘 읽[을 만한] 책이 있으면 알려 주세요.", "vi": "Nếu dạo này có cuốn sách nào đáng đọc thì cho tôi biết nhé."},
+    {"ko": "시장 음식이 싸고 먹[을 만했어요].", "vi": "Đồ ăn ở chợ rẻ và cũng đáng ăn."}
    ]
   }
  ],

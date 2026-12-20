@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Play, Square } from 'lucide-react';
-import { spokenText } from '../../data/dictation';
+import { plainText } from '../../lib/marks';
 import { AudioService } from '../../services/audio';
 import type { Dialogue } from '../../types';
 import { useAudioState } from '../ui/SpeakButton';
@@ -20,9 +20,7 @@ export function DialoguePlayer({ dialogue, ids, children }: Props) {
 
   const toggle = () => {
     if (playing) return AudioService.stop();
-    void AudioService.playSequence(
-      dialogue.lines.map((l, i) => ({ text: spokenText(l.ko), voice: dialogue.speakers[l.speaker].gender, id: ids[i] })),
-    );
+    void AudioService.playSequence(dialogue.lines.map((l, i) => ({ text: plainText(l.ko), voice: dialogue.speakers[l.speaker].gender, id: ids[i] })));
   };
 
   return (

@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"대자연","vi":"thiên nhiên hùng vĩ, đại tự nhiên","roman":"daejayeon","note":"대자연 = đại tự nhiên.","example":"대자연 앞에 서면 인간은 한없이 작게 느껴진다.","exampleVi":"Đứng trước thiên nhiên hùng vĩ, con người thấy mình vô cùng nhỏ bé."},
-  {"ko":"섭리","vi":"quy luật, sự sắp đặt của tự nhiên","roman":"seomni","note":"Phát âm [섬니]. Hay dùng: 자연의 섭리.","example":"꽃이 피고 지는 것은 자연의 섭리이다.","exampleVi":"Hoa nở rồi tàn là quy luật của tự nhiên."},
-  {"ko":"공존하다","vi":"cùng tồn tại","roman":"gongjonhada","note":"공존 = cộng tồn.","example":"인간은 다른 생물과 공존하는 길을 찾아야 한다.","exampleVi":"Con người phải tìm con đường cùng tồn tại với các sinh vật khác."},
-  {"ko":"정복하다","vi":"chinh phục","roman":"jeongbokada","note":"정복 = chinh phục; phát âm [정보카다].","example":"인간은 오랫동안 자연을 정복할 대상으로 여겼다.","exampleVi":"Suốt thời gian dài, con người coi thiên nhiên là đối tượng để chinh phục."},
-  {"ko":"훼손하다","vi":"làm tổn hại, hủy hoại","roman":"hwesonhada","note":"훼손 = hủy tổn. Dạng bị động: 훼손되다.","example":"무리한 공사가 아름다운 해안을 훼손했다.","exampleVi":"Việc thi công quá mức đã hủy hoại bờ biển xinh đẹp."},
-  {"ko":"보존","vi":"sự bảo tồn","roman":"bojon","note":"보존 = bảo tồn. Trái với 개발 (khai thác, phát triển).","example":"이 숲은 보존 가치가 높다.","exampleVi":"Khu rừng này có giá trị bảo tồn cao."},
-  {"ko":"무분별하다","vi":"bừa bãi, thiếu cân nhắc","roman":"mubunbyeolhada","note":"무분별 = vô phân biệt. Hay dùng: 무분별한 개발.","example":"무분별한 개발로 산의 모습이 완전히 달라졌다.","exampleVi":"Do khai thác bừa bãi, hình dáng ngọn núi đã thay đổi hoàn toàn."},
-  {"ko":"천연자원","vi":"tài nguyên thiên nhiên","roman":"cheonyeonjawon","note":"천연자원 = thiên nhiên tư nguyên.","example":"그 나라는 천연자원이 풍부하다.","exampleVi":"Đất nước đó giàu tài nguyên thiên nhiên."},
-  {"ko":"고갈되다","vi":"cạn kiệt","roman":"gogaldoeda","note":"고갈 = khô khát (cạn khô).","example":"지하수가 고갈되어 농사를 짓기 어려워졌다.","exampleVi":"Nước ngầm cạn kiệt nên việc làm nông trở nên khó khăn."},
-  {"ko":"서식지","vi":"môi trường sống, nơi cư trú của động thực vật","roman":"seosikji","note":"Phát âm [서식찌].","example":"도로 공사로 야생 동물의 서식지가 사라졌다.","exampleVi":"Do làm đường, nơi sinh sống của động vật hoang dã đã biến mất."},
-  {"ko":"먹이 사슬","vi":"chuỗi thức ăn","roman":"meogi saseul","example":"한 생물이 사라지면 먹이 사슬 전체가 흔들린다.","exampleVi":"Một loài biến mất thì cả chuỗi thức ăn bị lung lay."},
-  {"ko":"멸종 위기","vi":"nguy cơ tuyệt chủng","roman":"myeoljong wigi","note":"멸종 = diệt chủng (tuyệt chủng); phát âm [멸쫑]. 위기 = nguy cơ.","example":"그 새는 멸종 위기에 놓여 있다.","exampleVi":"Loài chim đó đang đứng trước nguy cơ tuyệt chủng."},
-  {"ko":"자연재해","vi":"thiên tai","roman":"jayeonjaehae","note":"자연재해 = tự nhiên tai hại.","example":"최근 들어 자연재해가 자주 발생하고 있다.","exampleVi":"Gần đây thiên tai xảy ra thường xuyên."},
-  {"ko":"가뭄","vi":"hạn hán","roman":"gamum","example":"오랜 가뭄으로 강물이 말라 버렸다.","exampleVi":"Vì hạn hán kéo dài, nước sông đã cạn khô."},
-  {"ko":"산사태","vi":"lở núi, sạt lở đất","roman":"sansatae","example":"나무를 함부로 베면 산사태가 일어나기 쉽다.","exampleVi":"Chặt cây bừa bãi thì dễ xảy ra sạt lở đất."},
-  {"ko":"녹지","vi":"mảng xanh, đất cây xanh","roman":"nokji","note":"녹지 = lục địa (đất xanh); phát âm [녹찌].","example":"도시 안에 녹지를 늘리는 사업이 시작되었다.","exampleVi":"Dự án tăng mảng xanh trong thành phố đã bắt đầu."},
-  {"ko":"혜택","vi":"lợi ích, ưu đãi được hưởng","roman":"hyetaek","note":"혜택 = huệ trạch. Hay dùng: 혜택을 누리다, 혜택을 받다.","example":"우리는 자연이 주는 혜택을 누리며 살아간다.","exampleVi":"Chúng ta sống và hưởng những lợi ích mà thiên nhiên ban tặng."},
-  {"ko":"경각심","vi":"ý thức cảnh giác","roman":"gyeonggaksim","note":"경각심 = cảnh giác tâm; phát âm [경각씸].","example":"이번 홍수는 우리에게 경각심을 불러일으켰다.","exampleVi":"Trận lũ lần này đã đánh thức ý thức cảnh giác của chúng ta."},
-  {"ko":"되돌리다","vi":"đưa trở lại, khôi phục như cũ","roman":"doedollida","example":"한번 파괴된 자연은 되돌리기 어렵다.","exampleVi":"Thiên nhiên một khi bị phá hủy thì khó khôi phục như cũ."},
-  {"ko":"몸살을 앓다","vi":"khốn khổ vì (nghĩa bóng), chịu cảnh quá tải","roman":"momsareul alta","note":"Nghĩa gốc: đau mỏi toàn thân. Dùng với N(으)로: 쓰레기로 몸살을 앓다. 앓다 đọc là [알타].","example":"휴가철만 되면 바닷가는 쓰레기로 몸살을 앓는다.","exampleVi":"Cứ đến mùa nghỉ, bãi biển lại khốn khổ vì rác."}
+  {"ko":"대자연","vi":"thiên nhiên hùng vĩ, đại tự nhiên","roman":"daejayeon","note":"대자연 = đại tự nhiên.","example":"[대자연] 앞에 서면 인간은 한없이 작게 느껴진다.","exampleVi":"Đứng trước thiên nhiên hùng vĩ, con người thấy mình vô cùng nhỏ bé."},
+  {"ko":"섭리","vi":"quy luật, sự sắp đặt của tự nhiên","roman":"seomni","note":"Phát âm [섬니]. Hay dùng: 자연의 섭리.","example":"꽃이 피고 지는 것은 자연의 [섭리]이다.","exampleVi":"Hoa nở rồi tàn là quy luật của tự nhiên."},
+  {"ko":"공존하다","vi":"cùng tồn tại","roman":"gongjonhada","note":"공존 = cộng tồn.","example":"인간은 다른 생물과 [공존하는] 길을 찾아야 한다.","exampleVi":"Con người phải tìm con đường cùng tồn tại với các sinh vật khác."},
+  {"ko":"정복하다","vi":"chinh phục","roman":"jeongbokada","note":"정복 = chinh phục; phát âm [정보카다].","example":"인간은 오랫동안 자연을 [정복할] 대상으로 여겼다.","exampleVi":"Suốt thời gian dài, con người coi thiên nhiên là đối tượng để chinh phục."},
+  {"ko":"훼손하다","vi":"làm tổn hại, hủy hoại","roman":"hwesonhada","note":"훼손 = hủy tổn. Dạng bị động: 훼손되다.","example":"무리한 공사가 아름다운 해안을 [훼손했다].","exampleVi":"Việc thi công quá mức đã hủy hoại bờ biển xinh đẹp."},
+  {"ko":"보존","vi":"sự bảo tồn","roman":"bojon","note":"보존 = bảo tồn. Trái với 개발 (khai thác, phát triển).","example":"이 숲은 [보존] 가치가 높다.","exampleVi":"Khu rừng này có giá trị bảo tồn cao."},
+  {"ko":"무분별하다","vi":"bừa bãi, thiếu cân nhắc","roman":"mubunbyeolhada","note":"무분별 = vô phân biệt. Hay dùng: 무분별한 개발.","example":"[무분별한] 개발로 산의 모습이 완전히 달라졌다.","exampleVi":"Do khai thác bừa bãi, hình dáng ngọn núi đã thay đổi hoàn toàn."},
+  {"ko":"천연자원","vi":"tài nguyên thiên nhiên","roman":"cheonyeonjawon","note":"천연자원 = thiên nhiên tư nguyên.","example":"그 나라는 [천연자원]이 풍부하다.","exampleVi":"Đất nước đó giàu tài nguyên thiên nhiên."},
+  {"ko":"고갈되다","vi":"cạn kiệt","roman":"gogaldoeda","note":"고갈 = khô khát (cạn khô).","example":"지하수가 [고갈되어] 농사를 짓기 어려워졌다.","exampleVi":"Nước ngầm cạn kiệt nên việc làm nông trở nên khó khăn."},
+  {"ko":"서식지","vi":"môi trường sống, nơi cư trú của động thực vật","roman":"seosikji","note":"Phát âm [서식찌].","example":"도로 공사로 야생 동물의 [서식지]가 사라졌다.","exampleVi":"Do làm đường, nơi sinh sống của động vật hoang dã đã biến mất."},
+  {"ko":"먹이 사슬","vi":"chuỗi thức ăn","roman":"meogi saseul","example":"한 생물이 사라지면 [먹이 사슬] 전체가 흔들린다.","exampleVi":"Một loài biến mất thì cả chuỗi thức ăn bị lung lay."},
+  {"ko":"멸종 위기","vi":"nguy cơ tuyệt chủng","roman":"myeoljong wigi","note":"멸종 = diệt chủng (tuyệt chủng); phát âm [멸쫑]. 위기 = nguy cơ.","example":"그 새는 [멸종 위기]에 놓여 있다.","exampleVi":"Loài chim đó đang đứng trước nguy cơ tuyệt chủng."},
+  {"ko":"자연재해","vi":"thiên tai","roman":"jayeonjaehae","note":"자연재해 = tự nhiên tai hại.","example":"최근 들어 [자연재해]가 자주 발생하고 있다.","exampleVi":"Gần đây thiên tai xảy ra thường xuyên."},
+  {"ko":"가뭄","vi":"hạn hán","roman":"gamum","example":"오랜 [가뭄]으로 강물이 말라 버렸다.","exampleVi":"Vì hạn hán kéo dài, nước sông đã cạn khô."},
+  {"ko":"산사태","vi":"lở núi, sạt lở đất","roman":"sansatae","example":"나무를 함부로 베면 [산사태]가 일어나기 쉽다.","exampleVi":"Chặt cây bừa bãi thì dễ xảy ra sạt lở đất."},
+  {"ko":"녹지","vi":"mảng xanh, đất cây xanh","roman":"nokji","note":"녹지 = lục địa (đất xanh); phát âm [녹찌].","example":"도시 안에 [녹지]를 늘리는 사업이 시작되었다.","exampleVi":"Dự án tăng mảng xanh trong thành phố đã bắt đầu."},
+  {"ko":"혜택","vi":"lợi ích, ưu đãi được hưởng","roman":"hyetaek","note":"혜택 = huệ trạch. Hay dùng: 혜택을 누리다, 혜택을 받다.","example":"우리는 자연이 주는 [혜택]을 누리며 살아간다.","exampleVi":"Chúng ta sống và hưởng những lợi ích mà thiên nhiên ban tặng."},
+  {"ko":"경각심","vi":"ý thức cảnh giác","roman":"gyeonggaksim","note":"경각심 = cảnh giác tâm; phát âm [경각씸].","example":"이번 홍수는 우리에게 [경각심]을 불러일으켰다.","exampleVi":"Trận lũ lần này đã đánh thức ý thức cảnh giác của chúng ta."},
+  {"ko":"되돌리다","vi":"đưa trở lại, khôi phục như cũ","roman":"doedollida","example":"한번 파괴된 자연은 [되돌리기] 어렵다.","exampleVi":"Thiên nhiên một khi bị phá hủy thì khó khôi phục như cũ."},
+  {"ko":"몸살을 앓다","vi":"khốn khổ vì (nghĩa bóng), chịu cảnh quá tải","roman":"momsareul alta","note":"Nghĩa gốc: đau mỏi toàn thân. Dùng với N(으)로: 쓰레기로 몸살을 앓다. 앓다 đọc là [알타].","example":"휴가철만 되면 바닷가는 쓰레기로 [몸살을 앓는다].","exampleVi":"Cứ đến mùa nghỉ, bãi biển lại khốn khổ vì rác."}
  ],
  "grammar": [
   {"pattern":"V-(으)나 마나","meaning":"Có... hay không cũng vậy thôi; chẳng cần... cũng biết","explanation":"Diễn tả dù có làm hành động hay không thì kết quả vẫn như nhau, vì người nói đã đoán chắc kết quả. Vế sau thường là phán đoán (-(으)ㄹ 거예요, 뻔하다) hoặc nhận xét về sự vô ích. Chủ yếu dùng trong khẩu ngữ, sắc thái chủ quan, nhiều khi hơi bi quan. Chỉ dùng với động từ; mẫu này không gắn -았/었- hay -겠-. Cuối câu dùng -(으)나 마나이다. Các tổ hợp rất hay gặp: 보나 마나, 들으나 마나, 물어보나 마나, 하나 마나.","rules":[
@@ -30,9 +30,9 @@
     "Chia quá khứ trước -(으)나: ❌ 봤으나 마나 실패했을 거예요. → ✅ 보나 마나 실패했을 거예요. (thì chỉ thể hiện ở vế sau)",
     "Dùng với tính từ: ❌ 비싸나 마나 살 거예요. → ✅ 비싸든지 싸든지 살 거예요."
    ],"examples":[
-    {"ko":"이렇게 비가 오는데 산은 가 보나 마나 미끄러울 거예요.","vi":"Mưa thế này thì chẳng cần lên cũng biết núi sẽ trơn."},
-    {"ko":"물을 한 번 주나 마나 이미 마른 나무는 살아나지 않는다.","vi":"Có tưới một lần hay không cũng vậy, cây đã khô thì không sống lại."},
-    {"ko":"지켜지지 않는 약속은 하나 마나이다.","vi":"Lời hứa không được giữ thì có hứa cũng như không."}
+    {"ko":"이렇게 비가 오는데 산은 가 보[나 마나] 미끄러울 거예요.","vi":"Mưa thế này thì chẳng cần lên cũng biết núi sẽ trơn."},
+    {"ko":"물을 한 번 주[나 마나] 이미 마른 나무는 살아나지 않는다.","vi":"Có tưới một lần hay không cũng vậy, cây đã khô thì không sống lại."},
+    {"ko":"지켜지지 않는 약속은 하[나 마나이다].","vi":"Lời hứa không được giữ thì có hứa cũng như không."}
    ]},
   {"pattern":"V/A-건마는","meaning":"Tuy... vậy mà; ... thế nhưng","explanation":"Thừa nhận nội dung vế trước là thật rồi nêu vế sau trái với điều đáng lẽ phải xảy ra, thường kèm sự tiếc nuối, trách móc hay khó hiểu. Đây là cách nói trang trọng, hơi cổ, hay gặp trong văn viết; dạng rút gọn là -건만. Trong hội thoại hằng ngày người ta dùng -지만. Kết hợp được với -았/었- và -겠-. Khác với -더라도: -건마는 nói về sự thật, còn -더라도 nói về giả định. Vế sau không dùng câu mệnh lệnh hay rủ rê.","rules":[
     {"condition":"Động từ, tính từ","form":"V/A + 건마는 (건만)","sample":"노력하다 → 노력하건마는, 많다 → 많건마는"},
@@ -42,9 +42,9 @@
     "Dùng cho điều giả định: ❌ 내일 비가 오건마는 나무를 심을 것이다. → ✅ 내일 비가 오더라도 나무를 심을 것이다.",
     "Vế sau là mệnh lệnh: ❌ 힘들건마는 계속하세요. → ✅ 힘들더라도 계속하세요."
    ],"examples":[
-    {"ko":"봄이 왔건마는 꽃은 아직 피지 않았다.","vi":"Xuân đã về vậy mà hoa vẫn chưa nở."},
-    {"ko":"전문가들이 여러 번 경고했건마는 아무도 귀를 기울이지 않았다.","vi":"Các chuyên gia đã cảnh báo nhiều lần, thế nhưng chẳng ai lắng nghe."},
-    {"ko":"모두가 자연의 소중함을 알건마는 실천하는 사람은 드물다.","vi":"Ai cũng biết thiên nhiên quý giá, vậy mà người thực hành thì hiếm."}
+    {"ko":"봄이 [왔건마는] 꽃은 아직 피지 않았다.","vi":"Xuân đã về vậy mà hoa vẫn chưa nở."},
+    {"ko":"전문가들이 여러 번 경고[했건마는] 아무도 귀를 기울이지 않았다.","vi":"Các chuyên gia đã cảnh báo nhiều lần, thế nhưng chẳng ai lắng nghe."},
+    {"ko":"모두가 자연의 소중함을 알[건마는] 실천하는 사람은 드물다.","vi":"Ai cũng biết thiên nhiên quý giá, vậy mà người thực hành thì hiếm."}
    ]},
   {"pattern":"N은/는 고사하고","meaning":"Đừng nói đến..., ngay cả... cũng không","explanation":"Phủ nhận hẳn N ở vế trước (điều khó hơn, lớn hơn) rồi nói rằng đến điều dễ hơn, cơ bản hơn ở vế sau cũng không đạt được. Vế sau thường có 도, 조차, 마저 và mang nghĩa phủ định. Dùng được cả nói và viết, hơi trang trọng. Khá gần với N은/는커녕 đã học, nhưng cấu trúc này đi với danh từ; với động từ phải danh từ hóa: -기는 고사하고. Không dùng để nói “không chỉ N mà còn” theo nghĩa tích cực; lúc đó dùng N은/는 물론이고.","rules":[
     {"condition":"Danh từ có patchim","form":"N + 은 고사하고","sample":"여행 → 여행은 고사하고"},
@@ -54,9 +54,9 @@
     "Đảo thứ tự khó và dễ: ❌ 물 한 모금은 고사하고 밥도 못 먹었다. → ✅ 밥은 고사하고 물 한 모금도 못 마셨다. (điều lớn hơn đứng trước)",
     "Dùng cho nghĩa tích cực: ❌ 그는 영어는 고사하고 중국어도 잘한다. → ✅ 그는 영어는 물론이고 중국어도 잘한다."
    ],"examples":[
-    {"ko":"가뭄이 심해서 농사는 고사하고 마실 물도 부족하다.","vi":"Hạn hán nặng đến mức đừng nói làm nông, ngay cả nước uống cũng thiếu."},
-    {"ko":"숲을 가꾸기는 고사하고 남은 나무마저 베어 버렸다.","vi":"Đừng nói đến chăm sóc rừng, ngay cả những cây còn lại cũng bị chặt mất."},
-    {"ko":"바빠서 여행은 고사하고 가까운 공원에도 못 갔어요.","vi":"Bận quá nên đừng nói đi du lịch, đến công viên gần nhà tôi cũng không đi được."}
+    {"ko":"가뭄이 심해서 농사[는 고사하고] 마실 물도 부족하다.","vi":"Hạn hán nặng đến mức đừng nói làm nông, ngay cả nước uống cũng thiếu."},
+    {"ko":"숲을 가꾸[기는 고사하고] 남은 나무마저 베어 버렸다.","vi":"Đừng nói đến chăm sóc rừng, ngay cả những cây còn lại cũng bị chặt mất."},
+    {"ko":"바빠서 여행[은 고사하고] 가까운 공원에도 못 갔어요.","vi":"Bận quá nên đừng nói đi du lịch, đến công viên gần nhà tôi cũng không đi được."}
    ]},
   {"pattern":"V/A-거니와","meaning":"Đã... lại còn; ... mà hơn nữa","explanation":"Thừa nhận vế trước là sự thật rồi bổ sung một điều còn đáng kể hơn cùng chiều ở vế sau. Cách nói trang trọng, hay gặp trong bài viết, bài phát biểu. Thường dùng khuôn “N도 A-거니와” (물도 맑거니와...) và vế sau thường có 도, 또한. Hai vế phải cùng chiều tích cực hoặc cùng chiều tiêu cực, khác với -건마는 nối hai vế trái ngược. Vế sau không dùng câu mệnh lệnh hay rủ rê. Cụm cố định 다시 말하거니와, 거듭 말하거니와 nghĩa là “tôi xin nhắc lại rằng”.","rules":[
     {"condition":"Động từ, tính từ","form":"V/A + 거니와","sample":"맑다 → 맑거니와, 아름답다 → 아름답거니와"},
@@ -66,9 +66,9 @@
     "Nối hai vế trái chiều: ❌ 경치도 아름답거니와 교통이 불편하다. → ✅ 경치는 아름답지만 교통이 불편하다.",
     "Vế sau là rủ rê: ❌ 날씨도 좋거니와 산책합시다. → ✅ 날씨도 좋으니까 산책합시다."
    ],"examples":[
-    {"ko":"이 섬은 물도 맑거니와 공기도 깨끗하다.","vi":"Hòn đảo này nước đã trong, không khí lại còn sạch."},
-    {"ko":"무분별한 개발은 자연을 훼손하거니와 주민의 안전까지 위협한다.","vi":"Khai thác bừa bãi đã hủy hoại thiên nhiên lại còn đe dọa cả sự an toàn của người dân."},
-    {"ko":"거듭 말하거니와 자연은 한번 파괴되면 되돌리기 어렵다.","vi":"Tôi xin nhắc lại rằng, thiên nhiên một khi bị phá hủy thì rất khó khôi phục."}
+    {"ko":"이 섬은 물도 맑[거니와] 공기도 깨끗하다.","vi":"Hòn đảo này nước đã trong, không khí lại còn sạch."},
+    {"ko":"무분별한 개발은 자연을 훼손하[거니와] 주민의 안전까지 위협한다.","vi":"Khai thác bừa bãi đã hủy hoại thiên nhiên lại còn đe dọa cả sự an toàn của người dân."},
+    {"ko":"거듭 말하[거니와] 자연은 한번 파괴되면 되돌리기 어렵다.","vi":"Tôi xin nhắc lại rằng, thiên nhiên một khi bị phá hủy thì rất khó khôi phục."}
    ]}
  ],
  "dialogue": {"title":"Có nên làm cáp treo lên núi?","context":"Trước buổi họp dân, chị Seo-yeon, cán bộ một hội bảo vệ môi trường, trao đổi với anh Min-cheol, trưởng nhóm phụ trách dự án ở tòa thị chính.","speakers":{"A":{"name":"Seo-yeon","nameKo":"서연","gender":"female"},"B":{"name":"Min-cheol","nameKo":"민철","gender":"male"}},"lines":[

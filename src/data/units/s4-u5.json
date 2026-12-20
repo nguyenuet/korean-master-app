@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "취업", "vi": "xin được việc, đi làm", "roman": "chwieop", "note": "Hanja 就業 = tựu nghiệp. 취업하다 gần nghĩa với 취직하다: có việc làm.", "example": "형은 대학교를 졸업하자마자 취업했어요.", "exampleVi": "Anh tôi vừa tốt nghiệp đại học là có việc làm ngay."},
-  {"ko": "채용", "vi": "tuyển dụng", "roman": "chaeyong", "note": "채용하다: tuyển dụng; 채용 공고: thông báo tuyển dụng.", "example": "홈페이지에서 채용 공고를 봤어요.", "exampleVi": "Tôi thấy thông báo tuyển dụng trên trang web."},
-  {"ko": "지원하다", "vi": "ứng tuyển, đăng ký xin vào", "roman": "jiwonhada", "note": "Hanja 志願 = chí nguyện. Đi với 에: 회사에 지원하다.", "example": "이번에 무역 회사 세 곳에 지원했어요.", "exampleVi": "Lần này tôi ứng tuyển vào ba công ty thương mại."},
-  {"ko": "이력서", "vi": "sơ yếu lý lịch, CV", "roman": "iryeokseo", "note": "[이력써]. Hanja 履歷書 = lý lịch thư. Hồ sơ, giấy tờ nói chung: 서류.", "example": "이력서에 사진을 붙여야 해요?", "exampleVi": "Có phải dán ảnh vào sơ yếu lý lịch không?"},
-  {"ko": "자기소개서", "vi": "thư giới thiệu bản thân khi xin việc", "roman": "jagisogaeseo", "note": "Nói tắt: 자소서.", "example": "자기소개서는 솔직하게 쓰는 게 좋아요.", "exampleVi": "Thư giới thiệu bản thân nên viết thành thật."},
-  {"ko": "면접관", "vi": "người phỏng vấn", "roman": "myeonjeopgwan", "note": "[면접꽌]. 면접: phỏng vấn.", "example": "면접관이 어려운 질문을 했어요.", "exampleVi": "Người phỏng vấn đã hỏi câu khó."},
-  {"ko": "지원자", "vi": "ứng viên", "roman": "jiwonja", "example": "지원자가 백 명이 넘는대요.", "exampleVi": "Nghe nói có hơn một trăm ứng viên."},
-  {"ko": "동기", "vi": "động cơ, lý do", "roman": "donggi", "note": "지원 동기: lý do ứng tuyển. Từ đồng âm 동기 còn nghĩa “người vào cùng đợt”.", "example": "우리 회사에 지원한 동기가 무엇입니까?", "exampleVi": "Lý do bạn ứng tuyển vào công ty chúng tôi là gì?"},
-  {"ko": "경력", "vi": "kinh nghiệm làm việc", "roman": "gyeongnyeok", "note": "[경녁]. Hanja 經歷 = kinh lịch.", "example": "저는 은행에서 일한 경력이 있습니다.", "exampleVi": "Tôi có kinh nghiệm làm việc ở ngân hàng."},
-  {"ko": "자격증", "vi": "chứng chỉ, bằng cấp nghề", "roman": "jagyeokjeung", "note": "[자격쯩]. 자격증을 따다: lấy chứng chỉ.", "example": "컴퓨터 자격증을 따려고 학원에 다녀요.", "exampleVi": "Tôi đi học thêm để lấy chứng chỉ tin học."},
-  {"ko": "적성", "vi": "năng khiếu, sự phù hợp của bản thân", "roman": "jeokseong", "note": "[적썽]. 적성에 맞다: hợp với mình (nói về nghề, ngành).", "example": "이 일은 제 적성에 잘 맞아요.", "exampleVi": "Công việc này rất hợp với tôi."},
-  {"ko": "능력", "vi": "năng lực, khả năng", "roman": "neungnyeok", "note": "[능녁]. Hanja 能力 = năng lực.", "example": "회사는 능력 있는 사람을 찾고 있어요.", "exampleVi": "Công ty đang tìm người có năng lực."},
-  {"ko": "업무", "vi": "công việc, nghiệp vụ", "roman": "eommu", "note": "[엄무]", "example": "입사하면 어떤 업무를 하게 됩니까?", "exampleVi": "Nếu vào công ty, tôi sẽ làm công việc gì?"},
-  {"ko": "연봉", "vi": "lương năm", "roman": "yeonbong", "note": "Ở Hàn Quốc, lương thường được nói theo năm.", "example": "연봉보다 적성이 더 중요해요.", "exampleVi": "Sự phù hợp quan trọng hơn lương năm."},
-  {"ko": "신입 사원", "vi": "nhân viên mới", "roman": "sinip sawon", "note": "Hanja 新入社員. 경력 사원: nhân viên đã có kinh nghiệm.", "example": "우리 회사는 봄에 신입 사원을 뽑아요.", "exampleVi": "Công ty tôi tuyển nhân viên mới vào mùa xuân."},
-  {"ko": "갖추다", "vi": "có đủ, trang bị", "roman": "gatchuda", "note": "[갇추다]. 경험을 갖추다, 자격을 갖추다.", "example": "외국어 실력을 갖춘 사람이 필요합니다.", "exampleVi": "Chúng tôi cần người có khả năng ngoại ngữ."},
-  {"ko": "발전", "vi": "sự phát triển", "roman": "baljeon", "note": "[발쩐]. Hanja 發展 = phát triển.", "example": "이 기술은 나라의 발전에 도움이 돼요.", "exampleVi": "Kỹ thuật này giúp ích cho sự phát triển của đất nước."},
-  {"ko": "기여하다", "vi": "đóng góp", "roman": "giyeohada", "note": "Đi với 에: 발전에 기여하다.", "example": "회사의 발전에 기여하고 싶습니다.", "exampleVi": "Tôi muốn đóng góp vào sự phát triển của công ty."}
+  {"ko": "취업", "vi": "xin được việc, đi làm", "roman": "chwieop", "note": "Hanja 就業 = tựu nghiệp. 취업하다 gần nghĩa với 취직하다: có việc làm.", "example": "형은 대학교를 졸업하자마자 [취업]했어요.", "exampleVi": "Anh tôi vừa tốt nghiệp đại học là có việc làm ngay."},
+  {"ko": "채용", "vi": "tuyển dụng", "roman": "chaeyong", "note": "채용하다: tuyển dụng; 채용 공고: thông báo tuyển dụng.", "example": "홈페이지에서 [채용] 공고를 봤어요.", "exampleVi": "Tôi thấy thông báo tuyển dụng trên trang web."},
+  {"ko": "지원하다", "vi": "ứng tuyển, đăng ký xin vào", "roman": "jiwonhada", "note": "Hanja 志願 = chí nguyện. Đi với 에: 회사에 지원하다.", "example": "이번에 무역 회사 세 곳에 [지원했어요].", "exampleVi": "Lần này tôi ứng tuyển vào ba công ty thương mại."},
+  {"ko": "이력서", "vi": "sơ yếu lý lịch, CV", "roman": "iryeokseo", "note": "[이력써]. Hanja 履歷書 = lý lịch thư. Hồ sơ, giấy tờ nói chung: 서류.", "example": "[이력서]에 사진을 붙여야 해요?", "exampleVi": "Có phải dán ảnh vào sơ yếu lý lịch không?"},
+  {"ko": "자기소개서", "vi": "thư giới thiệu bản thân khi xin việc", "roman": "jagisogaeseo", "note": "Nói tắt: 자소서.", "example": "[자기소개서]는 솔직하게 쓰는 게 좋아요.", "exampleVi": "Thư giới thiệu bản thân nên viết thành thật."},
+  {"ko": "면접관", "vi": "người phỏng vấn", "roman": "myeonjeopgwan", "note": "[면접꽌]. 면접: phỏng vấn.", "example": "[면접관]이 어려운 질문을 했어요.", "exampleVi": "Người phỏng vấn đã hỏi câu khó."},
+  {"ko": "지원자", "vi": "ứng viên", "roman": "jiwonja", "example": "[지원자]가 백 명이 넘는대요.", "exampleVi": "Nghe nói có hơn một trăm ứng viên."},
+  {"ko": "동기", "vi": "động cơ, lý do", "roman": "donggi", "note": "지원 동기: lý do ứng tuyển. Từ đồng âm 동기 còn nghĩa “người vào cùng đợt”.", "example": "우리 회사에 지원한 [동기]가 무엇입니까?", "exampleVi": "Lý do bạn ứng tuyển vào công ty chúng tôi là gì?"},
+  {"ko": "경력", "vi": "kinh nghiệm làm việc", "roman": "gyeongnyeok", "note": "[경녁]. Hanja 經歷 = kinh lịch.", "example": "저는 은행에서 일한 [경력]이 있습니다.", "exampleVi": "Tôi có kinh nghiệm làm việc ở ngân hàng."},
+  {"ko": "자격증", "vi": "chứng chỉ, bằng cấp nghề", "roman": "jagyeokjeung", "note": "[자격쯩]. 자격증을 따다: lấy chứng chỉ.", "example": "컴퓨터 [자격증]을 따려고 학원에 다녀요.", "exampleVi": "Tôi đi học thêm để lấy chứng chỉ tin học."},
+  {"ko": "적성", "vi": "năng khiếu, sự phù hợp của bản thân", "roman": "jeokseong", "note": "[적썽]. 적성에 맞다: hợp với mình (nói về nghề, ngành).", "example": "이 일은 제 [적성]에 잘 맞아요.", "exampleVi": "Công việc này rất hợp với tôi."},
+  {"ko": "능력", "vi": "năng lực, khả năng", "roman": "neungnyeok", "note": "[능녁]. Hanja 能力 = năng lực.", "example": "회사는 [능력] 있는 사람을 찾고 있어요.", "exampleVi": "Công ty đang tìm người có năng lực."},
+  {"ko": "업무", "vi": "công việc, nghiệp vụ", "roman": "eommu", "note": "[엄무]", "example": "입사하면 어떤 [업무]를 하게 됩니까?", "exampleVi": "Nếu vào công ty, tôi sẽ làm công việc gì?"},
+  {"ko": "연봉", "vi": "lương năm", "roman": "yeonbong", "note": "Ở Hàn Quốc, lương thường được nói theo năm.", "example": "[연봉]보다 적성이 더 중요해요.", "exampleVi": "Sự phù hợp quan trọng hơn lương năm."},
+  {"ko": "신입 사원", "vi": "nhân viên mới", "roman": "sinip sawon", "note": "Hanja 新入社員. 경력 사원: nhân viên đã có kinh nghiệm.", "example": "우리 회사는 봄에 [신입 사원]을 뽑아요.", "exampleVi": "Công ty tôi tuyển nhân viên mới vào mùa xuân."},
+  {"ko": "갖추다", "vi": "có đủ, trang bị", "roman": "gatchuda", "note": "[갇추다]. 경험을 갖추다, 자격을 갖추다.", "example": "외국어 실력을 [갖춘] 사람이 필요합니다.", "exampleVi": "Chúng tôi cần người có khả năng ngoại ngữ."},
+  {"ko": "발전", "vi": "sự phát triển", "roman": "baljeon", "note": "[발쩐]. Hanja 發展 = phát triển.", "example": "이 기술은 나라의 [발전]에 도움이 돼요.", "exampleVi": "Kỹ thuật này giúp ích cho sự phát triển của đất nước."},
+  {"ko": "기여하다", "vi": "đóng góp", "roman": "giyeohada", "note": "Đi với 에: 발전에 기여하다.", "example": "회사의 발전에 [기여하고] 싶습니다.", "exampleVi": "Tôi muốn đóng góp vào sự phát triển của công ty."}
  ],
  "grammar": [
   {
@@ -36,9 +36,9 @@
     "Nhầm nguyên âm: ❌ 경력이 있아야 해요 → ✅ 경력이 있어야 해요. Nguyên âm của 있다 là ㅣ nên dùng -어야."
    ],
    "examples": [
-    {"ko": "외국어를 잘해야 그 회사에 들어갈 수 있어요.", "vi": "Phải giỏi ngoại ngữ thì mới vào được công ty đó."},
-    {"ko": "일이 적성에 맞아야 오래 다닐 수 있어요.", "vi": "Công việc phải hợp với mình thì mới làm lâu được."},
-    {"ko": "잠을 잘 자야 면접에서 실수를 안 해요.", "vi": "Phải ngủ ngon thì mới không mắc lỗi khi phỏng vấn."}
+    {"ko": "외국어를 잘[해야] 그 회사에 들어갈 수 있어요.", "vi": "Phải giỏi ngoại ngữ thì mới vào được công ty đó."},
+    {"ko": "일이 적성에 맞[아야] 오래 다닐 수 있어요.", "vi": "Công việc phải hợp với mình thì mới làm lâu được."},
+    {"ko": "잠을 잘 [자야] 면접에서 실수를 안 해요.", "vi": "Phải ngủ ngon thì mới không mắc lỗi khi phỏng vấn."}
    ]
   },
   {
@@ -55,9 +55,9 @@
     "Dùng với nội động từ: ❌ 저는 어제 회사에 가 놓았어요 → ✅ 저는 어제 회사에 갔어요. 가다 không để lại kết quả giữ sẵn."
    ],
    "examples": [
-    {"ko": "이력서를 미리 써 놓았어요.", "vi": "Tôi đã viết sẵn sơ yếu lý lịch."},
-    {"ko": "면접 때 입을 옷을 사 놓았어요.", "vi": "Tôi đã mua sẵn bộ đồ để mặc hôm phỏng vấn."},
-    {"ko": "예상 질문을 뽑아 놓고 매일 연습해요.", "vi": "Tôi chọn sẵn các câu hỏi dự đoán rồi luyện tập mỗi ngày."}
+    {"ko": "이력서를 미리 [써 놓았어요].", "vi": "Tôi đã viết sẵn sơ yếu lý lịch."},
+    {"ko": "면접 때 입을 옷을 [사 놓았어요].", "vi": "Tôi đã mua sẵn bộ đồ để mặc hôm phỏng vấn."},
+    {"ko": "예상 질문을 뽑[아 놓고] 매일 연습해요.", "vi": "Tôi chọn sẵn các câu hỏi dự đoán rồi luyện tập mỗi ngày."}
    ]
   },
   {
@@ -76,9 +76,9 @@
     "Dùng -는지 với tính từ: ❌ 연봉이 높는지 궁금해요 → ✅ 연봉이 높은지 궁금해요."
    ],
    "examples": [
-    {"ko": "면접을 어디에서 보는지 아세요?", "vi": "Bạn có biết phỏng vấn ở đâu không?"},
-    {"ko": "어떤 일이 제 적성에 맞는지 잘 모르겠어요.", "vi": "Tôi không rõ công việc nào hợp với mình."},
-    {"ko": "그 회사의 연봉이 높은지 낮은지 몰라요.", "vi": "Tôi không biết lương năm của công ty đó cao hay thấp."}
+    {"ko": "면접을 어디에서 보[는지 아세요]?", "vi": "Bạn có biết phỏng vấn ở đâu không?"},
+    {"ko": "어떤 일이 제 적성에 맞[는지] 잘 [모르겠어요].", "vi": "Tôi không rõ công việc nào hợp với mình."},
+    {"ko": "그 회사의 연봉이 높[은지] 낮[은지 몰라요].", "vi": "Tôi không biết lương năm của công ty đó cao hay thấp."}
    ]
   },
   {
@@ -95,9 +95,9 @@
     "Dùng với mệnh lệnh: ❌ 취업하고자 열심히 공부하세요 → ✅ 취업하려면 열심히 공부하세요."
    ],
    "examples": [
-    {"ko": "저는 이 회사에서 제 능력을 키우고자 합니다.", "vi": "Tôi mong muốn được trau dồi năng lực của mình tại công ty này."},
-    {"ko": "한국의 기술을 배우고자 유학을 왔습니다.", "vi": "Tôi đi du học nhằm học hỏi kỹ thuật của Hàn Quốc."},
-    {"ko": "오늘은 새로운 계획을 설명하고자 합니다.", "vi": "Hôm nay tôi xin trình bày về kế hoạch mới."}
+    {"ko": "저는 이 회사에서 제 능력을 키우[고자 합니다].", "vi": "Tôi mong muốn được trau dồi năng lực của mình tại công ty này."},
+    {"ko": "한국의 기술을 배우[고자] 유학을 왔습니다.", "vi": "Tôi đi du học nhằm học hỏi kỹ thuật của Hàn Quốc."},
+    {"ko": "오늘은 새로운 계획을 설명하[고자 합니다].", "vi": "Hôm nay tôi xin trình bày về kế hoạch mới."}
    ]
   }
  ],

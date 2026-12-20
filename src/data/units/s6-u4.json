@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"시인","vi":"nhà thơ","roman":"siin","note":"시인 = thi nhân.","example":"그 시인은 평범한 일상을 아름다운 말로 표현한다.","exampleVi":"Nhà thơ ấy diễn tả đời thường bình dị bằng những lời đẹp đẽ."},
-  {"ko":"소설가","vi":"nhà văn, tiểu thuyết gia","roman":"soseolga","note":"소설가 = tiểu thuyết gia.","example":"소설가가 되려면 먼저 사람을 깊이 관찰해야 한다.","exampleVi":"Muốn trở thành tiểu thuyết gia, trước hết phải quan sát con người thật sâu."},
-  {"ko":"수필","vi":"tùy bút, tản văn","roman":"supil","note":"수필 = tùy bút.","example":"수필은 형식에 얽매이지 않고 자유롭게 쓰는 글이다.","exampleVi":"Tùy bút là thể văn viết tự do, không bị gò bó vào hình thức."},
-  {"ko":"고전","vi":"tác phẩm kinh điển, cổ điển","roman":"gojeon","note":"고전 = cổ điển.","example":"고전은 시대가 바뀌어도 새로운 의미를 준다.","exampleVi":"Tác phẩm kinh điển vẫn đem lại ý nghĩa mới dù thời đại đổi thay."},
-  {"ko":"문체","vi":"văn phong, bút pháp","roman":"munche","note":"문체 = văn thể.","example":"이 작가는 짧고 힘 있는 문체로 유명하다.","exampleVi":"Nhà văn này nổi tiếng với văn phong ngắn gọn, mạnh mẽ."},
-  {"ko":"비유","vi":"phép ẩn dụ, so sánh ví von","roman":"biyu","note":"비유 = tỉ dụ. Động từ: 비유하다, A를 B에 비유하다.","example":"시인은 인생을 긴 여행에 비유했다.","exampleVi":"Nhà thơ ví đời người như một chuyến đi dài."},
-  {"ko":"섬세하다","vi":"tinh tế, tỉ mỉ","roman":"seomsehada","note":"Hay gặp: 섬세한 감정, 섬세하게 그리다.","example":"이 작가는 사람의 감정을 섬세하게 그린다.","exampleVi":"Nhà văn này khắc họa cảm xúc con người rất tinh tế."},
-  {"ko":"풍자","vi":"sự châm biếm, trào phúng","roman":"pungja","note":"Hay gặp: 사회를 풍자하다.","example":"탈춤에는 양반에 대한 풍자가 담겨 있다.","exampleVi":"Múa mặt nạ chứa đựng sự châm biếm tầng lớp quý tộc."},
-  {"ko":"해학","vi":"sự hài hước dí dỏm, đôn hậu","roman":"haehak","note":"해학 = hài hước; tiếng cười ấm áp, khác 풍자 mang ý phê phán.","example":"옛이야기에는 서민들의 해학이 넘친다.","exampleVi":"Truyện xưa tràn đầy sự hóm hỉnh của người bình dân."},
-  {"ko":"구비 문학","vi":"văn học truyền miệng","roman":"gubi munhak","note":"Gồm truyện kể dân gian, dân ca, tục ngữ...","example":"민요와 전설은 구비 문학에 속한다.","exampleVi":"Dân ca và truyền thuyết thuộc về văn học truyền miệng."},
-  {"ko":"등장인물","vi":"nhân vật (trong tác phẩm)","roman":"deungjanginmul","note":"등장 = đăng trường, 인물 = nhân vật.","example":"등장인물이 많아서 이름을 외우기가 힘들다.","exampleVi":"Nhiều nhân vật quá nên khó nhớ tên."},
-  {"ko":"서정적","vi":"trữ tình","roman":"seojeongjeok","note":"Dùng 서정적이다, 서정적인 N.","example":"고향을 그린 서정적인 작품이 많은 사랑을 받았다.","exampleVi":"Tác phẩm trữ tình viết về quê hương được nhiều người yêu mến."},
-  {"ko":"묘사하다","vi":"miêu tả","roman":"myosahada","note":"묘사 = miêu tả.","example":"작가는 전쟁의 아픔을 생생하게 묘사했다.","exampleVi":"Nhà văn đã miêu tả sinh động nỗi đau của chiến tranh."},
-  {"ko":"감수성","vi":"sự nhạy cảm, khả năng cảm thụ","roman":"gamsuseong","note":"감수성 = cảm thụ tính; phát âm [감수썽].","example":"시를 읽으면 감수성이 풍부해진다.","exampleVi":"Đọc thơ thì khả năng cảm thụ sẽ phong phú hơn."},
-  {"ko":"여운","vi":"dư âm, dư vị","roman":"yeoun","note":"여운 = dư vận. Hay gặp: 여운이 남다, 여운을 남기다.","example":"마지막 문장이 오랫동안 여운을 남겼다.","exampleVi":"Câu văn cuối để lại dư âm rất lâu."},
-  {"ko":"심금을 울리다","vi":"lay động lòng người","roman":"simgeumeul ullida","note":"심금 = tâm cầm (tiếng đàn trong lòng). Nghĩa đen: gảy vào dây đàn trong tim.","example":"어머니의 편지는 읽는 사람의 심금을 울렸다.","exampleVi":"Bức thư của người mẹ đã lay động lòng người đọc."},
-  {"ko":"등단하다","vi":"ra mắt văn đàn","roman":"deungdanhada","note":"등단 = đăng đàn.","example":"그녀는 마흔이 넘어서 시인으로 등단했다.","exampleVi":"Ngoài bốn mươi tuổi, bà mới ra mắt văn đàn với tư cách nhà thơ."},
-  {"ko":"시대상","vi":"bộ mặt của thời đại, hiện thực thời đại","roman":"sidaesang","note":"Hay gặp: 시대상을 반영하다 (phản ánh hiện thực thời đại).","example":"이 작품은 1970년대의 시대상을 잘 보여 준다.","exampleVi":"Tác phẩm này cho thấy rõ hiện thực những năm 1970."},
-  {"ko":"소감","vi":"cảm tưởng, lời phát biểu cảm nghĩ","roman":"sogam","note":"소감 = sở cảm. Hay gặp: 수상 소감 (phát biểu khi nhận giải).","example":"시상식에서 그는 짧게 소감을 말했다.","exampleVi":"Tại lễ trao giải, ông ấy phát biểu cảm nghĩ ngắn gọn."},
-  {"ko":"문학상","vi":"giải thưởng văn học","roman":"munhaksang","note":"Phát âm [문학쌍].","example":"그 작가는 첫 소설로 문학상을 받았다.","exampleVi":"Nhà văn ấy nhận giải thưởng văn học với cuốn tiểu thuyết đầu tay."}
+  {"ko":"시인","vi":"nhà thơ","roman":"siin","note":"시인 = thi nhân.","example":"그 [시인]은 평범한 일상을 아름다운 말로 표현한다.","exampleVi":"Nhà thơ ấy diễn tả đời thường bình dị bằng những lời đẹp đẽ."},
+  {"ko":"소설가","vi":"nhà văn, tiểu thuyết gia","roman":"soseolga","note":"소설가 = tiểu thuyết gia.","example":"[소설가]가 되려면 먼저 사람을 깊이 관찰해야 한다.","exampleVi":"Muốn trở thành tiểu thuyết gia, trước hết phải quan sát con người thật sâu."},
+  {"ko":"수필","vi":"tùy bút, tản văn","roman":"supil","note":"수필 = tùy bút.","example":"[수필]은 형식에 얽매이지 않고 자유롭게 쓰는 글이다.","exampleVi":"Tùy bút là thể văn viết tự do, không bị gò bó vào hình thức."},
+  {"ko":"고전","vi":"tác phẩm kinh điển, cổ điển","roman":"gojeon","note":"고전 = cổ điển.","example":"[고전]은 시대가 바뀌어도 새로운 의미를 준다.","exampleVi":"Tác phẩm kinh điển vẫn đem lại ý nghĩa mới dù thời đại đổi thay."},
+  {"ko":"문체","vi":"văn phong, bút pháp","roman":"munche","note":"문체 = văn thể.","example":"이 작가는 짧고 힘 있는 [문체]로 유명하다.","exampleVi":"Nhà văn này nổi tiếng với văn phong ngắn gọn, mạnh mẽ."},
+  {"ko":"비유","vi":"phép ẩn dụ, so sánh ví von","roman":"biyu","note":"비유 = tỉ dụ. Động từ: 비유하다, A를 B에 비유하다.","example":"시인은 인생을 긴 여행에 [비유]했다.","exampleVi":"Nhà thơ ví đời người như một chuyến đi dài."},
+  {"ko":"섬세하다","vi":"tinh tế, tỉ mỉ","roman":"seomsehada","note":"Hay gặp: 섬세한 감정, 섬세하게 그리다.","example":"이 작가는 사람의 감정을 [섬세하게] 그린다.","exampleVi":"Nhà văn này khắc họa cảm xúc con người rất tinh tế."},
+  {"ko":"풍자","vi":"sự châm biếm, trào phúng","roman":"pungja","note":"Hay gặp: 사회를 풍자하다.","example":"탈춤에는 양반에 대한 [풍자]가 담겨 있다.","exampleVi":"Múa mặt nạ chứa đựng sự châm biếm tầng lớp quý tộc."},
+  {"ko":"해학","vi":"sự hài hước dí dỏm, đôn hậu","roman":"haehak","note":"해학 = hài hước; tiếng cười ấm áp, khác 풍자 mang ý phê phán.","example":"옛이야기에는 서민들의 [해학]이 넘친다.","exampleVi":"Truyện xưa tràn đầy sự hóm hỉnh của người bình dân."},
+  {"ko":"구비 문학","vi":"văn học truyền miệng","roman":"gubi munhak","note":"Gồm truyện kể dân gian, dân ca, tục ngữ...","example":"민요와 전설은 [구비 문학]에 속한다.","exampleVi":"Dân ca và truyền thuyết thuộc về văn học truyền miệng."},
+  {"ko":"등장인물","vi":"nhân vật (trong tác phẩm)","roman":"deungjanginmul","note":"등장 = đăng trường, 인물 = nhân vật.","example":"[등장인물]이 많아서 이름을 외우기가 힘들다.","exampleVi":"Nhiều nhân vật quá nên khó nhớ tên."},
+  {"ko":"서정적","vi":"trữ tình","roman":"seojeongjeok","note":"Dùng 서정적이다, 서정적인 N.","example":"고향을 그린 [서정적]인 작품이 많은 사랑을 받았다.","exampleVi":"Tác phẩm trữ tình viết về quê hương được nhiều người yêu mến."},
+  {"ko":"묘사하다","vi":"miêu tả","roman":"myosahada","note":"묘사 = miêu tả.","example":"작가는 전쟁의 아픔을 생생하게 [묘사했다].","exampleVi":"Nhà văn đã miêu tả sinh động nỗi đau của chiến tranh."},
+  {"ko":"감수성","vi":"sự nhạy cảm, khả năng cảm thụ","roman":"gamsuseong","note":"감수성 = cảm thụ tính; phát âm [감수썽].","example":"시를 읽으면 [감수성]이 풍부해진다.","exampleVi":"Đọc thơ thì khả năng cảm thụ sẽ phong phú hơn."},
+  {"ko":"여운","vi":"dư âm, dư vị","roman":"yeoun","note":"여운 = dư vận. Hay gặp: 여운이 남다, 여운을 남기다.","example":"마지막 문장이 오랫동안 [여운]을 남겼다.","exampleVi":"Câu văn cuối để lại dư âm rất lâu."},
+  {"ko":"심금을 울리다","vi":"lay động lòng người","roman":"simgeumeul ullida","note":"심금 = tâm cầm (tiếng đàn trong lòng). Nghĩa đen: gảy vào dây đàn trong tim.","example":"어머니의 편지는 읽는 사람의 [심금을 울렸다].","exampleVi":"Bức thư của người mẹ đã lay động lòng người đọc."},
+  {"ko":"등단하다","vi":"ra mắt văn đàn","roman":"deungdanhada","note":"등단 = đăng đàn.","example":"그녀는 마흔이 넘어서 시인으로 [등단했다].","exampleVi":"Ngoài bốn mươi tuổi, bà mới ra mắt văn đàn với tư cách nhà thơ."},
+  {"ko":"시대상","vi":"bộ mặt của thời đại, hiện thực thời đại","roman":"sidaesang","note":"Hay gặp: 시대상을 반영하다 (phản ánh hiện thực thời đại).","example":"이 작품은 1970년대의 [시대상]을 잘 보여 준다.","exampleVi":"Tác phẩm này cho thấy rõ hiện thực những năm 1970."},
+  {"ko":"소감","vi":"cảm tưởng, lời phát biểu cảm nghĩ","roman":"sogam","note":"소감 = sở cảm. Hay gặp: 수상 소감 (phát biểu khi nhận giải).","example":"시상식에서 그는 짧게 [소감]을 말했다.","exampleVi":"Tại lễ trao giải, ông ấy phát biểu cảm nghĩ ngắn gọn."},
+  {"ko":"문학상","vi":"giải thưởng văn học","roman":"munhaksang","note":"Phát âm [문학쌍].","example":"그 작가는 첫 소설로 [문학상]을 받았다.","exampleVi":"Nhà văn ấy nhận giải thưởng văn học với cuốn tiểu thuyết đầu tay."}
  ],
  "grammar": [
   {"pattern":"V-고서","meaning":"Sau khi... rồi (mới); không... thì không thể","explanation":"Diễn tả việc sau diễn ra khi việc trước đã hoàn tất, hoặc việc trước là điều kiện, căn cứ cho việc sau. Nghĩa gần với -고, -고 나서 nhưng nhấn mạnh hơn rằng phải có việc trước đã. Chủ ngữ hai vế thường giống nhau; chỉ đi với động từ và không gắn -았/었-, -겠- phía trước. Dạng phủ định -지 않고서(는), -지 못하고서(는) đi với vế sau phủ định hoặc khó khăn: “không... thì không thể/khó mà...”. Dạng -고서도 nghĩa là “đã... rồi mà vẫn...”. Dùng được cả trong nói và viết, thiên về văn viết.","rules":[
@@ -31,9 +31,9 @@
     "Dùng với tính từ: ❌ 날씨가 춥고서 감기에 걸렸다. → ✅ 날씨가 추워서 감기에 걸렸다.",
     "Sau -지 않고서는 lại nói điều dễ dàng, khẳng định: ❌ 읽지 않고서는 알 수 있다. → ✅ 읽지 않고서는 알 수 없다."
    ],"examples":[
-    {"ko":"원작을 다 읽고서 영화를 보면 훨씬 재미있다.","vi":"Đọc hết nguyên tác rồi mới xem phim thì thú vị hơn nhiều."},
-    {"ko":"직접 겪어 보지 않고서는 그 마음을 알 수 없어요.","vi":"Không tự mình trải qua thì không thể hiểu được nỗi lòng ấy."},
-    {"ko":"그는 사실을 알고서도 모르는 척했다.","vi":"Anh ta biết sự thật rồi mà vẫn giả vờ không biết."}
+    {"ko":"원작을 다 읽[고서] 영화를 보면 훨씬 재미있다.","vi":"Đọc hết nguyên tác rồi mới xem phim thì thú vị hơn nhiều."},
+    {"ko":"직접 겪어 보[지 않고서는] 그 마음을 알 수 없어요.","vi":"Không tự mình trải qua thì không thể hiểu được nỗi lòng ấy."},
+    {"ko":"그는 사실을 알[고서도] 모르는 척했다.","vi":"Anh ta biết sự thật rồi mà vẫn giả vờ không biết."}
    ]},
   {"pattern":"V/A-고요","meaning":"Và còn... nữa; còn... thì sao ạ?","explanation":"Là đuôi câu khẩu ngữ, gắn 요 vào -고 để nói thêm một thông tin sau câu vừa nói, như thể bổ sung phần còn thiếu. Khi lên giọng cuối câu, nó thành câu hỏi nối tiếp để hỏi thêm: 부모님은 건강하시고요? Vì là phần bổ sung nên thường không đứng ở câu mở đầu câu chuyện. Trong văn viết trang trọng không dùng; khi đó viết -고, -(으)며 hoặc tách câu. Người Hàn hay phát âm là [구요], nhưng phải viết là 고요. Có thể gắn sau -았/었-, -겠-.","rules":[
     {"condition":"Động từ, tính từ","form":"V/A + 고요","sample":"재미있다 → 재미있고요, 가다 → 가고요"},
@@ -43,9 +43,9 @@
     "Viết theo phát âm: ❌ 문체도 아름답구요. → ✅ 문체도 아름답고요.",
     "Dùng trong bài luận: ❌ 이 작품은 시대상을 반영하고요. (bài viết) → ✅ 이 작품은 시대상을 반영한다."
    ],"examples":[
-    {"ko":"이 소설은 이야기가 탄탄해요. 문장도 아름답고요.","vi":"Cuốn tiểu thuyết này cốt truyện chắc chắn. Câu văn cũng đẹp nữa."},
-    {"ko":"표는 제가 예매할게요. 저녁도 제가 사고요.","vi":"Vé để tôi đặt. Bữa tối tôi cũng mời luôn."},
-    {"ko":"요즘 글은 잘 써지세요? 건강도 괜찮으시고요?","vi":"Dạo này anh viết có thuận lợi không? Sức khỏe cũng ổn chứ ạ?"}
+    {"ko":"이 소설은 이야기가 탄탄해요. 문장도 아름답[고요].","vi":"Cuốn tiểu thuyết này cốt truyện chắc chắn. Câu văn cũng đẹp nữa."},
+    {"ko":"표는 제가 예매할게요. 저녁도 제가 사[고요].","vi":"Vé để tôi đặt. Bữa tối tôi cũng mời luôn."},
+    {"ko":"요즘 글은 잘 써지세요? 건강도 괜찮으시[고요]?","vi":"Dạo này anh viết có thuận lợi không? Sức khỏe cũng ổn chứ ạ?"}
    ]},
   {"pattern":"V/A-던가요?","meaning":"(Anh thấy) có... không? (hỏi điều người nghe đã trực tiếp chứng kiến)","explanation":"Dùng để hỏi người nghe về điều họ đã trực tiếp thấy, nghe, trải qua trong quá khứ. Câu trả lời thường là -던데요, -더라고요. Chủ ngữ là người, việc mà người nghe đã quan sát, không phải hành động của chính người nghe; hỏi về hành động của người nghe thì dùng -았/었어요?. Nếu việc đã xong trước lúc người nghe chứng kiến thì dùng -았/었던가요?. Nói thân mật: -던가?, -디?. Ngoài ra còn dùng để tự hỏi lại trí nhớ của mình: 제가 그런 말을 했던가요? (Tôi đã nói thế à?).","rules":[
     {"condition":"Động từ, tính từ","form":"V/A + 던가요?","sample":"많다 → 많던가요?, 울다 → 울던가요?, 어떻다 → 어떻던가요?"},
@@ -55,9 +55,9 @@
     "Hỏi hành động của chính người nghe: ❌ 어제 뭐 하던가요? (hỏi “bạn làm gì”) → ✅ 어제 뭐 하셨어요?",
     "Hỏi điều người nghe chưa chứng kiến: ❌ 내일 비가 오던가요? → ✅ 내일 비가 올까요?"
    ],"examples":[
-    {"ko":"문학관에 가 보니 어떻던가요?","vi":"Anh đến bảo tàng văn học rồi thấy thế nào?"},
-    {"ko":"작가가 사인회에서 무슨 말을 하던가요?","vi":"Ở buổi ký tặng sách, nhà văn nói những gì vậy?"},
-    {"ko":"가: 전시회에 사람이 많던가요? 나: 네, 정말 많던데요.","vi":"A: Triển lãm có đông người không anh? B: Có, đông lắm."}
+    {"ko":"문학관에 가 보니 어떻[던가요]?","vi":"Anh đến bảo tàng văn học rồi thấy thế nào?"},
+    {"ko":"작가가 사인회에서 무슨 말을 하[던가요]?","vi":"Ở buổi ký tặng sách, nhà văn nói những gì vậy?"},
+    {"ko":"가: 전시회에 사람이 많[던가요]? 나: 네, 정말 많던데요.","vi":"A: Triển lãm có đông người không anh? B: Có, đông lắm."}
    ]},
   {"pattern":"N(이)나 N(이)나 할 것 없이","meaning":"Bất kể N hay N, đều...","explanation":"Nêu hai (hay nhiều) đối tượng thường được coi là khác nhau, rồi nói rằng tất cả đều giống nhau, không có ngoại lệ. Hai danh từ phải cùng loại hoặc tạo thành cặp đối: 아이 - 어른, 남자 - 여자, 도시 - 시골. Vế sau thường có 모두, 다, 누구나. Thành ngữ cố định: 너 나 할 것 없이 (không trừ một ai). Vế sau nói về tình trạng chung nên không dùng để nêu lựa chọn; nghĩa “hoặc” của N(이)나 đã học ở sơ cấp là chuyện khác.","rules":[
     {"condition":"Danh từ không có patchim","form":"N + 나","sample":"남자나 여자나 할 것 없이"},
@@ -67,9 +67,9 @@
     "Dùng theo nghĩa lựa chọn: ❌ 커피나 차나 할 것 없이 하나만 고르세요. → ✅ 커피나 차 중에서 하나만 고르세요.",
     "Thiếu (이)나 ở danh từ thứ hai: ❌ 아이나 어른 할 것 없이 → ✅ 아이나 어른이나 할 것 없이."
    ],"examples":[
-    {"ko":"아이나 어른이나 할 것 없이 이 동화를 좋아한다.","vi":"Bất kể trẻ con hay người lớn, ai cũng thích truyện cổ tích này."},
-    {"ko":"소설가나 시인이나 할 것 없이 모두 독서를 강조한다.","vi":"Bất kể tiểu thuyết gia hay nhà thơ, tất cả đều nhấn mạnh việc đọc sách."},
-    {"ko":"연극이 끝나자 너 나 할 것 없이 일어나 박수를 쳤다.","vi":"Vở kịch vừa kết thúc, không trừ một ai, tất cả đứng dậy vỗ tay."}
+    {"ko":"아이[나] 어른[이나 할 것 없이] 이 동화를 좋아한다.","vi":"Bất kể trẻ con hay người lớn, ai cũng thích truyện cổ tích này."},
+    {"ko":"소설가[나] 시인[이나 할 것 없이] 모두 독서를 강조한다.","vi":"Bất kể tiểu thuyết gia hay nhà thơ, tất cả đều nhấn mạnh việc đọc sách."},
+    {"ko":"연극이 끝나자 [너 나 할 것 없이] 일어나 박수를 쳤다.","vi":"Vở kịch vừa kết thúc, không trừ một ai, tất cả đứng dậy vỗ tay."}
    ]}
  ],
  "dialogue": {"title":"Dịch một cuốn tiểu thuyết","context":"Tại nhà xuất bản, dịch giả Thảo trò chuyện với biên tập viên Seong-u vừa đi thăm làng văn học Kim Yu-jeong ở Chuncheon.","speakers":{"A":{"name":"Dịch giả Thảo","nameKo":"타오","gender":"female"},"B":{"name":"Biên tập viên Seong-u","nameKo":"성우","gender":"male"}},"lines":[

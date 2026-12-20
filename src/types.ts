@@ -14,7 +14,7 @@ export interface Vocab {
   roman: string;
   /** Pronunciation note / sound change, e.g. "[함니다] – biến âm mũi hóa" */
   note?: string;
-  /** Short Korean example sentence */
+  /** Short Korean example sentence, the word in [brackets] */
   example: string;
   /** Vietnamese translation of example */
   exampleVi: string;
@@ -39,6 +39,7 @@ export interface GrammarPoint {
   rules: GrammarRule[];
   /** Common mistakes (Vietnamese) */
   mistakes: string[];
+  /** `ko` has the grammar in [brackets] */
   examples: { ko: string; vi: string }[];
 }
 

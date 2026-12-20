@@ -5,42 +5,42 @@
    "vi": "ngoại hình, vẻ ngoài",
    "roman": "oemo",
    "note": "Gốc Hán: 외모 = ngoại mạo.",
-   "example": "저는 외모보다 성격을 봐요.",
+   "example": "저는 [외모]보다 성격을 봐요.",
    "exampleVi": "Tôi nhìn tính cách hơn là ngoại hình."
   },
   {
    "ko": "피부",
    "vi": "da",
    "roman": "pibu",
-   "example": "동생은 피부가 정말 좋아요.",
+   "example": "동생은 [피부]가 정말 좋아요.",
    "exampleVi": "Da em tôi rất đẹp."
   },
   {
    "ko": "이마",
    "vi": "trán",
    "roman": "ima",
-   "example": "우리 형은 이마가 넓어요.",
+   "example": "우리 형은 [이마]가 넓어요.",
    "exampleVi": "Anh trai tôi trán rộng."
   },
   {
    "ko": "어깨",
    "vi": "vai",
    "roman": "eokkae",
-   "example": "아버지는 어깨가 넓으세요.",
+   "example": "아버지는 [어깨]가 넓으세요.",
    "exampleVi": "Bố tôi có bờ vai rộng."
   },
   {
    "ko": "보조개",
    "vi": "lúm đồng tiền",
    "roman": "bojogae",
-   "example": "제 동생은 보조개가 있어요.",
+   "example": "제 동생은 [보조개]가 있어요.",
    "exampleVi": "Em tôi có lúm đồng tiền."
   },
   {
    "ko": "단발머리",
    "vi": "tóc ngắn ngang vai, tóc bob",
    "roman": "danbalmeori",
-   "example": "단발머리가 잘 어울려요.",
+   "example": "[단발머리]가 잘 어울려요.",
    "exampleVi": "Tóc ngắn rất hợp với bạn."
   },
   {
@@ -48,7 +48,7 @@
    "vi": "tóc xoăn",
    "roman": "gopseulmeori",
    "note": "[곱쓸머리].",
-   "example": "제 친구는 곱슬머리예요.",
+   "example": "제 친구는 [곱슬머리]예요.",
    "exampleVi": "Bạn tôi tóc xoăn."
   },
   {
@@ -56,7 +56,7 @@
    "vi": "đẹp trai, ưa nhìn",
    "roman": "jalsaenggida",
    "note": "Nói về hiện tại vẫn dùng dạng quá khứ: 잘생겼어요.",
-   "example": "그 배우는 정말 잘생겼어요.",
+   "example": "그 배우는 정말 [잘생겼어요].",
    "exampleVi": "Diễn viên đó đẹp trai thật."
   },
   {
@@ -64,14 +64,14 @@
    "vi": "giống (về ngoại hình)",
    "roman": "damda",
    "note": "[담따]; 닮았어요 [달마써요]. Thường dùng 닮았어요 cho hiện tại.",
-   "example": "저는 어머니를 닮았어요.",
+   "example": "저는 어머니를 [닮았어요].",
    "exampleVi": "Tôi giống mẹ."
   },
   {
    "ko": "날씬하다",
    "vi": "thon thả, mảnh mai",
    "roman": "nalssinhada",
-   "example": "언니는 키가 크고 날씬해요.",
+   "example": "언니는 키가 크고 [날씬해요].",
    "exampleVi": "Chị tôi cao và thon thả."
   },
   {
@@ -79,7 +79,7 @@
    "vi": "mũm mĩm, đầy đặn",
    "roman": "tongtonghada",
    "note": "Nghe nhẹ nhàng hơn 뚱뚱하다 (béo).",
-   "example": "아기 얼굴이 통통해요.",
+   "example": "아기 얼굴이 [통통해요].",
    "exampleVi": "Mặt em bé mũm mĩm."
   },
   {
@@ -87,7 +87,7 @@
    "vi": "đỏ",
    "roman": "ppalgata",
    "note": "[빨가타]. Bất quy tắc ㅎ: 빨간, 빨개요.",
-   "example": "빨간 안경을 썼어요.",
+   "example": "[빨간] 안경을 썼어요.",
    "exampleVi": "Tôi đeo kính đỏ."
   },
   {
@@ -95,7 +95,7 @@
    "vi": "vàng",
    "roman": "norata",
    "note": "[노라타]. Bất quy tắc ㅎ: 노란, 노래요.",
-   "example": "노란 티셔츠를 샀어요.",
+   "example": "[노란] 티셔츠를 샀어요.",
    "exampleVi": "Tôi đã mua áo phông màu vàng."
   },
   {
@@ -103,7 +103,7 @@
    "vi": "xanh (da trời, nước biển)",
    "roman": "parata",
    "note": "[파라타]. Bất quy tắc ㅎ: 파란, 파래요.",
-   "example": "오늘은 하늘이 파래요.",
+   "example": "오늘은 하늘이 [파래요].",
    "exampleVi": "Hôm nay trời xanh."
   },
   {
@@ -111,7 +111,7 @@
    "vi": "đen",
    "roman": "kkamata",
    "note": "[까마타]. Bất quy tắc ㅎ: 까만, 까매요.",
-   "example": "까만 바지를 입었어요.",
+   "example": "[까만] 바지를 입었어요.",
    "exampleVi": "Tôi mặc quần đen."
   },
   {
@@ -119,7 +119,7 @@
    "vi": "trắng",
    "roman": "hayata",
    "note": "[하야타]. Bất quy tắc ㅎ: 하얀, 하얘요.",
-   "example": "하얀 눈이 왔어요.",
+   "example": "[하얀] 눈이 왔어요.",
    "exampleVi": "Tuyết trắng đã rơi."
   }
  ],
@@ -157,15 +157,15 @@
    ],
    "examples": [
     {
-     "ko": "운동을 해서 날씬해졌어요.",
+     "ko": "운동을 해서 날씬[해졌어요].",
      "vi": "Tôi tập thể dục nên đã thon thả hơn."
     },
     {
-     "ko": "날씨가 점점 추워져요.",
+     "ko": "날씨가 점점 추[워져요].",
      "vi": "Thời tiết lạnh dần lên."
     },
     {
-     "ko": "유리 씨는 작년보다 더 예뻐졌네요.",
+     "ko": "유리 씨는 작년보다 더 예[뻐졌네요].",
      "vi": "Yu-ri xinh hơn năm ngoái rồi đấy."
     }
    ]
@@ -203,15 +203,15 @@
    ],
    "examples": [
     {
-     "ko": "내일 시험이 있기 때문에 공부해야 해요.",
+     "ko": "내일 시험이 있[기 때문에] 공부해야 해요.",
      "vi": "Vì mai có bài thi nên tôi phải học."
     },
     {
-     "ko": "감기 때문에 학교에 못 갔어요.",
+     "ko": "감기 [때문에] 학교에 못 갔어요.",
      "vi": "Vì bị cảm nên tôi không đi học được."
     },
     {
-     "ko": "어제 일을 많이 했기 때문에 피곤해요.",
+     "ko": "어제 일을 많이 [했기 때문에] 피곤해요.",
      "vi": "Vì hôm qua làm nhiều việc nên tôi mệt."
     }
    ]
@@ -249,15 +249,15 @@
    ],
    "examples": [
     {
-     "ko": "까만 모자를 쓴 사람이 제 동생이에요.",
+     "ko": "[까만] 모자를 쓴 사람이 제 동생이에요.",
      "vi": "Người đội mũ đen là em tôi."
     },
     {
-     "ko": "날씨가 추워서 얼굴이 빨개요.",
+     "ko": "날씨가 추워서 얼굴이 [빨개요].",
      "vi": "Trời lạnh nên mặt tôi đỏ ửng."
     },
     {
-     "ko": "어제 눈이 와서 산이 하얘요.",
+     "ko": "어제 눈이 와서 산이 [하얘요].",
      "vi": "Hôm qua tuyết rơi nên núi trắng xóa."
     }
    ]

@@ -5,7 +5,7 @@
    "vi": "du lịch nước ngoài",
    "roman": "haeoeyeohaeng",
    "note": "海外旅行 = hải ngoại lữ hành.",
-   "example": "저는 해외여행을 간 적이 없어요.",
+   "example": "저는 [해외여행]을 간 적이 없어요.",
    "exampleVi": "Tôi chưa từng đi du lịch nước ngoài."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "công ty du lịch",
    "roman": "yeohaengsa",
    "note": "旅行社 = lữ hành xã.",
-   "example": "여행사에서 비행기표를 샀어요.",
+   "example": "[여행사]에서 비행기표를 샀어요.",
    "exampleVi": "Tôi đã mua vé máy bay ở công ty du lịch."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "chỗ ở, chỗ nghỉ",
    "roman": "sukso",
    "note": "[숙쏘]. Từ chung cho khách sạn, nhà nghỉ, homestay.",
-   "example": "숙소가 바다 옆에 있어서 좋아요.",
+   "example": "[숙소]가 바다 옆에 있어서 좋아요.",
    "exampleVi": "Chỗ nghỉ ở cạnh biển nên thích lắm."
   },
   {
@@ -29,14 +29,14 @@
    "vi": "đặt trước",
    "roman": "yeyakada",
    "note": "[예야카다] – ㄱ + ㅎ thành ㅋ. 예약 = dự ước.",
-   "example": "비행기표를 미리 예약했어요.",
+   "example": "비행기표를 미리 [예약했어요].",
    "exampleVi": "Tôi đã đặt trước vé máy bay."
   },
   {
    "ko": "비행기표",
    "vi": "vé máy bay",
    "roman": "bihaenggipyo",
-   "example": "요즘 비행기표가 좀 비싸요.",
+   "example": "요즘 [비행기표]가 좀 비싸요.",
    "exampleVi": "Dạo này vé máy bay hơi đắt."
   },
   {
@@ -44,14 +44,14 @@
    "vi": "hộ chiếu",
    "roman": "yeogwon",
    "note": "[여꿘] – âm ㄱ đọc căng.",
-   "example": "공항에서 여권을 보여 주세요.",
+   "example": "공항에서 [여권]을 보여 주세요.",
    "exampleVi": "Hãy xuất trình hộ chiếu ở sân bay."
   },
   {
    "ko": "짐을 싸다",
    "vi": "đóng gói hành lý",
    "roman": "jimeul ssada",
-   "example": "내일 떠나기 때문에 오늘 짐을 싸야 해요.",
+   "example": "내일 떠나기 때문에 오늘 [짐을 싸야] 해요.",
    "exampleVi": "Vì ngày mai lên đường nên hôm nay tôi phải đóng gói hành lý."
   },
   {
@@ -59,7 +59,7 @@
    "vi": "ba lô (du lịch)",
    "roman": "baenang",
    "note": "배낭여행 = du lịch bụi, du lịch ba lô.",
-   "example": "배낭이 너무 무거워요.",
+   "example": "[배낭]이 너무 무거워요.",
    "exampleVi": "Ba lô nặng quá."
   },
   {
@@ -67,7 +67,7 @@
    "vi": "rời đi, lên đường",
    "roman": "tteonada",
    "note": "Thường gặp: 여행을 떠나다 (lên đường đi du lịch), 서울을 떠나다 (rời Seoul).",
-   "example": "우리는 토요일 아침에 여행을 떠나요.",
+   "example": "우리는 토요일 아침에 여행을 [떠나요].",
    "exampleVi": "Sáng thứ Bảy chúng tôi lên đường đi du lịch."
   },
   {
@@ -75,7 +75,7 @@
    "vi": "ở trọ, nghỉ lại",
    "roman": "mukda",
    "note": "[묵따]. Dùng với 에 hoặc 에서: 호텔에 묵다.",
-   "example": "우리는 바다 근처 호텔에 묵었어요.",
+   "example": "우리는 바다 근처 호텔에 [묵었어요].",
    "exampleVi": "Chúng tôi đã nghỉ ở khách sạn gần biển."
   },
   {
@@ -83,7 +83,7 @@
    "vi": "khách du lịch",
    "roman": "gwangwanggaek",
    "note": "觀光客 = quan quang khách.",
-   "example": "제주도에는 관광객이 많아요.",
+   "example": "제주도에는 [관광객]이 많아요.",
    "exampleVi": "Đảo Jeju có nhiều khách du lịch."
   },
   {
@@ -91,7 +91,7 @@
    "vi": "điểm tham quan du lịch",
    "roman": "gwangwangji",
    "note": "관광 = quan quang, tức tham quan.",
-   "example": "하롱베이는 유명한 관광지예요.",
+   "example": "하롱베이는 유명한 [관광지]예요.",
    "exampleVi": "Vịnh Hạ Long là điểm du lịch nổi tiếng."
   },
   {
@@ -99,7 +99,7 @@
    "vi": "nổi tiếng",
    "roman": "yumyeonghada",
    "note": "有名 = hữu danh.",
-   "example": "이 식당은 아주 유명해요.",
+   "example": "이 식당은 아주 [유명해요].",
    "exampleVi": "Nhà hàng này rất nổi tiếng."
   },
   {
@@ -107,7 +107,7 @@
    "vi": "phong cảnh",
    "roman": "gyeongchi",
    "note": "景致 = cảnh trí.",
-   "example": "산 위에서 보는 경치가 정말 아름다워요.",
+   "example": "산 위에서 보는 [경치]가 정말 아름다워요.",
    "exampleVi": "Phong cảnh nhìn từ trên núi thật đẹp."
   },
   {
@@ -115,7 +115,7 @@
    "vi": "quà lưu niệm",
    "roman": "ginyeompum",
    "note": "紀念品 = kỷ niệm phẩm.",
-   "example": "가족에게 줄 기념품을 샀어요.",
+   "example": "가족에게 줄 [기념품]을 샀어요.",
    "exampleVi": "Tôi đã mua quà lưu niệm để tặng gia đình."
   },
   {
@@ -123,7 +123,7 @@
    "vi": "hướng dẫn, dẫn đường",
    "roman": "annaehada",
    "note": "안내 = hướng dẫn; 안내원 là người hướng dẫn.",
-   "example": "제가 하노이를 안내할게요.",
+   "example": "제가 하노이를 [안내할게요].",
    "exampleVi": "Tôi sẽ đưa bạn đi thăm Hà Nội."
   }
  ],
@@ -155,15 +155,15 @@
    ],
    "examples": [
     {
-     "ko": "여행을 가면 사진을 찍거나 시장을 구경해요.",
+     "ko": "여행을 가면 사진을 찍[거나] 시장을 구경해요.",
      "vi": "Khi đi du lịch, tôi chụp ảnh hoặc dạo xem chợ."
     },
     {
-     "ko": "휴일에는 집에서 쉬거나 친구를 만나요.",
+     "ko": "휴일에는 집에서 쉬[거나] 친구를 만나요.",
      "vi": "Ngày nghỉ tôi ở nhà nghỉ ngơi hoặc gặp bạn."
     },
     {
-     "ko": "머리가 아프거나 열이 나면 이 약을 드세요.",
+     "ko": "머리가 아프[거나] 열이 나면 이 약을 드세요.",
      "vi": "Nếu đau đầu hoặc sốt thì hãy uống thuốc này."
     }
    ]
@@ -195,15 +195,15 @@
    ],
    "examples": [
     {
-     "ko": "지금 친구를 기다리고 있어요.",
+     "ko": "지금 친구를 기다리[고 있어요].",
      "vi": "Bây giờ tôi đang đợi bạn."
     },
     {
-     "ko": "란 씨는 긴 치마를 입고 있어요.",
+     "ko": "란 씨는 긴 치마를 입[고 있어요].",
      "vi": "Lan đang mặc váy dài."
     },
     {
-     "ko": "아버지께서 책을 읽고 계세요.",
+     "ko": "아버지께서 책을 읽[고 계세요].",
      "vi": "Bố đang đọc sách."
     }
    ]
@@ -241,15 +241,15 @@
    ],
    "examples": [
     {
-     "ko": "제주도에 간 적이 있어요?",
+     "ko": "제주도에 [간 적이 있어요]?",
      "vi": "Bạn đã từng đi đảo Jeju chưa?"
     },
     {
-     "ko": "저는 혼자 여행한 적이 없어요.",
+     "ko": "저는 혼자 여행[한 적이 없어요].",
      "vi": "Tôi chưa từng đi du lịch một mình."
     },
     {
-     "ko": "한복을 입어 본 적이 있어요.",
+     "ko": "한복을 입어 [본 적이 있어요].",
      "vi": "Tôi đã từng mặc thử hanbok."
     }
    ]
@@ -339,7 +339,7 @@
     "건 적이 있어요",
     "걸고 있어요",
     "걸지 않아요",
-    "걸고 싶어요"
+    "거는 적이 있어요"
    ],
    "answer": 1,
    "explanation": "Việc đang diễn ra lúc nói (지금) dùng V-고 있다: 걸다 → 걸고 있어요. 건 적이 있어요 nói về kinh nghiệm đã qua."

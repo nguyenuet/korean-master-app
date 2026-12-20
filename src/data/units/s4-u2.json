@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "집안일", "vi": "việc nhà", "roman": "jibannil", "note": "[지반닐] – thêm âm ㄴ.", "example": "주말에는 온 가족이 집안일을 해요.", "exampleVi": "Cuối tuần cả nhà cùng làm việc nhà."},
-  {"ko": "맞벌이", "vi": "việc hai vợ chồng cùng đi làm", "roman": "matbeori", "note": "[맏뻐리]. 맞벌이 부부: vợ chồng cùng đi làm.", "example": "우리 부모님은 맞벌이를 하세요.", "exampleVi": "Bố mẹ tôi đều đi làm."},
-  {"ko": "분담하다", "vi": "phân chia, chia nhau làm", "roman": "bundamhada", "note": "Hanja 分擔 = phân đảm.", "example": "집안일을 분담하지 않아서 부부가 자주 싸웠어요.", "exampleVi": "Vì không chia nhau việc nhà nên hai vợ chồng hay cãi nhau."},
-  {"ko": "미루다", "vi": "trì hoãn, để lại sau", "roman": "miruda", "example": "청소를 자꾸 미루면 더 힘들어져요.", "exampleVi": "Cứ trì hoãn việc dọn dẹp thì sẽ càng vất vả."},
-  {"ko": "치우다", "vi": "dọn, dọn dẹp", "roman": "chiuda", "example": "밥을 먹고 나서 식탁을 치웠어요.", "exampleVi": "Ăn cơm xong tôi dọn bàn ăn."},
-  {"ko": "어지르다", "vi": "bày bừa, làm bừa bộn", "roman": "eojireuda", "note": "Bất quy tắc 르: 어질러요. Trái nghĩa với 치우다.", "example": "아이들이 장난감으로 방을 어질렀어요.", "exampleVi": "Bọn trẻ bày đồ chơi bừa khắp phòng."},
-  {"ko": "엉망", "vi": "tình trạng bừa bộn, lộn xộn", "roman": "eongmang", "note": "엉망이다: bừa bộn, be bét.", "example": "일주일 동안 청소를 안 해서 방이 엉망이에요.", "exampleVi": "Cả tuần không dọn nên phòng bừa bộn quá."},
-  {"ko": "쓸다", "vi": "quét", "roman": "sseulda", "note": "Lược bỏ ㄹ: 쓰니까, 씁니다.", "example": "빗자루로 마당을 쓸었어요.", "exampleVi": "Tôi đã quét sân bằng chổi."},
-  {"ko": "걸레질", "vi": "việc lau nhà bằng giẻ", "roman": "geollejil", "note": "걸레: giẻ lau; 걸레질을 하다: lau nhà.", "example": "바닥을 쓸고 나서 걸레질을 하세요.", "exampleVi": "Quét sàn xong rồi hãy lau nhà."},
-  {"ko": "먼지", "vi": "bụi", "roman": "meonji", "example": "침대 밑에 먼지가 많아요.", "exampleVi": "Dưới gầm giường có nhiều bụi."},
-  {"ko": "세제", "vi": "chất tẩy rửa, bột giặt", "roman": "seje", "example": "세제를 너무 많이 넣지 마세요.", "exampleVi": "Đừng cho quá nhiều bột giặt."},
-  {"ko": "널다", "vi": "phơi", "roman": "neolda", "note": "Lược bỏ ㄹ: 너는, 넙니다. 빨래를 널다: phơi quần áo.", "example": "날씨가 좋아서 빨래를 밖에 널었어요.", "exampleVi": "Trời đẹp nên tôi phơi đồ ở ngoài."},
-  {"ko": "개다", "vi": "gấp (quần áo, chăn)", "roman": "gaeda", "note": "빨래를 개다: gấp quần áo; 이불을 개다: gấp chăn. Từ đồng âm 날씨가 개다: trời quang.", "example": "아침에 일어나면 먼저 이불을 개요.", "exampleVi": "Sáng ngủ dậy, việc đầu tiên tôi làm là gấp chăn."},
-  {"ko": "다림질", "vi": "việc là, ủi quần áo", "roman": "darimjil", "note": "다리미: bàn là; 다림질을 하다: là quần áo.", "example": "셔츠를 입기 전에 다림질을 해요.", "exampleVi": "Trước khi mặc áo sơ mi tôi là áo."},
-  {"ko": "분리수거", "vi": "việc phân loại và thu gom rác", "roman": "bullisugeo", "note": "[불리수거]", "example": "우리 아파트는 수요일에 분리수거를 해요.", "exampleVi": "Chung cư tôi thu gom rác phân loại vào thứ Tư."},
-  {"ko": "잔소리", "vi": "lời cằn nhằn, càu nhàu", "roman": "jansori", "note": "잔소리를 하다: cằn nhằn; 잔소리를 듣다: bị cằn nhằn.", "example": "방을 안 치워서 어머니께 잔소리를 들었어요.", "exampleVi": "Vì không dọn phòng nên tôi bị mẹ cằn nhằn."},
-  {"ko": "티가 나다", "vi": "lộ rõ, nhìn là thấy", "roman": "tiga nada", "note": "티가 안 나다: không ai nhận ra, không thấy kết quả.", "example": "집안일은 아무리 열심히 해도 티가 안 나요.", "exampleVi": "Việc nhà dù làm chăm chỉ đến mấy cũng chẳng ai thấy."},
-  {"ko": "손이 많이 가다", "vi": "tốn nhiều công, nhiều công đoạn", "roman": "soni mani gada", "note": "[소니 마니 가다]", "example": "김치는 손이 많이 가는 음식이에요.", "exampleVi": "Kimchi là món tốn nhiều công."}
+  {"ko": "집안일", "vi": "việc nhà", "roman": "jibannil", "note": "[지반닐] – thêm âm ㄴ.", "example": "주말에는 온 가족이 [집안일]을 해요.", "exampleVi": "Cuối tuần cả nhà cùng làm việc nhà."},
+  {"ko": "맞벌이", "vi": "việc hai vợ chồng cùng đi làm", "roman": "matbeori", "note": "[맏뻐리]. 맞벌이 부부: vợ chồng cùng đi làm.", "example": "우리 부모님은 [맞벌이]를 하세요.", "exampleVi": "Bố mẹ tôi đều đi làm."},
+  {"ko": "분담하다", "vi": "phân chia, chia nhau làm", "roman": "bundamhada", "note": "Hanja 分擔 = phân đảm.", "example": "집안일을 [분담하지] 않아서 부부가 자주 싸웠어요.", "exampleVi": "Vì không chia nhau việc nhà nên hai vợ chồng hay cãi nhau."},
+  {"ko": "미루다", "vi": "trì hoãn, để lại sau", "roman": "miruda", "example": "청소를 자꾸 [미루면] 더 힘들어져요.", "exampleVi": "Cứ trì hoãn việc dọn dẹp thì sẽ càng vất vả."},
+  {"ko": "치우다", "vi": "dọn, dọn dẹp", "roman": "chiuda", "example": "밥을 먹고 나서 식탁을 [치웠어요].", "exampleVi": "Ăn cơm xong tôi dọn bàn ăn."},
+  {"ko": "어지르다", "vi": "bày bừa, làm bừa bộn", "roman": "eojireuda", "note": "Bất quy tắc 르: 어질러요. Trái nghĩa với 치우다.", "example": "아이들이 장난감으로 방을 [어질렀어요].", "exampleVi": "Bọn trẻ bày đồ chơi bừa khắp phòng."},
+  {"ko": "엉망", "vi": "tình trạng bừa bộn, lộn xộn", "roman": "eongmang", "note": "엉망이다: bừa bộn, be bét.", "example": "일주일 동안 청소를 안 해서 방이 [엉망]이에요.", "exampleVi": "Cả tuần không dọn nên phòng bừa bộn quá."},
+  {"ko": "쓸다", "vi": "quét", "roman": "sseulda", "note": "Lược bỏ ㄹ: 쓰니까, 씁니다.", "example": "빗자루로 마당을 [쓸었어요].", "exampleVi": "Tôi đã quét sân bằng chổi."},
+  {"ko": "걸레질", "vi": "việc lau nhà bằng giẻ", "roman": "geollejil", "note": "걸레: giẻ lau; 걸레질을 하다: lau nhà.", "example": "바닥을 쓸고 나서 [걸레질]을 하세요.", "exampleVi": "Quét sàn xong rồi hãy lau nhà."},
+  {"ko": "먼지", "vi": "bụi", "roman": "meonji", "example": "침대 밑에 [먼지]가 많아요.", "exampleVi": "Dưới gầm giường có nhiều bụi."},
+  {"ko": "세제", "vi": "chất tẩy rửa, bột giặt", "roman": "seje", "example": "[세제]를 너무 많이 넣지 마세요.", "exampleVi": "Đừng cho quá nhiều bột giặt."},
+  {"ko": "널다", "vi": "phơi", "roman": "neolda", "note": "Lược bỏ ㄹ: 너는, 넙니다. 빨래를 널다: phơi quần áo.", "example": "날씨가 좋아서 빨래를 밖에 [널었어요].", "exampleVi": "Trời đẹp nên tôi phơi đồ ở ngoài."},
+  {"ko": "개다", "vi": "gấp (quần áo, chăn)", "roman": "gaeda", "note": "빨래를 개다: gấp quần áo; 이불을 개다: gấp chăn. Từ đồng âm 날씨가 개다: trời quang.", "example": "아침에 일어나면 먼저 이불을 [개요].", "exampleVi": "Sáng ngủ dậy, việc đầu tiên tôi làm là gấp chăn."},
+  {"ko": "다림질", "vi": "việc là, ủi quần áo", "roman": "darimjil", "note": "다리미: bàn là; 다림질을 하다: là quần áo.", "example": "셔츠를 입기 전에 [다림질]을 해요.", "exampleVi": "Trước khi mặc áo sơ mi tôi là áo."},
+  {"ko": "분리수거", "vi": "việc phân loại và thu gom rác", "roman": "bullisugeo", "note": "[불리수거]", "example": "우리 아파트는 수요일에 [분리수거]를 해요.", "exampleVi": "Chung cư tôi thu gom rác phân loại vào thứ Tư."},
+  {"ko": "잔소리", "vi": "lời cằn nhằn, càu nhàu", "roman": "jansori", "note": "잔소리를 하다: cằn nhằn; 잔소리를 듣다: bị cằn nhằn.", "example": "방을 안 치워서 어머니께 [잔소리]를 들었어요.", "exampleVi": "Vì không dọn phòng nên tôi bị mẹ cằn nhằn."},
+  {"ko": "티가 나다", "vi": "lộ rõ, nhìn là thấy", "roman": "tiga nada", "note": "티가 안 나다: không ai nhận ra, không thấy kết quả.", "example": "집안일은 아무리 열심히 해도 [티가 안 나요].", "exampleVi": "Việc nhà dù làm chăm chỉ đến mấy cũng chẳng ai thấy."},
+  {"ko": "손이 많이 가다", "vi": "tốn nhiều công, nhiều công đoạn", "roman": "soni mani gada", "note": "[소니 마니 가다]", "example": "김치는 [손이 많이 가는] 음식이에요.", "exampleVi": "Kimchi là món tốn nhiều công."}
  ],
  "grammar": [
   {
@@ -34,9 +34,9 @@
     "Chia động từ thành định ngữ trước đuôi: ❌ 오늘 손님이 오는잖아요 → ✅ 오늘 손님이 오잖아요. Gắn thẳng vào thân từ."
    ],
    "examples": [
-    {"ko": "오늘은 분리수거하는 날이잖아요. 빨리 준비하세요.", "vi": "Hôm nay là ngày thu gom rác phân loại mà. Anh chuẩn bị nhanh đi."},
-    {"ko": "왜 또 방을 어질렀어? 아까 청소했잖아.", "vi": "Sao lại bày bừa phòng ra thế? Vừa dọn lúc nãy còn gì."},
-    {"ko": "둘 다 회사에 다니잖아요. 집안일도 같이 해요.", "vi": "Cả hai đều đi làm mà. Việc nhà cũng cùng làm đi."}
+    {"ko": "오늘은 분리수거하는 날[이잖아요]. 빨리 준비하세요.", "vi": "Hôm nay là ngày thu gom rác phân loại mà. Anh chuẩn bị nhanh đi."},
+    {"ko": "왜 또 방을 어질렀어? 아까 청소했[잖아].", "vi": "Sao lại bày bừa phòng ra thế? Vừa dọn lúc nãy còn gì."},
+    {"ko": "둘 다 회사에 다니[잖아요]. 집안일도 같이 해요.", "vi": "Cả hai đều đi làm mà. Việc nhà cũng cùng làm đi."}
    ]
   },
   {
@@ -54,9 +54,9 @@
     "Dùng khi có khoảng cách thời gian: ❌ 졸업하자마자 2년 후에 결혼했어요 → ✅ 졸업하고 2년 후에 결혼했어요."
    ],
    "examples": [
-    {"ko": "밥을 먹자마자 설거지를 했어요.", "vi": "Vừa ăn cơm xong là tôi rửa bát ngay."},
-    {"ko": "빨래를 널자마자 비가 왔어요.", "vi": "Vừa phơi quần áo xong thì trời mưa."},
-    {"ko": "집에 도착하자마자 전화해 주세요.", "vi": "Về đến nhà thì gọi ngay cho tôi nhé."}
+    {"ko": "밥을 먹[자마자] 설거지를 했어요.", "vi": "Vừa ăn cơm xong là tôi rửa bát ngay."},
+    {"ko": "빨래를 널[자마자] 비가 왔어요.", "vi": "Vừa phơi quần áo xong thì trời mưa."},
+    {"ko": "집에 도착하[자마자] 전화해 주세요.", "vi": "Về đến nhà thì gọi ngay cho tôi nhé."}
    ]
   },
   {
@@ -74,9 +74,9 @@
     "Nhầm đuôi: ❌ 아이에게 밥을 먹혔어요 → ✅ 아이에게 밥을 먹였어요. 먹다 đi với 이."
    ],
    "examples": [
-    {"ko": "어머니가 아기에게 우유를 먹였어요.", "vi": "Mẹ cho em bé uống sữa."},
-    {"ko": "아침 여섯 시에 저를 깨워 주세요.", "vi": "Hãy đánh thức tôi lúc sáu giờ sáng."},
-    {"ko": "아이를 씻기고 나서 새 옷을 입혔어요.", "vi": "Tắm cho con xong, tôi mặc quần áo mới cho con."}
+    {"ko": "어머니가 아기에게 우유를 [먹였어요].", "vi": "Mẹ cho em bé uống sữa."},
+    {"ko": "아침 여섯 시에 저를 [깨워] 주세요.", "vi": "Hãy đánh thức tôi lúc sáu giờ sáng."},
+    {"ko": "아이를 [씻기]고 나서 새 옷을 [입혔어요].", "vi": "Tắm cho con xong, tôi mặc quần áo mới cho con."}
    ]
   },
   {
@@ -93,9 +93,9 @@
     "Chia quá khứ trước -게: ❌ 동생에게 설거지를 했게 했어요 → ✅ 동생에게 설거지를 하게 했어요."
    ],
    "examples": [
-    {"ko": "저는 아이에게 장난감을 직접 치우게 해요.", "vi": "Tôi để con tự dọn đồ chơi."},
-    {"ko": "선생님은 학생들에게 한국어로 말하게 하셨어요.", "vi": "Cô giáo yêu cầu học sinh nói bằng tiếng Hàn."},
-    {"ko": "밤에는 아이들이 게임을 못 하게 했어요.", "vi": "Tôi không cho bọn trẻ chơi game vào ban đêm."}
+    {"ko": "저는 아이에게 장난감을 직접 치우[게 해요].", "vi": "Tôi để con tự dọn đồ chơi."},
+    {"ko": "선생님은 학생들에게 한국어로 말하[게 하셨어요].", "vi": "Cô giáo yêu cầu học sinh nói bằng tiếng Hàn."},
+    {"ko": "밤에는 아이들이 게임을 [못] 하[게 했어요].", "vi": "Tôi không cho bọn trẻ chơi game vào ban đêm."}
    ]
   }
  ],

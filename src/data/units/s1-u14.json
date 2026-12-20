@@ -1,21 +1,21 @@
 {
  "vocab": [
-  {"ko":"취미","vi":"sở thích","roman":"chwimi","note":"Hanja 趣味 = thú vị (nghĩa gốc gần với “thú vui”).","example":"제 취미는 운동이에요.","exampleVi":"Sở thích của tôi là thể thao."},
-  {"ko":"음악","vi":"âm nhạc","roman":"eumak","note":"[으막]. Hanja 音樂 = âm nhạc.","example":"저는 한국 음악을 좋아해요.","exampleVi":"Tôi thích nhạc Hàn Quốc."},
-  {"ko":"그림","vi":"tranh, bức vẽ","roman":"geurim","note":"그림을 그리다 = vẽ tranh.","example":"제 방에 그림이 있어요.","exampleVi":"Trong phòng tôi có bức tranh."},
-  {"ko":"기타","vi":"đàn ghi-ta","roman":"gita","example":"생일에 기타를 받았어요.","exampleVi":"Tôi đã được tặng đàn ghi-ta vào sinh nhật."},
-  {"ko":"피아노","vi":"đàn piano","roman":"piano","example":"동생이 피아노를 배워요.","exampleVi":"Em tôi học piano."},
-  {"ko":"축구","vi":"bóng đá","roman":"chukgu","note":"[축꾸]. 축구를 하다 = chơi bóng đá.","example":"토요일에 친구들하고 축구를 해요.","exampleVi":"Thứ Bảy tôi chơi bóng đá với các bạn."},
-  {"ko":"테니스","vi":"tennis, quần vợt","roman":"teniseu","note":"테니스를 치다 = chơi tennis.","example":"주말에 테니스를 쳐요.","exampleVi":"Cuối tuần tôi chơi tennis."},
-  {"ko":"게임","vi":"trò chơi, game","roman":"geim","note":"게임을 하다 = chơi game.","example":"동생은 게임을 좋아해요.","exampleVi":"Em tôi thích chơi game."},
-  {"ko":"듣다","vi":"nghe","roman":"deutda","note":"[듣따]. Bất quy tắc ㄷ: 들어요.","example":"아침에 음악을 들어요.","exampleVi":"Buổi sáng tôi nghe nhạc."},
-  {"ko":"걷다","vi":"đi bộ","roman":"geotda","note":"[걷따]. Bất quy tắc ㄷ: 걸어요.","example":"저녁에 공원에서 걸어요.","exampleVi":"Buổi tối tôi đi bộ ở công viên."},
-  {"ko":"묻다","vi":"hỏi","roman":"mutda","note":"[묻따]. Bất quy tắc ㄷ: 물어요.","example":"친구에게 이름을 물었어요.","exampleVi":"Tôi đã hỏi tên của bạn ấy."},
-  {"ko":"그리다","vi":"vẽ","roman":"geurida","note":"Dạng 어요: 그려요.","example":"저는 꽃을 그렸어요.","exampleVi":"Tôi đã vẽ hoa."},
-  {"ko":"치다","vi":"chơi (đàn, tennis...), đánh","roman":"chida","note":"기타를 치다 = chơi ghi-ta; 테니스를 치다 = chơi tennis.","example":"민지 씨가 기타를 쳐요.","exampleVi":"Minji chơi ghi-ta."},
-  {"ko":"춤추다","vi":"nhảy, múa","roman":"chumchuda","note":"Cũng nói 춤을 추다. Dạng 어요: 춤춰요.","example":"파티에서 춤췄어요.","exampleVi":"Tôi đã nhảy ở bữa tiệc."},
-  {"ko":"수영하다","vi":"bơi","roman":"suyeonghada","example":"여름에 바다에서 수영했어요.","exampleVi":"Mùa hè tôi đã bơi ở biển."},
-  {"ko":"농구","vi":"bóng rổ","roman":"nonggu","note":"농구를 하다 = chơi bóng rổ.","example":"일요일에 친구하고 농구를 했어요.","exampleVi":"Chủ nhật tôi đã chơi bóng rổ với bạn."}
+  {"ko":"취미","vi":"sở thích","roman":"chwimi","note":"Hanja 趣味 = thú vị (nghĩa gốc gần với “thú vui”).","example":"제 [취미]는 운동이에요.","exampleVi":"Sở thích của tôi là thể thao."},
+  {"ko":"음악","vi":"âm nhạc","roman":"eumak","note":"[으막]. Hanja 音樂 = âm nhạc.","example":"저는 한국 [음악]을 좋아해요.","exampleVi":"Tôi thích nhạc Hàn Quốc."},
+  {"ko":"그림","vi":"tranh, bức vẽ","roman":"geurim","note":"그림을 그리다 = vẽ tranh.","example":"제 방에 [그림]이 있어요.","exampleVi":"Trong phòng tôi có bức tranh."},
+  {"ko":"기타","vi":"đàn ghi-ta","roman":"gita","example":"생일에 [기타]를 받았어요.","exampleVi":"Tôi đã được tặng đàn ghi-ta vào sinh nhật."},
+  {"ko":"피아노","vi":"đàn piano","roman":"piano","example":"동생이 [피아노]를 배워요.","exampleVi":"Em tôi học piano."},
+  {"ko":"축구","vi":"bóng đá","roman":"chukgu","note":"[축꾸]. 축구를 하다 = chơi bóng đá.","example":"토요일에 친구들하고 [축구]를 해요.","exampleVi":"Thứ Bảy tôi chơi bóng đá với các bạn."},
+  {"ko":"테니스","vi":"tennis, quần vợt","roman":"teniseu","note":"테니스를 치다 = chơi tennis.","example":"주말에 [테니스]를 쳐요.","exampleVi":"Cuối tuần tôi chơi tennis."},
+  {"ko":"게임","vi":"trò chơi, game","roman":"geim","note":"게임을 하다 = chơi game.","example":"동생은 [게임]을 좋아해요.","exampleVi":"Em tôi thích chơi game."},
+  {"ko":"듣다","vi":"nghe","roman":"deutda","note":"[듣따]. Bất quy tắc ㄷ: 들어요.","example":"아침에 음악을 [들어요].","exampleVi":"Buổi sáng tôi nghe nhạc."},
+  {"ko":"걷다","vi":"đi bộ","roman":"geotda","note":"[걷따]. Bất quy tắc ㄷ: 걸어요.","example":"저녁에 공원에서 [걸어요].","exampleVi":"Buổi tối tôi đi bộ ở công viên."},
+  {"ko":"묻다","vi":"hỏi","roman":"mutda","note":"[묻따]. Bất quy tắc ㄷ: 물어요.","example":"친구에게 이름을 [물었어요].","exampleVi":"Tôi đã hỏi tên của bạn ấy."},
+  {"ko":"그리다","vi":"vẽ","roman":"geurida","note":"Dạng 어요: 그려요.","example":"저는 꽃을 [그렸어요].","exampleVi":"Tôi đã vẽ hoa."},
+  {"ko":"치다","vi":"chơi (đàn, tennis...), đánh","roman":"chida","note":"기타를 치다 = chơi ghi-ta; 테니스를 치다 = chơi tennis.","example":"민지 씨가 기타를 [쳐요].","exampleVi":"Minji chơi ghi-ta."},
+  {"ko":"춤추다","vi":"nhảy, múa","roman":"chumchuda","note":"Cũng nói 춤을 추다. Dạng 어요: 춤춰요.","example":"파티에서 [춤췄어요].","exampleVi":"Tôi đã nhảy ở bữa tiệc."},
+  {"ko":"수영하다","vi":"bơi","roman":"suyeonghada","example":"여름에 바다에서 [수영했어요].","exampleVi":"Mùa hè tôi đã bơi ở biển."},
+  {"ko":"농구","vi":"bóng rổ","roman":"nonggu","note":"농구를 하다 = chơi bóng rổ.","example":"일요일에 친구하고 [농구]를 했어요.","exampleVi":"Chủ nhật tôi đã chơi bóng rổ với bạn."}
  ],
  "grammar": [
   {"pattern":"V-(으)ㄹ 수 있다/없다","meaning":"Có thể / không thể ...","explanation":"-(으)ㄹ 수 있다 nói về khả năng (biết làm, làm được) hoặc điều kiện cho phép làm một việc. Phủ định là -(으)ㄹ 수 없다, gần nghĩa với 못 + động từ đã học; trong hội thoại 못 ngắn gọn và hay dùng hơn. Muốn nói ở quá khứ hay tương lai thì chia 있다/없다: 할 수 있었어요, 할 수 있을 거예요. Âm 수 trong cấu trúc này đọc căng thành [쑤].","rules":[
@@ -23,20 +23,20 @@
     {"condition":"Thân động từ có patchim","form":"V-을 수 있다","sample":"먹다 → 먹을 수 있다, 읽다 → 읽을 수 있다"},
     {"condition":"Thân động từ kết thúc bằng ㄹ","form":"V (giữ ㄹ) + 수 있다","sample":"만들다 → 만들 수 있다"}],
    "mistakes":["❌ 저는 한국어 책을 읽을 수 해요. → ✅ 저는 한국어 책을 읽을 수 있어요. (Sau 수 luôn là 있다 hoặc 없다.)","❌ 못 수영할 수 있어요. → ✅ 수영할 수 없어요. (Không ghép 못 với -(으)ㄹ 수 있다.)"],
-   "examples":[{"ko":"저는 기타를 칠 수 있어요.","vi":"Tôi biết chơi ghi-ta."},{"ko":"내일 만날 수 있어요?","vi":"Ngày mai gặp được không?"},{"ko":"저는 수영할 수 없어요.","vi":"Tôi không biết bơi."}]},
+   "examples":[{"ko":"저는 기타를 [칠 수 있어요].","vi":"Tôi biết chơi ghi-ta."},{"ko":"내일 만[날 수 있어요]?","vi":"Ngày mai gặp được không?"},{"ko":"저는 수영[할 수 없어요].","vi":"Tôi không biết bơi."}]},
   {"pattern":"V-기, V-는 것","meaning":"Việc ... (biến động từ thành danh từ)","explanation":"-기 và -는 것 gắn vào thân động từ để biến cả cụm hành động thành một danh từ, giống “việc ...” trong tiếng Việt. Nhờ vậy, cụm đó có thể đứng trước 이다, làm chủ ngữ hoặc tân ngữ. -기 ngắn gọn, hay dùng để nêu tên sở thích hay ghi danh sách: 제 취미는 책 읽기예요. -는 것 dùng nhiều trong câu: 저는 책 읽는 것을 좋아해요. Khi nói, 것이 rút thành 게, 것을 thành 걸, 것이에요 thành 거예요. Cẩn thận: -(으)ㄹ 거예요 đã học nói về tương lai, còn -는 거예요 ở đây nghĩa là “là việc ...”.","rules":[
     {"condition":"Động từ có hoặc không có patchim","form":"V-기","sample":"그리다 → 그리기, 듣다 → 듣기 [듣끼], 만들다 → 만들기"},
     {"condition":"Động từ có hoặc không có patchim","form":"V-는 것","sample":"그리다 → 그리는 것, 듣다 → 듣는 것 [든는 걷]"},
     {"condition":"Thân từ kết thúc bằng ㄹ","form":"bỏ ㄹ + 는 것","sample":"만들다 → 만드는 것, 놀다 → 노는 것"},
     {"condition":"Rút gọn khi nói","form":"것이 → 게, 것을 → 걸, 것이에요 → 거예요","sample":"걷는 것을 좋아해요 → 걷는 걸 좋아해요"}],
    "mistakes":["❌ 제 취미는 음악을 들어요. → ✅ 제 취미는 음악 듣기예요. (“Sở thích là việc ...” nên sau 취미는 cần một cụm danh từ.)","❌ 저는 수영하다를 좋아해요. → ✅ 저는 수영하는 것을 좋아해요. (Động từ phải đổi thành danh từ mới gắn được 을/를.)","❌ 빵을 만들는 것 → ✅ 빵을 만드는 것 (ㄹ rụng trước ㄴ.)"],
-   "examples":[{"ko":"제 취미는 그림 그리기예요.","vi":"Sở thích của tôi là vẽ tranh."},{"ko":"저는 책 읽는 것을 좋아해요.","vi":"Tôi thích đọc sách."},{"ko":"한국어를 배우는 것이 재미있어요.","vi":"Việc học tiếng Hàn thú vị."}]},
+   "examples":[{"ko":"제 취미는 그림 그리[기]예요.","vi":"Sở thích của tôi là vẽ tranh."},{"ko":"저는 책 읽[는 것]을 좋아해요.","vi":"Tôi thích đọc sách."},{"ko":"한국어를 배우[는 것]이 재미있어요.","vi":"Việc học tiếng Hàn thú vị."}]},
   {"pattern":"Bất quy tắc ㄷ","meaning":"ㄷ đổi thành ㄹ trước nguyên âm","explanation":"Một số động từ có patchim ㄷ như 듣다 (nghe), 걷다 (đi bộ), 묻다 (hỏi) đổi ㄷ thành ㄹ khi gặp đuôi bắt đầu bằng nguyên âm (-아/어요, -았/었어요, -(으)세요, -아/어서, -(으)ㄹ 수 있다...). Trước đuôi bắt đầu bằng phụ âm (-고, -지만, -기, -는 것, -습니다) thì ㄷ giữ nguyên. Không phải động từ nào có patchim ㄷ cũng như vậy: 받다 (nhận), 닫다 (đóng) chia bình thường, vì vậy hãy học thuộc từng từ.","rules":[
     {"condition":"Trước nguyên âm","form":"ㄷ → ㄹ","sample":"듣다 → 들어요, 걷다 → 걸었어요, 묻다 → 물으세요"},
     {"condition":"Trước phụ âm","form":"giữ nguyên ㄷ","sample":"듣다 → 듣고, 걷다 → 걷지만, 묻다 → 묻습니다"},
     {"condition":"Động từ có quy tắc","form":"luôn giữ ㄷ","sample":"받다 → 받아요, 닫다 → 닫아요"}],
    "mistakes":["❌ 음악을 듣어요. → ✅ 음악을 들어요. (Trước nguyên âm, ㄷ đổi thành ㄹ.)","❌ 음악을 들고 싶어요. → ✅ 음악을 듣고 싶어요. (-고 bắt đầu bằng phụ âm nên giữ ㄷ.)","❌ 선물을 발았어요. → ✅ 선물을 받았어요. (받다 là động từ có quy tắc.)"],
-   "examples":[{"ko":"저는 한국 노래를 많이 들어요.","vi":"Tôi nghe nhiều bài hát Hàn Quốc."},{"ko":"어제 한 시간 걸었어요.","vi":"Hôm qua tôi đã đi bộ một tiếng."},{"ko":"친구에게 전화번호를 물었어요.","vi":"Tôi đã hỏi số điện thoại của bạn."}]}
+   "examples":[{"ko":"저는 한국 노래를 많이 [들어요].","vi":"Tôi nghe nhiều bài hát Hàn Quốc."},{"ko":"어제 한 시간 [걸었어요].","vi":"Hôm qua tôi đã đi bộ một tiếng."},{"ko":"친구에게 전화번호를 [물었어요].","vi":"Tôi đã hỏi số điện thoại của bạn."}]}
  ],
  "dialogue": {"title":"Sở thích của bạn là gì?","context":"Minji và Nam mới quen nhau ở câu lạc bộ âm nhạc của trường.",
   "speakers":{"A":{"name":"Minji","nameKo":"민지","gender":"female"},"B":{"name":"Nam","nameKo":"남","gender":"male"}},

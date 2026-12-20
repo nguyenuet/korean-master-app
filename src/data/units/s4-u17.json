@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko":"속담","vi":"tục ngữ","roman":"sokdam","note":"속담 = tục đàm; phát âm [속땀].","example":"속담을 알면 한국 문화를 더 잘 이해할 수 있다.","exampleVi":"Biết tục ngữ thì có thể hiểu văn hóa Hàn Quốc hơn."},
-  {"ko":"관용어","vi":"quán dụng ngữ, thành ngữ cố định","roman":"gwanyongeo","note":"Phát âm [과뇽어].","example":"관용어는 단어의 뜻만 알아서는 이해하기 어렵다.","exampleVi":"Quán dụng ngữ khó hiểu nếu chỉ biết nghĩa của từng từ."},
-  {"ko":"교훈","vi":"bài học, lời răn dạy","roman":"gyohun","note":"교훈 = giáo huấn. Hay dùng: 교훈을 주다/얻다.","example":"이 이야기는 아이들에게 좋은 교훈을 준다.","exampleVi":"Câu chuyện này cho trẻ em một bài học hay."},
-  {"ko":"지혜","vi":"trí tuệ, sự khôn ngoan","roman":"jihye","note":"지혜 = trí tuệ.","example":"속담에는 조상들의 지혜가 들어 있다.","exampleVi":"Trong tục ngữ có trí tuệ của tổ tiên."},
-  {"ko":"발이 넓다","vi":"quen biết rộng","roman":"bari neolda","note":"Nghĩa đen: bàn chân rộng. 넓다 phát âm [널따].","example":"민수 씨는 발이 넓어서 아는 사람이 아주 많아요.","exampleVi":"Min-su quen biết rộng nên có rất nhiều người quen."},
-  {"ko":"손이 크다","vi":"rộng rãi, hào phóng (làm hoặc cho gì cũng nhiều)","roman":"soni keuda","note":"Nghĩa đen: bàn tay to. Dạng chia: 손이 커요.","example":"어머니는 손이 크셔서 음식을 항상 많이 만드세요.","exampleVi":"Mẹ tôi hào phóng nên lúc nào cũng nấu thật nhiều."},
-  {"ko":"귀가 얇다","vi":"nhẹ dạ, dễ tin lời người khác","roman":"gwiga yalda","note":"Nghĩa đen: tai mỏng. 얇다 phát âm [얄따].","example":"저는 귀가 얇아서 점원의 말을 쉽게 믿어요.","exampleVi":"Tôi nhẹ dạ nên dễ tin lời người bán hàng."},
-  {"ko":"눈이 높다","vi":"kén chọn, có tiêu chuẩn cao","roman":"nuni nopda","note":"Nghĩa đen: mắt cao. 높다 phát âm [놉따].","example":"언니는 눈이 높아서 남자 친구를 사귀기 어려워요.","exampleVi":"Chị tôi kén chọn nên khó có bạn trai."},
-  {"ko":"입이 무겁다","vi":"kín miệng, biết giữ bí mật","roman":"ibi mugeopda","note":"Nghĩa đen: miệng nặng. Trái nghĩa: 입이 가볍다.","example":"그 친구는 입이 무거우니까 비밀을 말해도 돼요.","exampleVi":"Bạn ấy kín miệng nên nói bí mật ra cũng được."},
-  {"ko":"파김치가 되다","vi":"mệt rã rời","roman":"pagimchiga doeda","note":"Nghĩa đen: trở thành kim chi hành (mềm oặt).","example":"하루 종일 이삿짐을 옮겼더니 파김치가 됐어요.","exampleVi":"Khuân đồ chuyển nhà cả ngày nên tôi mệt rã rời."},
-  {"ko":"바가지를 쓰다","vi":"bị chặt chém, mua phải giá đắt","roman":"bagajireul sseuda","note":"Nghĩa đen: đội cái gáo lên đầu.","example":"관광지에서 바가지를 쓰고 기분이 나빴어요.","exampleVi":"Tôi bị chặt chém ở điểm du lịch nên bực mình."},
-  {"ko":"그림의 떡","vi":"bánh vẽ (thứ thích mà không với tới được)","roman":"geurimui tteok","note":"Nghĩa đen: bánh tteok trong tranh.","example":"월급이 적은 나에게 그 차는 그림의 떡이다.","exampleVi":"Với người lương thấp như tôi, chiếc xe đó chỉ là bánh vẽ."},
-  {"ko":"시작이 반이다","vi":"bắt đầu được là đã xong một nửa","roman":"sijagi banida","example":"시작이 반이니까 오늘부터 한번 해 보세요.","exampleVi":"Bắt đầu được là xong một nửa rồi, hãy thử làm từ hôm nay xem."},
-  {"ko":"티끌 모아 태산","vi":"góp gió thành bão, tích tiểu thành đại","roman":"tikkeul moa taesan","note":"Nghĩa đen: gom bụi thành núi Thái Sơn.","example":"티끌 모아 태산이라는 말처럼 매일 천 원씩 모았다.","exampleVi":"Đúng như câu góp gió thành bão, tôi để dành mỗi ngày một nghìn won."},
-  {"ko":"고생 끝에 낙이 온다","vi":"khổ tận cam lai (hết khổ đến sướng)","roman":"gosaeng kkeute nagi onda","example":"고생 끝에 낙이 온다고 하니까 조금만 더 참아 보세요.","exampleVi":"Người ta bảo hết khổ đến sướng, bạn cố chịu thêm chút nữa thôi."},
-  {"ko":"원숭이도 나무에서 떨어진다","vi":"khỉ cũng có lúc ngã cây (người giỏi cũng có lúc sai)","roman":"wonsungido namueseo tteoreojinda","example":"원숭이도 나무에서 떨어진다고 요리사도 음식을 태울 때가 있다.","exampleVi":"Khỉ cũng có lúc ngã cây, đầu bếp cũng có khi làm cháy món ăn."},
-  {"ko":"백지장도 맞들면 낫다","vi":"nhiều tay vỗ nên kêu (việc nhẹ mấy cùng làm cũng hơn)","roman":"baekjijangdo matdeulmyeon natda","note":"Nghĩa đen: tờ giấy trắng mà cùng nâng cũng nhẹ hơn. Phát âm [백찌짱도 맏뜰면 낟따].","example":"백지장도 맞들면 낫다고 하잖아요. 같이 해요.","exampleVi":"Người ta bảo nhiều tay vỗ nên kêu mà. Mình cùng làm đi."},
-  {"ko":"가는 말이 고와야 오는 말이 곱다","vi":"lời nói ra có dễ nghe thì lời đáp lại mới dễ nghe","roman":"ganeun mari gowaya oneun mari gopda","note":"곱다 bất quy tắc ㅂ, chia với 와: 고와야.","example":"가는 말이 고와야 오는 말이 곱다고 하니까 친절하게 말하세요.","exampleVi":"Mình nói dễ nghe thì người ta mới đáp dễ nghe, nên hãy nói năng tử tế."}
+  {"ko":"속담","vi":"tục ngữ","roman":"sokdam","note":"속담 = tục đàm; phát âm [속땀].","example":"[속담]을 알면 한국 문화를 더 잘 이해할 수 있다.","exampleVi":"Biết tục ngữ thì có thể hiểu văn hóa Hàn Quốc hơn."},
+  {"ko":"관용어","vi":"quán dụng ngữ, thành ngữ cố định","roman":"gwanyongeo","note":"Phát âm [과뇽어].","example":"[관용어]는 단어의 뜻만 알아서는 이해하기 어렵다.","exampleVi":"Quán dụng ngữ khó hiểu nếu chỉ biết nghĩa của từng từ."},
+  {"ko":"교훈","vi":"bài học, lời răn dạy","roman":"gyohun","note":"교훈 = giáo huấn. Hay dùng: 교훈을 주다/얻다.","example":"이 이야기는 아이들에게 좋은 [교훈]을 준다.","exampleVi":"Câu chuyện này cho trẻ em một bài học hay."},
+  {"ko":"지혜","vi":"trí tuệ, sự khôn ngoan","roman":"jihye","note":"지혜 = trí tuệ.","example":"속담에는 조상들의 [지혜]가 들어 있다.","exampleVi":"Trong tục ngữ có trí tuệ của tổ tiên."},
+  {"ko":"발이 넓다","vi":"quen biết rộng","roman":"bari neolda","note":"Nghĩa đen: bàn chân rộng. 넓다 phát âm [널따].","example":"민수 씨는 [발이 넓어서] 아는 사람이 아주 많아요.","exampleVi":"Min-su quen biết rộng nên có rất nhiều người quen."},
+  {"ko":"손이 크다","vi":"rộng rãi, hào phóng (làm hoặc cho gì cũng nhiều)","roman":"soni keuda","note":"Nghĩa đen: bàn tay to. Dạng chia: 손이 커요.","example":"어머니는 [손이 크셔서] 음식을 항상 많이 만드세요.","exampleVi":"Mẹ tôi hào phóng nên lúc nào cũng nấu thật nhiều."},
+  {"ko":"귀가 얇다","vi":"nhẹ dạ, dễ tin lời người khác","roman":"gwiga yalda","note":"Nghĩa đen: tai mỏng. 얇다 phát âm [얄따].","example":"저는 [귀가 얇아서] 점원의 말을 쉽게 믿어요.","exampleVi":"Tôi nhẹ dạ nên dễ tin lời người bán hàng."},
+  {"ko":"눈이 높다","vi":"kén chọn, có tiêu chuẩn cao","roman":"nuni nopda","note":"Nghĩa đen: mắt cao. 높다 phát âm [놉따].","example":"언니는 [눈이 높아서] 남자 친구를 사귀기 어려워요.","exampleVi":"Chị tôi kén chọn nên khó có bạn trai."},
+  {"ko":"입이 무겁다","vi":"kín miệng, biết giữ bí mật","roman":"ibi mugeopda","note":"Nghĩa đen: miệng nặng. Trái nghĩa: 입이 가볍다.","example":"그 친구는 [입이 무거우니까] 비밀을 말해도 돼요.","exampleVi":"Bạn ấy kín miệng nên nói bí mật ra cũng được."},
+  {"ko":"파김치가 되다","vi":"mệt rã rời","roman":"pagimchiga doeda","note":"Nghĩa đen: trở thành kim chi hành (mềm oặt).","example":"하루 종일 이삿짐을 옮겼더니 [파김치가 됐어요].","exampleVi":"Khuân đồ chuyển nhà cả ngày nên tôi mệt rã rời."},
+  {"ko":"바가지를 쓰다","vi":"bị chặt chém, mua phải giá đắt","roman":"bagajireul sseuda","note":"Nghĩa đen: đội cái gáo lên đầu.","example":"관광지에서 [바가지를 쓰고] 기분이 나빴어요.","exampleVi":"Tôi bị chặt chém ở điểm du lịch nên bực mình."},
+  {"ko":"그림의 떡","vi":"bánh vẽ (thứ thích mà không với tới được)","roman":"geurimui tteok","note":"Nghĩa đen: bánh tteok trong tranh.","example":"월급이 적은 나에게 그 차는 [그림의 떡]이다.","exampleVi":"Với người lương thấp như tôi, chiếc xe đó chỉ là bánh vẽ."},
+  {"ko":"시작이 반이다","vi":"bắt đầu được là đã xong một nửa","roman":"sijagi banida","example":"[시작이 반이니까] 오늘부터 한번 해 보세요.","exampleVi":"Bắt đầu được là xong một nửa rồi, hãy thử làm từ hôm nay xem."},
+  {"ko":"티끌 모아 태산","vi":"góp gió thành bão, tích tiểu thành đại","roman":"tikkeul moa taesan","note":"Nghĩa đen: gom bụi thành núi Thái Sơn.","example":"[티끌 모아 태산]이라는 말처럼 매일 천 원씩 모았다.","exampleVi":"Đúng như câu góp gió thành bão, tôi để dành mỗi ngày một nghìn won."},
+  {"ko":"고생 끝에 낙이 온다","vi":"khổ tận cam lai (hết khổ đến sướng)","roman":"gosaeng kkeute nagi onda","example":"[고생 끝에 낙이 온다고] 하니까 조금만 더 참아 보세요.","exampleVi":"Người ta bảo hết khổ đến sướng, bạn cố chịu thêm chút nữa thôi."},
+  {"ko":"원숭이도 나무에서 떨어진다","vi":"khỉ cũng có lúc ngã cây (người giỏi cũng có lúc sai)","roman":"wonsungido namueseo tteoreojinda","example":"[원숭이도 나무에서 떨어진다고] 요리사도 음식을 태울 때가 있다.","exampleVi":"Khỉ cũng có lúc ngã cây, đầu bếp cũng có khi làm cháy món ăn."},
+  {"ko":"백지장도 맞들면 낫다","vi":"nhiều tay vỗ nên kêu (việc nhẹ mấy cùng làm cũng hơn)","roman":"baekjijangdo matdeulmyeon natda","note":"Nghĩa đen: tờ giấy trắng mà cùng nâng cũng nhẹ hơn. Phát âm [백찌짱도 맏뜰면 낟따].","example":"[백지장도 맞들면 낫다고] 하잖아요. 같이 해요.","exampleVi":"Người ta bảo nhiều tay vỗ nên kêu mà. Mình cùng làm đi."},
+  {"ko":"가는 말이 고와야 오는 말이 곱다","vi":"lời nói ra có dễ nghe thì lời đáp lại mới dễ nghe","roman":"ganeun mari gowaya oneun mari gopda","note":"곱다 bất quy tắc ㅂ, chia với 와: 고와야.","example":"[가는 말이 고와야 오는 말이 곱다고] 하니까 친절하게 말하세요.","exampleVi":"Mình nói dễ nghe thì người ta mới đáp dễ nghe, nên hãy nói năng tử tế."}
  ],
  "grammar": [
   {"pattern":"V-는 법이다","meaning":"Vốn dĩ..., lẽ thường là...","explanation":"Nêu một quy luật, lẽ đương nhiên mà ai cũng công nhận, nên rất hay đi cùng tục ngữ và lời khuyên. Vế trước thường là điều kiện với -(으)면 hoặc chủ ngữ chung như 사람은, 누구나. Mẫu này mang giọng răn dạy, nói về đạo lý ở đời. Không dùng cho việc riêng, nhất thời của một cá nhân. Câu nói về chân lý nên 법이다 thường để ở hiện tại.","rules":[
@@ -27,9 +27,9 @@
     "Dùng cho việc cá nhân nhất thời: ❌ 저는 내일 친구를 만나는 법이에요. → ✅ 저는 내일 친구를 만날 거예요.",
     "Dùng định ngữ động từ cho tính từ: ❌ 처음에는 어렵는 법이에요. → ✅ 처음에는 어려운 법이에요."
    ],"examples":[
-    {"ko":"겨울이 지나면 봄이 오는 법이다.","vi":"Hết mùa đông thì mùa xuân lại đến, đó là lẽ thường."},
-    {"ko":"누구나 실수를 하는 법이에요.","vi":"Ai mà chẳng có lúc mắc lỗi."},
-    {"ko":"좋은 약은 입에 쓴 법이다.","vi":"Thuốc tốt vốn đắng miệng (thuốc đắng dã tật)."}
+    {"ko":"겨울이 지나면 봄이 오[는 법이다].","vi":"Hết mùa đông thì mùa xuân lại đến, đó là lẽ thường."},
+    {"ko":"누구나 실수를 하[는 법이에요].","vi":"Ai mà chẳng có lúc mắc lỗi."},
+    {"ko":"좋은 약은 입에 [쓴 법이다].","vi":"Thuốc tốt vốn đắng miệng (thuốc đắng dã tật)."}
    ]},
   {"pattern":"V/A-더라도","meaning":"Cho dù... thì cũng...","explanation":"Giả định hoặc thừa nhận một tình huống ở vế trước, nhưng nó không làm thay đổi vế sau. So với -아/어도, -더라도 có sức nhấn mạnh hơn và nghiêng về giả định: “dù có đến mức ấy đi nữa”. Hay đi cùng 아무리, 설사. Vế sau có thể là nghĩa vụ, mệnh lệnh, quyết tâm hay phỏng đoán. Không nhầm với -더라고요, đuôi câu kể lại điều mình đã trực tiếp thấy.","rules":[
     {"condition":"Mọi động từ, tính từ (có hay không có patchim)","form":"V/A + 더라도","sample":"바쁘다 → 바쁘더라도, 먹다 → 먹더라도, 어렵다 → 어렵더라도"},
@@ -39,9 +39,9 @@
     "Biến đổi ㅂ khi không cần: ❌ 어려우더라도 포기하지 마세요. → ✅ 어렵더라도 포기하지 마세요. (-더라도 bắt đầu bằng phụ âm nên giữ nguyên ㅂ.)",
     "Viết nhầm thành -더라고: ❌ 비가 오더라고 갈 거예요. → ✅ 비가 오더라도 갈 거예요."
    ],"examples":[
-    {"ko":"아무리 바쁘더라도 아침은 꼭 드세요.","vi":"Dù bận đến mấy anh cũng nhất định phải ăn sáng."},
-    {"ko":"비가 오더라도 경기는 예정대로 합니다.","vi":"Cho dù trời mưa thì trận đấu vẫn diễn ra theo dự định."},
-    {"ko":"친구가 잘못했더라도 먼저 이야기를 들어 보세요.","vi":"Dù bạn có làm sai thì hãy thử nghe bạn nói trước đã."}
+    {"ko":"아무리 바쁘[더라도] 아침은 꼭 드세요.","vi":"Dù bận đến mấy anh cũng nhất định phải ăn sáng."},
+    {"ko":"비가 오[더라도] 경기는 예정대로 합니다.","vi":"Cho dù trời mưa thì trận đấu vẫn diễn ra theo dự định."},
+    {"ko":"친구가 잘못[했더라도] 먼저 이야기를 들어 보세요.","vi":"Dù bạn có làm sai thì hãy thử nghe bạn nói trước đã."}
    ]},
   {"pattern":"V/A-(으)ㄴ들","meaning":"Dù có... đi nữa thì (cũng chẳng)...","explanation":"Giả sử có làm hay có như vế trước thì kết quả cũng không như mong đợi. Vế sau gần như luôn là câu phủ định hoặc câu hỏi tu từ: 무슨 소용이 있겠어요?, -(으)ㄹ 수 있겠어요?. Sắc thái văn chương, mang ý bất lực hay phản bác. Khác với -더라도, -(으)ㄴ들 không đi với câu mệnh lệnh, lời khuyên. Với danh từ và từ để hỏi dùng N인들: 누군들, 어디인들.","rules":[
     {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄴ들","sample":"가다 → 간들, 후회하다 → 후회한들, 울다 → 운들"},
@@ -51,9 +51,9 @@
     "Vế sau là mệnh lệnh: ❌ 힘든들 포기하지 마세요. → ✅ 힘들더라도 포기하지 마세요.",
     "Vế sau là kết quả khẳng định bình thường: ❌ 돈이 많은들 행복해요. → ✅ 돈이 많은들 행복하겠어요? (Dù lắm tiền thì có hạnh phúc không?)"
    ],"examples":[
-    {"ko":"이제 와서 후회한들 무슨 소용이 있겠어요?","vi":"Đến giờ có hối hận đi nữa thì ích gì?"},
-    {"ko":"돈이 많은들 건강이 없으면 행복할 수 없다.","vi":"Dù có lắm tiền mà không có sức khỏe thì cũng không thể hạnh phúc."},
-    {"ko":"내가 말한들 그 사람이 듣겠어요?","vi":"Dù tôi có nói thì người đó có nghe không?"}
+    {"ko":"이제 와서 후회[한들] 무슨 소용이 있겠어요?","vi":"Đến giờ có hối hận đi nữa thì ích gì?"},
+    {"ko":"돈이 많[은들] 건강이 없으면 행복할 수 없다.","vi":"Dù có lắm tiền mà không có sức khỏe thì cũng không thể hạnh phúc."},
+    {"ko":"내가 말[한들] 그 사람이 듣겠어요?","vi":"Dù tôi có nói thì người đó có nghe không?"}
    ]}
  ],
  "dialogue": {"title":"Khỉ cũng có lúc ngã cây","context":"Phong đang chuẩn bị cho cuộc thi nói tiếng Hàn và rất mệt. Eun-ji động viên anh bằng tục ngữ.","speakers":{"A":{"name":"Eun-ji","nameKo":"은지","gender":"female"},"B":{"name":"Phong","nameKo":"퐁","gender":"male"}},"lines":[

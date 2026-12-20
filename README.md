@@ -81,6 +81,7 @@ src/
 | Việc | Chỗ sửa |
 | --- | --- |
 | Sửa nội dung một bài | `src/data/units/s{cấp}-u{bài}.json`, rồi `npm run check:units` |
+| Đánh dấu từ, ngữ pháp được tô màu trong câu ví dụ | đặt trong [ ] ngay trong câu ví dụ (`example`, hoặc `ko` ở phần ngữ pháp) |
 | Đổi tên, thứ tự bài | `src/data/curriculum.ts` |
 | Đổi điểm đạt | `lessonPassed`, `examPassed` trong `src/lib/grading.ts` (kèm dòng chữ báo điểm ở `UnitPage.tsx`, `ExamPage.tsx`) |
 | Thêm hội thoại nghe chép | thêm vào **cuối** `src/data/dictation/1.json` đến `3.json` (kết quả lưu theo số thứ tự) |

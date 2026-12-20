@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "정보", "vi": "thông tin", "roman": "jeongbo", "note": "Hanja 情報 = tình báo, nhưng nghĩa là thông tin.", "example": "인터넷에서 생활 정보를 찾아요.", "exampleVi": "Tôi tìm thông tin đời sống trên mạng."},
-  {"ko": "소문", "vi": "tin đồn, lời đồn", "roman": "somun", "note": "소문이 나다: có tin đồn, nổi tiếng truyền miệng.", "example": "그 집은 맛있다고 소문이 났어요.", "exampleVi": "Quán đó được đồn là ngon."},
-  {"ko": "이웃", "vi": "hàng xóm", "roman": "iut", "note": "[이욷]. Trước nguyên âm: 이웃이 [이우시].", "example": "우리 이웃은 아주 친절해요.", "exampleVi": "Hàng xóm nhà tôi rất tử tế."},
-  {"ko": "벼룩시장", "vi": "chợ trời, chợ đồ cũ", "roman": "byeoruksijang", "note": "[벼룩씨장]. 벼룩 = con bọ chét.", "example": "일요일마다 공원에서 벼룩시장을 해요.", "exampleVi": "Chủ nhật nào công viên cũng có chợ đồ cũ."},
-  {"ko": "중고품", "vi": "đồ cũ, hàng đã qua sử dụng", "roman": "junggopum", "note": "Hanja 中古品 = trung cổ phẩm.", "example": "이 책상은 중고품이지만 아주 깨끗해요.", "exampleVi": "Cái bàn này là đồ cũ nhưng rất sạch."},
-  {"ko": "주민 센터", "vi": "trung tâm hành chính phường", "roman": "jumin senteo", "note": "주민 = cư dân. Tên chính thức hiện nay là 행정복지센터.", "example": "주민 센터에서 서류를 받았어요.", "exampleVi": "Tôi đã nhận giấy tờ ở trung tâm hành chính phường."},
-  {"ko": "문화 센터", "vi": "trung tâm văn hóa", "roman": "munhwa senteo", "example": "어머니는 문화 센터에서 그림을 배우세요.", "exampleVi": "Mẹ tôi học vẽ ở trung tâm văn hóa."},
-  {"ko": "강좌", "vi": "khóa học, lớp học (chuyên đề)", "roman": "gangjwa", "note": "Hanja 講座 = giảng tọa. 강좌를 듣다: theo học một khóa.", "example": "이번 달에 사진 강좌를 듣고 있어요.", "exampleVi": "Tháng này tôi đang theo học khóa nhiếp ảnh."},
-  {"ko": "신청하다", "vi": "đăng ký, xin", "roman": "sincheonghada", "note": "Hanja 申請 = thân thỉnh. 신청서: đơn đăng ký.", "example": "홈페이지에서 요리 강좌를 신청했어요.", "exampleVi": "Tôi đã đăng ký khóa nấu ăn trên trang web."},
-  {"ko": "마감", "vi": "hạn chót, việc hết hạn", "roman": "magam", "note": "마감일 [마가밀]: ngày hết hạn.", "example": "신청 마감은 이번 주 금요일이에요.", "exampleVi": "Hạn chót đăng ký là thứ Sáu tuần này."},
-  {"ko": "선착순", "vi": "thứ tự ai đến trước được trước", "roman": "seonchaksun", "note": "[선착쑨]. Hanja 先着順 = tiên trước thuận.", "example": "선착순으로 선물을 줘요.", "exampleVi": "Quà được tặng theo thứ tự ai đến trước được trước."},
-  {"ko": "혜택", "vi": "ưu đãi, quyền lợi", "roman": "hyetaek", "note": "Hanja 惠澤 = huệ trạch. 혜택을 받다: được hưởng ưu đãi.", "example": "회원은 여러 가지 혜택을 받을 수 있어요.", "exampleVi": "Hội viên có thể nhận nhiều ưu đãi."},
-  {"ko": "쿠폰", "vi": "phiếu giảm giá", "roman": "kupon", "example": "쿠폰이 있으면 천 원을 할인해 줘요.", "exampleVi": "Có phiếu giảm giá thì được bớt một nghìn won."},
-  {"ko": "입장료", "vi": "phí vào cửa, tiền vé vào cửa", "roman": "ipjangnyo", "note": "[입짱뇨]. Hanja 入場料 = nhập trường liệu.", "example": "이 박물관은 입장료가 없어요.", "exampleVi": "Bảo tàng này không thu phí vào cửa."},
-  {"ko": "재료비", "vi": "tiền nguyên liệu", "roman": "jaeryobi", "note": "비 (費) = phí: 생활비 (sinh hoạt phí), 교통비 (phí đi lại).", "example": "요리 강좌는 재료비를 따로 내야 해요.", "exampleVi": "Khóa nấu ăn phải nộp riêng tiền nguyên liệu."},
-  {"ko": "참가하다", "vi": "tham gia", "roman": "chamgahada", "note": "Hanja 參加 = tham gia. Đi với 에: 대회에 참가하다.", "example": "친구와 함께 노래 대회에 참가했어요.", "exampleVi": "Tôi đã tham gia cuộc thi hát cùng bạn."},
-  {"ko": "후기", "vi": "bài đánh giá, cảm nhận sau khi dùng", "roman": "hugi", "note": "Hanja 後記 = hậu ký. 후기를 남기다: để lại đánh giá.", "example": "물건을 사기 전에 후기를 읽어 봐요.", "exampleVi": "Trước khi mua đồ, tôi đọc thử các bài đánh giá."},
-  {"ko": "이용하다", "vi": "sử dụng (dịch vụ, cơ sở)", "roman": "iyonghada", "note": "Hanja 利用 = lợi dụng, nhưng nghĩa thường là “sử dụng”.", "example": "저는 회사에 갈 때 지하철을 이용해요.", "exampleVi": "Khi đi làm tôi sử dụng tàu điện ngầm."}
+  {"ko": "정보", "vi": "thông tin", "roman": "jeongbo", "note": "Hanja 情報 = tình báo, nhưng nghĩa là thông tin.", "example": "인터넷에서 생활 [정보]를 찾아요.", "exampleVi": "Tôi tìm thông tin đời sống trên mạng."},
+  {"ko": "소문", "vi": "tin đồn, lời đồn", "roman": "somun", "note": "소문이 나다: có tin đồn, nổi tiếng truyền miệng.", "example": "그 집은 맛있다고 [소문]이 났어요.", "exampleVi": "Quán đó được đồn là ngon."},
+  {"ko": "이웃", "vi": "hàng xóm", "roman": "iut", "note": "[이욷]. Trước nguyên âm: 이웃이 [이우시].", "example": "우리 [이웃]은 아주 친절해요.", "exampleVi": "Hàng xóm nhà tôi rất tử tế."},
+  {"ko": "벼룩시장", "vi": "chợ trời, chợ đồ cũ", "roman": "byeoruksijang", "note": "[벼룩씨장]. 벼룩 = con bọ chét.", "example": "일요일마다 공원에서 [벼룩시장]을 해요.", "exampleVi": "Chủ nhật nào công viên cũng có chợ đồ cũ."},
+  {"ko": "중고품", "vi": "đồ cũ, hàng đã qua sử dụng", "roman": "junggopum", "note": "Hanja 中古品 = trung cổ phẩm.", "example": "이 책상은 [중고품]이지만 아주 깨끗해요.", "exampleVi": "Cái bàn này là đồ cũ nhưng rất sạch."},
+  {"ko": "주민 센터", "vi": "trung tâm hành chính phường", "roman": "jumin senteo", "note": "주민 = cư dân. Tên chính thức hiện nay là 행정복지센터.", "example": "[주민 센터]에서 서류를 받았어요.", "exampleVi": "Tôi đã nhận giấy tờ ở trung tâm hành chính phường."},
+  {"ko": "문화 센터", "vi": "trung tâm văn hóa", "roman": "munhwa senteo", "example": "어머니는 [문화 센터]에서 그림을 배우세요.", "exampleVi": "Mẹ tôi học vẽ ở trung tâm văn hóa."},
+  {"ko": "강좌", "vi": "khóa học, lớp học (chuyên đề)", "roman": "gangjwa", "note": "Hanja 講座 = giảng tọa. 강좌를 듣다: theo học một khóa.", "example": "이번 달에 사진 [강좌]를 듣고 있어요.", "exampleVi": "Tháng này tôi đang theo học khóa nhiếp ảnh."},
+  {"ko": "신청하다", "vi": "đăng ký, xin", "roman": "sincheonghada", "note": "Hanja 申請 = thân thỉnh. 신청서: đơn đăng ký.", "example": "홈페이지에서 요리 강좌를 [신청했어요].", "exampleVi": "Tôi đã đăng ký khóa nấu ăn trên trang web."},
+  {"ko": "마감", "vi": "hạn chót, việc hết hạn", "roman": "magam", "note": "마감일 [마가밀]: ngày hết hạn.", "example": "신청 [마감]은 이번 주 금요일이에요.", "exampleVi": "Hạn chót đăng ký là thứ Sáu tuần này."},
+  {"ko": "선착순", "vi": "thứ tự ai đến trước được trước", "roman": "seonchaksun", "note": "[선착쑨]. Hanja 先着順 = tiên trước thuận.", "example": "[선착순]으로 선물을 줘요.", "exampleVi": "Quà được tặng theo thứ tự ai đến trước được trước."},
+  {"ko": "혜택", "vi": "ưu đãi, quyền lợi", "roman": "hyetaek", "note": "Hanja 惠澤 = huệ trạch. 혜택을 받다: được hưởng ưu đãi.", "example": "회원은 여러 가지 [혜택]을 받을 수 있어요.", "exampleVi": "Hội viên có thể nhận nhiều ưu đãi."},
+  {"ko": "쿠폰", "vi": "phiếu giảm giá", "roman": "kupon", "example": "[쿠폰]이 있으면 천 원을 할인해 줘요.", "exampleVi": "Có phiếu giảm giá thì được bớt một nghìn won."},
+  {"ko": "입장료", "vi": "phí vào cửa, tiền vé vào cửa", "roman": "ipjangnyo", "note": "[입짱뇨]. Hanja 入場料 = nhập trường liệu.", "example": "이 박물관은 [입장료]가 없어요.", "exampleVi": "Bảo tàng này không thu phí vào cửa."},
+  {"ko": "재료비", "vi": "tiền nguyên liệu", "roman": "jaeryobi", "note": "비 (費) = phí: 생활비 (sinh hoạt phí), 교통비 (phí đi lại).", "example": "요리 강좌는 [재료비]를 따로 내야 해요.", "exampleVi": "Khóa nấu ăn phải nộp riêng tiền nguyên liệu."},
+  {"ko": "참가하다", "vi": "tham gia", "roman": "chamgahada", "note": "Hanja 參加 = tham gia. Đi với 에: 대회에 참가하다.", "example": "친구와 함께 노래 대회에 [참가했어요].", "exampleVi": "Tôi đã tham gia cuộc thi hát cùng bạn."},
+  {"ko": "후기", "vi": "bài đánh giá, cảm nhận sau khi dùng", "roman": "hugi", "note": "Hanja 後記 = hậu ký. 후기를 남기다: để lại đánh giá.", "example": "물건을 사기 전에 [후기]를 읽어 봐요.", "exampleVi": "Trước khi mua đồ, tôi đọc thử các bài đánh giá."},
+  {"ko": "이용하다", "vi": "sử dụng (dịch vụ, cơ sở)", "roman": "iyonghada", "note": "Hanja 利用 = lợi dụng, nhưng nghĩa thường là “sử dụng”.", "example": "저는 회사에 갈 때 지하철을 [이용해요].", "exampleVi": "Khi đi làm tôi sử dụng tàu điện ngầm."}
  ],
  "grammar": [
   {
@@ -36,9 +36,9 @@
     "Kể điều chính mình cảm thấy: ❌ 저는 오늘 피곤하대요 → ✅ 저는 오늘 피곤해요. -대요 chỉ để truyền lại lời người khác."
    ],
    "examples": [
-    {"ko": "문화 센터에서 다음 달에 새 강좌를 시작한대요.", "vi": "Nghe nói tháng sau trung tâm văn hóa bắt đầu khóa học mới."},
-    {"ko": "그 벼룩시장은 물건이 많고 싸대요.", "vi": "Nghe nói chợ đồ cũ đó nhiều đồ mà lại rẻ."},
-    {"ko": "65세 이상은 입장료가 무료래요.", "vi": "Nghe nói người từ 65 tuổi trở lên được miễn phí vào cửa."}
+    {"ko": "문화 센터에서 다음 달에 새 강좌를 시작[한대요].", "vi": "Nghe nói tháng sau trung tâm văn hóa bắt đầu khóa học mới."},
+    {"ko": "그 벼룩시장은 물건이 많고 싸[대요].", "vi": "Nghe nói chợ đồ cũ đó nhiều đồ mà lại rẻ."},
+    {"ko": "65세 이상은 입장료가 무료[래요].", "vi": "Nghe nói người từ 65 tuổi trở lên được miễn phí vào cửa."}
    ]
   },
   {
@@ -55,9 +55,9 @@
     "Dùng -대요 cho câu hỏi: ❌ (“언제 와요?”) 엄마가 언제 온대요 → ✅ 엄마가 언제 오냬요. Truyền lại câu hỏi thì dùng -냬요."
    ],
    "examples": [
-    {"ko": "동생이 저한테 언제 집에 오냬요.", "vi": "Em tôi hỏi bao giờ tôi về nhà."},
-    {"ko": "수미 씨가 이 강좌가 재미있냬요.", "vi": "Sumi hỏi khóa học này có thú vị không."},
-    {"ko": "이웃이 그 중고품을 어디에서 샀냬요.", "vi": "Hàng xóm hỏi món đồ cũ đó mua ở đâu."}
+    {"ko": "동생이 저한테 언제 집에 오[냬요].", "vi": "Em tôi hỏi bao giờ tôi về nhà."},
+    {"ko": "수미 씨가 이 강좌가 재미있[냬요].", "vi": "Sumi hỏi khóa học này có thú vị không."},
+    {"ko": "이웃이 그 중고품을 어디에서 샀[냬요].", "vi": "Hàng xóm hỏi món đồ cũ đó mua ở đâu."}
    ]
   },
   {
@@ -75,9 +75,9 @@
     "Phủ định sai: ❌ 여기에서 사진을 찍지 않으래요 → ✅ 여기에서 사진을 찍지 말래요. Lời cấm dùng 말다."
    ],
    "examples": [
-    {"ko": "엄마가 빨리 집에 오래요.", "vi": "Mẹ bảo về nhà nhanh lên."},
-    {"ko": "직원이 여기에 이름을 쓰고 앉으래요.", "vi": "Nhân viên bảo viết tên vào đây rồi ngồi."},
-    {"ko": "친구가 거기는 비싸니까 가지 말래요.", "vi": "Bạn tôi bảo chỗ đó đắt nên đừng đi."}
+    {"ko": "엄마가 빨리 집에 오[래요].", "vi": "Mẹ bảo về nhà nhanh lên."},
+    {"ko": "직원이 여기에 이름을 쓰고 앉[으래요].", "vi": "Nhân viên bảo viết tên vào đây rồi ngồi."},
+    {"ko": "친구가 거기는 비싸니까 가[지 말래요].", "vi": "Bạn tôi bảo chỗ đó đắt nên đừng đi."}
    ]
   },
   {
@@ -93,9 +93,9 @@
     "Dùng với tính từ: ❌ 친구가 같이 행복하재요 → ✅ 친구가 같이 행복하게 살재요. -재요 chỉ đi với động từ."
    ],
    "examples": [
-    {"ko": "수미 씨가 토요일에 벼룩시장에 같이 가재요.", "vi": "Sumi rủ thứ Bảy cùng đi chợ đồ cũ."},
-    {"ko": "동생이 저녁에 치킨을 먹재요.", "vi": "Em tôi rủ tối ăn gà rán."},
-    {"ko": "비가 오니까 친구가 오늘은 만나지 말재요.", "vi": "Trời mưa nên bạn tôi bảo hôm nay thôi đừng gặp nữa."}
+    {"ko": "수미 씨가 토요일에 벼룩시장에 같이 가[재요].", "vi": "Sumi rủ thứ Bảy cùng đi chợ đồ cũ."},
+    {"ko": "동생이 저녁에 치킨을 먹[재요].", "vi": "Em tôi rủ tối ăn gà rán."},
+    {"ko": "비가 오니까 친구가 오늘은 만나[지 말재요].", "vi": "Trời mưa nên bạn tôi bảo hôm nay thôi đừng gặp nữa."}
    ]
   }
  ],
@@ -122,7 +122,7 @@
  "exercises": [
   {"id": "s4u4-e1", "type": "fill", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "뉴스에서 들었는데 내일 눈이 많이 ___.", "sentenceVi": "Tôi nghe trên bản tin, nghe nói ngày mai tuyết rơi nhiều.", "options": ["오대요", "온대요", "오래요", "오재요"], "answer": 1, "explanation": "Truyền lại tin nghe được (câu kể), động từ hiện tại không có patchim → -ㄴ대요: 온대요. 오래요 = bảo đến, 오재요 = rủ đến."},
   {"id": "s4u4-e2", "type": "fill", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "수미 씨가 저한테 주말에 벼룩시장에 같이 ___.", "sentenceVi": "Sumi rủ tôi cuối tuần cùng đi chợ đồ cũ.", "options": ["가재요", "가래요", "가냬요", "간대요"], "answer": 0, "explanation": "Truyền lại lời rủ → V-재요: 가재요. -래요 là bảo làm, -냬요 là hỏi, -ㄴ대요 là kể."},
-  {"id": "s4u4-e3", "type": "fill", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "박물관 직원이 여기에서 사진을 찍지 ___.", "sentenceVi": "Nhân viên bảo tàng dặn đừng chụp ảnh ở đây.", "options": ["않대요", "말재요", "말래요", "않냬요"], "answer": 2, "explanation": "Truyền lại lời cấm → V-지 말래요. 않대요 là kể rằng không làm, 말재요 là rủ đừng cùng làm."},
+  {"id": "s4u4-e3", "type": "fill", "prompt": "Chọn dạng đúng để điền vào chỗ trống.", "sentence": "박물관 직원이 여기에서 사진을 찍지 ___.", "sentenceVi": "Nhân viên bảo tàng dặn đừng chụp ảnh ở đây.", "options": ["않대요", "말재요", "말래요", "않냬요"], "answer": 2, "explanation": "Truyền lại lời cấm → V-지 말래요. 않대요 sai dạng (với động từ phải là 않는대요, kể rằng không làm), 말재요 là rủ đừng cùng làm."},
   {"id": "s4u4-e4", "type": "match", "prompt": "Nối từ tiếng Hàn với nghĩa tiếng Việt.", "pairs": [{"ko": "선착순", "vi": "ai đến trước được trước"}, {"ko": "마감", "vi": "hạn chót"}, {"ko": "혜택", "vi": "ưu đãi"}, {"ko": "중고품", "vi": "đồ cũ"}, {"ko": "입장료", "vi": "phí vào cửa"}], "explanation": "Đây là các từ hay gặp trong thông báo: 선착순 (tiên trước thuận), 마감 (hạn chót), 혜택 (ưu đãi), 중고품 (đồ đã qua sử dụng), 입장료 (phí vào cửa)."},
   {"id": "s4u4-e5", "type": "reading", "prompt": "Đọc thông báo và trả lời câu hỏi.", "passage": "한빛 문화 센터에서 봄 강좌를 시작합니다. 강좌는 요리, 사진, 한국어 세 가지입니다. 한국어 강좌는 외국인만 신청할 수 있습니다. 수업은 3월 4일부터 두 달 동안 합니다. 신청은 2월 20일까지 홈페이지에서 하시면 됩니다. 강좌마다 선착순으로 스무 명만 받습니다. 강좌는 모두 무료지만 요리 강좌는 재료비를 내셔야 합니다.", "passageVi": "Trung tâm văn hóa Hanbit bắt đầu các khóa học mùa xuân. Có ba khóa: nấu ăn, nhiếp ảnh và tiếng Hàn. Khóa tiếng Hàn chỉ người nước ngoài mới đăng ký được. Lớp học kéo dài hai tháng từ ngày 4 tháng 3. Quý vị đăng ký trên trang web đến hết ngày 20 tháng 2. Mỗi khóa chỉ nhận hai mươi người đăng ký trước. Tất cả các khóa đều miễn phí nhưng khóa nấu ăn phải nộp tiền nguyên liệu.", "question": "Nội dung nào đúng với thông báo?", "options": ["Ai cũng đăng ký được khóa tiếng Hàn", "Đăng ký được đến ngày 4 tháng 3", "Mỗi khóa nhận bao nhiêu người cũng được", "Học nấu ăn thì phải trả tiền nguyên liệu"], "answer": 3, "explanation": "“요리 강좌는 재료비를 내셔야 합니다”. Khóa tiếng Hàn chỉ dành cho người nước ngoài, hạn đăng ký là 20/2, mỗi khóa chỉ 20 người."},
   {"id": "s4u4-e6", "type": "reading", "prompt": "Đọc đoạn văn và trả lời câu hỏi.", "passage": "어제 이웃에게서 좋은 소식을 들었어요. 우리 동네 공원에서 토요일마다 벼룩시장을 한대요. 옷이나 책 같은 중고품을 싸게 살 수 있대요. 물건을 팔고 싶은 사람은 주민 센터에 신청하면 된대요. 저는 안 입는 옷이 아주 많아요. 그래서 이번에는 물건을 사지 않고 팔아 보려고 해요. 내일 주민 센터에 가서 신청할 거예요.", "passageVi": "Hôm qua tôi nghe được tin hay từ hàng xóm. Nghe nói thứ Bảy nào công viên khu tôi cũng có chợ đồ cũ. Nghe nói có thể mua rẻ đồ cũ như quần áo hay sách. Người muốn bán đồ thì chỉ cần đăng ký với trung tâm phường. Tôi có rất nhiều quần áo không mặc. Vì thế lần này tôi định không mua mà thử bán đồ. Ngày mai tôi sẽ đến trung tâm phường để đăng ký.", "question": "Ngày mai người viết sẽ làm gì?", "options": ["Đi mua sách cũ ở công viên", "Đến trung tâm phường đăng ký bán đồ", "Rủ hàng xóm đi chợ đồ cũ", "Đem quần áo cũ cho hàng xóm"], "answer": 1, "explanation": "“내일 주민 센터에 가서 신청할 거예요” và “물건을 ... 팔아 보려고 해요” → đi đăng ký để bán đồ."},

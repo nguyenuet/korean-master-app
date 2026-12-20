@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "꿈", "vi": "giấc mơ, ước mơ", "roman": "kkum", "note": "꿈을 꾸다 = nằm mơ, mơ ước; 꿈을 이루다 = thực hiện ước mơ.", "example": "제 꿈은 선생님이 되는 것이에요.", "exampleVi": "Ước mơ của tôi là trở thành giáo viên."},
-  {"ko": "희망", "vi": "hy vọng", "roman": "huimang", "note": "[히망]. 희망 = hy vọng (từ Hán Hàn). 장래 희망 = ước mơ nghề nghiệp sau này.", "example": "힘들지만 희망을 가지고 살아요.", "exampleVi": "Tuy vất vả nhưng tôi vẫn sống với niềm hy vọng."},
-  {"ko": "소원", "vi": "điều ước, nguyện vọng", "roman": "sowon", "note": "소원을 빌다 = cầu nguyện, ước điều gì.", "example": "생일에 무슨 소원을 빌었어요?", "exampleVi": "Vào sinh nhật bạn đã ước điều gì?"},
-  {"ko": "의지", "vi": "ý chí", "roman": "uiji", "note": "의지가 강하다/약하다 = ý chí mạnh/yếu.", "example": "의지가 강한 사람은 쉽게 포기하지 않아요.", "exampleVi": "Người có ý chí mạnh mẽ không dễ bỏ cuộc."},
-  {"ko": "가능성", "vi": "khả năng (xảy ra), triển vọng", "roman": "ganeungseong", "note": "[가능썽]. 가능성이 높다/낮다 = khả năng cao/thấp.", "example": "포기하지 않으면 성공할 가능성이 있어요.", "exampleVi": "Nếu không bỏ cuộc thì có khả năng thành công."},
-  {"ko": "기회", "vi": "cơ hội", "roman": "gihoe", "note": "기회 = cơ hội (từ Hán Hàn). 기회가 생기다/있다, 기회를 놓치다 (bỏ lỡ).", "example": "좋은 기회가 생기면 해외에서 일하고 싶어요.", "exampleVi": "Nếu có cơ hội tốt, tôi muốn làm việc ở nước ngoài."},
-  {"ko": "이루다", "vi": "đạt được, thực hiện được", "roman": "iruda", "note": "Đi với 꿈, 목표, 소원.", "example": "드디어 꿈을 이루었어요.", "exampleVi": "Cuối cùng tôi đã thực hiện được ước mơ."},
-  {"ko": "보람", "vi": "cảm giác đáng công, niềm vui vì việc có ích", "roman": "boram", "note": "보람을 느끼다, 보람이 있다; tính từ: 보람되다.", "example": "봉사 활동을 할 때 보람을 느껴요.", "exampleVi": "Khi làm tình nguyện, tôi cảm thấy việc mình làm thật có ý nghĩa."},
-  {"ko": "도전하다", "vi": "thử sức, thử thách bản thân", "roman": "dojeonhada", "note": "N에 도전하다.", "example": "이번에는 마라톤에 도전해 보려고 해요.", "exampleVi": "Lần này tôi định thử sức với marathon."},
-  {"ko": "실천하다", "vi": "thực hiện, đưa vào hành động", "roman": "silcheonhada", "note": "계획을 실천하다 = thực hiện kế hoạch.", "example": "계획을 세우는 것보다 실천하는 게 더 어려워요.", "exampleVi": "Thực hiện kế hoạch khó hơn lập kế hoạch."},
-  {"ko": "성공하다", "vi": "thành công", "roman": "seonggonghada", "note": "성공 = thành công (từ Hán Hàn). N에 성공하다.", "example": "여러 번 실패한 후에 성공했어요.", "exampleVi": "Sau nhiều lần thất bại, tôi đã thành công."},
-  {"ko": "극복하다", "vi": "vượt qua, khắc phục", "roman": "geukbokada", "note": "[극뽀카다]. 극복 = khắc phục (từ Hán Hàn).", "example": "가족 덕분에 어려움을 극복했어요.", "exampleVi": "Nhờ gia đình mà tôi đã vượt qua khó khăn."},
-  {"ko": "상상하다", "vi": "tưởng tượng", "roman": "sangsanghada", "note": "상상 = tưởng tượng (từ Hán Hàn).", "example": "십 년 후의 제 모습을 상상해 봤어요.", "exampleVi": "Tôi đã thử tưởng tượng hình ảnh mình mười năm sau."},
-  {"ko": "최선을 다하다", "vi": "cố gắng hết sức", "roman": "choeseoneul dahada", "example": "결과는 모르지만 최선을 다할 거예요.", "exampleVi": "Chưa biết kết quả thế nào nhưng tôi sẽ cố gắng hết sức."},
-  {"ko": "응원하다", "vi": "cổ vũ, ủng hộ", "roman": "eungwonhada", "example": "가족들이 항상 제 꿈을 응원해 줘요.", "exampleVi": "Gia đình luôn ủng hộ ước mơ của tôi."},
-  {"ko": "적성", "vi": "năng khiếu, sự phù hợp của bản thân", "roman": "jeokseong", "note": "[적썽]. 적성에 맞다 = hợp với năng lực và sở thích của mình.", "example": "이 일은 제 적성에 잘 맞아요.", "exampleVi": "Công việc này rất hợp với tôi."},
-  {"ko": "재능", "vi": "tài năng, năng khiếu", "roman": "jaeneung", "note": "재능 = tài năng (từ Hán Hàn). N에 재능이 있다.", "example": "제 동생은 음악에 재능이 있어요.", "exampleVi": "Em tôi có năng khiếu âm nhạc."},
-  {"ko": "봉사 활동", "vi": "hoạt động tình nguyện", "roman": "bongsa hwaldong", "note": "[봉사 활똥]", "example": "주말마다 병원에서 봉사 활동을 해요.", "exampleVi": "Cuối tuần nào tôi cũng làm tình nguyện ở bệnh viện."}
+  {"ko": "꿈", "vi": "giấc mơ, ước mơ", "roman": "kkum", "note": "꿈을 꾸다 = nằm mơ, mơ ước; 꿈을 이루다 = thực hiện ước mơ.", "example": "제 [꿈]은 선생님이 되는 것이에요.", "exampleVi": "Ước mơ của tôi là trở thành giáo viên."},
+  {"ko": "희망", "vi": "hy vọng", "roman": "huimang", "note": "[히망]. 희망 = hy vọng (từ Hán Hàn). 장래 희망 = ước mơ nghề nghiệp sau này.", "example": "힘들지만 [희망]을 가지고 살아요.", "exampleVi": "Tuy vất vả nhưng tôi vẫn sống với niềm hy vọng."},
+  {"ko": "소원", "vi": "điều ước, nguyện vọng", "roman": "sowon", "note": "소원을 빌다 = cầu nguyện, ước điều gì.", "example": "생일에 무슨 [소원]을 빌었어요?", "exampleVi": "Vào sinh nhật bạn đã ước điều gì?"},
+  {"ko": "의지", "vi": "ý chí", "roman": "uiji", "note": "의지가 강하다/약하다 = ý chí mạnh/yếu.", "example": "[의지]가 강한 사람은 쉽게 포기하지 않아요.", "exampleVi": "Người có ý chí mạnh mẽ không dễ bỏ cuộc."},
+  {"ko": "가능성", "vi": "khả năng (xảy ra), triển vọng", "roman": "ganeungseong", "note": "[가능썽]. 가능성이 높다/낮다 = khả năng cao/thấp.", "example": "포기하지 않으면 성공할 [가능성]이 있어요.", "exampleVi": "Nếu không bỏ cuộc thì có khả năng thành công."},
+  {"ko": "기회", "vi": "cơ hội", "roman": "gihoe", "note": "기회 = cơ hội (từ Hán Hàn). 기회가 생기다/있다, 기회를 놓치다 (bỏ lỡ).", "example": "좋은 [기회]가 생기면 해외에서 일하고 싶어요.", "exampleVi": "Nếu có cơ hội tốt, tôi muốn làm việc ở nước ngoài."},
+  {"ko": "이루다", "vi": "đạt được, thực hiện được", "roman": "iruda", "note": "Đi với 꿈, 목표, 소원.", "example": "드디어 꿈을 [이루었어요].", "exampleVi": "Cuối cùng tôi đã thực hiện được ước mơ."},
+  {"ko": "보람", "vi": "cảm giác đáng công, niềm vui vì việc có ích", "roman": "boram", "note": "보람을 느끼다, 보람이 있다; tính từ: 보람되다.", "example": "봉사 활동을 할 때 [보람]을 느껴요.", "exampleVi": "Khi làm tình nguyện, tôi cảm thấy việc mình làm thật có ý nghĩa."},
+  {"ko": "도전하다", "vi": "thử sức, thử thách bản thân", "roman": "dojeonhada", "note": "N에 도전하다.", "example": "이번에는 마라톤에 [도전해] 보려고 해요.", "exampleVi": "Lần này tôi định thử sức với marathon."},
+  {"ko": "실천하다", "vi": "thực hiện, đưa vào hành động", "roman": "silcheonhada", "note": "계획을 실천하다 = thực hiện kế hoạch.", "example": "계획을 세우는 것보다 [실천하는] 게 더 어려워요.", "exampleVi": "Thực hiện kế hoạch khó hơn lập kế hoạch."},
+  {"ko": "성공하다", "vi": "thành công", "roman": "seonggonghada", "note": "성공 = thành công (từ Hán Hàn). N에 성공하다.", "example": "여러 번 실패한 후에 [성공했어요].", "exampleVi": "Sau nhiều lần thất bại, tôi đã thành công."},
+  {"ko": "극복하다", "vi": "vượt qua, khắc phục", "roman": "geukbokada", "note": "[극뽀카다]. 극복 = khắc phục (từ Hán Hàn).", "example": "가족 덕분에 어려움을 [극복했어요].", "exampleVi": "Nhờ gia đình mà tôi đã vượt qua khó khăn."},
+  {"ko": "상상하다", "vi": "tưởng tượng", "roman": "sangsanghada", "note": "상상 = tưởng tượng (từ Hán Hàn).", "example": "십 년 후의 제 모습을 [상상해] 봤어요.", "exampleVi": "Tôi đã thử tưởng tượng hình ảnh mình mười năm sau."},
+  {"ko": "최선을 다하다", "vi": "cố gắng hết sức", "roman": "choeseoneul dahada", "example": "결과는 모르지만 [최선을 다할] 거예요.", "exampleVi": "Chưa biết kết quả thế nào nhưng tôi sẽ cố gắng hết sức."},
+  {"ko": "응원하다", "vi": "cổ vũ, ủng hộ", "roman": "eungwonhada", "example": "가족들이 항상 제 꿈을 [응원해] 줘요.", "exampleVi": "Gia đình luôn ủng hộ ước mơ của tôi."},
+  {"ko": "적성", "vi": "năng khiếu, sự phù hợp của bản thân", "roman": "jeokseong", "note": "[적썽]. 적성에 맞다 = hợp với năng lực và sở thích của mình.", "example": "이 일은 제 [적성]에 잘 맞아요.", "exampleVi": "Công việc này rất hợp với tôi."},
+  {"ko": "재능", "vi": "tài năng, năng khiếu", "roman": "jaeneung", "note": "재능 = tài năng (từ Hán Hàn). N에 재능이 있다.", "example": "제 동생은 음악에 [재능]이 있어요.", "exampleVi": "Em tôi có năng khiếu âm nhạc."},
+  {"ko": "봉사 활동", "vi": "hoạt động tình nguyện", "roman": "bongsa hwaldong", "note": "[봉사 활똥]", "example": "주말마다 병원에서 [봉사 활동]을 해요.", "exampleVi": "Cuối tuần nào tôi cũng làm tình nguyện ở bệnh viện."}
  ],
  "grammar": [
   {"pattern": "V + 아/어 가다, V + 아/어 오다", "meaning": "Cứ tiếp tục ... (từ nay về sau) / Đã ... suốt đến nay", "explanation": "Hai mẫu này cho biết một hành động hay thay đổi kéo dài theo thời gian. -아/어 오다 nhìn từ quá khứ đến hiện tại, thường đi với 지금까지, 그동안, N 동안: 해 왔어요. -아/어 가다 nhìn từ hiện tại về phía trước, thường đi với 앞으로: 해 갈 거예요; nó còn diễn tả việc sắp hoàn tất: 다 끝나 가요. Phân biệt với 사 오다, 가져가다 đã học ở Sơ cấp 2, trong đó 오다/가다 là di chuyển thật trong không gian.", "rules": [
@@ -29,9 +29,9 @@
    "❌ 앞으로도 노력해 올 거예요. → ✅ 앞으로도 노력해 갈 거예요. (Hướng về tương lai dùng 가다.)",
    "❌ 3년 동안 한국어를 배우고 왔어요. → ✅ 3년 동안 한국어를 배워 왔어요. (배우고 왔어요 nghĩa là “học xong rồi đến”.)"
   ], "examples": [
-   {"ko": "저는 10년 동안 이 일을 해 왔어요.", "vi": "Tôi đã làm công việc này suốt 10 năm nay."},
-   {"ko": "앞으로 우리의 꿈을 함께 이루어 가요.", "vi": "Từ nay chúng ta hãy cùng nhau dần thực hiện ước mơ nhé."},
-   {"ko": "숙제가 거의 다 끝나 가요.", "vi": "Bài tập sắp xong hết rồi."}
+   {"ko": "저는 10년 동안 이 일을 [해 왔어요].", "vi": "Tôi đã làm công việc này suốt 10 năm nay."},
+   {"ko": "앞으로 우리의 꿈을 함께 이루[어 가요].", "vi": "Từ nay chúng ta hãy cùng nhau dần thực hiện ước mơ nhé."},
+   {"ko": "숙제가 거의 다 끝[나 가요].", "vi": "Bài tập sắp xong hết rồi."}
   ]},
   {"pattern": "V + 아/어야겠다", "meaning": "Phải ... thôi, chắc phải ... (quyết tâm của người nói)", "explanation": "Kết hợp -아/어야 하다 và -겠-, cho biết người nói vừa nhận ra việc cần làm và có ý định làm. Chủ ngữ thường là “tôi”, hay dùng khi tự nhủ (-아/어야겠다) hoặc nói với người khác (-아/어야겠어요). So với -아/어야 해요 (nghĩa vụ nói chung, quy định), mẫu này thể hiện ý chí, suy nghĩ ngay lúc nói. Không dùng để kể việc đã phải làm trong quá khứ.", "rules": [
    {"condition": "Nguyên âm ㅏ, ㅗ", "form": "-아야겠다", "sample": "가다 → 가야겠어요, 찾다 → 찾아야겠어요"},
@@ -43,9 +43,9 @@
    "❌ 운동하야겠어요 → ✅ 운동해야겠어요. (하다 → 해야겠다.)",
    "❌ 이제 공부해야겠다요. → ✅ 이제 공부해야겠어요. (Nói lịch sự dùng -겠어요, không gắn 요 vào -다.)"
   ], "examples": [
-   {"ko": "감기에 걸린 것 같아요. 병원에 가 봐야겠어요.", "vi": "Hình như tôi bị cảm rồi. Chắc phải đi bệnh viện xem sao."},
-   {"ko": "살이 쪄서 내일부터 운동해야겠어요.", "vi": "Tôi tăng cân rồi nên từ mai phải tập thể dục thôi."},
-   {"ko": "다음에는 실수하지 말아야겠어요.", "vi": "Lần sau tôi phải cố không mắc lỗi nữa mới được."}
+   {"ko": "감기에 걸린 것 같아요. 병원에 가 [봐야겠어요].", "vi": "Hình như tôi bị cảm rồi. Chắc phải đi bệnh viện xem sao."},
+   {"ko": "살이 쪄서 내일부터 운동[해야겠어요].", "vi": "Tôi tăng cân rồi nên từ mai phải tập thể dục thôi."},
+   {"ko": "다음에는 실수하[지 말아야겠어요].", "vi": "Lần sau tôi phải cố không mắc lỗi nữa mới được."}
   ]},
   {"pattern": "V/A + 았/었으면 좋겠다", "meaning": "Ước gì ..., mong là ..., giá mà ... thì tốt", "explanation": "Dùng để nói lên mong muốn, hy vọng về một việc chưa xảy ra hoặc khác với thực tế. Tuy có hình thức quá khứ -았/었- nhưng nghĩa không phải quá khứ. Nghĩa rất gần với -(으)면 좋겠다 đã học ở Sơ cấp 2, nhưng thể hiện niềm mong mỏi mạnh hơn. So với V-고 싶다 (chỉ nói về việc chính mình muốn làm), mẫu này dùng được cho cả người khác, sự vật, thời tiết. Nó cũng là cách nhờ khéo: 일찍 왔으면 좋겠어요 (mong bạn đến sớm).", "rules": [
    {"condition": "Nguyên âm ㅏ, ㅗ", "form": "-았으면 좋겠다", "sample": "가다 → 갔으면 좋겠어요, 좋다 → 좋았으면 좋겠어요"},
@@ -56,9 +56,9 @@
    "❌ 시험에 합격했으면 좋았어요. (ý: mong sẽ đỗ) → ✅ 시험에 합격했으면 좋겠어요. (Mong ước thì cuối câu phải là 좋겠다.)",
    "❌ 동생이 열심히 공부하고 싶어요. (ý: tôi mong em học chăm) → ✅ 동생이 열심히 공부했으면 좋겠어요. (Mong người khác làm thì không dùng -고 싶다.)"
   ], "examples": [
-   {"ko": "이번에는 꼭 성공했으면 좋겠어요.", "vi": "Mong là lần này tôi nhất định sẽ thành công."},
-   {"ko": "동생이 꿈을 이루었으면 좋겠어요.", "vi": "Tôi mong em tôi thực hiện được ước mơ."},
-   {"ko": "집이 좀 더 넓었으면 좋겠어요.", "vi": "Ước gì nhà rộng hơn một chút."}
+   {"ko": "이번에는 꼭 성공[했으면 좋겠어요].", "vi": "Mong là lần này tôi nhất định sẽ thành công."},
+   {"ko": "동생이 꿈을 이루[었으면 좋겠어요].", "vi": "Tôi mong em tôi thực hiện được ước mơ."},
+   {"ko": "집이 좀 더 넓[었으면 좋겠어요].", "vi": "Ước gì nhà rộng hơn một chút."}
   ]}
  ],
  "dialogue": {

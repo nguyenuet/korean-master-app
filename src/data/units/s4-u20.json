@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko":"응시하다","vi":"dự thi","roman":"eungsihada","note":"응시 = ứng thí. Dùng với 에: 시험에 응시하다.","example":"올해 가을에 한국어 능력 시험에 응시할 거예요.","exampleVi":"Mùa thu năm nay tôi sẽ dự kỳ thi năng lực tiếng Hàn."},
-  {"ko":"접수하다","vi":"nộp đơn, đăng ký; tiếp nhận","roman":"jeopsuhada","note":"접수 = tiếp thụ; phát âm [접쑤하다].","example":"시험을 보려면 이번 주까지 접수해야 한다.","exampleVi":"Muốn dự thi thì phải đăng ký trong tuần này."},
-  {"ko":"유형","vi":"dạng, loại (bài, câu hỏi)","roman":"yuhyeong","note":"유형 = loại hình.","example":"문제 유형을 미리 알면 도움이 된다.","exampleVi":"Biết trước dạng câu hỏi thì sẽ có ích."},
-  {"ko":"출제되다","vi":"được ra (đề thi)","roman":"chuljedoeda","note":"출제 = xuất đề; phát âm [출쩨되다].","example":"이 문법은 시험에 자주 출제된다.","exampleVi":"Ngữ pháp này hay được ra trong đề thi."},
-  {"ko":"지문","vi":"đoạn văn đọc hiểu (trong đề thi)","roman":"jimun","note":"Từ đồng âm 지문 còn nghĩa là “dấu vân tay”.","example":"지문을 읽기 전에 질문을 먼저 보세요.","exampleVi":"Trước khi đọc đoạn văn, hãy xem câu hỏi trước."},
-  {"ko":"문맥","vi":"ngữ cảnh, mạch văn","roman":"munmaek","note":"문맥 = văn mạch.","example":"같은 단어도 문맥에 따라 뜻이 달라진다.","exampleVi":"Cùng một từ nhưng nghĩa thay đổi tùy ngữ cảnh."},
-  {"ko":"추측하다","vi":"suy đoán","roman":"chucheukada","note":"추측 = suy trắc; phát âm [추츠카다].","example":"그림을 보고 내용을 추측해 보세요.","exampleVi":"Bạn hãy nhìn tranh và thử đoán nội dung."},
-  {"ko":"암기하다","vi":"học thuộc, ghi nhớ","roman":"amgihada","note":"Trang trọng hơn 외우다.","example":"매일 단어를 스무 개씩 암기하고 있어요.","exampleVi":"Mỗi ngày tôi học thuộc hai mươi từ."},
-  {"ko":"오답","vi":"câu trả lời sai","roman":"odap","note":"오답 = ngộ đáp. Trái nghĩa: 정답 (đáp án đúng).","example":"오답을 공책에 정리하면 실수가 줄어든다.","exampleVi":"Ghi lại các câu sai vào vở thì lỗi sẽ giảm đi."},
-  {"ko":"맞히다","vi":"trả lời đúng, đoán đúng","roman":"machida","note":"Phát âm [마치다]. Phân biệt với 맞추다 (ghép, so cho khớp).","example":"어려운 문제를 다 맞혀서 기분이 좋았다.","exampleVi":"Tôi trả lời đúng hết các câu khó nên rất vui."},
-  {"ko":"시간 배분","vi":"phân bổ thời gian","roman":"sigan baebun","note":"배분 = phối phân.","example":"읽기 시험에서는 시간 배분이 중요하다.","exampleVi":"Trong bài thi đọc, phân bổ thời gian rất quan trọng."},
-  {"ko":"밑줄을 긋다","vi":"gạch chân","roman":"mitjureul geutda","note":"Bất quy tắc ㅅ: 그어요, 그었다.","example":"중요한 단어에 밑줄을 그으세요.","exampleVi":"Hãy gạch chân những từ quan trọng."},
-  {"ko":"실력","vi":"thực lực, trình độ","roman":"sillyeok","note":"실력 = thực lực. Hay dùng: 실력이 늘다.","example":"한국어 실력이 많이 늘었네요.","exampleVi":"Trình độ tiếng Hàn của bạn tiến bộ nhiều nhỉ."},
-  {"ko":"향상되다","vi":"được nâng cao, tiến bộ","roman":"hyangsangdoeda","note":"향상 = hướng thượng.","example":"꾸준히 연습하면 발음이 향상된다.","exampleVi":"Luyện tập đều đặn thì phát âm sẽ tiến bộ."},
-  {"ko":"꾸준히","vi":"đều đặn, bền bỉ","roman":"kkujunhi","example":"공부는 꾸준히 하는 것이 중요해요.","exampleVi":"Học hành thì quan trọng là phải bền bỉ."},
-  {"ko":"집중력","vi":"khả năng tập trung","roman":"jipjungnyeok","note":"집중 = tập trung; phát âm [집쭝녁].","example":"잠이 부족하면 집중력이 떨어진다.","exampleVi":"Thiếu ngủ thì khả năng tập trung giảm."},
-  {"ko":"모의고사","vi":"bài thi thử","roman":"mouigosa","note":"모의 = mô nghĩ (mô phỏng), 고사 = khảo tra (kiểm tra, thi).","example":"시험 전에 모의고사를 세 번 봤어요.","exampleVi":"Trước kỳ thi tôi đã làm ba bài thi thử."},
-  {"ko":"마무리하다","vi":"hoàn tất, kết thúc","roman":"mamurihada","example":"오늘 공부는 여기에서 마무리할까요?","exampleVi":"Buổi học hôm nay mình kết thúc ở đây nhé?"}
+  {"ko":"응시하다","vi":"dự thi","roman":"eungsihada","note":"응시 = ứng thí. Dùng với 에: 시험에 응시하다.","example":"올해 가을에 한국어 능력 시험에 [응시할] 거예요.","exampleVi":"Mùa thu năm nay tôi sẽ dự kỳ thi năng lực tiếng Hàn."},
+  {"ko":"접수하다","vi":"nộp đơn, đăng ký; tiếp nhận","roman":"jeopsuhada","note":"접수 = tiếp thụ; phát âm [접쑤하다].","example":"시험을 보려면 이번 주까지 [접수해야] 한다.","exampleVi":"Muốn dự thi thì phải đăng ký trong tuần này."},
+  {"ko":"유형","vi":"dạng, loại (bài, câu hỏi)","roman":"yuhyeong","note":"유형 = loại hình.","example":"문제 [유형]을 미리 알면 도움이 된다.","exampleVi":"Biết trước dạng câu hỏi thì sẽ có ích."},
+  {"ko":"출제되다","vi":"được ra (đề thi)","roman":"chuljedoeda","note":"출제 = xuất đề; phát âm [출쩨되다].","example":"이 문법은 시험에 자주 [출제된다].","exampleVi":"Ngữ pháp này hay được ra trong đề thi."},
+  {"ko":"지문","vi":"đoạn văn đọc hiểu (trong đề thi)","roman":"jimun","note":"Từ đồng âm 지문 còn nghĩa là “dấu vân tay”.","example":"[지문]을 읽기 전에 질문을 먼저 보세요.","exampleVi":"Trước khi đọc đoạn văn, hãy xem câu hỏi trước."},
+  {"ko":"문맥","vi":"ngữ cảnh, mạch văn","roman":"munmaek","note":"문맥 = văn mạch.","example":"같은 단어도 [문맥]에 따라 뜻이 달라진다.","exampleVi":"Cùng một từ nhưng nghĩa thay đổi tùy ngữ cảnh."},
+  {"ko":"추측하다","vi":"suy đoán","roman":"chucheukada","note":"추측 = suy trắc; phát âm [추츠카다].","example":"그림을 보고 내용을 [추측해] 보세요.","exampleVi":"Bạn hãy nhìn tranh và thử đoán nội dung."},
+  {"ko":"암기하다","vi":"học thuộc, ghi nhớ","roman":"amgihada","note":"Trang trọng hơn 외우다.","example":"매일 단어를 스무 개씩 [암기하고] 있어요.","exampleVi":"Mỗi ngày tôi học thuộc hai mươi từ."},
+  {"ko":"오답","vi":"câu trả lời sai","roman":"odap","note":"오답 = ngộ đáp. Trái nghĩa: 정답 (đáp án đúng).","example":"[오답]을 공책에 정리하면 실수가 줄어든다.","exampleVi":"Ghi lại các câu sai vào vở thì lỗi sẽ giảm đi."},
+  {"ko":"맞히다","vi":"trả lời đúng, đoán đúng","roman":"machida","note":"Phát âm [마치다]. Phân biệt với 맞추다 (ghép, so cho khớp).","example":"어려운 문제를 다 [맞혀서] 기분이 좋았다.","exampleVi":"Tôi trả lời đúng hết các câu khó nên rất vui."},
+  {"ko":"시간 배분","vi":"phân bổ thời gian","roman":"sigan baebun","note":"배분 = phối phân.","example":"읽기 시험에서는 [시간 배분]이 중요하다.","exampleVi":"Trong bài thi đọc, phân bổ thời gian rất quan trọng."},
+  {"ko":"밑줄을 긋다","vi":"gạch chân","roman":"mitjureul geutda","note":"Bất quy tắc ㅅ: 그어요, 그었다.","example":"중요한 단어에 [밑줄을 그으세요].","exampleVi":"Hãy gạch chân những từ quan trọng."},
+  {"ko":"실력","vi":"thực lực, trình độ","roman":"sillyeok","note":"실력 = thực lực. Hay dùng: 실력이 늘다.","example":"한국어 [실력]이 많이 늘었네요.","exampleVi":"Trình độ tiếng Hàn của bạn tiến bộ nhiều nhỉ."},
+  {"ko":"향상되다","vi":"được nâng cao, tiến bộ","roman":"hyangsangdoeda","note":"향상 = hướng thượng.","example":"꾸준히 연습하면 발음이 [향상된다].","exampleVi":"Luyện tập đều đặn thì phát âm sẽ tiến bộ."},
+  {"ko":"꾸준히","vi":"đều đặn, bền bỉ","roman":"kkujunhi","example":"공부는 [꾸준히] 하는 것이 중요해요.","exampleVi":"Học hành thì quan trọng là phải bền bỉ."},
+  {"ko":"집중력","vi":"khả năng tập trung","roman":"jipjungnyeok","note":"집중 = tập trung; phát âm [집쭝녁].","example":"잠이 부족하면 [집중력]이 떨어진다.","exampleVi":"Thiếu ngủ thì khả năng tập trung giảm."},
+  {"ko":"모의고사","vi":"bài thi thử","roman":"mouigosa","note":"모의 = mô nghĩ (mô phỏng), 고사 = khảo tra (kiểm tra, thi).","example":"시험 전에 [모의고사]를 세 번 봤어요.","exampleVi":"Trước kỳ thi tôi đã làm ba bài thi thử."},
+  {"ko":"마무리하다","vi":"hoàn tất, kết thúc","roman":"mamurihada","example":"오늘 공부는 여기에서 [마무리할까요]?","exampleVi":"Buổi học hôm nay mình kết thúc ở đây nhé?"}
  ],
  "grammar": [
   {"pattern":"Ôn nguyên nhân: -느라고, (으)로 인해, -(으)ㄹ까 봐","meaning":"Vì mải..., do..., vì sợ rằng...","explanation":"Cả ba đều nêu nguyên nhân nhưng khác nhau về nghĩa và cách kết hợp. V-느라고: vì dành thời gian, công sức làm việc A nên không làm được việc B hoặc bị mệt; hai vế phải cùng chủ ngữ, chỉ đi với động từ. N(으)로 인해: chỉ đi với danh từ, trang trọng, hay dùng trong thông báo, tin tức về sự cố, thiên tai. -(으)ㄹ까 봐: lo rằng việc A có thể xảy ra nên làm việc B để phòng trước, hoặc nói thẳng nỗi lo với 걱정이다. Cả ba đều không dùng vế sau là câu mệnh lệnh, rủ rê.","rules":[
@@ -29,9 +29,9 @@
     "Gắn 로 인해 vào động từ: ❌ 태풍이 오로 인해 → ✅ 태풍으로 인해.",
     "Vế sau của -(으)ㄹ까 봐 là mệnh lệnh: ❌ 늦을까 봐 일찍 출발하세요. → ✅ 늦을지도 모르니까 일찍 출발하세요."
    ],"examples":[
-    {"ko":"시험공부를 하느라고 친구를 못 만났어요.","vi":"Vì mải ôn thi nên tôi không gặp được bạn."},
-    {"ko":"눈으로 인해 시험 시간이 한 시간 늦어졌습니다.","vi":"Do tuyết rơi, giờ thi đã lùi lại một tiếng."},
-    {"ko":"단어를 잊어버릴까 봐 공책에 써 놓았어요.","vi":"Sợ quên từ nên tôi đã ghi sẵn vào vở."}
+    {"ko":"시험공부를 하[느라고] 친구를 못 만났어요.","vi":"Vì mải ôn thi nên tôi không gặp được bạn."},
+    {"ko":"눈[으로 인해] 시험 시간이 한 시간 늦어졌습니다.","vi":"Do tuyết rơi, giờ thi đã lùi lại một tiếng."},
+    {"ko":"단어를 잊어버[릴까 봐] 공책에 써 놓았어요.","vi":"Sợ quên từ nên tôi đã ghi sẵn vào vở."}
    ]},
   {"pattern":"Ôn đối lập, nhượng bộ: -는 반면에, -더라도, -(으)ㅁ에도 불구하고","meaning":"Trái lại..., cho dù..., mặc dù...","explanation":"-는 반면에 so sánh hai mặt trái ngược nhau của một hay hai đối tượng: mặt này thì A, mặt kia thì B. -더라도 đưa ra giả định “cho dù A”, vế sau vẫn không đổi và có thể là mệnh lệnh, lời khuyên. -(으)ㅁ에도 불구하고 nói về sự thật đã hoặc đang xảy ra, kết quả lại trái với mong đợi, và mang tính trang trọng. Mẹo phân biệt: chưa chắc xảy ra → -더라도; đã là sự thật → -(으)ㅁ에도 불구하고; hai mặt đối chiếu → -는 반면에.","rules":[
     {"condition":"Đối chiếu hai mặt trái ngược","form":"V + 는 반면에, A + (으)ㄴ 반면에","sample":"듣기는 쉬운 반면에 읽기는 어렵다"},
@@ -41,9 +41,9 @@
     "Dùng -(으)ㅁ에도 불구하고 với lời khuyên: ❌ 어려움에도 불구하고 포기하지 마세요. → ✅ 어렵더라도 포기하지 마세요.",
     "Dùng -는 반면에 cho kết quả trái mong đợi: ❌ 열심히 준비한 반면에 떨어졌어요. → ✅ 열심히 준비했음에도 불구하고 떨어졌어요."
    ],"examples":[
-    {"ko":"형은 말하기를 잘하는 반면에 쓰기를 어려워한다.","vi":"Anh tôi nói giỏi, trái lại thấy viết khó."},
-    {"ko":"모르는 단어가 나오더라도 끝까지 읽으세요.","vi":"Cho dù gặp từ không biết, bạn hãy đọc đến hết."},
-    {"ko":"바빴음에도 불구하고 그는 매일 꾸준히 공부했다.","vi":"Mặc dù bận, anh ấy vẫn học đều đặn mỗi ngày."}
+    {"ko":"형은 말하기를 잘하[는 반면에] 쓰기를 어려워한다.","vi":"Anh tôi nói giỏi, trái lại thấy viết khó."},
+    {"ko":"모르는 단어가 나오[더라도] 끝까지 읽으세요.","vi":"Cho dù gặp từ không biết, bạn hãy đọc đến hết."},
+    {"ko":"바[빴음에도 불구하고] 그는 매일 꾸준히 공부했다.","vi":"Mặc dù bận, anh ấy vẫn học đều đặn mỗi ngày."}
    ]},
   {"pattern":"Ôn suy đoán: -나 보다, -는 모양이다, -(으)ㄹ지도 모르다","meaning":"Hình như..., có vẻ..., biết đâu...","explanation":"Ba mẫu khác nhau ở căn cứ và mức độ chắc chắn. V-나 보다, A-(으)ㄴ가 보다: nhìn thấy hoặc nghe thấy dấu hiệu rồi đoán, rất hay dùng khi nói chuyện. V-는 모양이다, A-(으)ㄴ 모양이다: cũng đoán từ dấu hiệu bên ngoài nhưng giọng khách quan hơn, dùng được cả khi nói và khi viết. Hai mẫu này không dùng cho việc chính mình trực tiếp trải qua. -(으)ㄹ지도 모르다: không cần dấu hiệu cụ thể, chỉ nêu một khả năng không cao. Hãy tự hỏi: có dấu hiệu trước mắt → -나 보다, -는 모양이다; chỉ là “biết đâu” → -(으)ㄹ지도 모르다.","rules":[
     {"condition":"Đoán từ dấu hiệu (văn nói)","form":"V + 나 보다, A + (으)ㄴ가 보다; quá khứ: V/A + 았/었나 보다","sample":"자다 → 자나 보다, 바쁘다 → 바쁜가 보다, 끝나다 → 끝났나 보다"},
@@ -53,9 +53,9 @@
     "Dùng -나 보다 cho việc của chính mình: ❌ 저는 지금 배가 고픈가 봐요. → ✅ 저는 지금 배가 고파요.",
     "Dùng dạng của động từ cho tính từ: ❌ 요즘 바쁘는 모양이에요. → ✅ 요즘 바쁜 모양이에요."
    ],"examples":[
-    {"ko":"교실이 조용하네요. 모두 시험을 보나 봐요.","vi":"Lớp học yên tĩnh nhỉ. Hình như mọi người đang thi."},
-    {"ko":"친구가 계속 웃고 있다. 시험을 잘 본 모양이다.","vi":"Bạn tôi cứ cười mãi. Có vẻ bạn ấy thi tốt."},
-    {"ko":"이번 시험에는 새로운 유형이 출제될지도 몰라요.","vi":"Biết đâu kỳ thi này lại ra dạng câu hỏi mới."}
+    {"ko":"교실이 조용하네요. 모두 시험을 보[나 봐요].","vi":"Lớp học yên tĩnh nhỉ. Hình như mọi người đang thi."},
+    {"ko":"친구가 계속 웃고 있다. 시험을 잘 [본 모양이다].","vi":"Bạn tôi cứ cười mãi. Có vẻ bạn ấy thi tốt."},
+    {"ko":"이번 시험에는 새로운 유형이 출제[될지도 몰라요].","vi":"Biết đâu kỳ thi này lại ra dạng câu hỏi mới."}
    ]}
  ],
  "dialogue": {"title":"Một tuần trước kỳ thi","context":"So-young và Kiên cùng chuẩn bị thi năng lực tiếng Hàn. Hai người nói chuyện sau buổi thi thử.","speakers":{"A":{"name":"So-young","nameKo":"소영","gender":"female"},"B":{"name":"Kiên","nameKo":"끼엔","gender":"male"}},"lines":[

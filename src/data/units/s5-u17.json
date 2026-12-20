@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"심리","vi":"tâm lý","roman":"simni","note":"심리 = tâm lý; phát âm [심니].","example":"아이의 심리를 이해하려면 먼저 잘 들어야 한다.","exampleVi":"Muốn hiểu tâm lý trẻ, trước hết phải biết lắng nghe."},
-  {"ko":"심리 상담","vi":"tư vấn tâm lý","roman":"simni sangdam","note":"Cụm hay dùng: 심리 상담을 받다.","example":"요즘은 회사에서 심리 상담을 받을 수 있다.","exampleVi":"Ngày nay có thể được tư vấn tâm lý ngay tại công ty."},
-  {"ko":"압박감","vi":"cảm giác bị áp lực","roman":"apbakgam","note":"압박 = áp bách; phát âm [압빡깜].","example":"빨리 취직해야 한다는 압박감 때문에 잠이 오지 않는다.","exampleVi":"Vì áp lực phải sớm có việc làm mà tôi không ngủ được."},
-  {"ko":"불면증","vi":"chứng mất ngủ","roman":"bulmyeonjeung","note":"불면증 = bất miên chứng; phát âm [불면쯩].","example":"불면증이 심하면 병원에 가 보는 것이 좋다.","exampleVi":"Nếu mất ngủ nặng thì nên đi khám."},
-  {"ko":"만성 피로","vi":"mệt mỏi mạn tính","roman":"manseong piro","note":"만성 = mạn tính; 피로 = sự mệt mỏi.","example":"쉬어도 피곤하다면 만성 피로일 수 있다.","exampleVi":"Nếu nghỉ rồi vẫn mệt thì có thể là mệt mỏi mạn tính."},
-  {"ko":"번아웃 증후군","vi":"hội chứng kiệt sức","roman":"beonaut jeunghugun","note":"Từ tiếng Anh “burnout”; 증후군 = hội chứng.","example":"쉬지 않고 일하다가 번아웃 증후군을 겪는 직장인이 많다.","exampleVi":"Nhiều người đi làm bị hội chứng kiệt sức do làm việc không nghỉ."},
-  {"ko":"완벽주의","vi":"chủ nghĩa hoàn hảo, tính cầu toàn","roman":"wanbyeokjuui","note":"주의 = chủ nghĩa. Người cầu toàn là 완벽주의자.","example":"완벽주의 때문에 일을 시작하지 못하는 사람도 있다.","exampleVi":"Có người vì cầu toàn mà không bắt đầu nổi công việc."},
-  {"ko":"자존감","vi":"lòng tự tôn, sự coi trọng bản thân","roman":"jajongam","note":"자존감 = tự tôn cảm. Cụm: 자존감이 높다/낮다.","example":"칭찬을 자주 들은 아이는 자존감이 높은 편이다.","exampleVi":"Trẻ hay được khen thường biết coi trọng bản thân."},
-  {"ko":"열등감","vi":"mặc cảm tự ti","roman":"yeoldeunggam","note":"열등감 = liệt đẳng cảm; phát âm [열뜽감].","example":"남과 자꾸 비교하면 열등감만 커진다.","exampleVi":"Cứ so sánh với người khác thì chỉ thêm tự ti."},
-  {"ko":"내면","vi":"nội tâm, bên trong","roman":"naemyeon","note":"내면 = nội diện. Trái nghĩa: 외면 (bề ngoài).","example":"일기를 쓰면서 자신의 내면을 들여다보았다.","exampleVi":"Tôi vừa viết nhật ký vừa soi lại nội tâm mình."},
-  {"ko":"무기력하다","vi":"uể oải, không còn sức làm gì","roman":"mugiryeokada","note":"무기력 = vô khí lực; phát âm [무기려카다].","example":"실패가 계속되자 그는 점점 무기력해졌다.","exampleVi":"Thất bại liên tiếp khiến anh ấy ngày càng rệu rã."},
-  {"ko":"예민하다","vi":"nhạy cảm, dễ bị kích động","roman":"yeminhada","example":"잠을 못 자면 사람이 예민해진다.","exampleVi":"Thiếu ngủ thì con người trở nên dễ cáu."},
-  {"ko":"초조하다","vi":"bồn chồn, sốt ruột","roman":"chojohada","example":"면접 결과를 기다리는 동안 무척 초조했다.","exampleVi":"Trong lúc chờ kết quả phỏng vấn tôi vô cùng bồn chồn."},
-  {"ko":"위축되다","vi":"co mình lại, mất tự tin","roman":"wichukdoeda","note":"Phát âm [위축뙤다].","example":"여러 사람 앞에 서면 나도 모르게 위축된다.","exampleVi":"Cứ đứng trước đông người là tôi bất giác co mình lại."},
-  {"ko":"집착하다","vi":"cố chấp, bám lấy không buông","roman":"jipchakada","note":"집착 = chấp trước; phát âm [집차카다]. Dùng: N에 집착하다.","example":"지나간 일에 집착하지 마세요.","exampleVi":"Đừng bám mãi vào chuyện đã qua."},
-  {"ko":"공감하다","vi":"đồng cảm, thấu cảm","roman":"gonggamhada","note":"공감 = cộng cảm. Dùng: N에 공감하다.","example":"친구의 말에 깊이 공감했다.","exampleVi":"Tôi đồng cảm sâu sắc với lời của bạn."},
-  {"ko":"해소하다","vi":"giải tỏa, xóa bỏ","roman":"haesohada","note":"Hay đi với 스트레스, 갈등, 불안.","example":"나는 노래를 부르면서 스트레스를 해소한다.","exampleVi":"Tôi giải tỏa căng thẳng bằng cách hát."},
-  {"ko":"유발하다","vi":"gây ra, khơi ra (bệnh, vấn đề)","roman":"yubalhada","note":"유발 = dụ phát. Thường dùng cho kết quả xấu.","example":"지나친 경쟁은 스트레스를 유발한다.","exampleVi":"Cạnh tranh quá mức gây ra căng thẳng."},
-  {"ko":"감정을 억누르다","vi":"kìm nén cảm xúc","roman":"gamjeongeul eongnureuda","note":"억누르다 đọc là [엉누르다]; bất quy tắc 르: 억눌러요.","example":"감정을 억누르기만 하면 병이 될 수 있다.","exampleVi":"Nếu chỉ biết kìm nén cảm xúc thì có thể sinh bệnh."},
-  {"ko":"마음을 비우다","vi":"buông bỏ, để lòng nhẹ nhõm, không ham muốn","roman":"maeumeul biuda","note":"Nghĩa đen: làm trống lòng mình.","example":"마음을 비우고 시험을 봤더니 결과가 더 좋았다.","exampleVi":"Tôi đi thi với tâm thế thoải mái, kết quả lại tốt hơn."}
+  {"ko":"심리","vi":"tâm lý","roman":"simni","note":"심리 = tâm lý; phát âm [심니].","example":"아이의 [심리]를 이해하려면 먼저 잘 들어야 한다.","exampleVi":"Muốn hiểu tâm lý trẻ, trước hết phải biết lắng nghe."},
+  {"ko":"심리 상담","vi":"tư vấn tâm lý","roman":"simni sangdam","note":"Cụm hay dùng: 심리 상담을 받다.","example":"요즘은 회사에서 [심리 상담]을 받을 수 있다.","exampleVi":"Ngày nay có thể được tư vấn tâm lý ngay tại công ty."},
+  {"ko":"압박감","vi":"cảm giác bị áp lực","roman":"apbakgam","note":"압박 = áp bách; phát âm [압빡깜].","example":"빨리 취직해야 한다는 [압박감] 때문에 잠이 오지 않는다.","exampleVi":"Vì áp lực phải sớm có việc làm mà tôi không ngủ được."},
+  {"ko":"불면증","vi":"chứng mất ngủ","roman":"bulmyeonjeung","note":"불면증 = bất miên chứng; phát âm [불면쯩].","example":"[불면증]이 심하면 병원에 가 보는 것이 좋다.","exampleVi":"Nếu mất ngủ nặng thì nên đi khám."},
+  {"ko":"만성 피로","vi":"mệt mỏi mạn tính","roman":"manseong piro","note":"만성 = mạn tính; 피로 = sự mệt mỏi.","example":"쉬어도 피곤하다면 [만성 피로]일 수 있다.","exampleVi":"Nếu nghỉ rồi vẫn mệt thì có thể là mệt mỏi mạn tính."},
+  {"ko":"번아웃 증후군","vi":"hội chứng kiệt sức","roman":"beonaut jeunghugun","note":"Từ tiếng Anh “burnout”; 증후군 = hội chứng.","example":"쉬지 않고 일하다가 [번아웃 증후군]을 겪는 직장인이 많다.","exampleVi":"Nhiều người đi làm bị hội chứng kiệt sức do làm việc không nghỉ."},
+  {"ko":"완벽주의","vi":"chủ nghĩa hoàn hảo, tính cầu toàn","roman":"wanbyeokjuui","note":"주의 = chủ nghĩa. Người cầu toàn là 완벽주의자.","example":"[완벽주의] 때문에 일을 시작하지 못하는 사람도 있다.","exampleVi":"Có người vì cầu toàn mà không bắt đầu nổi công việc."},
+  {"ko":"자존감","vi":"lòng tự tôn, sự coi trọng bản thân","roman":"jajongam","note":"자존감 = tự tôn cảm. Cụm: 자존감이 높다/낮다.","example":"칭찬을 자주 들은 아이는 [자존감]이 높은 편이다.","exampleVi":"Trẻ hay được khen thường biết coi trọng bản thân."},
+  {"ko":"열등감","vi":"mặc cảm tự ti","roman":"yeoldeunggam","note":"열등감 = liệt đẳng cảm; phát âm [열뜽감].","example":"남과 자꾸 비교하면 [열등감]만 커진다.","exampleVi":"Cứ so sánh với người khác thì chỉ thêm tự ti."},
+  {"ko":"내면","vi":"nội tâm, bên trong","roman":"naemyeon","note":"내면 = nội diện. Trái nghĩa: 외면 (bề ngoài).","example":"일기를 쓰면서 자신의 [내면]을 들여다보았다.","exampleVi":"Tôi vừa viết nhật ký vừa soi lại nội tâm mình."},
+  {"ko":"무기력하다","vi":"uể oải, không còn sức làm gì","roman":"mugiryeokada","note":"무기력 = vô khí lực; phát âm [무기려카다].","example":"실패가 계속되자 그는 점점 [무기력해졌다].","exampleVi":"Thất bại liên tiếp khiến anh ấy ngày càng rệu rã."},
+  {"ko":"예민하다","vi":"nhạy cảm, dễ bị kích động","roman":"yeminhada","example":"잠을 못 자면 사람이 [예민해진다].","exampleVi":"Thiếu ngủ thì con người trở nên dễ cáu."},
+  {"ko":"초조하다","vi":"bồn chồn, sốt ruột","roman":"chojohada","example":"면접 결과를 기다리는 동안 무척 [초조했다].","exampleVi":"Trong lúc chờ kết quả phỏng vấn tôi vô cùng bồn chồn."},
+  {"ko":"위축되다","vi":"co mình lại, mất tự tin","roman":"wichukdoeda","note":"Phát âm [위축뙤다].","example":"여러 사람 앞에 서면 나도 모르게 [위축된다].","exampleVi":"Cứ đứng trước đông người là tôi bất giác co mình lại."},
+  {"ko":"집착하다","vi":"cố chấp, bám lấy không buông","roman":"jipchakada","note":"집착 = chấp trước; phát âm [집차카다]. Dùng: N에 집착하다.","example":"지나간 일에 [집착하지] 마세요.","exampleVi":"Đừng bám mãi vào chuyện đã qua."},
+  {"ko":"공감하다","vi":"đồng cảm, thấu cảm","roman":"gonggamhada","note":"공감 = cộng cảm. Dùng: N에 공감하다.","example":"친구의 말에 깊이 [공감했다].","exampleVi":"Tôi đồng cảm sâu sắc với lời của bạn."},
+  {"ko":"해소하다","vi":"giải tỏa, xóa bỏ","roman":"haesohada","note":"Hay đi với 스트레스, 갈등, 불안.","example":"나는 노래를 부르면서 스트레스를 [해소한다].","exampleVi":"Tôi giải tỏa căng thẳng bằng cách hát."},
+  {"ko":"유발하다","vi":"gây ra, khơi ra (bệnh, vấn đề)","roman":"yubalhada","note":"유발 = dụ phát. Thường dùng cho kết quả xấu.","example":"지나친 경쟁은 스트레스를 [유발한다].","exampleVi":"Cạnh tranh quá mức gây ra căng thẳng."},
+  {"ko":"감정을 억누르다","vi":"kìm nén cảm xúc","roman":"gamjeongeul eongnureuda","note":"억누르다 đọc là [엉누르다]; bất quy tắc 르: 억눌러요.","example":"[감정을 억누르기만] 하면 병이 될 수 있다.","exampleVi":"Nếu chỉ biết kìm nén cảm xúc thì có thể sinh bệnh."},
+  {"ko":"마음을 비우다","vi":"buông bỏ, để lòng nhẹ nhõm, không ham muốn","roman":"maeumeul biuda","note":"Nghĩa đen: làm trống lòng mình.","example":"[마음을 비우고] 시험을 봤더니 결과가 더 좋았다.","exampleVi":"Tôi đi thi với tâm thế thoải mái, kết quả lại tốt hơn."}
  ],
  "grammar": [
   {"pattern":"V/A-(으)ㄹ 지경이다","meaning":"Đến mức sắp..., đến nông nỗi...","explanation":"Diễn tả tình trạng nghiêm trọng đến mức cực hạn; 지경 nghĩa là cảnh huống, nông nỗi. Thường dùng cho việc khó chịu, khổ sở và mang tính cường điệu: 죽을 지경이다, 미칠 지경이다, 쓰러질 지경이다. Trước 지경 luôn là định ngữ -(으)ㄹ; muốn nói quá khứ thì chia ở cuối: -(으)ㄹ 지경이었다. Vế trước thường nêu nguyên nhân bằng -아/어서. So với -(으)ㄹ 정도이다 đã học: 정도 trung tính, dùng được cho cả việc tốt lẫn việc xấu, còn 지경 nặng hơn và nghiêng về nghĩa xấu.","rules":[
@@ -31,9 +31,9 @@
     "Dùng cho mức độ nhẹ: ❌ 조금 피곤할 지경이다. → ✅ 조금 피곤하다.",
     "Dùng cho lời khen bình thường: ❌ 이 음식은 또 먹고 싶을 지경이다. → ✅ 이 음식은 또 먹고 싶을 정도로 맛있다."
    ],"examples":[
-    {"ko":"일이 너무 많아서 쓰러질 지경이다.","vi":"Việc nhiều đến mức tôi sắp ngã quỵ."},
-    {"ko":"옆집 소음 때문에 미칠 지경이에요.","vi":"Tôi sắp phát điên vì tiếng ồn nhà bên."},
-    {"ko":"그때는 회사에 가기가 두려울 지경이었다.","vi":"Hồi đó tôi đến mức sợ cả việc đi làm."}
+    {"ko":"일이 너무 많아서 쓰러[질 지경이다].","vi":"Việc nhiều đến mức tôi sắp ngã quỵ."},
+    {"ko":"옆집 소음 때문에 미[칠 지경이에요].","vi":"Tôi sắp phát điên vì tiếng ồn nhà bên."},
+    {"ko":"그때는 회사에 가기가 두려[울 지경이었다].","vi":"Hồi đó tôi đến mức sợ cả việc đi làm."}
    ]},
   {"pattern":"V-고 보니","meaning":"Làm xong rồi mới nhận ra...","explanation":"Diễn tả sau khi làm xong một việc, người nói mới phát hiện ra một sự thật mà trước đó không biết hoặc hiểu sai. Chỉ đi với động từ, không gắn -았/었- trước -고. Vế sau là điều phát hiện, thường ở quá khứ hoặc hiện tại; không dùng mệnh lệnh, rủ rê hay kế hoạch. Khác với -다(가) 보니까 (làm đi làm lại, kéo dài rồi dần nhận ra), -고 보니 nhấn vào thời điểm việc đã xong. Cụm cố định rất hay gặp: 알고 보니 (hóa ra), 듣고 보니 (nghe ra thì), 그러고 보니 (nghĩ lại thì).","rules":[
     {"condition":"Mọi động từ","form":"V + 고 보니","sample":"타다 → 타고 보니, 읽다 → 읽고 보니"},
@@ -43,9 +43,9 @@
     "Vế sau là mệnh lệnh: ❌ 책을 읽고 보니 친구에게 빌려주세요. → ✅ 책을 읽고 나서 친구에게 빌려주세요.",
     "Vế sau không phải điều mới phát hiện: ❌ 밥을 먹고 보니 이를 닦았다. → ✅ 밥을 먹고 나서 이를 닦았다."
    ],"examples":[
-    {"ko":"버스를 타고 보니 지갑이 없었다.","vi":"Lên xe buýt rồi tôi mới biết là không có ví."},
-    {"ko":"알고 보니 그 사람도 같은 고민을 하고 있었다.","vi":"Hóa ra người ấy cũng đang có cùng nỗi trăn trở."},
-    {"ko":"설명을 듣고 보니 제가 오해한 것 같네요.","vi":"Nghe giải thích xong tôi mới thấy hình như mình đã hiểu lầm."}
+    {"ko":"버스를 타[고 보니] 지갑이 없었다.","vi":"Lên xe buýt rồi tôi mới biết là không có ví."},
+    {"ko":"알[고 보니] 그 사람도 같은 고민을 하고 있었다.","vi":"Hóa ra người ấy cũng đang có cùng nỗi trăn trở."},
+    {"ko":"설명을 듣[고 보니] 제가 오해한 것 같네요.","vi":"Nghe giải thích xong tôi mới thấy hình như mình đã hiểu lầm."}
    ]},
   {"pattern":"V/A-(으)ㄹ 게 뻔하다","meaning":"Chắc chắn là sẽ..., thế nào cũng...","explanation":"Người nói đoán gần như chắc chắn dựa trên kinh nghiệm hay tình hình đã thấy; điều được đoán thường là kết quả không hay. Đây là phán đoán chủ quan, hay dùng khi nói; khi viết dùng dạng đầy đủ -(으)ㄹ 것이 뻔하다. Đoán về việc đã xảy ra thì dùng -았/었을 게 뻔하다. Hay nối tiếp bằng -(으)ㄹ 게 뻔하니까, -(으)ㄹ 게 뻔한데. Cần phân biệt với -(으)ㄹ 뻔하다 (suýt nữa thì) đã học: chỉ thiếu 게 là nghĩa khác hẳn. Với dự báo khách quan trong tin tức, dùng -(으)ㄹ 전망이다.","rules":[
     {"condition":"Không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 게 뻔하다","sample":"실패하다 → 실패할 게 뻔하다, 졸다 → 졸 게 뻔하다"},
@@ -56,9 +56,9 @@
     "Nhầm với -(으)ㄹ 뻔하다: ❌ 지금 출발하면 늦을 뻔해요. → ✅ 지금 출발하면 늦을 게 뻔해요.",
     "Dùng để chúc, động viên: ❌ 꼭 합격할 게 뻔해요. 힘내세요! → ✅ 꼭 합격할 거예요. 힘내세요!"
    ],"examples":[
-    {"ko":"지금 말하면 화를 낼 게 뻔하다.","vi":"Giờ mà nói thì thế nào người ấy cũng nổi giận."},
-    {"ko":"주말이라서 길이 막힐 게 뻔하니까 지하철을 탑시다.","vi":"Cuối tuần nên chắc chắn sẽ tắc đường, ta đi tàu điện ngầm đi."},
-    {"ko":"연락이 없는 걸 보니 약속을 잊어버렸을 게 뻔해요.","vi":"Không thấy liên lạc gì, chắc chắn là quên hẹn rồi."}
+    {"ko":"지금 말하면 화를 [낼 게 뻔하다].","vi":"Giờ mà nói thì thế nào người ấy cũng nổi giận."},
+    {"ko":"주말이라서 길이 막[힐 게 뻔하니까] 지하철을 탑시다.","vi":"Cuối tuần nên chắc chắn sẽ tắc đường, ta đi tàu điện ngầm đi."},
+    {"ko":"연락이 없는 걸 보니 약속을 잊어버[렸을 게 뻔해요].","vi":"Không thấy liên lạc gì, chắc chắn là quên hẹn rồi."}
    ]}
  ],
  "dialogue": {"title":"Buổi tư vấn đầu tiên","context":"Huy, nhân viên một công ty ở Seoul, lần đầu đến gặp chuyên viên tư vấn tâm lý Seo-yeon.","speakers":{"A":{"name":"Chuyên viên Seo-yeon","nameKo":"서연","gender":"female"},"B":{"name":"Huy","nameKo":"후이","gender":"male"}},"lines":[

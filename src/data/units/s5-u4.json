@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"기부하다","vi":"quyên tặng, hiến tặng","roman":"gibuhada","note":"Hán Việt: ký phụ. 기부금: tiền quyên góp.","example":"그는 해마다 월급의 일부를 기부한다.","exampleVi":"Hằng năm anh ấy quyên tặng một phần lương."},
-  {"ko":"후원하다","vi":"bảo trợ, tài trợ","roman":"huwonhada","note":"Hán Việt: hậu viện.","example":"우리 회사는 어린이 병원을 후원하고 있다.","exampleVi":"Công ty chúng tôi đang tài trợ cho một bệnh viện nhi."},
-  {"ko":"재능 기부","vi":"đóng góp bằng tài năng, chuyên môn","roman":"jaeneung gibu","note":"재능: tài năng.","example":"사진작가가 재능 기부로 어르신들의 사진을 찍어 드렸다.","exampleVi":"Một nhiếp ảnh gia đã góp tay nghề chụp ảnh cho các cụ già."},
-  {"ko":"소외 계층","vi":"nhóm người bị gạt ra bên lề xã hội","roman":"sooe gyecheung","note":"소외: sơ ngoại (xa lánh, bỏ quên); 계층: giai tầng.","example":"소외 계층을 위한 무료 공연이 열렸다.","exampleVi":"Một buổi biểu diễn miễn phí dành cho nhóm người yếu thế đã được tổ chức."},
-  {"ko":"독거노인","vi":"người già sống một mình","roman":"dokgeonoin","note":"Hán Việt: độc cư lão nhân. Đọc là [독꺼노인].","example":"봉사자들은 매주 독거노인을 찾아뵙는다.","exampleVi":"Các tình nguyện viên đến thăm người già sống một mình mỗi tuần."},
-  {"ko":"장애인","vi":"người khuyết tật","roman":"jangaein","note":"장애: chướng ngại.","example":"이 건물은 장애인도 편하게 이용할 수 있다.","exampleVi":"Người khuyết tật cũng có thể sử dụng tòa nhà này thuận tiện."},
-  {"ko":"보육원","vi":"trại trẻ mồ côi, nhà nuôi dưỡng trẻ","roman":"boyugwon","note":"Hán Việt: bảo dục viện. Đọc là [보유권]. Nay dùng thay cho 고아원 (cô nhi viện).","example":"대학생들이 보육원에서 아이들의 공부를 도와준다.","exampleVi":"Các sinh viên giúp trẻ ở trại trẻ mồ côi học bài."},
-  {"ko":"무료 급식소","vi":"bếp ăn từ thiện","roman":"muryo geupsikso","note":"급식: cấp thực; 소: sở. Đọc là [급씩쏘].","example":"무료 급식소에서는 매일 점심을 나누어 준다.","exampleVi":"Bếp ăn từ thiện phát bữa trưa mỗi ngày."},
-  {"ko":"헌혈하다","vi":"hiến máu","roman":"heonhyeolhada","note":"Hán Việt: hiến huyết.","example":"나는 일 년에 두 번 헌혈한다.","exampleVi":"Tôi hiến máu hai lần một năm."},
-  {"ko":"모금 운동","vi":"cuộc vận động quyên góp tiền","roman":"mogeum undong","note":"모금: mộ kim.","example":"학생회가 아픈 친구를 위해 모금 운동을 벌였다.","exampleVi":"Hội sinh viên đã phát động quyên góp cho người bạn bị ốm."},
-  {"ko":"구호 물품","vi":"hàng cứu trợ","roman":"guho mulpum","note":"구호: cứu hộ; 물품: vật phẩm.","example":"홍수 지역에 구호 물품을 보냈다.","exampleVi":"Chúng tôi đã gửi hàng cứu trợ đến vùng lũ."},
-  {"ko":"이재민","vi":"nạn nhân thiên tai","roman":"ijaemin","note":"Hán Việt: li tai dân. Chỉ người mất nhà, chịu thiệt hại vì thiên tai.","example":"이재민들은 학교 체육관에서 지내고 있다.","exampleVi":"Các nạn nhân thiên tai đang ở tạm trong nhà thể chất của trường."},
-  {"ko":"보람을 느끼다","vi":"cảm thấy việc mình làm có ý nghĩa","roman":"borameul neukkida","note":"보람: thành quả đáng công. Cũng nói 보람이 있다.","example":"아이들이 웃는 모습을 볼 때 보람을 느낀다.","exampleVi":"Khi thấy bọn trẻ cười, tôi cảm thấy việc mình làm có ý nghĩa."},
-  {"ko":"손길을 내밀다","vi":"chìa tay giúp đỡ","roman":"songireul naemilda","note":"Đọc là [손끼를]. Nghĩa bóng: chủ động giúp người khác, thường nói 도움의 손길을 내밀다.","example":"어려운 이웃에게 먼저 도움의 손길을 내밀었다.","exampleVi":"Anh ấy đã chủ động chìa tay giúp người hàng xóm khó khăn."},
-  {"ko":"자발적","vi":"tự nguyện, tự phát","roman":"jabaljeok","note":"Hán Việt: tự phát đích. Đọc là [자발쩍]. Dùng: 자발적인 참여, 자발적으로 돕다.","example":"주민들이 자발적으로 공원을 청소했다.","exampleVi":"Cư dân đã tự nguyện dọn dẹp công viên."},
-  {"ko":"헌신하다","vi":"cống hiến, hiến thân","roman":"heonsinhada","note":"Hán Việt: hiến thân. Thường dùng: N에 헌신하다.","example":"그 의사는 평생 의료 봉사에 헌신했다.","exampleVi":"Vị bác sĩ ấy cống hiến cả đời cho hoạt động y tế tình nguyện."},
-  {"ko":"더불어 살다","vi":"chung sống, cùng nhau sống","roman":"deobureo salda","example":"더불어 사는 사회를 만들기 위해 노력해야 한다.","exampleVi":"Chúng ta phải nỗ lực để xây dựng xã hội cùng chung sống."},
-  {"ko":"사각지대","vi":"điểm mù, vùng bị bỏ sót","roman":"sagakjidae","note":"Đọc là [사각찌대]. 복지 사각지대: người cần trợ giúp mà chính sách không với tới.","example":"아직도 복지의 사각지대에 있는 사람이 많다.","exampleVi":"Vẫn còn nhiều người nằm trong vùng bị phúc lợi bỏ sót."},
-  {"ko":"십시일반","vi":"góp gió thành bão, mỗi người một chút","roman":"sipsiilban","note":"Thành ngữ chữ Hán: mười thìa cơm gộp lại thành một bát. Đọc là [십씨일반].","example":"직원들이 십시일반으로 돈을 모았다.","exampleVi":"Nhân viên mỗi người góp một chút để gom tiền."},
-  {"ko":"온정","vi":"tình cảm ấm áp, lòng nhân ái","roman":"onjeong","note":"Hán Việt: ôn tình. 온정의 손길: bàn tay nhân ái.","example":"전국에서 온정의 손길이 이어지고 있다.","exampleVi":"Những bàn tay nhân ái khắp cả nước đang nối tiếp nhau."}
+  {"ko":"기부하다","vi":"quyên tặng, hiến tặng","roman":"gibuhada","note":"Hán Việt: ký phụ. 기부금: tiền quyên góp.","example":"그는 해마다 월급의 일부를 [기부한다].","exampleVi":"Hằng năm anh ấy quyên tặng một phần lương."},
+  {"ko":"후원하다","vi":"bảo trợ, tài trợ","roman":"huwonhada","note":"Hán Việt: hậu viện.","example":"우리 회사는 어린이 병원을 [후원하고] 있다.","exampleVi":"Công ty chúng tôi đang tài trợ cho một bệnh viện nhi."},
+  {"ko":"재능 기부","vi":"đóng góp bằng tài năng, chuyên môn","roman":"jaeneung gibu","note":"재능: tài năng.","example":"사진작가가 [재능 기부]로 어르신들의 사진을 찍어 드렸다.","exampleVi":"Một nhiếp ảnh gia đã góp tay nghề chụp ảnh cho các cụ già."},
+  {"ko":"소외 계층","vi":"nhóm người bị gạt ra bên lề xã hội","roman":"sooe gyecheung","note":"소외: sơ ngoại (xa lánh, bỏ quên); 계층: giai tầng.","example":"[소외 계층]을 위한 무료 공연이 열렸다.","exampleVi":"Một buổi biểu diễn miễn phí dành cho nhóm người yếu thế đã được tổ chức."},
+  {"ko":"독거노인","vi":"người già sống một mình","roman":"dokgeonoin","note":"Hán Việt: độc cư lão nhân. Đọc là [독꺼노인].","example":"봉사자들은 매주 [독거노인]을 찾아뵙는다.","exampleVi":"Các tình nguyện viên đến thăm người già sống một mình mỗi tuần."},
+  {"ko":"장애인","vi":"người khuyết tật","roman":"jangaein","note":"장애: chướng ngại.","example":"이 건물은 [장애인]도 편하게 이용할 수 있다.","exampleVi":"Người khuyết tật cũng có thể sử dụng tòa nhà này thuận tiện."},
+  {"ko":"보육원","vi":"trại trẻ mồ côi, nhà nuôi dưỡng trẻ","roman":"boyugwon","note":"Hán Việt: bảo dục viện. Đọc là [보유권]. Nay dùng thay cho 고아원 (cô nhi viện).","example":"대학생들이 [보육원]에서 아이들의 공부를 도와준다.","exampleVi":"Các sinh viên giúp trẻ ở trại trẻ mồ côi học bài."},
+  {"ko":"무료 급식소","vi":"bếp ăn từ thiện","roman":"muryo geupsikso","note":"급식: cấp thực; 소: sở. Đọc là [급씩쏘].","example":"[무료 급식소]에서는 매일 점심을 나누어 준다.","exampleVi":"Bếp ăn từ thiện phát bữa trưa mỗi ngày."},
+  {"ko":"헌혈하다","vi":"hiến máu","roman":"heonhyeolhada","note":"Hán Việt: hiến huyết.","example":"나는 일 년에 두 번 [헌혈한다].","exampleVi":"Tôi hiến máu hai lần một năm."},
+  {"ko":"모금 운동","vi":"cuộc vận động quyên góp tiền","roman":"mogeum undong","note":"모금: mộ kim.","example":"학생회가 아픈 친구를 위해 [모금 운동]을 벌였다.","exampleVi":"Hội sinh viên đã phát động quyên góp cho người bạn bị ốm."},
+  {"ko":"구호 물품","vi":"hàng cứu trợ","roman":"guho mulpum","note":"구호: cứu hộ; 물품: vật phẩm.","example":"홍수 지역에 [구호 물품]을 보냈다.","exampleVi":"Chúng tôi đã gửi hàng cứu trợ đến vùng lũ."},
+  {"ko":"이재민","vi":"nạn nhân thiên tai","roman":"ijaemin","note":"Hán Việt: li tai dân. Chỉ người mất nhà, chịu thiệt hại vì thiên tai.","example":"[이재민]들은 학교 체육관에서 지내고 있다.","exampleVi":"Các nạn nhân thiên tai đang ở tạm trong nhà thể chất của trường."},
+  {"ko":"보람을 느끼다","vi":"cảm thấy việc mình làm có ý nghĩa","roman":"borameul neukkida","note":"보람: thành quả đáng công. Cũng nói 보람이 있다.","example":"아이들이 웃는 모습을 볼 때 [보람을 느낀다].","exampleVi":"Khi thấy bọn trẻ cười, tôi cảm thấy việc mình làm có ý nghĩa."},
+  {"ko":"손길을 내밀다","vi":"chìa tay giúp đỡ","roman":"songireul naemilda","note":"Đọc là [손끼를]. Nghĩa bóng: chủ động giúp người khác, thường nói 도움의 손길을 내밀다.","example":"어려운 이웃에게 먼저 도움의 [손길을 내밀었다].","exampleVi":"Anh ấy đã chủ động chìa tay giúp người hàng xóm khó khăn."},
+  {"ko":"자발적","vi":"tự nguyện, tự phát","roman":"jabaljeok","note":"Hán Việt: tự phát đích. Đọc là [자발쩍]. Dùng: 자발적인 참여, 자발적으로 돕다.","example":"주민들이 [자발적]으로 공원을 청소했다.","exampleVi":"Cư dân đã tự nguyện dọn dẹp công viên."},
+  {"ko":"헌신하다","vi":"cống hiến, hiến thân","roman":"heonsinhada","note":"Hán Việt: hiến thân. Thường dùng: N에 헌신하다.","example":"그 의사는 평생 의료 봉사에 [헌신했다].","exampleVi":"Vị bác sĩ ấy cống hiến cả đời cho hoạt động y tế tình nguyện."},
+  {"ko":"더불어 살다","vi":"chung sống, cùng nhau sống","roman":"deobureo salda","example":"[더불어 사는] 사회를 만들기 위해 노력해야 한다.","exampleVi":"Chúng ta phải nỗ lực để xây dựng xã hội cùng chung sống."},
+  {"ko":"사각지대","vi":"điểm mù, vùng bị bỏ sót","roman":"sagakjidae","note":"Đọc là [사각찌대]. 복지 사각지대: người cần trợ giúp mà chính sách không với tới.","example":"아직도 복지의 [사각지대]에 있는 사람이 많다.","exampleVi":"Vẫn còn nhiều người nằm trong vùng bị phúc lợi bỏ sót."},
+  {"ko":"십시일반","vi":"góp gió thành bão, mỗi người một chút","roman":"sipsiilban","note":"Thành ngữ chữ Hán: mười thìa cơm gộp lại thành một bát. Đọc là [십씨일반].","example":"직원들이 [십시일반]으로 돈을 모았다.","exampleVi":"Nhân viên mỗi người góp một chút để gom tiền."},
+  {"ko":"온정","vi":"tình cảm ấm áp, lòng nhân ái","roman":"onjeong","note":"Hán Việt: ôn tình. 온정의 손길: bàn tay nhân ái.","example":"전국에서 [온정]의 손길이 이어지고 있다.","exampleVi":"Những bàn tay nhân ái khắp cả nước đang nối tiếp nhau."}
  ],
  "grammar": [
   {"pattern":"V-아/어다가","meaning":"Lấy (mua, làm...) ở chỗ này rồi đem sang chỗ khác để...","explanation":"Chỉ việc tạo ra hay có được một vật ở một nơi, rồi mang chính vật đó sang nơi khác để làm việc ở vế sau. Động từ trước phải là ngoại động từ có tân ngữ: 사다, 빌리다, 만들다, 가지다, 찾다, 얻다, 굽다. Hai vế cùng chủ ngữ và cùng một vật. Không thêm -았/었- vào trước, thì đặt ở vế sau; vế sau dùng được mệnh lệnh, đề nghị. 가 có thể lược: 사다 드리다. Phân biệt với -아/어서 (không nhấn việc đổi nơi) và với -다가 đã học ở Trung cấp 3 (đang làm thì dừng hoặc chuyển sang việc khác): 사다가 có hình thức giống nhau nhưng 빌려다가 khác hẳn 빌리다가.","rules":[
@@ -31,9 +31,9 @@
    "Chia quá khứ ở vế trước: ❌ 빵을 구웠다가 이웃에게 나누어 주었다. → ✅ 빵을 구워다가 이웃에게 나누어 주었다.",
    "Dùng với động từ không có tân ngữ: ❌ 학교에 가다가 공부했다. → ✅ 학교에 가서 공부했다."
   ],"examples":[
-   {"ko":"반찬을 만들어다가 혼자 사시는 할머니께 드렸다.","vi":"Tôi làm món ăn kèm rồi đem biếu bà cụ sống một mình."},
-   {"ko":"약국에서 약 좀 사다 주세요.","vi":"Làm ơn mua giúp tôi ít thuốc ở hiệu thuốc mang về."},
-   {"ko":"창고에서 구호 물품을 가져다가 이재민에게 나누어 줍시다.","vi":"Chúng ta hãy lấy hàng cứu trợ trong kho đem phát cho nạn nhân thiên tai."}
+   {"ko":"반찬을 만들[어다가] 혼자 사시는 할머니께 드렸다.","vi":"Tôi làm món ăn kèm rồi đem biếu bà cụ sống một mình."},
+   {"ko":"약국에서 약 좀 [사다] 주세요.","vi":"Làm ơn mua giúp tôi ít thuốc ở hiệu thuốc mang về."},
+   {"ko":"창고에서 구호 물품을 가[져다가] 이재민에게 나누어 줍시다.","vi":"Chúng ta hãy lấy hàng cứu trợ trong kho đem phát cho nạn nhân thiên tai."}
   ]},
   {"pattern":"V-았/었더니","meaning":"Tôi đã làm... thì (kết quả, phản ứng, phát hiện)","explanation":"Bạn đã gặp mẫu này ở Trung cấp 3; bài này làm rõ các điều kiện dùng. Người nói nhớ lại việc chính mình đã làm, rồi kể điều xảy ra hoặc nhận ra sau đó. Vế sau có ba loại: kết quả của hành động, phản ứng của người khác, hoặc phát hiện mới. Chủ ngữ vế trước thường là người nói (나/저/우리); chủ ngữ vế sau thường là người, vật khác hoặc cơ thể, cảm giác của mình. Vế sau không thể là hành động có chủ ý của người nói, cũng không dùng mệnh lệnh, đề nghị hay tương lai. Chỉ đi với động từ. Khác -(으)니까 nêu lý do lập luận, -았/었더니 luôn kể lại trải nghiệm đã qua.","rules":[
    {"condition":"Thân có nguyên âm ㅏ, ㅗ","form":"V + 았더니","sample":"가다 → 갔더니, 돕다 → 도왔더니"},
@@ -44,9 +44,9 @@
    "Vế sau là mệnh lệnh, đề nghị: ❌ 연락했더니 기다리세요. → ✅ 연락했으니까 기다리세요.",
    "Vế sau ở tương lai: ❌ 부탁했더니 도와줄 거예요. → ✅ 부탁했더니 도와주겠다고 했어요."
   ],"examples":[
-   {"ko":"오랜만에 봉사 활동을 했더니 온몸이 아프다.","vi":"Lâu rồi mới làm tình nguyện nên toàn thân tôi đau nhức."},
-   {"ko":"아이들에게 책을 읽어 주었더니 아주 좋아했다.","vi":"Tôi đọc sách cho bọn trẻ nghe thì chúng rất thích."},
-   {"ko":"보육원에 갔더니 벌써 다른 봉사자들이 와 있었다.","vi":"Tôi đến trại trẻ thì thấy các tình nguyện viên khác đã có mặt."}
+   {"ko":"오랜만에 봉사 활동을 [했더니] 온몸이 아프다.","vi":"Lâu rồi mới làm tình nguyện nên toàn thân tôi đau nhức."},
+   {"ko":"아이들에게 책을 읽어 주[었더니] 아주 좋아했다.","vi":"Tôi đọc sách cho bọn trẻ nghe thì chúng rất thích."},
+   {"ko":"보육원에 [갔더니] 벌써 다른 봉사자들이 와 있었다.","vi":"Tôi đến trại trẻ thì thấy các tình nguyện viên khác đã có mặt."}
   ]},
   {"pattern":"V-자면","meaning":"Nếu muốn..., để mà... thì","explanation":"Gắn với động từ, nêu một ý định hay mục tiêu rồi nói điều cần có để đạt được nó. Vế sau thường là -아/어야 하다, 필요하다, 들다 (tốn) hoặc một nhận định về khó khăn. Nghĩa gần với -(으)려면 (đã học), nhưng -자면 có sắc thái giả định “nếu đặt ra chuyện làm việc đó”, hay gặp khi bàn luận. Không thêm -았/었- trước -자면 và không dùng với tính từ. Vế sau thường không phải việc đã xảy ra. Ngoài ra có loạt cụm cố định để dẫn lời: 말하자면 (nói cách khác), 예를 들자면 (lấy ví dụ), 솔직히 말하자면 (nói thật ra).","rules":[
    {"condition":"Động từ (có hay không có patchim)","form":"V + 자면","sample":"돕다 → 돕자면, 만들다 → 만들자면, 시작하다 → 시작하자면"},
@@ -56,9 +56,9 @@
    "Vế sau là việc đã xong: ❌ 집을 짓자면 돈이 많이 들었다. → ✅ 집을 짓자면 돈이 많이 든다.",
    "Thêm quá khứ: ❌ 도왔자면 → ✅ 돕자면."
   ],"examples":[
-   {"ko":"이 일을 제대로 하자면 봉사자가 더 필요하다.","vi":"Muốn làm việc này cho ra trò thì cần thêm tình nguyện viên."},
-   {"ko":"더불어 살자면 서로 조금씩 양보해야 한다.","vi":"Muốn chung sống thì mỗi người phải nhường nhịn một chút."},
-   {"ko":"솔직히 말하자면 처음에는 봉사에 관심이 없었어요.","vi":"Nói thật thì lúc đầu tôi không quan tâm đến việc tình nguyện."}
+   {"ko":"이 일을 제대로 하[자면] 봉사자가 더 필요하다.","vi":"Muốn làm việc này cho ra trò thì cần thêm tình nguyện viên."},
+   {"ko":"더불어 살[자면] 서로 조금씩 양보해야 한다.","vi":"Muốn chung sống thì mỗi người phải nhường nhịn một chút."},
+   {"ko":"솔직히 말하[자면] 처음에는 봉사에 관심이 없었어요.","vi":"Nói thật thì lúc đầu tôi không quan tâm đến việc tình nguyện."}
   ]}
  ],
  "dialogue": {"title":"Họp nhóm tình nguyện","context":"Tại văn phòng một tổ chức tình nguyện, Ha-eun (điều phối viên) và Hoàng (tình nguyện viên người Việt) bàn kế hoạch cho mùa đông.","speakers":{"A":{"name":"Ha-eun","nameKo":"하은","gender":"female"},"B":{"name":"Hoàng","nameKo":"호앙","gender":"male"}},"lines":[

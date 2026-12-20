@@ -31,8 +31,6 @@ export function partsOf(lines: DialogueLine[]): Part[][] {
   );
 }
 
-export const spokenText = (ko: string) => ko.replace(/[[\]]/g, '');
-
 const bare = (s = '') =>
   s
     .normalize('NFC')

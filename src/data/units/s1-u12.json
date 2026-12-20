@@ -1,21 +1,21 @@
 {
  "vocab": [
-  {"ko":"전화","vi":"điện thoại; cuộc gọi","roman":"jeonhwa","note":"Gốc Hán: 電話 (điện thoại). 전화하다 = gọi điện.","example":"어제 전화가 왔어요.","exampleVi":"Hôm qua có điện thoại gọi đến."},
-  {"ko":"전화번호","vi":"số điện thoại","roman":"jeonhwabeonho","note":"Số 0 đọc là 공: 010 = 공일공.","example":"전화번호가 뭐예요?","exampleVi":"Số điện thoại của bạn là gì?"},
-  {"ko":"여보세요","vi":"a lô","roman":"yeoboseyo","note":"Dùng khi nghe hoặc gọi điện thoại.","example":"여보세요? 저 란이에요.","exampleVi":"A lô? Mình là Lan đây."},
-  {"ko":"걸다","vi":"gọi (điện thoại)","roman":"geolda","note":"전화를 걸다 = gọi điện. Dạng 어요: 걸어요 [거러요].","example":"친구한테 전화를 걸었어요.","exampleVi":"Tôi đã gọi điện cho bạn."},
-  {"ko":"받다","vi":"nhận; nghe (điện thoại)","roman":"batda","note":"[받따]. 전화를 받다 = nghe máy.","example":"민수 씨가 전화를 안 받아요.","exampleVi":"Minsu không nghe máy."},
-  {"ko":"끊다","vi":"cúp (máy); cắt đứt","roman":"kkeunta","note":"[끈타]. Dạng 어요: 끊어요 [끄너요] – ㅎ câm.","example":"친구가 전화를 끊었어요.","exampleVi":"Bạn tôi đã cúp máy."},
-  {"ko":"통화하다","vi":"nói chuyện điện thoại","roman":"tonghwahada","note":"Gốc Hán: 通話 (thông thoại). Đi với 하고: 친구하고 통화하다.","example":"어제 언니하고 통화했어요.","exampleVi":"Hôm qua tôi đã nói chuyện điện thoại với chị gái."},
-  {"ko":"문자","vi":"tin nhắn (SMS)","roman":"munja","note":"[문짜] – đọc căng. Nói đầy đủ: 문자 메시지.","example":"문자를 봤어요?","exampleVi":"Bạn đã xem tin nhắn chưa?"},
-  {"ko":"보내다","vi":"gửi","roman":"bonaeda","note":"Dạng 어요: 보내요.","example":"친구한테 사진을 보냈어요.","exampleVi":"Tôi đã gửi ảnh cho bạn."},
-  {"ko":"말하다","vi":"nói","roman":"malhada","note":"Kính ngữ: 말씀하시다. 말씀하세요 = xin cứ nói ạ.","example":"동생한테 말했어요.","exampleVi":"Tôi đã nói với em tôi."},
-  {"ko":"알다","vi":"biết","roman":"alda","note":"Dạng 아요: 알아요 [아라요].","example":"민수 씨 전화번호를 알아요.","exampleVi":"Tôi biết số điện thoại của Minsu."},
-  {"ko":"모르다","vi":"không biết","roman":"moreuda","note":"Trái nghĩa với 알다, không nói 안 알다. Dạng 아요: 몰라요.","example":"저는 전화번호를 몰라요.","exampleVi":"Tôi không biết số điện thoại."},
-  {"ko":"괜찮다","vi":"ổn, không sao, được","roman":"gwaenchanta","note":"[괜찬타]. Dạng 아요: 괜찮아요 [괜차나요] – ㅎ câm.","example":"지금 통화 괜찮아요?","exampleVi":"Bây giờ nói chuyện điện thoại được không?"},
-  {"ko":"이따가","vi":"lát nữa (trong hôm nay)","roman":"ittaga","note":"Chỉ việc trong cùng ngày.","example":"이따가 전화할 거예요.","exampleVi":"Lát nữa tôi sẽ gọi."},
-  {"ko":"다시","vi":"lại, một lần nữa","roman":"dasi","example":"다시 말하세요.","exampleVi":"Hãy nói lại đi."},
-  {"ko":"드리다","vi":"biếu, tặng (người bề trên)","roman":"deurida","note":"Dạng khiêm nhường của 주다. Đi với 께: 어머니께 드리다. 생신 trong câu mẫu là kính ngữ của 생일.","example":"할머니께 생신 선물을 드렸어요.","exampleVi":"Tôi đã biếu bà quà sinh nhật."}
+  {"ko":"전화","vi":"điện thoại; cuộc gọi","roman":"jeonhwa","note":"Gốc Hán: 電話 (điện thoại). 전화하다 = gọi điện.","example":"어제 [전화]가 왔어요.","exampleVi":"Hôm qua có điện thoại gọi đến."},
+  {"ko":"전화번호","vi":"số điện thoại","roman":"jeonhwabeonho","note":"Số 0 đọc là 공: 010 = 공일공.","example":"[전화번호]가 뭐예요?","exampleVi":"Số điện thoại của bạn là gì?"},
+  {"ko":"여보세요","vi":"a lô","roman":"yeoboseyo","note":"Dùng khi nghe hoặc gọi điện thoại.","example":"[여보세요]? 저 란이에요.","exampleVi":"A lô? Mình là Lan đây."},
+  {"ko":"걸다","vi":"gọi (điện thoại)","roman":"geolda","note":"전화를 걸다 = gọi điện. Dạng 어요: 걸어요 [거러요].","example":"친구한테 전화를 [걸었어요].","exampleVi":"Tôi đã gọi điện cho bạn."},
+  {"ko":"받다","vi":"nhận; nghe (điện thoại)","roman":"batda","note":"[받따]. 전화를 받다 = nghe máy.","example":"민수 씨가 전화를 안 [받아요].","exampleVi":"Minsu không nghe máy."},
+  {"ko":"끊다","vi":"cúp (máy); cắt đứt","roman":"kkeunta","note":"[끈타]. Dạng 어요: 끊어요 [끄너요] – ㅎ câm.","example":"친구가 전화를 [끊었어요].","exampleVi":"Bạn tôi đã cúp máy."},
+  {"ko":"통화하다","vi":"nói chuyện điện thoại","roman":"tonghwahada","note":"Gốc Hán: 通話 (thông thoại). Đi với 하고: 친구하고 통화하다.","example":"어제 언니하고 [통화했어요].","exampleVi":"Hôm qua tôi đã nói chuyện điện thoại với chị gái."},
+  {"ko":"문자","vi":"tin nhắn (SMS)","roman":"munja","note":"[문짜] – đọc căng. Nói đầy đủ: 문자 메시지.","example":"[문자]를 봤어요?","exampleVi":"Bạn đã xem tin nhắn chưa?"},
+  {"ko":"보내다","vi":"gửi","roman":"bonaeda","note":"Dạng 어요: 보내요.","example":"친구한테 사진을 [보냈어요].","exampleVi":"Tôi đã gửi ảnh cho bạn."},
+  {"ko":"말하다","vi":"nói","roman":"malhada","note":"Kính ngữ: 말씀하시다. 말씀하세요 = xin cứ nói ạ.","example":"동생한테 [말했어요].","exampleVi":"Tôi đã nói với em tôi."},
+  {"ko":"알다","vi":"biết","roman":"alda","note":"Dạng 아요: 알아요 [아라요].","example":"민수 씨 전화번호를 [알아요].","exampleVi":"Tôi biết số điện thoại của Minsu."},
+  {"ko":"모르다","vi":"không biết","roman":"moreuda","note":"Trái nghĩa với 알다, không nói 안 알다. Dạng 아요: 몰라요.","example":"저는 전화번호를 [몰라요].","exampleVi":"Tôi không biết số điện thoại."},
+  {"ko":"괜찮다","vi":"ổn, không sao, được","roman":"gwaenchanta","note":"[괜찬타]. Dạng 아요: 괜찮아요 [괜차나요] – ㅎ câm.","example":"지금 통화 [괜찮아요]?","exampleVi":"Bây giờ nói chuyện điện thoại được không?"},
+  {"ko":"이따가","vi":"lát nữa (trong hôm nay)","roman":"ittaga","note":"Chỉ việc trong cùng ngày.","example":"[이따가] 전화할 거예요.","exampleVi":"Lát nữa tôi sẽ gọi."},
+  {"ko":"다시","vi":"lại, một lần nữa","roman":"dasi","example":"[다시] 말하세요.","exampleVi":"Hãy nói lại đi."},
+  {"ko":"드리다","vi":"biếu, tặng (người bề trên)","roman":"deurida","note":"Dạng khiêm nhường của 주다. Đi với 께: 어머니께 드리다. 생신 trong câu mẫu là kính ngữ của 생일.","example":"할머니께 생신 선물을 [드렸어요].","exampleVi":"Tôi đã biếu bà quà sinh nhật."}
  ],
  "grammar": [
   {
@@ -34,9 +34,9 @@
     "Dùng 한테 với 만나다: ❌ 친구한테 만나요 → ✅ 친구를 만나요."
    ],
    "examples":[
-    {"ko":"동생한테 문자를 보냈어요.","vi":"Tôi đã gửi tin nhắn cho em."},
-    {"ko":"저는 학생에게 한국어를 가르칩니다.","vi":"Tôi dạy tiếng Hàn cho học sinh."},
-    {"ko":"일요일에 부모님께 전화를 드려요.","vi":"Chủ nhật tôi gọi điện cho bố mẹ."}
+    {"ko":"동생[한테] 문자를 보냈어요.","vi":"Tôi đã gửi tin nhắn cho em."},
+    {"ko":"저는 학생[에게] 한국어를 가르칩니다.","vi":"Tôi dạy tiếng Hàn cho học sinh."},
+    {"ko":"일요일에 부모님[께] 전화를 드려요.","vi":"Chủ nhật tôi gọi điện cho bố mẹ."}
    ]
   },
   {
@@ -54,9 +54,9 @@
     "Dùng -고 cho ý trái ngược: ❌ 전화를 걸었고 안 받았어요 (muốn nói “nhưng”) → ✅ 전화를 걸었지만 안 받았어요."
    ],
    "examples":[
-    {"ko":"김치는 맵지만 맛있어요.","vi":"Kim chi cay nhưng ngon."},
-    {"ko":"한국어는 어렵지만 재미있어요.","vi":"Tiếng Hàn khó nhưng thú vị."},
-    {"ko":"문자를 보냈지만 친구가 안 읽었어요.","vi":"Tôi đã gửi tin nhắn nhưng bạn tôi không đọc."}
+    {"ko":"김치는 맵[지만] 맛있어요.","vi":"Kim chi cay nhưng ngon."},
+    {"ko":"한국어는 어렵[지만] 재미있어요.","vi":"Tiếng Hàn khó nhưng thú vị."},
+    {"ko":"문자를 보[냈지만] 친구가 안 읽었어요.","vi":"Tôi đã gửi tin nhắn nhưng bạn tôi không đọc."}
    ]
   },
   {
@@ -74,9 +74,9 @@
     "Dùng với tính từ: ❌ 내일은 바쁘려고 해요 → ✅ 내일은 바쁠 거예요."
    ],
    "examples":[
-    {"ko":"다음 주에 한국에 가려고 해요.","vi":"Tuần sau tôi định đi Hàn Quốc."},
-    {"ko":"점심에 비빔밥을 먹으려고 해요.","vi":"Bữa trưa tôi định ăn cơm trộn."},
-    {"ko":"어제 전화하려고 했지만 시간이 없었어요.","vi":"Hôm qua tôi định gọi điện nhưng không có thời gian."}
+    {"ko":"다음 주에 한국에 가[려고 해요].","vi":"Tuần sau tôi định đi Hàn Quốc."},
+    {"ko":"점심에 비빔밥을 먹[으려고 해요].","vi":"Bữa trưa tôi định ăn cơm trộn."},
+    {"ko":"어제 전화하[려고 했지만] 시간이 없었어요.","vi":"Hôm qua tôi định gọi điện nhưng không có thời gian."}
    ]
   }
  ],

@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "상사", "vi": "cấp trên", "roman": "sangsa", "note": "Hanja 上司 = thượng ti. Trái nghĩa: 부하 직원 (cấp dưới).", "example": "상사에게 먼저 보고해야 해요.", "exampleVi": "Phải báo cáo với cấp trên trước."},
-  {"ko": "부서", "vi": "phòng ban, bộ phận", "roman": "buseo", "note": "Tên phòng ban thường có 부: 영업부 (phòng kinh doanh).", "example": "저는 다음 달에 다른 부서로 옮겨요.", "exampleVi": "Tháng sau tôi chuyển sang bộ phận khác."},
-  {"ko": "거래처", "vi": "đối tác, khách hàng làm ăn", "roman": "georaecheo", "example": "오후에 거래처 사람을 만나기로 했어요.", "exampleVi": "Buổi chiều tôi có hẹn gặp người bên đối tác."},
-  {"ko": "회식", "vi": "bữa liên hoan của công ty", "roman": "hoesik", "note": "Hanja 會食 = hội thực.", "example": "오늘 저녁에 부서 회식이 있어요.", "exampleVi": "Tối nay bộ phận tôi có bữa liên hoan."},
-  {"ko": "야근", "vi": "làm thêm buổi tối", "roman": "yageun", "note": "Hanja 夜勤 = dạ cần. 야근하다: làm thêm buổi tối.", "example": "이번 주에는 매일 야근을 했어요.", "exampleVi": "Tuần này ngày nào tôi cũng làm thêm buổi tối."},
-  {"ko": "출장", "vi": "chuyến công tác", "roman": "chuljang", "note": "[출짱]. 출장을 가다: đi công tác.", "example": "과장님은 하노이로 출장을 가셨어요.", "exampleVi": "Trưởng phòng đã đi công tác Hà Nội."},
-  {"ko": "보고서", "vi": "bản báo cáo", "roman": "bogoseo", "note": "Hanja 報告書 = báo cáo thư.", "example": "보고서를 금요일까지 내야 해요.", "exampleVi": "Phải nộp báo cáo chậm nhất là thứ Sáu."},
-  {"ko": "결재", "vi": "sự phê duyệt, ký duyệt", "roman": "gyeoljae", "note": "[결째]. Đừng nhầm với 결제 (thanh toán).", "example": "부장님 결재를 받아야 일을 시작할 수 있어요.", "exampleVi": "Phải được trưởng bộ phận duyệt mới bắt đầu việc được."},
-  {"ko": "마감", "vi": "hạn chót, việc hết hạn nhận", "roman": "magam", "note": "마감일: ngày hết hạn.", "example": "마감이 내일이라서 마음이 급해요.", "exampleVi": "Mai là hạn chót nên tôi thấy sốt ruột."},
-  {"ko": "근무하다", "vi": "làm việc (ở một nơi)", "roman": "geunmuhada", "note": "Hanja 勤務 = cần vụ. Trang trọng hơn 일하다.", "example": "언니는 무역 회사에서 근무하고 있어요.", "exampleVi": "Chị tôi đang làm ở công ty thương mại."},
-  {"ko": "맡다", "vi": "đảm nhận, phụ trách", "roman": "matda", "note": "[맏따]; 맡아요 [마타요]", "example": "제가 이번 행사 준비를 맡았어요.", "exampleVi": "Tôi phụ trách việc chuẩn bị sự kiện lần này."},
-  {"ko": "처리하다", "vi": "xử lý, giải quyết", "roman": "cheorihada", "note": "Hanja 處理 = xử lý.", "example": "급한 일부터 처리하세요.", "exampleVi": "Hãy xử lý việc gấp trước."},
-  {"ko": "참석하다", "vi": "tham dự, dự họp", "roman": "chamseokada", "note": "[참서카다]. Đi với 에: 회의에 참석하다.", "example": "오늘 회의에는 모두 참석해야 합니다.", "exampleVi": "Cuộc họp hôm nay mọi người đều phải dự."},
-  {"ko": "승진하다", "vi": "thăng chức", "roman": "seungjinhada", "note": "Hanja 昇進 = thăng tiến.", "example": "선배가 과장으로 승진했어요.", "exampleVi": "Anh đồng nghiệp đi trước đã được thăng chức trưởng phòng."},
-  {"ko": "휴가를 내다", "vi": "xin nghỉ phép", "roman": "hyugareul naeda", "example": "부모님이 오셔서 이틀 휴가를 냈어요.", "exampleVi": "Bố mẹ sang chơi nên tôi xin nghỉ phép hai ngày."},
-  {"ko": "눈치를 보다", "vi": "để ý thái độ người khác, dè chừng", "roman": "nunchireul boda", "note": "눈치가 보이다: cảm thấy ngại, phải dè chừng.", "example": "퇴근할 때 상사의 눈치를 보는 사람이 많아요.", "exampleVi": "Nhiều người dè chừng cấp trên khi tan làm."},
-  {"ko": "밀리다", "vi": "bị dồn, ùn lại", "roman": "millida", "note": "일이 밀리다: việc dồn lại; 차가 밀리다: xe ùn tắc.", "example": "휴가를 다녀왔더니 일이 많이 밀려 있었어요.", "exampleVi": "Đi nghỉ phép về thì việc dồn lại rất nhiều."},
-  {"ko": "퇴사하다", "vi": "nghỉ việc, thôi việc", "roman": "toesahada", "note": "Trái nghĩa: 입사하다 (vào công ty).", "example": "그 직원은 지난달에 퇴사했어요.", "exampleVi": "Nhân viên đó đã nghỉ việc tháng trước."}
+  {"ko": "상사", "vi": "cấp trên", "roman": "sangsa", "note": "Hanja 上司 = thượng ti. Trái nghĩa: 부하 직원 (cấp dưới).", "example": "[상사]에게 먼저 보고해야 해요.", "exampleVi": "Phải báo cáo với cấp trên trước."},
+  {"ko": "부서", "vi": "phòng ban, bộ phận", "roman": "buseo", "note": "Tên phòng ban thường có 부: 영업부 (phòng kinh doanh).", "example": "저는 다음 달에 다른 [부서]로 옮겨요.", "exampleVi": "Tháng sau tôi chuyển sang bộ phận khác."},
+  {"ko": "거래처", "vi": "đối tác, khách hàng làm ăn", "roman": "georaecheo", "example": "오후에 [거래처] 사람을 만나기로 했어요.", "exampleVi": "Buổi chiều tôi có hẹn gặp người bên đối tác."},
+  {"ko": "회식", "vi": "bữa liên hoan của công ty", "roman": "hoesik", "note": "Hanja 會食 = hội thực.", "example": "오늘 저녁에 부서 [회식]이 있어요.", "exampleVi": "Tối nay bộ phận tôi có bữa liên hoan."},
+  {"ko": "야근", "vi": "làm thêm buổi tối", "roman": "yageun", "note": "Hanja 夜勤 = dạ cần. 야근하다: làm thêm buổi tối.", "example": "이번 주에는 매일 [야근]을 했어요.", "exampleVi": "Tuần này ngày nào tôi cũng làm thêm buổi tối."},
+  {"ko": "출장", "vi": "chuyến công tác", "roman": "chuljang", "note": "[출짱]. 출장을 가다: đi công tác.", "example": "과장님은 하노이로 [출장]을 가셨어요.", "exampleVi": "Trưởng phòng đã đi công tác Hà Nội."},
+  {"ko": "보고서", "vi": "bản báo cáo", "roman": "bogoseo", "note": "Hanja 報告書 = báo cáo thư.", "example": "[보고서]를 금요일까지 내야 해요.", "exampleVi": "Phải nộp báo cáo chậm nhất là thứ Sáu."},
+  {"ko": "결재", "vi": "sự phê duyệt, ký duyệt", "roman": "gyeoljae", "note": "[결째]. Đừng nhầm với 결제 (thanh toán).", "example": "부장님 [결재]를 받아야 일을 시작할 수 있어요.", "exampleVi": "Phải được trưởng bộ phận duyệt mới bắt đầu việc được."},
+  {"ko": "마감", "vi": "hạn chót, việc hết hạn nhận", "roman": "magam", "note": "마감일: ngày hết hạn.", "example": "[마감]이 내일이라서 마음이 급해요.", "exampleVi": "Mai là hạn chót nên tôi thấy sốt ruột."},
+  {"ko": "근무하다", "vi": "làm việc (ở một nơi)", "roman": "geunmuhada", "note": "Hanja 勤務 = cần vụ. Trang trọng hơn 일하다.", "example": "언니는 무역 회사에서 [근무하고] 있어요.", "exampleVi": "Chị tôi đang làm ở công ty thương mại."},
+  {"ko": "맡다", "vi": "đảm nhận, phụ trách", "roman": "matda", "note": "[맏따]; 맡아요 [마타요]", "example": "제가 이번 행사 준비를 [맡았어요].", "exampleVi": "Tôi phụ trách việc chuẩn bị sự kiện lần này."},
+  {"ko": "처리하다", "vi": "xử lý, giải quyết", "roman": "cheorihada", "note": "Hanja 處理 = xử lý.", "example": "급한 일부터 [처리하세요].", "exampleVi": "Hãy xử lý việc gấp trước."},
+  {"ko": "참석하다", "vi": "tham dự, dự họp", "roman": "chamseokada", "note": "[참서카다]. Đi với 에: 회의에 참석하다.", "example": "오늘 회의에는 모두 [참석해야] 합니다.", "exampleVi": "Cuộc họp hôm nay mọi người đều phải dự."},
+  {"ko": "승진하다", "vi": "thăng chức", "roman": "seungjinhada", "note": "Hanja 昇進 = thăng tiến.", "example": "선배가 과장으로 [승진했어요].", "exampleVi": "Anh đồng nghiệp đi trước đã được thăng chức trưởng phòng."},
+  {"ko": "휴가를 내다", "vi": "xin nghỉ phép", "roman": "hyugareul naeda", "example": "부모님이 오셔서 이틀 [휴가를 냈어요].", "exampleVi": "Bố mẹ sang chơi nên tôi xin nghỉ phép hai ngày."},
+  {"ko": "눈치를 보다", "vi": "để ý thái độ người khác, dè chừng", "roman": "nunchireul boda", "note": "눈치가 보이다: cảm thấy ngại, phải dè chừng.", "example": "퇴근할 때 상사의 [눈치를 보는] 사람이 많아요.", "exampleVi": "Nhiều người dè chừng cấp trên khi tan làm."},
+  {"ko": "밀리다", "vi": "bị dồn, ùn lại", "roman": "millida", "note": "일이 밀리다: việc dồn lại; 차가 밀리다: xe ùn tắc.", "example": "휴가를 다녀왔더니 일이 많이 [밀려] 있었어요.", "exampleVi": "Đi nghỉ phép về thì việc dồn lại rất nhiều."},
+  {"ko": "퇴사하다", "vi": "nghỉ việc, thôi việc", "roman": "toesahada", "note": "Trái nghĩa: 입사하다 (vào công ty).", "example": "그 직원은 지난달에 [퇴사했어요].", "exampleVi": "Nhân viên đó đã nghỉ việc tháng trước."}
  ],
  "grammar": [
   {
@@ -35,9 +35,9 @@
     "❌ 영어 뿐만 아니라 → ✅ 영어뿐만 아니라 (Sau danh từ, 뿐 là tiểu từ nên viết liền; sau -(으)ㄹ thì viết cách.)"
    ],
    "examples": [
-    {"ko": "새로 온 직원은 성실할 뿐만 아니라 일도 빨라요.", "vi": "Nhân viên mới không những chăm chỉ mà còn làm nhanh."},
-    {"ko": "흐엉 씨는 한국어뿐만 아니라 중국어도 할 줄 알아요.", "vi": "Hương không chỉ biết tiếng Hàn mà còn biết cả tiếng Trung."},
-    {"ko": "어제는 늦게까지 야근했을 뿐만 아니라 저녁도 못 먹었어요.", "vi": "Hôm qua tôi không những làm thêm đến khuya mà còn chưa được ăn tối."}
+    {"ko": "새로 온 직원은 성실[할 뿐만 아니라] 일도 빨라요.", "vi": "Nhân viên mới không những chăm chỉ mà còn làm nhanh."},
+    {"ko": "흐엉 씨는 한국어[뿐만 아니라] 중국어도 할 줄 알아요.", "vi": "Hương không chỉ biết tiếng Hàn mà còn biết cả tiếng Trung."},
+    {"ko": "어제는 늦게까지 야근했[을 뿐만 아니라] 저녁도 못 먹었어요.", "vi": "Hôm qua tôi không những làm thêm đến khuya mà còn chưa được ăn tối."}
    ]
   },
   {
@@ -55,9 +55,9 @@
     "❌ 무엇을든지 물어보세요. → ✅ 무엇이든지 물어보세요. (Không giữ tiểu từ 을/를.)"
    ],
    "examples": [
-    {"ko": "버스를 타든지 지하철을 타든지 시간은 비슷해요.", "vi": "Dù đi xe buýt hay tàu điện ngầm thì thời gian cũng như nhau."},
-    {"ko": "회의에 못 오면 전화를 하든지 이메일을 보내든지 하세요.", "vi": "Nếu không đến họp được thì hãy gọi điện hoặc gửi email."},
-    {"ko": "궁금한 것이 있으면 언제든지 질문하세요.", "vi": "Nếu có điều gì thắc mắc, hãy hỏi bất cứ lúc nào."}
+    {"ko": "버스를 타[든지] 지하철을 타[든지] 시간은 비슷해요.", "vi": "Dù đi xe buýt hay tàu điện ngầm thì thời gian cũng như nhau."},
+    {"ko": "회의에 못 오면 전화를 하[든지] 이메일을 보내[든지 하세요].", "vi": "Nếu không đến họp được thì hãy gọi điện hoặc gửi email."},
+    {"ko": "궁금한 것이 있으면 언제[든지] 질문하세요.", "vi": "Nếu có điều gì thắc mắc, hãy hỏi bất cứ lúc nào."}
    ]
   },
   {
@@ -76,9 +76,9 @@
     "❌ (trong báo cáo) 비가 와 가지고 행사를 취소했습니다. → ✅ 비가 와서 행사를 취소했습니다. (-아/어 가지고 là văn nói, không dùng khi viết trang trọng.)"
    ],
    "examples": [
-    {"ko": "일이 많아 가지고 점심도 못 먹었어요.", "vi": "Nhiều việc quá nên tôi còn chưa ăn trưa nữa."},
-    {"ko": "회의 자료를 복사해 가지고 오세요.", "vi": "Hãy phô tô tài liệu họp rồi mang đến đây."},
-    {"ko": "커피를 너무 많이 마셔 가지고 잠이 안 와요.", "vi": "Uống nhiều cà phê quá nên tôi không ngủ được."}
+    {"ko": "일이 많[아 가지고] 점심도 못 먹었어요.", "vi": "Nhiều việc quá nên tôi còn chưa ăn trưa nữa."},
+    {"ko": "회의 자료를 복사[해 가지고] 오세요.", "vi": "Hãy phô tô tài liệu họp rồi mang đến đây."},
+    {"ko": "커피를 너무 많이 마[셔 가지고] 잠이 안 와요.", "vi": "Uống nhiều cà phê quá nên tôi không ngủ được."}
    ]
   }
  ],

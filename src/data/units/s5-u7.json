@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"소 잃고 외양간 고친다","vi":"mất bò mới lo làm chuồng","roman":"so ilko oeyanggan gochinda","note":"잃고 đọc là [일코]. 외양간 là chuồng trâu bò.","example":"소 잃고 외양간 고친다고 사고가 난 뒤에 안전 점검을 시작했다.","exampleVi":"Đúng là mất bò mới lo làm chuồng, xảy ra tai nạn rồi họ mới bắt đầu kiểm tra an toàn."},
-  {"ko":"낮말은 새가 듣고 밤말은 쥐가 듣는다","vi":"tai vách mạch rừng (lời ngày chim nghe, lời đêm chuột nghe)","roman":"nanmareun saega deutgo bammareun jwiga deunneunda","note":"낮말 đọc là [난말].","example":"낮말은 새가 듣고 밤말은 쥐가 듣는다고 했으니 말을 조심하세요.","exampleVi":"Người ta nói tai vách mạch rừng, nên hãy cẩn thận lời nói."},
-  {"ko":"세 살 버릇 여든까지 간다","vi":"thói quen lúc ba tuổi theo đến tám mươi (thói quen từ bé khó bỏ)","roman":"se sal beoreut yeodeunkkaji ganda","example":"세 살 버릇 여든까지 간다고 어릴 때의 습관이 중요해요.","exampleVi":"Thói quen lúc ba tuổi theo đến tám mươi, nên nếp quen thuở nhỏ rất quan trọng."},
-  {"ko":"우물 안 개구리","vi":"ếch ngồi đáy giếng","roman":"umul an gaeguri","example":"유학을 가 보고 내가 우물 안 개구리였다는 것을 깨달았다.","exampleVi":"Đi du học rồi tôi mới nhận ra mình từng là ếch ngồi đáy giếng."},
-  {"ko":"하늘의 별 따기","vi":"khó như hái sao trên trời","roman":"haneurui byeol ttagi","example":"명절에 기차표를 구하는 것은 하늘의 별 따기이다.","exampleVi":"Kiếm vé tàu dịp lễ tết khó như hái sao trên trời."},
-  {"ko":"식은 죽 먹기","vi":"dễ như ăn cháo nguội (dễ như trở bàn tay)","roman":"sigeun jung meokgi","note":"죽 먹기 đọc liền là [중먹끼].","example":"그 요리사에게 김밥을 만드는 일은 식은 죽 먹기이다.","exampleVi":"Với đầu bếp ấy, làm kimbap dễ như trở bàn tay."},
-  {"ko":"빈 수레가 요란하다","vi":"thùng rỗng kêu to (xe không thì ồn)","roman":"bin surega yoranhada","note":"수레 = xe kéo, 요란하다 = ầm ĩ.","example":"빈 수레가 요란하다고 아는 것이 적은 사람이 말이 많다.","exampleVi":"Thùng rỗng kêu to, người biết ít lại hay nói nhiều."},
-  {"ko":"벼는 익을수록 고개를 숙인다","vi":"lúa càng chín càng cúi đầu (người càng giỏi càng khiêm tốn)","roman":"byeoneun igeulsurok gogaereul suginda","note":"익을수록 đọc là [이글쑤록].","example":"벼는 익을수록 고개를 숙인다고 유명해져도 겸손해야 한다.","exampleVi":"Lúa càng chín càng cúi đầu, dù nổi tiếng cũng phải khiêm tốn."},
-  {"ko":"등잔 밑이 어둡다","vi":"dưới chân đèn thì tối (thứ ở gần lại không thấy)","roman":"deungjan michi eodupda","note":"밑이 đọc là [미치].","example":"등잔 밑이 어둡다고 안경이 바로 내 머리 위에 있었다.","exampleVi":"Đúng là dưới chân đèn thì tối, cái kính ở ngay trên đầu tôi."},
-  {"ko":"호랑이도 제 말 하면 온다","vi":"vừa nhắc Tào Tháo, Tào Tháo đến","roman":"horangido je mal hamyeon onda","note":"제 말 ở đây nghĩa là “chuyện về mình”.","example":"호랑이도 제 말 하면 온다고 지금 막 민수 씨가 들어오네요.","exampleVi":"Vừa nhắc Tào Tháo là Tào Tháo đến, Min-su vừa bước vào kìa."},
-  {"ko":"발 벗고 나서다","vi":"xắn tay vào việc, hăng hái đứng ra giúp","roman":"bal beotgo naseoda","note":"Nghĩa đen: cởi giày dép đứng ra.","example":"그는 이웃에게 어려운 일이 생기면 발 벗고 나선다.","exampleVi":"Hễ hàng xóm gặp chuyện khó là anh ấy hăng hái đứng ra giúp."},
-  {"ko":"손을 떼다","vi":"rút tay khỏi, thôi không dính vào việc gì nữa","roman":"soneul tteda","note":"Đi với N에서.","example":"건강이 나빠져서 그 사업에서 손을 떼기로 했다.","exampleVi":"Vì sức khỏe giảm sút, tôi quyết định rút khỏi việc kinh doanh đó."},
-  {"ko":"시치미를 떼다","vi":"giả vờ không biết, làm mặt tỉnh bơ","roman":"sichimireul tteda","example":"동생은 케이크를 다 먹고 나서 시치미를 뗐다.","exampleVi":"Em tôi ăn hết bánh xong rồi làm mặt tỉnh bơ."},
-  {"ko":"미역국을 먹다","vi":"thi trượt (nghĩa đen: ăn canh rong biển)","roman":"miyeokgugeul meokda","note":"Phát âm [미역꾸글 먹따]. Vẫn dùng theo nghĩa đen, nhất là vào sinh nhật.","example":"운전면허 시험에서 또 미역국을 먹었어요.","exampleVi":"Tôi lại trượt kỳ thi bằng lái xe rồi."},
-  {"ko":"눈코 뜰 새 없다","vi":"bận tối mắt tối mũi","roman":"nunko tteul sae eopda","note":"Thường nói 눈코 뜰 새 없이 바쁘다.","example":"연말에는 눈코 뜰 새 없이 바쁘다.","exampleVi":"Cuối năm thì bận tối mắt tối mũi."},
-  {"ko":"귀에 못이 박히다","vi":"nghe đến chai cả tai, nghe mãi phát chán","roman":"gwie mosi bakida","note":"박히다 đọc là [바키다].","example":"일찍 자라는 말은 귀에 못이 박히도록 들었어요.","exampleVi":"Câu “đi ngủ sớm đi” tôi nghe đến chai cả tai rồi."},
-  {"ko":"비유하다","vi":"ví von, so sánh ẩn dụ","roman":"biyuhada","note":"비유 = tỉ dụ. Đi với N에.","example":"사람들은 흔히 인생을 여행에 비유한다.","exampleVi":"Người ta thường ví cuộc đời với một chuyến đi."},
-  {"ko":"겸손하다","vi":"khiêm tốn","roman":"gyeomsonhada","note":"겸손 = khiêm tốn.","example":"그는 실력이 뛰어나지만 항상 겸손하다.","exampleVi":"Anh ấy rất giỏi nhưng lúc nào cũng khiêm tốn."},
-  {"ko":"신중하다","vi":"thận trọng","roman":"sinjunghada","note":"신중 = thận trọng.","example":"중요한 결정일수록 신중하게 내려야 한다.","exampleVi":"Quyết định càng quan trọng càng phải đưa ra thận trọng."},
-  {"ko":"유래하다","vi":"bắt nguồn, có nguồn gốc từ","roman":"yuraehada","note":"유래 = do lai. Đi với N에서.","example":"이 표현은 옛날 농촌 생활에서 유래했다.","exampleVi":"Cách nói này bắt nguồn từ đời sống nông thôn xưa."}
+  {"ko":"소 잃고 외양간 고친다","vi":"mất bò mới lo làm chuồng","roman":"so ilko oeyanggan gochinda","note":"잃고 đọc là [일코]. 외양간 là chuồng trâu bò.","example":"[소 잃고 외양간 고친다고] 사고가 난 뒤에 안전 점검을 시작했다.","exampleVi":"Đúng là mất bò mới lo làm chuồng, xảy ra tai nạn rồi họ mới bắt đầu kiểm tra an toàn."},
+  {"ko":"낮말은 새가 듣고 밤말은 쥐가 듣는다","vi":"tai vách mạch rừng (lời ngày chim nghe, lời đêm chuột nghe)","roman":"nanmareun saega deutgo bammareun jwiga deunneunda","note":"낮말 đọc là [난말].","example":"[낮말은 새가 듣고 밤말은 쥐가 듣는다고] 했으니 말을 조심하세요.","exampleVi":"Người ta nói tai vách mạch rừng, nên hãy cẩn thận lời nói."},
+  {"ko":"세 살 버릇 여든까지 간다","vi":"thói quen lúc ba tuổi theo đến tám mươi (thói quen từ bé khó bỏ)","roman":"se sal beoreut yeodeunkkaji ganda","example":"[세 살 버릇 여든까지 간다고] 어릴 때의 습관이 중요해요.","exampleVi":"Thói quen lúc ba tuổi theo đến tám mươi, nên nếp quen thuở nhỏ rất quan trọng."},
+  {"ko":"우물 안 개구리","vi":"ếch ngồi đáy giếng","roman":"umul an gaeguri","example":"유학을 가 보고 내가 [우물 안 개구리]였다는 것을 깨달았다.","exampleVi":"Đi du học rồi tôi mới nhận ra mình từng là ếch ngồi đáy giếng."},
+  {"ko":"하늘의 별 따기","vi":"khó như hái sao trên trời","roman":"haneurui byeol ttagi","example":"명절에 기차표를 구하는 것은 [하늘의 별 따기]이다.","exampleVi":"Kiếm vé tàu dịp lễ tết khó như hái sao trên trời."},
+  {"ko":"식은 죽 먹기","vi":"dễ như ăn cháo nguội (dễ như trở bàn tay)","roman":"sigeun jung meokgi","note":"죽 먹기 đọc liền là [중먹끼].","example":"그 요리사에게 김밥을 만드는 일은 [식은 죽 먹기]이다.","exampleVi":"Với đầu bếp ấy, làm kimbap dễ như trở bàn tay."},
+  {"ko":"빈 수레가 요란하다","vi":"thùng rỗng kêu to (xe không thì ồn)","roman":"bin surega yoranhada","note":"수레 = xe kéo, 요란하다 = ầm ĩ.","example":"[빈 수레가 요란하다고] 아는 것이 적은 사람이 말이 많다.","exampleVi":"Thùng rỗng kêu to, người biết ít lại hay nói nhiều."},
+  {"ko":"벼는 익을수록 고개를 숙인다","vi":"lúa càng chín càng cúi đầu (người càng giỏi càng khiêm tốn)","roman":"byeoneun igeulsurok gogaereul suginda","note":"익을수록 đọc là [이글쑤록].","example":"[벼는 익을수록 고개를 숙인다고] 유명해져도 겸손해야 한다.","exampleVi":"Lúa càng chín càng cúi đầu, dù nổi tiếng cũng phải khiêm tốn."},
+  {"ko":"등잔 밑이 어둡다","vi":"dưới chân đèn thì tối (thứ ở gần lại không thấy)","roman":"deungjan michi eodupda","note":"밑이 đọc là [미치].","example":"[등잔 밑이 어둡다고] 안경이 바로 내 머리 위에 있었다.","exampleVi":"Đúng là dưới chân đèn thì tối, cái kính ở ngay trên đầu tôi."},
+  {"ko":"호랑이도 제 말 하면 온다","vi":"vừa nhắc Tào Tháo, Tào Tháo đến","roman":"horangido je mal hamyeon onda","note":"제 말 ở đây nghĩa là “chuyện về mình”.","example":"[호랑이도 제 말 하면 온다고] 지금 막 민수 씨가 들어오네요.","exampleVi":"Vừa nhắc Tào Tháo là Tào Tháo đến, Min-su vừa bước vào kìa."},
+  {"ko":"발 벗고 나서다","vi":"xắn tay vào việc, hăng hái đứng ra giúp","roman":"bal beotgo naseoda","note":"Nghĩa đen: cởi giày dép đứng ra.","example":"그는 이웃에게 어려운 일이 생기면 [발 벗고 나선다].","exampleVi":"Hễ hàng xóm gặp chuyện khó là anh ấy hăng hái đứng ra giúp."},
+  {"ko":"손을 떼다","vi":"rút tay khỏi, thôi không dính vào việc gì nữa","roman":"soneul tteda","note":"Đi với N에서.","example":"건강이 나빠져서 그 사업에서 [손을 떼기로] 했다.","exampleVi":"Vì sức khỏe giảm sút, tôi quyết định rút khỏi việc kinh doanh đó."},
+  {"ko":"시치미를 떼다","vi":"giả vờ không biết, làm mặt tỉnh bơ","roman":"sichimireul tteda","example":"동생은 케이크를 다 먹고 나서 [시치미를 뗐다].","exampleVi":"Em tôi ăn hết bánh xong rồi làm mặt tỉnh bơ."},
+  {"ko":"미역국을 먹다","vi":"thi trượt (nghĩa đen: ăn canh rong biển)","roman":"miyeokgugeul meokda","note":"Phát âm [미역꾸글 먹따]. Vẫn dùng theo nghĩa đen, nhất là vào sinh nhật.","example":"운전면허 시험에서 또 [미역국을 먹었어요].","exampleVi":"Tôi lại trượt kỳ thi bằng lái xe rồi."},
+  {"ko":"눈코 뜰 새 없다","vi":"bận tối mắt tối mũi","roman":"nunko tteul sae eopda","note":"Thường nói 눈코 뜰 새 없이 바쁘다.","example":"연말에는 [눈코 뜰 새 없이] 바쁘다.","exampleVi":"Cuối năm thì bận tối mắt tối mũi."},
+  {"ko":"귀에 못이 박히다","vi":"nghe đến chai cả tai, nghe mãi phát chán","roman":"gwie mosi bakida","note":"박히다 đọc là [바키다].","example":"일찍 자라는 말은 [귀에 못이 박히도록] 들었어요.","exampleVi":"Câu “đi ngủ sớm đi” tôi nghe đến chai cả tai rồi."},
+  {"ko":"비유하다","vi":"ví von, so sánh ẩn dụ","roman":"biyuhada","note":"비유 = tỉ dụ. Đi với N에.","example":"사람들은 흔히 인생을 여행에 [비유한다].","exampleVi":"Người ta thường ví cuộc đời với một chuyến đi."},
+  {"ko":"겸손하다","vi":"khiêm tốn","roman":"gyeomsonhada","note":"겸손 = khiêm tốn.","example":"그는 실력이 뛰어나지만 항상 [겸손하다].","exampleVi":"Anh ấy rất giỏi nhưng lúc nào cũng khiêm tốn."},
+  {"ko":"신중하다","vi":"thận trọng","roman":"sinjunghada","note":"신중 = thận trọng.","example":"중요한 결정일수록 [신중하게] 내려야 한다.","exampleVi":"Quyết định càng quan trọng càng phải đưa ra thận trọng."},
+  {"ko":"유래하다","vi":"bắt nguồn, có nguồn gốc từ","roman":"yuraehada","note":"유래 = do lai. Đi với N에서.","example":"이 표현은 옛날 농촌 생활에서 [유래했다].","exampleVi":"Cách nói này bắt nguồn từ đời sống nông thôn xưa."}
  ],
  "grammar": [
   {"pattern":"V/A-(ㄴ/는)다고 (lý do, căn cứ)","meaning":"Vì cho rằng..., lấy cớ là...; (không phải) cứ... là...","explanation":"Bạn đã biết -다고 하다 để thuật lại lời nói. Khi đứng giữa câu mà không có 하다, -(ㄴ/는)다고 nêu lý do hay căn cứ của hành động ở vế sau, thường là lời người khác nói, suy nghĩ hoặc cái cớ của chủ ngữ, chứ người nói không khẳng định là đúng. Vì vậy nó khách quan và có khoảng cách hơn -아/어서. Ở dạng -다고 (해서) ... 는 것은 아니다, câu phủ nhận một suy luận vội vàng: “không phải cứ... là...”. Khi dẫn tục ngữ để làm căn cứ cho lời khuyên, người Hàn cũng nói “...(는)다고 ...”. Vế sau có thể là mệnh lệnh phủ định: -다고 ...지 마세요.","rules":[
@@ -32,9 +32,9 @@
     "Dùng -다고 với danh từ: ❌ 어린아이다고 무시하지 마세요. → ✅ 어린아이라고 무시하지 마세요.",
     "Dùng cho nguyên nhân khách quan, không phải lời hay suy nghĩ của ai: ❌ 길이 막힌다고 늦었어요. → ✅ 길이 막혀서 늦었어요."
    ],"examples":[
-    {"ko":"동생은 시험이 끝났다고 하루 종일 잠만 잤다.","vi":"Em tôi lấy cớ thi xong rồi mà ngủ suốt cả ngày."},
-    {"ko":"한 번 실패했다고 포기하지 마세요.","vi":"Đừng bỏ cuộc chỉ vì thất bại một lần."},
-    {"ko":"나이가 많다고 모든 것을 아는 것은 아니다.","vi":"Không phải cứ nhiều tuổi là biết mọi thứ."}
+    {"ko":"동생은 시험이 끝[났다고] 하루 종일 잠만 잤다.","vi":"Em tôi lấy cớ thi xong rồi mà ngủ suốt cả ngày."},
+    {"ko":"한 번 실패[했다고] 포기하지 마세요.","vi":"Đừng bỏ cuộc chỉ vì thất bại một lần."},
+    {"ko":"나이가 많[다고] 모든 것을 아[는 것은 아니다].","vi":"Không phải cứ nhiều tuổi là biết mọi thứ."}
    ]},
   {"pattern":"V/A-(으)ㄴ/는 법이다","meaning":"Lẽ thường là..., vốn dĩ là...","explanation":"Ở Trung cấp 4 bạn đã học V-는 법이다; bài này mở rộng sang tính từ và cách dùng trong lập luận. Mẫu nêu một quy luật, đạo lý mà người nói tin là đúng với mọi người, nên thường đứng sau điều kiện -(으)면 hoặc đi với 누구나, 원래. Nó hay được dùng để khuyên nhủ, an ủi hoặc kết luận sau một câu tục ngữ. Không dùng cho sự việc riêng lẻ, sở thích cá nhân hay chuyện đang diễn ra, và không chia quá khứ ở trước 법이다. Đừng nhầm với -는 법 (cách làm) như 요리하는 법, và -는 법이 없다 (không bao giờ).","rules":[
     {"condition":"Động từ, 있다/없다","form":"V + 는 법이다","sample":"오다 → 오는 법이다, 알다 → 아는 법이다, 있다 → 있는 법이다"},
@@ -45,9 +45,9 @@
     "Gắn -는 vào tính từ: ❌ 기대가 크면 실망도 크는 법이다. → ✅ 기대가 크면 실망도 큰 법이다.",
     "Chia quá khứ trước 법이다: ❌ 노력하면 성공한 법이다. → ✅ 노력하면 성공하는 법이다."
    ],"examples":[
-    {"ko":"기대가 크면 실망도 큰 법이에요.","vi":"Kỳ vọng càng lớn thì thất vọng cũng càng lớn, lẽ thường là vậy."},
-    {"ko":"사람은 누구나 실수를 하는 법이다.","vi":"Là người thì ai cũng có lúc mắc lỗi."},
-    {"ko":"무슨 일이든지 처음에는 어려운 법입니다.","vi":"Việc gì lúc đầu cũng khó cả, vốn dĩ là thế."}
+    {"ko":"기대가 크면 실망도 [큰 법이에요].","vi":"Kỳ vọng càng lớn thì thất vọng cũng càng lớn, lẽ thường là vậy."},
+    {"ko":"사람은 누구나 실수를 하[는 법이다].","vi":"Là người thì ai cũng có lúc mắc lỗi."},
+    {"ko":"무슨 일이든지 처음에는 어려[운 법입니다].","vi":"Việc gì lúc đầu cũng khó cả, vốn dĩ là thế."}
    ]},
   {"pattern":"V/A-(으)ㄴ/는 듯이","meaning":"Như thể..., làm như là...","explanation":"Miêu tả hành động hay trạng thái ở vế sau bằng cách ví nó với vế trước: trông như thể vế trước là thật. Thường đi với phó từ 마치 (cứ như). Thời của vế trước thể hiện bằng định ngữ: -는 듯이 (đang), -(으)ㄴ 듯이 (đã, hoặc tính từ), -(으)ㄹ 듯이 (sắp). Có thể lược 이 thành -는 듯, hay gặp trong văn viết. Khác với -는 척하다 (cố ý giả vờ), -는 듯이 chỉ tả vẻ ngoài, không khẳng định có cố ý hay không. Cũng cần phân biệt với -듯이 gắn thẳng vào thân từ, nghĩa là “giống như (người ta vẫn)...”: 돈을 물 쓰듯이 쓴다 (tiêu tiền như nước).","rules":[
     {"condition":"Động từ hiện tại, 있다/없다","form":"V + 는 듯이","sample":"모르다 → 모르는 듯이, 알다 → 아는 듯이, 없다 → 없는 듯이"},
@@ -58,9 +58,9 @@
     "Gắn -는 vào tính từ: ❌ 그는 피곤하는 듯이 눈을 감았다. → ✅ 그는 피곤한 듯이 눈을 감았다.",
     "Giữ ㄹ trước ㄴ: ❌ 알는 듯이 → ✅ 아는 듯이."
    ],"examples":[
-    {"ko":"그는 아무것도 모르는 듯이 시치미를 뗐다.","vi":"Anh ta làm mặt tỉnh bơ như thể không biết gì."},
-    {"ko":"아이는 금방이라도 울 듯이 나를 쳐다보았다.","vi":"Đứa bé nhìn tôi như thể sắp khóc đến nơi."},
-    {"ko":"그녀는 마치 자기 일인 듯이 발 벗고 나섰다.","vi":"Cô ấy hăng hái đứng ra giúp cứ như thể là việc của chính mình."}
+    {"ko":"그는 아무것도 모르[는 듯이] 시치미를 뗐다.","vi":"Anh ta làm mặt tỉnh bơ như thể không biết gì."},
+    {"ko":"아이는 금방이라도 [울 듯이] 나를 쳐다보았다.","vi":"Đứa bé nhìn tôi như thể sắp khóc đến nơi."},
+    {"ko":"그녀는 마치 자기 일[인 듯이] 발 벗고 나섰다.","vi":"Cô ấy hăng hái đứng ra giúp cứ như thể là việc của chính mình."}
    ]}
  ],
  "dialogue": {"title":"Cuốn sách về tục ngữ","context":"Biên tập viên Ji-eun và dịch giả Nam họp về bản thảo cuốn sách giới thiệu tục ngữ Hàn Quốc cho độc giả Việt Nam.","speakers":{"A":{"name":"Chị Ji-eun","nameKo":"지은","gender":"female"},"B":{"name":"Anh Nam","nameKo":"남","gender":"male"}},"lines":[

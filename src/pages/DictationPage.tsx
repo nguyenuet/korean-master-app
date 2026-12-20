@@ -7,8 +7,9 @@ import { TopicGrid } from '../components/topics/TopicGrid';
 import { HangulKeyboard } from '../components/ui/HangulKeyboard';
 import { Loading } from '../components/ui/Loading';
 import { AudioSpeed, SpeakButton, useAudioState } from '../components/ui/SpeakButton';
-import { dictationId, loadDictations, partsOf, sameByEar, spokenText, type Dictation } from '../data/dictation';
+import { dictationId, loadDictations, partsOf, sameByEar, type Dictation } from '../data/dictation';
 import { topicName } from '../data/topics';
+import { plainText } from '../lib/marks';
 import { lessonPassed, percent } from '../lib/grading';
 import { eraseLetter, letterOfKey, typeLetter } from '../lib/hangulInput';
 import { paths } from '../routes';
@@ -210,7 +211,7 @@ function Exercise({ item, id, onNext, onList }: { item: Dictation; id: string; o
               </p>
               {done && <p className="mt-1 text-[15px] leading-relaxed text-ink-mute">{line.vi}</p>}
             </div>
-            <SpeakButton text={spokenText(line.ko)} id={ids[i]} voice={item.speakers[line.speaker].gender} size="sm" />
+            <SpeakButton text={plainText(line.ko)} id={ids[i]} voice={item.speakers[line.speaker].gender} size="sm" />
           </DialogueBubble>
         ))}
       </ol>

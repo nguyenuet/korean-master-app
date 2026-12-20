@@ -5,7 +5,7 @@
    "vi": "quyết tâm",
    "roman": "gyeolsimhada",
    "note": "[결씸하다]. 결심 = quyết tâm (từ Hán Hàn).",
-   "example": "올해는 담배를 끊기로 결심했어요.",
+   "example": "올해는 담배를 끊기로 [결심했어요].",
    "exampleVi": "Năm nay tôi đã quyết tâm bỏ thuốc lá."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "sự sẵn sàng, quyết tâm (trước việc khó)",
    "roman": "gago",
    "note": "[가고]. 각오 = giác ngộ (Hán Hàn) nhưng nghĩa tiếng Hàn là chuẩn bị tinh thần.",
-   "example": "힘들 거라고 각오를 하고 시작했어요.",
+   "example": "힘들 거라고 [각오]를 하고 시작했어요.",
    "exampleVi": "Tôi đã chuẩn bị tinh thần là sẽ vất vả rồi mới bắt đầu."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "mục tiêu",
    "roman": "mokpyo",
    "note": "목표 = mục tiêu (từ Hán Hàn). 목표를 세우다 = đặt mục tiêu.",
-   "example": "먼저 작은 목표를 세우세요.",
+   "example": "먼저 작은 [목표]를 세우세요.",
    "exampleVi": "Trước tiên hãy đặt một mục tiêu nhỏ."
   },
   {
@@ -29,7 +29,7 @@
    "vi": "thi đỗ",
    "roman": "hapgyeokada",
    "note": "[합껴카다]. Đi với 에: 시험에 합격하다.",
-   "example": "언니가 대학교에 합격했어요.",
+   "example": "언니가 대학교에 [합격했어요].",
    "exampleVi": "Chị tôi đã đỗ đại học."
   },
   {
@@ -37,7 +37,7 @@
    "vi": "thi trượt",
    "roman": "siheome tteoreojida",
    "note": "[시허메 떠러지다]. Trái nghĩa: 시험에 합격하다.",
-   "example": "운전면허 시험에 두 번 떨어졌어요.",
+   "example": "운전면허 [시험에 두 번 떨어졌어요].",
    "exampleVi": "Tôi đã trượt kỳ thi bằng lái xe hai lần."
   },
   {
@@ -45,7 +45,7 @@
    "vi": "chứng chỉ, bằng cấp (nghề)",
    "roman": "jagyeokjeung",
    "note": "[자격쯩]. 자격증을 따다 = lấy được chứng chỉ.",
-   "example": "요리사 자격증을 따고 싶어요.",
+   "example": "요리사 [자격증]을 따고 싶어요.",
    "exampleVi": "Tôi muốn lấy chứng chỉ đầu bếp."
   },
   {
@@ -53,7 +53,7 @@
    "vi": "dự thi",
    "roman": "eungsihada",
    "note": "응시 = ứng thí (từ Hán Hàn). Đi với 에: 시험에 응시하다.",
-   "example": "이번 시험에는 외국인도 응시할 수 있습니다.",
+   "example": "이번 시험에는 외국인도 [응시할] 수 있습니다.",
    "exampleVi": "Kỳ thi lần này người nước ngoài cũng có thể dự thi."
   },
   {
@@ -61,7 +61,7 @@
    "vi": "nộp đơn đăng ký, tiếp nhận (hồ sơ)",
    "roman": "jeopsuhada",
    "note": "[접쑤하다]",
-   "example": "시험은 인터넷으로 접수하면 돼요.",
+   "example": "시험은 인터넷으로 [접수하면] 돼요.",
    "exampleVi": "Chỉ cần đăng ký thi qua mạng là được."
   },
   {
@@ -69,7 +69,7 @@
    "vi": "hạn chót, sự kết thúc nhận",
    "roman": "magam",
    "note": "마감 날짜 = ngày hết hạn.",
-   "example": "접수 마감이 내일이에요.",
+   "example": "접수 [마감]이 내일이에요.",
    "exampleVi": "Hạn chót đăng ký là ngày mai."
   },
   {
@@ -77,14 +77,14 @@
    "vi": "địa điểm thi, phòng thi",
    "roman": "siheomjang",
    "note": "시험 + 장 (trường = nơi, sân).",
-   "example": "시험장에 30분 일찍 도착했어요.",
+   "example": "[시험장]에 30분 일찍 도착했어요.",
    "exampleVi": "Tôi đã đến địa điểm thi sớm 30 phút."
   },
   {
    "ko": "수험표",
    "vi": "phiếu dự thi",
    "roman": "suheompyo",
-   "example": "수험표에 사진을 붙이세요.",
+   "example": "[수험표]에 사진을 붙이세요.",
    "exampleVi": "Hãy dán ảnh lên phiếu dự thi."
   },
   {
@@ -92,14 +92,14 @@
    "vi": "phiếu trả lời, giấy làm bài",
    "roman": "dabanji",
    "note": "[다반지]",
-   "example": "답안지에 이름을 먼저 쓰세요.",
+   "example": "[답안지]에 이름을 먼저 쓰세요.",
    "exampleVi": "Hãy viết tên vào phiếu trả lời trước."
   },
   {
    "ko": "포기하다",
    "vi": "từ bỏ, bỏ cuộc",
    "roman": "pogihada",
-   "example": "힘들어도 포기하지 마세요.",
+   "example": "힘들어도 [포기하지] 마세요.",
    "exampleVi": "Dù vất vả cũng đừng bỏ cuộc."
   },
   {
@@ -107,7 +107,7 @@
    "vi": "nỗ lực, cố gắng",
    "roman": "noryeokada",
    "note": "[노려카다]. 노력 = nỗ lực (từ Hán Hàn).",
-   "example": "꿈을 이루기 위해서 노력하고 있어요.",
+   "example": "꿈을 이루기 위해서 [노력하고] 있어요.",
    "exampleVi": "Tôi đang nỗ lực để thực hiện ước mơ."
   },
   {
@@ -115,7 +115,7 @@
    "vi": "tập trung",
    "roman": "jipjunghada",
    "note": "[집쭝하다]. 집중 = tập trung (từ Hán Hàn).",
-   "example": "시끄러운 곳에서는 집중하기 어려워요.",
+   "example": "시끄러운 곳에서는 [집중하기] 어려워요.",
    "exampleVi": "Ở chỗ ồn ào thì khó tập trung."
   },
   {
@@ -123,14 +123,14 @@
    "vi": "thức trắng đêm",
    "roman": "bameul saeuda",
    "note": "[바믈 새우다]",
-   "example": "시험 때문에 밤을 새웠어요.",
+   "example": "시험 때문에 [밤을 새웠어요].",
    "exampleVi": "Vì kỳ thi mà tôi đã thức trắng đêm."
   },
   {
    "ko": "미루다",
    "vi": "trì hoãn, để lại sau",
    "roman": "miruda",
-   "example": "오늘 할 일을 내일로 미루지 마세요.",
+   "example": "오늘 할 일을 내일로 [미루지] 마세요.",
    "exampleVi": "Đừng để việc hôm nay sang ngày mai."
   },
   {
@@ -138,7 +138,7 @@
    "vi": "quyết tâm được ba ngày (cả thèm chóng chán)",
    "roman": "jaksimsamil",
    "note": "[작씸사밀]. Thành ngữ Hán Hàn: quyết tâm không kéo dài quá ba ngày.",
-   "example": "운동 계획이 또 작심삼일이 됐어요.",
+   "example": "운동 계획이 또 [작심삼일]이 됐어요.",
    "exampleVi": "Kế hoạch tập thể dục lại chỉ được ba ngày là bỏ."
   }
  ],
@@ -176,15 +176,15 @@
    ],
    "examples": [
     {
-     "ko": "마지막 버스를 놓쳐서 택시를 탈 수밖에 없었어요.",
+     "ko": "마지막 버스를 놓쳐서 택시를 [탈 수밖에 없었어요].",
      "vi": "Lỡ chuyến xe buýt cuối nên tôi đành phải đi taxi."
     },
     {
-     "ko": "접수가 끝났으니까 다음 시험을 기다릴 수밖에 없어요.",
+     "ko": "접수가 끝났으니까 다음 시험을 기다[릴 수밖에 없어요].",
      "vi": "Đã hết hạn đăng ký nên đành phải chờ kỳ thi sau."
     },
     {
-     "ko": "매일 늦게 자니까 피곤할 수밖에 없지요.",
+     "ko": "매일 늦게 자니까 피곤[할 수밖에 없지요].",
      "vi": "Ngày nào cũng ngủ muộn thì mệt là phải rồi."
     }
    ]
@@ -221,15 +221,15 @@
    ],
    "examples": [
     {
-     "ko": "시험이 내일인데 공부해야지요.",
+     "ko": "시험이 내일인데 공부[해야지요].",
      "vi": "Mai thi rồi thì phải học chứ."
     },
     {
-     "ko": "합격하고 싶으면 끝까지 노력해야지요.",
+     "ko": "합격하고 싶으면 끝까지 노력[해야지요].",
      "vi": "Muốn đỗ thì phải cố gắng đến cùng chứ."
     },
     {
-     "ko": "내일부터는 일찍 일어나야지.",
+     "ko": "내일부터는 일찍 일어[나야지].",
      "vi": "Từ mai mình phải dậy sớm mới được."
     }
    ]
@@ -261,15 +261,15 @@
    ],
    "examples": [
     {
-     "ko": "오랜만에 운동했더니 온몸이 아파요.",
+     "ko": "오랜만에 운동[했더니] 온몸이 아파요.",
      "vi": "Lâu lắm mới tập thể dục nên giờ tôi đau khắp người."
     },
     {
-     "ko": "친구 집에 갔더니 아무도 없었어요.",
+     "ko": "친구 집에 [갔더니] 아무도 없었어요.",
      "vi": "Tôi đến nhà bạn thì chẳng có ai."
     },
     {
-     "ko": "매일 한 시간씩 공부했더니 성적이 올랐어요.",
+     "ko": "매일 한 시간씩 공부[했더니] 성적이 올랐어요.",
      "vi": "Tôi học mỗi ngày một tiếng thì điểm đã tăng."
     }
    ]

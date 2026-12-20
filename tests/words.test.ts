@@ -20,6 +20,7 @@ test('every topic has words on every stage', async () => {
       expect(s.vocab, s.title).toHaveLength(10);
       for (const w of s.vocab) {
         expect(w.ko).toMatch(/^[가-힣 ]+$/);
+        expect(w.example).toMatch(/^[^[\]]*\[[가-힣 ]+\][^[\]]*$/);
         expect(w.vi + w.exampleVi).not.toMatch(/[가-힣]/);
       }
     }

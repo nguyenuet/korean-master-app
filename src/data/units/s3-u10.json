@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "관광지", "vi": "điểm du lịch", "roman": "gwangwangji", "note": "Hán Việt: quan quang địa.", "example": "이 섬은 유명한 관광지예요.", "exampleVi": "Hòn đảo này là điểm du lịch nổi tiếng."},
-  {"ko": "경치", "vi": "phong cảnh", "roman": "gyeongchi", "note": "Hán Việt: cảnh trí.", "example": "케이블카를 타고 산 위에서 경치를 구경했어요.", "exampleVi": "Tôi đi cáp treo lên núi và ngắm phong cảnh."},
-  {"ko": "숙소", "vi": "chỗ ở, nơi nghỉ (khi du lịch)", "roman": "sukso", "note": "[숙쏘]. Hán Việt: túc sở.", "example": "숙소는 바다에서 가까워요.", "exampleVi": "Chỗ ở gần biển."},
-  {"ko": "예약하다", "vi": "đặt trước", "roman": "yeyakada", "note": "[예야카다]. Hán Việt: dự ước.", "example": "여행을 가기 전에 숙소를 예약했어요.", "exampleVi": "Tôi đã đặt chỗ ở trước khi đi du lịch."},
-  {"ko": "일정", "vi": "lịch trình", "roman": "iljeong", "note": "[일쩡]. Hán Việt: nhật trình.", "example": "여행 일정이 어떻게 돼요?", "exampleVi": "Lịch trình chuyến đi thế nào?"},
-  {"ko": "출발하다", "vi": "xuất phát, khởi hành", "roman": "chulbalhada", "note": "Hán Việt: xuất phát.", "example": "우리는 새벽 다섯 시에 출발했어요.", "exampleVi": "Chúng tôi xuất phát lúc năm giờ sáng."},
-  {"ko": "입장료", "vi": "vé vào cửa, phí vào cửa", "roman": "ipjangnyo", "note": "[입짱뇨].", "example": "박물관 입장료는 무료예요.", "exampleVi": "Vào cửa bảo tàng miễn phí."},
-  {"ko": "유적지", "vi": "khu di tích", "roman": "yujeokji", "note": "[유적찌]. Hán Việt: di tích địa.", "example": "경주에는 유적지가 많아요.", "exampleVi": "Ở Gyeongju có nhiều khu di tích."},
-  {"ko": "기념품", "vi": "quà lưu niệm", "roman": "ginyeompum", "note": "Hán Việt: kỷ niệm phẩm.", "example": "친구들에게 줄 기념품을 샀어요.", "exampleVi": "Tôi đã mua quà lưu niệm tặng bạn bè."},
-  {"ko": "특산물", "vi": "đặc sản", "roman": "teuksanmul", "note": "[특싼물]. Hán Việt: đặc sản vật.", "example": "귤은 제주도의 특산물이에요.", "exampleVi": "Quýt là đặc sản của đảo Jeju."},
-  {"ko": "맛집", "vi": "quán ăn ngon có tiếng", "roman": "matjip", "note": "[맏찝].", "example": "이 골목에 맛집이 많아요.", "exampleVi": "Trong ngõ này có nhiều quán ngon."},
-  {"ko": "해돋이", "vi": "bình minh, cảnh mặt trời mọc", "roman": "haedoji", "note": "[해도지] – ㄷ + 이 đọc thành 지.", "example": "바다에서 해돋이를 봤어요.", "exampleVi": "Tôi đã ngắm mặt trời mọc trên biển."},
-  {"ko": "단풍", "vi": "lá mùa thu (đổi màu)", "roman": "danpung", "note": "Hán Việt: đan phong.", "example": "가을에는 단풍을 보러 산에 가요.", "exampleVi": "Mùa thu người ta lên núi ngắm lá đổi màu."},
-  {"ko": "추천하다", "vi": "giới thiệu, đề xuất", "roman": "chucheonhada", "example": "좋은 여행지를 추천해 주세요.", "exampleVi": "Hãy giới thiệu cho tôi nơi du lịch hay."},
-  {"ko": "안내하다", "vi": "hướng dẫn, dẫn đường", "roman": "annaehada", "example": "현지 친구가 시내를 안내해 줬어요.", "exampleVi": "Người bạn bản địa đã dẫn tôi đi tham quan trung tâm."},
-  {"ko": "둘러보다", "vi": "đi xem quanh, tham quan một vòng", "roman": "dulleoboda", "example": "오전에는 시장을 둘러봤어요.", "exampleVi": "Buổi sáng tôi đi một vòng quanh chợ."},
-  {"ko": "붐비다", "vi": "đông đúc, chật ních", "roman": "bumbida", "example": "관광지가 주말에는 붐비지만 평일에는 조용해요.", "exampleVi": "Điểm du lịch cuối tuần thì đông nhưng ngày thường thì vắng."},
-  {"ko": "인상적이다", "vi": "gây ấn tượng", "roman": "insangjeogida", "note": "Hán Việt: ấn tượng đích.", "example": "그 도시의 야경이 아주 인상적이었어요.", "exampleVi": "Cảnh đêm của thành phố đó rất ấn tượng."}
+  {"ko": "관광지", "vi": "điểm du lịch", "roman": "gwangwangji", "note": "Hán Việt: quan quang địa.", "example": "이 섬은 유명한 [관광지]예요.", "exampleVi": "Hòn đảo này là điểm du lịch nổi tiếng."},
+  {"ko": "경치", "vi": "phong cảnh", "roman": "gyeongchi", "note": "Hán Việt: cảnh trí.", "example": "케이블카를 타고 산 위에서 [경치]를 구경했어요.", "exampleVi": "Tôi đi cáp treo lên núi và ngắm phong cảnh."},
+  {"ko": "숙소", "vi": "chỗ ở, nơi nghỉ (khi du lịch)", "roman": "sukso", "note": "[숙쏘]. Hán Việt: túc sở.", "example": "[숙소]는 바다에서 가까워요.", "exampleVi": "Chỗ ở gần biển."},
+  {"ko": "예약하다", "vi": "đặt trước", "roman": "yeyakada", "note": "[예야카다]. Hán Việt: dự ước.", "example": "여행을 가기 전에 숙소를 [예약했어요].", "exampleVi": "Tôi đã đặt chỗ ở trước khi đi du lịch."},
+  {"ko": "일정", "vi": "lịch trình", "roman": "iljeong", "note": "[일쩡]. Hán Việt: nhật trình.", "example": "여행 [일정]이 어떻게 돼요?", "exampleVi": "Lịch trình chuyến đi thế nào?"},
+  {"ko": "출발하다", "vi": "xuất phát, khởi hành", "roman": "chulbalhada", "note": "Hán Việt: xuất phát.", "example": "우리는 새벽 다섯 시에 [출발했어요].", "exampleVi": "Chúng tôi xuất phát lúc năm giờ sáng."},
+  {"ko": "입장료", "vi": "vé vào cửa, phí vào cửa", "roman": "ipjangnyo", "note": "[입짱뇨].", "example": "박물관 [입장료]는 무료예요.", "exampleVi": "Vào cửa bảo tàng miễn phí."},
+  {"ko": "유적지", "vi": "khu di tích", "roman": "yujeokji", "note": "[유적찌]. Hán Việt: di tích địa.", "example": "경주에는 [유적지]가 많아요.", "exampleVi": "Ở Gyeongju có nhiều khu di tích."},
+  {"ko": "기념품", "vi": "quà lưu niệm", "roman": "ginyeompum", "note": "Hán Việt: kỷ niệm phẩm.", "example": "친구들에게 줄 [기념품]을 샀어요.", "exampleVi": "Tôi đã mua quà lưu niệm tặng bạn bè."},
+  {"ko": "특산물", "vi": "đặc sản", "roman": "teuksanmul", "note": "[특싼물]. Hán Việt: đặc sản vật.", "example": "귤은 제주도의 [특산물]이에요.", "exampleVi": "Quýt là đặc sản của đảo Jeju."},
+  {"ko": "맛집", "vi": "quán ăn ngon có tiếng", "roman": "matjip", "note": "[맏찝].", "example": "이 골목에 [맛집]이 많아요.", "exampleVi": "Trong ngõ này có nhiều quán ngon."},
+  {"ko": "해돋이", "vi": "bình minh, cảnh mặt trời mọc", "roman": "haedoji", "note": "[해도지] – ㄷ + 이 đọc thành 지.", "example": "바다에서 [해돋이]를 봤어요.", "exampleVi": "Tôi đã ngắm mặt trời mọc trên biển."},
+  {"ko": "단풍", "vi": "lá mùa thu (đổi màu)", "roman": "danpung", "note": "Hán Việt: đan phong.", "example": "가을에는 [단풍]을 보러 산에 가요.", "exampleVi": "Mùa thu người ta lên núi ngắm lá đổi màu."},
+  {"ko": "추천하다", "vi": "giới thiệu, đề xuất", "roman": "chucheonhada", "example": "좋은 여행지를 [추천해] 주세요.", "exampleVi": "Hãy giới thiệu cho tôi nơi du lịch hay."},
+  {"ko": "안내하다", "vi": "hướng dẫn, dẫn đường", "roman": "annaehada", "example": "현지 친구가 시내를 [안내해] 줬어요.", "exampleVi": "Người bạn bản địa đã dẫn tôi đi tham quan trung tâm."},
+  {"ko": "둘러보다", "vi": "đi xem quanh, tham quan một vòng", "roman": "dulleoboda", "example": "오전에는 시장을 [둘러봤어요].", "exampleVi": "Buổi sáng tôi đi một vòng quanh chợ."},
+  {"ko": "붐비다", "vi": "đông đúc, chật ních", "roman": "bumbida", "example": "관광지가 주말에는 [붐비지만] 평일에는 조용해요.", "exampleVi": "Điểm du lịch cuối tuần thì đông nhưng ngày thường thì vắng."},
+  {"ko": "인상적이다", "vi": "gây ấn tượng", "roman": "insangjeogida", "note": "Hán Việt: ấn tượng đích.", "example": "그 도시의 야경이 아주 [인상적이었어요].", "exampleVi": "Cảnh đêm của thành phố đó rất ấn tượng."}
  ],
  "grammar": [
   {"pattern": "Gián tiếp -다고 하다", "meaning": "nói rằng …, bảo là …", "explanation": "Dùng để thuật lại câu kể của người khác (hoặc của chính mình). Dù câu gốc lịch sự hay thân mật, phần trước 고 đều chuyển về dạng trơn: 바빠요 → 바쁘다고 해요. Với danh từ là (이)라고 하다, cùng hình thức với N(이)라고 하다 (tên là) đã học. Nếu trong câu gốc có 저/나 chỉ người nói, khi thuật lại đổi thành 자기 hoặc tên người đó. Động từ ở cuối có thể là 하다 hoặc 말하다; kể việc đã nghe thì dùng 했어요.", "rules": [
@@ -30,9 +30,9 @@
    "❌ 경치가 아름답는다고 했어요. → ✅ 경치가 아름답다고 했어요. (tính từ gắn thẳng 다고)",
    "❌ 여기가 유적지다고 해요. → ✅ 여기가 유적지라고 해요. (danh từ dùng (이)라고)"
   ], "examples": [
-   {"ko": "지수 씨가 제주도 경치가 아름답다고 했어요.", "vi": "Ji-su nói phong cảnh đảo Jeju rất đẹp."},
-   {"ko": "친구가 내일 부산으로 떠난다고 해요.", "vi": "Bạn tôi bảo ngày mai sẽ đi Busan."},
-   {"ko": "하나 씨는 벌써 숙소를 예약했다고 했어요.", "vi": "Ha-na nói là đã đặt chỗ ở rồi."}
+   {"ko": "지수 씨가 제주도 경치가 아름답[다고 했어요].", "vi": "Ji-su nói phong cảnh đảo Jeju rất đẹp."},
+   {"ko": "친구가 내일 부산으로 떠[난다고 해요].", "vi": "Bạn tôi bảo ngày mai sẽ đi Busan."},
+   {"ko": "하나 씨는 벌써 숙소를 예약[했다고 했어요].", "vi": "Ha-na nói là đã đặt chỗ ở rồi."}
   ]},
   {"pattern": "Gián tiếp -냐고 하다", "meaning": "hỏi là …, hỏi xem …", "explanation": "Dùng để thuật lại câu hỏi. Cuối câu có thể là 하다, nhưng thường gặp 묻다 và 물어보다 hơn. Trong lời nói hiện nay, người ta gắn -냐고 thẳng vào thân động từ lẫn tính từ; trong văn viết cẩn thận còn gặp -느냐고 (động từ) và -(으)냐고 (tính từ). Từ để hỏi như 어디, 언제, 뭐 giữ nguyên chỗ. Không viết dấu hỏi sau 냐고. Khác với -다고 하다 (thuật lại câu kể), -냐고 하다 chỉ dùng khi câu gốc là câu hỏi.", "rules": [
    {"condition": "Động từ, tính từ, hiện tại", "form": "V/A + 냐고 하다", "sample": "가다 → 가냐고, 먹다 → 먹냐고, 좋다 → 좋냐고"},
@@ -43,9 +43,9 @@
    "❌ 친구가 어디에 간다고 물어봤어요. → ✅ 친구가 어디에 가냐고 물어봤어요. (thuật lại câu hỏi dùng 냐고)",
    "❌ 숙소가 멀냐고 했어요. → ✅ 숙소가 머냐고 했어요. (ㄹ rụng trước ㄴ)"
   ], "examples": [
-   {"ko": "어머니가 언제 돌아오냐고 물어보셨어요.", "vi": "Mẹ hỏi tôi khi nào về."},
-   {"ko": "친구가 여행이 재미있었냐고 했어요.", "vi": "Bạn tôi hỏi chuyến đi có vui không."},
-   {"ko": "직원에게 입장료가 얼마냐고 물어봤어요.", "vi": "Tôi hỏi nhân viên vé vào cửa bao nhiêu tiền."}
+   {"ko": "어머니가 언제 돌아오[냐고 물어보셨어요].", "vi": "Mẹ hỏi tôi khi nào về."},
+   {"ko": "친구가 여행이 재미있[었냐고 했어요].", "vi": "Bạn tôi hỏi chuyến đi có vui không."},
+   {"ko": "직원에게 입장료가 얼마[냐고 물어봤어요].", "vi": "Tôi hỏi nhân viên vé vào cửa bao nhiêu tiền."}
   ]},
   {"pattern": "V-(으)ㄹ까 하다", "meaning": "đang tính, định bụng sẽ …", "explanation": "Diễn tả ý định còn mơ hồ, đang cân nhắc, có thể thay đổi. Chủ ngữ là người nói (저, 우리). Vì thế nhẹ hơn -(으)려고 하다, -(으)ㄹ 생각이다 (định làm) và nhẹ hơn nhiều so với -기로 하다 (đã quyết định). Thường dùng ở hiện tại -(으)ㄹ까 해요, hoặc -(으)ㄹ까 하는데 để nói tiếp, hỏi ý kiến người nghe. Đừng nhầm với -(으)ㄹ까요? là câu rủ rê.", "rules": [
    {"condition": "Không có patchim", "form": "V + ㄹ까 하다", "sample": "가다 → 갈까 해요, 쉬다 → 쉴까 해요"},
@@ -57,9 +57,9 @@
    "❌ 주말에 여행을 갈까 할 거예요. → ✅ 주말에 여행을 갈까 해요. (하다 không chia tương lai)",
    "❌ 집에서 쉬을까 해요. → ✅ 집에서 쉴까 해요. (không có patchim thì chỉ thêm ㄹ까)"
   ], "examples": [
-   {"ko": "이번 휴가에는 바닷가에 갈까 해요.", "vi": "Kỳ nghỉ này tôi đang tính đi biển."},
-   {"ko": "숙소는 시내에 있는 호텔로 예약할까 해요.", "vi": "Chỗ ở thì tôi đang tính đặt khách sạn ở trung tâm."},
-   {"ko": "내일은 유적지를 둘러볼까 하는데 같이 갈래요?", "vi": "Mai tôi tính đi xem khu di tích, bạn đi cùng không?"}
+   {"ko": "이번 휴가에는 바닷가에 [갈까 해요].", "vi": "Kỳ nghỉ này tôi đang tính đi biển."},
+   {"ko": "숙소는 시내에 있는 호텔로 예약[할까 해요].", "vi": "Chỗ ở thì tôi đang tính đặt khách sạn ở trung tâm."},
+   {"ko": "내일은 유적지를 둘러[볼까 하는데] 같이 갈래요?", "vi": "Mai tôi tính đi xem khu di tích, bạn đi cùng không?"}
   ]}
  ],
  "dialogue": {

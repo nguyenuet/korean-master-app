@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "작품", "vi": "tác phẩm", "roman": "jakpum", "note": "작품 = tác phẩm (từ Hán Hàn), dùng cho phim, tranh, tiểu thuyết.", "example": "이 작품은 실제 이야기로 만들었어요.", "exampleVi": "Tác phẩm này được làm từ câu chuyện có thật."},
-  {"ko": "결말", "vi": "kết cục, đoạn kết", "roman": "gyeolmal", "note": "행복한 결말 = kết thúc có hậu, 슬픈 결말 = kết buồn.", "example": "두 사람이 헤어지는 결말이라서 너무 슬펐어요.", "exampleVi": "Vì kết cục là hai người chia tay nên buồn quá."},
-  {"ko": "시청자", "vi": "khán giả xem truyền hình", "roman": "sicheongja", "note": "Khán giả xem phim rạp, xem biểu diễn thì gọi là 관객.", "example": "시청자들이 드라마 게시판에 의견을 썼어요.", "exampleVi": "Khán giả đã viết ý kiến lên diễn đàn của bộ phim."},
-  {"ko": "대사", "vi": "lời thoại", "roman": "daesa", "example": "그 배우는 대사를 아주 빨리 외워요.", "exampleVi": "Diễn viên đó thuộc lời thoại rất nhanh."},
-  {"ko": "대본", "vi": "kịch bản", "roman": "daebon", "example": "배우들이 대본을 읽으면서 연습해요.", "exampleVi": "Các diễn viên vừa đọc kịch bản vừa tập."},
-  {"ko": "역할", "vi": "vai, vai trò", "roman": "yeokhal", "note": "[여칼]. N 역할을 하다/맡다 = đóng vai, đảm nhận vai.", "example": "그 배우는 의사 역할을 했어요.", "exampleVi": "Diễn viên đó đóng vai bác sĩ."},
-  {"ko": "연기하다", "vi": "diễn xuất", "roman": "yeongihada", "note": "연기 = diễn xuất. Từ đồng âm 연기 còn có nghĩa “khói” và “hoãn lại”.", "example": "신인 배우인데 정말 잘 연기해요.", "exampleVi": "Tuy là diễn viên mới nhưng diễn rất hay."},
-  {"ko": "출연하다", "vi": "tham gia (phim, chương trình)", "roman": "churyeonhada", "note": "[추련하다]. N에 출연하다.", "example": "제가 좋아하는 가수가 드라마에 출연해요.", "exampleVi": "Ca sĩ tôi thích tham gia đóng phim truyền hình."},
-  {"ko": "배경", "vi": "bối cảnh, phông nền", "roman": "baegyeong", "note": "배경 = bối cảnh (từ Hán Hàn). 배경 음악 = nhạc nền.", "example": "이 영화의 배경은 조선 시대예요.", "exampleVi": "Bối cảnh của bộ phim này là thời Joseon."},
-  {"ko": "반전", "vi": "cú lật, bước ngoặt bất ngờ", "roman": "banjeon", "example": "마지막에 반전이 있어서 깜짝 놀랐어요.", "exampleVi": "Cuối phim có cú lật nên tôi giật cả mình."},
-  {"ko": "예고편", "vi": "đoạn giới thiệu phim (trailer)", "roman": "yegopyeon", "example": "예고편을 보고 그 영화가 보고 싶어졌어요.", "exampleVi": "Xem trailer xong tôi thấy muốn xem phim."},
-  {"ko": "사극", "vi": "phim cổ trang, phim lịch sử", "roman": "sageuk", "example": "사극에는 옛날 말이 많이 나와서 어려워요.", "exampleVi": "Phim cổ trang có nhiều từ ngữ ngày xưa nên khó."},
-  {"ko": "방송하다", "vi": "phát sóng", "roman": "bangsonghada", "note": "방송국 = đài truyền hình, đài phát thanh.", "example": "그 드라마는 토요일 밤에 방송해요.", "exampleVi": "Bộ phim truyền hình đó phát sóng vào tối thứ Bảy."},
-  {"ko": "시청률", "vi": "tỉ lệ người xem (rating)", "roman": "sicheongnyul", "note": "[시청뉼]", "example": "요즘 이 드라마의 시청률이 아주 높아요.", "exampleVi": "Dạo này rating của bộ phim này rất cao."},
-  {"ko": "인기를 끌다", "vi": "thu hút, được yêu thích", "roman": "ingireul kkeulda", "note": "인기 đọc là [인끼].", "example": "한국 드라마가 베트남에서 인기를 끌고 있어요.", "exampleVi": "Phim truyền hình Hàn Quốc đang được yêu thích ở Việt Nam."},
-  {"ko": "흥미롭다", "vi": "thú vị, gây hứng thú", "roman": "heungmiropda", "note": "[흥미롭따]. Bất quy tắc ㅂ: 흥미로워요.", "example": "두 주인공의 관계가 아주 흥미로워요.", "exampleVi": "Mối quan hệ của hai nhân vật chính rất thú vị."},
-  {"ko": "악역", "vi": "vai phản diện", "roman": "agyeok", "note": "[아격]", "example": "그 배우는 이번에 악역을 맡았어요.", "exampleVi": "Lần này diễn viên đó nhận vai phản diện."},
-  {"ko": "촬영하다", "vi": "quay phim, chụp hình", "roman": "chwaryeonghada", "note": "[촤령하다]", "example": "이 드라마는 제주도에서 촬영했어요.", "exampleVi": "Bộ phim truyền hình này được quay ở đảo Jeju."}
+  {"ko": "작품", "vi": "tác phẩm", "roman": "jakpum", "note": "작품 = tác phẩm (từ Hán Hàn), dùng cho phim, tranh, tiểu thuyết.", "example": "이 [작품]은 실제 이야기로 만들었어요.", "exampleVi": "Tác phẩm này được làm từ câu chuyện có thật."},
+  {"ko": "결말", "vi": "kết cục, đoạn kết", "roman": "gyeolmal", "note": "행복한 결말 = kết thúc có hậu, 슬픈 결말 = kết buồn.", "example": "두 사람이 헤어지는 [결말]이라서 너무 슬펐어요.", "exampleVi": "Vì kết cục là hai người chia tay nên buồn quá."},
+  {"ko": "시청자", "vi": "khán giả xem truyền hình", "roman": "sicheongja", "note": "Khán giả xem phim rạp, xem biểu diễn thì gọi là 관객.", "example": "[시청자]들이 드라마 게시판에 의견을 썼어요.", "exampleVi": "Khán giả đã viết ý kiến lên diễn đàn của bộ phim."},
+  {"ko": "대사", "vi": "lời thoại", "roman": "daesa", "example": "그 배우는 [대사]를 아주 빨리 외워요.", "exampleVi": "Diễn viên đó thuộc lời thoại rất nhanh."},
+  {"ko": "대본", "vi": "kịch bản", "roman": "daebon", "example": "배우들이 [대본]을 읽으면서 연습해요.", "exampleVi": "Các diễn viên vừa đọc kịch bản vừa tập."},
+  {"ko": "역할", "vi": "vai, vai trò", "roman": "yeokhal", "note": "[여칼]. N 역할을 하다/맡다 = đóng vai, đảm nhận vai.", "example": "그 배우는 의사 [역할]을 했어요.", "exampleVi": "Diễn viên đó đóng vai bác sĩ."},
+  {"ko": "연기하다", "vi": "diễn xuất", "roman": "yeongihada", "note": "연기 = diễn xuất. Từ đồng âm 연기 còn có nghĩa “khói” và “hoãn lại”.", "example": "신인 배우인데 정말 잘 [연기해요].", "exampleVi": "Tuy là diễn viên mới nhưng diễn rất hay."},
+  {"ko": "출연하다", "vi": "tham gia (phim, chương trình)", "roman": "churyeonhada", "note": "[추련하다]. N에 출연하다.", "example": "제가 좋아하는 가수가 드라마에 [출연해요].", "exampleVi": "Ca sĩ tôi thích tham gia đóng phim truyền hình."},
+  {"ko": "배경", "vi": "bối cảnh, phông nền", "roman": "baegyeong", "note": "배경 = bối cảnh (từ Hán Hàn). 배경 음악 = nhạc nền.", "example": "이 영화의 [배경]은 조선 시대예요.", "exampleVi": "Bối cảnh của bộ phim này là thời Joseon."},
+  {"ko": "반전", "vi": "cú lật, bước ngoặt bất ngờ", "roman": "banjeon", "example": "마지막에 [반전]이 있어서 깜짝 놀랐어요.", "exampleVi": "Cuối phim có cú lật nên tôi giật cả mình."},
+  {"ko": "예고편", "vi": "đoạn giới thiệu phim (trailer)", "roman": "yegopyeon", "example": "[예고편]을 보고 그 영화가 보고 싶어졌어요.", "exampleVi": "Xem trailer xong tôi thấy muốn xem phim."},
+  {"ko": "사극", "vi": "phim cổ trang, phim lịch sử", "roman": "sageuk", "example": "[사극]에는 옛날 말이 많이 나와서 어려워요.", "exampleVi": "Phim cổ trang có nhiều từ ngữ ngày xưa nên khó."},
+  {"ko": "방송하다", "vi": "phát sóng", "roman": "bangsonghada", "note": "방송국 = đài truyền hình, đài phát thanh.", "example": "그 드라마는 토요일 밤에 [방송해요].", "exampleVi": "Bộ phim truyền hình đó phát sóng vào tối thứ Bảy."},
+  {"ko": "시청률", "vi": "tỉ lệ người xem (rating)", "roman": "sicheongnyul", "note": "[시청뉼]", "example": "요즘 이 드라마의 [시청률]이 아주 높아요.", "exampleVi": "Dạo này rating của bộ phim này rất cao."},
+  {"ko": "인기를 끌다", "vi": "thu hút, được yêu thích", "roman": "ingireul kkeulda", "note": "인기 đọc là [인끼].", "example": "한국 드라마가 베트남에서 [인기를 끌고] 있어요.", "exampleVi": "Phim truyền hình Hàn Quốc đang được yêu thích ở Việt Nam."},
+  {"ko": "흥미롭다", "vi": "thú vị, gây hứng thú", "roman": "heungmiropda", "note": "[흥미롭따]. Bất quy tắc ㅂ: 흥미로워요.", "example": "두 주인공의 관계가 아주 [흥미로워요].", "exampleVi": "Mối quan hệ của hai nhân vật chính rất thú vị."},
+  {"ko": "악역", "vi": "vai phản diện", "roman": "agyeok", "note": "[아격]", "example": "그 배우는 이번에 [악역]을 맡았어요.", "exampleVi": "Lần này diễn viên đó nhận vai phản diện."},
+  {"ko": "촬영하다", "vi": "quay phim, chụp hình", "roman": "chwaryeonghada", "note": "[촤령하다]", "example": "이 드라마는 제주도에서 [촬영했어요].", "exampleVi": "Bộ phim truyền hình này được quay ở đảo Jeju."}
  ],
  "grammar": [
   {
@@ -36,9 +36,9 @@
     "❌ 아무리 피곤해도 일찍 잤어요. → ✅ 아무리 피곤해도 드라마를 꼭 봐요. (Vế sau phải trái với điều dễ đoán từ vế trước.)"
    ],
    "examples": [
-    {"ko": "아무리 슬픈 영화를 봐도 안 울어요.", "vi": "Dù xem phim buồn đến đâu tôi cũng không khóc."},
-    {"ko": "아무리 비싸도 그 콘서트 표는 살 거예요.", "vi": "Dù đắt đến đâu tôi cũng sẽ mua vé buổi hòa nhạc đó."},
-    {"ko": "아무리 생각해도 배우 이름이 생각 안 나요.", "vi": "Nghĩ thế nào tôi cũng không nhớ ra tên diễn viên."}
+    {"ko": "[아무리] 슬픈 영화를 [봐도] 안 울어요.", "vi": "Dù xem phim buồn đến đâu tôi cũng không khóc."},
+    {"ko": "[아무리] 비싸[도] 그 콘서트 표는 살 거예요.", "vi": "Dù đắt đến đâu tôi cũng sẽ mua vé buổi hòa nhạc đó."},
+    {"ko": "[아무리] 생각[해도] 배우 이름이 생각 안 나요.", "vi": "Nghĩ thế nào tôi cũng không nhớ ra tên diễn viên."}
    ]
   },
   {
@@ -57,9 +57,9 @@
     "❌ (cả hai cùng biết) 우리 어제 만났거든요. → ✅ 우리 어제 만났지요? (Điều người nghe đã biết thì không dùng -거든요.)"
    ],
    "examples": [
-    {"ko": "이 영화는 안 볼래요. 벌써 두 번 봤거든요.", "vi": "Tôi không xem phim này đâu. Vì tôi đã xem hai lần rồi mà."},
-    {"ko": "오늘은 일찍 집에 가야 해요. 좋아하는 드라마를 방송하거든요.", "vi": "Hôm nay tôi phải về nhà sớm. Vì có chiếu phim tôi thích mà."},
-    {"ko": "공포 영화는 싫어요. 제가 겁이 많거든요.", "vi": "Tôi không thích phim kinh dị đâu. Vì tôi nhát lắm."}
+    {"ko": "이 영화는 안 볼래요. 벌써 두 번 [봤거든요].", "vi": "Tôi không xem phim này đâu. Vì tôi đã xem hai lần rồi mà."},
+    {"ko": "오늘은 일찍 집에 가야 해요. 좋아하는 드라마를 방송하[거든요].", "vi": "Hôm nay tôi phải về nhà sớm. Vì có chiếu phim tôi thích mà."},
+    {"ko": "공포 영화는 싫어요. 제가 겁이 많[거든요].", "vi": "Tôi không thích phim kinh dị đâu. Vì tôi nhát lắm."}
    ]
   },
   {
@@ -77,9 +77,9 @@
     "❌ (chưa xem, chỉ nghe bạn kể) 그 영화가 재미있던데요. → ✅ 친구가 그 영화가 재미있다고 했어요. (-던데요 chỉ dùng cho điều mình trực tiếp trải qua.)"
    ],
    "examples": [
-    {"ko": "어제 극장에 갔는데 사람이 정말 많던데요.", "vi": "Hôm qua tôi đến rạp, thấy đông người lắm đấy."},
-    {"ko": "그 배우는 노래도 잘하던데요.", "vi": "Tôi thấy diễn viên đó hát cũng hay đấy."},
-    {"ko": "제가 도착했을 때 영화가 벌써 시작했던데요.", "vi": "Lúc tôi đến nơi thì phim đã bắt đầu rồi."}
+    {"ko": "어제 극장에 갔는데 사람이 정말 많[던데요].", "vi": "Hôm qua tôi đến rạp, thấy đông người lắm đấy."},
+    {"ko": "그 배우는 노래도 잘하[던데요].", "vi": "Tôi thấy diễn viên đó hát cũng hay đấy."},
+    {"ko": "제가 도착했을 때 영화가 벌써 시작[했던데요].", "vi": "Lúc tôi đến nơi thì phim đã bắt đầu rồi."}
    ]
   }
  ],

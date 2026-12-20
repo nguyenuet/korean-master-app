@@ -5,14 +5,14 @@
    "vi": "truyền thống",
    "roman": "jeontong",
    "note": "전통 = truyền thống (từ Hán Hàn). 전통 음식, 전통 음악, 전통문화.",
-   "example": "한국의 전통 음악을 들어 봤어요?",
+   "example": "한국의 [전통] 음악을 들어 봤어요?",
    "exampleVi": "Bạn đã nghe nhạc truyền thống Hàn Quốc bao giờ chưa?"
   },
   {
    "ko": "조상",
    "vi": "tổ tiên",
    "roman": "josang",
-   "example": "조상들의 지혜를 배울 수 있어요.",
+   "example": "[조상]들의 지혜를 배울 수 있어요.",
    "exampleVi": "Có thể học được trí tuệ của tổ tiên.",
    "note": "조상 = tổ tiên. 지혜 = trí tuệ."
   },
@@ -21,7 +21,7 @@
    "vi": "nhà truyền thống Hàn Quốc",
    "roman": "hanok",
    "note": "[하녹]",
-   "example": "한옥에서 하룻밤 자 봤어요.",
+   "example": "[한옥]에서 하룻밤 자 봤어요.",
    "exampleVi": "Tôi đã thử ngủ một đêm ở nhà truyền thống Hàn Quốc."
   },
   {
@@ -29,14 +29,14 @@
    "vi": "hệ thống sưởi sàn ondol",
    "roman": "ondol",
    "note": "Hơi nóng làm ấm sàn nhà từ bên dưới.",
-   "example": "온돌 덕분에 겨울에도 바닥이 따뜻해요.",
+   "example": "[온돌] 덕분에 겨울에도 바닥이 따뜻해요.",
    "exampleVi": "Nhờ hệ thống sưởi sàn mà mùa đông sàn nhà vẫn ấm."
   },
   {
    "ko": "마당",
    "vi": "sân nhà",
    "roman": "madang",
-   "example": "아이들이 마당에서 놀고 있어요.",
+   "example": "아이들이 [마당]에서 놀고 있어요.",
    "exampleVi": "Bọn trẻ đang chơi ngoài sân."
   },
   {
@@ -44,7 +44,7 @@
    "vi": "cung điện",
    "roman": "gunggwol",
    "note": "경복궁, 창덕궁 ở Seoul là các cung điện thời Joseon.",
-   "example": "주말에 궁궐을 구경했어요.",
+   "example": "주말에 [궁궐]을 구경했어요.",
    "exampleVi": "Cuối tuần tôi đã đi tham quan cung điện."
   },
   {
@@ -52,7 +52,7 @@
    "vi": "làng văn hóa dân gian",
    "roman": "minsokchon",
    "note": "민속 = dân tục, phong tục dân gian; 촌 = thôn, làng (từ Hán Hàn).",
-   "example": "민속촌에 가면 옛날 집을 볼 수 있어요.",
+   "example": "[민속촌]에 가면 옛날 집을 볼 수 있어요.",
    "exampleVi": "Đến làng văn hóa dân gian thì có thể xem nhà thời xưa."
   },
   {
@@ -60,7 +60,7 @@
    "vi": "múa mặt nạ",
    "roman": "talchum",
    "note": "탈 = mặt nạ, 춤 = điệu múa.",
-   "example": "탈춤 공연이 아주 재미있었어요.",
+   "example": "[탈춤] 공연이 아주 재미있었어요.",
    "exampleVi": "Buổi biểu diễn múa mặt nạ rất thú vị."
   },
   {
@@ -68,7 +68,7 @@
    "vi": "hát kể chuyện truyền thống pansori",
    "roman": "pansori",
    "note": "Một người hát kể chuyện, một người đánh trống đệm.",
-   "example": "판소리를 들으면서 눈물이 났어요.",
+   "example": "[판소리]를 들으면서 눈물이 났어요.",
    "exampleVi": "Nghe pansori mà tôi rơi nước mắt."
   },
   {
@@ -76,7 +76,7 @@
    "vi": "hòa tấu bốn nhạc cụ gõ truyền thống",
    "roman": "samullori",
    "note": "[사물로리]. 사물 = bốn nhạc cụ: 꽹과리, 징, 장구, 북.",
-   "example": "축제에서 사물놀이 공연을 봤어요.",
+   "example": "축제에서 [사물놀이] 공연을 봤어요.",
    "exampleVi": "Tôi đã xem biểu diễn nhạc gõ truyền thống ở lễ hội."
   },
   {
@@ -84,14 +84,14 @@
    "vi": "cái quạt tay",
    "roman": "buchae",
    "note": "부채춤 = múa quạt.",
-   "example": "친구에게 전통 부채를 선물했어요.",
+   "example": "친구에게 전통 [부채]를 선물했어요.",
    "exampleVi": "Tôi đã tặng bạn chiếc quạt truyền thống."
   },
   {
    "ko": "도자기",
    "vi": "đồ gốm sứ",
    "roman": "dojagi",
-   "example": "직접 만든 도자기에 이름을 썼어요.",
+   "example": "직접 만든 [도자기]에 이름을 썼어요.",
    "exampleVi": "Tôi đã viết tên lên món đồ gốm tự tay làm."
   },
   {
@@ -99,7 +99,7 @@
    "vi": "lễ hội",
    "roman": "chukje",
    "note": "[축쩨]",
-   "example": "가을에는 여러 도시에서 축제를 해요.",
+   "example": "가을에는 여러 도시에서 [축제]를 해요.",
    "exampleVi": "Vào mùa thu nhiều thành phố tổ chức lễ hội."
   },
   {
@@ -107,7 +107,7 @@
    "vi": "thứ đáng xem, cảnh để xem",
    "roman": "bolgeori",
    "note": "[볼꺼리]. Tương tự: 먹을거리 (đồ ăn).",
-   "example": "그 도시에는 볼거리가 많아요.",
+   "example": "그 도시에는 [볼거리]가 많아요.",
    "exampleVi": "Thành phố đó có nhiều thứ đáng xem."
   },
   {
@@ -115,7 +115,7 @@
    "vi": "xem (biểu diễn, triển lãm), tham quan",
    "roman": "gwallamhada",
    "note": "[괄람하다]. Trang trọng hơn 보다, 구경하다.",
-   "example": "박물관은 무료로 관람할 수 있습니다.",
+   "example": "박물관은 무료로 [관람할] 수 있습니다.",
    "exampleVi": "Có thể tham quan bảo tàng miễn phí."
   },
   {
@@ -123,7 +123,7 @@
    "vi": "trải nghiệm",
    "roman": "cheheomhada",
    "note": "체험 = thể nghiệm (từ Hán Hàn).",
-   "example": "외국인들이 김치 만들기를 체험했어요.",
+   "example": "외국인들이 김치 만들기를 [체험했어요].",
    "exampleVi": "Các bạn nước ngoài đã trải nghiệm làm kimchi."
   },
   {
@@ -131,14 +131,14 @@
    "vi": "phong tục",
    "roman": "pungseup",
    "note": "풍습 = phong tập (từ Hán Hàn). 풍습을 지키다 = giữ phong tục.",
-   "example": "나라마다 결혼 풍습이 달라요.",
+   "example": "나라마다 결혼 [풍습]이 달라요.",
    "exampleVi": "Mỗi nước có phong tục cưới hỏi khác nhau."
   },
   {
    "ko": "신기하다",
    "vi": "lạ và thú vị, kỳ diệu",
    "roman": "singihada",
-   "example": "처음 보는 전통 놀이가 신기했어요.",
+   "example": "처음 보는 전통 놀이가 [신기했어요].",
    "exampleVi": "Trò chơi truyền thống lần đầu thấy thật lạ và thú vị."
   }
  ],
@@ -171,15 +171,15 @@
    ],
    "examples": [
     {
-     "ko": "이 부채는 손바닥만 해요.",
+     "ko": "이 부채는 손바닥[만 해요].",
      "vi": "Cái quạt này chỉ bằng bàn tay."
     },
     {
-     "ko": "농구공만 한 수박을 샀어요.",
+     "ko": "농구공[만 한] 수박을 샀어요.",
      "vi": "Tôi đã mua quả dưa hấu to bằng quả bóng rổ."
     },
     {
-     "ko": "동생 키가 벌써 저만 해요.",
+     "ko": "동생 키가 벌써 저[만 해요].",
      "vi": "Em tôi đã cao bằng tôi rồi."
     }
    ]
@@ -212,15 +212,15 @@
    ],
    "examples": [
     {
-     "ko": "안동은 탈춤으로 유명해요.",
+     "ko": "안동은 탈춤[으로 유명해요].",
      "vi": "Andong nổi tiếng về múa mặt nạ."
     },
     {
-     "ko": "이천은 쌀과 도자기로 유명해요.",
+     "ko": "이천은 쌀과 도자기[로 유명해요].",
      "vi": "Icheon nổi tiếng về gạo và gốm sứ."
     },
     {
-     "ko": "하롱베이는 아름다운 경치로 유명한 곳이에요.",
+     "ko": "하롱베이는 아름다운 경치[로 유명한] 곳이에요.",
      "vi": "Vịnh Hạ Long là nơi nổi tiếng về cảnh đẹp."
     }
    ]
@@ -253,15 +253,15 @@
    ],
    "examples": [
     {
-     "ko": "배가 고프면 이 빵이라도 드세요.",
+     "ko": "배가 고프면 이 빵[이라도] 드세요.",
      "vi": "Nếu đói thì bạn ăn tạm cái bánh mì này đi."
     },
     {
-     "ko": "멀리 갈 수 없으면 가까운 박물관이라도 구경합시다.",
+     "ko": "멀리 갈 수 없으면 가까운 박물관[이라도] 구경합시다.",
      "vi": "Nếu không đi xa được thì ít ra mình cùng tham quan bảo tàng ở gần đi."
     },
     {
-     "ko": "바쁘지만 잠깐이라도 만나고 싶어요.",
+     "ko": "바쁘지만 잠깐[이라도] 만나고 싶어요.",
      "vi": "Tuy bận nhưng tôi vẫn muốn gặp bạn dù chỉ một lát."
     }
    ]

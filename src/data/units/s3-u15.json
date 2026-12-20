@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "예절", "vi": "phép lịch sự, lễ nghi", "roman": "yejeol", "note": "식사 예절 = phép lịch sự khi ăn uống, 전화 예절 = phép lịch sự khi gọi điện.", "example": "나라마다 식사 예절이 달라요.", "exampleVi": "Mỗi nước có phép lịch sự khi ăn uống khác nhau."},
-  {"ko": "규칙", "vi": "quy tắc, nội quy", "roman": "gyuchik", "note": "규칙 = quy tắc (từ Hán Hàn).", "example": "기숙사 규칙을 잘 읽어 보세요.", "exampleVi": "Hãy đọc kỹ nội quy ký túc xá."},
-  {"ko": "지키다", "vi": "tuân thủ, giữ gìn", "roman": "jikida", "note": "규칙을 지키다 (tuân thủ quy tắc), 약속을 지키다 (giữ lời hứa), 시간을 지키다 (đúng giờ).", "example": "약속 시간을 꼭 지켜 주세요.", "exampleVi": "Xin nhất định đúng giờ hẹn."},
-  {"ko": "어기다", "vi": "vi phạm, làm trái", "roman": "eogida", "note": "Trái nghĩa với 지키다.", "example": "규칙을 어기면 기숙사에서 나가야 해요.", "exampleVi": "Nếu vi phạm nội quy thì phải rời ký túc xá."},
-  {"ko": "호칭", "vi": "cách xưng hô, danh xưng", "roman": "hoching", "example": "한국어는 호칭이 많아서 처음에는 어려웠어요.", "exampleVi": "Tiếng Hàn có nhiều cách xưng hô nên lúc đầu tôi thấy khó."},
-  {"ko": "웃어른", "vi": "người lớn tuổi, bậc bề trên", "roman": "udeoreun", "note": "[우더른]", "example": "웃어른께 먼저 인사하세요.", "exampleVi": "Hãy chào người lớn tuổi trước."},
-  {"ko": "고개를 숙이다", "vi": "cúi đầu", "roman": "gogaereul sugida", "example": "한국 사람들은 고개를 숙여서 인사해요.", "exampleVi": "Người Hàn Quốc cúi đầu khi chào."},
-  {"ko": "공손하다", "vi": "lễ phép, kính cẩn", "roman": "gongsonhada", "example": "전화를 받을 때 공손하게 말하세요.", "exampleVi": "Khi nghe điện thoại hãy nói năng lễ phép."},
-  {"ko": "노약자석", "vi": "ghế ưu tiên (người già, người yếu)", "roman": "noyakjaseok", "note": "[노약짜석]. 노약자 = người già và người yếu.", "example": "노약자석에는 젊은 사람들이 잘 안 앉아요.", "exampleVi": "Người trẻ thường không ngồi vào ghế ưu tiên."},
-  {"ko": "예의", "vi": "lễ độ, phép tắc", "roman": "yeui", "note": "예의가 바르다 = lễ phép, 예의가 없다 = vô lễ.", "example": "그 학생은 예의가 바르고 친절해요.", "exampleVi": "Học sinh đó lễ phép và thân thiện."},
-  {"ko": "질서", "vi": "trật tự", "roman": "jilseo", "note": "[질써]. 질서를 지키다 = giữ trật tự.", "example": "지하철을 탈 때 질서를 지킵시다.", "exampleVi": "Hãy giữ trật tự khi lên tàu điện ngầm."},
-  {"ko": "안내문", "vi": "bản hướng dẫn, thông báo", "roman": "annaemun", "example": "박물관 입구에 안내문이 있어요.", "exampleVi": "Ở lối vào bảo tàng có bản hướng dẫn."},
-  {"ko": "새치기하다", "vi": "chen ngang", "roman": "saechigihada", "example": "줄을 설 때 새치기하지 마세요.", "exampleVi": "Khi xếp hàng đừng chen ngang."},
-  {"ko": "삼가다", "vi": "tránh, hạn chế (làm điều gì)", "roman": "samgada", "note": "Dạng đúng là 삼가다, không phải 삼가하다. Hay gặp trong thông báo: 삼가 주세요.", "example": "도서관에서는 통화를 삼가 주세요.", "exampleVi": "Trong thư viện xin tránh nói chuyện điện thoại."},
-  {"ko": "함부로", "vi": "tùy tiện, bừa bãi", "roman": "hamburo", "note": "Thường đi với câu mang ý không nên làm.", "example": "다른 사람의 물건을 함부로 만지지 마세요.", "exampleVi": "Đừng tùy tiện chạm vào đồ của người khác."},
-  {"ko": "실례하다", "vi": "thất lễ, làm phiền", "roman": "sillyehada", "note": "실례합니다 = xin lỗi, làm phiền (khi bắt chuyện); 실례지만 ... = xin lỗi, cho tôi hỏi ...", "example": "실례지만 여기가 어디예요?", "exampleVi": "Xin lỗi, cho tôi hỏi đây là đâu ạ?"},
-  {"ko": "금지하다", "vi": "cấm", "roman": "geumjihada", "note": "Trên biển báo hay viết: 출입 금지 (cấm vào), 흡연 금지 (cấm hút thuốc).", "example": "이 건물에서는 흡연을 금지하고 있습니다.", "exampleVi": "Tòa nhà này cấm hút thuốc."},
-  {"ko": "벌금", "vi": "tiền phạt", "roman": "beolgeum", "note": "벌금을 내다 = nộp phạt.", "example": "여기에 쓰레기를 버리면 벌금을 내야 해요.", "exampleVi": "Vứt rác ở đây thì phải nộp phạt."}
+  {"ko": "예절", "vi": "phép lịch sự, lễ nghi", "roman": "yejeol", "note": "식사 예절 = phép lịch sự khi ăn uống, 전화 예절 = phép lịch sự khi gọi điện.", "example": "나라마다 식사 [예절]이 달라요.", "exampleVi": "Mỗi nước có phép lịch sự khi ăn uống khác nhau."},
+  {"ko": "규칙", "vi": "quy tắc, nội quy", "roman": "gyuchik", "note": "규칙 = quy tắc (từ Hán Hàn).", "example": "기숙사 [규칙]을 잘 읽어 보세요.", "exampleVi": "Hãy đọc kỹ nội quy ký túc xá."},
+  {"ko": "지키다", "vi": "tuân thủ, giữ gìn", "roman": "jikida", "note": "규칙을 지키다 (tuân thủ quy tắc), 약속을 지키다 (giữ lời hứa), 시간을 지키다 (đúng giờ).", "example": "약속 시간을 꼭 [지켜] 주세요.", "exampleVi": "Xin nhất định đúng giờ hẹn."},
+  {"ko": "어기다", "vi": "vi phạm, làm trái", "roman": "eogida", "note": "Trái nghĩa với 지키다.", "example": "규칙을 [어기면] 기숙사에서 나가야 해요.", "exampleVi": "Nếu vi phạm nội quy thì phải rời ký túc xá."},
+  {"ko": "호칭", "vi": "cách xưng hô, danh xưng", "roman": "hoching", "example": "한국어는 [호칭]이 많아서 처음에는 어려웠어요.", "exampleVi": "Tiếng Hàn có nhiều cách xưng hô nên lúc đầu tôi thấy khó."},
+  {"ko": "웃어른", "vi": "người lớn tuổi, bậc bề trên", "roman": "udeoreun", "note": "[우더른]", "example": "[웃어른]께 먼저 인사하세요.", "exampleVi": "Hãy chào người lớn tuổi trước."},
+  {"ko": "고개를 숙이다", "vi": "cúi đầu", "roman": "gogaereul sugida", "example": "한국 사람들은 [고개를 숙여서] 인사해요.", "exampleVi": "Người Hàn Quốc cúi đầu khi chào."},
+  {"ko": "공손하다", "vi": "lễ phép, kính cẩn", "roman": "gongsonhada", "example": "전화를 받을 때 [공손하게] 말하세요.", "exampleVi": "Khi nghe điện thoại hãy nói năng lễ phép."},
+  {"ko": "노약자석", "vi": "ghế ưu tiên (người già, người yếu)", "roman": "noyakjaseok", "note": "[노약짜석]. 노약자 = người già và người yếu.", "example": "[노약자석]에는 젊은 사람들이 잘 안 앉아요.", "exampleVi": "Người trẻ thường không ngồi vào ghế ưu tiên."},
+  {"ko": "예의", "vi": "lễ độ, phép tắc", "roman": "yeui", "note": "예의가 바르다 = lễ phép, 예의가 없다 = vô lễ.", "example": "그 학생은 [예의]가 바르고 친절해요.", "exampleVi": "Học sinh đó lễ phép và thân thiện."},
+  {"ko": "질서", "vi": "trật tự", "roman": "jilseo", "note": "[질써]. 질서를 지키다 = giữ trật tự.", "example": "지하철을 탈 때 [질서]를 지킵시다.", "exampleVi": "Hãy giữ trật tự khi lên tàu điện ngầm."},
+  {"ko": "안내문", "vi": "bản hướng dẫn, thông báo", "roman": "annaemun", "example": "박물관 입구에 [안내문]이 있어요.", "exampleVi": "Ở lối vào bảo tàng có bản hướng dẫn."},
+  {"ko": "새치기하다", "vi": "chen ngang", "roman": "saechigihada", "example": "줄을 설 때 [새치기하지] 마세요.", "exampleVi": "Khi xếp hàng đừng chen ngang."},
+  {"ko": "삼가다", "vi": "tránh, hạn chế (làm điều gì)", "roman": "samgada", "note": "Dạng đúng là 삼가다, không phải 삼가하다. Hay gặp trong thông báo: 삼가 주세요.", "example": "도서관에서는 통화를 [삼가] 주세요.", "exampleVi": "Trong thư viện xin tránh nói chuyện điện thoại."},
+  {"ko": "함부로", "vi": "tùy tiện, bừa bãi", "roman": "hamburo", "note": "Thường đi với câu mang ý không nên làm.", "example": "다른 사람의 물건을 [함부로] 만지지 마세요.", "exampleVi": "Đừng tùy tiện chạm vào đồ của người khác."},
+  {"ko": "실례하다", "vi": "thất lễ, làm phiền", "roman": "sillyehada", "note": "실례합니다 = xin lỗi, làm phiền (khi bắt chuyện); 실례지만 ... = xin lỗi, cho tôi hỏi ...", "example": "[실례지만] 여기가 어디예요?", "exampleVi": "Xin lỗi, cho tôi hỏi đây là đâu ạ?"},
+  {"ko": "금지하다", "vi": "cấm", "roman": "geumjihada", "note": "Trên biển báo hay viết: 출입 금지 (cấm vào), 흡연 금지 (cấm hút thuốc).", "example": "이 건물에서는 흡연을 [금지하고] 있습니다.", "exampleVi": "Tòa nhà này cấm hút thuốc."},
+  {"ko": "벌금", "vi": "tiền phạt", "roman": "beolgeum", "note": "벌금을 내다 = nộp phạt.", "example": "여기에 쓰레기를 버리면 [벌금]을 내야 해요.", "exampleVi": "Vứt rác ở đây thì phải nộp phạt."}
  ],
  "grammar": [
   {
@@ -36,9 +36,9 @@
     "❌ 선생님 말씀을 대로 했어요. → ✅ 선생님 말씀대로 했어요. (Không thêm 을/를 trước 대로.)"
    ],
    "examples": [
-    {"ko": "규칙대로 하지 않으면 벌금을 내야 해요.", "vi": "Không làm theo đúng quy tắc thì phải nộp phạt."},
-    {"ko": "제가 하는 대로 따라 하세요.", "vi": "Hãy làm theo đúng như tôi làm."},
-    {"ko": "어머니가 가르쳐 주신 대로 인사했어요.", "vi": "Tôi đã chào đúng như mẹ dạy."}
+    {"ko": "규칙[대로] 하지 않으면 벌금을 내야 해요.", "vi": "Không làm theo đúng quy tắc thì phải nộp phạt."},
+    {"ko": "제가 하[는 대로] 따라 하세요.", "vi": "Hãy làm theo đúng như tôi làm."},
+    {"ko": "어머니가 가르쳐 주[신 대로] 인사했어요.", "vi": "Tôi đã chào đúng như mẹ dạy."}
    ]
   },
   {
@@ -56,9 +56,9 @@
     "❌ 줄을 서지 않으면 안 되요. → ✅ 줄을 서지 않으면 안 돼요. (되 + 어요 viết là 돼요.)"
    ],
    "examples": [
-    {"ko": "회사에서는 존댓말을 쓰지 않으면 안 돼요.", "vi": "Ở công ty không dùng kính ngữ là không được."},
-    {"ko": "차를 탈 때는 안전벨트를 매지 않으면 안 됩니다.", "vi": "Khi đi ô tô nhất định phải thắt dây an toàn."},
-    {"ko": "시험을 볼 때 학생증을 보여 주지 않으면 안 돼요.", "vi": "Khi đi thi nhất định phải xuất trình thẻ sinh viên."}
+    {"ko": "회사에서는 존댓말을 쓰[지 않으면 안 돼요].", "vi": "Ở công ty không dùng kính ngữ là không được."},
+    {"ko": "차를 탈 때는 안전벨트를 매[지 않으면 안 됩니다].", "vi": "Khi đi ô tô nhất định phải thắt dây an toàn."},
+    {"ko": "시험을 볼 때 학생증을 보여 주[지 않으면 안 돼요].", "vi": "Khi đi thi nhất định phải xuất trình thẻ sinh viên."}
    ]
   },
   {
@@ -76,9 +76,9 @@
     "❌ 지금 점심을 먹려던 참이에요. → ✅ 지금 점심을 먹으려던 참이에요. (Thân từ có patchim phải dùng -으려던.)"
    ],
    "examples": [
-    {"ko": "지금 막 나가려던 참이에요.", "vi": "Tôi đang định ra ngoài ngay bây giờ đây."},
-    {"ko": "저도 그 이야기를 하려던 참이었어요.", "vi": "Tôi cũng đang định nói chuyện đó."},
-    {"ko": "점심을 먹으려던 참인데 같이 먹을래요?", "vi": "Tôi đang định ăn trưa, bạn ăn cùng không?"}
+    {"ko": "지금 막 나가[려던 참이에요].", "vi": "Tôi đang định ra ngoài ngay bây giờ đây."},
+    {"ko": "저도 그 이야기를 하[려던 참이었어요].", "vi": "Tôi cũng đang định nói chuyện đó."},
+    {"ko": "점심을 먹[으려던 참인데] 같이 먹을래요?", "vi": "Tôi đang định ăn trưa, bạn ăn cùng không?"}
    ]
   }
  ],

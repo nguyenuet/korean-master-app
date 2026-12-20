@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"만성 피로","vi":"mệt mỏi mạn tính","roman":"manseong piro","note":"만성: mạn tính; 피로: bì lao.","example":"만성 피로에 시달리는 직장인이 많다.","exampleVi":"Có nhiều người đi làm khổ sở vì mệt mỏi mạn tính."},
-  {"ko":"생활 습관병","vi":"bệnh do lối sống","roman":"saenghwal seupgwanbyeong","note":"습관: tập quán; 병: bệnh. Đọc là [생활 습꽌뼝].","example":"생활 습관병은 평소에 관리하는 것이 중요하다.","exampleVi":"Với bệnh do lối sống, điều quan trọng là quản lý hằng ngày."},
-  {"ko":"면역력","vi":"sức đề kháng, khả năng miễn dịch","roman":"myeonyeongnyeok","note":"Hán Việt: miễn dịch lực. Đọc là [며녕녁].","example":"잠이 부족하면 면역력이 떨어진다.","exampleVi":"Thiếu ngủ thì sức đề kháng giảm."},
-  {"ko":"비만","vi":"béo phì","roman":"biman","note":"Hán Việt: phì mãn.","example":"비만은 여러 가지 병의 원인이 될 수 있다.","exampleVi":"Béo phì có thể là nguyên nhân của nhiều bệnh."},
-  {"ko":"고혈압","vi":"cao huyết áp","roman":"gohyeorap","note":"Hán Việt: cao huyết áp. Đọc là [고혀랍].","example":"고혈압 환자는 음식을 싱겁게 먹어야 한다.","exampleVi":"Người bị cao huyết áp phải ăn nhạt."},
-  {"ko":"당뇨병","vi":"bệnh tiểu đường","roman":"dangnyobyeong","note":"Hán Việt: đường niệu bệnh. Đọc là [당뇨뼝].","example":"당뇨병이 있으면 단 음식을 조심해야 한다.","exampleVi":"Nếu bị tiểu đường thì phải cẩn thận với đồ ngọt."},
-  {"ko":"과로","vi":"sự làm việc quá sức","roman":"gwaro","note":"Hán Việt: quá lao. Động từ: 과로하다.","example":"그는 과로로 쓰러져 병원에 실려 갔다.","exampleVi":"Anh ấy gục xuống vì làm việc quá sức và được đưa vào viện."},
-  {"ko":"수면 부족","vi":"thiếu ngủ","roman":"sumyeon bujok","note":"수면: thụy miên (giấc ngủ); 부족: bất túc.","example":"수면 부족은 집중력을 떨어뜨린다.","exampleVi":"Thiếu ngủ làm giảm khả năng tập trung."},
-  {"ko":"불면증","vi":"chứng mất ngủ","roman":"bulmyeonjeung","note":"Hán Việt: bất miên chứng. Đọc là [불면쯩].","example":"스트레스 때문에 불면증이 생겼다.","exampleVi":"Tôi bị chứng mất ngủ vì căng thẳng."},
-  {"ko":"거북목","vi":"cổ rùa (tật cổ vươn ra trước)","roman":"geobungmok","note":"거북 (rùa) + 목 (cổ). Đọc là [거붕목].","example":"하루 종일 휴대폰을 보면 거북목이 되기 쉽다.","exampleVi":"Nhìn điện thoại cả ngày thì dễ bị cổ rùa."},
-  {"ko":"자세를 바로잡다","vi":"chỉnh lại tư thế cho đúng","roman":"jasereul barojapda","note":"자세: tư thế.","example":"의자에 앉을 때마다 자세를 바로잡는다.","exampleVi":"Mỗi lần ngồi ghế, tôi đều chỉnh lại tư thế."},
-  {"ko":"정기 검진","vi":"khám sức khỏe định kỳ","roman":"jeonggi geomjin","note":"정기: định kỳ; 검진: kiểm chẩn.","example":"마흔 살이 넘으면 정기 검진을 꼭 받으세요.","exampleVi":"Qua tuổi bốn mươi thì nhất định hãy khám sức khỏe định kỳ."},
-  {"ko":"방치하다","vi":"bỏ mặc, để mặc không xử lý","roman":"bangchihada","note":"Hán Việt: phóng trí. Mang nghĩa phê phán.","example":"작은 통증도 방치하면 큰 병이 될 수 있다.","exampleVi":"Cơn đau nhỏ mà bỏ mặc cũng có thể thành bệnh lớn."},
-  {"ko":"악화되다","vi":"trở nên xấu đi, trầm trọng hơn","roman":"akhwadoeda","note":"Hán Việt: ác hóa. Đọc là [아콰되다]. Trái nghĩa: 호전되다 (hảo chuyển).","example":"치료를 미루는 동안 병이 악화되었다.","exampleVi":"Trong lúc trì hoãn điều trị, bệnh đã nặng thêm."},
-  {"ko":"혈액 순환","vi":"tuần hoàn máu","roman":"hyeoraek sunhwan","note":"Hán Việt: huyết dịch tuần hoàn.","example":"가벼운 스트레칭은 혈액 순환에 좋다.","exampleVi":"Giãn cơ nhẹ nhàng tốt cho tuần hoàn máu."},
-  {"ko":"유산소 운동","vi":"bài tập hiếu khí (cardio)","roman":"yusanso undong","note":"유 (hữu) + 산소 (ô-xy). Ví dụ: đi bộ nhanh, bơi, đạp xe.","example":"일주일에 세 번 유산소 운동을 한다.","exampleVi":"Tôi tập cardio ba lần một tuần."},
-  {"ko":"섭취하다","vi":"hấp thụ, nạp vào (dinh dưỡng)","roman":"seopchwihada","note":"Hán Việt: nhiếp thủ. Từ trang trọng hơn 먹다.","example":"채소와 과일을 충분히 섭취해야 한다.","exampleVi":"Phải nạp đủ rau và trái cây."},
-  {"ko":"해소하다","vi":"giải tỏa, xua tan","roman":"haesohada","note":"Hán Việt: giải tiêu. Hay đi với 스트레스, 피로, 갈등.","example":"나는 산책으로 스트레스를 해소한다.","exampleVi":"Tôi giải tỏa căng thẳng bằng cách đi dạo."},
-  {"ko":"체력을 기르다","vi":"rèn luyện thể lực","roman":"cheryeogeul gireuda","note":"체력: thể lực.","example":"등산을 하려면 먼저 체력을 길러야 한다.","exampleVi":"Muốn leo núi thì trước hết phải rèn thể lực."},
-  {"ko":"활력","vi":"sinh lực, sức sống","roman":"hwallyeok","note":"Hán Việt: hoạt lực. Đọc là [활력]. 활력을 되찾다: lấy lại sinh lực.","example":"규칙적인 운동은 생활에 활력을 준다.","exampleVi":"Tập thể dục đều đặn đem lại sinh lực cho cuộc sống."}
+  {"ko":"만성 피로","vi":"mệt mỏi mạn tính","roman":"manseong piro","note":"만성: mạn tính; 피로: bì lao.","example":"[만성 피로]에 시달리는 직장인이 많다.","exampleVi":"Có nhiều người đi làm khổ sở vì mệt mỏi mạn tính."},
+  {"ko":"생활 습관병","vi":"bệnh do lối sống","roman":"saenghwal seupgwanbyeong","note":"습관: tập quán; 병: bệnh. Đọc là [생활 습꽌뼝].","example":"[생활 습관병]은 평소에 관리하는 것이 중요하다.","exampleVi":"Với bệnh do lối sống, điều quan trọng là quản lý hằng ngày."},
+  {"ko":"면역력","vi":"sức đề kháng, khả năng miễn dịch","roman":"myeonyeongnyeok","note":"Hán Việt: miễn dịch lực. Đọc là [며녕녁].","example":"잠이 부족하면 [면역력]이 떨어진다.","exampleVi":"Thiếu ngủ thì sức đề kháng giảm."},
+  {"ko":"비만","vi":"béo phì","roman":"biman","note":"Hán Việt: phì mãn.","example":"[비만]은 여러 가지 병의 원인이 될 수 있다.","exampleVi":"Béo phì có thể là nguyên nhân của nhiều bệnh."},
+  {"ko":"고혈압","vi":"cao huyết áp","roman":"gohyeorap","note":"Hán Việt: cao huyết áp. Đọc là [고혀랍].","example":"[고혈압] 환자는 음식을 싱겁게 먹어야 한다.","exampleVi":"Người bị cao huyết áp phải ăn nhạt."},
+  {"ko":"당뇨병","vi":"bệnh tiểu đường","roman":"dangnyobyeong","note":"Hán Việt: đường niệu bệnh. Đọc là [당뇨뼝].","example":"[당뇨병]이 있으면 단 음식을 조심해야 한다.","exampleVi":"Nếu bị tiểu đường thì phải cẩn thận với đồ ngọt."},
+  {"ko":"과로","vi":"sự làm việc quá sức","roman":"gwaro","note":"Hán Việt: quá lao. Động từ: 과로하다.","example":"그는 [과로]로 쓰러져 병원에 실려 갔다.","exampleVi":"Anh ấy gục xuống vì làm việc quá sức và được đưa vào viện."},
+  {"ko":"수면 부족","vi":"thiếu ngủ","roman":"sumyeon bujok","note":"수면: thụy miên (giấc ngủ); 부족: bất túc.","example":"[수면 부족]은 집중력을 떨어뜨린다.","exampleVi":"Thiếu ngủ làm giảm khả năng tập trung."},
+  {"ko":"불면증","vi":"chứng mất ngủ","roman":"bulmyeonjeung","note":"Hán Việt: bất miên chứng. Đọc là [불면쯩].","example":"스트레스 때문에 [불면증]이 생겼다.","exampleVi":"Tôi bị chứng mất ngủ vì căng thẳng."},
+  {"ko":"거북목","vi":"cổ rùa (tật cổ vươn ra trước)","roman":"geobungmok","note":"거북 (rùa) + 목 (cổ). Đọc là [거붕목].","example":"하루 종일 휴대폰을 보면 [거북목]이 되기 쉽다.","exampleVi":"Nhìn điện thoại cả ngày thì dễ bị cổ rùa."},
+  {"ko":"자세를 바로잡다","vi":"chỉnh lại tư thế cho đúng","roman":"jasereul barojapda","note":"자세: tư thế.","example":"의자에 앉을 때마다 [자세를 바로잡는다].","exampleVi":"Mỗi lần ngồi ghế, tôi đều chỉnh lại tư thế."},
+  {"ko":"정기 검진","vi":"khám sức khỏe định kỳ","roman":"jeonggi geomjin","note":"정기: định kỳ; 검진: kiểm chẩn.","example":"마흔 살이 넘으면 [정기 검진]을 꼭 받으세요.","exampleVi":"Qua tuổi bốn mươi thì nhất định hãy khám sức khỏe định kỳ."},
+  {"ko":"방치하다","vi":"bỏ mặc, để mặc không xử lý","roman":"bangchihada","note":"Hán Việt: phóng trí. Mang nghĩa phê phán.","example":"작은 통증도 [방치하면] 큰 병이 될 수 있다.","exampleVi":"Cơn đau nhỏ mà bỏ mặc cũng có thể thành bệnh lớn."},
+  {"ko":"악화되다","vi":"trở nên xấu đi, trầm trọng hơn","roman":"akhwadoeda","note":"Hán Việt: ác hóa. Đọc là [아콰되다]. Trái nghĩa: 호전되다 (hảo chuyển).","example":"치료를 미루는 동안 병이 [악화되었다].","exampleVi":"Trong lúc trì hoãn điều trị, bệnh đã nặng thêm."},
+  {"ko":"혈액 순환","vi":"tuần hoàn máu","roman":"hyeoraek sunhwan","note":"Hán Việt: huyết dịch tuần hoàn.","example":"가벼운 스트레칭은 [혈액 순환]에 좋다.","exampleVi":"Giãn cơ nhẹ nhàng tốt cho tuần hoàn máu."},
+  {"ko":"유산소 운동","vi":"bài tập hiếu khí (cardio)","roman":"yusanso undong","note":"유 (hữu) + 산소 (ô-xy). Ví dụ: đi bộ nhanh, bơi, đạp xe.","example":"일주일에 세 번 [유산소 운동]을 한다.","exampleVi":"Tôi tập cardio ba lần một tuần."},
+  {"ko":"섭취하다","vi":"hấp thụ, nạp vào (dinh dưỡng)","roman":"seopchwihada","note":"Hán Việt: nhiếp thủ. Từ trang trọng hơn 먹다.","example":"채소와 과일을 충분히 [섭취해야] 한다.","exampleVi":"Phải nạp đủ rau và trái cây."},
+  {"ko":"해소하다","vi":"giải tỏa, xua tan","roman":"haesohada","note":"Hán Việt: giải tiêu. Hay đi với 스트레스, 피로, 갈등.","example":"나는 산책으로 스트레스를 [해소한다].","exampleVi":"Tôi giải tỏa căng thẳng bằng cách đi dạo."},
+  {"ko":"체력을 기르다","vi":"rèn luyện thể lực","roman":"cheryeogeul gireuda","note":"체력: thể lực.","example":"등산을 하려면 먼저 [체력을 길러야] 한다.","exampleVi":"Muốn leo núi thì trước hết phải rèn thể lực."},
+  {"ko":"활력","vi":"sinh lực, sức sống","roman":"hwallyeok","note":"Hán Việt: hoạt lực. Đọc là [활력]. 활력을 되찾다: lấy lại sinh lực.","example":"규칙적인 운동은 생활에 [활력]을 준다.","exampleVi":"Tập thể dục đều đặn đem lại sinh lực cho cuộc sống."}
  ],
  "grammar": [
   {"pattern":"V-(으)ㄴ 채(로)","meaning":"Cứ để nguyên trạng thái... mà","explanation":"Diễn tả việc làm hành động ở vế sau trong khi trạng thái do hành động ở vế trước tạo ra vẫn giữ nguyên. Hai vế có cùng chủ ngữ. Thường là trạng thái bất thường, chưa hoàn tất hay không nên có (mặc nguyên quần áo mà ngủ, bật nguyên đèn mà ra ngoài). Động từ phải để lại trạng thái kéo dài: 켜다, 입다, 앉다, 서다, 눕다, 뜨다, 열다. Không thêm -았/었- và không dùng dạng -는 채. Khác -(으)면서 (hai hành động cùng tiến hành), -(으)ㄴ 채로 chỉ nói trạng thái có sẵn. Vế sau dùng được câu mệnh lệnh, nhất là -지 마세요. 로 có thể lược bỏ.","rules":[
@@ -31,9 +31,9 @@
    "Dùng cho hành động đang tiến hành: ❌ 음악을 들은 채로 운동한다. → ✅ 음악을 들으면서 운동한다.",
    "Hai chủ ngữ khác nhau: ❌ 동생이 누운 채로 나는 책을 읽었다. → ✅ 나는 누운 채로 책을 읽었다."
   ],"examples":[
-   {"ko":"너무 피곤해서 옷을 입은 채로 잠이 들었다.","vi":"Vì quá mệt nên tôi mặc nguyên quần áo mà ngủ thiếp đi."},
-   {"ko":"창문을 연 채로 나가지 마세요.","vi":"Đừng để cửa sổ mở nguyên như thế mà đi ra ngoài."},
-   {"ko":"피로가 풀리지 않은 채 다시 출근했다.","vi":"Tôi lại đi làm trong khi mệt mỏi vẫn chưa tan."}
+   {"ko":"너무 피곤해서 옷을 입[은 채로] 잠이 들었다.","vi":"Vì quá mệt nên tôi mặc nguyên quần áo mà ngủ thiếp đi."},
+   {"ko":"창문을 [연 채로] 나가지 마세요.","vi":"Đừng để cửa sổ mở nguyên như thế mà đi ra ngoài."},
+   {"ko":"피로가 풀리[지 않은 채] 다시 출근했다.","vi":"Tôi lại đi làm trong khi mệt mỏi vẫn chưa tan."}
   ]},
   {"pattern":"V-(으)ㄹ 수밖에 없다","meaning":"Không còn cách nào khác ngoài; tất yếu phải","explanation":"Bạn đã học mẫu này ở Trung cấp 3 với nghĩa “đành phải”; ở đây ta học thêm nghĩa tất yếu. Với động từ hành động, người nói không có lựa chọn khác do hoàn cảnh. Với động từ chỉ biến đổi, tính từ hoặc danh từ (N일 수밖에 없다), câu khẳng định kết quả đó là đương nhiên khi có điều kiện ở vế trước. Cách nói này rất mạnh, hay dùng trong lập luận. Thì thường đặt ở 없다 (없었다, 없을 것이다). Không dùng câu mệnh lệnh hay đề nghị. So với -아/어야 하다 chỉ nói nghĩa vụ, mẫu này nhấn rằng mọi khả năng khác đã bị loại trừ. 밖에 luôn đi với phủ định 없다.","rules":[
    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 수밖에 없다","sample":"쉬다 → 쉴 수밖에 없다, 힘들다 → 힘들 수밖에 없다"},
@@ -43,9 +43,9 @@
    "Kết hợp với 있다: ❌ 병원에 갈 수밖에 있다. → ✅ 병원에 갈 수밖에 없다.",
    "Dùng trong lời khuyên, mệnh lệnh: ❌ 열이 나니까 쉴 수밖에 없으세요. → ✅ 열이 나니까 꼭 쉬세요."
   ],"examples":[
-   {"ko":"허리 통증이 악화되어 수술을 받을 수밖에 없었다.","vi":"Cơn đau lưng nặng thêm nên tôi đành phải phẫu thuật."},
-   {"ko":"매일 늦게 자면 몸이 피곤할 수밖에 없습니다.","vi":"Ngày nào cũng ngủ muộn thì cơ thể tất yếu phải mệt."},
-   {"ko":"잘못된 자세가 계속되면 목이 아플 수밖에 없어요.","vi":"Cứ ngồi sai tư thế mãi thì đau cổ là điều đương nhiên."}
+   {"ko":"허리 통증이 악화되어 수술을 받[을 수밖에 없었다].","vi":"Cơn đau lưng nặng thêm nên tôi đành phải phẫu thuật."},
+   {"ko":"매일 늦게 자면 몸이 피곤[할 수밖에 없습니다].","vi":"Ngày nào cũng ngủ muộn thì cơ thể tất yếu phải mệt."},
+   {"ko":"잘못된 자세가 계속되면 목이 아[플 수밖에 없어요].","vi":"Cứ ngồi sai tư thế mãi thì đau cổ là điều đương nhiên."}
   ]},
   {"pattern":"V/A-되","meaning":"Thì được/thì làm, nhưng (với điều kiện)...","explanation":"Vế trước cho phép hoặc nêu ra một việc, vế sau thêm điều kiện, giới hạn hay chỉ dẫn cụ thể cho chính việc đó. Vì thế vế sau thường là mệnh lệnh, đề nghị, -아/어야 하다 hoặc quy định. Đây là văn phong trang trọng: bài viết, nội quy, lời khuyên của bác sĩ, quy tắc cuộc thi; nói thường ngày dùng -지만 hoặc -는데. Khác -지만 (đối lập hai việc bất kỳ), -되 luôn xoay quanh cùng một việc. Dùng chủ yếu với động từ; với tính từ chỉ gặp trong văn viết để nêu nét tương phản của cùng một chủ thể. Sau 있다, 없다 và -았/었- dùng -으되. Chú ý viết -되, không viết “돼”.","rules":[
    {"condition":"Động từ, tính từ (có hay không có patchim)","form":"V/A + 되","sample":"하다 → 하되, 먹다 → 먹되, 작다 → 작되"},
@@ -56,9 +56,9 @@
    "Dùng cho hai việc không liên quan: ❌ 동생은 키가 크되 저는 작아요. → ✅ 동생은 키가 크지만 저는 작아요.",
    "Dùng -으되 với động từ thường: ❌ 먹으되 → ✅ 먹되."
   ],"examples":[
-   {"ko":"운동을 하되 무리하지 마십시오.","vi":"Hãy tập thể dục, nhưng đừng quá sức."},
-   {"ko":"커피를 마시되 하루에 두 잔을 넘지 않는 것이 좋다.","vi":"Uống cà phê thì được, nhưng không nên quá hai cốc mỗi ngày."},
-   {"ko":"의견은 자유롭게 말하되 근거를 제시해야 한다.","vi":"Cứ tự do nêu ý kiến, nhưng phải đưa ra căn cứ."}
+   {"ko":"운동을 하[되] 무리하지 마십시오.","vi":"Hãy tập thể dục, nhưng đừng quá sức."},
+   {"ko":"커피를 마시[되] 하루에 두 잔을 넘지 않는 것이 좋다.","vi":"Uống cà phê thì được, nhưng không nên quá hai cốc mỗi ngày."},
+   {"ko":"의견은 자유롭게 말하[되] 근거를 제시해야 한다.","vi":"Cứ tự do nêu ý kiến, nhưng phải đưa ra căn cứ."}
   ]}
  ],
  "dialogue": {"title":"Kết quả khám sức khỏe định kỳ","context":"Tại phòng khám, bác sĩ Han Jiwon trao đổi với Taehyun, một nhân viên văn phòng vừa có kết quả khám định kỳ.","speakers":{"A":{"name":"Bác sĩ Han Jiwon","nameKo":"한지원","gender":"female"},"B":{"name":"Taehyun","nameKo":"태현","gender":"male"}},"lines":[

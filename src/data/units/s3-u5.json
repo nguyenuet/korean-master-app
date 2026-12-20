@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "재료", "vi": "nguyên liệu", "roman": "jaeryo", "note": "Hán Việt: tài liệu, nhưng nghĩa ở đây là nguyên liệu.", "example": "먼저 요리 재료를 준비하세요.", "exampleVi": "Trước tiên hãy chuẩn bị nguyên liệu nấu ăn."},
-  {"ko": "썰다", "vi": "thái, xắt", "roman": "sseolda", "note": "Thân từ ㄹ: 써는, 썹니다.", "example": "당근을 작게 썰었어요.", "exampleVi": "Tôi đã thái nhỏ cà rốt."},
-  {"ko": "볶다", "vi": "xào, rang", "roman": "bokda", "note": "[복따]; 볶아요 [보까요].", "example": "김치볶음밥을 만들려고 김치를 볶았어요.", "exampleVi": "Tôi xào kim chi để làm cơm rang kim chi."},
-  {"ko": "끓이다", "vi": "đun sôi, nấu (canh, mì)", "roman": "kkeurida", "note": "[끄리다] – ㅎ không đọc.", "example": "라면을 끓여서 동생과 같이 먹었어요.", "exampleVi": "Tôi nấu mì rồi ăn cùng em."},
-  {"ko": "굽다", "vi": "nướng", "roman": "gupda", "note": "[굽따]. Bất quy tắc ㅂ: 구워요.", "example": "마당에서 고기를 구워 먹었어요.", "exampleVi": "Chúng tôi nướng thịt ăn ở ngoài sân."},
-  {"ko": "튀기다", "vi": "chiên ngập dầu, rán giòn", "roman": "twigida", "example": "닭고기를 기름에 튀겼어요.", "exampleVi": "Tôi đã chiên gà trong dầu."},
-  {"ko": "찌다", "vi": "hấp", "roman": "jjida", "example": "만두를 10분쯤 찌세요.", "exampleVi": "Hãy hấp bánh há cảo khoảng 10 phút."},
-  {"ko": "섞다", "vi": "trộn", "roman": "seokda", "note": "[석따]; 섞어요 [서꺼요].", "example": "간장과 설탕을 잘 섞으세요.", "exampleVi": "Hãy trộn đều xì dầu và đường."},
-  {"ko": "양념", "vi": "gia vị, nước xốt ướp", "roman": "yangnyeom", "example": "고기에 양념을 넣고 한 시간 기다리세요.", "exampleVi": "Cho gia vị vào thịt rồi đợi một tiếng."},
-  {"ko": "간장", "vi": "xì dầu, nước tương", "roman": "ganjang", "example": "불고기는 간장으로 양념해요.", "exampleVi": "Bulgogi được ướp bằng xì dầu."},
-  {"ko": "참기름", "vi": "dầu mè", "roman": "chamgireum", "example": "마지막에 참기름을 조금 넣어요.", "exampleVi": "Cuối cùng cho thêm một ít dầu mè."},
-  {"ko": "소금", "vi": "muối", "roman": "sogeum", "example": "국이 싱거우면 소금을 넣으세요.", "exampleVi": "Nếu canh nhạt thì cho thêm muối."},
-  {"ko": "마늘", "vi": "tỏi", "roman": "maneul", "example": "한국 음식에는 마늘이 많이 들어가요.", "exampleVi": "Món Hàn cho nhiều tỏi."},
-  {"ko": "냄비", "vi": "nồi", "roman": "naembi", "example": "냄비에 물을 넣고 끓이세요.", "exampleVi": "Cho nước vào nồi rồi đun sôi."},
-  {"ko": "프라이팬", "vi": "chảo", "roman": "peuraipaen", "example": "프라이팬에 기름을 조금 넣으세요.", "exampleVi": "Hãy cho một ít dầu vào chảo."},
-  {"ko": "타다", "vi": "cháy, khét", "roman": "tada", "note": "Cùng cách viết với 타다 (đi, lên xe).", "example": "생선이 타서 이상한 냄새가 나요.", "exampleVi": "Cá bị cháy nên có mùi lạ."},
-  {"ko": "익다", "vi": "chín", "roman": "ikda", "note": "[익따]; 익었어요 [이거써요].", "example": "고기가 다 익었으니까 드세요.", "exampleVi": "Thịt chín rồi, mời anh chị ăn."},
-  {"ko": "싱겁다", "vi": "nhạt", "roman": "singgeopda", "note": "[싱겁따]. Bất quy tắc ㅂ: 싱거워요. Trái nghĩa: 짜다.", "example": "찌개가 좀 싱거워요.", "exampleVi": "Món canh hầm hơi nhạt."}
+  {"ko": "재료", "vi": "nguyên liệu", "roman": "jaeryo", "note": "Hán Việt: tài liệu, nhưng nghĩa ở đây là nguyên liệu.", "example": "먼저 요리 [재료]를 준비하세요.", "exampleVi": "Trước tiên hãy chuẩn bị nguyên liệu nấu ăn."},
+  {"ko": "썰다", "vi": "thái, xắt", "roman": "sseolda", "note": "Thân từ ㄹ: 써는, 썹니다.", "example": "당근을 작게 [썰었어요].", "exampleVi": "Tôi đã thái nhỏ cà rốt."},
+  {"ko": "볶다", "vi": "xào, rang", "roman": "bokda", "note": "[복따]; 볶아요 [보까요].", "example": "김치볶음밥을 만들려고 김치를 [볶았어요].", "exampleVi": "Tôi xào kim chi để làm cơm rang kim chi."},
+  {"ko": "끓이다", "vi": "đun sôi, nấu (canh, mì)", "roman": "kkeurida", "note": "[끄리다] – ㅎ không đọc.", "example": "라면을 [끓여서] 동생과 같이 먹었어요.", "exampleVi": "Tôi nấu mì rồi ăn cùng em."},
+  {"ko": "굽다", "vi": "nướng", "roman": "gupda", "note": "[굽따]. Bất quy tắc ㅂ: 구워요.", "example": "마당에서 고기를 [구워] 먹었어요.", "exampleVi": "Chúng tôi nướng thịt ăn ở ngoài sân."},
+  {"ko": "튀기다", "vi": "chiên ngập dầu, rán giòn", "roman": "twigida", "example": "닭고기를 기름에 [튀겼어요].", "exampleVi": "Tôi đã chiên gà trong dầu."},
+  {"ko": "찌다", "vi": "hấp", "roman": "jjida", "example": "만두를 10분쯤 [찌세요].", "exampleVi": "Hãy hấp bánh há cảo khoảng 10 phút."},
+  {"ko": "섞다", "vi": "trộn", "roman": "seokda", "note": "[석따]; 섞어요 [서꺼요].", "example": "간장과 설탕을 잘 [섞으세요].", "exampleVi": "Hãy trộn đều xì dầu và đường."},
+  {"ko": "양념", "vi": "gia vị, nước xốt ướp", "roman": "yangnyeom", "example": "고기에 [양념]을 넣고 한 시간 기다리세요.", "exampleVi": "Cho gia vị vào thịt rồi đợi một tiếng."},
+  {"ko": "간장", "vi": "xì dầu, nước tương", "roman": "ganjang", "example": "불고기는 [간장]으로 양념해요.", "exampleVi": "Bulgogi được ướp bằng xì dầu."},
+  {"ko": "참기름", "vi": "dầu mè", "roman": "chamgireum", "example": "마지막에 [참기름]을 조금 넣어요.", "exampleVi": "Cuối cùng cho thêm một ít dầu mè."},
+  {"ko": "소금", "vi": "muối", "roman": "sogeum", "example": "국이 싱거우면 [소금]을 넣으세요.", "exampleVi": "Nếu canh nhạt thì cho thêm muối."},
+  {"ko": "마늘", "vi": "tỏi", "roman": "maneul", "example": "한국 음식에는 [마늘]이 많이 들어가요.", "exampleVi": "Món Hàn cho nhiều tỏi."},
+  {"ko": "냄비", "vi": "nồi", "roman": "naembi", "example": "[냄비]에 물을 넣고 끓이세요.", "exampleVi": "Cho nước vào nồi rồi đun sôi."},
+  {"ko": "프라이팬", "vi": "chảo", "roman": "peuraipaen", "example": "[프라이팬]에 기름을 조금 넣으세요.", "exampleVi": "Hãy cho một ít dầu vào chảo."},
+  {"ko": "타다", "vi": "cháy, khét", "roman": "tada", "note": "Cùng cách viết với 타다 (đi, lên xe).", "example": "생선이 [타서] 이상한 냄새가 나요.", "exampleVi": "Cá bị cháy nên có mùi lạ."},
+  {"ko": "익다", "vi": "chín", "roman": "ikda", "note": "[익따]; 익었어요 [이거써요].", "example": "고기가 다 [익었으니까] 드세요.", "exampleVi": "Thịt chín rồi, mời anh chị ăn."},
+  {"ko": "싱겁다", "vi": "nhạt", "roman": "singgeopda", "note": "[싱겁따]. Bất quy tắc ㅂ: 싱거워요. Trái nghĩa: 짜다.", "example": "찌개가 좀 [싱거워요].", "exampleVi": "Món canh hầm hơi nhạt."}
  ],
  "grammar": [
   {"pattern": "V-고 나서", "meaning": "sau khi (làm xong) …", "explanation": "Nhấn mạnh rằng hành động trước đã hoàn tất rồi hành động sau mới diễn ra. Nghĩa gần với -(으)ㄴ 후에 và -(으)ㄴ 다음에. So với -고 đơn thuần, -고 나서 nói rõ ý “xong hẳn”. Chỉ đi với động từ. Trước 고 không chia thì; thì thể hiện ở cuối câu. Động từ di chuyển mà hành động sau xảy ra tại nơi vừa đến thì dùng -아/어서: 시장에 가서 샀어요.", "rules": [
@@ -28,9 +28,9 @@
    "❌ 밥을 먹었고 나서 커피를 마셨어요. → ✅ 밥을 먹고 나서 커피를 마셨어요. (không chia quá khứ trước 고)",
    "❌ 바쁘고 나서 쉬었어요. → ✅ 일을 끝내고 나서 쉬었어요. (chỉ dùng với động từ)"
   ], "examples": [
-   {"ko": "채소를 씻고 나서 작게 썰어 주세요.", "vi": "Rửa rau xong thì hãy thái nhỏ."},
-   {"ko": "고기를 볶고 나서 간장을 넣었어요.", "vi": "Xào thịt xong tôi cho xì dầu vào."},
-   {"ko": "밥을 먹고 나서 같이 설거지해요.", "vi": "Ăn cơm xong mình cùng rửa bát nhé."}
+   {"ko": "채소를 씻[고 나서] 작게 썰어 주세요.", "vi": "Rửa rau xong thì hãy thái nhỏ."},
+   {"ko": "고기를 볶[고 나서] 간장을 넣었어요.", "vi": "Xào thịt xong tôi cho xì dầu vào."},
+   {"ko": "밥을 먹[고 나서] 같이 설거지해요.", "vi": "Ăn cơm xong mình cùng rửa bát nhé."}
   ]},
   {"pattern": "N(으)로 (nguyên liệu, công cụ)", "meaning": "bằng …, từ …", "explanation": "(으)로 gắn sau danh từ chỉ nguyên liệu hoặc công cụ để nói làm “bằng gì”. Đây là cùng một trợ từ với (으)로 chỉ hướng và phương tiện đã học. Với nguyên liệu thường đi với 만들다, với công cụ đi với 썰다, 먹다, 쓰다, 자르다. Danh từ kết thúc bằng ㄹ dùng 로 chứ không dùng 으로.", "rules": [
    {"condition": "Danh từ không có patchim", "form": "N + 로", "sample": "감자 → 감자로, 배추 → 배추로"},
@@ -40,9 +40,9 @@
    "❌ 떡은 쌀으로 만들어요. → ✅ 떡은 쌀로 만들어요. (patchim ㄹ dùng 로)",
    "❌ 숟가락에 밥을 먹어요. → ✅ 숟가락으로 밥을 먹어요. (công cụ dùng (으)로)"
   ], "examples": [
-   {"ko": "떡은 쌀로 만들어요.", "vi": "Bánh tteok làm từ gạo."},
-   {"ko": "이 칼로 고기를 썰면 돼요.", "vi": "Bạn dùng con dao này thái thịt là được."},
-   {"ko": "두부는 콩으로 만든 음식이에요.", "vi": "Đậu phụ là món làm từ đậu nành."}
+   {"ko": "떡은 쌀[로] 만들어요.", "vi": "Bánh tteok làm từ gạo."},
+   {"ko": "이 칼[로] 고기를 썰면 돼요.", "vi": "Bạn dùng con dao này thái thịt là được."},
+   {"ko": "두부는 콩[으로] 만든 음식이에요.", "vi": "Đậu phụ là món làm từ đậu nành."}
   ]},
   {"pattern": "V-다가", "meaning": "đang … thì …", "explanation": "Diễn tả một hành động đang diễn ra thì dừng lại hoặc chuyển sang hành động khác, cũng dùng khi đang làm thì một việc bất ngờ xảy ra. Hai vế thường có cùng chủ ngữ. Trong lời nói có thể rút thành -다. Khác với -(으)면서 (hai việc song song), -다가 cho thấy việc trước bị ngắt quãng. Nếu hành động trước đã xong rồi mới đổi sang việc khác, dùng -았/었다가: 불을 켰다가 껐어요.", "rules": [
    {"condition": "Đang làm thì chuyển việc", "form": "V + 다가", "sample": "먹다 → 먹다가, 만들다 → 만들다가"},
@@ -52,9 +52,9 @@
    "❌ 김치를 썰었다가 손을 다쳤어요. → ✅ 김치를 썰다가 손을 다쳤어요. (đang thái thì bị thương, không dùng 았/었)",
    "❌ 저는 자다가 동생이 나갔어요. → ✅ 제가 잘 때 동생이 나갔어요. (hai chủ ngữ khác nhau thì không dùng -다가 như vậy)"
   ], "examples": [
-   {"ko": "마늘을 썰다가 손을 다쳤어요.", "vi": "Đang thái tỏi thì tôi bị đứt tay."},
-   {"ko": "요리를 하다가 전화를 받았어요.", "vi": "Đang nấu ăn thì tôi nghe điện thoại."},
-   {"ko": "책을 읽다가 잠이 들었어요.", "vi": "Đang đọc sách thì tôi ngủ thiếp đi."}
+   {"ko": "마늘을 썰[다가] 손을 다쳤어요.", "vi": "Đang thái tỏi thì tôi bị đứt tay."},
+   {"ko": "요리를 하[다가] 전화를 받았어요.", "vi": "Đang nấu ăn thì tôi nghe điện thoại."},
+   {"ko": "책을 읽[다가] 잠이 들었어요.", "vi": "Đang đọc sách thì tôi ngủ thiếp đi."}
   ]},
   {"pattern": "A-게", "meaning": "một cách … (biến tính từ thành trạng từ)", "explanation": "Gắn -게 vào tính từ để nói rõ hành động được làm như thế nào: thái nhỏ, rửa sạch, ăn ngon. Từ này đứng trước động từ mà nó bổ nghĩa. Gắn thẳng vào thân từ nên mọi tính từ đều giữ nguyên, kể cả bất quy tắc ㅂ, ㅎ. Một số từ đã có trạng từ riêng và thường dùng trạng từ đó: 많다 → 많이, 빠르다 → 빨리, 이르다 (sớm) → 일찍. Đừng nhầm với V-게 되다 đã học ở bài 1, vốn gắn với động từ và nói về sự thay đổi.", "rules": [
    {"condition": "Mọi tính từ, có hay không có patchim", "form": "A + 게", "sample": "크다 → 크게, 작다 → 작게, 짧다 → 짧게"},
@@ -65,9 +65,9 @@
    "❌ 소금을 많게 넣었어요. → ✅ 소금을 많이 넣었어요. (đã có trạng từ riêng là 많이)",
    "❌ 매우게 만들어 주세요. → ✅ 맵게 만들어 주세요. (trước 게 thì ㅂ không đổi)"
   ], "examples": [
-   {"ko": "마늘을 아주 작게 썰어 주세요.", "vi": "Hãy thái tỏi thật nhỏ."},
-   {"ko": "냄비를 깨끗하게 씻었어요.", "vi": "Tôi đã rửa nồi sạch sẽ."},
-   {"ko": "떡볶이를 너무 맵게 만들었어요.", "vi": "Tôi làm tteokbokki cay quá."}
+   {"ko": "마늘을 아주 작[게] 썰어 주세요.", "vi": "Hãy thái tỏi thật nhỏ."},
+   {"ko": "냄비를 깨끗하[게] 씻었어요.", "vi": "Tôi đã rửa nồi sạch sẽ."},
+   {"ko": "떡볶이를 너무 맵[게] 만들었어요.", "vi": "Tôi làm tteokbokki cay quá."}
   ]}
  ],
  "dialogue": {

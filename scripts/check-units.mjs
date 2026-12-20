@@ -28,12 +28,18 @@ for (const id of ids) {
     if ((s ?? '').length > 200) err(`${where}: over 200 characters (TTS limit)`);
   };
 
+  // Examples show the word or grammar they are about in [brackets]
+  const marked = (s, where) => {
+    ko(s, where);
+    if (!/^[^[\]]*(\[[^[\] ][^[\]]*\][^[\]]*)+$/.test(s ?? '')) err(`${where}: needs [brackets] around what it teaches`);
+  };
+
   if (!(u.vocab?.length >= 15)) err(`only ${u.vocab?.length} vocab (need 15+)`);
   if (new Set(u.vocab?.map((v) => v.ko)).size !== u.vocab?.length) err('duplicate vocab');
   u.vocab?.forEach((v, i) => {
     str(v, ['ko', 'vi', 'roman', 'example', 'exampleVi'], `vocab ${i + 1}`);
     ko(v.ko, `vocab ${i + 1}`);
-    ko(v.example, `vocab ${i + 1} example`);
+    marked(v.example, `vocab ${i + 1} example`);
     if (hangul.test(v.vi ?? '')) err(`vocab ${i + 1}: Hangul in "vi"`);
     if (hangul.test(v.roman ?? '')) err(`vocab ${i + 1}: Hangul in "roman"`);
   });
@@ -47,7 +53,7 @@ for (const id of ids) {
     if (!(g.examples?.length >= 3)) err(`grammar ${i + 1}: need 3+ examples`);
     g.examples?.forEach((e) => {
       str(e, ['ko', 'vi'], `grammar ${i + 1} example`);
-      ko(e.ko, `grammar ${i + 1} example`);
+      marked(e.ko, `grammar ${i + 1} example`);
     });
   });
 

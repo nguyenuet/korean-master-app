@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "실수하다", "vi": "mắc lỗi, sơ suất", "roman": "silsuhada", "note": "Hán Việt: thất thủ. Danh từ: 실수.", "example": "긴장해서 발표할 때 실수했어요.", "exampleVi": "Vì hồi hộp nên tôi mắc lỗi khi thuyết trình."},
-  {"ko": "사과하다", "vi": "xin lỗi", "roman": "sagwahada", "note": "사과 còn có nghĩa là quả táo.", "example": "제가 먼저 친구에게 사과했어요.", "exampleVi": "Tôi đã xin lỗi bạn trước."},
-  {"ko": "용서하다", "vi": "tha thứ", "roman": "yongseohada", "note": "Hán Việt: dung thứ.", "example": "이번 한 번만 용서해 주세요.", "exampleVi": "Xin hãy tha thứ cho tôi lần này thôi."},
-  {"ko": "늦잠을 자다", "vi": "ngủ dậy muộn, ngủ quên", "roman": "neutjameul jada", "note": "늦잠 [늗짬].", "example": "어제 늦게 자서 오늘 늦잠을 잤어요.", "exampleVi": "Hôm qua ngủ muộn nên hôm nay tôi dậy trễ."},
-  {"ko": "알람", "vi": "chuông báo thức", "roman": "allam", "example": "알람을 여섯 시에 맞췄어요.", "exampleVi": "Tôi đã đặt báo thức lúc sáu giờ."},
-  {"ko": "지각하다", "vi": "đi trễ, đến muộn", "roman": "jigakada", "note": "[지가카다].", "example": "오늘 길이 막혀서 지각했어요.", "exampleVi": "Hôm nay tắc đường nên tôi đến muộn."},
-  {"ko": "깜빡하다", "vi": "quên khuấy, đãng trí quên mất", "roman": "kkamppakada", "note": "[깜빠카다].", "example": "약속을 깜빡해서 정말 미안해요.", "exampleVi": "Tôi quên khuấy mất cuộc hẹn, thật sự xin lỗi."},
-  {"ko": "착각하다", "vi": "nhầm lẫn, tưởng nhầm", "roman": "chakgakada", "note": "[착까카다].", "example": "약속 날짜를 착각했어요.", "exampleVi": "Tôi nhầm ngày hẹn."},
-  {"ko": "당황하다", "vi": "bối rối, lúng túng", "roman": "danghwanghada", "example": "갑자기 질문을 받아서 당황했어요.", "exampleVi": "Đột nhiên bị hỏi nên tôi lúng túng."},
-  {"ko": "넘어지다", "vi": "ngã", "roman": "neomeojida", "note": "[너머지다].", "example": "계단에서 넘어져서 다리를 다쳤어요.", "exampleVi": "Tôi bị ngã ở cầu thang nên đau chân."},
-  {"ko": "부딪히다", "vi": "va phải, đụng phải", "roman": "budichida", "note": "[부디치다].", "example": "뛰어가다가 어떤 사람과 부딪혔어요.", "exampleVi": "Đang chạy thì tôi va phải một người."},
-  {"ko": "쏟다", "vi": "làm đổ", "roman": "ssotda", "note": "[쏟따]; 쏟아요 [쏘다요].", "example": "컴퓨터에 커피를 쏟았어요.", "exampleVi": "Tôi làm đổ cà phê lên máy tính."},
-  {"ko": "깨뜨리다", "vi": "làm vỡ", "roman": "kkaetteurida", "example": "설거지하다가 컵을 깨뜨렸어요.", "exampleVi": "Đang rửa bát thì tôi làm vỡ cốc."},
-  {"ko": "화를 내다", "vi": "nổi giận, tức giận", "roman": "hwareul naeda", "note": "화가 나다: cảm thấy giận; 화를 내다: thể hiện cơn giận ra ngoài.", "example": "그렇게 화를 내지 마세요.", "exampleVi": "Đừng nổi giận như thế."},
-  {"ko": "핑계", "vi": "cái cớ, lời bao biện", "roman": "pinggye", "note": "Cũng đọc [핑게]. 핑계를 대다: viện cớ.", "example": "핑계를 대지 말고 솔직하게 말하세요.", "exampleVi": "Đừng viện cớ mà hãy nói thật đi."},
-  {"ko": "일부러", "vi": "cố tình, cố ý", "roman": "ilbureo", "example": "일부러 그런 게 아니에요.", "exampleVi": "Tôi không cố ý làm vậy đâu."},
-  {"ko": "갑자기", "vi": "đột nhiên", "roman": "gapjagi", "note": "[갑짜기].", "example": "갑자기 비가 왔어요.", "exampleVi": "Trời đột nhiên mưa."},
-  {"ko": "자료", "vi": "tài liệu", "roman": "jaryo", "note": "Hán Việt: tư liệu.", "example": "회의 자료를 준비했어요.", "exampleVi": "Tôi đã chuẩn bị tài liệu họp."}
+  {"ko": "실수하다", "vi": "mắc lỗi, sơ suất", "roman": "silsuhada", "note": "Hán Việt: thất thủ. Danh từ: 실수.", "example": "긴장해서 발표할 때 [실수했어요].", "exampleVi": "Vì hồi hộp nên tôi mắc lỗi khi thuyết trình."},
+  {"ko": "사과하다", "vi": "xin lỗi", "roman": "sagwahada", "note": "사과 còn có nghĩa là quả táo.", "example": "제가 먼저 친구에게 [사과했어요].", "exampleVi": "Tôi đã xin lỗi bạn trước."},
+  {"ko": "용서하다", "vi": "tha thứ", "roman": "yongseohada", "note": "Hán Việt: dung thứ.", "example": "이번 한 번만 [용서해] 주세요.", "exampleVi": "Xin hãy tha thứ cho tôi lần này thôi."},
+  {"ko": "늦잠을 자다", "vi": "ngủ dậy muộn, ngủ quên", "roman": "neutjameul jada", "note": "늦잠 [늗짬].", "example": "어제 늦게 자서 오늘 [늦잠을 잤어요].", "exampleVi": "Hôm qua ngủ muộn nên hôm nay tôi dậy trễ."},
+  {"ko": "알람", "vi": "chuông báo thức", "roman": "allam", "example": "[알람]을 여섯 시에 맞췄어요.", "exampleVi": "Tôi đã đặt báo thức lúc sáu giờ."},
+  {"ko": "지각하다", "vi": "đi trễ, đến muộn", "roman": "jigakada", "note": "[지가카다].", "example": "오늘 길이 막혀서 [지각했어요].", "exampleVi": "Hôm nay tắc đường nên tôi đến muộn."},
+  {"ko": "깜빡하다", "vi": "quên khuấy, đãng trí quên mất", "roman": "kkamppakada", "note": "[깜빠카다].", "example": "약속을 [깜빡해서] 정말 미안해요.", "exampleVi": "Tôi quên khuấy mất cuộc hẹn, thật sự xin lỗi."},
+  {"ko": "착각하다", "vi": "nhầm lẫn, tưởng nhầm", "roman": "chakgakada", "note": "[착까카다].", "example": "약속 날짜를 [착각했어요].", "exampleVi": "Tôi nhầm ngày hẹn."},
+  {"ko": "당황하다", "vi": "bối rối, lúng túng", "roman": "danghwanghada", "example": "갑자기 질문을 받아서 [당황했어요].", "exampleVi": "Đột nhiên bị hỏi nên tôi lúng túng."},
+  {"ko": "넘어지다", "vi": "ngã", "roman": "neomeojida", "note": "[너머지다].", "example": "계단에서 [넘어져서] 다리를 다쳤어요.", "exampleVi": "Tôi bị ngã ở cầu thang nên đau chân."},
+  {"ko": "부딪히다", "vi": "va phải, đụng phải", "roman": "budichida", "note": "[부디치다].", "example": "뛰어가다가 어떤 사람과 [부딪혔어요].", "exampleVi": "Đang chạy thì tôi va phải một người."},
+  {"ko": "쏟다", "vi": "làm đổ", "roman": "ssotda", "note": "[쏟따]; 쏟아요 [쏘다요].", "example": "컴퓨터에 커피를 [쏟았어요].", "exampleVi": "Tôi làm đổ cà phê lên máy tính."},
+  {"ko": "깨뜨리다", "vi": "làm vỡ", "roman": "kkaetteurida", "example": "설거지하다가 컵을 [깨뜨렸어요].", "exampleVi": "Đang rửa bát thì tôi làm vỡ cốc."},
+  {"ko": "화를 내다", "vi": "nổi giận, tức giận", "roman": "hwareul naeda", "note": "화가 나다: cảm thấy giận; 화를 내다: thể hiện cơn giận ra ngoài.", "example": "그렇게 [화를 내지] 마세요.", "exampleVi": "Đừng nổi giận như thế."},
+  {"ko": "핑계", "vi": "cái cớ, lời bao biện", "roman": "pinggye", "note": "Cũng đọc [핑게]. 핑계를 대다: viện cớ.", "example": "[핑계]를 대지 말고 솔직하게 말하세요.", "exampleVi": "Đừng viện cớ mà hãy nói thật đi."},
+  {"ko": "일부러", "vi": "cố tình, cố ý", "roman": "ilbureo", "example": "[일부러] 그런 게 아니에요.", "exampleVi": "Tôi không cố ý làm vậy đâu."},
+  {"ko": "갑자기", "vi": "đột nhiên", "roman": "gapjagi", "note": "[갑짜기].", "example": "[갑자기] 비가 왔어요.", "exampleVi": "Trời đột nhiên mưa."},
+  {"ko": "자료", "vi": "tài liệu", "roman": "jaryo", "note": "Hán Việt: tư liệu.", "example": "회의 [자료]를 준비했어요.", "exampleVi": "Tôi đã chuẩn bị tài liệu họp."}
  ],
  "grammar": [
   {"pattern": "V-는 바람에", "meaning": "vì (việc bất ngờ) … nên …", "explanation": "Nêu một nguyên nhân bất ngờ, ngoài ý muốn, dẫn tới kết quả thường là xấu. Vế sau luôn kể việc đã xảy ra nên chia quá khứ; không dùng câu mệnh lệnh hay rủ rê. Dù nguyên nhân đã qua vẫn viết -는, không viết -(으)ㄴ. Đây là cặp trái nghĩa với -(으)ㄴ 덕분에 (nhờ, kết quả tốt). Chỉ gắn với động từ; với tính từ dùng -아/어서.", "rules": [
@@ -29,9 +29,9 @@
    "❌ 선생님이 도와주시는 바람에 합격했어요. → ✅ 선생님이 도와주신 덕분에 합격했어요. (kết quả tốt dùng 덕분에)",
    "❌ 비가 오는 바람에 우산을 사세요. → ✅ 비가 오니까 우산을 사세요. (vế sau là câu mệnh lệnh dùng -(으)니까)"
   ], "examples": [
-   {"ko": "늦잠을 자는 바람에 회사에 지각했어요.", "vi": "Vì ngủ quên nên tôi đi làm muộn."},
-   {"ko": "갑자기 비가 오는 바람에 옷이 다 젖었어요.", "vi": "Vì trời đột nhiên mưa nên quần áo tôi ướt hết."},
-   {"ko": "버스를 잘못 타는 바람에 약속에 늦었어요.", "vi": "Vì lên nhầm xe buýt nên tôi trễ hẹn."}
+   {"ko": "늦잠을 자[는 바람에] 회사에 지각했어요.", "vi": "Vì ngủ quên nên tôi đi làm muộn."},
+   {"ko": "갑자기 비가 오[는 바람에] 옷이 다 젖었어요.", "vi": "Vì trời đột nhiên mưa nên quần áo tôi ướt hết."},
+   {"ko": "버스를 잘못 타[는 바람에] 약속에 늦었어요.", "vi": "Vì lên nhầm xe buýt nên tôi trễ hẹn."}
   ]},
   {"pattern": "V-는 중이다", "meaning": "đang (trong lúc) …", "explanation": "Nhấn mạnh rằng hành động đang được tiến hành, chưa xong. Nghĩa gần với -고 있다, nhưng -는 중이다 không dùng cho trạng thái như mặc, biết, yêu hay hiện tượng thời tiết. Danh từ chỉ hoạt động đi thẳng với 중: 회의 중, 통화 중. Đứng giữa câu, dùng -는 중에 (trong lúc đang). So với -는 길이다, vốn chỉ nói về việc di chuyển, -는 중이다 dùng được với nhiều hành động hơn.", "rules": [
    {"condition": "Động từ", "form": "V + 는 중이다", "sample": "찾다 → 찾는 중이다, 쓰다 → 쓰는 중이다"},
@@ -41,9 +41,9 @@
    "❌ 저는 안경을 쓰는 중이에요. (ý là đang đeo sẵn) → ✅ 저는 안경을 쓰고 있어요. (trạng thái dùng -고 있다)",
    "❌ 지금 회의는 중이에요. → ✅ 지금 회의 중이에요. (danh từ đứng ngay trước 중)"
   ], "examples": [
-   {"ko": "지금 사과 편지를 쓰는 중이에요.", "vi": "Tôi đang viết thư xin lỗi."},
-   {"ko": "잃어버린 지갑을 찾는 중이에요.", "vi": "Tôi đang tìm chiếc ví bị mất."},
-   {"ko": "부장님은 지금 회의 중이세요.", "vi": "Trưởng phòng hiện đang họp."}
+   {"ko": "지금 사과 편지를 쓰[는 중이에요].", "vi": "Tôi đang viết thư xin lỗi."},
+   {"ko": "잃어버린 지갑을 찾[는 중이에요].", "vi": "Tôi đang tìm chiếc ví bị mất."},
+   {"ko": "부장님은 지금 회의 [중이세요].", "vi": "Trưởng phòng hiện đang họp."}
   ]},
   {"pattern": "V-도록 하다", "meaning": "hãy …, nhớ …; sẽ cố gắng …", "explanation": "Có hai cách dùng chính. Thứ nhất, -도록 하세요 là lời yêu cầu, dặn dò trang trọng hơn -(으)세요, thường do cấp trên, giáo viên, bác sĩ nói. Thứ hai, -도록 하겠습니다 là lời hứa lịch sự của người nói, rất hay gặp khi xin lỗi hoặc nhận việc. Phủ định là -지 않도록 하다. Chỉ dùng với động từ. Không nói -도록 하세요 với người trên mình.", "rules": [
    {"condition": "Thân động từ có hay không có patchim", "form": "V + 도록 하다", "sample": "가다 → 가도록 하세요, 읽다 → 읽도록 하세요"},
@@ -53,9 +53,9 @@
    "❌ 내일부터 일찍 오는도록 하겠습니다. → ✅ 내일부터 일찍 오도록 하겠습니다. (gắn 도록 thẳng vào thân động từ)",
    "❌ 부장님, 여기에 앉도록 하세요. → ✅ 부장님, 여기에 앉으세요. (không ra lệnh với người trên)"
   ], "examples": [
-   {"ko": "내일은 늦지 않도록 하세요.", "vi": "Ngày mai nhớ đừng đến muộn."},
-   {"ko": "앞으로 더 조심하도록 하겠습니다.", "vi": "Từ nay tôi sẽ cẩn thận hơn."},
-   {"ko": "이 약은 식사 후에 먹도록 하세요.", "vi": "Thuốc này nhớ uống sau bữa ăn."}
+   {"ko": "내일은 늦[지 않도록 하세요].", "vi": "Ngày mai nhớ đừng đến muộn."},
+   {"ko": "앞으로 더 조심하[도록 하겠습니다].", "vi": "Từ nay tôi sẽ cẩn thận hơn."},
+   {"ko": "이 약은 식사 후에 먹[도록 하세요].", "vi": "Thuốc này nhớ uống sau bữa ăn."}
   ]},
   {"pattern": "V/A-(으)ㄴ/는 줄 알았다", "meaning": "tưởng là …, cứ ngỡ là …", "explanation": "Dùng khi người nói từng nghĩ như vậy nhưng sự thật lại khác. Động từ 알다 luôn ở quá khứ: 알았어요. Phần trước 줄 chia như định ngữ: việc đang diễn ra dùng -는, việc đã qua dùng -(으)ㄴ, việc chưa xảy ra dùng -(으)ㄹ. Trái lại, -(으)ㄴ/는 줄 몰랐다 nghĩa là “không biết là …” (nhưng thực tế đúng là vậy). Ví dụ 한국 사람인 줄 알았어요: tưởng là người Hàn, nhưng thật ra không phải.", "rules": [
    {"condition": "Động từ, việc hiện tại", "form": "V + 는 줄 알았다", "sample": "자다 → 자는 줄 알았어요"},
@@ -66,9 +66,9 @@
    "❌ 오늘이 일요일인 줄 알아요. → ✅ 오늘이 일요일인 줄 알았어요. (nghĩ nhầm thì 알다 ở quá khứ)",
    "❌ 시험이 쉽는 줄 알았어요. → ✅ 시험이 쉬운 줄 알았어요. (쉽다 là tính từ bất quy tắc ㅂ)"
   ], "examples": [
-   {"ko": "오늘이 휴일인 줄 알았어요.", "vi": "Tôi cứ tưởng hôm nay là ngày nghỉ."},
-   {"ko": "전화를 안 받아서 자는 줄 알았어요.", "vi": "Bạn không nghe máy nên tôi tưởng bạn đang ngủ."},
-   {"ko": "모두 집에 간 줄 알았어요.", "vi": "Tôi tưởng mọi người đã về nhà hết rồi."}
+   {"ko": "오늘이 휴일[인 줄 알았어요].", "vi": "Tôi cứ tưởng hôm nay là ngày nghỉ."},
+   {"ko": "전화를 안 받아서 자[는 줄 알았어요].", "vi": "Bạn không nghe máy nên tôi tưởng bạn đang ngủ."},
+   {"ko": "모두 집에 [간 줄 알았어요].", "vi": "Tôi tưởng mọi người đã về nhà hết rồi."}
   ]}
  ],
  "dialogue": {

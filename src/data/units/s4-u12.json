@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "사건", "vi": "vụ việc, vụ án", "roman": "sageon", "note": "[사껀]. Hanja 事件 = sự kiện. Phân biệt với 사고 (tai nạn).", "example": "경찰이 그 사건을 조사하고 있어요.", "exampleVi": "Cảnh sát đang điều tra vụ việc đó."},
-  {"ko": "화재", "vi": "hỏa hoạn", "roman": "hwajae", "note": "Hanja 火災 = hỏa tai. Văn nói: 불이 나다.", "example": "어젯밤 시장에서 화재가 났습니다.", "exampleVi": "Tối qua đã xảy ra hỏa hoạn ở chợ."},
-  {"ko": "발생하다", "vi": "xảy ra, phát sinh", "roman": "balsaenghada", "note": "[발쌩하다]. Hanja 發生 = phát sinh.", "example": "고속 도로에서 교통사고가 발생했습니다.", "exampleVi": "Đã xảy ra tai nạn giao thông trên đường cao tốc."},
-  {"ko": "원인", "vi": "nguyên nhân", "roman": "wonin", "note": "[워닌]. Hanja 原因 = nguyên nhân.", "example": "사고의 원인은 아직 모릅니다.", "exampleVi": "Vẫn chưa biết nguyên nhân tai nạn."},
-  {"ko": "부주의", "vi": "sự bất cẩn", "roman": "bujuui", "note": "Hanja 不注意 = bất chú ý. Trái nghĩa: 주의.", "example": "작은 부주의 때문에 큰 사고가 날 수 있어요.", "exampleVi": "Chỉ vì một chút bất cẩn mà có thể xảy ra tai nạn lớn."},
-  {"ko": "과속", "vi": "việc chạy quá tốc độ", "roman": "gwasok", "note": "Hanja 過速 = quá tốc.", "example": "비가 오는 날에 과속을 하면 위험해요.", "exampleVi": "Chạy quá tốc độ vào ngày mưa rất nguy hiểm."},
-  {"ko": "음주 운전", "vi": "lái xe sau khi uống rượu", "roman": "eumju unjeon", "note": "Hanja 飮酒 = ẩm tửu. Lái xe khi buồn ngủ: 졸음운전.", "example": "음주 운전은 절대로 하면 안 됩니다.", "exampleVi": "Tuyệt đối không được lái xe sau khi uống rượu."},
-  {"ko": "충돌하다", "vi": "va chạm, đâm vào nhau", "roman": "chungdolhada", "note": "Hay đi với 와/과: 트럭과 충돌하다 = đâm vào xe tải.", "example": "버스와 택시가 충돌했어요.", "exampleVi": "Xe buýt và taxi đã đâm vào nhau."},
-  {"ko": "신고하다", "vi": "trình báo, khai báo", "roman": "singohada", "note": "Ở Hàn Quốc: 112 (cảnh sát), 119 (cứu hỏa, cấp cứu).", "example": "불이 나면 119에 신고하세요.", "exampleVi": "Nếu có cháy hãy gọi báo 119."},
-  {"ko": "목격자", "vi": "nhân chứng", "roman": "mokgyeokja", "note": "[목껵짜]. 목격하다: chứng kiến.", "example": "경찰은 사고 목격자를 찾고 있습니다.", "exampleVi": "Cảnh sát đang tìm nhân chứng vụ tai nạn."},
-  {"ko": "구급차", "vi": "xe cấp cứu", "roman": "gugeupcha", "note": "Hanja 救急車 = cứu cấp xa.", "example": "구급차가 5분 만에 도착했어요.", "exampleVi": "Xe cấp cứu đến nơi sau 5 phút."},
-  {"ko": "소방관", "vi": "lính cứu hỏa", "roman": "sobanggwan", "note": "소방서: trạm cứu hỏa; 소방차: xe cứu hỏa.", "example": "소방관들이 불을 껐어요.", "exampleVi": "Lính cứu hỏa đã dập lửa."},
-  {"ko": "구조하다", "vi": "cứu hộ, cứu", "roman": "gujohada", "note": "Hanja 救助 = cứu trợ.", "example": "소방관이 아이를 구조했습니다.", "exampleVi": "Lính cứu hỏa đã cứu đứa bé."},
-  {"ko": "대피하다", "vi": "sơ tán, lánh nạn", "roman": "daepihada", "note": "몸을 낮추다: cúi thấp người (khi có khói).", "example": "젖은 수건으로 코와 입을 막고 대피하세요.", "exampleVi": "Hãy bịt mũi và miệng bằng khăn ướt rồi sơ tán."},
-  {"ko": "부상을 입다", "vi": "bị thương", "roman": "busangeul ipda", "note": "[부상을 입따]. Trang trọng hơn 다치다. Tử vong: 사망하다.", "example": "운전자가 가벼운 부상을 입었습니다.", "exampleVi": "Người lái xe bị thương nhẹ."},
-  {"ko": "피해", "vi": "thiệt hại", "roman": "pihae", "note": "Hanja 被害 = bị hại. 피해를 입다: chịu thiệt hại.", "example": "이번 태풍으로 피해가 컸어요.", "exampleVi": "Cơn bão lần này gây thiệt hại lớn."},
-  {"ko": "정전", "vi": "sự mất điện", "roman": "jeongjeon", "note": "Hanja 停電 = đình điện. 정전이 되다: bị mất điện. 멈추다: dừng lại.", "example": "갑자기 정전이 돼서 엘리베이터가 멈췄어요.", "exampleVi": "Bỗng dưng mất điện nên thang máy dừng lại."},
-  {"ko": "조사하다", "vi": "điều tra", "roman": "josahada", "note": "Hanja 調査 = điều tra.", "example": "경찰이 화재의 원인을 조사했습니다.", "exampleVi": "Cảnh sát đã điều tra nguyên nhân vụ cháy."}
+  {"ko": "사건", "vi": "vụ việc, vụ án", "roman": "sageon", "note": "[사껀]. Hanja 事件 = sự kiện. Phân biệt với 사고 (tai nạn).", "example": "경찰이 그 [사건]을 조사하고 있어요.", "exampleVi": "Cảnh sát đang điều tra vụ việc đó."},
+  {"ko": "화재", "vi": "hỏa hoạn", "roman": "hwajae", "note": "Hanja 火災 = hỏa tai. Văn nói: 불이 나다.", "example": "어젯밤 시장에서 [화재]가 났습니다.", "exampleVi": "Tối qua đã xảy ra hỏa hoạn ở chợ."},
+  {"ko": "발생하다", "vi": "xảy ra, phát sinh", "roman": "balsaenghada", "note": "[발쌩하다]. Hanja 發生 = phát sinh.", "example": "고속 도로에서 교통사고가 [발생했습니다].", "exampleVi": "Đã xảy ra tai nạn giao thông trên đường cao tốc."},
+  {"ko": "원인", "vi": "nguyên nhân", "roman": "wonin", "note": "[워닌]. Hanja 原因 = nguyên nhân.", "example": "사고의 [원인]은 아직 모릅니다.", "exampleVi": "Vẫn chưa biết nguyên nhân tai nạn."},
+  {"ko": "부주의", "vi": "sự bất cẩn", "roman": "bujuui", "note": "Hanja 不注意 = bất chú ý. Trái nghĩa: 주의.", "example": "작은 [부주의] 때문에 큰 사고가 날 수 있어요.", "exampleVi": "Chỉ vì một chút bất cẩn mà có thể xảy ra tai nạn lớn."},
+  {"ko": "과속", "vi": "việc chạy quá tốc độ", "roman": "gwasok", "note": "Hanja 過速 = quá tốc.", "example": "비가 오는 날에 [과속]을 하면 위험해요.", "exampleVi": "Chạy quá tốc độ vào ngày mưa rất nguy hiểm."},
+  {"ko": "음주 운전", "vi": "lái xe sau khi uống rượu", "roman": "eumju unjeon", "note": "Hanja 飮酒 = ẩm tửu. Lái xe khi buồn ngủ: 졸음운전.", "example": "[음주 운전]은 절대로 하면 안 됩니다.", "exampleVi": "Tuyệt đối không được lái xe sau khi uống rượu."},
+  {"ko": "충돌하다", "vi": "va chạm, đâm vào nhau", "roman": "chungdolhada", "note": "Hay đi với 와/과: 트럭과 충돌하다 = đâm vào xe tải.", "example": "버스와 택시가 [충돌했어요].", "exampleVi": "Xe buýt và taxi đã đâm vào nhau."},
+  {"ko": "신고하다", "vi": "trình báo, khai báo", "roman": "singohada", "note": "Ở Hàn Quốc: 112 (cảnh sát), 119 (cứu hỏa, cấp cứu).", "example": "불이 나면 119에 [신고하세요].", "exampleVi": "Nếu có cháy hãy gọi báo 119."},
+  {"ko": "목격자", "vi": "nhân chứng", "roman": "mokgyeokja", "note": "[목껵짜]. 목격하다: chứng kiến.", "example": "경찰은 사고 [목격자]를 찾고 있습니다.", "exampleVi": "Cảnh sát đang tìm nhân chứng vụ tai nạn."},
+  {"ko": "구급차", "vi": "xe cấp cứu", "roman": "gugeupcha", "note": "Hanja 救急車 = cứu cấp xa.", "example": "[구급차]가 5분 만에 도착했어요.", "exampleVi": "Xe cấp cứu đến nơi sau 5 phút."},
+  {"ko": "소방관", "vi": "lính cứu hỏa", "roman": "sobanggwan", "note": "소방서: trạm cứu hỏa; 소방차: xe cứu hỏa.", "example": "[소방관]들이 불을 껐어요.", "exampleVi": "Lính cứu hỏa đã dập lửa."},
+  {"ko": "구조하다", "vi": "cứu hộ, cứu", "roman": "gujohada", "note": "Hanja 救助 = cứu trợ.", "example": "소방관이 아이를 [구조했습니다].", "exampleVi": "Lính cứu hỏa đã cứu đứa bé."},
+  {"ko": "대피하다", "vi": "sơ tán, lánh nạn", "roman": "daepihada", "note": "몸을 낮추다: cúi thấp người (khi có khói).", "example": "젖은 수건으로 코와 입을 막고 [대피하세요].", "exampleVi": "Hãy bịt mũi và miệng bằng khăn ướt rồi sơ tán."},
+  {"ko": "부상을 입다", "vi": "bị thương", "roman": "busangeul ipda", "note": "[부상을 입따]. Trang trọng hơn 다치다. Tử vong: 사망하다.", "example": "운전자가 가벼운 [부상을 입었습니다].", "exampleVi": "Người lái xe bị thương nhẹ."},
+  {"ko": "피해", "vi": "thiệt hại", "roman": "pihae", "note": "Hanja 被害 = bị hại. 피해를 입다: chịu thiệt hại.", "example": "이번 태풍으로 [피해]가 컸어요.", "exampleVi": "Cơn bão lần này gây thiệt hại lớn."},
+  {"ko": "정전", "vi": "sự mất điện", "roman": "jeongjeon", "note": "Hanja 停電 = đình điện. 정전이 되다: bị mất điện. 멈추다: dừng lại.", "example": "갑자기 [정전]이 돼서 엘리베이터가 멈췄어요.", "exampleVi": "Bỗng dưng mất điện nên thang máy dừng lại."},
+  {"ko": "조사하다", "vi": "điều tra", "roman": "josahada", "note": "Hanja 調査 = điều tra.", "example": "경찰이 화재의 원인을 [조사했습니다].", "exampleVi": "Cảnh sát đã điều tra nguyên nhân vụ cháy."}
  ],
  "grammar": [
   {
@@ -36,9 +36,9 @@
     "Lặp 보다: ❌ 뉴스를 봐 보니까 → ✅ 뉴스를 보니까."
    ],
    "examples": [
-    {"ko": "밖에 나가 보니까 구급차가 와 있었어요.", "vi": "Tôi ra ngoài thì thấy xe cấp cứu đã đến rồi."},
-    {"ko": "친구에게 전화해 보니까 사고가 나서 병원에 있다고 했어요.", "vi": "Tôi gọi cho bạn thì mới biết bạn bị tai nạn và đang ở bệnh viện."},
-    {"ko": "직접 만나 보니까 정말 친절한 분이었어요.", "vi": "Gặp trực tiếp tôi mới thấy đó là một người rất tử tế."}
+    {"ko": "밖에 나[가 보니까] 구급차가 와 있었어요.", "vi": "Tôi ra ngoài thì thấy xe cấp cứu đã đến rồi."},
+    {"ko": "친구에게 전화[해 보니까] 사고가 나서 병원에 있다고 했어요.", "vi": "Tôi gọi cho bạn thì mới biết bạn bị tai nạn và đang ở bệnh viện."},
+    {"ko": "직접 만[나 보니까] 정말 친절한 분이었어요.", "vi": "Gặp trực tiếp tôi mới thấy đó là một người rất tử tế."}
    ]
   },
   {
@@ -56,9 +56,9 @@
     "❌ 넘어질 뻔해서 다리를 다쳤어요. → ✅ 넘어져서 다리를 다쳤어요. (Đã bị thương tức là ngã thật, không phải “suýt ngã”.)"
    ],
    "examples": [
-    {"ko": "휴대폰을 보면서 걷다가 자전거와 충돌할 뻔했어요.", "vi": "Vừa đi vừa nhìn điện thoại, tôi suýt đâm vào xe đạp."},
-    {"ko": "하마터면 계단에서 넘어질 뻔했어.", "vi": "Suýt nữa thì tớ ngã ở cầu thang."},
-    {"ko": "지갑을 잃어버릴 뻔했는데 친구가 찾아 줬어요.", "vi": "Tôi suýt mất ví nhưng bạn tôi đã tìm giúp."}
+    {"ko": "휴대폰을 보면서 걷다가 자전거와 충돌[할 뻔했어요].", "vi": "Vừa đi vừa nhìn điện thoại, tôi suýt đâm vào xe đạp."},
+    {"ko": "하마터면 계단에서 넘어[질 뻔했어].", "vi": "Suýt nữa thì tớ ngã ở cầu thang."},
+    {"ko": "지갑을 잃어버[릴 뻔했는데] 친구가 찾아 줬어요.", "vi": "Tôi suýt mất ví nhưng bạn tôi đã tìm giúp."}
    ]
   },
   {
@@ -77,9 +77,9 @@
     "❌ 문이 열고 있어요. → ✅ 문이 열려 있어요. (Cửa là chủ ngữ nên dùng động từ bị động 열리다.)"
    ],
    "examples": [
-    {"ko": "길에 사람이 쓰러져 있어서 119에 신고했어요.", "vi": "Có người nằm ngất trên đường nên tôi đã gọi báo 119."},
-    {"ko": "집에 와 보니까 창문이 열려 있었어요.", "vi": "Về đến nhà thì tôi thấy cửa sổ đang mở."},
-    {"ko": "할아버지께서 병원 침대에 누워 계세요.", "vi": "Ông đang nằm trên giường bệnh."}
+    {"ko": "길에 사람이 쓰러[져 있어서] 119에 신고했어요.", "vi": "Có người nằm ngất trên đường nên tôi đã gọi báo 119."},
+    {"ko": "집에 와 보니까 창문이 열[려 있었어요].", "vi": "Về đến nhà thì tôi thấy cửa sổ đang mở."},
+    {"ko": "할아버지께서 병원 침대에 누[워 계세요].", "vi": "Ông đang nằm trên giường bệnh."}
    ]
   },
   {
@@ -96,9 +96,9 @@
     "Dùng trong lời rủ, sai khiến: ❌ 비로 인해 집에 계세요 → ✅ 비가 오니까 집에 계세요."
    ],
    "examples": [
-    {"ko": "태풍으로 인해 비행기가 뜨지 못했습니다.", "vi": "Do bão, máy bay không cất cánh được."},
-    {"ko": "화재로 인해서 두 명이 부상을 입었습니다.", "vi": "Do hỏa hoạn, hai người bị thương."},
-    {"ko": "음주 운전으로 인한 사고를 줄여야 합니다.", "vi": "Phải giảm tai nạn do lái xe khi say rượu."}
+    {"ko": "태풍[으로 인해] 비행기가 뜨지 못했습니다.", "vi": "Do bão, máy bay không cất cánh được."},
+    {"ko": "화재[로 인해서] 두 명이 부상을 입었습니다.", "vi": "Do hỏa hoạn, hai người bị thương."},
+    {"ko": "음주 운전[으로 인한] 사고를 줄여야 합니다.", "vi": "Phải giảm tai nạn do lái xe khi say rượu."}
    ]
   }
  ],

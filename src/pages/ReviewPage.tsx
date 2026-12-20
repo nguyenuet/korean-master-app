@@ -1,3 +1,4 @@
+import { Marked } from '../components/ui/Marked';
 import { useEffect, useState } from 'react';
 import { ArrowRight, Undo2 } from 'lucide-react';
 import { Loading } from '../components/ui/Loading';
@@ -174,7 +175,9 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
           <div className="mt-6 w-full animate-pop border-t border-ink/10 pt-6">
             <p className="text-2xl font-extrabold">{v.vi}</p>
             <p className="mt-1 text-[15px] text-ink-mute">{v.roman}</p>
-            <p className="mt-5 font-ko text-lg font-medium">{v.example}</p>
+            <p className="mt-5 font-ko text-lg font-medium">
+              <Marked text={v.example} />
+            </p>
             <p className="mt-0.5 text-[15px] text-ink-soft">{v.exampleVi}</p>
             <p className="mt-4 text-[13px] text-ink-mute">{sourceOfWord(key)}</p>
           </div>

@@ -5,7 +5,7 @@
    "vi": "nơi công cộng",
    "roman": "gonggongjangso",
    "note": "公共場所 = công cộng trường sở.",
-   "example": "공공장소에서는 조용히 이야기하세요.",
+   "example": "[공공장소]에서는 조용히 이야기하세요.",
    "exampleVi": "Ở nơi công cộng hãy nói chuyện nhỏ tiếng."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "bảo tàng",
    "roman": "bangmulgwan",
    "note": "[방물관] – ㄱ đọc thành ㅇ trước ㅁ.",
-   "example": "주말에 박물관에 갔어요.",
+   "example": "주말에 [박물관]에 갔어요.",
    "exampleVi": "Cuối tuần tôi đã đi bảo tàng."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "bảo tàng mỹ thuật, phòng tranh",
    "roman": "misulgwan",
    "note": "美術館 = mỹ thuật quán.",
-   "example": "미술관에서 그림을 봤어요.",
+   "example": "[미술관]에서 그림을 봤어요.",
    "exampleVi": "Tôi đã xem tranh ở bảo tàng mỹ thuật."
   },
   {
@@ -29,7 +29,7 @@
    "vi": "vé vào cửa",
    "roman": "ipjanggwon",
    "note": "[입짱꿘] – căng âm ở cả 장 và 권.",
-   "example": "입구에서 직원에게 입장권을 보여 주세요.",
+   "example": "입구에서 직원에게 [입장권]을 보여 주세요.",
    "exampleVi": "Hãy đưa vé vào cửa cho nhân viên xem ở lối vào."
   },
   {
@@ -37,7 +37,7 @@
    "vi": "miễn phí",
    "roman": "muryo",
    "note": "無料 = vô liệu.",
-   "example": "이 박물관은 무료예요.",
+   "example": "이 박물관은 [무료]예요.",
    "exampleVi": "Bảo tàng này miễn phí."
   },
   {
@@ -45,7 +45,7 @@
    "vi": "quy tắc, nội quy",
    "roman": "gyuchik",
    "note": "規則 = quy tắc.",
-   "example": "도서관 규칙을 읽어 보세요.",
+   "example": "도서관 [규칙]을 읽어 보세요.",
    "exampleVi": "Bạn hãy đọc thử nội quy thư viện."
   },
   {
@@ -53,7 +53,7 @@
    "vi": "nhường, nhường nhịn",
    "roman": "yangbohada",
    "note": "讓步 = nhượng bộ. 자리를 양보하다 = nhường chỗ.",
-   "example": "할머니께 자리를 양보했어요.",
+   "example": "할머니께 자리를 [양보했어요].",
    "exampleVi": "Tôi đã nhường chỗ cho một bà cụ."
   },
   {
@@ -61,28 +61,28 @@
    "vi": "làm ồn",
    "roman": "tteodeulda",
    "note": "Rụng ㄹ trước ㄴ, ㅂ, ㅅ: 떠드는, 떠드세요.",
-   "example": "아이들이 교실에서 큰 소리로 떠들어요.",
+   "example": "아이들이 교실에서 큰 소리로 [떠들어요].",
    "exampleVi": "Bọn trẻ làm ồn lớn tiếng trong lớp học."
   },
   {
    "ko": "뛰다",
    "vi": "chạy, nhảy",
    "roman": "ttwida",
-   "example": "수영장에서 뛰지 마세요.",
+   "example": "수영장에서 [뛰지] 마세요.",
    "exampleVi": "Đừng chạy ở khu bể bơi."
   },
   {
    "ko": "만지다",
    "vi": "sờ, chạm vào",
    "roman": "manjida",
-   "example": "그림을 만지지 마세요.",
+   "example": "그림을 [만지지] 마세요.",
    "exampleVi": "Đừng sờ vào tranh."
   },
   {
    "ko": "줄을 서다",
    "vi": "xếp hàng",
    "roman": "jureul seoda",
-   "example": "사람들이 버스 정류장에서 줄을 서요.",
+   "example": "사람들이 버스 정류장에서 [줄을 서요].",
    "exampleVi": "Mọi người xếp hàng ở trạm xe buýt."
   },
   {
@@ -90,14 +90,14 @@
    "vi": "cấm hút thuốc",
    "roman": "geumyeon",
    "note": "[그면]. 禁煙 = cấm yên. Biển báo thường gặp ở Hàn Quốc.",
-   "example": "이 건물은 모두 금연이에요.",
+   "example": "이 건물은 모두 [금연]이에요.",
    "exampleVi": "Cả tòa nhà này đều cấm hút thuốc."
   },
   {
    "ko": "담배를 피우다",
    "vi": "hút thuốc lá",
    "roman": "dambaereul piuda",
-   "example": "아버지는 이제 담배를 안 피우세요.",
+   "example": "아버지는 이제 [담배를 안 피우세요].",
    "exampleVi": "Bây giờ bố tôi không hút thuốc nữa."
   },
   {
@@ -105,14 +105,14 @@
    "vi": "rác",
    "roman": "sseuregi",
    "note": "쓰레기통 = thùng rác.",
-   "example": "쓰레기는 쓰레기통에 버리세요.",
+   "example": "[쓰레기]는 쓰레기통에 버리세요.",
    "exampleVi": "Hãy bỏ rác vào thùng rác."
   },
   {
    "ko": "버리다",
    "vi": "vứt, bỏ",
    "roman": "beorida",
-   "example": "길에 휴지를 버리지 마세요.",
+   "example": "길에 휴지를 [버리지] 마세요.",
    "exampleVi": "Đừng vứt giấy ra đường."
   },
   {
@@ -120,7 +120,7 @@
    "vi": "đỗ xe",
    "roman": "juchahada",
    "note": "駐車 = trú xa. 주차장 = bãi đỗ xe.",
-   "example": "건물 뒤에 주차했어요.",
+   "example": "건물 뒤에 [주차했어요].",
    "exampleVi": "Tôi đã đỗ xe phía sau tòa nhà."
   }
  ],
@@ -158,15 +158,15 @@
    ],
    "examples": [
     {
-     "ko": "저는 노래를 들으면서 공부해요.",
+     "ko": "저는 노래를 들[으면서] 공부해요.",
      "vi": "Tôi vừa nghe nhạc vừa học bài."
     },
     {
-     "ko": "친구가 울면서 이야기했어요.",
+     "ko": "친구가 울[면서] 이야기했어요.",
      "vi": "Bạn tôi vừa khóc vừa kể chuyện."
     },
     {
-     "ko": "걸으면서 휴대폰을 보지 마세요.",
+     "ko": "걸[으면서] 휴대폰을 보지 마세요.",
      "vi": "Đừng vừa đi bộ vừa xem điện thoại."
     }
    ]
@@ -204,15 +204,15 @@
    ],
    "examples": [
     {
-     "ko": "가: 저는 학생이에요. 민수 씨는요? 나: 저는 회사원이에요.",
+     "ko": "가: 저는 학생이에요. 민수 씨는[요]? 나: 저는 회사원이에요.",
      "vi": "A: Tôi là sinh viên. Còn anh Minsu? B: Tôi là nhân viên công ty."
     },
     {
-     "ko": "가: 어디에서 공부해요? 나: 도서관에서요.",
+     "ko": "가: 어디에서 공부해요? 나: 도서관에서[요].",
      "vi": "A: Bạn học ở đâu? B: Ở thư viện ạ."
     },
     {
-     "ko": "가: 왜 늦었어요? 나: 길이 막혀서요.",
+     "ko": "가: 왜 늦었어요? 나: 길이 막혀서[요].",
      "vi": "A: Sao bạn đến muộn? B: Vì tắc đường ạ."
     }
    ]
@@ -244,15 +244,15 @@
    ],
    "examples": [
     {
-     "ko": "박물관에서 뛰면 안 돼요.",
+     "ko": "박물관에서 뛰[면 안 돼요].",
      "vi": "Không được chạy trong bảo tàng."
     },
     {
-     "ko": "도서관에서 음식을 먹으면 안 돼요.",
+     "ko": "도서관에서 음식을 먹[으면 안 돼요].",
      "vi": "Không được ăn trong thư viện."
     },
     {
-     "ko": "여기에 주차하면 안 됩니다.",
+     "ko": "여기에 주차하[면 안 됩니다].",
      "vi": "Không được đỗ xe ở đây."
     }
    ]

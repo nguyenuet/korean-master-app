@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"인물","vi":"nhân vật, con người (có tầm vóc)","roman":"inmul","note":"인물 = nhân vật.","example":"역사 속의 인물 가운데 누구를 가장 좋아하세요?","exampleVi":"Trong các nhân vật lịch sử, bạn thích ai nhất?"},
-  {"ko":"업적","vi":"công lao, thành tựu","roman":"eopjeok","note":"업적 = nghiệp tích; phát âm [업쩍].","example":"한글 창제는 세종대왕의 가장 큰 업적으로 꼽힌다.","exampleVi":"Việc sáng tạo chữ Hangeul được xem là công lao lớn nhất của vua Sejong."},
-  {"ko":"위인","vi":"vĩ nhân","roman":"wiin","note":"위인 = vĩ nhân. 위인전 là truyện danh nhân.","example":"어릴 때 위인들의 이야기를 즐겨 읽었다.","exampleVi":"Hồi nhỏ tôi thích đọc chuyện về các vĩ nhân."},
-  {"ko":"백성","vi":"bách tính, dân chúng (thời xưa)","roman":"baekseong","note":"백성 = bách tính; phát âm [백썽]. Nói về thời nay dùng 국민.","example":"왕은 백성의 어려움을 직접 듣고자 했다.","exampleVi":"Nhà vua muốn trực tiếp nghe nỗi khó khăn của dân chúng."},
-  {"ko":"즉위하다","vi":"lên ngôi, tức vị","roman":"jeugwihada","note":"즉위 = tức vị; phát âm [즈귀하다].","example":"세종은 1418년에 왕으로 즉위하였다.","exampleVi":"Sejong lên ngôi vua năm 1418."},
-  {"ko":"창제하다","vi":"sáng chế, sáng tạo ra (chữ viết, chế độ)","roman":"changjehada","note":"창제 = sáng chế. Hầu như chỉ dùng với chữ viết, chế độ.","example":"한글을 창제한 목적은 백성이 쉽게 글을 쓰게 하는 것이었다.","exampleVi":"Mục đích sáng tạo chữ Hangeul là giúp dân chúng viết chữ dễ dàng."},
-  {"ko":"장군","vi":"tướng quân","roman":"janggun","note":"장군 = tướng quân.","example":"이순신 장군의 동상이 광화문 광장에 서 있다.","exampleVi":"Tượng tướng quân Yi Sun-sin đứng ở quảng trường Gwanghwamun."},
-  {"ko":"침략하다","vi":"xâm lược","roman":"chimnyakada","note":"침략 = xâm lược; phát âm [침냐카다].","example":"1592년에 일본이 조선을 침략하였다.","exampleVi":"Năm 1592 Nhật Bản xâm lược Joseon."},
-  {"ko":"물리치다","vi":"đẩy lùi, đánh lui","roman":"mullichida","example":"백성들도 힘을 모아 적을 물리쳤다.","exampleVi":"Dân chúng cũng góp sức đẩy lùi quân địch."},
-  {"ko":"해전","vi":"trận hải chiến, thủy chiến","roman":"haejeon","note":"해전 = hải chiến.","example":"한산도 앞바다에서 큰 해전이 벌어졌다.","exampleVi":"Một trận thủy chiến lớn đã diễn ra ở vùng biển trước đảo Hansan."},
-  {"ko":"승리를 거두다","vi":"giành thắng lợi","roman":"seungnireul geoduda","note":"승리 = thắng lợi; phát âm [승니].","example":"적은 수의 배로 큰 승리를 거두었다.","exampleVi":"Họ đã giành thắng lợi lớn với số thuyền ít ỏi."},
-  {"ko":"독립운동","vi":"phong trào độc lập","roman":"dongnibundong","note":"독립운동 = độc lập vận động; phát âm [동니분동].","example":"유관순은 어린 나이에 독립운동에 참여했다.","exampleVi":"Yu Gwan-sun tham gia phong trào độc lập khi tuổi còn rất trẻ."},
-  {"ko":"헌신하다","vi":"cống hiến, tận tụy hiến thân","roman":"heonsinhada","note":"헌신 = hiến thân. Đi với N에/을 위해.","example":"그 의사는 평생 가난한 환자들을 위해 헌신했다.","exampleVi":"Vị bác sĩ ấy đã cống hiến cả đời cho bệnh nhân nghèo."},
-  {"ko":"희생하다","vi":"hi sinh","roman":"huisaenghada","note":"희생 = hi sinh; phát âm [히생하다].","example":"나라를 위해 목숨을 희생한 사람들을 기억해야 한다.","exampleVi":"Phải ghi nhớ những người đã hi sinh tính mạng vì đất nước."},
-  {"ko":"신분","vi":"thân phận, đẳng cấp","roman":"sinbun","note":"신분 = thân phận.","example":"조선 시대에는 신분에 따라 할 수 있는 일이 달랐다.","exampleVi":"Thời Joseon, việc được làm khác nhau tùy theo thân phận."},
-  {"ko":"재능","vi":"tài năng","roman":"jaeneung","note":"재능 = tài năng.","example":"신사임당은 그림에 뛰어난 재능을 보였다.","exampleVi":"Shin Saimdang đã thể hiện tài năng xuất sắc về hội họa."},
-  {"ko":"유배를 가다","vi":"bị đi đày","roman":"yubaereul gada","note":"유배 = lưu phối (lưu đày).","example":"그 학자는 먼 남쪽 지방으로 유배를 갔다.","exampleVi":"Vị học giả ấy bị đày đến vùng phương Nam xa xôi."},
-  {"ko":"저술하다","vi":"trứ tác, viết sách","roman":"jeosulhada","note":"저술 = trứ thuật. Trang trọng hơn 책을 쓰다.","example":"정약용은 많은 책을 저술한 학자이다.","exampleVi":"Jeong Yak-yong là học giả đã viết rất nhiều sách."},
-  {"ko":"본받다","vi":"noi gương, học theo","roman":"bonbatda","note":"Phát âm [본받따]. Chỉ dùng với điều tốt.","example":"그의 정직한 태도는 우리가 본받을 만하다.","exampleVi":"Thái độ chính trực của ông rất đáng để chúng ta noi theo."},
-  {"ko":"후손","vi":"hậu duệ, con cháu đời sau","roman":"huson","note":"후손 = hậu tôn. Trái nghĩa: 조상 (tổ tiên).","example":"문화재를 잘 지켜서 후손에게 물려주어야 한다.","exampleVi":"Phải gìn giữ tốt di sản văn hóa để truyền lại cho con cháu."}
+  {"ko":"인물","vi":"nhân vật, con người (có tầm vóc)","roman":"inmul","note":"인물 = nhân vật.","example":"역사 속의 [인물] 가운데 누구를 가장 좋아하세요?","exampleVi":"Trong các nhân vật lịch sử, bạn thích ai nhất?"},
+  {"ko":"업적","vi":"công lao, thành tựu","roman":"eopjeok","note":"업적 = nghiệp tích; phát âm [업쩍].","example":"한글 창제는 세종대왕의 가장 큰 [업적]으로 꼽힌다.","exampleVi":"Việc sáng tạo chữ Hangeul được xem là công lao lớn nhất của vua Sejong."},
+  {"ko":"위인","vi":"vĩ nhân","roman":"wiin","note":"위인 = vĩ nhân. 위인전 là truyện danh nhân.","example":"어릴 때 [위인]들의 이야기를 즐겨 읽었다.","exampleVi":"Hồi nhỏ tôi thích đọc chuyện về các vĩ nhân."},
+  {"ko":"백성","vi":"bách tính, dân chúng (thời xưa)","roman":"baekseong","note":"백성 = bách tính; phát âm [백썽]. Nói về thời nay dùng 국민.","example":"왕은 [백성]의 어려움을 직접 듣고자 했다.","exampleVi":"Nhà vua muốn trực tiếp nghe nỗi khó khăn của dân chúng."},
+  {"ko":"즉위하다","vi":"lên ngôi, tức vị","roman":"jeugwihada","note":"즉위 = tức vị; phát âm [즈귀하다].","example":"세종은 1418년에 왕으로 [즉위하였다].","exampleVi":"Sejong lên ngôi vua năm 1418."},
+  {"ko":"창제하다","vi":"sáng chế, sáng tạo ra (chữ viết, chế độ)","roman":"changjehada","note":"창제 = sáng chế. Hầu như chỉ dùng với chữ viết, chế độ.","example":"한글을 [창제한] 목적은 백성이 쉽게 글을 쓰게 하는 것이었다.","exampleVi":"Mục đích sáng tạo chữ Hangeul là giúp dân chúng viết chữ dễ dàng."},
+  {"ko":"장군","vi":"tướng quân","roman":"janggun","note":"장군 = tướng quân.","example":"이순신 [장군]의 동상이 광화문 광장에 서 있다.","exampleVi":"Tượng tướng quân Yi Sun-sin đứng ở quảng trường Gwanghwamun."},
+  {"ko":"침략하다","vi":"xâm lược","roman":"chimnyakada","note":"침략 = xâm lược; phát âm [침냐카다].","example":"1592년에 일본이 조선을 [침략하였다].","exampleVi":"Năm 1592 Nhật Bản xâm lược Joseon."},
+  {"ko":"물리치다","vi":"đẩy lùi, đánh lui","roman":"mullichida","example":"백성들도 힘을 모아 적을 [물리쳤다].","exampleVi":"Dân chúng cũng góp sức đẩy lùi quân địch."},
+  {"ko":"해전","vi":"trận hải chiến, thủy chiến","roman":"haejeon","note":"해전 = hải chiến.","example":"한산도 앞바다에서 큰 [해전]이 벌어졌다.","exampleVi":"Một trận thủy chiến lớn đã diễn ra ở vùng biển trước đảo Hansan."},
+  {"ko":"승리를 거두다","vi":"giành thắng lợi","roman":"seungnireul geoduda","note":"승리 = thắng lợi; phát âm [승니].","example":"적은 수의 배로 큰 [승리를 거두었다].","exampleVi":"Họ đã giành thắng lợi lớn với số thuyền ít ỏi."},
+  {"ko":"독립운동","vi":"phong trào độc lập","roman":"dongnibundong","note":"독립운동 = độc lập vận động; phát âm [동니분동].","example":"유관순은 어린 나이에 [독립운동]에 참여했다.","exampleVi":"Yu Gwan-sun tham gia phong trào độc lập khi tuổi còn rất trẻ."},
+  {"ko":"헌신하다","vi":"cống hiến, tận tụy hiến thân","roman":"heonsinhada","note":"헌신 = hiến thân. Đi với N에/을 위해.","example":"그 의사는 평생 가난한 환자들을 위해 [헌신했다].","exampleVi":"Vị bác sĩ ấy đã cống hiến cả đời cho bệnh nhân nghèo."},
+  {"ko":"희생하다","vi":"hi sinh","roman":"huisaenghada","note":"희생 = hi sinh; phát âm [히생하다].","example":"나라를 위해 목숨을 [희생한] 사람들을 기억해야 한다.","exampleVi":"Phải ghi nhớ những người đã hi sinh tính mạng vì đất nước."},
+  {"ko":"신분","vi":"thân phận, đẳng cấp","roman":"sinbun","note":"신분 = thân phận.","example":"조선 시대에는 [신분]에 따라 할 수 있는 일이 달랐다.","exampleVi":"Thời Joseon, việc được làm khác nhau tùy theo thân phận."},
+  {"ko":"재능","vi":"tài năng","roman":"jaeneung","note":"재능 = tài năng.","example":"신사임당은 그림에 뛰어난 [재능]을 보였다.","exampleVi":"Shin Saimdang đã thể hiện tài năng xuất sắc về hội họa."},
+  {"ko":"유배를 가다","vi":"bị đi đày","roman":"yubaereul gada","note":"유배 = lưu phối (lưu đày).","example":"그 학자는 먼 남쪽 지방으로 [유배를 갔다].","exampleVi":"Vị học giả ấy bị đày đến vùng phương Nam xa xôi."},
+  {"ko":"저술하다","vi":"trứ tác, viết sách","roman":"jeosulhada","note":"저술 = trứ thuật. Trang trọng hơn 책을 쓰다.","example":"정약용은 많은 책을 [저술한] 학자이다.","exampleVi":"Jeong Yak-yong là học giả đã viết rất nhiều sách."},
+  {"ko":"본받다","vi":"noi gương, học theo","roman":"bonbatda","note":"Phát âm [본받따]. Chỉ dùng với điều tốt.","example":"그의 정직한 태도는 우리가 [본받을] 만하다.","exampleVi":"Thái độ chính trực của ông rất đáng để chúng ta noi theo."},
+  {"ko":"후손","vi":"hậu duệ, con cháu đời sau","roman":"huson","note":"후손 = hậu tôn. Trái nghĩa: 조상 (tổ tiên).","example":"문화재를 잘 지켜서 [후손]에게 물려주어야 한다.","exampleVi":"Phải gìn giữ tốt di sản văn hóa để truyền lại cho con cháu."}
  ],
  "grammar": [
   {"pattern":"V-다시피","meaning":"Như (bạn) đã biết, đã thấy...; gần như là...","explanation":"Mẫu này có hai cách dùng. Thứ nhất, gắn với động từ tri giác, nhận thức như 알다, 보다, 듣다, 느끼다, 짐작하다 để nói “như ai đó đã biết, đã thấy”; người nói dựa vào điều người nghe đã rõ để dẫn vào nội dung chính, nên rất hay gặp trong thuyết trình, phỏng vấn. Thứ hai, V-다시피 하다 nghĩa là “gần như là làm V”, thực tế không hẳn như vậy nhưng ở mức rất gần. Ở nghĩa thứ nhất, với người trên phải dùng dạng kính ngữ 아시다시피, 보시다시피. Không gắn vào tính từ như 예쁘다, 크다; ở nghĩa “gần như” còn có 없다시피 하다 là cách nói quen thuộc.","rules":[
@@ -31,9 +31,9 @@
     "Biến thành định ngữ như -는: ❌ 보는다시피 → ✅ 보다시피. Phần trước 다시피 là thân từ nguyên dạng.",
     "Quên 하다 ở nghĩa “gần như”: ❌ 그는 도서관에서 살다시피예요. → ✅ 그는 도서관에서 살다시피 해요."
    ],"examples":[
-    {"ko":"여러분도 아시다시피 한글은 배우기 쉬운 글자입니다.","vi":"Như quý vị cũng biết, Hangeul là chữ viết dễ học."},
-    {"ko":"보시다시피 이 그림에는 조선 시대의 생활이 잘 나타나 있습니다.","vi":"Như quý vị thấy, bức tranh này thể hiện rõ đời sống thời Joseon."},
-    {"ko":"그는 논문을 쓰느라고 박물관에서 살다시피 했다.","vi":"Vì viết luận văn mà anh ấy gần như sống luôn ở bảo tàng."}
+    {"ko":"여러분도 아[시다시피] 한글은 배우기 쉬운 글자입니다.","vi":"Như quý vị cũng biết, Hangeul là chữ viết dễ học."},
+    {"ko":"보[시다시피] 이 그림에는 조선 시대의 생활이 잘 나타나 있습니다.","vi":"Như quý vị thấy, bức tranh này thể hiện rõ đời sống thời Joseon."},
+    {"ko":"그는 논문을 쓰느라고 박물관에서 살[다시피 했다].","vi":"Vì viết luận văn mà anh ấy gần như sống luôn ở bảo tàng."}
    ]},
   {"pattern":"V/A-(으)ㅁ으로써","meaning":"Bằng việc..., thông qua việc...","explanation":"Mẫu này đã xuất hiện ở Trung cấp 4; ở đây ta xét kỹ sắc thái. Vế trước là phương tiện hay cách thức, vế sau là kết quả mà cách đó đem lại, nên câu mang giọng khẳng định và trang trọng, hợp với văn viết, diễn văn, bài luận. Trước -(으)ㅁ으로써 thường không chia thì quá khứ dù việc đã xảy ra, vì thì nằm ở cuối câu. Phần lớn đi với động từ; tính từ rất hiếm, thường phải đổi sang dạng động từ. Trong hội thoại hằng ngày người Hàn nói -아/어서. Đừng nhầm với (으)로서 (với tư cách).","rules":[
     {"condition":"Thân từ không có patchim","form":"V + ㅁ으로써","sample":"창제하다 → 창제함으로써, 물리치다 → 물리침으로써"},
@@ -44,9 +44,9 @@
     "Chia quá khứ ở vế trước: ❌ 적을 물리쳤음으로써 나라를 지켰다. → ✅ 적을 물리침으로써 나라를 지켰다.",
     "Dùng cho lý do tự nhiên, không phải cách thức: ❌ 비가 옴으로써 길이 막혔다. → ✅ 비가 와서 길이 막혔다."
    ],"examples":[
-    {"ko":"세종은 한글을 창제함으로써 백성도 글을 읽을 수 있게 하였다.","vi":"Bằng việc sáng tạo ra Hangeul, vua Sejong đã giúp cả dân chúng cũng có thể đọc chữ."},
-    {"ko":"우리는 역사를 배움으로써 현재를 더 깊이 이해한다.","vi":"Thông qua việc học lịch sử, chúng ta hiểu hiện tại sâu sắc hơn."},
-    {"ko":"그는 전 재산을 기부함으로써 나눔을 실천했다.","vi":"Bằng việc quyên tặng toàn bộ tài sản, ông đã thực hành sự sẻ chia."}
+    {"ko":"세종은 한글을 창제[함으로써] 백성도 글을 읽을 수 있게 하였다.","vi":"Bằng việc sáng tạo ra Hangeul, vua Sejong đã giúp cả dân chúng cũng có thể đọc chữ."},
+    {"ko":"우리는 역사를 배[움으로써] 현재를 더 깊이 이해한다.","vi":"Thông qua việc học lịch sử, chúng ta hiểu hiện tại sâu sắc hơn."},
+    {"ko":"그는 전 재산을 기부[함으로써] 나눔을 실천했다.","vi":"Bằng việc quyên tặng toàn bộ tài sản, ông đã thực hành sự sẻ chia."}
    ]},
   {"pattern":"N(이)며 N(이)며","meaning":"Nào là... nào là..., cả... lẫn...","explanation":"Dùng để kể ra hai hay nhiều danh từ cùng loại, hàm ý còn nhiều thứ khác nữa và tất cả đều như thế. Câu thường đi kèm các từ chỉ số lượng lớn hoặc trọn vẹn như 많다, 모두, 다, 못하는 게 없다. So với N와/과 chỉ nối trung tính, N(이)며 N(이)며 có giọng liệt kê sinh động, nhấn vào sự phong phú. Tiểu từ này phải lặp lại sau từng danh từ. Cần phân biệt với đuôi liên kết -(으)며 (đã học) gắn vào động từ, tính từ với nghĩa “và, đồng thời”.","rules":[
     {"condition":"Danh từ không có patchim","form":"N + 며","sample":"노래 → 노래며, 그림 도구 → 그림 도구며"},
@@ -56,9 +56,9 @@
     "Chọn sai dạng theo patchim: ❌ 책며 옷며 → ✅ 책이며 옷이며.",
     "Dùng khi chỉ có đúng hai người, hai thứ và không có ý “nhiều”: ❌ 저며 동생이며 두 명이 갔어요. → ✅ 저와 동생, 두 명이 갔어요."
    ],"examples":[
-    {"ko":"박물관에는 옛날 책이며 그림이며 볼거리가 아주 많았다.","vi":"Ở bảo tàng có rất nhiều thứ để xem, nào là sách cổ, nào là tranh."},
-    {"ko":"신사임당은 글이며 그림이며 못하는 것이 없었다고 한다.","vi":"Nghe nói Shin Saimdang cả văn lẫn họa, không gì là không giỏi."},
-    {"ko":"전쟁 때문에 집이며 논이며 모두 사라졌다.","vi":"Vì chiến tranh mà nhà cửa, ruộng vườn, tất cả đều mất hết."}
+    {"ko":"박물관에는 옛날 책[이며] 그림[이며] 볼거리가 아주 많았다.","vi":"Ở bảo tàng có rất nhiều thứ để xem, nào là sách cổ, nào là tranh."},
+    {"ko":"신사임당은 글[이며] 그림[이며] 못하는 것이 없었다고 한다.","vi":"Nghe nói Shin Saimdang cả văn lẫn họa, không gì là không giỏi."},
+    {"ko":"전쟁 때문에 집[이며] 논[이며] 모두 사라졌다.","vi":"Vì chiến tranh mà nhà cửa, ruộng vườn, tất cả đều mất hết."}
    ]},
   {"pattern":"V/A-았/었더라면","meaning":"Giá mà đã..., nếu như hồi đó đã...","explanation":"Giả định một điều trái với sự thật trong quá khứ rồi hình dung kết quả đã khác đi. Vế sau gần như luôn là dạng phỏng đoán về quá khứ: -았/었을 것이다, -았/었을 텐데, -(으)ㄹ 뻔했다. Người nói thường tỏ ý tiếc nuối, hoặc ngược lại là thấy may. So với -(으)면, mẫu này không dùng cho điều kiện có thể xảy ra; so với -다면 (đã học) thì -다면 giả định được cả hiện tại và tương lai, còn -았/었더라면 chỉ nói về việc đã rồi. Vế sau không dùng câu mệnh lệnh hay rủ rê.","rules":[
     {"condition":"Nguyên âm cuối ㅏ, ㅗ","form":"V/A + 았더라면","sample":"알다 → 알았더라면, 오다 → 왔더라면"},
@@ -68,9 +68,9 @@
     "Dùng cho tương lai: ❌ 내일 비가 왔더라면 안 갈 거예요. → ✅ 내일 비가 오면 안 갈 거예요.",
     "Vế sau là quá khứ xác định: ❌ 조금만 일찍 출발했더라면 기차를 탔어요. → ✅ 조금만 일찍 출발했더라면 기차를 탔을 거예요."
    ],"examples":[
-    {"ko":"한글이 없었더라면 한국의 문화는 지금과 달랐을 것이다.","vi":"Nếu không có Hangeul thì văn hóa Hàn Quốc hẳn đã khác bây giờ."},
-    {"ko":"미리 예약했더라면 표를 살 수 있었을 텐데요.","vi":"Giá mà đặt trước thì hẳn đã mua được vé rồi."},
-    {"ko":"선생님의 도움이 없었더라면 시험에 떨어질 뻔했어요.","vi":"Nếu không có thầy giúp thì suýt nữa tôi đã thi trượt."}
+    {"ko":"한글이 없[었더라면] 한국의 문화는 지금과 달랐을 것이다.","vi":"Nếu không có Hangeul thì văn hóa Hàn Quốc hẳn đã khác bây giờ."},
+    {"ko":"미리 예약[했더라면] 표를 살 수 있었을 텐데요.","vi":"Giá mà đặt trước thì hẳn đã mua được vé rồi."},
+    {"ko":"선생님의 도움이 없[었더라면] 시험에 떨어질 뻔했어요.","vi":"Nếu không có thầy giúp thì có lẽ tôi đã thi trượt rồi."}
    ]}
  ],
  "dialogue": {"title":"Vị tướng trong phòng trưng bày","context":"Anh Tuấn, nghiên cứu sinh ngành lịch sử, nghe cô Min-seo, hướng dẫn viên bảo tàng, giới thiệu về tướng Yi Sun-sin.","speakers":{"A":{"name":"Cô Min-seo","nameKo":"민서","gender":"female"},"B":{"name":"Anh Tuấn","nameKo":"뚜언","gender":"male"}},"lines":[

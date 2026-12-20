@@ -1,21 +1,21 @@
 {
  "vocab": [
-  {"ko": "밥", "vi": "cơm; bữa ăn", "roman": "bap", "note": "밥을 đọc nối âm thành [바블].", "example": "저는 밥을 먹습니다.", "exampleVi": "Tôi ăn cơm."},
-  {"ko": "커피", "vi": "cà phê", "roman": "keopi", "example": "커피를 마십니다.", "exampleVi": "Tôi uống cà phê."},
-  {"ko": "친구", "vi": "bạn bè", "roman": "chingu", "example": "학교에서 친구를 만납니다.", "exampleVi": "Tôi gặp bạn ở trường."},
-  {"ko": "집", "vi": "nhà", "roman": "jip", "note": "집에서 đọc nối âm thành [지베서].", "example": "저는 집에서 책을 읽습니다.", "exampleVi": "Tôi đọc sách ở nhà."},
-  {"ko": "회사", "vi": "công ty", "roman": "hoesa", "note": "Gốc Hán: 會社 (hội xã). 회사원 = nhân viên công ty.", "example": "민수 씨는 회사에서 일합니다.", "exampleVi": "Minsu làm việc ở công ty."},
-  {"ko": "한국어", "vi": "tiếng Hàn", "roman": "hangugeo", "note": "[한구거] – nối âm.", "example": "저는 한국어를 공부합니다.", "exampleVi": "Tôi học tiếng Hàn."},
-  {"ko": "영화", "vi": "phim (điện ảnh)", "roman": "yeonghwa", "note": "영화를 보다 = xem phim.", "example": "저는 한국 영화를 봅니다.", "exampleVi": "Tôi xem phim Hàn Quốc."},
-  {"ko": "먹다", "vi": "ăn", "roman": "meokda", "note": "[먹따] – 먹습니다 đọc là [먹씀니다].", "example": "식당에서 밥을 먹습니다.", "exampleVi": "Tôi ăn cơm ở nhà ăn."},
-  {"ko": "마시다", "vi": "uống", "roman": "masida", "note": "마시다 → 마십니다.", "example": "무엇을 마십니까?", "exampleVi": "Bạn uống gì?"},
-  {"ko": "자다", "vi": "ngủ", "roman": "jada", "note": "자다 → 잡니다 [잠니다].", "example": "저는 집에서 잡니다.", "exampleVi": "Tôi ngủ ở nhà."},
-  {"ko": "읽다", "vi": "đọc", "roman": "ikda", "note": "[익따] – 읽습니다 đọc là [익씀니다].", "example": "란 씨는 책을 읽습니다.", "exampleVi": "Lan đọc sách."},
-  {"ko": "보다", "vi": "xem, nhìn", "roman": "boda", "note": "보다 → 봅니다 [봄니다].", "example": "집에서 영화를 봅니다.", "exampleVi": "Tôi xem phim ở nhà."},
-  {"ko": "만나다", "vi": "gặp", "roman": "mannada", "note": "만나다 → 만납니다. Người được gặp gắn 을/를.", "example": "저는 친구를 만납니다.", "exampleVi": "Tôi gặp bạn."},
-  {"ko": "공부하다", "vi": "học (bài)", "roman": "gongbuhada", "note": "공부하다 → 공부합니다.", "example": "도서관에서 공부합니다.", "exampleVi": "Tôi học ở thư viện."},
-  {"ko": "일하다", "vi": "làm việc", "roman": "ilhada", "note": "일하다 → 일합니다.", "example": "어디에서 일합니까?", "exampleVi": "Bạn làm việc ở đâu?"},
-  {"ko": "재미있다", "vi": "thú vị, hay", "roman": "jaemiitda", "note": "재미있다 → 재미있습니다 [재미이씀니다].", "example": "한국어가 재미있습니다.", "exampleVi": "Tiếng Hàn thú vị."}
+  {"ko": "밥", "vi": "cơm; bữa ăn", "roman": "bap", "note": "밥을 đọc nối âm thành [바블].", "example": "저는 [밥]을 먹습니다.", "exampleVi": "Tôi ăn cơm."},
+  {"ko": "커피", "vi": "cà phê", "roman": "keopi", "example": "[커피]를 마십니다.", "exampleVi": "Tôi uống cà phê."},
+  {"ko": "친구", "vi": "bạn bè", "roman": "chingu", "example": "학교에서 [친구]를 만납니다.", "exampleVi": "Tôi gặp bạn ở trường."},
+  {"ko": "집", "vi": "nhà", "roman": "jip", "note": "집에서 đọc nối âm thành [지베서].", "example": "저는 [집]에서 책을 읽습니다.", "exampleVi": "Tôi đọc sách ở nhà."},
+  {"ko": "회사", "vi": "công ty", "roman": "hoesa", "note": "Gốc Hán: 會社 (hội xã). 회사원 = nhân viên công ty.", "example": "민수 씨는 [회사]에서 일합니다.", "exampleVi": "Minsu làm việc ở công ty."},
+  {"ko": "한국어", "vi": "tiếng Hàn", "roman": "hangugeo", "note": "[한구거] – nối âm.", "example": "저는 [한국어]를 공부합니다.", "exampleVi": "Tôi học tiếng Hàn."},
+  {"ko": "영화", "vi": "phim (điện ảnh)", "roman": "yeonghwa", "note": "영화를 보다 = xem phim.", "example": "저는 한국 [영화]를 봅니다.", "exampleVi": "Tôi xem phim Hàn Quốc."},
+  {"ko": "먹다", "vi": "ăn", "roman": "meokda", "note": "[먹따] – 먹습니다 đọc là [먹씀니다].", "example": "식당에서 밥을 [먹습니다].", "exampleVi": "Tôi ăn cơm ở nhà ăn."},
+  {"ko": "마시다", "vi": "uống", "roman": "masida", "note": "마시다 → 마십니다.", "example": "무엇을 [마십니까]?", "exampleVi": "Bạn uống gì?"},
+  {"ko": "자다", "vi": "ngủ", "roman": "jada", "note": "자다 → 잡니다 [잠니다].", "example": "저는 집에서 [잡니다].", "exampleVi": "Tôi ngủ ở nhà."},
+  {"ko": "읽다", "vi": "đọc", "roman": "ikda", "note": "[익따] – 읽습니다 đọc là [익씀니다].", "example": "란 씨는 책을 [읽습니다].", "exampleVi": "Lan đọc sách."},
+  {"ko": "보다", "vi": "xem, nhìn", "roman": "boda", "note": "보다 → 봅니다 [봄니다].", "example": "집에서 영화를 [봅니다].", "exampleVi": "Tôi xem phim ở nhà."},
+  {"ko": "만나다", "vi": "gặp", "roman": "mannada", "note": "만나다 → 만납니다. Người được gặp gắn 을/를.", "example": "저는 친구를 [만납니다].", "exampleVi": "Tôi gặp bạn."},
+  {"ko": "공부하다", "vi": "học (bài)", "roman": "gongbuhada", "note": "공부하다 → 공부합니다.", "example": "도서관에서 [공부합니다].", "exampleVi": "Tôi học ở thư viện."},
+  {"ko": "일하다", "vi": "làm việc", "roman": "ilhada", "note": "일하다 → 일합니다.", "example": "어디에서 [일합니까]?", "exampleVi": "Bạn làm việc ở đâu?"},
+  {"ko": "재미있다", "vi": "thú vị, hay", "roman": "jaemiitda", "note": "재미있다 → 재미있습니다 [재미이씀니다].", "example": "한국어가 [재미있습니다].", "exampleVi": "Tiếng Hàn thú vị."}
  ],
  "grammar": [
   {
@@ -29,9 +29,9 @@
    ],
    "mistakes": ["❌ 보습니다 → ✅ 봅니다 (thân 보 không có patchim nên gắn ㅂ니다).", "❌ 먹다습니다 → ✅ 먹습니다 (phải bỏ 다 trước khi gắn đuôi).", "❌ 무엇을 먹습니다? → ✅ 무엇을 먹습니까? (câu hỏi dùng 까)."],
    "examples": [
-    {"ko": "저는 책을 읽습니다.", "vi": "Tôi đọc sách."},
-    {"ko": "무엇을 합니까?", "vi": "Bạn làm gì?"},
-    {"ko": "영화가 재미있습니다.", "vi": "Bộ phim hay."}
+    {"ko": "저는 책을 읽[습니다].", "vi": "Tôi đọc sách."},
+    {"ko": "무엇을 [합니까]?", "vi": "Bạn làm gì?"},
+    {"ko": "영화가 재미있[습니다].", "vi": "Bộ phim hay."}
    ]
   },
   {
@@ -44,9 +44,9 @@
    ],
    "mistakes": ["❌ 커피을 마십니다 → ✅ 커피를 마십니다 (커피 không có patchim).", "❌ 저는 먹습니다 밥을 → ✅ 저는 밥을 먹습니다 (động từ đứng cuối câu).", "❌ 영화를 재미있습니다 → ✅ 영화가 재미있습니다 (tính từ không có tân ngữ)."],
    "examples": [
-    {"ko": "저는 커피를 마십니다.", "vi": "Tôi uống cà phê."},
-    {"ko": "란 씨는 한국어를 공부합니다.", "vi": "Lan học tiếng Hàn."},
-    {"ko": "누구를 만납니까?", "vi": "Bạn gặp ai?"}
+    {"ko": "저는 커피[를] 마십니다.", "vi": "Tôi uống cà phê."},
+    {"ko": "란 씨는 한국어[를] 공부합니다.", "vi": "Lan học tiếng Hàn."},
+    {"ko": "누구[를] 만납니까?", "vi": "Bạn gặp ai?"}
    ]
   },
   {
@@ -60,9 +60,9 @@
    ],
    "mistakes": ["❌ 도서관에 공부합니다 → ✅ 도서관에서 공부합니다 (học là hành động).", "❌ 친구가 집에서 있습니다 → ✅ 친구가 집에 있습니다 (있습니다 đi với 에).", "❌ 에서 집 잡니다 → ✅ 집에서 잡니다 (tiểu từ đứng sau danh từ, không đứng trước như “ở” trong tiếng Việt)."],
    "examples": [
-    {"ko": "저는 도서관에서 책을 읽습니다.", "vi": "Tôi đọc sách ở thư viện."},
-    {"ko": "민수 씨는 어디에서 일합니까?", "vi": "Minsu làm việc ở đâu?"},
-    {"ko": "집에서 한국 영화를 봅니다.", "vi": "Tôi xem phim Hàn Quốc ở nhà."}
+    {"ko": "저는 도서관[에서] 책을 읽습니다.", "vi": "Tôi đọc sách ở thư viện."},
+    {"ko": "민수 씨는 어디[에서] 일합니까?", "vi": "Minsu làm việc ở đâu?"},
+    {"ko": "집[에서] 한국 영화를 봅니다.", "vi": "Tôi xem phim Hàn Quốc ở nhà."}
    ]
   }
  ],

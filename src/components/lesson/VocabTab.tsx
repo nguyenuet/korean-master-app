@@ -3,7 +3,9 @@ import { Eye, EyeOff, Bookmark, Layers, List } from 'lucide-react';
 import type { SavedWord } from '../../services/collections';
 import { saveDialog } from '../../services/saveDialog';
 import { SaveButton } from '../collections/SaveButton';
+import { Marked } from '../ui/Marked';
 import { SpeakButton } from '../ui/SpeakButton';
+import { plainText } from '../../lib/marks';
 import { Flashcards } from './Flashcards';
 
 /** `within`: shown inside this collection, so the save buttons take words out of it */
@@ -79,10 +81,12 @@ export function VocabTab({ words, within }: { words: SavedWord[]; within?: strin
                   </div>
                   <div className="flex items-start gap-1">
                     <div className="min-w-0 flex-1">
-                      <p className="font-ko text-[17px] leading-relaxed">{v.example}</p>
+                      <p className="font-ko text-[17px] leading-relaxed">
+                        <Marked text={v.example} />
+                      </p>
                       {!hidden && <p className="text-sm leading-relaxed text-ink-mute">{v.exampleVi}</p>}
                     </div>
-                    <SpeakButton text={v.example} id={`x${key}`} size="sm" />
+                    <SpeakButton text={plainText(v.example)} id={`x${key}`} size="sm" />
                   </div>
                 </div>
                 <SaveButton itemKey={key} within={within} />

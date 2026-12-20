@@ -5,7 +5,7 @@
    "vi": "gọi nhầm số",
    "roman": "jeonhwareul jalmot geolda",
    "note": "잘못 đọc [잘몯]. Câu xin lỗi: 죄송합니다. 잘못 걸었습니다.",
-   "example": "죄송합니다. 전화를 잘못 걸었어요.",
+   "example": "죄송합니다. [전화를 잘못 걸었어요].",
    "exampleVi": "Xin lỗi. Tôi gọi nhầm số."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "đang có cuộc gọi, máy bận",
    "roman": "tonghwa jung",
    "note": "N 중 = đang trong lúc N: 회의 중 (đang họp).",
-   "example": "선생님은 지금 통화 중이세요.",
+   "example": "선생님은 지금 [통화 중]이세요.",
    "exampleVi": "Thầy đang nghe điện thoại."
   },
   {
@@ -21,14 +21,14 @@
    "vi": "chuyển máy cho (ai)",
    "roman": "bakkwo juda",
    "note": "Mẫu: N 좀 바꿔 주세요 (cho tôi gặp N).",
-   "example": "민수 씨 좀 바꿔 주세요.",
+   "example": "민수 씨 좀 [바꿔 주세요].",
    "exampleVi": "Làm ơn cho tôi gặp anh Min-su."
   },
   {
    "ko": "메시지를 남기다",
    "vi": "để lại lời nhắn",
    "roman": "mesijireul namgida",
-   "example": "메시지를 남겨 주세요.",
+   "example": "[메시지를 남겨] 주세요.",
    "exampleVi": "Xin hãy để lại lời nhắn."
   },
   {
@@ -36,7 +36,7 @@
    "vi": "cuộc gọi nhỡ",
    "roman": "bujaejung jeonhwa",
    "note": "부재중 = đang vắng mặt. Đếm bằng 통: 부재중 전화 한 통.",
-   "example": "부재중 전화가 두 통 있어요.",
+   "example": "[부재중 전화]가 두 통 있어요.",
    "exampleVi": "Có hai cuộc gọi nhỡ."
   },
   {
@@ -44,7 +44,7 @@
    "vi": "rời khỏi chỗ, không có ở chỗ ngồi",
    "roman": "jarireul biuda",
    "note": "Câu quen thuộc ở công ty: 지금 자리를 비우셨습니다.",
-   "example": "과장님이 잠깐 자리를 비우셨어요.",
+   "example": "과장님이 잠깐 [자리를 비우셨어요].",
    "exampleVi": "Trưởng phòng vừa rời chỗ một lát."
   },
   {
@@ -52,7 +52,7 @@
    "vi": "đi ra ngoài",
    "roman": "oechulhada",
    "note": "Gốc Hán: 외출 = ngoại xuất.",
-   "example": "어머니는 지금 외출하셨어요.",
+   "example": "어머니는 지금 [외출하셨어요].",
    "exampleVi": "Mẹ tôi hiện đi ra ngoài rồi."
   },
   {
@@ -60,7 +60,7 @@
    "vi": "chuyển (lời), truyền đạt",
    "roman": "jeonhada",
    "note": "말씀을 전하다 = chuyển lời.",
-   "example": "제 인사를 전해 주세요.",
+   "example": "제 인사를 [전해] 주세요.",
    "exampleVi": "Cho tôi gửi lời chào nhé."
   },
   {
@@ -68,14 +68,14 @@
    "vi": "kiểm tra, xác nhận",
    "roman": "hwaginhada",
    "note": "[화긴하다].",
-   "example": "전화번호를 다시 확인하세요.",
+   "example": "전화번호를 다시 [확인하세요].",
    "exampleVi": "Bạn hãy kiểm tra lại số điện thoại."
   },
   {
    "ko": "배터리",
    "vi": "pin",
    "roman": "baeteori",
-   "example": "휴대폰 배터리가 없어요.",
+   "example": "휴대폰 [배터리]가 없어요.",
    "exampleVi": "Điện thoại hết pin."
   },
   {
@@ -83,7 +83,7 @@
    "vi": "sạc pin",
    "roman": "chungjeonhada",
    "note": "Gốc Hán: 충전 = sung điện.",
-   "example": "밤에 휴대폰을 충전했어요.",
+   "example": "밤에 휴대폰을 [충전했어요].",
    "exampleVi": "Tôi đã sạc điện thoại vào ban đêm."
   },
   {
@@ -91,7 +91,7 @@
    "vi": "chế độ rung",
    "roman": "jindong",
    "note": "진동으로 하다 = để chế độ rung.",
-   "example": "휴대폰을 진동으로 해 주세요.",
+   "example": "휴대폰을 [진동]으로 해 주세요.",
    "exampleVi": "Xin hãy để điện thoại ở chế độ rung."
   },
   {
@@ -99,7 +99,7 @@
    "vi": "nhạc chuông, tiếng chuông",
    "roman": "belsori",
    "note": "[벨쏘리].",
-   "example": "제 휴대폰 벨소리는 한국 노래예요.",
+   "example": "제 휴대폰 [벨소리]는 한국 노래예요.",
    "exampleVi": "Nhạc chuông điện thoại của tôi là bài hát Hàn Quốc."
   },
   {
@@ -107,7 +107,7 @@
    "vi": "điện thoại quốc tế",
    "roman": "gukje jeonhwa",
    "note": "[국쩨 전화]. Gốc Hán: 국제 = quốc tế.",
-   "example": "베트남에 국제 전화를 걸었어요.",
+   "example": "베트남에 [국제 전화]를 걸었어요.",
    "exampleVi": "Tôi đã gọi điện thoại quốc tế về Việt Nam."
   },
   {
@@ -115,7 +115,7 @@
    "vi": "tin nhắn thoại",
    "roman": "eumseong mesiji",
    "note": "음성 = âm thanh, tiếng nói (Hán: âm thanh).",
-   "example": "어머니께 음성 메시지를 보냈어요.",
+   "example": "어머니께 [음성 메시지]를 보냈어요.",
    "exampleVi": "Tôi đã gửi tin nhắn thoại cho mẹ."
   },
   {
@@ -123,7 +123,7 @@
    "vi": "tắt (máy, đèn)",
    "roman": "kkeuda",
    "note": "Lược bỏ ㅡ: 꺼요, 껐어요.",
-   "example": "회의 시간에는 휴대폰을 끄세요.",
+   "example": "회의 시간에는 휴대폰을 [끄세요].",
    "exampleVi": "Trong giờ họp hãy tắt điện thoại."
   }
  ],
@@ -156,15 +156,15 @@
    ],
    "examples": [
     {
-     "ko": "부모님께 드리려고 선물을 샀어요.",
+     "ko": "부모님께 드리[려고] 선물을 샀어요.",
      "vi": "Tôi mua quà để biếu bố mẹ."
     },
     {
-     "ko": "약속 시간을 물어보려고 전화했어요.",
+     "ko": "약속 시간을 물어보[려고] 전화했어요.",
      "vi": "Tôi gọi điện để hỏi giờ hẹn."
     },
     {
-     "ko": "사진을 찍으려고 일찍 일어났어요.",
+     "ko": "사진을 찍[으려고] 일찍 일어났어요.",
      "vi": "Tôi dậy sớm để chụp ảnh."
     }
    ]
@@ -197,15 +197,15 @@
    ],
    "examples": [
     {
-     "ko": "자기 전에 책을 읽어요.",
+     "ko": "자[기 전에] 책을 읽어요.",
      "vi": "Tôi đọc sách trước khi ngủ."
     },
     {
-     "ko": "여행을 가기 전에 호텔을 예약했어요.",
+     "ko": "여행을 가[기 전에] 호텔을 예약했어요.",
      "vi": "Tôi đã đặt khách sạn trước khi đi du lịch."
     },
     {
-     "ko": "밥을 먹기 전에 손을 씻으세요.",
+     "ko": "밥을 먹[기 전에] 손을 씻으세요.",
      "vi": "Hãy rửa tay trước khi ăn cơm."
     }
    ]
@@ -238,15 +238,15 @@
    ],
    "examples": [
     {
-     "ko": "제가 다시 전화할게요.",
+     "ko": "제가 다시 전화[할게요].",
      "vi": "Tôi sẽ gọi lại."
     },
     {
-     "ko": "메시지를 꼭 전할게요.",
+     "ko": "메시지를 꼭 전[할게요].",
      "vi": "Tôi nhất định sẽ chuyển lời nhắn."
     },
     {
-     "ko": "집에 도착하면 문자를 보낼게요.",
+     "ko": "집에 도착하면 문자를 보[낼게요].",
      "vi": "Về đến nhà tôi sẽ nhắn tin."
     }
    ]

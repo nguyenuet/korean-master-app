@@ -5,7 +5,7 @@
    "vi": "tin tức, tin (về ai, việc gì)",
    "roman": "sosik",
    "note": "소식 là tin về người, việc mình quan tâm; 뉴스 là bản tin thời sự.",
-   "example": "고향 친구한테서 반가운 소식이 왔어요.",
+   "example": "고향 친구한테서 반가운 [소식]이 왔어요.",
    "exampleVi": "Tôi nhận được tin vui từ bạn ở quê."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "tin đồn",
    "roman": "somun",
    "note": "소문이 나다 = có tin đồn, tiếng đồn lan ra.",
-   "example": "그 식당은 맛있다고 소문이 났어요.",
+   "example": "그 식당은 맛있다고 [소문]이 났어요.",
    "exampleVi": "Tiếng đồn lan ra là quán ăn đó ngon."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "sự thật",
    "roman": "sasil",
    "note": "사실 = sự thật (từ Hán Hàn). Đứng đầu câu: 사실 ... = thật ra ...",
-   "example": "그 이야기는 사실이 아니에요.",
+   "example": "그 이야기는 [사실]이 아니에요.",
    "exampleVi": "Chuyện đó không phải sự thật."
   },
   {
@@ -29,7 +29,7 @@
    "vi": "bài báo, bản tin",
    "roman": "gisa",
    "note": "Từ đồng âm 기사 còn có nghĩa “tài xế, thợ kỹ thuật”: 수리 기사.",
-   "example": "아침에 재미있는 기사를 읽었어요.",
+   "example": "아침에 재미있는 [기사]를 읽었어요.",
    "exampleVi": "Buổi sáng tôi đã đọc một bài báo thú vị."
   },
   {
@@ -37,7 +37,7 @@
    "vi": "phóng viên, nhà báo",
    "roman": "gija",
    "note": "기자 = ký giả (từ Hán Hàn).",
-   "example": "제 꿈은 신문 기자가 되는 거예요.",
+   "example": "제 꿈은 신문 [기자]가 되는 거예요.",
    "exampleVi": "Ước mơ của tôi là trở thành nhà báo."
   },
   {
@@ -45,7 +45,7 @@
    "vi": "cuộc phỏng vấn",
    "roman": "inteobyu",
    "note": "Phỏng vấn báo chí là 인터뷰; phỏng vấn xin việc thường là 면접.",
-   "example": "유명한 작가와 인터뷰를 했어요.",
+   "example": "유명한 작가와 [인터뷰]를 했어요.",
    "exampleVi": "Tôi đã phỏng vấn một nhà văn nổi tiếng."
   },
   {
@@ -53,7 +53,7 @@
    "vi": "tiêu đề, nhan đề",
    "roman": "jemok",
    "note": "제목 = đề mục (từ Hán Hàn).",
-   "example": "글의 제목을 먼저 정하세요.",
+   "example": "글의 [제목]을 먼저 정하세요.",
    "exampleVi": "Hãy chọn tiêu đề bài viết trước."
   },
   {
@@ -61,7 +61,7 @@
    "vi": "chủ đề",
    "roman": "juje",
    "note": "주제 = chủ đề (từ Hán Hàn).",
-   "example": "이번 글쓰기의 주제는 환경이에요.",
+   "example": "이번 글쓰기의 [주제]는 환경이에요.",
    "exampleVi": "Chủ đề bài viết lần này là môi trường."
   },
   {
@@ -69,7 +69,7 @@
    "vi": "nội dung",
    "roman": "naeyong",
    "note": "내용 = nội dung (từ Hán Hàn).",
-   "example": "이 책의 내용이 조금 어려워요.",
+   "example": "이 책의 [내용]이 조금 어려워요.",
    "exampleVi": "Nội dung cuốn sách này hơi khó."
   },
   {
@@ -77,7 +77,7 @@
    "vi": "câu (văn)",
    "roman": "munjang",
    "note": "문장 là câu, 단어 là từ, 글 là bài viết.",
-   "example": "짧은 문장으로 써 보세요.",
+   "example": "짧은 [문장]으로 써 보세요.",
    "exampleVi": "Hãy thử viết bằng câu ngắn."
   },
   {
@@ -85,7 +85,7 @@
    "vi": "chính tả",
    "roman": "matchumbeop",
    "note": "[맏춤뻡]",
-   "example": "한국어는 맞춤법이 어려워요.",
+   "example": "한국어는 [맞춤법]이 어려워요.",
    "exampleVi": "Chính tả tiếng Hàn khó."
   },
   {
@@ -93,14 +93,14 @@
    "vi": "ý kiến",
    "roman": "uigyeon",
    "note": "의견 = ý kiến (từ Hán Hàn).",
-   "example": "여러분의 의견을 듣고 싶습니다.",
+   "example": "여러분의 [의견]을 듣고 싶습니다.",
    "exampleVi": "Tôi muốn nghe ý kiến của mọi người."
   },
   {
    "ko": "보고서",
    "vi": "bản báo cáo",
    "roman": "bogoseo",
-   "example": "내일까지 보고서를 내야 해요.",
+   "example": "내일까지 [보고서]를 내야 해요.",
    "exampleVi": "Chậm nhất ngày mai tôi phải nộp báo cáo."
   },
   {
@@ -108,7 +108,7 @@
    "vi": "chuyển lời, chuyển đến",
    "roman": "jeonhada",
    "note": "안부를 전하다 = chuyển lời hỏi thăm.",
-   "example": "부모님께 안부를 전해 주세요.",
+   "example": "부모님께 안부를 [전해] 주세요.",
    "exampleVi": "Cho tôi gửi lời hỏi thăm bố mẹ bạn."
   },
   {
@@ -116,7 +116,7 @@
    "vi": "thông báo, cho biết",
    "roman": "allida",
    "note": "알리다 = làm cho người khác biết; 알다 = biết.",
-   "example": "친구들에게 결혼 소식을 알렸어요.",
+   "example": "친구들에게 결혼 소식을 [알렸어요].",
    "exampleVi": "Tôi đã báo tin kết hôn cho bạn bè."
   },
   {
@@ -124,7 +124,7 @@
    "vi": "diễn đạt, thể hiện",
    "roman": "pyohyeonhada",
    "note": "표현 = biểu hiện (từ Hán Hàn).",
-   "example": "제 생각을 한국어로 표현하기 어려워요.",
+   "example": "제 생각을 한국어로 [표현하기] 어려워요.",
    "exampleVi": "Khó diễn đạt suy nghĩ của tôi bằng tiếng Hàn."
   },
   {
@@ -132,7 +132,7 @@
    "vi": "tóm tắt",
    "roman": "yoyakada",
    "note": "[요야카다]",
-   "example": "기사를 세 문장으로 요약했어요.",
+   "example": "기사를 세 문장으로 [요약했어요].",
    "exampleVi": "Tôi đã tóm tắt bài báo trong ba câu."
   },
   {
@@ -140,7 +140,7 @@
    "vi": "chỉnh sửa (bài viết, kế hoạch)",
    "roman": "sujeonghada",
    "note": "Sửa máy móc thì dùng 수리하다.",
-   "example": "선생님의 의견을 듣고 글을 수정했어요.",
+   "example": "선생님의 의견을 듣고 글을 [수정했어요].",
    "exampleVi": "Tôi nghe ý kiến của thầy rồi sửa lại bài viết."
   }
  ],
@@ -178,15 +178,15 @@
    ],
    "examples": [
     {
-     "ko": "나는 주말마다 도서관에서 책을 읽는다.",
+     "ko": "나는 주말마다 도서관에서 책을 읽[는다].",
      "vi": "Cuối tuần nào tôi cũng đọc sách ở thư viện."
     },
     {
-     "ko": "요즘 한국어를 배우는 사람이 많다.",
+     "ko": "요즘 한국어를 배우는 사람이 많[다].",
      "vi": "Dạo này có nhiều người học tiếng Hàn."
     },
     {
-     "ko": "어제 친구와 함께 전시회에 갔다.",
+     "ko": "어제 친구와 함께 전시회에 [갔다].",
      "vi": "Hôm qua tôi đã đi xem triển lãm cùng bạn."
     }
    ]
@@ -224,15 +224,15 @@
    ],
    "examples": [
     {
-     "ko": "시험이 아주 어렵다고 들었어요.",
+     "ko": "시험이 아주 어렵[다고 들었어요].",
      "vi": "Tôi nghe nói kỳ thi rất khó."
     },
     {
-     "ko": "뉴스에서 내일 눈이 온다고 들었어요.",
+     "ko": "뉴스에서 내일 눈이 [온다고 들었어요].",
      "vi": "Tôi nghe bản tin nói ngày mai có tuyết."
     },
     {
-     "ko": "한국에서 오래 사셨다고 들었습니다.",
+     "ko": "한국에서 오래 사[셨다고 들었습니다].",
      "vi": "Tôi nghe nói ông/bà đã sống lâu ở Hàn Quốc."
     }
    ]
@@ -265,15 +265,15 @@
    ],
    "examples": [
     {
-     "ko": "수업 시간에 베트남의 날씨에 대해서 발표했어요.",
+     "ko": "수업 시간에 베트남의 날씨[에 대해서] 발표했어요.",
      "vi": "Trong giờ học tôi đã thuyết trình về thời tiết Việt Nam."
     },
     {
-     "ko": "그 문제에 대해 어떻게 생각하세요?",
+     "ko": "그 문제[에 대해] 어떻게 생각하세요?",
      "vi": "Bạn nghĩ thế nào về vấn đề đó?"
     },
     {
-     "ko": "이 책은 한국 역사에 대한 책이다.",
+     "ko": "이 책은 한국 역사[에 대한] 책이다.",
      "vi": "Cuốn sách này là sách về lịch sử Hàn Quốc."
     }
    ]
@@ -436,7 +436,7 @@
    "id": "s3u16-e6",
    "type": "reading",
    "prompt": "Đọc bản tin ngắn và trả lời câu hỏi.",
-   "passage": "한국대학교 도서관이 다음 달 1일부터 밤 12시까지 문을 연다. 지금까지는 밤 10시에 문을 닫아서 학생들이 이용하기가 불편했다. 학교 신문 인터뷰에서 한 학생은 “늦게까지 공부할 수 있어서 좋다”고 했다. 하지만 일요일에는 지금처럼 오후 6시에 문을 닫는다. 도서관은 학생들의 의견을 더 들을 것이라고 한다.",
+   "passage": "한국대학교 도서관이 다음 달 1일부터 밤 12시까지 문을 연다. 지금까지는 밤 10시에 문을 닫아서 학생들이 이용하기가 불편했다. 학교 신문 인터뷰에서 한 학생은 “늦게까지 공부할 수 있어서 좋다”라고 했다. 하지만 일요일에는 지금처럼 오후 6시에 문을 닫는다. 도서관은 학생들의 의견을 더 들을 것이라고 한다.",
    "passageVi": "Thư viện Trường Đại học Hankuk sẽ mở cửa đến 12 giờ đêm từ ngày 1 tháng sau. Đến nay thư viện đóng cửa lúc 10 giờ tối nên bất tiện cho sinh viên sử dụng. Trả lời phỏng vấn của báo trường, một sinh viên nói: “Học được đến khuya nên thích lắm.” Nhưng Chủ nhật thư viện vẫn đóng cửa lúc 6 giờ chiều như hiện nay. Thư viện cho biết sẽ lắng nghe thêm ý kiến của sinh viên.",
    "question": "Nội dung nào đúng với bản tin?",
    "options": [

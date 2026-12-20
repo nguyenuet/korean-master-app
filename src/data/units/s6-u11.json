@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"의술","vi":"y thuật, tay nghề chữa bệnh","roman":"uisul","note":"의술 = y thuật.","example":"그 의사는 뛰어난 의술로 많은 환자를 살렸다.","exampleVi":"Vị bác sĩ ấy đã cứu sống nhiều bệnh nhân bằng y thuật xuất sắc."},
-  {"ko":"난치병","vi":"bệnh nan y, bệnh khó chữa","roman":"nanchibyeong","note":"난치병 = nan trị bệnh; phát âm [난치뼝].","example":"난치병을 치료할 새로운 방법이 연구되고 있다.","exampleVi":"Người ta đang nghiên cứu phương pháp mới để chữa bệnh nan y."},
-  {"ko":"희귀병","vi":"bệnh hiếm gặp","roman":"huigwibyeong","note":"희귀 = hy quý (hiếm); phát âm [히귀뼝].","example":"희귀병은 환자가 적어 약을 개발하기가 쉽지 않다.","exampleVi":"Bệnh hiếm ít người mắc nên việc phát triển thuốc không dễ."},
-  {"ko":"완치","vi":"sự khỏi bệnh hoàn toàn","roman":"wanchi","note":"완치 = hoàn trị. Hay dùng: 완치되다, 완치 판정을 받다.","example":"그는 3년 동안 치료를 받은 끝에 완치 판정을 받았다.","exampleVi":"Sau ba năm điều trị, anh ấy được kết luận là đã khỏi hẳn."},
-  {"ko":"조기 발견","vi":"sự phát hiện sớm","roman":"jogi balgyeon","note":"조기 = tảo kỳ (giai đoạn sớm), 발견 = phát kiến.","example":"암은 조기 발견이 무엇보다 중요하다.","exampleVi":"Với ung thư, phát hiện sớm là quan trọng hơn cả."},
-  {"ko":"오진","vi":"sự chẩn đoán sai","roman":"ojin","note":"오진 = ngộ chẩn.","example":"오진을 막으려면 정밀한 검사가 필요하다.","exampleVi":"Muốn tránh chẩn đoán sai thì cần xét nghiệm kỹ lưỡng."},
-  {"ko":"면역력","vi":"sức đề kháng, khả năng miễn dịch","roman":"myeonyeongnyeok","note":"면역력 = miễn dịch lực; phát âm [며녕녁].","example":"잠이 부족하면 면역력이 떨어진다.","exampleVi":"Thiếu ngủ thì sức đề kháng giảm."},
-  {"ko":"항생제","vi":"thuốc kháng sinh","roman":"hangsaengje","note":"항생 = kháng sinh, 제 = tễ (thuốc).","example":"항생제는 의사의 처방에 따라 복용해야 한다.","exampleVi":"Thuốc kháng sinh phải uống theo đơn của bác sĩ."},
-  {"ko":"내성","vi":"tính kháng thuốc, sự nhờn thuốc","roman":"naeseong","note":"내성 = nại tính. Hay dùng: 내성이 생기다.","example":"약을 함부로 먹으면 세균에 내성이 생긴다.","exampleVi":"Uống thuốc bừa bãi thì vi khuẩn sẽ kháng thuốc."},
-  {"ko":"부작용","vi":"tác dụng phụ","roman":"bujagyong","note":"부작용 = phó tác dụng; phát âm [부자굥].","example":"이 약은 효과는 좋지만 부작용이 심하다.","exampleVi":"Thuốc này hiệu quả tốt nhưng tác dụng phụ nặng."},
-  {"ko":"합병증","vi":"biến chứng","roman":"hapbyeongjeung","note":"Phát âm [합뼝쯩]. Là bệnh khác kéo theo từ một bệnh có sẵn.","example":"당뇨병은 여러 합병증을 일으킬 수 있다.","exampleVi":"Bệnh tiểu đường có thể gây ra nhiều biến chứng."},
-  {"ko":"후유증","vi":"di chứng","roman":"huyujeung","note":"후유증 = hậu di chứng; phát âm [후유쯩].","example":"교통사고의 후유증으로 아직도 허리가 아프다.","exampleVi":"Do di chứng của vụ tai nạn giao thông, đến giờ lưng vẫn còn đau."},
-  {"ko":"임상 시험","vi":"thử nghiệm lâm sàng","roman":"imsang siheom","note":"임상 시험 = lâm sàng thí nghiệm.","example":"새로운 약은 여러 단계의 임상 시험을 거쳐야 한다.","exampleVi":"Thuốc mới phải trải qua nhiều giai đoạn thử nghiệm lâm sàng."},
-  {"ko":"장기 이식","vi":"ghép tạng","roman":"janggi isik","note":"장기 = tạng khí, 이식 = di thực (cấy ghép).","example":"그 환자는 장기 이식 수술을 받고 건강을 되찾았다.","exampleVi":"Bệnh nhân ấy đã lấy lại sức khỏe sau ca phẫu thuật ghép tạng."},
-  {"ko":"생명 윤리","vi":"đạo đức sinh học, đạo đức về sự sống","roman":"saengmyeong yulli","note":"생명 = sinh mệnh, 윤리 = luân lý [율리].","example":"유전자 연구는 생명 윤리 문제와 관련이 깊다.","exampleVi":"Nghiên cứu gen liên quan sâu sắc đến vấn đề đạo đức sinh học."},
-  {"ko":"연명 치료","vi":"điều trị kéo dài sự sống","roman":"yeonmyeong chiryo","note":"연명 = diên mệnh (kéo dài mạng sống), 치료 = trị liệu.","example":"할아버지는 연명 치료를 원하지 않는다고 하셨다.","exampleVi":"Ông nói rằng ông không muốn điều trị kéo dài sự sống."},
-  {"ko":"의료진","vi":"đội ngũ y bác sĩ","roman":"uiryojin","note":"의료 = y liệu, 진 = trận (đội ngũ).","example":"의료진은 밤새 환자의 곁을 지켰다.","exampleVi":"Đội ngũ y bác sĩ đã túc trực bên bệnh nhân suốt đêm."},
-  {"ko":"기대 수명","vi":"tuổi thọ trung bình dự kiến, kỳ vọng sống","roman":"gidae sumyeong","note":"기대 = kỳ đãi (mong đợi), 수명 = thọ mệnh.","example":"의학의 발달로 기대 수명이 크게 늘어났다.","exampleVi":"Nhờ y học phát triển, tuổi thọ trung bình đã tăng mạnh."},
-  {"ko":"호전되다","vi":"tiến triển tốt, thuyên giảm","roman":"hojeondoeda","note":"호전 = hảo chuyển. Chủ ngữ thường là 증상, 병세, 상황.","example":"새 약을 쓴 뒤로 증상이 눈에 띄게 호전되었다.","exampleVi":"Từ khi dùng thuốc mới, triệu chứng thuyên giảm rõ rệt."},
-  {"ko":"목숨을 건지다","vi":"thoát chết, giữ được mạng sống","roman":"moksumeul geonjida","note":"건지다 nghĩa gốc là “vớt lên”.","example":"그는 빨리 수술을 받은 덕분에 목숨을 건졌다.","exampleVi":"Nhờ được phẫu thuật kịp thời, anh ấy đã giữ được mạng sống."}
+  {"ko":"의술","vi":"y thuật, tay nghề chữa bệnh","roman":"uisul","note":"의술 = y thuật.","example":"그 의사는 뛰어난 [의술]로 많은 환자를 살렸다.","exampleVi":"Vị bác sĩ ấy đã cứu sống nhiều bệnh nhân bằng y thuật xuất sắc."},
+  {"ko":"난치병","vi":"bệnh nan y, bệnh khó chữa","roman":"nanchibyeong","note":"난치병 = nan trị bệnh; phát âm [난치뼝].","example":"[난치병]을 치료할 새로운 방법이 연구되고 있다.","exampleVi":"Người ta đang nghiên cứu phương pháp mới để chữa bệnh nan y."},
+  {"ko":"희귀병","vi":"bệnh hiếm gặp","roman":"huigwibyeong","note":"희귀 = hy quý (hiếm); phát âm [히귀뼝].","example":"[희귀병]은 환자가 적어 약을 개발하기가 쉽지 않다.","exampleVi":"Bệnh hiếm ít người mắc nên việc phát triển thuốc không dễ."},
+  {"ko":"완치","vi":"sự khỏi bệnh hoàn toàn","roman":"wanchi","note":"완치 = hoàn trị. Hay dùng: 완치되다, 완치 판정을 받다.","example":"그는 3년 동안 치료를 받은 끝에 [완치] 판정을 받았다.","exampleVi":"Sau ba năm điều trị, anh ấy được kết luận là đã khỏi hẳn."},
+  {"ko":"조기 발견","vi":"sự phát hiện sớm","roman":"jogi balgyeon","note":"조기 = tảo kỳ (giai đoạn sớm), 발견 = phát kiến.","example":"암은 [조기 발견]이 무엇보다 중요하다.","exampleVi":"Với ung thư, phát hiện sớm là quan trọng hơn cả."},
+  {"ko":"오진","vi":"sự chẩn đoán sai","roman":"ojin","note":"오진 = ngộ chẩn.","example":"[오진]을 막으려면 정밀한 검사가 필요하다.","exampleVi":"Muốn tránh chẩn đoán sai thì cần xét nghiệm kỹ lưỡng."},
+  {"ko":"면역력","vi":"sức đề kháng, khả năng miễn dịch","roman":"myeonyeongnyeok","note":"면역력 = miễn dịch lực; phát âm [며녕녁].","example":"잠이 부족하면 [면역력]이 떨어진다.","exampleVi":"Thiếu ngủ thì sức đề kháng giảm."},
+  {"ko":"항생제","vi":"thuốc kháng sinh","roman":"hangsaengje","note":"항생 = kháng sinh, 제 = tễ (thuốc).","example":"[항생제]는 의사의 처방에 따라 복용해야 한다.","exampleVi":"Thuốc kháng sinh phải uống theo đơn của bác sĩ."},
+  {"ko":"내성","vi":"tính kháng thuốc, sự nhờn thuốc","roman":"naeseong","note":"내성 = nại tính. Hay dùng: 내성이 생기다.","example":"약을 함부로 먹으면 세균에 [내성]이 생긴다.","exampleVi":"Uống thuốc bừa bãi thì vi khuẩn sẽ kháng thuốc."},
+  {"ko":"부작용","vi":"tác dụng phụ","roman":"bujagyong","note":"부작용 = phó tác dụng; phát âm [부자굥].","example":"이 약은 효과는 좋지만 [부작용]이 심하다.","exampleVi":"Thuốc này hiệu quả tốt nhưng tác dụng phụ nặng."},
+  {"ko":"합병증","vi":"biến chứng","roman":"hapbyeongjeung","note":"Phát âm [합뼝쯩]. Là bệnh khác kéo theo từ một bệnh có sẵn.","example":"당뇨병은 여러 [합병증]을 일으킬 수 있다.","exampleVi":"Bệnh tiểu đường có thể gây ra nhiều biến chứng."},
+  {"ko":"후유증","vi":"di chứng","roman":"huyujeung","note":"후유증 = hậu di chứng; phát âm [후유쯩].","example":"교통사고의 [후유증]으로 아직도 허리가 아프다.","exampleVi":"Do di chứng của vụ tai nạn giao thông, đến giờ lưng vẫn còn đau."},
+  {"ko":"임상 시험","vi":"thử nghiệm lâm sàng","roman":"imsang siheom","note":"임상 시험 = lâm sàng thí nghiệm.","example":"새로운 약은 여러 단계의 [임상 시험]을 거쳐야 한다.","exampleVi":"Thuốc mới phải trải qua nhiều giai đoạn thử nghiệm lâm sàng."},
+  {"ko":"장기 이식","vi":"ghép tạng","roman":"janggi isik","note":"장기 = tạng khí, 이식 = di thực (cấy ghép).","example":"그 환자는 [장기 이식] 수술을 받고 건강을 되찾았다.","exampleVi":"Bệnh nhân ấy đã lấy lại sức khỏe sau ca phẫu thuật ghép tạng."},
+  {"ko":"생명 윤리","vi":"đạo đức sinh học, đạo đức về sự sống","roman":"saengmyeong yulli","note":"생명 = sinh mệnh, 윤리 = luân lý [율리].","example":"유전자 연구는 [생명 윤리] 문제와 관련이 깊다.","exampleVi":"Nghiên cứu gen liên quan sâu sắc đến vấn đề đạo đức sinh học."},
+  {"ko":"연명 치료","vi":"điều trị kéo dài sự sống","roman":"yeonmyeong chiryo","note":"연명 = diên mệnh (kéo dài mạng sống), 치료 = trị liệu.","example":"할아버지는 [연명 치료]를 원하지 않는다고 하셨다.","exampleVi":"Ông nói rằng ông không muốn điều trị kéo dài sự sống."},
+  {"ko":"의료진","vi":"đội ngũ y bác sĩ","roman":"uiryojin","note":"의료 = y liệu, 진 = trận (đội ngũ).","example":"[의료진]은 밤새 환자의 곁을 지켰다.","exampleVi":"Đội ngũ y bác sĩ đã túc trực bên bệnh nhân suốt đêm."},
+  {"ko":"기대 수명","vi":"tuổi thọ trung bình dự kiến, kỳ vọng sống","roman":"gidae sumyeong","note":"기대 = kỳ đãi (mong đợi), 수명 = thọ mệnh.","example":"의학의 발달로 [기대 수명]이 크게 늘어났다.","exampleVi":"Nhờ y học phát triển, tuổi thọ trung bình đã tăng mạnh."},
+  {"ko":"호전되다","vi":"tiến triển tốt, thuyên giảm","roman":"hojeondoeda","note":"호전 = hảo chuyển. Chủ ngữ thường là 증상, 병세, 상황.","example":"새 약을 쓴 뒤로 증상이 눈에 띄게 [호전되었다].","exampleVi":"Từ khi dùng thuốc mới, triệu chứng thuyên giảm rõ rệt."},
+  {"ko":"목숨을 건지다","vi":"thoát chết, giữ được mạng sống","roman":"moksumeul geonjida","note":"건지다 nghĩa gốc là “vớt lên”.","example":"그는 빨리 수술을 받은 덕분에 [목숨을 건졌다].","exampleVi":"Nhờ được phẫu thuật kịp thời, anh ấy đã giữ được mạng sống."}
  ],
  "grammar": [
   {"pattern":"V/A-(으)ㄴ들","meaning":"Dù có... thì cũng...; cho dù... đi nữa thì nào có...","explanation":"Mẫu này đã gặp ở Trung cấp 4; ở đây học sâu hơn về sắc thái. Người nói giả định hoặc thừa nhận vế trước, nhưng khẳng định kết quả vẫn không như mong đợi. Vế sau thường là câu phủ định hoặc câu hỏi tu từ như -겠어요?, -(으)ㄹ까?, -(으)ㄹ 수 있겠는가?. Hay đi với 아무리, 이제 와서, hoặc từ để hỏi (무엇을, 어디에). Sắc thái trang trọng, hơi văn chương, nhấn mạnh sự vô ích. Vế sau không dùng câu mệnh lệnh hay rủ rê; lúc đó phải dùng -더라도.","rules":[
@@ -30,9 +30,9 @@
     "Vế sau là câu mệnh lệnh: ❌ 바쁜들 검진은 꼭 받으세요. → ✅ 바쁘더라도 검진은 꼭 받으세요. (-(으)ㄴ들 không đi với mệnh lệnh)",
     "Vế sau nêu kết quả tốt đẹp bình thường: ❌ 약을 먹은들 금방 나았다. → ✅ 약을 먹었더니 금방 나았다. (vế sau phải mang ý phủ định, vô ích)"
    ],"examples":[
-    {"ko":"돈이 아무리 많은들 건강을 잃으면 무슨 소용이 있겠습니까?","vi":"Dù tiền có nhiều đến đâu, mất sức khỏe rồi thì còn ích gì?"},
-    {"ko":"이제 와서 후회한들 지나간 시간은 돌아오지 않는다.","vi":"Giờ có hối hận thì thời gian đã qua cũng không quay lại."},
-    {"ko":"뛰어난 의사인들 모든 병을 고칠 수 있겠는가?","vi":"Dù là bác sĩ giỏi thì nào có chữa được mọi bệnh?"}
+    {"ko":"돈이 아무리 많[은들] 건강을 잃으면 무슨 소용이 있겠습니까?","vi":"Dù tiền có nhiều đến đâu, mất sức khỏe rồi thì còn ích gì?"},
+    {"ko":"이제 와서 후회[한들] 지나간 시간은 돌아오지 않는다.","vi":"Giờ có hối hận thì thời gian đã qua cũng không quay lại."},
+    {"ko":"뛰어난 의사[인들] 모든 병을 고칠 수 있겠는가?","vi":"Dù là bác sĩ giỏi thì nào có chữa được mọi bệnh?"}
    ]},
   {"pattern":"V/A-(으)면 몰라도","meaning":"Nếu... thì còn được, chứ (không thì)...","explanation":"Vế trước nêu điều kiện ngoại lệ duy nhất; chỉ trong điều kiện đó thì chuyện ở vế sau mới khác đi. Vì thực tế thường không phải như vậy nên người nói khẳng định vế sau. Vế sau hay mang nghĩa phủ định, không thể, không cần, hoặc là câu hỏi tu từ. Dùng được cả nói và viết; -(ㄴ/는)다면 몰라도 có nghĩa tương tự. Với việc đã xong hoặc giả định trái thực tế, dùng -았/었으면 몰라도. Khác với -(으)면 thường: -(으)면 nêu điều kiện để việc xảy ra, còn mẫu này loại điều kiện ấy ra.","rules":[
     {"condition":"Thân từ không có patchim hoặc có patchim ㄹ","form":"V/A + 면 몰라도","sample":"아프다 → 아프면 몰라도, 만들다 → 만들면 몰라도"},
@@ -43,9 +43,9 @@
     "Vế sau là kết quả thuận của điều kiện: ❌ 시간이 있으면 몰라도 같이 갈게요. → ✅ 시간이 있으면 몰라도 지금은 같이 못 가요. (vế sau phải là điều trái với điều kiện ấy)",
     "Dùng -아/어도 thay cho -(으)면: ❌ 의사라도 몰라도 환자가 약을 정할 수는 없다. → ✅ 의사면 몰라도 환자가 약을 정할 수는 없다."
    ],"examples":[
-    {"ko":"응급 환자면 몰라도 예약 없이는 진료를 받기 어렵습니다.","vi":"Nếu là bệnh nhân cấp cứu thì không nói, chứ không hẹn trước thì khó được khám."},
-    {"ko":"초기에 발견했으면 몰라도 지금은 수술이 쉽지 않다.","vi":"Nếu phát hiện từ giai đoạn đầu thì còn được, chứ bây giờ phẫu thuật không dễ."},
-    {"ko":"증상이 심하면 몰라도 가벼운 감기에는 쉬는 것이 제일이에요.","vi":"Triệu chứng nặng thì không nói, chứ cảm nhẹ thì nghỉ ngơi là tốt nhất."}
+    {"ko":"응급 환자[면 몰라도] 예약 없이는 진료를 받기 어렵습니다.","vi":"Nếu là bệnh nhân cấp cứu thì không nói, chứ không hẹn trước thì khó được khám."},
+    {"ko":"초기에 발견[했으면 몰라도] 지금은 수술이 쉽지 않다.","vi":"Nếu phát hiện từ giai đoạn đầu thì còn được, chứ bây giờ phẫu thuật không dễ."},
+    {"ko":"증상이 심하[면 몰라도] 가벼운 감기에는 쉬는 것이 제일이에요.","vi":"Triệu chứng nặng thì không nói, chứ cảm nhẹ thì nghỉ ngơi là tốt nhất."}
    ]},
   {"pattern":"V/A-길래","meaning":"Vì thấy..., vì... nên (tôi)...","explanation":"Nêu lý do mà người nói thấy, nghe hoặc cảm nhận được từ bên ngoài, và vì thế mình đã hành động. Chủ ngữ vế trước thường là người khác hay sự việc; chủ ngữ vế sau thường là người nói. Đây là dạng khẩu ngữ của -기에 (đã học ở Cao cấp 5); văn viết trang trọng nên dùng -기에. Vế sau không dùng câu mệnh lệnh hay rủ rê; lúc đó dùng -(으)니까. Ngoài ra, từ để hỏi + -길래 dùng để hỏi nguyên do của một tình trạng: 무슨 일이길래 그렇게 놀라요?","rules":[
     {"condition":"Hiện tại","form":"V/A + 길래","sample":"자다 → 자길래, 아프다 → 아프길래"},
@@ -55,9 +55,9 @@
     "Vế sau là mệnh lệnh: ❌ 비가 오길래 우산을 가져가세요. → ✅ 비가 오니까 우산을 가져가세요.",
     "Lấy ý định của chính mình làm lý do: ❌ 제가 병원에 가길래 회사를 쉬었어요. → ✅ 제가 병원에 가야 해서 회사를 쉬었어요. (lý do phải là điều quan sát được từ bên ngoài)"
    ],"examples":[
-    {"ko":"아이가 열이 나길래 밤에 응급실로 데려갔어요.","vi":"Thấy con bị sốt nên tôi đã đưa cháu đến phòng cấp cứu trong đêm."},
-    {"ko":"약이 다 떨어졌길래 새로 사 왔어요.","vi":"Thấy thuốc hết sạch nên tôi đã mua mới về."},
-    {"ko":"얼마나 아프길래 말도 못 해요?","vi":"Đau đến mức nào mà không nói nổi vậy?"}
+    {"ko":"아이가 열이 나[길래] 밤에 응급실로 데려갔어요.","vi":"Thấy con bị sốt nên tôi đã đưa cháu đến phòng cấp cứu trong đêm."},
+    {"ko":"약이 다 떨어[졌길래] 새로 사 왔어요.","vi":"Thấy thuốc hết sạch nên tôi đã mua mới về."},
+    {"ko":"얼마나 아프[길래] 말도 못 해요?","vi":"Đau đến mức nào mà không nói nổi vậy?"}
    ]},
   {"pattern":"V-기만 하면","meaning":"Hễ cứ... là...; chỉ cần... là...","explanation":"Diễn tả mỗi lần vế trước xảy ra thì chắc chắn vế sau xảy ra, gần như một quy luật hay thói quen. Vế sau thường là kết quả không mong muốn, nhưng cũng có thể là kết quả tốt (“chỉ cần... là được”). Theo nghĩa “hễ cứ... là...” thì chỉ kết hợp với động từ và 있다 (nghĩa “chỉ cần... là được” thì tính từ cũng dùng được: 싸기만 하면 돼요); không gắn -았/었- vào trước -기만. Vế sau dùng thì hiện tại để nói thói quen, hoặc -았/었다 để kể thói quen trong quá khứ; không dùng cho việc chỉ xảy ra một lần. Với động từ N하다 có thể tách: 운동만 하면. Phân biệt với -(으)ㄹ 때마다: mẫu này nhấn mạnh tính tất yếu hơn.","rules":[
     {"condition":"Động từ","form":"V + 기만 하면","sample":"먹다 → 먹기만 하면, 눕다 → 눕기만 하면"},
@@ -66,9 +66,9 @@
     "Dùng cho việc chỉ xảy ra một lần: ❌ 어제 우유를 마시기만 하면 배가 아팠다. → ✅ 어제 우유를 마셨더니 배가 아팠다.",
     "Thêm quá khứ trước -기만: ❌ 술을 마셨기만 하면 얼굴이 빨개져요. → ✅ 술을 마시기만 하면 얼굴이 빨개져요."
    ],"examples":[
-    {"ko":"저는 복숭아를 먹기만 하면 온몸이 가려워요.","vi":"Tôi hễ ăn đào là ngứa khắp người."},
-    {"ko":"그는 침대에 눕기만 하면 바로 잠이 든다.","vi":"Anh ấy cứ nằm xuống giường là ngủ ngay."},
-    {"ko":"동생은 병원에 가기만 하면 울음을 터뜨렸다.","vi":"Em tôi hồi đó cứ đến bệnh viện là òa khóc."}
+    {"ko":"저는 복숭아를 먹[기만 하면] 온몸이 가려워요.","vi":"Tôi hễ ăn đào là ngứa khắp người."},
+    {"ko":"그는 침대에 눕[기만 하면] 바로 잠이 든다.","vi":"Anh ấy cứ nằm xuống giường là ngủ ngay."},
+    {"ko":"동생은 병원에 가[기만 하면] 울음을 터뜨렸다.","vi":"Em tôi hồi đó cứ đến bệnh viện là òa khóc."}
    ]}
  ],
  "dialogue": {"title":"Thuốc kháng sinh có phải thuốc vạn năng?","context":"Phóng viên Thu gặp bác sĩ Park Jun-ho tại bệnh viện để viết bài về việc lạm dụng thuốc kháng sinh.","speakers":{"A":{"name":"Phóng viên Thu","nameKo":"투","gender":"female"},"B":{"name":"Bác sĩ Park Jun-ho","nameKo":"박준호","gender":"male"}},"lines":[

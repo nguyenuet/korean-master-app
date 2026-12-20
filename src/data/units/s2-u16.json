@@ -5,7 +5,7 @@
    "vi": "văn phòng nhà đất; bất động sản",
    "roman": "budongsan",
    "note": "不動産 = bất động sản. Ở Hàn Quốc muốn thuê nhà thường đến 부동산.",
-   "example": "집을 구하러 부동산에 갔어요.",
+   "example": "집을 구하러 [부동산]에 갔어요.",
    "exampleVi": "Tôi đến văn phòng nhà đất để tìm nhà."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "tìm kiếm (nhà, việc, người)",
    "roman": "guhada",
    "note": "집을 구하다 = tìm nhà, 아르바이트를 구하다 = tìm việc làm thêm.",
-   "example": "학교 근처에서 방을 구하고 있어요.",
+   "example": "학교 근처에서 방을 [구하고] 있어요.",
    "exampleVi": "Tôi đang tìm phòng gần trường."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "phòng trọ khép kín một phòng",
    "roman": "wollum",
    "note": "Đọc [월룸] theo quy tắc, nhưng thực tế hay nghe [원눔]. Từ gốc Anh: one room, phổ biến với sinh viên.",
-   "example": "저는 작은 원룸에 살아요.",
+   "example": "저는 작은 [원룸]에 살아요.",
    "exampleVi": "Tôi sống trong một phòng trọ khép kín nhỏ."
   },
   {
@@ -29,7 +29,7 @@
    "vi": "tiền thuê nhà hằng tháng; hình thức thuê theo tháng",
    "roman": "wolse",
    "note": "[월쎄]. 月貰 = nguyệt thế.",
-   "example": "월세가 얼마예요?",
+   "example": "[월세]가 얼마예요?",
    "exampleVi": "Tiền thuê mỗi tháng bao nhiêu?"
   },
   {
@@ -37,7 +37,7 @@
    "vi": "tiền đặt cọc",
    "roman": "bojeunggeum",
    "note": "保證金 = bảo chứng kim. Khi chuyển đi sẽ được trả lại.",
-   "example": "보증금이 너무 비싸요.",
+   "example": "[보증금]이 너무 비싸요.",
    "exampleVi": "Tiền đặt cọc đắt quá."
   },
   {
@@ -45,7 +45,7 @@
    "vi": "phí quản lý",
    "roman": "gwallibi",
    "note": "[괄리비] – ㄴ + ㄹ thành ㄹㄹ. 管理費 = quản lý phí.",
-   "example": "관리비는 한 달에 오만 원이에요.",
+   "example": "[관리비]는 한 달에 오만 원이에요.",
    "exampleVi": "Phí quản lý là 50.000 won một tháng."
   },
   {
@@ -53,7 +53,7 @@
    "vi": "ký hợp đồng",
    "roman": "gyeyakada",
    "note": "[계야카다], cũng đọc [게야카다]. 契約 = khế ước.",
-   "example": "어제 새 집을 계약했어요.",
+   "example": "어제 새 집을 [계약했어요].",
    "exampleVi": "Hôm qua tôi đã ký hợp đồng thuê nhà mới."
   },
   {
@@ -61,7 +61,7 @@
    "vi": "bản hợp đồng",
    "roman": "gyeyakseo",
    "note": "[계약써], cũng đọc [게약써].",
-   "example": "계약서를 잘 읽어 보세요.",
+   "example": "[계약서]를 잘 읽어 보세요.",
    "exampleVi": "Hãy đọc kỹ hợp đồng."
   },
   {
@@ -69,7 +69,7 @@
    "vi": "chủ nhà",
    "roman": "jipjuin",
    "note": "[집쭈인]. 주인 = chủ nhân.",
-   "example": "집주인이 친절해서 좋아요.",
+   "example": "[집주인]이 친절해서 좋아요.",
    "exampleVi": "Chủ nhà thân thiện nên tôi rất thích."
   },
   {
@@ -77,7 +77,7 @@
    "vi": "chuyển nhà",
    "roman": "isahada",
    "note": "이사 가다 = chuyển đi, 이사 오다 = chuyển đến.",
-   "example": "다음 주에 이사할 거예요.",
+   "example": "다음 주에 [이사할] 거예요.",
    "exampleVi": "Tuần sau tôi sẽ chuyển nhà."
   },
   {
@@ -85,7 +85,7 @@
    "vi": "xung quanh",
    "roman": "jubyeon",
    "note": "周邊 = chu biên.",
-   "example": "집 주변에 시장이 있어요.",
+   "example": "집 [주변]에 시장이 있어요.",
    "exampleVi": "Xung quanh nhà có chợ."
   },
   {
@@ -93,7 +93,7 @@
    "vi": "ánh nắng",
    "roman": "haetbit",
    "note": "[핻삗].",
-   "example": "이 방은 햇빛이 잘 들어와요.",
+   "example": "이 방은 [햇빛]이 잘 들어와요.",
    "exampleVi": "Phòng này đón nhiều nắng."
   },
   {
@@ -101,7 +101,7 @@
    "vi": "đồ nội thất",
    "roman": "gagu",
    "note": "家具 = gia cụ.",
-   "example": "방에 가구가 다 있어요.",
+   "example": "방에 [가구]가 다 있어요.",
    "exampleVi": "Trong phòng có đủ đồ nội thất."
   },
   {
@@ -109,7 +109,7 @@
    "vi": "máy giặt",
    "roman": "setakgi",
    "note": "[세탁끼]. 洗濯機.",
-   "example": "세탁기가 있어서 편리해요.",
+   "example": "[세탁기]가 있어서 편리해요.",
    "exampleVi": "Có máy giặt nên tiện lắm."
   },
   {
@@ -117,7 +117,7 @@
    "vi": "tủ lạnh",
    "roman": "naengjanggo",
    "note": "冷藏庫 = lãnh tàng khố.",
-   "example": "우유를 냉장고에 넣으세요.",
+   "example": "우유를 [냉장고]에 넣으세요.",
    "exampleVi": "Hãy cho sữa vào tủ lạnh."
   },
   {
@@ -125,7 +125,7 @@
    "vi": "chìa khóa",
    "roman": "yeolsoe",
    "note": "[열쐬].",
-   "example": "열쇠를 책상 위에 놓았어요.",
+   "example": "[열쇠]를 책상 위에 놓았어요.",
    "exampleVi": "Tôi để chìa khóa trên bàn."
   }
  ],
@@ -163,15 +163,15 @@
    ],
    "examples": [
     {
-     "ko": "방이 마음에 들면 계약하면 돼요.",
+     "ko": "방이 마음에 들면 계약하[면 돼요].",
      "vi": "Nếu ưng phòng thì chỉ cần ký hợp đồng là được."
     },
     {
-     "ko": "어떻게 하면 돼요?",
+     "ko": "어떻게 하[면 돼요]?",
      "vi": "Tôi phải làm thế nào ạ?"
     },
     {
-     "ko": "월세는 매달 25일까지 보내시면 됩니다.",
+     "ko": "월세는 매달 25일까지 보내[시면 됩니다].",
      "vi": "Tiền thuê thì hằng tháng anh/chị chỉ cần gửi chậm nhất vào ngày 25 là được."
     }
    ]
@@ -203,15 +203,15 @@
    ],
    "examples": [
     {
-     "ko": "계약서를 잘 읽을 필요가 있어요.",
+     "ko": "계약서를 잘 읽[을 필요가 있어요].",
      "vi": "Cần đọc kỹ hợp đồng."
     },
     {
-     "ko": "세탁기가 있으니까 살 필요가 없어요.",
+     "ko": "세탁기가 있으니까 [살 필요가 없어요].",
      "vi": "Có máy giặt rồi nên không cần mua."
     },
     {
-     "ko": "역이 가까우니까 택시를 탈 필요가 없어요.",
+     "ko": "역이 가까우니까 택시를 [탈 필요가 없어요].",
      "vi": "Ga ở gần nên không cần đi taxi."
     }
    ]
@@ -243,15 +243,15 @@
    ],
    "examples": [
     {
-     "ko": "방을 본 다음에 결정하세요.",
+     "ko": "방을 [본 다음에] 결정하세요.",
      "vi": "Hãy xem phòng rồi hẵng quyết định."
     },
     {
-     "ko": "이사한 다음에 친구들을 초대할 거예요.",
+     "ko": "이사[한 다음에] 친구들을 초대할 거예요.",
      "vi": "Sau khi chuyển nhà tôi sẽ mời bạn bè đến."
     },
     {
-     "ko": "계약서를 다 읽은 다음에 이름을 썼어요.",
+     "ko": "계약서를 다 읽[은 다음에] 이름을 썼어요.",
      "vi": "Tôi đọc hết hợp đồng rồi mới viết tên."
     }
    ]

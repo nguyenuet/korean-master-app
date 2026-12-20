@@ -5,7 +5,7 @@
    "vi": "cuộc sống, sinh hoạt",
    "roman": "saenghwal",
    "note": "生活 = sinh hoạt.",
-   "example": "한국 생활이 재미있어요.",
+   "example": "한국 [생활]이 재미있어요.",
    "exampleVi": "Cuộc sống ở Hàn Quốc thú vị."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "ký túc xá",
    "roman": "gisuksa",
    "note": "[기숙싸]. 寄宿舍 = ký túc xá.",
-   "example": "저는 학교 기숙사에 살아요.",
+   "example": "저는 학교 [기숙사]에 살아요.",
    "exampleVi": "Tôi sống ở ký túc xá của trường."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "bạn cùng phòng",
    "roman": "rummeiteu",
    "note": "Từ gốc Anh: roommate.",
-   "example": "룸메이트하고 같이 요리해요.",
+   "example": "[룸메이트]하고 같이 요리해요.",
    "exampleVi": "Tôi nấu ăn cùng bạn cùng phòng."
   },
   {
@@ -29,7 +29,7 @@
    "vi": "du học sinh",
    "roman": "yuhaksaeng",
    "note": "[유학쌩]. 留學生 = lưu học sinh.",
-   "example": "우리 학교에는 베트남 유학생이 많아요.",
+   "example": "우리 학교에는 베트남 [유학생]이 많아요.",
    "exampleVi": "Trường tôi có nhiều du học sinh Việt Nam."
   },
   {
@@ -37,7 +37,7 @@
    "vi": "lối nói lịch sự, kính trọng",
    "roman": "jondaenmal",
    "note": "[존댄말] – ㅅ đọc thành ㄴ trước ㅁ.",
-   "example": "처음 만난 사람에게는 존댓말을 써요.",
+   "example": "처음 만난 사람에게는 [존댓말]을 써요.",
    "exampleVi": "Với người mới gặp thì dùng lối nói lịch sự."
   },
   {
@@ -45,7 +45,7 @@
    "vi": "quen thuộc",
    "roman": "iksukada",
    "note": "[익쑤카다]. N에 익숙하다 = quen với N.",
-   "example": "이제 한국 음식에 익숙해졌어요.",
+   "example": "이제 한국 음식에 [익숙해졌어요].",
    "exampleVi": "Bây giờ tôi đã quen với món ăn Hàn Quốc."
   },
   {
@@ -53,7 +53,7 @@
    "vi": "cô đơn",
    "roman": "oeropda",
    "note": "Bất quy tắc ㅂ: 외로워요.",
-   "example": "혼자 있을 때 가끔 외로워요.",
+   "example": "혼자 있을 때 가끔 [외로워요].",
    "exampleVi": "Khi ở một mình thỉnh thoảng tôi thấy cô đơn."
   },
   {
@@ -61,7 +61,7 @@
    "vi": "nhớ, nhớ nhung",
    "roman": "geuripda",
    "note": "Bất quy tắc ㅂ: 그리워요. Nói N이/가 그립다.",
-   "example": "어머니가 만드신 음식이 그리워요.",
+   "example": "어머니가 만드신 음식이 [그리워요].",
    "exampleVi": "Tôi nhớ món ăn mẹ nấu."
   },
   {
@@ -69,7 +69,7 @@
    "vi": "thích nghi",
    "roman": "jeogeunghada",
    "note": "[저긍하다]. 適應 = thích ứng. Dùng với 에: 생활에 적응하다.",
-   "example": "한국 생활에 빨리 적응했어요.",
+   "example": "한국 생활에 빨리 [적응했어요].",
    "exampleVi": "Tôi đã thích nghi nhanh với cuộc sống ở Hàn Quốc."
   },
   {
@@ -77,7 +77,7 @@
    "vi": "đến muộn, đi trễ",
    "roman": "jigakada",
    "note": "[지가카다]. Dùng khi đi học, đi làm muộn.",
-   "example": "오늘 수업에 지각했어요.",
+   "example": "오늘 수업에 [지각했어요].",
    "exampleVi": "Hôm nay tôi đến lớp muộn."
   },
   {
@@ -85,7 +85,7 @@
    "vi": "làm mất, đánh mất",
    "roman": "ireobeorida",
    "note": "[이러버리다]. Khác với 잊어버리다 (quên mất).",
-   "example": "지하철에서 지갑을 잃어버렸어요.",
+   "example": "지하철에서 지갑을 [잃어버렸어요].",
    "exampleVi": "Tôi đánh mất ví trên tàu điện ngầm."
   },
   {
@@ -93,7 +93,7 @@
    "vi": "văn hóa",
    "roman": "munhwa",
    "note": "文化 = văn hóa.",
-   "example": "저는 한국 문화를 배우고 싶어요.",
+   "example": "저는 한국 [문화]를 배우고 싶어요.",
    "exampleVi": "Tôi muốn tìm hiểu văn hóa Hàn Quốc."
   },
   {
@@ -101,7 +101,7 @@
    "vi": "khác",
    "roman": "dareuda",
    "note": "Bất quy tắc 르: 달라요. Dùng với 와/과 hoặc 하고.",
-   "example": "한국과 베트남은 날씨가 달라요.",
+   "example": "한국과 베트남은 날씨가 [달라요].",
    "exampleVi": "Thời tiết Hàn Quốc và Việt Nam khác nhau."
   },
   {
@@ -109,7 +109,7 @@
    "vi": "nhanh",
    "roman": "ppareuda",
    "note": "Bất quy tắc 르: 빨라요. Phó từ là 빨리.",
-   "example": "서울 지하철은 아주 빨라요.",
+   "example": "서울 지하철은 아주 [빨라요].",
    "exampleVi": "Tàu điện ngầm Seoul rất nhanh."
   },
   {
@@ -117,7 +117,7 @@
    "vi": "hát; gọi",
    "roman": "bureuda",
    "note": "Bất quy tắc 르: 불러요. 노래를 부르다 = hát; 택시를 부르다 = gọi taxi.",
-   "example": "친구들하고 노래를 불렀어요.",
+   "example": "친구들하고 노래를 [불렀어요].",
    "exampleVi": "Tôi đã hát cùng các bạn."
   },
   {
@@ -125,7 +125,7 @@
    "vi": "vội, khẩn trương",
    "roman": "seodureuda",
    "note": "Bất quy tắc 르: 서둘러요.",
-   "example": "시간이 없으니까 서둘러 주세요.",
+   "example": "시간이 없으니까 [서둘러] 주세요.",
    "exampleVi": "Không có thời gian nên hãy khẩn trương lên."
   }
  ],
@@ -163,15 +163,15 @@
    ],
    "examples": [
     {
-     "ko": "친구한테서 생일 선물을 받았어요.",
+     "ko": "친구[한테서] 생일 선물을 받았어요.",
      "vi": "Tôi nhận được quà sinh nhật từ bạn."
     },
     {
-     "ko": "룸메이트한테서 한국어를 배워요.",
+     "ko": "룸메이트[한테서] 한국어를 배워요.",
      "vi": "Tôi học tiếng Hàn từ bạn cùng phòng."
     },
     {
-     "ko": "베트남에 있는 동생에게서 편지가 왔어요.",
+     "ko": "베트남에 있는 동생[에게서] 편지가 왔어요.",
      "vi": "Có thư của em tôi ở Việt Nam gửi đến."
     }
    ]
@@ -209,15 +209,15 @@
    ],
    "examples": [
     {
-     "ko": "서울역에 가고 싶은데 어떻게 가요?",
+     "ko": "서울역에 가고 싶[은데] 어떻게 가요?",
      "vi": "Tôi muốn đến ga Seoul, đi thế nào ạ?"
     },
     {
-     "ko": "날씨가 좋은데 조금 걸을까요?",
+     "ko": "날씨가 좋[은데] 조금 걸을까요?",
      "vi": "Trời đẹp thế này, mình đi bộ một chút nhé?"
     },
     {
-     "ko": "어제 시장에 갔는데 문을 안 열었어요.",
+     "ko": "어제 시장에 [갔는데] 문을 안 열었어요.",
      "vi": "Hôm qua tôi ra chợ mà chợ không mở cửa."
     }
    ]
@@ -255,15 +255,15 @@
    ],
    "examples": [
     {
-     "ko": "저는 냉면을 골랐어요.",
+     "ko": "저는 냉면을 [골랐어요].",
      "vi": "Tôi đã chọn mì lạnh."
     },
     {
-     "ko": "한국 음식과 베트남 음식은 맛이 달라요.",
+     "ko": "한국 음식과 베트남 음식은 맛이 [달라요].",
      "vi": "Món Hàn và món Việt có vị khác nhau."
     },
     {
-     "ko": "버스보다 지하철이 더 빨라요.",
+     "ko": "버스보다 지하철이 더 [빨라요].",
      "vi": "Tàu điện ngầm nhanh hơn xe buýt."
     }
    ]

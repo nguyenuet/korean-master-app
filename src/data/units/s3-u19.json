@@ -5,14 +5,14 @@
    "vi": "buổi gặp mặt, hội nhóm",
    "roman": "moim",
    "note": "Danh từ từ động từ 모이다.",
-   "example": "이번 주 토요일에 모임이 있어요.",
+   "example": "이번 주 토요일에 [모임]이 있어요.",
    "exampleVi": "Thứ Bảy tuần này có buổi gặp mặt."
   },
   {
    "ko": "모이다",
    "vi": "tập trung lại, tụ họp",
    "roman": "moida",
-   "example": "여섯 시까지 학교 앞에 모이세요.",
+   "example": "여섯 시까지 학교 앞에 [모이세요].",
    "exampleVi": "Hãy tập trung trước cổng trường trước 6 giờ."
   },
   {
@@ -20,7 +20,7 @@
    "vi": "hội viên, thành viên",
    "roman": "hoewon",
    "note": "회원 = hội viên (từ Hán Hàn).",
-   "example": "우리 동아리 회원은 스무 명이에요.",
+   "example": "우리 동아리 [회원]은 스무 명이에요.",
    "exampleVi": "Câu lạc bộ chúng tôi có hai mươi thành viên."
   },
   {
@@ -28,7 +28,7 @@
    "vi": "hội trưởng, chủ nhiệm (câu lạc bộ)",
    "roman": "hoejang",
    "note": "회장 = hội trưởng (từ Hán Hàn); ở công ty là chủ tịch tập đoàn.",
-   "example": "선배가 동아리 회장을 맡았어요.",
+   "example": "선배가 동아리 [회장]을 맡았어요.",
    "exampleVi": "Đàn anh đảm nhận chức chủ nhiệm câu lạc bộ."
   },
   {
@@ -36,7 +36,7 @@
    "vi": "người lo việc chung và quỹ (của nhóm)",
    "roman": "chongmu",
    "note": "총무 = tổng vụ (từ Hán Hàn).",
-   "example": "회비는 총무에게 내세요.",
+   "example": "회비는 [총무]에게 내세요.",
    "exampleVi": "Hội phí thì hãy nộp cho người giữ quỹ."
   },
   {
@@ -44,7 +44,7 @@
    "vi": "hội phí",
    "roman": "hoebi",
    "note": "회비 = hội phí (từ Hán Hàn).",
-   "example": "회비는 한 달에 만 원이에요.",
+   "example": "[회비]는 한 달에 만 원이에요.",
    "exampleVi": "Hội phí là 10.000 won một tháng."
   },
   {
@@ -52,7 +52,7 @@
    "vi": "tuyển, chiêu mộ",
    "roman": "mojipada",
    "note": "[모지파다]. 모집 = mộ tập (từ Hán Hàn).",
-   "example": "연극 동아리에서 회원을 모집하고 있어요.",
+   "example": "연극 동아리에서 회원을 [모집하고] 있어요.",
    "exampleVi": "Câu lạc bộ kịch đang tuyển thành viên."
   },
   {
@@ -60,7 +60,7 @@
    "vi": "tham dự, có mặt",
    "roman": "chamseokada",
    "note": "[참서카다]. Đi với 에: 모임에 참석하다.",
-   "example": "내일 모임에 꼭 참석해 주세요.",
+   "example": "내일 모임에 꼭 [참석해] 주세요.",
    "exampleVi": "Ngày mai nhất định hãy đến dự buổi gặp mặt nhé."
   },
   {
@@ -68,7 +68,7 @@
    "vi": "hoạt động, sinh hoạt",
    "roman": "hwaldonghada",
    "note": "[활똥하다]. 활동 = hoạt động (từ Hán Hàn).",
-   "example": "저는 사진 동아리에서 활동하고 있어요.",
+   "example": "저는 사진 동아리에서 [활동하고] 있어요.",
    "exampleVi": "Tôi đang sinh hoạt ở câu lạc bộ nhiếp ảnh."
   },
   {
@@ -76,7 +76,7 @@
    "vi": "buổi liên hoan sau khi xong việc chung",
    "roman": "dwipuri",
    "note": "[뒤푸리]",
-   "example": "공연이 끝나고 뒤풀이를 했어요.",
+   "example": "공연이 끝나고 [뒤풀이]를 했어요.",
    "exampleVi": "Biểu diễn xong chúng tôi đã đi liên hoan."
   },
   {
@@ -84,7 +84,7 @@
    "vi": "phần tự giới thiệu",
    "roman": "jagisogae",
    "note": "자기 = bản thân, 소개 = giới thiệu.",
-   "example": "한 사람씩 자기소개를 했어요.",
+   "example": "한 사람씩 [자기소개]를 했어요.",
    "exampleVi": "Từng người một đã tự giới thiệu."
   },
   {
@@ -92,7 +92,7 @@
    "vi": "bầu không khí, không khí",
    "roman": "bunwigi",
    "note": "[부뉘기]",
-   "example": "우리 동아리는 분위기가 아주 좋아요.",
+   "example": "우리 동아리는 [분위기]가 아주 좋아요.",
    "exampleVi": "Không khí ở câu lạc bộ chúng tôi rất vui vẻ."
   },
   {
@@ -100,7 +100,7 @@
    "vi": "phòng tập",
    "roman": "yeonseupsil",
    "note": "[연습씰]",
-   "example": "연습실에서 노래를 연습했어요.",
+   "example": "[연습실]에서 노래를 연습했어요.",
    "exampleVi": "Tôi đã luyện hát ở phòng tập."
   },
   {
@@ -108,7 +108,7 @@
    "vi": "nhạc cụ",
    "roman": "akgi",
    "note": "[악끼]. 악기 = nhạc khí (từ Hán Hàn).",
-   "example": "무슨 악기를 배우고 싶어요?",
+   "example": "무슨 [악기]를 배우고 싶어요?",
    "exampleVi": "Bạn muốn học nhạc cụ gì?"
   },
   {
@@ -116,14 +116,14 @@
    "vi": "biểu diễn, chơi (nhạc cụ)",
    "roman": "yeonjuhada",
    "note": "연주 = diễn tấu (từ Hán Hàn).",
-   "example": "민수 씨가 피아노를 연주했어요.",
+   "example": "민수 씨가 피아노를 [연주했어요].",
    "exampleVi": "Min-su đã biểu diễn piano."
   },
   {
    "ko": "발표회",
    "vi": "buổi biểu diễn, buổi trình bày (thành quả)",
    "roman": "balpyohoe",
-   "example": "다음 달에 동아리 발표회를 해요.",
+   "example": "다음 달에 동아리 [발표회]를 해요.",
    "exampleVi": "Tháng sau câu lạc bộ tổ chức buổi biểu diễn."
   },
   {
@@ -131,7 +131,7 @@
    "vi": "hủy (hẹn, đặt chỗ)",
    "roman": "chwisohada",
    "note": "취소 = thủ tiêu (Hán Hàn) nhưng nghĩa là hủy bỏ.",
-   "example": "비가 와서 모임을 취소했어요.",
+   "example": "비가 와서 모임을 [취소했어요].",
    "exampleVi": "Vì trời mưa nên chúng tôi đã hủy buổi gặp."
   },
   {
@@ -139,7 +139,7 @@
    "vi": "hoan nghênh, chào đón",
    "roman": "hwanyeonghada",
    "note": "[화녕하다]. 환영 = hoan nghênh (từ Hán Hàn).",
-   "example": "새로 오신 분들을 환영합니다.",
+   "example": "새로 오신 분들을 [환영합니다].",
    "exampleVi": "Xin chào mừng những người mới đến."
   }
  ],
@@ -166,15 +166,15 @@
    ],
    "examples": [
     {
-     "ko": "은행에 가는 김에 우체국에도 들렀어요.",
+     "ko": "은행에 가[는 김에] 우체국에도 들렀어요.",
      "vi": "Nhân tiện đi ngân hàng, tôi ghé luôn bưu điện."
     },
     {
-     "ko": "다 같이 모인 김에 사진을 찍읍시다.",
+     "ko": "다 같이 모[인 김에] 사진을 찍읍시다.",
      "vi": "Nhân lúc mọi người đông đủ, chúng ta chụp ảnh đi."
     },
     {
-     "ko": "커피를 사러 가는 김에 제 것도 하나 사 올 수 있어요?",
+     "ko": "커피를 사러 가[는 김에] 제 것도 하나 사 올 수 있어요?",
      "vi": "Nhân tiện đi mua cà phê, bạn mua giúp tôi một cốc được không?"
     }
    ]
@@ -201,15 +201,15 @@
    ],
    "examples": [
     {
-     "ko": "가: 한국말을 정말 잘하시네요. 나: 잘하기는요. 아직 많이 부족해요.",
+     "ko": "가: 한국말을 정말 잘하시네요. 나: 잘하[기는요]. 아직 많이 부족해요.",
      "vi": "A: Anh nói tiếng Hàn giỏi thật. B: Giỏi gì đâu ạ. Tôi còn kém lắm."
     },
     {
-     "ko": "가: 동아리 활동이 힘들지요? 나: 힘들기는요. 재미있어요.",
+     "ko": "가: 동아리 활동이 힘들지요? 나: 힘들[기는요]. 재미있어요.",
      "vi": "A: Sinh hoạt câu lạc bộ mệt lắm nhỉ? B: Mệt gì đâu. Vui mà."
     },
     {
-     "ko": "가: 일찍 왔네요. 나: 일찍 오기는요. 저도 방금 왔어요.",
+     "ko": "가: 일찍 왔네요. 나: 일찍 오[기는요]. 저도 방금 왔어요.",
      "vi": "A: Bạn đến sớm nhỉ. B: Sớm gì đâu. Tôi cũng vừa mới đến."
     }
    ]
@@ -247,15 +247,15 @@
    ],
    "examples": [
     {
-     "ko": "수진 씨, 사진 동아리에 가입했다면서요?",
+     "ko": "수진 씨, 사진 동아리에 가입[했다면서요]?",
      "vi": "Su-jin, nghe nói bạn vào câu lạc bộ nhiếp ảnh rồi phải không?"
     },
     {
-     "ko": "형이 동아리 회장이라면서요?",
+     "ko": "형이 동아리 회장[이라면서요]?",
      "vi": "Nghe nói anh trai bạn là chủ nhiệm câu lạc bộ phải không?"
     },
     {
-     "ko": "그 식당은 음식이 맛있다면서요?",
+     "ko": "그 식당은 음식이 맛있[다면서요]?",
      "vi": "Nghe nói quán đó đồ ăn ngon phải không?"
     }
    ]

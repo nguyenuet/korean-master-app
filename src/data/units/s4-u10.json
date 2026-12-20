@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "절약하다", "vi": "tiết kiệm", "roman": "jeoryakada", "note": "[저랴카다]. Hanja 節約 = tiết ước.", "example": "물을 절약하는 습관이 필요해요.", "exampleVi": "Cần có thói quen tiết kiệm nước."},
-  {"ko": "아끼다", "vi": "dùng dè sẻn, tiết kiệm; quý trọng", "roman": "akkida", "note": "돈/시간/물을 아끼다. Với người thì nghĩa là yêu quý.", "example": "교통비를 아끼려고 걸어서 다녀요.", "exampleVi": "Tôi đi bộ để tiết kiệm tiền đi lại."},
-  {"ko": "낭비하다", "vi": "lãng phí", "roman": "nangbihada", "note": "Hanja 浪費 = lãng phí.", "example": "필요 없는 일에 시간을 낭비하지 마세요.", "exampleVi": "Đừng lãng phí thời gian vào việc không cần thiết."},
-  {"ko": "저축하다", "vi": "gửi tiết kiệm, để dành tiền", "roman": "jeochukada", "note": "[저추카다]. Hanja 貯蓄 = trữ súc.", "example": "매달 월급의 일부를 저축해요.", "exampleVi": "Mỗi tháng tôi để dành một phần lương."},
-  {"ko": "모으다", "vi": "gom góp, tích góp", "roman": "moeuda", "note": "Bỏ ㅡ: 모아요. 돈을 모으다: tích góp tiền.", "example": "여행을 가려고 돈을 모으고 있어요.", "exampleVi": "Tôi đang tích tiền để đi du lịch."},
-  {"ko": "지출", "vi": "khoản chi, chi tiêu", "roman": "jichul", "note": "Trái nghĩa: 수입 (khoản thu).", "example": "이번 달에는 지출이 너무 많았어요.", "exampleVi": "Tháng này chi tiêu nhiều quá."},
-  {"ko": "생활비", "vi": "sinh hoạt phí", "roman": "saenghwalbi", "note": "Hanja 生活費 = sinh hoạt phí.", "example": "도시에서는 생활비가 많이 들어요.", "exampleVi": "Ở thành phố tốn nhiều sinh hoạt phí."},
-  {"ko": "용돈", "vi": "tiền tiêu vặt", "roman": "yongdon", "note": "[용똔]", "example": "부모님께 매달 용돈을 받아요.", "exampleVi": "Mỗi tháng tôi nhận tiền tiêu vặt từ bố mẹ."},
-  {"ko": "물가", "vi": "vật giá, giá cả", "roman": "mulga", "note": "[물까]. Hanja 物價 = vật giá.", "example": "서울은 물가가 비싼 도시예요.", "exampleVi": "Seoul là thành phố có giá cả đắt đỏ."},
-  {"ko": "전기 요금", "vi": "tiền điện", "roman": "jeongi yogeum", "note": "Tương tự: 수도 요금 (tiền nước), 가스 요금 (tiền ga).", "example": "여름에는 전기 요금이 많이 나와요.", "exampleVi": "Mùa hè tiền điện lên cao."},
-  {"ko": "가계부", "vi": "sổ chi tiêu gia đình", "roman": "gagyebu", "note": "가계부를 쓰다: ghi sổ chi tiêu.", "example": "저는 매일 가계부를 써요.", "exampleVi": "Ngày nào tôi cũng ghi sổ chi tiêu."},
-  {"ko": "충동구매", "vi": "mua sắm bốc đồng", "roman": "chungdonggumae", "note": "Hanja 衝動 = xung động.", "example": "세일할 때 충동구매를 하기 쉬워요.", "exampleVi": "Lúc giảm giá rất dễ mua sắm bốc đồng."},
-  {"ko": "과소비", "vi": "tiêu xài quá mức", "roman": "gwasobi", "note": "과 (過) = quá, 소비 (消費) = tiêu dùng.", "example": "신용 카드를 쓰면 과소비하기 쉬워요.", "exampleVi": "Dùng thẻ tín dụng dễ tiêu quá tay."},
-  {"ko": "할부", "vi": "trả góp", "roman": "halbu", "note": "Trái nghĩa: 일시불 (trả một lần).", "example": "노트북을 6개월 할부로 샀어요.", "exampleVi": "Tôi mua máy tính xách tay trả góp 6 tháng."},
-  {"ko": "중고품", "vi": "đồ cũ, hàng đã qua sử dụng", "roman": "junggopum", "note": "중고 + N: 중고 책, 중고 휴대폰.", "example": "책상을 중고품으로 사서 돈을 아꼈어요.", "exampleVi": "Tôi mua bàn cũ nên tiết kiệm được tiền."},
-  {"ko": "품질", "vi": "chất lượng", "roman": "pumjil", "note": "Hanja 品質 = phẩm chất.", "example": "이 옷은 싸지만 품질이 좋아요.", "exampleVi": "Chiếc áo này rẻ nhưng chất lượng tốt."},
-  {"ko": "따지다", "vi": "cân nhắc, xét kỹ", "roman": "ttajida", "example": "물건을 살 때 가격과 품질을 따져요.", "exampleVi": "Khi mua đồ tôi cân nhắc giá cả và chất lượng."},
-  {"ko": "알뜰하다", "vi": "tằn tiện, biết vun vén", "roman": "altteulhada", "example": "어머니는 알뜰하게 생활하세요.", "exampleVi": "Mẹ tôi sống rất tằn tiện."}
+  {"ko": "절약하다", "vi": "tiết kiệm", "roman": "jeoryakada", "note": "[저랴카다]. Hanja 節約 = tiết ước.", "example": "물을 [절약하는] 습관이 필요해요.", "exampleVi": "Cần có thói quen tiết kiệm nước."},
+  {"ko": "아끼다", "vi": "dùng dè sẻn, tiết kiệm; quý trọng", "roman": "akkida", "note": "돈/시간/물을 아끼다. Với người thì nghĩa là yêu quý.", "example": "교통비를 [아끼려고] 걸어서 다녀요.", "exampleVi": "Tôi đi bộ để tiết kiệm tiền đi lại."},
+  {"ko": "낭비하다", "vi": "lãng phí", "roman": "nangbihada", "note": "Hanja 浪費 = lãng phí.", "example": "필요 없는 일에 시간을 [낭비하지] 마세요.", "exampleVi": "Đừng lãng phí thời gian vào việc không cần thiết."},
+  {"ko": "저축하다", "vi": "gửi tiết kiệm, để dành tiền", "roman": "jeochukada", "note": "[저추카다]. Hanja 貯蓄 = trữ súc.", "example": "매달 월급의 일부를 [저축해요].", "exampleVi": "Mỗi tháng tôi để dành một phần lương."},
+  {"ko": "모으다", "vi": "gom góp, tích góp", "roman": "moeuda", "note": "Bỏ ㅡ: 모아요. 돈을 모으다: tích góp tiền.", "example": "여행을 가려고 돈을 [모으고] 있어요.", "exampleVi": "Tôi đang tích tiền để đi du lịch."},
+  {"ko": "지출", "vi": "khoản chi, chi tiêu", "roman": "jichul", "note": "Trái nghĩa: 수입 (khoản thu).", "example": "이번 달에는 [지출]이 너무 많았어요.", "exampleVi": "Tháng này chi tiêu nhiều quá."},
+  {"ko": "생활비", "vi": "sinh hoạt phí", "roman": "saenghwalbi", "note": "Hanja 生活費 = sinh hoạt phí.", "example": "도시에서는 [생활비]가 많이 들어요.", "exampleVi": "Ở thành phố tốn nhiều sinh hoạt phí."},
+  {"ko": "용돈", "vi": "tiền tiêu vặt", "roman": "yongdon", "note": "[용똔]", "example": "부모님께 매달 [용돈]을 받아요.", "exampleVi": "Mỗi tháng tôi nhận tiền tiêu vặt từ bố mẹ."},
+  {"ko": "물가", "vi": "vật giá, giá cả", "roman": "mulga", "note": "[물까]. Hanja 物價 = vật giá.", "example": "서울은 [물가]가 비싼 도시예요.", "exampleVi": "Seoul là thành phố có giá cả đắt đỏ."},
+  {"ko": "전기 요금", "vi": "tiền điện", "roman": "jeongi yogeum", "note": "Tương tự: 수도 요금 (tiền nước), 가스 요금 (tiền ga).", "example": "여름에는 [전기 요금]이 많이 나와요.", "exampleVi": "Mùa hè tiền điện lên cao."},
+  {"ko": "가계부", "vi": "sổ chi tiêu gia đình", "roman": "gagyebu", "note": "가계부를 쓰다: ghi sổ chi tiêu.", "example": "저는 매일 [가계부]를 써요.", "exampleVi": "Ngày nào tôi cũng ghi sổ chi tiêu."},
+  {"ko": "충동구매", "vi": "mua sắm bốc đồng", "roman": "chungdonggumae", "note": "Hanja 衝動 = xung động.", "example": "세일할 때 [충동구매]를 하기 쉬워요.", "exampleVi": "Lúc giảm giá rất dễ mua sắm bốc đồng."},
+  {"ko": "과소비", "vi": "tiêu xài quá mức", "roman": "gwasobi", "note": "과 (過) = quá, 소비 (消費) = tiêu dùng.", "example": "신용 카드를 쓰면 [과소비]하기 쉬워요.", "exampleVi": "Dùng thẻ tín dụng dễ tiêu quá tay."},
+  {"ko": "할부", "vi": "trả góp", "roman": "halbu", "note": "Trái nghĩa: 일시불 (trả một lần).", "example": "노트북을 6개월 [할부]로 샀어요.", "exampleVi": "Tôi mua máy tính xách tay trả góp 6 tháng."},
+  {"ko": "중고품", "vi": "đồ cũ, hàng đã qua sử dụng", "roman": "junggopum", "note": "중고 + N: 중고 책, 중고 휴대폰.", "example": "책상을 [중고품]으로 사서 돈을 아꼈어요.", "exampleVi": "Tôi mua bàn cũ nên tiết kiệm được tiền."},
+  {"ko": "품질", "vi": "chất lượng", "roman": "pumjil", "note": "Hanja 品質 = phẩm chất.", "example": "이 옷은 싸지만 [품질]이 좋아요.", "exampleVi": "Chiếc áo này rẻ nhưng chất lượng tốt."},
+  {"ko": "따지다", "vi": "cân nhắc, xét kỹ", "roman": "ttajida", "example": "물건을 살 때 가격과 품질을 [따져요].", "exampleVi": "Khi mua đồ tôi cân nhắc giá cả và chất lượng."},
+  {"ko": "알뜰하다", "vi": "tằn tiện, biết vun vén", "roman": "altteulhada", "example": "어머니는 [알뜰하게] 생활하세요.", "exampleVi": "Mẹ tôi sống rất tằn tiện."}
  ],
  "grammar": [
   {
@@ -35,9 +35,9 @@
     "❌ 많으면 많는수록 좋아요. → ✅ 많으면 많을수록 좋아요. (Luôn dùng -(으)ㄹ수록, không dùng -는수록.)"
    ],
    "examples": [
-    {"ko": "물건이 좋을수록 값이 비싸요.", "vi": "Đồ càng tốt thì giá càng đắt."},
-    {"ko": "한국어는 공부하면 할수록 재미있어요.", "vi": "Tiếng Hàn càng học càng thấy hay."},
-    {"ko": "저축은 빨리 시작할수록 좋아요.", "vi": "Tiết kiệm tiền càng bắt đầu sớm càng tốt."}
+    {"ko": "물건이 좋[을수록] 값이 비싸요.", "vi": "Đồ càng tốt thì giá càng đắt."},
+    {"ko": "한국어는 공부하[면 할수록] 재미있어요.", "vi": "Tiếng Hàn càng học càng thấy hay."},
+    {"ko": "저축은 빨리 시작[할수록] 좋아요.", "vi": "Tiết kiệm tiền càng bắt đầu sớm càng tốt."}
    ]
   },
   {
@@ -56,9 +56,9 @@
     "❌ 땅이 젖었네요. 어젯밤에 비가 오는 모양이에요. → ✅ 어젯밤에 비가 온 모양이에요. (Việc đã xảy ra thì dùng -(으)ㄴ.)"
    ],
    "examples": [
-    {"ko": "가게에 사람이 많네요. 할인을 하는 모양이에요.", "vi": "Cửa hàng đông người nhỉ. Có vẻ đang giảm giá."},
-    {"ko": "란 씨가 전화를 안 받아요. 많이 바쁜 모양이에요.", "vi": "Lan không nghe máy. Hình như chị ấy bận lắm."},
-    {"ko": "동생이 웃고 있어요. 용돈을 받은 모양이에요.", "vi": "Em tôi đang cười. Chắc là vừa được cho tiền tiêu vặt."}
+    {"ko": "가게에 사람이 많네요. 할인을 하[는 모양이에요].", "vi": "Cửa hàng đông người nhỉ. Có vẻ đang giảm giá."},
+    {"ko": "란 씨가 전화를 안 받아요. 많이 바[쁜 모양이에요].", "vi": "Lan không nghe máy. Hình như chị ấy bận lắm."},
+    {"ko": "동생이 웃고 있어요. 용돈을 받[은 모양이에요].", "vi": "Em tôi đang cười. Chắc là vừa được cho tiền tiêu vặt."}
    ]
   },
   {
@@ -75,9 +75,9 @@
     "❌ 바쁘느라고 못 갔어요. → ✅ 바빠서 못 갔어요. (Không dùng với tính từ.)"
    ],
    "examples": [
-    {"ko": "새 컴퓨터를 사느라고 돈을 다 썼어요.", "vi": "Vì mua máy tính mới nên tôi tiêu hết tiền."},
-    {"ko": "아르바이트를 하느라고 공부할 시간이 없어요.", "vi": "Vì bận làm thêm nên tôi không có thời gian học."},
-    {"ko": "손님 음식을 만드느라 하루 종일 못 쉬었어요.", "vi": "Vì mải nấu đồ ăn đãi khách nên cả ngày tôi không được nghỉ."}
+    {"ko": "새 컴퓨터를 사[느라고] 돈을 다 썼어요.", "vi": "Vì mua máy tính mới nên tôi tiêu hết tiền."},
+    {"ko": "아르바이트를 하[느라고] 공부할 시간이 없어요.", "vi": "Vì bận làm thêm nên tôi không có thời gian học."},
+    {"ko": "손님 음식을 만드[느라] 하루 종일 못 쉬었어요.", "vi": "Vì mải nấu đồ ăn đãi khách nên cả ngày tôi không được nghỉ."}
    ]
   }
  ],

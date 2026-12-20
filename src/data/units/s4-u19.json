@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko":"주제","vi":"chủ đề","roman":"juje","note":"주제 = chủ đề.","example":"오늘 토론의 주제는 환경 보호이다.","exampleVi":"Chủ đề thảo luận hôm nay là bảo vệ môi trường."},
-  {"ko":"찬성하다","vi":"tán thành, đồng ý","roman":"chanseonghada","note":"찬성 = tán thành. Dùng với 에: N에 찬성하다.","example":"저는 그 계획에 찬성합니다.","exampleVi":"Tôi tán thành kế hoạch đó."},
-  {"ko":"반대하다","vi":"phản đối","roman":"bandaehada","note":"반대 = phản đối. Dùng với 에/을/를.","example":"주민들은 공장을 짓는 것에 반대했다.","exampleVi":"Người dân phản đối việc xây nhà máy."},
-  {"ko":"주장하다","vi":"chủ trương, khẳng định quan điểm","roman":"jujanghada","note":"주장 = chủ trương. Danh từ: 주장 (luận điểm).","example":"그는 시험을 없애야 한다고 주장했다.","exampleVi":"Anh ấy cho rằng phải bỏ thi cử."},
-  {"ko":"근거","vi":"căn cứ, cơ sở","roman":"geungeo","note":"근거 = căn cứ.","example":"주장을 할 때는 분명한 근거가 있어야 한다.","exampleVi":"Khi đưa ra luận điểm thì phải có căn cứ rõ ràng."},
-  {"ko":"제시하다","vi":"đưa ra, nêu ra (ý kiến, bằng chứng)","roman":"jesihada","note":"제시 = đề thị.","example":"발표자는 정확한 숫자를 제시했다.","exampleVi":"Người thuyết trình đã đưa ra con số chính xác."},
-  {"ko":"반박하다","vi":"phản bác","roman":"banbakada","note":"반박 = phản bác; phát âm [반바카다].","example":"아무도 그의 말에 반박하지 못했다.","exampleVi":"Không ai phản bác được lời anh ta."},
-  {"ko":"설득하다","vi":"thuyết phục","roman":"seoldeukada","note":"설득 = thuyết đắc; phát âm [설뜨카다].","example":"유학을 가려고 부모님을 설득했어요.","exampleVi":"Tôi đã thuyết phục bố mẹ để được đi du học."},
-  {"ko":"타당하다","vi":"thỏa đáng, hợp lý","roman":"tadanghada","note":"타당 = thỏa đáng.","example":"그 학생의 의견은 아주 타당하다.","exampleVi":"Ý kiến của học sinh đó rất hợp lý."},
-  {"ko":"동의하다","vi":"đồng ý, đồng tình","roman":"donguihada","note":"동의 = đồng ý. Dùng với 에: N에 동의하다.","example":"저도 그 생각에 동의해요.","exampleVi":"Tôi cũng đồng ý với suy nghĩ đó."},
-  {"ko":"관점","vi":"quan điểm, góc nhìn","roman":"gwanjeom","note":"관점 = quan điểm; phát âm [관쩜].","example":"다른 관점에서 문제를 생각해 보세요.","exampleVi":"Hãy thử nghĩ về vấn đề từ góc nhìn khác."},
-  {"ko":"사회자","vi":"người dẫn chương trình, người điều hành","roman":"sahoeja","note":"사회 ở đây là 司會 (điều hành buổi họp), khác 사회 = xã hội.","example":"사회자가 발표자를 소개했다.","exampleVi":"Người dẫn chương trình đã giới thiệu người thuyết trình."},
-  {"ko":"청중","vi":"thính giả, khán giả","roman":"cheongjung","note":"청중 = thính chúng.","example":"발표가 끝나자마자 청중이 박수를 쳤다.","exampleVi":"Bài thuyết trình vừa kết thúc, khán giả liền vỗ tay."},
-  {"ko":"자료","vi":"tài liệu, tư liệu","roman":"jaryo","note":"자료 = tư liệu.","example":"발표 자료를 만드느라고 밤을 새웠어요.","exampleVi":"Tôi thức trắng đêm để làm tài liệu thuyết trình."},
-  {"ko":"강조하다","vi":"nhấn mạnh","roman":"gangjohada","note":"강조 = cường điệu theo âm Hán, nhưng nghĩa là nhấn mạnh.","example":"선생님은 복습의 중요성을 강조하셨다.","exampleVi":"Thầy giáo nhấn mạnh tầm quan trọng của việc ôn bài."},
-  {"ko":"요약하다","vi":"tóm tắt","roman":"yoyakada","note":"요약 = yếu ước; phát âm [요야카다].","example":"긴 글을 세 문장으로 요약해 보세요.","exampleVi":"Bạn hãy thử tóm tắt bài viết dài thành ba câu."},
-  {"ko":"결론","vi":"kết luận","roman":"gyeollon","note":"결론 = kết luận. Hay dùng: 결론을 내리다.","example":"두 시간 동안 토론했지만 결론을 내리지 못했다.","exampleVi":"Thảo luận suốt hai tiếng nhưng vẫn không đưa ra được kết luận."},
-  {"ko":"질의응답","vi":"hỏi đáp","roman":"jiruieungdap","note":"Phát âm thực tế [지리응답]. Hay dùng: 질의응답 시간.","example":"발표 후에 질의응답 시간이 있습니다.","exampleVi":"Sau phần thuyết trình có thời gian hỏi đáp."}
+  {"ko":"주제","vi":"chủ đề","roman":"juje","note":"주제 = chủ đề.","example":"오늘 토론의 [주제]는 환경 보호이다.","exampleVi":"Chủ đề thảo luận hôm nay là bảo vệ môi trường."},
+  {"ko":"찬성하다","vi":"tán thành, đồng ý","roman":"chanseonghada","note":"찬성 = tán thành. Dùng với 에: N에 찬성하다.","example":"저는 그 계획에 [찬성합니다].","exampleVi":"Tôi tán thành kế hoạch đó."},
+  {"ko":"반대하다","vi":"phản đối","roman":"bandaehada","note":"반대 = phản đối. Dùng với 에/을/를.","example":"주민들은 공장을 짓는 것에 [반대했다].","exampleVi":"Người dân phản đối việc xây nhà máy."},
+  {"ko":"주장하다","vi":"chủ trương, khẳng định quan điểm","roman":"jujanghada","note":"주장 = chủ trương. Danh từ: 주장 (luận điểm).","example":"그는 시험을 없애야 한다고 [주장했다].","exampleVi":"Anh ấy cho rằng phải bỏ thi cử."},
+  {"ko":"근거","vi":"căn cứ, cơ sở","roman":"geungeo","note":"근거 = căn cứ.","example":"주장을 할 때는 분명한 [근거]가 있어야 한다.","exampleVi":"Khi đưa ra luận điểm thì phải có căn cứ rõ ràng."},
+  {"ko":"제시하다","vi":"đưa ra, nêu ra (ý kiến, bằng chứng)","roman":"jesihada","note":"제시 = đề thị.","example":"발표자는 정확한 숫자를 [제시했다].","exampleVi":"Người thuyết trình đã đưa ra con số chính xác."},
+  {"ko":"반박하다","vi":"phản bác","roman":"banbakada","note":"반박 = phản bác; phát âm [반바카다].","example":"아무도 그의 말에 [반박하지] 못했다.","exampleVi":"Không ai phản bác được lời anh ta."},
+  {"ko":"설득하다","vi":"thuyết phục","roman":"seoldeukada","note":"설득 = thuyết đắc; phát âm [설뜨카다].","example":"유학을 가려고 부모님을 [설득했어요].","exampleVi":"Tôi đã thuyết phục bố mẹ để được đi du học."},
+  {"ko":"타당하다","vi":"thỏa đáng, hợp lý","roman":"tadanghada","note":"타당 = thỏa đáng.","example":"그 학생의 의견은 아주 [타당하다].","exampleVi":"Ý kiến của học sinh đó rất hợp lý."},
+  {"ko":"동의하다","vi":"đồng ý, đồng tình","roman":"donguihada","note":"동의 = đồng ý. Dùng với 에: N에 동의하다.","example":"저도 그 생각에 [동의해요].","exampleVi":"Tôi cũng đồng ý với suy nghĩ đó."},
+  {"ko":"관점","vi":"quan điểm, góc nhìn","roman":"gwanjeom","note":"관점 = quan điểm; phát âm [관쩜].","example":"다른 [관점]에서 문제를 생각해 보세요.","exampleVi":"Hãy thử nghĩ về vấn đề từ góc nhìn khác."},
+  {"ko":"사회자","vi":"người dẫn chương trình, người điều hành","roman":"sahoeja","note":"사회 ở đây là 司會 (điều hành buổi họp), khác 사회 = xã hội.","example":"[사회자]가 발표자를 소개했다.","exampleVi":"Người dẫn chương trình đã giới thiệu người thuyết trình."},
+  {"ko":"청중","vi":"thính giả, khán giả","roman":"cheongjung","note":"청중 = thính chúng.","example":"발표가 끝나자마자 [청중]이 박수를 쳤다.","exampleVi":"Bài thuyết trình vừa kết thúc, khán giả liền vỗ tay."},
+  {"ko":"자료","vi":"tài liệu, tư liệu","roman":"jaryo","note":"자료 = tư liệu.","example":"발표 [자료]를 만드느라고 밤을 새웠어요.","exampleVi":"Tôi thức trắng đêm để làm tài liệu thuyết trình."},
+  {"ko":"강조하다","vi":"nhấn mạnh","roman":"gangjohada","note":"강조 = cường điệu theo âm Hán, nhưng nghĩa là nhấn mạnh.","example":"선생님은 복습의 중요성을 [강조하셨다].","exampleVi":"Thầy giáo nhấn mạnh tầm quan trọng của việc ôn bài."},
+  {"ko":"요약하다","vi":"tóm tắt","roman":"yoyakada","note":"요약 = yếu ước; phát âm [요야카다].","example":"긴 글을 세 문장으로 [요약해] 보세요.","exampleVi":"Bạn hãy thử tóm tắt bài viết dài thành ba câu."},
+  {"ko":"결론","vi":"kết luận","roman":"gyeollon","note":"결론 = kết luận. Hay dùng: 결론을 내리다.","example":"두 시간 동안 토론했지만 [결론]을 내리지 못했다.","exampleVi":"Thảo luận suốt hai tiếng nhưng vẫn không đưa ra được kết luận."},
+  {"ko":"질의응답","vi":"hỏi đáp","roman":"jiruieungdap","note":"Phát âm thực tế [지리응답]. Hay dùng: 질의응답 시간.","example":"발표 후에 [질의응답] 시간이 있습니다.","exampleVi":"Sau phần thuyết trình có thời gian hỏi đáp."}
  ],
  "grammar": [
   {"pattern":"V/A-(으)ㅁ에도 불구하고","meaning":"Mặc dù..., bất chấp...","explanation":"Diễn tả vế sau trái với điều đáng lẽ xảy ra từ vế trước. Đây là cách nói trang trọng, hay dùng trong bài viết, bài phát biểu, tin tức; khi trò chuyện người ta thường nói -지만, -는데. Vế trước phải là sự thật (đã hoặc đang xảy ra), không phải giả định; muốn giả định “dù có... đi nữa” thì dùng -더라도. Vế sau không dùng câu mệnh lệnh, rủ rê. Có thể bỏ 불구하고: 노력했음에도.","rules":[
@@ -29,9 +29,9 @@
     "Quên danh từ hóa: ❌ 비가 오에도 불구하고 → ✅ 비가 옴에도 불구하고.",
     "Vế sau là mệnh lệnh: ❌ 바쁨에도 불구하고 꼭 오세요. → ✅ 바쁘더라도 꼭 오세요."
    ],"examples":[
-    {"ko":"많은 사람이 반대함에도 불구하고 공사는 계속되었다.","vi":"Mặc dù nhiều người phản đối, công trình vẫn tiếp tục."},
-    {"ko":"열심히 노력했음에도 불구하고 결과가 좋지 않았다.","vi":"Mặc dù đã nỗ lực hết mình, kết quả vẫn không tốt."},
-    {"ko":"바쁘심에도 불구하고 와 주셔서 감사합니다.","vi":"Cảm ơn quý vị đã đến dù rất bận."}
+    {"ko":"많은 사람이 반대[함에도 불구하고] 공사는 계속되었다.","vi":"Mặc dù nhiều người phản đối, công trình vẫn tiếp tục."},
+    {"ko":"열심히 노력[했음에도 불구하고] 결과가 좋지 않았다.","vi":"Mặc dù đã nỗ lực hết mình, kết quả vẫn không tốt."},
+    {"ko":"바쁘[심에도 불구하고] 와 주셔서 감사합니다.","vi":"Cảm ơn quý vị đã đến dù rất bận."}
    ]},
   {"pattern":"V/A-다는 점에서","meaning":"Ở điểm là..., xét ở chỗ...","explanation":"Dùng để nêu ra một khía cạnh làm cơ sở cho lời đánh giá, so sánh ở vế sau. 점 nghĩa là “điểm”, còn -다는 là dạng rút gọn của -다고 하는, nên cách chia giống câu gián tiếp -다고. Vế sau thường là lời nhận xét: 의미가 있다, 효과적이다, 비슷하다, 다르다, 중요하다. Đây là cách nói lịch sự, có lập luận, hợp với bài viết và thảo luận.","rules":[
     {"condition":"Động từ hiện tại: không patchim hoặc ㄹ / có patchim","form":"V + ㄴ다는 / 는다는 점에서","sample":"알리다 → 알린다는 점에서, 만들다 → 만든다는 점에서, 읽다 → 읽는다는 점에서"},
@@ -42,9 +42,9 @@
     "Dùng dạng của tính từ cho động từ: ❌ 문제를 알리다는 점에서 → ✅ 문제를 알린다는 점에서.",
     "Dùng -다는 cho danh từ: ❌ 처음이다는 점에서 → ✅ 처음이라는 점에서."
    ],"examples":[
-    {"ko":"이 방법은 비용이 적게 든다는 점에서 효율적이다.","vi":"Cách này hiệu quả ở điểm tốn ít chi phí."},
-    {"ko":"두 발표는 주제가 환경이라는 점에서 비슷해요.","vi":"Hai bài thuyết trình giống nhau ở điểm chủ đề đều là môi trường."},
-    {"ko":"이번 토론은 서로의 관점을 이해했다는 점에서 의미가 있었다.","vi":"Buổi thảo luận lần này có ý nghĩa ở điểm mọi người đã hiểu góc nhìn của nhau."}
+    {"ko":"이 방법은 비용이 적게 [든다는 점에서] 효율적이다.","vi":"Cách này hiệu quả ở điểm tốn ít chi phí."},
+    {"ko":"두 발표는 주제가 환경[이라는 점에서] 비슷해요.","vi":"Hai bài thuyết trình giống nhau ở điểm chủ đề đều là môi trường."},
+    {"ko":"이번 토론은 서로의 관점을 이해[했다는 점에서] 의미가 있었다.","vi":"Buổi thảo luận lần này có ý nghĩa ở điểm mọi người đã hiểu góc nhìn của nhau."}
    ]},
   {"pattern":"V/A-다는 것이다","meaning":"(Điều muốn nói) là..., tức là...","explanation":"Dùng để nêu rõ hoặc nhấn mạnh nội dung của một ý kiến, sự thật, vấn đề đã nhắc đến ở chủ ngữ. Chủ ngữ thường là 제 주장은, 중요한 것은, 문제는, 결론은. Cách chia giống -다고 trong câu gián tiếp. Khi nói thường rút gọn thành -다는 거예요, trong bài phát biểu là -다는 것입니다. Khác với -다는 점에서 nối với lời đánh giá phía sau, -다는 것이다 kết thúc câu.","rules":[
     {"condition":"Động từ hiện tại: không patchim hoặc ㄹ / có patchim","form":"V + ㄴ다는 / 는다는 것이다","sample":"필요로 하다 → 필요로 한다는 것이다, 먹다 → 먹는다는 것이다"},
@@ -55,9 +55,9 @@
     "Câu “제 주장은...” kết thúc lửng, không khớp chủ ngữ: ❌ 제 주장은 시간이 부족합니다. → ✅ 제 주장은 시간이 부족하다는 것입니다.",
     "Dùng dạng của tính từ cho động từ: ❌ 문제는 비용이 많이 들다는 것이다. → ✅ 문제는 비용이 많이 든다는 것이다."
    ],"examples":[
-    {"ko":"문제는 시간이 부족하다는 것이다.","vi":"Vấn đề là thiếu thời gian."},
-    {"ko":"제 주장은 규칙을 바꿔야 한다는 것입니다.","vi":"Luận điểm của tôi là phải thay đổi quy tắc."},
-    {"ko":"중요한 것은 아무도 다치지 않았다는 거예요.","vi":"Điều quan trọng là không ai bị thương."}
+    {"ko":"문제는 시간이 부족하[다는 것이다].","vi":"Vấn đề là thiếu thời gian."},
+    {"ko":"제 주장은 규칙을 바꿔야 [한다는 것입니다].","vi":"Luận điểm của tôi là phải thay đổi quy tắc."},
+    {"ko":"중요한 것은 아무도 다치지 않[았다는 거예요].","vi":"Điều quan trọng là không ai bị thương."}
    ]}
  ],
  "dialogue": {"title":"Thảo luận: có nên cấm điện thoại ở trường?","context":"Giờ thảo luận trên lớp. Ji-min làm người điều hành, Bảo trình bày ý kiến về việc cấm dùng điện thoại ở trường trung học cơ sở.","speakers":{"A":{"name":"Ji-min","nameKo":"지민","gender":"female"},"B":{"name":"Bảo","nameKo":"바오","gender":"male"}},"lines":[

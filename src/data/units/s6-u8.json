@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"민주주의","vi":"chủ nghĩa dân chủ, nền dân chủ","roman":"minjujuui","note":"민주주의 = dân chủ chủ nghĩa.","example":"민주주의는 하루아침에 이루어지지 않는다.","exampleVi":"Nền dân chủ không hình thành trong một sớm một chiều."},
-  {"ko":"헌법","vi":"hiến pháp","roman":"heonbeop","note":"헌법 = hiến pháp; phát âm [헌뻡].","example":"헌법은 한 나라의 가장 높은 법이다.","exampleVi":"Hiến pháp là luật cao nhất của một quốc gia."},
-  {"ko":"삼권 분립","vi":"tam quyền phân lập","roman":"samgwon bullip","note":"삼권 = tam quyền, 분립 = phân lập; phát âm [삼꿘 불립].","example":"삼권 분립은 권력이 한곳에 몰리는 것을 막는다.","exampleVi":"Tam quyền phân lập ngăn quyền lực dồn về một nơi."},
-  {"ko":"입법부","vi":"cơ quan lập pháp","roman":"ipbeopbu","note":"입법 = lập pháp; phát âm [입뻡뿌]. Cùng nhóm: 사법부 (tư pháp), 의회 (nghị viện).","example":"국회는 법을 만드는 입법부이다.","exampleVi":"Quốc hội là cơ quan lập pháp, nơi làm ra luật."},
-  {"ko":"행정부","vi":"cơ quan hành pháp, chính phủ","roman":"haengjeongbu","note":"행정 = hành chính.","example":"행정부는 국회가 만든 법에 따라 나라 살림을 맡는다.","exampleVi":"Cơ quan hành pháp điều hành việc nước theo luật do quốc hội làm ra."},
-  {"ko":"국회의원","vi":"nghị sĩ quốc hội","roman":"gukhoeuiwon","note":"국회 = quốc hội, 의원 = nghị viên.","example":"그 국회의원은 지역 주민의 의견을 자주 듣는다.","exampleVi":"Vị nghị sĩ ấy thường xuyên lắng nghe ý kiến người dân địa phương."},
-  {"ko":"대통령제","vi":"chế độ tổng thống","roman":"daetongnyeongje","note":"제 = chế (chế độ); phát âm [대통녕제].","example":"대통령제에서는 국민이 선거로 대통령을 뽑는다.","exampleVi":"Trong chế độ tổng thống, người dân chọn tổng thống thông qua bầu cử."},
-  {"ko":"의원 내각제","vi":"chế độ nội các nghị viện","roman":"uiwon naegakje","note":"의원 내각제 = nghị viện nội các chế; phát âm [의원 내각쩨].","example":"의원 내각제에서는 보통 총리가 정부를 이끈다.","exampleVi":"Trong chế độ nội các nghị viện, thường thì thủ tướng lãnh đạo chính phủ."},
-  {"ko":"유권자","vi":"cử tri","roman":"yugwonja","note":"유권자 = hữu quyền giả; phát âm [유꿘자].","example":"후보들은 유권자의 마음을 얻으려고 애쓴다.","exampleVi":"Các ứng viên cố gắng giành được cảm tình của cử tri."},
-  {"ko":"투표율","vi":"tỉ lệ đi bầu","roman":"tupyoyul","note":"투표 = đầu phiếu (bỏ phiếu), 율 = suất.","example":"이번 선거는 지난번보다 투표율이 높았다.","exampleVi":"Cuộc bầu cử lần này có tỉ lệ đi bầu cao hơn lần trước."},
-  {"ko":"후보자","vi":"ứng cử viên","roman":"huboja","note":"후보 = hậu bổ, 자 = giả.","example":"후보자들이 텔레비전 토론회에 나왔다.","exampleVi":"Các ứng cử viên đã xuất hiện trong buổi tranh luận trên truyền hình."},
-  {"ko":"공약","vi":"cam kết tranh cử","roman":"gongyak","note":"공약 = công ước (lời hứa trước công chúng). Hay gặp: 공약을 내세우다, 공약을 지키다.","example":"그 후보자는 교육에 관한 공약을 내세웠다.","exampleVi":"Ứng cử viên đó đưa ra cam kết tranh cử về giáo dục."},
-  {"ko":"여당","vi":"đảng cầm quyền","roman":"yeodang","note":"여당 = dữ đảng.","example":"여당은 새 정책을 지지한다고 밝혔다.","exampleVi":"Đảng cầm quyền tuyên bố ủng hộ chính sách mới."},
-  {"ko":"야당","vi":"đảng đối lập","roman":"yadang","note":"야당 = dã đảng. Trái nghĩa: 여당.","example":"야당은 정부의 계획에 반대했다.","exampleVi":"Đảng đối lập đã phản đối kế hoạch của chính phủ."},
-  {"ko":"법안","vi":"dự luật","roman":"beoban","note":"법안 = pháp án. Hay gặp: 법안이 통과되다, 법안을 발의하다.","example":"긴 토론 끝에 법안이 국회를 통과했다.","exampleVi":"Sau cuộc thảo luận dài, dự luật đã được quốc hội thông qua."},
-  {"ko":"임기","vi":"nhiệm kỳ","roman":"imgi","note":"임기 = nhiệm kỳ.","example":"시장의 임기가 다음 달에 끝난다.","exampleVi":"Nhiệm kỳ của thị trưởng sẽ kết thúc vào tháng sau."},
-  {"ko":"당선되다","vi":"trúng cử, đắc cử","roman":"dangseondoeda","note":"당선 = đương tuyển. Trái nghĩa: 낙선하다.","example":"그는 젊은 나이에 시장으로 당선되었다.","exampleVi":"Anh ấy đắc cử thị trưởng khi tuổi còn trẻ."},
-  {"ko":"견제하다","vi":"kiềm chế, giám sát lẫn nhau","roman":"gyeonjehada","note":"견제 = khiên chế. Cụm cố định: 견제와 균형 (kiềm chế và cân bằng).","example":"국회는 행정부를 견제하는 역할을 한다.","exampleVi":"Quốc hội giữ vai trò kiềm chế cơ quan hành pháp."},
-  {"ko":"지방 자치","vi":"tự trị địa phương","roman":"jibang jachi","note":"지방 = địa phương, 자치 = tự trị.","example":"지방 자치는 주민이 직접 참여할 때 발전한다.","exampleVi":"Tự trị địa phương phát triển khi người dân trực tiếp tham gia."},
-  {"ko":"한 표를 행사하다","vi":"thực hiện quyền bỏ phiếu","roman":"han pyoreul haengsahada","note":"행사 = hành sử (sử dụng quyền). Cũng nói 투표권을 행사하다.","example":"그는 처음으로 소중한 한 표를 행사했다.","exampleVi":"Lần đầu tiên anh ấy thực hiện quyền bỏ lá phiếu quý giá của mình."}
+  {"ko":"민주주의","vi":"chủ nghĩa dân chủ, nền dân chủ","roman":"minjujuui","note":"민주주의 = dân chủ chủ nghĩa.","example":"[민주주의]는 하루아침에 이루어지지 않는다.","exampleVi":"Nền dân chủ không hình thành trong một sớm một chiều."},
+  {"ko":"헌법","vi":"hiến pháp","roman":"heonbeop","note":"헌법 = hiến pháp; phát âm [헌뻡].","example":"[헌법]은 한 나라의 가장 높은 법이다.","exampleVi":"Hiến pháp là luật cao nhất của một quốc gia."},
+  {"ko":"삼권 분립","vi":"tam quyền phân lập","roman":"samgwon bullip","note":"삼권 = tam quyền, 분립 = phân lập; phát âm [삼꿘 불립].","example":"[삼권 분립]은 권력이 한곳에 몰리는 것을 막는다.","exampleVi":"Tam quyền phân lập ngăn quyền lực dồn về một nơi."},
+  {"ko":"입법부","vi":"cơ quan lập pháp","roman":"ipbeopbu","note":"입법 = lập pháp; phát âm [입뻡뿌]. Cùng nhóm: 사법부 (tư pháp), 의회 (nghị viện).","example":"국회는 법을 만드는 [입법부]이다.","exampleVi":"Quốc hội là cơ quan lập pháp, nơi làm ra luật."},
+  {"ko":"행정부","vi":"cơ quan hành pháp, chính phủ","roman":"haengjeongbu","note":"행정 = hành chính.","example":"[행정부]는 국회가 만든 법에 따라 나라 살림을 맡는다.","exampleVi":"Cơ quan hành pháp điều hành việc nước theo luật do quốc hội làm ra."},
+  {"ko":"국회의원","vi":"nghị sĩ quốc hội","roman":"gukhoeuiwon","note":"국회 = quốc hội, 의원 = nghị viên.","example":"그 [국회의원]은 지역 주민의 의견을 자주 듣는다.","exampleVi":"Vị nghị sĩ ấy thường xuyên lắng nghe ý kiến người dân địa phương."},
+  {"ko":"대통령제","vi":"chế độ tổng thống","roman":"daetongnyeongje","note":"제 = chế (chế độ); phát âm [대통녕제].","example":"[대통령제]에서는 국민이 선거로 대통령을 뽑는다.","exampleVi":"Trong chế độ tổng thống, người dân chọn tổng thống thông qua bầu cử."},
+  {"ko":"의원 내각제","vi":"chế độ nội các nghị viện","roman":"uiwon naegakje","note":"의원 내각제 = nghị viện nội các chế; phát âm [의원 내각쩨].","example":"[의원 내각제]에서는 보통 총리가 정부를 이끈다.","exampleVi":"Trong chế độ nội các nghị viện, thường thì thủ tướng lãnh đạo chính phủ."},
+  {"ko":"유권자","vi":"cử tri","roman":"yugwonja","note":"유권자 = hữu quyền giả; phát âm [유꿘자].","example":"후보들은 [유권자]의 마음을 얻으려고 애쓴다.","exampleVi":"Các ứng viên cố gắng giành được cảm tình của cử tri."},
+  {"ko":"투표율","vi":"tỉ lệ đi bầu","roman":"tupyoyul","note":"투표 = đầu phiếu (bỏ phiếu), 율 = suất.","example":"이번 선거는 지난번보다 [투표율]이 높았다.","exampleVi":"Cuộc bầu cử lần này có tỉ lệ đi bầu cao hơn lần trước."},
+  {"ko":"후보자","vi":"ứng cử viên","roman":"huboja","note":"후보 = hậu bổ, 자 = giả.","example":"[후보자]들이 텔레비전 토론회에 나왔다.","exampleVi":"Các ứng cử viên đã xuất hiện trong buổi tranh luận trên truyền hình."},
+  {"ko":"공약","vi":"cam kết tranh cử","roman":"gongyak","note":"공약 = công ước (lời hứa trước công chúng). Hay gặp: 공약을 내세우다, 공약을 지키다.","example":"그 후보자는 교육에 관한 [공약]을 내세웠다.","exampleVi":"Ứng cử viên đó đưa ra cam kết tranh cử về giáo dục."},
+  {"ko":"여당","vi":"đảng cầm quyền","roman":"yeodang","note":"여당 = dữ đảng.","example":"[여당]은 새 정책을 지지한다고 밝혔다.","exampleVi":"Đảng cầm quyền tuyên bố ủng hộ chính sách mới."},
+  {"ko":"야당","vi":"đảng đối lập","roman":"yadang","note":"야당 = dã đảng. Trái nghĩa: 여당.","example":"[야당]은 정부의 계획에 반대했다.","exampleVi":"Đảng đối lập đã phản đối kế hoạch của chính phủ."},
+  {"ko":"법안","vi":"dự luật","roman":"beoban","note":"법안 = pháp án. Hay gặp: 법안이 통과되다, 법안을 발의하다.","example":"긴 토론 끝에 [법안]이 국회를 통과했다.","exampleVi":"Sau cuộc thảo luận dài, dự luật đã được quốc hội thông qua."},
+  {"ko":"임기","vi":"nhiệm kỳ","roman":"imgi","note":"임기 = nhiệm kỳ.","example":"시장의 [임기]가 다음 달에 끝난다.","exampleVi":"Nhiệm kỳ của thị trưởng sẽ kết thúc vào tháng sau."},
+  {"ko":"당선되다","vi":"trúng cử, đắc cử","roman":"dangseondoeda","note":"당선 = đương tuyển. Trái nghĩa: 낙선하다.","example":"그는 젊은 나이에 시장으로 [당선되었다].","exampleVi":"Anh ấy đắc cử thị trưởng khi tuổi còn trẻ."},
+  {"ko":"견제하다","vi":"kiềm chế, giám sát lẫn nhau","roman":"gyeonjehada","note":"견제 = khiên chế. Cụm cố định: 견제와 균형 (kiềm chế và cân bằng).","example":"국회는 행정부를 [견제하는] 역할을 한다.","exampleVi":"Quốc hội giữ vai trò kiềm chế cơ quan hành pháp."},
+  {"ko":"지방 자치","vi":"tự trị địa phương","roman":"jibang jachi","note":"지방 = địa phương, 자치 = tự trị.","example":"[지방 자치]는 주민이 직접 참여할 때 발전한다.","exampleVi":"Tự trị địa phương phát triển khi người dân trực tiếp tham gia."},
+  {"ko":"한 표를 행사하다","vi":"thực hiện quyền bỏ phiếu","roman":"han pyoreul haengsahada","note":"행사 = hành sử (sử dụng quyền). Cũng nói 투표권을 행사하다.","example":"그는 처음으로 소중한 [한 표를 행사했다].","exampleVi":"Lần đầu tiên anh ấy thực hiện quyền bỏ lá phiếu quý giá của mình."}
  ],
  "grammar": [
   {"pattern":"V-(으)ㄹ 바에야","meaning":"Đã phải... thì thà...; nếu định... thì chi bằng...","explanation":"Vế trước là điều người nói không ưng, vế sau là lựa chọn mà người nói cho là hơn, dù có khi cũng chẳng phải lý tưởng. Vế sau rất hay có 차라리, 아예 và kết bằng 낫다, -겠다, -는 게 좋다, -(으)세요. Khi đi với 어차피 hoặc 이왕, mẫu này mang nghĩa “đằng nào cũng làm thì...” và nêu cách làm tốt hơn (어차피 할 바에야 제대로 하자). Chỉ dùng với động từ, không gắn -았/었- phía trước. Có dạng tương đương là -(으)ㄹ 바에는. Chú ý 바 là danh từ phụ thuộc nên viết tách.","rules":[
@@ -30,9 +30,9 @@
     "Viết liền: ❌ 포기할바에야 → ✅ 포기할 바에야.",
     "Đặt điều mình thích ở vế trước: ❌ 좋은 후보를 뽑을 바에야 투표하겠다. → ✅ 아무나 뽑을 바에야 후보를 더 알아보겠다."
    ],"examples":[
-    {"ko":"지키지 못할 바에야 처음부터 약속하지 않는 게 낫다.","vi":"Đã không giữ được thì thà ngay từ đầu đừng hứa còn hơn."},
-    {"ko":"남의 말만 듣고 투표할 바에야 차라리 공약을 직접 읽어 보세요.","vi":"Thay vì bỏ phiếu theo lời người khác thì thà tự đọc các cam kết tranh cử."},
-    {"ko":"어차피 토론할 바에야 제대로 준비해서 하자.","vi":"Đằng nào cũng phải tranh luận thì hãy chuẩn bị cho đàng hoàng."}
+    {"ko":"지키지 못[할 바에야] 처음부터 약속하지 않는 게 낫다.","vi":"Đã không giữ được thì thà ngay từ đầu đừng hứa còn hơn."},
+    {"ko":"남의 말만 듣고 투표[할 바에야] 차라리 공약을 직접 읽어 보세요.","vi":"Thay vì bỏ phiếu theo lời người khác thì thà tự đọc các cam kết tranh cử."},
+    {"ko":"어차피 토론[할 바에야] 제대로 준비해서 하자.","vi":"Đằng nào cũng phải tranh luận thì hãy chuẩn bị cho đàng hoàng."}
    ]},
   {"pattern":"V/A-(으)ㄴ/는 만큼","meaning":"Bằng với mức...; vì... nên (tương xứng)","explanation":"Mẫu này đã học ở Cao cấp 5; ở đây ta phân biệt rõ hai nghĩa. Nghĩa thứ nhất là mức độ: vế sau tỉ lệ với vế trước (노력한 만큼 얻는다). Nghĩa thứ hai là căn cứ: vì vế trước là sự thật quan trọng nên vế sau phải tương xứng với nó (중요한 선거인 만큼 신중해야 한다). Ở nghĩa căn cứ, câu mang giọng trang trọng, hay gặp trong diễn văn, xã luận; vế sau có thể là nhận định, nghĩa vụ, lời kêu gọi hoặc mệnh lệnh lịch sự. Không dùng nghĩa căn cứ cho lý do vụn vặt hằng ngày, lúc đó dùng -아/어서 hoặc -(으)니까.","rules":[
     {"condition":"Động từ, hiện tại / quá khứ","form":"V + 는 만큼 / V + (으)ㄴ 만큼","sample":"기대하다 → 기대하는 만큼, 노력하다 → 노력한 만큼"},
@@ -42,9 +42,9 @@
     "Dùng cho lý do vụn vặt: ❌ 배가 고픈 만큼 밥을 먹었다. → ✅ 배가 고파서 밥을 먹었다.",
     "Dùng sai định ngữ của tính từ: ❌ 책임이 크는 만큼 신중해야 한다. → ✅ 책임이 큰 만큼 신중해야 한다."
    ],"examples":[
-    {"ko":"국민의 대표인 만큼 말 한마디에도 책임을 져야 한다.","vi":"Vì là đại diện của nhân dân nên phải chịu trách nhiệm dù chỉ một lời nói."},
-    {"ko":"유권자가 관심을 가지는 만큼 정치는 나아진다.","vi":"Cử tri quan tâm bao nhiêu thì chính trị tốt lên bấy nhiêu."},
-    {"ko":"의견 차이가 큰 만큼 충분한 토론이 필요합니다.","vi":"Vì khác biệt ý kiến lớn nên cần thảo luận đầy đủ."}
+    {"ko":"국민의 대표[인 만큼] 말 한마디에도 책임을 져야 한다.","vi":"Vì là đại diện của nhân dân nên phải chịu trách nhiệm dù chỉ một lời nói."},
+    {"ko":"유권자가 관심을 가지[는 만큼] 정치는 나아진다.","vi":"Cử tri quan tâm bao nhiêu thì chính trị tốt lên bấy nhiêu."},
+    {"ko":"의견 차이가 [큰 만큼] 충분한 토론이 필요합니다.","vi":"Vì khác biệt ý kiến lớn nên cần thảo luận đầy đủ."}
    ]},
   {"pattern":"V-고 들다","meaning":"Cứ nhất quyết..., sấn tới mà...","explanation":"Diễn tả việc ai đó làm một hành động một cách dữ dội, dai dẳng, có ý lấn tới. Chỉ kết hợp với một số ít động từ, phần lớn chỉ sự chất vấn, cãi cọ, gây sự: 따지다, 캐다, 우기다, 덤비다. Sắc thái thường tiêu cực: người nói thấy khó chịu hoặc cho là quá đáng, vì thế hiếm khi dùng cho chính mình. Thường gặp dưới dạng -고 들면 hoặc -고 들어서. Riêng 파고들다 đã thành một từ, viết liền, và có thể mang nghĩa tốt là đào sâu tìm hiểu (문제를 깊이 파고들다).","rules":[
     {"condition":"Động từ chỉ sự chất vấn, gây sự","form":"V + 고 들다","sample":"따지다 → 따지고 들다, 캐다 → 캐고 들다, 우기다 → 우기고 들다"},
@@ -54,9 +54,9 @@
     "Dùng với hành động bình thường: ❌ 학생이 조용히 책을 읽고 들었다. → ✅ 학생이 조용히 책을 읽고 있었다.",
     "Nhầm với -고 있다: ❌ 지금 투표하고 들어요. → ✅ 지금 투표하고 있어요."
    ],"examples":[
-    {"ko":"야당 의원은 장관의 말을 사사건건 따지고 들었다.","vi":"Nghị sĩ đảng đối lập cứ bắt bẻ lời bộ trưởng trong mọi chuyện."},
-    {"ko":"기자가 지난 일까지 캐고 들자 후보자는 당황했다.","vi":"Khi phóng viên cứ moi cả chuyện cũ, ứng cử viên đã lúng túng."},
-    {"ko":"자기 말만 옳다고 우기고 들면 토론이 되지 않는다.","vi":"Cứ khăng khăng chỉ mình mình đúng thì không thể tranh luận được."}
+    {"ko":"야당 의원은 장관의 말을 사사건건 따지[고 들었다].","vi":"Nghị sĩ đảng đối lập cứ bắt bẻ lời bộ trưởng trong mọi chuyện."},
+    {"ko":"기자가 지난 일까지 캐[고 들자] 후보자는 당황했다.","vi":"Khi phóng viên cứ moi cả chuyện cũ, ứng cử viên đã lúng túng."},
+    {"ko":"자기 말만 옳다고 우기[고 들면] 토론이 되지 않는다.","vi":"Cứ khăng khăng chỉ mình mình đúng thì không thể tranh luận được."}
    ]},
   {"pattern":"V/A-(ㄴ/는)다마는","meaning":"... thì đúng là... đấy, nhưng mà...","explanation":"Người nói thừa nhận vế trước rồi lập tức nêu điều trái ngược hoặc dè dặt ở vế sau. Cấu tạo là đuôi câu -(ㄴ/는)다 cộng với trợ từ 마는, nên đây là lối nói của người trên với người dưới, giữa người thân thiết, khi nói một mình hoặc trong văn viết. Trong tình huống lịch sự, dùng -ㅂ니다마는/습니다마는, hay gặp dạng rút gọn -ㅂ니다만 (미안합니다만). Vế trước được chia thì tự do: -았/었다마는, -겠다마는. So với -지만, mẫu này có cảm giác ngắt câu, nhấn vào sự thừa nhận trước khi chuyển ý.","rules":[
     {"condition":"Động từ, hiện tại","form":"không patchim / ㄹ: V + ㄴ다마는; có patchim: V + 는다마는","sample":"알다 → 안다마는, 가다 → 간다마는, 믿다 → 믿는다마는"},
@@ -66,9 +66,9 @@
     "Dùng với người trên: ❌ 선생님, 죄송하다마는 먼저 가겠습니다. → ✅ 선생님, 죄송합니다만 먼저 가겠습니다.",
     "Động từ thiếu ㄴ/는: ❌ 네 마음은 알다마는 → ✅ 네 마음은 안다마는."
    ],"examples":[
-    {"ko":"도와주겠다는 말은 고맙다마는 이건 내가 해야 할 일이다.","vi":"Cháu bảo giúp thì ông cảm ơn, nhưng đây là việc ông phải làm."},
-    {"ko":"네 뜻은 잘 알겠다마는 조금 더 생각해 보자.","vi":"Ý con thì bố hiểu rồi, nhưng mình cứ nghĩ thêm chút nữa đi."},
-    {"ko":"공약은 훌륭하다마는 실제로 지킬 수 있을지 모르겠다.","vi":"Cam kết thì hay thật đấy, nhưng không biết có giữ được không."}
+    {"ko":"도와주겠다는 말은 고맙[다마는] 이건 내가 해야 할 일이다.","vi":"Cháu bảo giúp thì ông cảm ơn, nhưng đây là việc ông phải làm."},
+    {"ko":"네 뜻은 잘 알[겠다마는] 조금 더 생각해 보자.","vi":"Ý con thì bố hiểu rồi, nhưng mình cứ nghĩ thêm chút nữa đi."},
+    {"ko":"공약은 훌륭하[다마는] 실제로 지킬 수 있을지 모르겠다.","vi":"Cam kết thì hay thật đấy, nhưng không biết có giữ được không."}
    ]}
  ],
  "dialogue": {"title":"Lá phiếu đầu tiên","context":"Su-a lần đầu được đi bầu. Cô trò chuyện với ông nội, từng là cán bộ ủy ban bầu cử địa phương.","speakers":{"A":{"name":"Su-a","nameKo":"수아","gender":"female"},"B":{"name":"Ông nội","nameKo":"할아버지","gender":"male"}},"lines":[

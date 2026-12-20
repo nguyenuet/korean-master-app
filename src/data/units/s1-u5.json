@@ -1,21 +1,21 @@
 {
  "vocab": [
-  {"ko": "지금", "vi": "bây giờ", "roman": "jigeum", "note": "Không gắn 에.", "example": "지금 뭐 해요?", "exampleVi": "Bây giờ bạn làm gì?"},
-  {"ko": "시", "vi": "giờ (chỉ thời điểm)", "roman": "si", "note": "Đi với số thuần Hàn: 한 시, 두 시, 세 시…", "example": "지금 두 시예요.", "exampleVi": "Bây giờ là 2 giờ."},
-  {"ko": "분", "vi": "phút", "roman": "bun", "note": "Đi với số Hán Hàn: 오 분, 십 분 [십뿐].", "example": "세 시 십 분이에요.", "exampleVi": "3 giờ 10 phút."},
-  {"ko": "반", "vi": "rưỡi, một nửa", "roman": "ban", "note": "Gốc Hán: 半 (bán).", "example": "일곱 시 반에 밥을 먹어요.", "exampleVi": "Tôi ăn cơm lúc 7 giờ rưỡi."},
-  {"ko": "오전", "vi": "buổi sáng (trước 12 giờ trưa)", "roman": "ojeon", "note": "Đặt trước giờ: 오전 열 시.", "example": "오전 아홉 시에 수업이 있어요.", "exampleVi": "Tôi có giờ học lúc 9 giờ sáng."},
-  {"ko": "오후", "vi": "buổi chiều (sau 12 giờ trưa)", "roman": "ohu", "note": "Đặt trước giờ: 오후 세 시.", "example": "오후 세 시에 친구를 만나요.", "exampleVi": "Tôi gặp bạn lúc 3 giờ chiều."},
-  {"ko": "아침", "vi": "buổi sáng; bữa sáng", "roman": "achim", "note": "아침에 = vào buổi sáng; 아침을 먹다 = ăn sáng.", "example": "아침에 커피를 마셔요.", "exampleVi": "Buổi sáng tôi uống cà phê."},
-  {"ko": "점심", "vi": "buổi trưa; bữa trưa", "roman": "jeomsim", "example": "회사 식당에서 점심을 먹어요.", "exampleVi": "Tôi ăn trưa ở nhà ăn công ty."},
-  {"ko": "저녁", "vi": "buổi tối; bữa tối", "roman": "jeonyeok", "example": "저녁에 집에서 영화를 봐요.", "exampleVi": "Buổi tối tôi xem phim ở nhà."},
-  {"ko": "일어나다", "vi": "thức dậy", "roman": "ireonada", "note": "[이러나다] – 일어나다 → 일어나요.", "example": "저는 여섯 시에 일어나요.", "exampleVi": "Tôi thức dậy lúc 6 giờ."},
-  {"ko": "가다", "vi": "đi", "roman": "gada", "note": "가다 → 가요.", "example": "저는 학교에 가요.", "exampleVi": "Tôi đi đến trường."},
-  {"ko": "오다", "vi": "đến, tới", "roman": "oda", "note": "오다 → 와요.", "example": "친구가 집에 와요.", "exampleVi": "Bạn tôi đến nhà."},
-  {"ko": "시작하다", "vi": "bắt đầu", "roman": "sijakada", "note": "[시자카다] – ㄱ + ㅎ đọc thành ㅋ.", "example": "수업은 아홉 시에 시작해요.", "exampleVi": "Giờ học bắt đầu lúc 9 giờ."},
-  {"ko": "끝나다", "vi": "kết thúc, xong", "roman": "kkeunnada", "note": "[끈나다] – 끝나다 → 끝나요.", "example": "수업이 열두 시에 끝나요.", "exampleVi": "Giờ học kết thúc lúc 12 giờ."},
-  {"ko": "운동하다", "vi": "tập thể dục, chơi thể thao", "roman": "undonghada", "note": "운동하다 → 운동해요. Phủ định: 운동 안 해요.", "example": "저는 저녁에 운동해요.", "exampleVi": "Tôi tập thể dục vào buổi tối."},
-  {"ko": "쉬다", "vi": "nghỉ ngơi", "roman": "swida", "note": "쉬다 → 쉬어요 (không rút gọn).", "example": "일요일에 집에서 쉬어요.", "exampleVi": "Chủ nhật tôi nghỉ ở nhà."}
+  {"ko": "지금", "vi": "bây giờ", "roman": "jigeum", "note": "Không gắn 에.", "example": "[지금] 뭐 해요?", "exampleVi": "Bây giờ bạn làm gì?"},
+  {"ko": "시", "vi": "giờ (chỉ thời điểm)", "roman": "si", "note": "Đi với số thuần Hàn: 한 시, 두 시, 세 시…", "example": "지금 두 [시]예요.", "exampleVi": "Bây giờ là 2 giờ."},
+  {"ko": "분", "vi": "phút", "roman": "bun", "note": "Đi với số Hán Hàn: 오 분, 십 분 [십뿐].", "example": "세 시 십 [분]이에요.", "exampleVi": "3 giờ 10 phút."},
+  {"ko": "반", "vi": "rưỡi, một nửa", "roman": "ban", "note": "Gốc Hán: 半 (bán).", "example": "일곱 시 [반]에 밥을 먹어요.", "exampleVi": "Tôi ăn cơm lúc 7 giờ rưỡi."},
+  {"ko": "오전", "vi": "buổi sáng (trước 12 giờ trưa)", "roman": "ojeon", "note": "Đặt trước giờ: 오전 열 시.", "example": "[오전] 아홉 시에 수업이 있어요.", "exampleVi": "Tôi có giờ học lúc 9 giờ sáng."},
+  {"ko": "오후", "vi": "buổi chiều (sau 12 giờ trưa)", "roman": "ohu", "note": "Đặt trước giờ: 오후 세 시.", "example": "[오후] 세 시에 친구를 만나요.", "exampleVi": "Tôi gặp bạn lúc 3 giờ chiều."},
+  {"ko": "아침", "vi": "buổi sáng; bữa sáng", "roman": "achim", "note": "아침에 = vào buổi sáng; 아침을 먹다 = ăn sáng.", "example": "[아침]에 커피를 마셔요.", "exampleVi": "Buổi sáng tôi uống cà phê."},
+  {"ko": "점심", "vi": "buổi trưa; bữa trưa", "roman": "jeomsim", "example": "회사 식당에서 [점심]을 먹어요.", "exampleVi": "Tôi ăn trưa ở nhà ăn công ty."},
+  {"ko": "저녁", "vi": "buổi tối; bữa tối", "roman": "jeonyeok", "example": "[저녁]에 집에서 영화를 봐요.", "exampleVi": "Buổi tối tôi xem phim ở nhà."},
+  {"ko": "일어나다", "vi": "thức dậy", "roman": "ireonada", "note": "[이러나다] – 일어나다 → 일어나요.", "example": "저는 여섯 시에 [일어나요].", "exampleVi": "Tôi thức dậy lúc 6 giờ."},
+  {"ko": "가다", "vi": "đi", "roman": "gada", "note": "가다 → 가요.", "example": "저는 학교에 [가요].", "exampleVi": "Tôi đi đến trường."},
+  {"ko": "오다", "vi": "đến, tới", "roman": "oda", "note": "오다 → 와요.", "example": "친구가 집에 [와요].", "exampleVi": "Bạn tôi đến nhà."},
+  {"ko": "시작하다", "vi": "bắt đầu", "roman": "sijakada", "note": "[시자카다] – ㄱ + ㅎ đọc thành ㅋ.", "example": "수업은 아홉 시에 [시작해요].", "exampleVi": "Giờ học bắt đầu lúc 9 giờ."},
+  {"ko": "끝나다", "vi": "kết thúc, xong", "roman": "kkeunnada", "note": "[끈나다] – 끝나다 → 끝나요.", "example": "수업이 열두 시에 [끝나요].", "exampleVi": "Giờ học kết thúc lúc 12 giờ."},
+  {"ko": "운동하다", "vi": "tập thể dục, chơi thể thao", "roman": "undonghada", "note": "운동하다 → 운동해요. Phủ định: 운동 안 해요.", "example": "저는 저녁에 [운동해요].", "exampleVi": "Tôi tập thể dục vào buổi tối."},
+  {"ko": "쉬다", "vi": "nghỉ ngơi", "roman": "swida", "note": "쉬다 → 쉬어요 (không rút gọn).", "example": "일요일에 집에서 [쉬어요].", "exampleVi": "Chủ nhật tôi nghỉ ở nhà."}
  ],
  "grammar": [
   {
@@ -30,9 +30,9 @@
    ],
    "mistakes": ["❌ 삼 시 → ✅ 세 시 (giờ dùng số thuần Hàn).", "❌ 둘 시 → ✅ 두 시 (둘 đổi thành 두 trước 시).", "❌ 일곱 시에 반에 → ✅ 일곱 시 반에 (chỉ gắn 에 một lần ở cuối)."],
    "examples": [
-    {"ko": "지금 몇 시예요?", "vi": "Bây giờ là mấy giờ?"},
-    {"ko": "열 시 이십 분이에요.", "vi": "10 giờ 20 phút."},
-    {"ko": "저는 여섯 시 반에 일어나요.", "vi": "Tôi thức dậy lúc 6 giờ rưỡi."}
+    {"ko": "지금 [몇 시]예요?", "vi": "Bây giờ là mấy giờ?"},
+    {"ko": "[열 시 이십 분]이에요.", "vi": "10 giờ 20 phút."},
+    {"ko": "저는 [여섯 시 반]에 일어나요.", "vi": "Tôi thức dậy lúc 6 giờ rưỡi."}
    ]
   },
   {
@@ -47,9 +47,9 @@
    ],
    "mistakes": ["❌ 먹아요 → ✅ 먹어요 (nguyên âm ㅓ đi với 어요).", "❌ 가아요, 공부하아요 → ✅ 가요, 공부해요 (phải rút gọn).", "❌ 의사이에요 → ✅ 의사예요 (의사 không có patchim)."],
    "examples": [
-    {"ko": "저는 도서관에서 책을 읽어요.", "vi": "Tôi đọc sách ở thư viện."},
-    {"ko": "오늘은 토요일이에요.", "vi": "Hôm nay là thứ Bảy."},
-    {"ko": "민수 씨는 지금 뭐 해요?", "vi": "Bây giờ Minsu làm gì?"}
+    {"ko": "저는 도서관에서 책을 읽[어요].", "vi": "Tôi đọc sách ở thư viện."},
+    {"ko": "오늘은 토요일[이에요].", "vi": "Hôm nay là thứ Bảy."},
+    {"ko": "민수 씨는 지금 뭐 [해요]?", "vi": "Bây giờ Minsu làm gì?"}
    ]
   },
   {
@@ -63,9 +63,9 @@
    ],
    "mistakes": ["❌ 학교에서 가요 (muốn nói “đi đến trường”) → ✅ 학교에 가요 (điểm đến dùng 에).", "❌ 저는 가요 학교에 → ✅ 저는 학교에 가요 (động từ đứng cuối câu).", "Đang ở nhà và nói bạn sẽ đến nhà mình: ❌ 친구가 집에 가요 → ✅ 친구가 집에 와요 (về phía người nói)."],
    "examples": [
-    {"ko": "지금 어디에 가요?", "vi": "Bây giờ bạn đi đâu?"},
-    {"ko": "저는 여덟 시에 회사에 가요.", "vi": "Tôi đi làm lúc 8 giờ."},
-    {"ko": "내일 친구가 베트남에 와요.", "vi": "Ngày mai bạn tôi đến Việt Nam."}
+    {"ko": "지금 어디[에 가요]?", "vi": "Bây giờ bạn đi đâu?"},
+    {"ko": "저는 여덟 시에 회사[에 가요].", "vi": "Tôi đi làm lúc 8 giờ."},
+    {"ko": "내일 친구가 베트남[에 와요].", "vi": "Ngày mai bạn tôi đến Việt Nam."}
    ]
   },
   {
@@ -79,9 +79,9 @@
    ],
    "mistakes": ["❌ 안 공부해요 → ✅ 공부 안 해요 (안 chen giữa 공부 và 하다).", "❌ 수업이 안 있어요 → ✅ 수업이 없어요 (있다 có từ phủ định riêng).", "❌ 먹어요 안 → ✅ 안 먹어요 (안 đứng trước động từ)."],
    "examples": [
-    {"ko": "저는 아침을 안 먹어요.", "vi": "Tôi không ăn sáng."},
-    {"ko": "오늘 회사에 안 가요.", "vi": "Hôm nay tôi không đi làm."},
-    {"ko": "일요일에 일 안 해요.", "vi": "Chủ nhật tôi không làm việc."}
+    {"ko": "저는 아침을 [안] 먹어요.", "vi": "Tôi không ăn sáng."},
+    {"ko": "오늘 회사에 [안] 가요.", "vi": "Hôm nay tôi không đi làm."},
+    {"ko": "일요일에 일 [안] 해요.", "vi": "Chủ nhật tôi không làm việc."}
    ]
   }
  ],

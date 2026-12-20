@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "감정", "vi": "tình cảm, cảm xúc", "roman": "gamjeong", "note": "Hanja 感情 = cảm tình. 감정이 풍부하다: giàu cảm xúc.", "example": "그 배우는 슬픈 감정을 잘 보여 줘요.", "exampleVi": "Diễn viên đó thể hiện rất tốt cảm xúc buồn."},
-  {"ko": "표현하다", "vi": "biểu hiện, bày tỏ", "roman": "pyohyeonhada", "note": "Hanja 表現 = biểu hiện.", "example": "우리 아버지는 마음을 잘 표현하지 않으세요.", "exampleVi": "Bố tôi ít khi bày tỏ tình cảm."},
-  {"ko": "추억", "vi": "kỷ niệm, ký ức đẹp", "roman": "chueok", "note": "추억 là kỷ niệm có cảm xúc, 기억 là trí nhớ, ký ức nói chung.", "example": "친구들과 좋은 추억을 많이 만들었어요.", "exampleVi": "Tôi đã có nhiều kỷ niệm đẹp với bạn bè."},
-  {"ko": "첫사랑", "vi": "mối tình đầu", "roman": "cheotsarang", "note": "[첟싸랑]", "example": "길에서 첫사랑을 우연히 만났어요.", "exampleVi": "Tôi tình cờ gặp lại mối tình đầu trên đường."},
-  {"ko": "설레다", "vi": "xốn xang, rung động, háo hức", "roman": "seolleda", "note": "Danh từ: 설렘. Viết 설레다, không viết 설레이다.", "example": "내일 여행을 가서 마음이 설레요.", "exampleVi": "Mai được đi du lịch nên lòng tôi háo hức."},
-  {"ko": "감동하다", "vi": "cảm động, xúc động", "roman": "gamdonghada", "note": "Hanja 感動 = cảm động. Đi với 에: N에 감동하다. 감동을 받다 cũng rất hay dùng.", "example": "친구의 편지에 감동했어요.", "exampleVi": "Tôi cảm động vì bức thư của bạn."},
-  {"ko": "신나다", "vi": "hào hứng, phấn khích", "roman": "sinnada", "note": "Quá khứ 신났어요; định ngữ 신나는 음악 (nhạc sôi động).", "example": "아이들은 방학이 시작되어서 신났어요.", "exampleVi": "Bọn trẻ hào hứng vì kỳ nghỉ đã bắt đầu."},
-  {"ko": "부럽다", "vi": "ghen tị (ước được như thế)", "roman": "bureopda", "note": "[부럽따]. Bất quy tắc ㅂ: 부러워요. N이/가 부럽다.", "example": "한국어를 잘하는 친구가 부러워요.", "exampleVi": "Tôi ghen tị với người bạn giỏi tiếng Hàn."},
-  {"ko": "질투하다", "vi": "ghen, ghen ghét", "roman": "jiltuhada", "note": "Hanja 嫉妬 = tật đố. Mạnh và tiêu cực hơn 부러워하다.", "example": "제 동생은 저만 칭찬을 받으면 질투해요.", "exampleVi": "Cứ mình tôi được khen là em tôi ghen."},
-  {"ko": "부끄럽다", "vi": "xấu hổ, ngượng", "roman": "bukkeureopda", "note": "[부끄럽따]. Bất quy tắc ㅂ: 부끄러워요.", "example": "사람들 앞에서 노래하는 게 부끄러워요.", "exampleVi": "Tôi ngượng khi hát trước mọi người."},
-  {"ko": "서운하다", "vi": "tủi, chạnh lòng, buồn vì bị hụt hẫng", "roman": "seounhada", "note": "Dùng khi người thân, bạn bè không như mình mong đợi.", "example": "친구가 제 생일을 잊어버려서 서운했어요.", "exampleVi": "Bạn quên sinh nhật tôi nên tôi thấy tủi."},
-  {"ko": "속상하다", "vi": "buồn bực, xót xa trong lòng", "roman": "soksanghada", "note": "[속쌍하다]", "example": "새 휴대폰을 잃어버려서 속상해요.", "exampleVi": "Tôi làm mất điện thoại mới nên buồn bực lắm."},
-  {"ko": "억울하다", "vi": "oan ức, ấm ức", "roman": "eogulhada", "note": "[어굴하다]", "example": "제가 안 했는데 혼나서 억울했어요.", "exampleVi": "Tôi không làm mà bị mắng nên thấy oan ức."},
-  {"ko": "실망하다", "vi": "thất vọng", "roman": "silmanghada", "note": "Hanja 失望 = thất vọng. Đi với 에/에게.", "example": "영화가 재미없어서 실망했어요.", "exampleVi": "Phim dở nên tôi thất vọng."},
-  {"ko": "낯설다", "vi": "lạ, lạ lẫm", "roman": "natseolda", "note": "[낟썰다]. Lược bỏ ㄹ: 낯선 사람 (người lạ).", "example": "처음에는 한국 생활이 낯설었어요.", "exampleVi": "Lúc đầu tôi thấy cuộc sống ở Hàn Quốc lạ lẫm."},
-  {"ko": "소중하다", "vi": "quý giá, trân quý", "roman": "sojunghada", "example": "가족은 저에게 가장 소중해요.", "exampleVi": "Gia đình là điều quý giá nhất với tôi."},
-  {"ko": "눈물이 나다", "vi": "chảy nước mắt, rơi nước mắt", "roman": "nunmuri nada", "note": "[눈무리 나다]", "example": "영화가 너무 슬퍼서 눈물이 났어요.", "exampleVi": "Phim buồn quá nên tôi rơi nước mắt."},
-  {"ko": "기억나다", "vi": "nhớ ra, còn nhớ", "roman": "gieongnada", "note": "[기엉나다]. N이/가 기억나다; N을/를 기억하다 = ghi nhớ.", "example": "그 친구의 이름이 기억나지 않아요.", "exampleVi": "Tôi không nhớ ra tên người bạn đó."}
+  {"ko": "감정", "vi": "tình cảm, cảm xúc", "roman": "gamjeong", "note": "Hanja 感情 = cảm tình. 감정이 풍부하다: giàu cảm xúc.", "example": "그 배우는 슬픈 [감정]을 잘 보여 줘요.", "exampleVi": "Diễn viên đó thể hiện rất tốt cảm xúc buồn."},
+  {"ko": "표현하다", "vi": "biểu hiện, bày tỏ", "roman": "pyohyeonhada", "note": "Hanja 表現 = biểu hiện.", "example": "우리 아버지는 마음을 잘 [표현하지] 않으세요.", "exampleVi": "Bố tôi ít khi bày tỏ tình cảm."},
+  {"ko": "추억", "vi": "kỷ niệm, ký ức đẹp", "roman": "chueok", "note": "추억 là kỷ niệm có cảm xúc, 기억 là trí nhớ, ký ức nói chung.", "example": "친구들과 좋은 [추억]을 많이 만들었어요.", "exampleVi": "Tôi đã có nhiều kỷ niệm đẹp với bạn bè."},
+  {"ko": "첫사랑", "vi": "mối tình đầu", "roman": "cheotsarang", "note": "[첟싸랑]", "example": "길에서 [첫사랑]을 우연히 만났어요.", "exampleVi": "Tôi tình cờ gặp lại mối tình đầu trên đường."},
+  {"ko": "설레다", "vi": "xốn xang, rung động, háo hức", "roman": "seolleda", "note": "Danh từ: 설렘. Viết 설레다, không viết 설레이다.", "example": "내일 여행을 가서 마음이 [설레요].", "exampleVi": "Mai được đi du lịch nên lòng tôi háo hức."},
+  {"ko": "감동하다", "vi": "cảm động, xúc động", "roman": "gamdonghada", "note": "Hanja 感動 = cảm động. Đi với 에: N에 감동하다. 감동을 받다 cũng rất hay dùng.", "example": "친구의 편지에 [감동했어요].", "exampleVi": "Tôi cảm động vì bức thư của bạn."},
+  {"ko": "신나다", "vi": "hào hứng, phấn khích", "roman": "sinnada", "note": "Quá khứ 신났어요; định ngữ 신나는 음악 (nhạc sôi động).", "example": "아이들은 방학이 시작되어서 [신났어요].", "exampleVi": "Bọn trẻ hào hứng vì kỳ nghỉ đã bắt đầu."},
+  {"ko": "부럽다", "vi": "ghen tị (ước được như thế)", "roman": "bureopda", "note": "[부럽따]. Bất quy tắc ㅂ: 부러워요. N이/가 부럽다.", "example": "한국어를 잘하는 친구가 [부러워요].", "exampleVi": "Tôi ghen tị với người bạn giỏi tiếng Hàn."},
+  {"ko": "질투하다", "vi": "ghen, ghen ghét", "roman": "jiltuhada", "note": "Hanja 嫉妬 = tật đố. Mạnh và tiêu cực hơn 부러워하다.", "example": "제 동생은 저만 칭찬을 받으면 [질투해요].", "exampleVi": "Cứ mình tôi được khen là em tôi ghen."},
+  {"ko": "부끄럽다", "vi": "xấu hổ, ngượng", "roman": "bukkeureopda", "note": "[부끄럽따]. Bất quy tắc ㅂ: 부끄러워요.", "example": "사람들 앞에서 노래하는 게 [부끄러워요].", "exampleVi": "Tôi ngượng khi hát trước mọi người."},
+  {"ko": "서운하다", "vi": "tủi, chạnh lòng, buồn vì bị hụt hẫng", "roman": "seounhada", "note": "Dùng khi người thân, bạn bè không như mình mong đợi.", "example": "친구가 제 생일을 잊어버려서 [서운했어요].", "exampleVi": "Bạn quên sinh nhật tôi nên tôi thấy tủi."},
+  {"ko": "속상하다", "vi": "buồn bực, xót xa trong lòng", "roman": "soksanghada", "note": "[속쌍하다]", "example": "새 휴대폰을 잃어버려서 [속상해요].", "exampleVi": "Tôi làm mất điện thoại mới nên buồn bực lắm."},
+  {"ko": "억울하다", "vi": "oan ức, ấm ức", "roman": "eogulhada", "note": "[어굴하다]", "example": "제가 안 했는데 혼나서 [억울했어요].", "exampleVi": "Tôi không làm mà bị mắng nên thấy oan ức."},
+  {"ko": "실망하다", "vi": "thất vọng", "roman": "silmanghada", "note": "Hanja 失望 = thất vọng. Đi với 에/에게.", "example": "영화가 재미없어서 [실망했어요].", "exampleVi": "Phim dở nên tôi thất vọng."},
+  {"ko": "낯설다", "vi": "lạ, lạ lẫm", "roman": "natseolda", "note": "[낟썰다]. Lược bỏ ㄹ: 낯선 사람 (người lạ).", "example": "처음에는 한국 생활이 [낯설었어요].", "exampleVi": "Lúc đầu tôi thấy cuộc sống ở Hàn Quốc lạ lẫm."},
+  {"ko": "소중하다", "vi": "quý giá, trân quý", "roman": "sojunghada", "example": "가족은 저에게 가장 [소중해요].", "exampleVi": "Gia đình là điều quý giá nhất với tôi."},
+  {"ko": "눈물이 나다", "vi": "chảy nước mắt, rơi nước mắt", "roman": "nunmuri nada", "note": "[눈무리 나다]", "example": "영화가 너무 슬퍼서 [눈물이 났어요].", "exampleVi": "Phim buồn quá nên tôi rơi nước mắt."},
+  {"ko": "기억나다", "vi": "nhớ ra, còn nhớ", "roman": "gieongnada", "note": "[기엉나다]. N이/가 기억나다; N을/를 기억하다 = ghi nhớ.", "example": "그 친구의 이름이 [기억나지] 않아요.", "exampleVi": "Tôi không nhớ ra tên người bạn đó."}
  ],
  "grammar": [
   {
@@ -35,9 +35,9 @@
     "Dùng cho việc đang tiếp diễn: ❌ 저는 지금도 서울에 살았었어요 → ✅ 저는 지금도 서울에 살고 있어요."
    ],
    "examples": [
-    {"ko": "저는 예전에 부산에 살았었어요.", "vi": "Trước đây tôi từng sống ở Busan."},
-    {"ko": "어릴 때는 그 친구와 아주 친했었어요.", "vi": "Hồi nhỏ tôi từng rất thân với người bạn đó."},
-    {"ko": "작년에 제주도에 갔었는데 정말 좋았어요.", "vi": "Năm ngoái tôi có đi đảo Jeju, tuyệt lắm."}
+    {"ko": "저는 예전에 부산에 살[았었어요].", "vi": "Trước đây tôi từng sống ở Busan."},
+    {"ko": "어릴 때는 그 친구와 아주 친[했었어요].", "vi": "Hồi nhỏ tôi từng rất thân với người bạn đó."},
+    {"ko": "작년에 제주도에 [갔었]는데 정말 좋았어요.", "vi": "Năm ngoái tôi có đi đảo Jeju, tuyệt lắm."}
    ]
   },
   {
@@ -54,9 +54,9 @@
     "Dùng cho việc chỉ xảy ra một lần: ❌ 제가 2년 전에 졸업하던 학교 → ✅ 제가 2년 전에 졸업한 학교. Tốt nghiệp là việc xong hẳn một lần."
    ],
    "examples": [
-    {"ko": "여기가 제가 어릴 때 살던 집이에요.", "vi": "Đây là ngôi nhà tôi từng sống hồi nhỏ."},
-    {"ko": "이건 할머니가 자주 부르시던 노래예요.", "vi": "Đây là bài hát bà tôi hay hát."},
-    {"ko": "제가 아까 마시던 커피가 어디 있어요?", "vi": "Cốc cà phê tôi đang uống dở lúc nãy đâu rồi?"}
+    {"ko": "여기가 제가 어릴 때 살[던] 집이에요.", "vi": "Đây là ngôi nhà tôi từng sống hồi nhỏ."},
+    {"ko": "이건 할머니가 자주 부르시[던] 노래예요.", "vi": "Đây là bài hát bà tôi hay hát."},
+    {"ko": "제가 아까 마시[던] 커피가 어디 있어요?", "vi": "Cốc cà phê tôi đang uống dở lúc nãy đâu rồi?"}
    ]
   },
   {
@@ -74,9 +74,9 @@
     "Dùng cho việc đang làm dở: ❌ 이거 제가 지금 마셨던 커피예요. 버리지 마세요 → ✅ 이거 제가 마시던 커피예요. 버리지 마세요. Chưa uống xong thì dùng -던."
    ],
    "examples": [
-    {"ko": "지난번에 같이 먹었던 떡볶이가 또 먹고 싶어요.", "vi": "Tôi lại muốn ăn món tteokbokki chúng ta cùng ăn lần trước."},
-    {"ko": "작았던 아이가 벌써 대학생이 되었어요.", "vi": "Đứa bé nhỏ xíu ngày nào giờ đã là sinh viên đại học."},
-    {"ko": "힘들었던 일도 지금은 소중한 추억이에요.", "vi": "Cả những chuyện từng vất vả giờ cũng là kỷ niệm quý giá."}
+    {"ko": "지난번에 같이 먹[었던] 떡볶이가 또 먹고 싶어요.", "vi": "Tôi lại muốn ăn món tteokbokki chúng ta cùng ăn lần trước."},
+    {"ko": "작[았던] 아이가 벌써 대학생이 되었어요.", "vi": "Đứa bé nhỏ xíu ngày nào giờ đã là sinh viên đại học."},
+    {"ko": "힘들[었던] 일도 지금은 소중한 추억이에요.", "vi": "Cả những chuyện từng vất vả giờ cũng là kỷ niệm quý giá."}
    ]
   },
   {
@@ -95,9 +95,9 @@
     "Nói mong muốn của người khác: ❌ 친구가 집에 가고 싶어요 → ✅ 친구가 집에 가고 싶어 해요."
    ],
    "examples": [
-    {"ko": "제 동생은 큰 개를 무서워해요.", "vi": "Em tôi sợ chó to."},
-    {"ko": "민지 씨가 시험에 떨어져서 많이 속상해해요.", "vi": "Minji thi trượt nên buồn lắm."},
-    {"ko": "부끄러워하지 말고 크게 말해 보세요.", "vi": "Đừng ngượng, bạn hãy nói to lên xem."}
+    {"ko": "제 동생은 큰 개를 무서[워해요].", "vi": "Em tôi sợ chó to."},
+    {"ko": "민지 씨가 시험에 떨어져서 많이 속상[해해요].", "vi": "Minji thi trượt nên buồn lắm."},
+    {"ko": "부끄러[워하지] 말고 크게 말해 보세요.", "vi": "Đừng ngượng, bạn hãy nói to lên xem."}
    ]
   }
  ],

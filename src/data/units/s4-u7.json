@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "명절", "vi": "ngày lễ tết cổ truyền", "roman": "myeongjeol", "note": "Hanja 名節 = danh tiết.", "example": "설날과 추석은 한국의 큰 명절이에요.", "exampleVi": "Seollal và Chuseok là hai ngày lễ lớn của Hàn Quốc."},
-  {"ko": "음력", "vi": "âm lịch", "roman": "eumnyeok", "note": "[음녁]. Trái nghĩa: 양력 (dương lịch).", "example": "추석은 음력 8월 15일이에요.", "exampleVi": "Chuseok là ngày 15 tháng 8 âm lịch."},
-  {"ko": "온 가족", "vi": "cả gia đình", "roman": "on gajok", "note": "온 = cả, toàn bộ; viết cách với danh từ.", "example": "온 가족이 모여서 저녁을 먹었어요.", "exampleVi": "Cả gia đình quây quần ăn tối."},
-  {"ko": "조상", "vi": "tổ tiên", "roman": "josang", "note": "Hanja 祖上 = tổ thượng.", "example": "명절에는 조상들께 감사하는 마음을 전해요.", "exampleVi": "Ngày lễ, người ta bày tỏ lòng biết ơn tổ tiên."},
-  {"ko": "차례를 지내다", "vi": "làm lễ cúng tổ tiên ngày Tết, Chuseok", "roman": "charyereul jinaeda", "note": "차례 ở đây là lễ cúng buổi sáng ngày lễ, khác với 차례 “lượt, thứ tự”.", "example": "설날 아침에 온 가족이 모여서 차례를 지내요.", "exampleVi": "Sáng mùng một Tết, cả nhà họp mặt làm lễ cúng tổ tiên."},
-  {"ko": "성묘", "vi": "tảo mộ, viếng mộ", "roman": "seongmyo", "note": "성묘를 가다 / 성묘하다.", "example": "추석에 친척들과 성묘를 갔어요.", "exampleVi": "Dịp Chuseok tôi đi tảo mộ cùng họ hàng."},
-  {"ko": "세배하다", "vi": "lạy chào mừng năm mới (người lớn tuổi)", "roman": "sebaehada", "note": "세배 = cái lạy đầu năm. 세배를 드리다 là cách nói kính trọng.", "example": "설날 아침에 할아버지께 세배했어요.", "exampleVi": "Sáng mùng một Tết tôi đã lạy chào ông nhân dịp năm mới."},
-  {"ko": "세뱃돈", "vi": "tiền mừng tuổi, lì xì", "roman": "sebaetdon", "note": "[세배똔]", "example": "아이들은 세뱃돈을 받고 좋아했어요.", "exampleVi": "Bọn trẻ nhận tiền mừng tuổi rất thích thú."},
-  {"ko": "덕담", "vi": "lời chúc tốt lành", "roman": "deokdam", "note": "[덕땀]. Hanja 德談 = đức đàm.", "example": "세배를 하면 어른들이 덕담을 해 주세요.", "exampleVi": "Khi lạy chào năm mới, người lớn sẽ nói lời chúc tốt lành."},
-  {"ko": "떡국", "vi": "canh bánh gạo (món ngày Tết)", "roman": "tteokguk", "note": "[떡꾹]", "example": "한국 사람들은 설날에 떡국을 먹어요.", "exampleVi": "Người Hàn Quốc ăn canh bánh gạo vào ngày Tết."},
-  {"ko": "송편", "vi": "bánh gạo hình trăng khuyết (món ngày Chuseok)", "roman": "songpyeon", "example": "추석 전날에 가족과 송편을 만들었어요.", "exampleVi": "Hôm trước Chuseok tôi đã làm bánh songpyeon cùng gia đình."},
-  {"ko": "보름달", "vi": "trăng rằm", "roman": "boreumdal", "note": "[보름딸]", "example": "오늘은 보름달이 정말 밝네요.", "exampleVi": "Hôm nay trăng rằm sáng thật."},
-  {"ko": "소원을 빌다", "vi": "cầu nguyện, ước điều gì", "roman": "sowoneul bilda", "note": "[소워늘 빌다]. Lược bỏ ㄹ: 비는, 빕니다.", "example": "보름달을 보면서 소원을 빌었어요.", "exampleVi": "Tôi vừa ngắm trăng rằm vừa ước."},
-  {"ko": "맞이하다", "vi": "đón, chào đón", "roman": "majihada", "note": "[마지하다]. 새해를 맞이하다: đón năm mới.", "example": "새해를 맞이해서 집을 깨끗이 청소했어요.", "exampleVi": "Đón năm mới, tôi đã dọn nhà sạch sẽ."},
-  {"ko": "귀성길", "vi": "đường về quê dịp lễ", "roman": "gwiseonggil", "note": "[귀성낄]", "example": "추석 전날은 귀성길이 많이 막혀요.", "exampleVi": "Hôm trước Chuseok, đường về quê rất tắc."},
-  {"ko": "민속놀이", "vi": "trò chơi dân gian", "roman": "minsongnori", "note": "[민송노리]", "example": "공원에서 외국인들이 민속놀이를 해 봤어요.", "exampleVi": "Ở công viên, những người nước ngoài đã chơi thử trò chơi dân gian."},
-  {"ko": "풍성하다", "vi": "phong phú, dồi dào", "roman": "pungseonghada", "example": "추석에는 과일과 음식이 풍성해요.", "exampleVi": "Dịp Chuseok, hoa quả và đồ ăn rất dồi dào."},
-  {"ko": "간소하다", "vi": "đơn giản, giản tiện", "roman": "gansohada", "note": "Hay nói về nghi lễ, bữa ăn.", "example": "요즘은 차례를 간소하게 지내는 집이 많아요.", "exampleVi": "Dạo này nhiều nhà làm lễ cúng đơn giản."}
+  {"ko": "명절", "vi": "ngày lễ tết cổ truyền", "roman": "myeongjeol", "note": "Hanja 名節 = danh tiết.", "example": "설날과 추석은 한국의 큰 [명절]이에요.", "exampleVi": "Seollal và Chuseok là hai ngày lễ lớn của Hàn Quốc."},
+  {"ko": "음력", "vi": "âm lịch", "roman": "eumnyeok", "note": "[음녁]. Trái nghĩa: 양력 (dương lịch).", "example": "추석은 [음력] 8월 15일이에요.", "exampleVi": "Chuseok là ngày 15 tháng 8 âm lịch."},
+  {"ko": "온 가족", "vi": "cả gia đình", "roman": "on gajok", "note": "온 = cả, toàn bộ; viết cách với danh từ.", "example": "[온 가족]이 모여서 저녁을 먹었어요.", "exampleVi": "Cả gia đình quây quần ăn tối."},
+  {"ko": "조상", "vi": "tổ tiên", "roman": "josang", "note": "Hanja 祖上 = tổ thượng.", "example": "명절에는 [조상]들께 감사하는 마음을 전해요.", "exampleVi": "Ngày lễ, người ta bày tỏ lòng biết ơn tổ tiên."},
+  {"ko": "차례를 지내다", "vi": "làm lễ cúng tổ tiên ngày Tết, Chuseok", "roman": "charyereul jinaeda", "note": "차례 ở đây là lễ cúng buổi sáng ngày lễ, khác với 차례 “lượt, thứ tự”.", "example": "설날 아침에 온 가족이 모여서 [차례를 지내요].", "exampleVi": "Sáng mùng một Tết, cả nhà họp mặt làm lễ cúng tổ tiên."},
+  {"ko": "성묘", "vi": "tảo mộ, viếng mộ", "roman": "seongmyo", "note": "성묘를 가다 / 성묘하다.", "example": "추석에 친척들과 [성묘]를 갔어요.", "exampleVi": "Dịp Chuseok tôi đi tảo mộ cùng họ hàng."},
+  {"ko": "세배하다", "vi": "lạy chào mừng năm mới (người lớn tuổi)", "roman": "sebaehada", "note": "세배 = cái lạy đầu năm. 세배를 드리다 là cách nói kính trọng.", "example": "설날 아침에 할아버지께 [세배했어요].", "exampleVi": "Sáng mùng một Tết tôi đã lạy chào ông nhân dịp năm mới."},
+  {"ko": "세뱃돈", "vi": "tiền mừng tuổi, lì xì", "roman": "sebaetdon", "note": "[세배똔]", "example": "아이들은 [세뱃돈]을 받고 좋아했어요.", "exampleVi": "Bọn trẻ nhận tiền mừng tuổi rất thích thú."},
+  {"ko": "덕담", "vi": "lời chúc tốt lành", "roman": "deokdam", "note": "[덕땀]. Hanja 德談 = đức đàm.", "example": "세배를 하면 어른들이 [덕담]을 해 주세요.", "exampleVi": "Khi lạy chào năm mới, người lớn sẽ nói lời chúc tốt lành."},
+  {"ko": "떡국", "vi": "canh bánh gạo (món ngày Tết)", "roman": "tteokguk", "note": "[떡꾹]", "example": "한국 사람들은 설날에 [떡국]을 먹어요.", "exampleVi": "Người Hàn Quốc ăn canh bánh gạo vào ngày Tết."},
+  {"ko": "송편", "vi": "bánh gạo hình trăng khuyết (món ngày Chuseok)", "roman": "songpyeon", "example": "추석 전날에 가족과 [송편]을 만들었어요.", "exampleVi": "Hôm trước Chuseok tôi đã làm bánh songpyeon cùng gia đình."},
+  {"ko": "보름달", "vi": "trăng rằm", "roman": "boreumdal", "note": "[보름딸]", "example": "오늘은 [보름달]이 정말 밝네요.", "exampleVi": "Hôm nay trăng rằm sáng thật."},
+  {"ko": "소원을 빌다", "vi": "cầu nguyện, ước điều gì", "roman": "sowoneul bilda", "note": "[소워늘 빌다]. Lược bỏ ㄹ: 비는, 빕니다.", "example": "보름달을 보면서 [소원을 빌었어요].", "exampleVi": "Tôi vừa ngắm trăng rằm vừa ước."},
+  {"ko": "맞이하다", "vi": "đón, chào đón", "roman": "majihada", "note": "[마지하다]. 새해를 맞이하다: đón năm mới.", "example": "새해를 [맞이해서] 집을 깨끗이 청소했어요.", "exampleVi": "Đón năm mới, tôi đã dọn nhà sạch sẽ."},
+  {"ko": "귀성길", "vi": "đường về quê dịp lễ", "roman": "gwiseonggil", "note": "[귀성낄]", "example": "추석 전날은 [귀성길]이 많이 막혀요.", "exampleVi": "Hôm trước Chuseok, đường về quê rất tắc."},
+  {"ko": "민속놀이", "vi": "trò chơi dân gian", "roman": "minsongnori", "note": "[민송노리]", "example": "공원에서 외국인들이 [민속놀이]를 해 봤어요.", "exampleVi": "Ở công viên, những người nước ngoài đã chơi thử trò chơi dân gian."},
+  {"ko": "풍성하다", "vi": "phong phú, dồi dào", "roman": "pungseonghada", "example": "추석에는 과일과 음식이 [풍성해요].", "exampleVi": "Dịp Chuseok, hoa quả và đồ ăn rất dồi dào."},
+  {"ko": "간소하다", "vi": "đơn giản, giản tiện", "roman": "gansohada", "note": "Hay nói về nghi lễ, bữa ăn.", "example": "요즘은 차례를 [간소하게] 지내는 집이 많아요.", "exampleVi": "Dạo này nhiều nhà làm lễ cúng đơn giản."}
  ],
  "grammar": [
   {
@@ -36,9 +36,9 @@
     "❌ 얼마나 아주 추운지 몰라요. → ✅ 얼마나 추운지 몰라요. (Đã có 얼마나 thì không thêm 아주.)"
    ],
    "examples": [
-    {"ko": "명절에 길이 얼마나 막히는지 몰라요.", "vi": "Ngày lễ đường tắc không biết chừng nào."},
-    {"ko": "할머니가 만드신 송편이 얼마나 맛있는지 몰라요.", "vi": "Bánh songpyeon bà làm ngon ơi là ngon."},
-    {"ko": "오랜만에 가족을 만나서 얼마나 기뻤는지 몰라요.", "vi": "Lâu lắm mới gặp gia đình, tôi vui biết bao."}
+    {"ko": "명절에 길이 [얼마나] 막히[는지 몰라요].", "vi": "Ngày lễ đường tắc không biết chừng nào."},
+    {"ko": "할머니가 만드신 송편이 [얼마나] 맛있[는지 몰라요].", "vi": "Bánh songpyeon bà làm ngon ơi là ngon."},
+    {"ko": "오랜만에 가족을 만나서 [얼마나] 기[뻤는지 몰라요].", "vi": "Lâu lắm mới gặp gia đình, tôi vui biết bao."}
    ]
   },
   {
@@ -55,9 +55,9 @@
     "❌ 어렸을 때 키가 작곤 했어요. → ✅ 어렸을 때 키가 작았어요. (Trạng thái không dùng -곤 하다.)"
    ],
    "examples": [
-    {"ko": "어렸을 때 설날마다 동생과 밖에서 놀곤 했어요.", "vi": "Hồi nhỏ, cứ Tết đến là tôi thường chơi ngoài trời với em."},
-    {"ko": "고향이 그리울 때마다 이 노래를 듣곤 해요.", "vi": "Mỗi khi nhớ quê tôi lại hay nghe bài hát này."},
-    {"ko": "대학생 때는 친구들과 밤늦게까지 이야기하곤 했어요.", "vi": "Thời sinh viên tôi thường trò chuyện với bạn bè đến khuya."}
+    {"ko": "어렸을 때 설날마다 동생과 밖에서 놀[곤 했어요].", "vi": "Hồi nhỏ, cứ Tết đến là tôi thường chơi ngoài trời với em."},
+    {"ko": "고향이 그리울 때마다 이 노래를 듣[곤 해요].", "vi": "Mỗi khi nhớ quê tôi lại hay nghe bài hát này."},
+    {"ko": "대학생 때는 친구들과 밤늦게까지 이야기하[곤 했어요].", "vi": "Thời sinh viên tôi thường trò chuyện với bạn bè đến khuya."}
    ]
   },
   {
@@ -75,9 +75,9 @@
     "❌ 아침에다가 떡국을 먹었어요. → ✅ 아침에 떡국을 먹었어요. (Thời gian chỉ dùng 에.)"
    ],
    "examples": [
-    {"ko": "국에다가 소금을 조금 더 넣으세요.", "vi": "Hãy cho thêm chút muối vào canh."},
-    {"ko": "봉투에다가 이름을 써 주세요.", "vi": "Hãy viết tên lên phong bì."},
-    {"ko": "세뱃돈에다가 선물까지 받았어요.", "vi": "Tôi được tiền mừng tuổi, lại thêm cả quà nữa."}
+    {"ko": "국[에다가] 소금을 조금 더 넣으세요.", "vi": "Hãy cho thêm chút muối vào canh."},
+    {"ko": "봉투[에다가] 이름을 써 주세요.", "vi": "Hãy viết tên lên phong bì."},
+    {"ko": "세뱃돈[에다가] 선물[까지] 받았어요.", "vi": "Tôi được tiền mừng tuổi, lại thêm cả quà nữa."}
    ]
   }
  ],

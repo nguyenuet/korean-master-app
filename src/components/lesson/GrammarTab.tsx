@@ -1,6 +1,8 @@
 import { Check, X } from 'lucide-react';
 import type { GrammarPoint } from '../../types';
+import { Marked } from '../ui/Marked';
 import { SpeakButton } from '../ui/SpeakButton';
+import { plainText } from '../../lib/marks';
 
 export function GrammarTab({ grammar, unitId }: { grammar: GrammarPoint[]; unitId: string }) {
   const anchor = (i: number) => `${unitId}-g-${i}`;
@@ -42,9 +44,11 @@ export function GrammarTab({ grammar, unitId }: { grammar: GrammarPoint[]; unitI
           <ul className="mt-2">
             {g.examples.map((ex, ei) => (
               <li key={ei} className="flex items-start gap-3 py-2.5">
-                <SpeakButton text={ex.ko} id={`g:${unitId}:${gi}:${ei}`} />
+                <SpeakButton text={plainText(ex.ko)} id={`g:${unitId}:${gi}:${ei}`} />
                 <div className="min-w-0">
-                  <p className="font-ko text-xl font-medium leading-snug">{ex.ko}</p>
+                  <p className="font-ko text-xl font-medium leading-snug">
+                    <Marked text={ex.ko} />
+                  </p>
                   <p className="mt-0.5 text-[15px] text-ink-mute">{ex.vi}</p>
                 </div>
               </li>

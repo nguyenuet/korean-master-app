@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "청혼하다", "vi": "cầu hôn", "roman": "cheonghonhada", "note": "Hanja 請婚 = thỉnh hôn. 프러포즈하다 cũng hay dùng.", "example": "남자 친구가 바닷가에서 청혼했어요.", "exampleVi": "Bạn trai đã cầu hôn tôi ở bờ biển."},
-  {"ko": "상견례", "vi": "buổi gặp mặt hai gia đình trước khi cưới", "roman": "sanggyeonnye", "note": "[상견녜]. Tương tự lễ dạm ngõ ở Việt Nam.", "example": "다음 주에 양쪽 부모님이 만나는 상견례를 해요.", "exampleVi": "Tuần sau có buổi gặp mặt cha mẹ hai bên."},
-  {"ko": "예식장", "vi": "nhà hàng, trung tâm tổ chức lễ cưới", "roman": "yesikjang", "note": "[예식짱]", "example": "봄에는 예식장을 예약하기가 어려워요.", "exampleVi": "Mùa xuân khó đặt được nơi tổ chức cưới."},
-  {"ko": "청첩장", "vi": "thiệp cưới", "roman": "cheongcheopjang", "note": "[청첩짱]", "example": "친구에게 청첩장을 받았어요.", "exampleVi": "Tôi nhận được thiệp cưới của bạn."},
-  {"ko": "신랑", "vi": "chú rể", "roman": "sillang", "note": "[실랑]. Hanja 新郞 = tân lang.", "example": "신랑이 긴장해서 땀을 흘렸어요.", "exampleVi": "Chú rể hồi hộp đến toát mồ hôi."},
-  {"ko": "신부", "vi": "cô dâu", "roman": "sinbu", "note": "Hanja 新婦 = tân phụ.", "example": "하얀 드레스를 입은 신부가 정말 예뻤어요.", "exampleVi": "Cô dâu mặc váy trắng thật đẹp."},
-  {"ko": "하객", "vi": "khách dự cưới", "roman": "hagaek", "note": "Hanja 賀客 = hạ khách (khách đến chúc mừng).", "example": "결혼식에 하객이 많이 왔어요.", "exampleVi": "Có rất nhiều khách đến dự đám cưới."},
-  {"ko": "축의금", "vi": "tiền mừng cưới", "roman": "chuguigeum", "note": "[추긔금], thường nghe [추기금].", "example": "축의금은 봉투에 넣어서 내요.", "exampleVi": "Tiền mừng cưới thì bỏ vào phong bì rồi đưa."},
-  {"ko": "주례", "vi": "việc chủ trì hôn lễ; người chủ hôn", "roman": "jurye", "note": "주례 없는 결혼식: đám cưới không có người chủ hôn.", "example": "대학교 때 교수님이 주례를 해 주셨어요.", "exampleVi": "Giáo sư thời đại học đã chủ trì hôn lễ cho chúng tôi."},
-  {"ko": "신혼여행", "vi": "tuần trăng mật", "roman": "sinhonnyeohaeng", "note": "[신혼녀행] – thêm âm ㄴ.", "example": "신혼여행은 다낭으로 가려고 해요.", "exampleVi": "Chúng tôi định đi trăng mật ở Đà Nẵng."},
-  {"ko": "신혼부부", "vi": "vợ chồng mới cưới", "roman": "sinhonbubu", "note": "Hanja 新婚夫婦 = tân hôn phu phụ.", "example": "옆집에 신혼부부가 이사 왔어요.", "exampleVi": "Vợ chồng mới cưới chuyển đến nhà bên cạnh."},
-  {"ko": "배우자", "vi": "bạn đời, vợ hoặc chồng", "roman": "baeuja", "example": "배우자를 고를 때 성격이 가장 중요해요.", "exampleVi": "Khi chọn bạn đời, tính cách là quan trọng nhất."},
-  {"ko": "조건", "vi": "điều kiện", "roman": "jogeon", "note": "[조껀]. Hanja 條件 = điều kiện.", "example": "결혼할 때 조건만 보면 안 돼요.", "exampleVi": "Khi kết hôn không được chỉ nhìn vào điều kiện."},
-  {"ko": "중매", "vi": "mai mối", "roman": "jungmae", "note": "중매결혼: cưới qua mai mối; 연애결혼: yêu rồi cưới.", "example": "우리 부모님은 중매로 만나셨어요.", "exampleVi": "Bố mẹ tôi gặp nhau qua mai mối."},
-  {"ko": "인연", "vi": "duyên, nhân duyên", "roman": "inyeon", "note": "[이년]. Hanja 因緣 = nhân duyên.", "example": "우리가 만난 것도 인연이에요.", "exampleVi": "Chúng ta gặp nhau cũng là cái duyên."},
-  {"ko": "미혼", "vi": "chưa kết hôn", "roman": "mihon", "note": "Hanja 未婚 = vị hôn. Trái nghĩa: 기혼.", "example": "제 친구들은 아직 다 미혼이에요.", "exampleVi": "Bạn bè tôi vẫn đều chưa kết hôn."},
-  {"ko": "독신", "vi": "sống độc thân", "roman": "doksin", "note": "[독씬]. Hanja 獨身 = độc thân.", "example": "이모는 독신으로 살고 있어요.", "exampleVi": "Dì tôi đang sống độc thân."},
-  {"ko": "맞벌이", "vi": "việc hai vợ chồng cùng đi làm", "roman": "matbeori", "note": "[맏뻐리]. 맞벌이 부부: vợ chồng cùng đi làm.", "example": "우리는 맞벌이를 해서 집안일을 나눠서 해요.", "exampleVi": "Vợ chồng tôi đều đi làm nên chia nhau việc nhà."}
+  {"ko": "청혼하다", "vi": "cầu hôn", "roman": "cheonghonhada", "note": "Hanja 請婚 = thỉnh hôn. 프러포즈하다 cũng hay dùng.", "example": "남자 친구가 바닷가에서 [청혼했어요].", "exampleVi": "Bạn trai đã cầu hôn tôi ở bờ biển."},
+  {"ko": "상견례", "vi": "buổi gặp mặt hai gia đình trước khi cưới", "roman": "sanggyeonnye", "note": "[상견녜]. Tương tự lễ dạm ngõ ở Việt Nam.", "example": "다음 주에 양쪽 부모님이 만나는 [상견례]를 해요.", "exampleVi": "Tuần sau có buổi gặp mặt cha mẹ hai bên."},
+  {"ko": "예식장", "vi": "nhà hàng, trung tâm tổ chức lễ cưới", "roman": "yesikjang", "note": "[예식짱]", "example": "봄에는 [예식장]을 예약하기가 어려워요.", "exampleVi": "Mùa xuân khó đặt được nơi tổ chức cưới."},
+  {"ko": "청첩장", "vi": "thiệp cưới", "roman": "cheongcheopjang", "note": "[청첩짱]", "example": "친구에게 [청첩장]을 받았어요.", "exampleVi": "Tôi nhận được thiệp cưới của bạn."},
+  {"ko": "신랑", "vi": "chú rể", "roman": "sillang", "note": "[실랑]. Hanja 新郞 = tân lang.", "example": "[신랑]이 긴장해서 땀을 흘렸어요.", "exampleVi": "Chú rể hồi hộp đến toát mồ hôi."},
+  {"ko": "신부", "vi": "cô dâu", "roman": "sinbu", "note": "Hanja 新婦 = tân phụ.", "example": "하얀 드레스를 입은 [신부]가 정말 예뻤어요.", "exampleVi": "Cô dâu mặc váy trắng thật đẹp."},
+  {"ko": "하객", "vi": "khách dự cưới", "roman": "hagaek", "note": "Hanja 賀客 = hạ khách (khách đến chúc mừng).", "example": "결혼식에 [하객]이 많이 왔어요.", "exampleVi": "Có rất nhiều khách đến dự đám cưới."},
+  {"ko": "축의금", "vi": "tiền mừng cưới", "roman": "chuguigeum", "note": "[추긔금], thường nghe [추기금].", "example": "[축의금]은 봉투에 넣어서 내요.", "exampleVi": "Tiền mừng cưới thì bỏ vào phong bì rồi đưa."},
+  {"ko": "주례", "vi": "việc chủ trì hôn lễ; người chủ hôn", "roman": "jurye", "note": "주례 없는 결혼식: đám cưới không có người chủ hôn.", "example": "대학교 때 교수님이 [주례]를 해 주셨어요.", "exampleVi": "Giáo sư thời đại học đã chủ trì hôn lễ cho chúng tôi."},
+  {"ko": "신혼여행", "vi": "tuần trăng mật", "roman": "sinhonnyeohaeng", "note": "[신혼녀행] – thêm âm ㄴ.", "example": "[신혼여행]은 다낭으로 가려고 해요.", "exampleVi": "Chúng tôi định đi trăng mật ở Đà Nẵng."},
+  {"ko": "신혼부부", "vi": "vợ chồng mới cưới", "roman": "sinhonbubu", "note": "Hanja 新婚夫婦 = tân hôn phu phụ.", "example": "옆집에 [신혼부부]가 이사 왔어요.", "exampleVi": "Vợ chồng mới cưới chuyển đến nhà bên cạnh."},
+  {"ko": "배우자", "vi": "bạn đời, vợ hoặc chồng", "roman": "baeuja", "example": "[배우자]를 고를 때 성격이 가장 중요해요.", "exampleVi": "Khi chọn bạn đời, tính cách là quan trọng nhất."},
+  {"ko": "조건", "vi": "điều kiện", "roman": "jogeon", "note": "[조껀]. Hanja 條件 = điều kiện.", "example": "결혼할 때 [조건]만 보면 안 돼요.", "exampleVi": "Khi kết hôn không được chỉ nhìn vào điều kiện."},
+  {"ko": "중매", "vi": "mai mối", "roman": "jungmae", "note": "중매결혼: cưới qua mai mối; 연애결혼: yêu rồi cưới.", "example": "우리 부모님은 [중매]로 만나셨어요.", "exampleVi": "Bố mẹ tôi gặp nhau qua mai mối."},
+  {"ko": "인연", "vi": "duyên, nhân duyên", "roman": "inyeon", "note": "[이년]. Hanja 因緣 = nhân duyên.", "example": "우리가 만난 것도 [인연]이에요.", "exampleVi": "Chúng ta gặp nhau cũng là cái duyên."},
+  {"ko": "미혼", "vi": "chưa kết hôn", "roman": "mihon", "note": "Hanja 未婚 = vị hôn. Trái nghĩa: 기혼.", "example": "제 친구들은 아직 다 [미혼]이에요.", "exampleVi": "Bạn bè tôi vẫn đều chưa kết hôn."},
+  {"ko": "독신", "vi": "sống độc thân", "roman": "doksin", "note": "[독씬]. Hanja 獨身 = độc thân.", "example": "이모는 [독신]으로 살고 있어요.", "exampleVi": "Dì tôi đang sống độc thân."},
+  {"ko": "맞벌이", "vi": "việc hai vợ chồng cùng đi làm", "roman": "matbeori", "note": "[맏뻐리]. 맞벌이 부부: vợ chồng cùng đi làm.", "example": "우리는 [맞벌이]를 해서 집안일을 나눠서 해요.", "exampleVi": "Vợ chồng tôi đều đi làm nên chia nhau việc nhà."}
  ],
  "grammar": [
   {
@@ -36,9 +36,9 @@
     "❌ 수업이 끝난다면 전화하세요. → ✅ 수업이 끝나면 전화하세요. (Việc chắc chắn xảy ra thì dùng -(으)면.)"
    ],
    "examples": [
-    {"ko": "만약 결혼한다면 바닷가에서 결혼식을 하고 싶어요.", "vi": "Nếu như kết hôn, tôi muốn tổ chức đám cưới ở bờ biển."},
-    {"ko": "제가 신부라면 작은 결혼식을 할 거예요.", "vi": "Nếu tôi là cô dâu, tôi sẽ tổ chức một đám cưới nhỏ."},
-    {"ko": "다시 태어난다면 가수가 되고 싶어요.", "vi": "Nếu được sinh ra lần nữa, tôi muốn làm ca sĩ."}
+    {"ko": "만약 결혼[한다면] 바닷가에서 결혼식을 하고 싶어요.", "vi": "Nếu như kết hôn, tôi muốn tổ chức đám cưới ở bờ biển."},
+    {"ko": "제가 신부[라면] 작은 결혼식을 할 거예요.", "vi": "Nếu tôi là cô dâu, tôi sẽ tổ chức một đám cưới nhỏ."},
+    {"ko": "다시 태어[난다면] 가수가 되고 싶어요.", "vi": "Nếu được sinh ra lần nữa, tôi muốn làm ca sĩ."}
    ]
   },
   {
@@ -56,9 +56,9 @@
     "Dùng cho ý định của mình: ❌ 제가 할 텐데 쉬세요 → ✅ 제가 할 테니까 쉬세요. -(으)ㄹ 텐데 chỉ là phỏng đoán."
    ],
    "examples": [
-    {"ko": "결혼 준비로 바쁘실 텐데 와 주셔서 감사합니다.", "vi": "Chắc anh đang bận chuẩn bị cưới mà vẫn đến, cảm ơn anh."},
-    {"ko": "지금쯤 결혼식이 끝났을 텐데 왜 연락이 없을까요?", "vi": "Giờ này chắc lễ cưới xong rồi, sao không thấy liên lạc gì nhỉ?"},
-    {"ko": "주말에는 예식장이 복잡할 텐데 일찍 가세요.", "vi": "Cuối tuần chỗ tổ chức cưới chắc sẽ đông đấy, anh đi sớm nhé."}
+    {"ko": "결혼 준비로 바쁘[실 텐데] 와 주셔서 감사합니다.", "vi": "Chắc anh đang bận chuẩn bị cưới mà vẫn đến, cảm ơn anh."},
+    {"ko": "지금쯤 결혼식이 끝[났을 텐데] 왜 연락이 없을까요?", "vi": "Giờ này chắc lễ cưới xong rồi, sao không thấy liên lạc gì nhỉ?"},
+    {"ko": "주말에는 예식장이 복잡[할 텐데] 일찍 가세요.", "vi": "Cuối tuần chỗ tổ chức cưới chắc sẽ đông đấy, anh đi sớm nhé."}
    ]
   },
   {
@@ -77,9 +77,9 @@
     "❌ 시험에 합격할까 봐 열심히 공부해요. → ✅ 시험에 떨어질까 봐 열심히 공부해요. (Vế trước phải là điều người nói sợ xảy ra.)"
    ],
    "examples": [
-    {"ko": "길이 막힐까 봐 일찍 출발했어요.", "vi": "Vì sợ tắc đường nên tôi đã xuất phát sớm."},
-    {"ko": "부모님이 반대하실까 봐서 아직 말씀을 못 드렸어요.", "vi": "Sợ bố mẹ phản đối nên tôi vẫn chưa thưa chuyện được."},
-    {"ko": "결혼식에서 실수했을까 봐 걱정돼요.", "vi": "Tôi lo là mình đã mắc lỗi trong lễ cưới."}
+    {"ko": "길이 막[힐까 봐] 일찍 출발했어요.", "vi": "Vì sợ tắc đường nên tôi đã xuất phát sớm."},
+    {"ko": "부모님이 반대하[실까 봐서] 아직 말씀을 못 드렸어요.", "vi": "Sợ bố mẹ phản đối nên tôi vẫn chưa thưa chuyện được."},
+    {"ko": "결혼식에서 실수[했을까 봐] 걱정돼요.", "vi": "Tôi lo là mình đã mắc lỗi trong lễ cưới."}
    ]
   }
  ],

@@ -5,14 +5,14 @@
    "vi": "thành phố, đô thị",
    "roman": "dosi",
    "note": "都市 = đô thị.",
-   "example": "저는 큰 도시에서 살고 싶어요.",
+   "example": "저는 큰 [도시]에서 살고 싶어요.",
    "exampleVi": "Tôi muốn sống ở thành phố lớn."
   },
   {
    "ko": "시골",
    "vi": "nông thôn, miền quê",
    "roman": "sigol",
-   "example": "할머니는 시골에서 사세요.",
+   "example": "할머니는 [시골]에서 사세요.",
    "exampleVi": "Bà tôi sống ở quê."
   },
   {
@@ -20,7 +20,7 @@
    "vi": "thủ đô",
    "roman": "sudo",
    "note": "首都 = thủ đô.",
-   "example": "베트남의 수도는 하노이예요.",
+   "example": "베트남의 [수도]는 하노이예요.",
    "exampleVi": "Thủ đô của Việt Nam là Hà Nội."
   },
   {
@@ -28,7 +28,7 @@
    "vi": "dân số",
    "roman": "ingu",
    "note": "人口 = nhân khẩu. Nói 인구가 많다 / 적다.",
-   "example": "호찌민시는 인구가 많아요.",
+   "example": "호찌민시는 [인구]가 많아요.",
    "exampleVi": "Thành phố Hồ Chí Minh có dân số đông."
   },
   {
@@ -36,7 +36,7 @@
    "vi": "tòa nhà",
    "roman": "geonmul",
    "note": "建物 = kiến vật.",
-   "example": "회사 근처에 높은 건물이 많아요.",
+   "example": "회사 근처에 높은 [건물]이 많아요.",
    "exampleVi": "Gần công ty có nhiều tòa nhà cao."
   },
   {
@@ -44,7 +44,7 @@
    "vi": "không khí",
    "roman": "gonggi",
    "note": "空氣 = không khí.",
-   "example": "산은 공기가 좋아요.",
+   "example": "산은 [공기]가 좋아요.",
    "exampleVi": "Không khí trên núi trong lành."
   },
   {
@@ -52,7 +52,7 @@
    "vi": "đông đúc, phức tạp",
    "roman": "bokjapada",
    "note": "[복짜파다]. 複雜 = phức tạp.",
-   "example": "출근 시간에는 지하철이 복잡해요.",
+   "example": "출근 시간에는 지하철이 [복잡해요].",
    "exampleVi": "Giờ đi làm tàu điện ngầm rất đông."
   },
   {
@@ -60,7 +60,7 @@
    "vi": "tiện lợi",
    "roman": "pyeollihada",
    "note": "[펼리하다] – ㄴ + ㄹ thành ㄹㄹ. 便利 = tiện lợi.",
-   "example": "서울은 교통이 편리해요.",
+   "example": "서울은 교통이 [편리해요].",
    "exampleVi": "Giao thông ở Seoul tiện lợi."
   },
   {
@@ -68,7 +68,7 @@
    "vi": "phát triển",
    "roman": "baljeonhada",
    "note": "[발쩐하다]. 發展 = phát triển.",
-   "example": "이 도시는 빨리 발전했어요.",
+   "example": "이 도시는 빨리 [발전했어요].",
    "exampleVi": "Thành phố này phát triển nhanh."
   },
   {
@@ -76,7 +76,7 @@
    "vi": "thay đổi",
    "roman": "byeonhada",
    "note": "變 = biến.",
-   "example": "이 도시는 옛날보다 많이 변했어요.",
+   "example": "이 도시는 옛날보다 많이 [변했어요].",
    "exampleVi": "Thành phố này đã thay đổi nhiều so với ngày xưa."
   },
   {
@@ -84,7 +84,7 @@
    "vi": "xây; nấu (cơm); đặt (tên)",
    "roman": "jitda",
    "note": "[짇따]. Bất quy tắc ㅅ: 지어요, 지었어요.",
-   "example": "여기에 새 학교를 지을 거예요.",
+   "example": "여기에 새 학교를 [지을] 거예요.",
    "exampleVi": "Người ta sẽ xây trường mới ở đây."
   },
   {
@@ -92,7 +92,7 @@
    "vi": "tốt hơn; khỏi (bệnh)",
    "roman": "natda",
    "note": "[낟따]. Bất quy tắc ㅅ: 나아요, 나았어요. Khác với 낮다 (thấp).",
-   "example": "버스보다 지하철이 나아요.",
+   "example": "버스보다 지하철이 [나아요].",
    "exampleVi": "Tàu điện ngầm tốt hơn xe buýt."
   },
   {
@@ -100,7 +100,7 @@
    "vi": "cây cầu",
    "roman": "dari",
    "note": "다리 còn có nghĩa là “chân”.",
-   "example": "한강에는 다리가 많아요.",
+   "example": "한강에는 [다리]가 많아요.",
    "exampleVi": "Trên sông Hàn có nhiều cầu."
   },
   {
@@ -108,7 +108,7 @@
    "vi": "cảnh đêm",
    "roman": "yagyeong",
    "note": "夜景 = dạ cảnh.",
-   "example": "서울은 야경이 아름다워요.",
+   "example": "서울은 [야경]이 아름다워요.",
    "exampleVi": "Seoul có cảnh đêm rất đẹp."
   },
   {
@@ -116,7 +116,7 @@
    "vi": "nội thành, trung tâm thành phố",
    "roman": "sinae",
    "note": "市內 = thị nội. 시내버스 = xe buýt nội thành.",
-   "example": "시내에는 높은 건물이 많아요.",
+   "example": "[시내]에는 높은 건물이 많아요.",
    "exampleVi": "Trong trung tâm thành phố có nhiều tòa nhà cao."
   },
   {
@@ -124,7 +124,7 @@
    "vi": "người dân thành phố",
    "roman": "simin",
    "note": "市民 = thị dân.",
-   "example": "많은 시민이 강 옆에서 산책해요.",
+   "example": "많은 [시민]이 강 옆에서 산책해요.",
    "exampleVi": "Nhiều người dân thành phố đi dạo bên sông."
   }
  ],
@@ -157,15 +157,15 @@
    ],
    "examples": [
     {
-     "ko": "회사까지 두 시간이나 걸려요.",
+     "ko": "회사까지 두 시간[이나] 걸려요.",
      "vi": "Đến công ty mất tận hai tiếng."
     },
     {
-     "ko": "이 도시에는 박물관이 열 개나 있어요.",
+     "ko": "이 도시에는 박물관이 열 개[나] 있어요.",
      "vi": "Thành phố này có những mười bảo tàng."
     },
     {
-     "ko": "파티에 사람이 몇 명이나 왔어요?",
+     "ko": "파티에 사람이 몇 명[이나] 왔어요?",
      "vi": "Có khoảng bao nhiêu người đến bữa tiệc?"
     }
    ]
@@ -203,15 +203,15 @@
    ],
    "examples": [
     {
-     "ko": "하늘이 흐려요. 곧 비가 올 것 같아요.",
+     "ko": "하늘이 흐려요. 곧 비가 [올 것 같아요].",
      "vi": "Trời nhiều mây. Chắc sắp mưa."
     },
     {
-     "ko": "동생이 이 선물을 좋아할 것 같아요.",
+     "ko": "동생이 이 선물을 좋아[할 것 같아요].",
      "vi": "Chắc em tôi sẽ thích món quà này."
     },
     {
-     "ko": "주말에는 시내가 복잡할 것 같아요.",
+     "ko": "주말에는 시내가 복잡[할 것 같아요].",
      "vi": "Cuối tuần trung tâm thành phố chắc sẽ đông."
     }
    ]
@@ -249,15 +249,15 @@
    ],
    "examples": [
     {
-     "ko": "강 옆에 새 건물을 짓고 있어요.",
+     "ko": "강 옆에 새 건물을 [짓고] 있어요.",
      "vi": "Người ta đang xây tòa nhà mới bên sông."
     },
     {
-     "ko": "이 건물은 십 년 전에 지은 건물이에요.",
+     "ko": "이 건물은 십 년 전에 [지은] 건물이에요.",
      "vi": "Tòa nhà này là tòa nhà xây mười năm trước."
     },
     {
-     "ko": "감기가 다 나으면 같이 놀러 가요.",
+     "ko": "감기가 다 [나으면] 같이 놀러 가요.",
      "vi": "Khi nào khỏi hẳn cảm thì cùng đi chơi nhé."
     }
    ]

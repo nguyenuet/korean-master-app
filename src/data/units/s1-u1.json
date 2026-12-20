@@ -1,21 +1,21 @@
 {
  "vocab": [
-  {"ko": "안녕하세요", "vi": "xin chào", "roman": "annyeonghaseyo", "note": "Lời chào lịch sự, dùng được vào mọi lúc trong ngày.", "example": "안녕하세요. 저는 란입니다.", "exampleVi": "Xin chào. Tôi là Lan."},
-  {"ko": "저", "vi": "tôi (khiêm tốn, lịch sự)", "roman": "jeo", "note": "Dùng khi nói với người lớn tuổi hơn hoặc người chưa thân.", "example": "저는 학생입니다.", "exampleVi": "Tôi là học sinh."},
-  {"ko": "제", "vi": "của tôi", "roman": "je", "note": "Đứng ngay trước danh từ: 제 이름 = tên của tôi.", "example": "제 이름은 유나입니다.", "exampleVi": "Tên tôi là Yuna."},
-  {"ko": "이름", "vi": "tên", "roman": "ireum", "note": "이름은 đọc nối âm thành [이르믄].", "example": "제 이름은 민수입니다.", "exampleVi": "Tên tôi là Minsu."},
-  {"ko": "씨", "vi": "anh, chị, bạn (đặt sau tên người khác)", "roman": "ssi", "note": "Viết cách sau tên: 민수 씨. Không dùng cho tên của chính mình.", "example": "민수 씨는 회사원입니다.", "exampleVi": "Anh Minsu là nhân viên công ty."},
-  {"ko": "사람", "vi": "người", "roman": "saram", "note": "Tên nước + 사람 = người nước đó.", "example": "저는 베트남 사람입니다.", "exampleVi": "Tôi là người Việt Nam."},
-  {"ko": "한국", "vi": "Hàn Quốc", "roman": "hanguk", "note": "Gốc Hán: 韓國 (Hàn Quốc).", "example": "유나 씨는 한국 사람입니다.", "exampleVi": "Yuna là người Hàn Quốc."},
-  {"ko": "베트남", "vi": "Việt Nam", "roman": "beteunam", "example": "란 씨는 베트남 사람입니다.", "exampleVi": "Lan là người Việt Nam."},
-  {"ko": "중국", "vi": "Trung Quốc", "roman": "jungguk", "note": "Gốc Hán: 中國 (Trung Quốc).", "example": "왕밍 씨는 중국 사람입니다.", "exampleVi": "Wang Ming là người Trung Quốc."},
-  {"ko": "학생", "vi": "học sinh, sinh viên", "roman": "haksaeng", "note": "[학쌩] – Gốc Hán: 學生 (học sinh).", "example": "란 씨는 학생입니까?", "exampleVi": "Lan có phải là học sinh không?"},
-  {"ko": "선생님", "vi": "giáo viên, thầy, cô", "roman": "seonsaengnim", "note": "Cũng dùng để gọi thầy cô: 선생님!", "example": "유나 씨는 선생님입니다.", "exampleVi": "Yuna là giáo viên."},
-  {"ko": "회사원", "vi": "nhân viên công ty", "roman": "hoesawon", "note": "Gốc Hán: 會社員 (hội xã viên).", "example": "저는 회사원입니다.", "exampleVi": "Tôi là nhân viên công ty."},
-  {"ko": "의사", "vi": "bác sĩ", "roman": "uisa", "note": "Gốc Hán: 醫師 (y sư).", "example": "저는 의사가 아닙니다.", "exampleVi": "Tôi không phải là bác sĩ."},
-  {"ko": "네", "vi": "vâng, đúng vậy", "roman": "ne", "example": "네, 저는 학생입니다.", "exampleVi": "Vâng, tôi là học sinh."},
-  {"ko": "아니요", "vi": "không (trả lời phủ định)", "roman": "aniyo", "example": "아니요, 저는 학생이 아닙니다.", "exampleVi": "Không, tôi không phải là học sinh."},
-  {"ko": "만나서 반갑습니다", "vi": "rất vui được gặp bạn", "roman": "mannaseo bangapseumnida", "note": "[만나서 반갑씀니다] – Câu cố định khi gặp lần đầu, hãy học thuộc cả câu.", "example": "저는 민수입니다. 만나서 반갑습니다.", "exampleVi": "Tôi là Minsu. Rất vui được gặp bạn."}
+  {"ko": "안녕하세요", "vi": "xin chào", "roman": "annyeonghaseyo", "note": "Lời chào lịch sự, dùng được vào mọi lúc trong ngày.", "example": "[안녕하세요]. 저는 란입니다.", "exampleVi": "Xin chào. Tôi là Lan."},
+  {"ko": "저", "vi": "tôi (khiêm tốn, lịch sự)", "roman": "jeo", "note": "Dùng khi nói với người lớn tuổi hơn hoặc người chưa thân.", "example": "[저]는 학생입니다.", "exampleVi": "Tôi là học sinh."},
+  {"ko": "제", "vi": "của tôi", "roman": "je", "note": "Đứng ngay trước danh từ: 제 이름 = tên của tôi.", "example": "[제] 이름은 유나입니다.", "exampleVi": "Tên tôi là Yuna."},
+  {"ko": "이름", "vi": "tên", "roman": "ireum", "note": "이름은 đọc nối âm thành [이르믄].", "example": "제 [이름]은 민수입니다.", "exampleVi": "Tên tôi là Minsu."},
+  {"ko": "씨", "vi": "anh, chị, bạn (đặt sau tên người khác)", "roman": "ssi", "note": "Viết cách sau tên: 민수 씨. Không dùng cho tên của chính mình.", "example": "민수 [씨]는 회사원입니다.", "exampleVi": "Anh Minsu là nhân viên công ty."},
+  {"ko": "사람", "vi": "người", "roman": "saram", "note": "Tên nước + 사람 = người nước đó.", "example": "저는 베트남 [사람]입니다.", "exampleVi": "Tôi là người Việt Nam."},
+  {"ko": "한국", "vi": "Hàn Quốc", "roman": "hanguk", "note": "Gốc Hán: 韓國 (Hàn Quốc).", "example": "유나 씨는 [한국] 사람입니다.", "exampleVi": "Yuna là người Hàn Quốc."},
+  {"ko": "베트남", "vi": "Việt Nam", "roman": "beteunam", "example": "란 씨는 [베트남] 사람입니다.", "exampleVi": "Lan là người Việt Nam."},
+  {"ko": "중국", "vi": "Trung Quốc", "roman": "jungguk", "note": "Gốc Hán: 中國 (Trung Quốc).", "example": "왕밍 씨는 [중국] 사람입니다.", "exampleVi": "Wang Ming là người Trung Quốc."},
+  {"ko": "학생", "vi": "học sinh, sinh viên", "roman": "haksaeng", "note": "[학쌩] – Gốc Hán: 學生 (học sinh).", "example": "란 씨는 [학생]입니까?", "exampleVi": "Lan có phải là học sinh không?"},
+  {"ko": "선생님", "vi": "giáo viên, thầy, cô", "roman": "seonsaengnim", "note": "Cũng dùng để gọi thầy cô: 선생님!", "example": "유나 씨는 [선생님]입니다.", "exampleVi": "Yuna là giáo viên."},
+  {"ko": "회사원", "vi": "nhân viên công ty", "roman": "hoesawon", "note": "Gốc Hán: 會社員 (hội xã viên).", "example": "저는 [회사원]입니다.", "exampleVi": "Tôi là nhân viên công ty."},
+  {"ko": "의사", "vi": "bác sĩ", "roman": "uisa", "note": "Gốc Hán: 醫師 (y sư).", "example": "저는 [의사]가 아닙니다.", "exampleVi": "Tôi không phải là bác sĩ."},
+  {"ko": "네", "vi": "vâng, đúng vậy", "roman": "ne", "example": "[네], 저는 학생입니다.", "exampleVi": "Vâng, tôi là học sinh."},
+  {"ko": "아니요", "vi": "không (trả lời phủ định)", "roman": "aniyo", "example": "[아니요], 저는 학생이 아닙니다.", "exampleVi": "Không, tôi không phải là học sinh."},
+  {"ko": "만나서 반갑습니다", "vi": "rất vui được gặp bạn", "roman": "mannaseo bangapseumnida", "note": "[만나서 반갑씀니다] – Câu cố định khi gặp lần đầu, hãy học thuộc cả câu.", "example": "저는 민수입니다. [만나서 반갑습니다].", "exampleVi": "Tôi là Minsu. Rất vui được gặp bạn."}
  ],
  "grammar": [
   {
@@ -28,9 +28,9 @@
    ],
    "mistakes": ["❌ 학생 입니다 → ✅ 학생입니다 (입니다 viết liền với danh từ).", "❌ 학생입니다? → ✅ 학생입니까? (câu hỏi phải đổi đuôi thành 입니까).", "Đọc ❌ [입니다] → ✅ [임니다] (ㅂ đứng trước ㄴ đọc thành ㅁ)."],
    "examples": [
-    {"ko": "저는 란입니다.", "vi": "Tôi là Lan."},
-    {"ko": "민수 씨는 의사입니까?", "vi": "Anh Minsu có phải là bác sĩ không?"},
-    {"ko": "네, 의사입니다.", "vi": "Vâng, tôi là bác sĩ."}
+    {"ko": "저는 란[입니다].", "vi": "Tôi là Lan."},
+    {"ko": "민수 씨는 의사[입니까]?", "vi": "Anh Minsu có phải là bác sĩ không?"},
+    {"ko": "네, 의사[입니다].", "vi": "Vâng, tôi là bác sĩ."}
    ]
   },
   {
@@ -43,9 +43,9 @@
    ],
    "mistakes": ["❌ 저은 → ✅ 저는 (저 không có patchim).", "❌ 이름는 → ✅ 이름은 (이름 có patchim ㅁ).", "❌ 저 는 → ✅ 저는 (tiểu từ viết liền với danh từ)."],
    "examples": [
-    {"ko": "저는 베트남 사람입니다.", "vi": "Tôi là người Việt Nam."},
-    {"ko": "제 이름은 민수입니다.", "vi": "Tên tôi là Minsu."},
-    {"ko": "선생님은 한국 사람입니다.", "vi": "Cô giáo là người Hàn Quốc."}
+    {"ko": "저[는] 베트남 사람입니다.", "vi": "Tôi là người Việt Nam."},
+    {"ko": "제 이름[은] 민수입니다.", "vi": "Tên tôi là Minsu."},
+    {"ko": "선생님[은] 한국 사람입니다.", "vi": "Cô giáo là người Hàn Quốc."}
    ]
   },
   {
@@ -58,9 +58,9 @@
    ],
    "mistakes": ["❌ 의사이 아닙니다 → ✅ 의사가 아닙니다 (의사 không có patchim).", "❌ 학생이아닙니다 → ✅ 학생이 아닙니다 (phải viết cách trước 아닙니다).", "❌ 아니요, 학생입니다 (muốn nói “không phải học sinh”) → ✅ 아니요, 학생이 아닙니다."],
    "examples": [
-    {"ko": "저는 의사가 아닙니다.", "vi": "Tôi không phải là bác sĩ."},
-    {"ko": "란 씨는 한국 사람이 아닙니다.", "vi": "Lan không phải là người Hàn Quốc."},
-    {"ko": "아니요, 저는 선생님이 아닙니다.", "vi": "Không, tôi không phải là giáo viên."}
+    {"ko": "저는 의사[가 아닙니다].", "vi": "Tôi không phải là bác sĩ."},
+    {"ko": "란 씨는 한국 사람[이 아닙니다].", "vi": "Lan không phải là người Hàn Quốc."},
+    {"ko": "아니요, 저는 선생님[이 아닙니다].", "vi": "Không, tôi không phải là giáo viên."}
    ]
   }
  ],

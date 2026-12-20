@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "나무꾼", "vi": "tiều phu, người đốn củi", "roman": "namukkun", "note": "Tiều phu hay mang theo 도끼 (cái rìu).", "example": "옛날 어느 마을에 가난하지만 착한 나무꾼이 살았어요.", "exampleVi": "Ngày xưa ở một ngôi làng nọ có chàng tiều phu nghèo nhưng hiền lành."},
-  {"ko": "선녀", "vi": "tiên nữ", "roman": "seonnyeo", "note": "Hanja 仙女 = tiên nữ. Truyện nổi tiếng: ‘선녀와 나무꾼’.", "example": "하늘에서 아름다운 선녀가 내려왔어요.", "exampleVi": "Nàng tiên xinh đẹp từ trên trời bay xuống."},
-  {"ko": "호랑이", "vi": "con hổ", "roman": "horangi", "note": "Con vật hay xuất hiện trong truyện cổ Hàn Quốc, ví dụ ‘호랑이와 곶감’ (Con hổ và quả hồng khô).", "example": "산에서 무서운 호랑이를 만났어요.", "exampleVi": "Tôi gặp một con hổ đáng sợ trên núi."},
-  {"ko": "도깨비", "vi": "yêu tinh (trong truyện cổ Hàn Quốc)", "roman": "dokkaebi", "note": "Thường nghịch ngợm, thích đùa với người.", "example": "도깨비는 밤에만 나와요.", "exampleVi": "Yêu tinh chỉ xuất hiện vào ban đêm."},
-  {"ko": "방망이", "vi": "cái chày, cái gậy gỗ", "roman": "bangmangi", "note": "도깨비방망이: cây gậy thần của yêu tinh, gõ vào là ra của cải.", "example": "도깨비가 방망이를 두고 갔어요.", "exampleVi": "Yêu tinh bỏ quên cây gậy rồi đi mất."},
-  {"ko": "임금", "vi": "vua", "roman": "imgeum", "note": "Gọi kính trọng: 임금님. Từ Hán Hàn cùng nghĩa: 왕.", "example": "임금님은 그 사람에게 상을 주셨어요.", "exampleVi": "Nhà vua đã ban thưởng cho người đó."},
-  {"ko": "제비", "vi": "chim én", "roman": "jebi", "example": "봄이 되면 제비가 돌아와요.", "exampleVi": "Đến mùa xuân chim én lại bay về."},
-  {"ko": "박", "vi": "quả bầu", "roman": "bak", "note": "박씨: hạt bầu.", "example": "지붕 위에 큰 박이 열렸어요.", "exampleVi": "Trên mái nhà kết một quả bầu to."},
-  {"ko": "마음씨", "vi": "tấm lòng, tính nết", "roman": "maeumssi", "note": "Hay đi với 착하다, 곱다.", "example": "그 사람은 마음씨가 아주 착해요.", "exampleVi": "Người đó có tấm lòng rất hiền hậu."},
-  {"ko": "욕심", "vi": "lòng tham", "roman": "yoksim", "note": "[욕씸]. 욕심이 많다: tham lam; 욕심을 부리다: tham.", "example": "욕심이 많으면 행복해지기 어려워요.", "exampleVi": "Tham lam thì khó mà hạnh phúc."},
-  {"ko": "은혜", "vi": "ân huệ, ơn", "roman": "eunhye", "note": "Hanja 恩惠 = ân huệ.", "example": "부모님의 은혜를 잊으면 안 돼요.", "exampleVi": "Không được quên ơn cha mẹ."},
-  {"ko": "갚다", "vi": "trả, đền đáp", "roman": "gapda", "note": "[갑따]. 은혜를 갚다: báo ơn; 돈을 갚다: trả tiền nợ.", "example": "선생님께 은혜를 갚고 싶어요.", "exampleVi": "Tôi muốn đền đáp ơn thầy cô."},
-  {"ko": "속이다", "vi": "lừa, đánh lừa", "roman": "sogida", "note": "[소기다]. Từ gốc: 속다 (bị lừa).", "example": "친구를 속이면 안 돼요.", "exampleVi": "Không được lừa bạn bè."},
-  {"ko": "빼앗다", "vi": "cướp, giành lấy", "roman": "ppaeatda", "note": "[빼앋따]. Dạng rút gọn khi nói: 뺏다.", "example": "형이 동생의 땅을 빼앗았어요.", "exampleVi": "Người anh đã cướp đất của em."},
-  {"ko": "도망치다", "vi": "chạy trốn, bỏ chạy", "roman": "domangchida", "note": "도망 = đào vong (Hanja 逃亡).", "example": "토끼는 호랑이를 보고 도망쳤어요.", "exampleVi": "Con thỏ thấy hổ liền bỏ chạy."},
-  {"ko": "벌을 받다", "vi": "bị phạt, bị trừng phạt", "roman": "beoreul batda", "note": "[버를 받따]. 벌 = phạt. Trái nghĩa: 상을 받다 (được thưởng).", "example": "거짓말을 한 사람은 벌을 받았어요.", "exampleVi": "Kẻ nói dối đã bị trừng phạt."},
-  {"ko": "나타나다", "vi": "xuất hiện, hiện ra", "roman": "natanada", "note": "Trái nghĩa: 사라지다 (biến mất).", "example": "갑자기 산신령이 나타났어요.", "exampleVi": "Bỗng nhiên Sơn thần hiện ra."},
-  {"ko": "교훈", "vi": "bài học, lời răn dạy", "roman": "gyohun", "note": "Hanja 敎訓 = giáo huấn.", "example": "옛날이야기에는 교훈이 있어요.", "exampleVi": "Trong truyện cổ tích có bài học."}
+  {"ko": "나무꾼", "vi": "tiều phu, người đốn củi", "roman": "namukkun", "note": "Tiều phu hay mang theo 도끼 (cái rìu).", "example": "옛날 어느 마을에 가난하지만 착한 [나무꾼]이 살았어요.", "exampleVi": "Ngày xưa ở một ngôi làng nọ có chàng tiều phu nghèo nhưng hiền lành."},
+  {"ko": "선녀", "vi": "tiên nữ", "roman": "seonnyeo", "note": "Hanja 仙女 = tiên nữ. Truyện nổi tiếng: ‘선녀와 나무꾼’.", "example": "하늘에서 아름다운 [선녀]가 내려왔어요.", "exampleVi": "Nàng tiên xinh đẹp từ trên trời bay xuống."},
+  {"ko": "호랑이", "vi": "con hổ", "roman": "horangi", "note": "Con vật hay xuất hiện trong truyện cổ Hàn Quốc, ví dụ ‘호랑이와 곶감’ (Con hổ và quả hồng khô).", "example": "산에서 무서운 [호랑이]를 만났어요.", "exampleVi": "Tôi gặp một con hổ đáng sợ trên núi."},
+  {"ko": "도깨비", "vi": "yêu tinh (trong truyện cổ Hàn Quốc)", "roman": "dokkaebi", "note": "Thường nghịch ngợm, thích đùa với người.", "example": "[도깨비]는 밤에만 나와요.", "exampleVi": "Yêu tinh chỉ xuất hiện vào ban đêm."},
+  {"ko": "방망이", "vi": "cái chày, cái gậy gỗ", "roman": "bangmangi", "note": "도깨비방망이: cây gậy thần của yêu tinh, gõ vào là ra của cải.", "example": "도깨비가 [방망이]를 두고 갔어요.", "exampleVi": "Yêu tinh bỏ quên cây gậy rồi đi mất."},
+  {"ko": "임금", "vi": "vua", "roman": "imgeum", "note": "Gọi kính trọng: 임금님. Từ Hán Hàn cùng nghĩa: 왕.", "example": "[임금]님은 그 사람에게 상을 주셨어요.", "exampleVi": "Nhà vua đã ban thưởng cho người đó."},
+  {"ko": "제비", "vi": "chim én", "roman": "jebi", "example": "봄이 되면 [제비]가 돌아와요.", "exampleVi": "Đến mùa xuân chim én lại bay về."},
+  {"ko": "박", "vi": "quả bầu", "roman": "bak", "note": "박씨: hạt bầu.", "example": "지붕 위에 큰 [박]이 열렸어요.", "exampleVi": "Trên mái nhà kết một quả bầu to."},
+  {"ko": "마음씨", "vi": "tấm lòng, tính nết", "roman": "maeumssi", "note": "Hay đi với 착하다, 곱다.", "example": "그 사람은 [마음씨]가 아주 착해요.", "exampleVi": "Người đó có tấm lòng rất hiền hậu."},
+  {"ko": "욕심", "vi": "lòng tham", "roman": "yoksim", "note": "[욕씸]. 욕심이 많다: tham lam; 욕심을 부리다: tham.", "example": "[욕심]이 많으면 행복해지기 어려워요.", "exampleVi": "Tham lam thì khó mà hạnh phúc."},
+  {"ko": "은혜", "vi": "ân huệ, ơn", "roman": "eunhye", "note": "Hanja 恩惠 = ân huệ.", "example": "부모님의 [은혜]를 잊으면 안 돼요.", "exampleVi": "Không được quên ơn cha mẹ."},
+  {"ko": "갚다", "vi": "trả, đền đáp", "roman": "gapda", "note": "[갑따]. 은혜를 갚다: báo ơn; 돈을 갚다: trả tiền nợ.", "example": "선생님께 은혜를 [갚고] 싶어요.", "exampleVi": "Tôi muốn đền đáp ơn thầy cô."},
+  {"ko": "속이다", "vi": "lừa, đánh lừa", "roman": "sogida", "note": "[소기다]. Từ gốc: 속다 (bị lừa).", "example": "친구를 [속이면] 안 돼요.", "exampleVi": "Không được lừa bạn bè."},
+  {"ko": "빼앗다", "vi": "cướp, giành lấy", "roman": "ppaeatda", "note": "[빼앋따]. Dạng rút gọn khi nói: 뺏다.", "example": "형이 동생의 땅을 [빼앗았어요].", "exampleVi": "Người anh đã cướp đất của em."},
+  {"ko": "도망치다", "vi": "chạy trốn, bỏ chạy", "roman": "domangchida", "note": "도망 = đào vong (Hanja 逃亡).", "example": "토끼는 호랑이를 보고 [도망쳤어요].", "exampleVi": "Con thỏ thấy hổ liền bỏ chạy."},
+  {"ko": "벌을 받다", "vi": "bị phạt, bị trừng phạt", "roman": "beoreul batda", "note": "[버를 받따]. 벌 = phạt. Trái nghĩa: 상을 받다 (được thưởng).", "example": "거짓말을 한 사람은 [벌을 받았어요].", "exampleVi": "Kẻ nói dối đã bị trừng phạt."},
+  {"ko": "나타나다", "vi": "xuất hiện, hiện ra", "roman": "natanada", "note": "Trái nghĩa: 사라지다 (biến mất).", "example": "갑자기 산신령이 [나타났어요].", "exampleVi": "Bỗng nhiên Sơn thần hiện ra."},
+  {"ko": "교훈", "vi": "bài học, lời răn dạy", "roman": "gyohun", "note": "Hanja 敎訓 = giáo huấn.", "example": "옛날이야기에는 [교훈]이 있어요.", "exampleVi": "Trong truyện cổ tích có bài học."}
  ],
  "grammar": [
   {
@@ -34,9 +34,9 @@
     "Chia quá khứ trước -자: ❌ 문을 열었자 고양이가 들어왔다 → ✅ 문을 열자 고양이가 들어왔다."
    ],
    "examples": [
-    {"ko": "나무꾼이 도끼를 연못에 빠뜨리자 산신령이 나타났다.", "vi": "Chàng tiều phu vừa làm rơi rìu xuống ao thì Sơn thần hiện ra."},
-    {"ko": "호랑이가 나타나자 사람들은 모두 도망쳤다.", "vi": "Hổ vừa xuất hiện thì mọi người đều bỏ chạy."},
-    {"ko": "날이 어두워지자 도깨비들이 하나둘 나왔다.", "vi": "Trời vừa tối thì lũ yêu tinh lần lượt kéo ra."}
+    {"ko": "나무꾼이 도끼를 연못에 빠뜨리[자] 산신령이 나타났다.", "vi": "Chàng tiều phu vừa làm rơi rìu xuống ao thì Sơn thần hiện ra."},
+    {"ko": "호랑이가 나타나[자] 사람들은 모두 도망쳤다.", "vi": "Hổ vừa xuất hiện thì mọi người đều bỏ chạy."},
+    {"ko": "날이 어두워지[자] 도깨비들이 하나둘 나왔다.", "vi": "Trời vừa tối thì lũ yêu tinh lần lượt kéo ra."}
    ]
   },
   {
@@ -53,9 +53,9 @@
     "Dùng cho kết quả ở tương lai: ❌ 자꾸 읽다 보니까 쉬워질 거예요 → ✅ 자꾸 읽다 보면 쉬워질 거예요. Kết quả chưa xảy ra thì dùng -다 보면."
    ],
    "examples": [
-    {"ko": "할머니의 이야기를 듣다 보니까 벌써 밤이 됐어요.", "vi": "Mải nghe bà kể chuyện, thoắt cái trời đã tối."},
-    {"ko": "매일 동화책을 읽다가 보니까 한국어 실력이 늘었어요.", "vi": "Ngày nào cũng đọc truyện thiếu nhi nên tiếng Hàn của tôi đã khá lên."},
-    {"ko": "걷다 보니까 어느새 집 앞이었어요.", "vi": "Cứ đi bộ mãi, chẳng mấy chốc đã đến trước nhà."}
+    {"ko": "할머니의 이야기를 듣[다 보니까] 벌써 밤이 됐어요.", "vi": "Mải nghe bà kể chuyện, thoắt cái trời đã tối."},
+    {"ko": "매일 동화책을 읽[다가 보니까] 한국어 실력이 늘었어요.", "vi": "Ngày nào cũng đọc truyện thiếu nhi nên tiếng Hàn của tôi đã khá lên."},
+    {"ko": "걷[다 보니까] 어느새 집 앞이었어요.", "vi": "Cứ đi bộ mãi, chẳng mấy chốc đã đến trước nhà."}
    ]
   },
   {
@@ -73,9 +73,9 @@
     "Chia sai chỗ thì quá khứ: ❌ 어제 동생이 잤는 척해요 → ✅ 어제 동생이 자는 척했어요. Việc giả vờ ở quá khứ thì chia quá khứ ở 하다."
    ],
    "examples": [
-    {"ko": "호랑이는 아이들의 엄마인 척했어요.", "vi": "Con hổ giả làm mẹ của bọn trẻ."},
-    {"ko": "동생은 청소하기 싫어서 자는 척했어요.", "vi": "Em tôi không muốn dọn dẹp nên giả vờ ngủ."},
-    {"ko": "힘들면 괜찮은 척하지 말고 말해 주세요.", "vi": "Nếu mệt thì đừng tỏ ra không sao mà hãy nói với tôi."}
+    {"ko": "호랑이는 아이들의 엄마[인 척했어요].", "vi": "Con hổ giả làm mẹ của bọn trẻ."},
+    {"ko": "동생은 청소하기 싫어서 자[는 척했어요].", "vi": "Em tôi không muốn dọn dẹp nên giả vờ ngủ."},
+    {"ko": "힘들면 괜찮[은 척하지 말고] 말해 주세요.", "vi": "Nếu mệt thì đừng tỏ ra không sao mà hãy nói với tôi."}
    ]
   }
  ],

@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "습관", "vi": "thói quen", "roman": "seupgwan", "note": "[습꽌]. Hán Việt: tập quán.", "example": "일찍 일어나는 습관이 있어요.", "exampleVi": "Tôi có thói quen dậy sớm."},
-  {"ko": "규칙적으로", "vi": "một cách đều đặn, có quy củ", "roman": "gyuchikjeogeuro", "note": "[규칙쩌그로]. 규칙: quy tắc.", "example": "규칙적으로 식사하세요.", "exampleVi": "Hãy ăn uống đúng bữa."},
-  {"ko": "꾸준히", "vi": "đều đặn, bền bỉ", "roman": "kkujunhi", "example": "저는 매일 꾸준히 걸어요.", "exampleVi": "Ngày nào tôi cũng đi bộ đều đặn."},
-  {"ko": "피곤하다", "vi": "mệt mỏi", "roman": "pigonhada", "example": "요즘 일이 많아서 피곤해요.", "exampleVi": "Dạo này nhiều việc nên tôi mệt."},
-  {"ko": "스트레스를 받다", "vi": "bị căng thẳng", "roman": "seuteureseureul batda", "note": "받다 [받따]. Trái nghĩa: 스트레스를 풀다 (giải tỏa căng thẳng).", "example": "시험 때문에 스트레스를 받아요.", "exampleVi": "Tôi bị căng thẳng vì kỳ thi."},
-  {"ko": "과식하다", "vi": "ăn quá nhiều", "roman": "gwasikada", "note": "[과시카다].", "example": "어젯밤에 과식해서 배가 아파요.", "exampleVi": "Tối qua ăn quá nhiều nên tôi đau bụng."},
-  {"ko": "체중", "vi": "cân nặng", "roman": "chejung", "note": "Hán Việt: thể trọng. Khẩu ngữ: 몸무게.", "example": "한 달 동안 체중이 2킬로그램 늘었어요.", "exampleVi": "Trong một tháng tôi tăng 2 ký."},
-  {"ko": "줄이다", "vi": "giảm bớt (cái gì)", "roman": "jurida", "example": "커피를 하루에 한 잔으로 줄였어요.", "exampleVi": "Tôi đã giảm cà phê xuống một cốc một ngày."},
-  {"ko": "늘다", "vi": "tăng lên", "roman": "neulda", "note": "Thân từ ㄹ: 늡니다, 느는.", "example": "운동하는 사람이 많이 늘었어요.", "exampleVi": "Số người tập thể dục đã tăng nhiều."},
-  {"ko": "담배를 끊다", "vi": "bỏ thuốc lá", "roman": "dambaereul kkeunta", "note": "끊다 [끈타]; 끊어요 [끄너요].", "example": "아버지는 작년에 담배를 끊으셨어요.", "exampleVi": "Bố tôi đã bỏ thuốc lá năm ngoái."},
-  {"ko": "건강 검진", "vi": "khám sức khỏe tổng quát", "roman": "geongang geomjin", "example": "일 년에 한 번 건강 검진을 받아요.", "exampleVi": "Mỗi năm tôi khám sức khỏe một lần."},
-  {"ko": "영양", "vi": "dinh dưỡng", "roman": "yeongyang", "example": "콩에는 영양이 많아요.", "exampleVi": "Trong đậu có nhiều dinh dưỡng."},
-  {"ko": "채소", "vi": "rau củ", "roman": "chaeso", "example": "고기보다 채소를 더 많이 드세요.", "exampleVi": "Hãy ăn rau nhiều hơn thịt."},
-  {"ko": "땀이 나다", "vi": "đổ mồ hôi", "roman": "ttami nada", "example": "운동을 하면 땀이 나요.", "exampleVi": "Tập thể dục thì đổ mồ hôi."},
-  {"ko": "무리하다", "vi": "làm quá sức", "roman": "murihada", "note": "Hán Việt: vô lý, nhưng nghĩa ở đây là quá sức.", "example": "감기에 걸렸으니까 무리하지 마세요.", "exampleVi": "Bạn đang cảm nên đừng làm quá sức."},
-  {"ko": "챙기다", "vi": "lo liệu, chú ý giữ (sức khỏe, bữa ăn)", "roman": "chaenggida", "note": "건강을 챙기다: giữ gìn sức khỏe.", "example": "아침은 꼭 챙겨 드세요.", "exampleVi": "Hãy nhớ ăn sáng đầy đủ."},
-  {"ko": "푹", "vi": "(ngủ, nghỉ) thật sâu, thật kỹ", "roman": "puk", "note": "푹 쉬다, 푹 자다.", "example": "주말에는 집에서 푹 쉬었어요.", "exampleVi": "Cuối tuần tôi đã nghỉ ngơi thoải mái ở nhà."},
-  {"ko": "효과", "vi": "hiệu quả, tác dụng", "roman": "hyogwa", "note": "Cũng đọc [효꽈]. Hán Việt: hiệu quả.", "example": "이 운동은 효과가 좋아요.", "exampleVi": "Bài tập này có hiệu quả tốt."}
+  {"ko": "습관", "vi": "thói quen", "roman": "seupgwan", "note": "[습꽌]. Hán Việt: tập quán.", "example": "일찍 일어나는 [습관]이 있어요.", "exampleVi": "Tôi có thói quen dậy sớm."},
+  {"ko": "규칙적으로", "vi": "một cách đều đặn, có quy củ", "roman": "gyuchikjeogeuro", "note": "[규칙쩌그로]. 규칙: quy tắc.", "example": "[규칙적으로] 식사하세요.", "exampleVi": "Hãy ăn uống đúng bữa."},
+  {"ko": "꾸준히", "vi": "đều đặn, bền bỉ", "roman": "kkujunhi", "example": "저는 매일 [꾸준히] 걸어요.", "exampleVi": "Ngày nào tôi cũng đi bộ đều đặn."},
+  {"ko": "피곤하다", "vi": "mệt mỏi", "roman": "pigonhada", "example": "요즘 일이 많아서 [피곤해요].", "exampleVi": "Dạo này nhiều việc nên tôi mệt."},
+  {"ko": "스트레스를 받다", "vi": "bị căng thẳng", "roman": "seuteureseureul batda", "note": "받다 [받따]. Trái nghĩa: 스트레스를 풀다 (giải tỏa căng thẳng).", "example": "시험 때문에 [스트레스를 받아요].", "exampleVi": "Tôi bị căng thẳng vì kỳ thi."},
+  {"ko": "과식하다", "vi": "ăn quá nhiều", "roman": "gwasikada", "note": "[과시카다].", "example": "어젯밤에 [과식해서] 배가 아파요.", "exampleVi": "Tối qua ăn quá nhiều nên tôi đau bụng."},
+  {"ko": "체중", "vi": "cân nặng", "roman": "chejung", "note": "Hán Việt: thể trọng. Khẩu ngữ: 몸무게.", "example": "한 달 동안 [체중]이 2킬로그램 늘었어요.", "exampleVi": "Trong một tháng tôi tăng 2 ký."},
+  {"ko": "줄이다", "vi": "giảm bớt (cái gì)", "roman": "jurida", "example": "커피를 하루에 한 잔으로 [줄였어요].", "exampleVi": "Tôi đã giảm cà phê xuống một cốc một ngày."},
+  {"ko": "늘다", "vi": "tăng lên", "roman": "neulda", "note": "Thân từ ㄹ: 늡니다, 느는.", "example": "운동하는 사람이 많이 [늘었어요].", "exampleVi": "Số người tập thể dục đã tăng nhiều."},
+  {"ko": "담배를 끊다", "vi": "bỏ thuốc lá", "roman": "dambaereul kkeunta", "note": "끊다 [끈타]; 끊어요 [끄너요].", "example": "아버지는 작년에 [담배를 끊으셨어요].", "exampleVi": "Bố tôi đã bỏ thuốc lá năm ngoái."},
+  {"ko": "건강 검진", "vi": "khám sức khỏe tổng quát", "roman": "geongang geomjin", "example": "일 년에 한 번 [건강 검진]을 받아요.", "exampleVi": "Mỗi năm tôi khám sức khỏe một lần."},
+  {"ko": "영양", "vi": "dinh dưỡng", "roman": "yeongyang", "example": "콩에는 [영양]이 많아요.", "exampleVi": "Trong đậu có nhiều dinh dưỡng."},
+  {"ko": "채소", "vi": "rau củ", "roman": "chaeso", "example": "고기보다 [채소]를 더 많이 드세요.", "exampleVi": "Hãy ăn rau nhiều hơn thịt."},
+  {"ko": "땀이 나다", "vi": "đổ mồ hôi", "roman": "ttami nada", "example": "운동을 하면 [땀이 나요].", "exampleVi": "Tập thể dục thì đổ mồ hôi."},
+  {"ko": "무리하다", "vi": "làm quá sức", "roman": "murihada", "note": "Hán Việt: vô lý, nhưng nghĩa ở đây là quá sức.", "example": "감기에 걸렸으니까 [무리하지] 마세요.", "exampleVi": "Bạn đang cảm nên đừng làm quá sức."},
+  {"ko": "챙기다", "vi": "lo liệu, chú ý giữ (sức khỏe, bữa ăn)", "roman": "chaenggida", "note": "건강을 챙기다: giữ gìn sức khỏe.", "example": "아침은 꼭 [챙겨] 드세요.", "exampleVi": "Hãy nhớ ăn sáng đầy đủ."},
+  {"ko": "푹", "vi": "(ngủ, nghỉ) thật sâu, thật kỹ", "roman": "puk", "note": "푹 쉬다, 푹 자다.", "example": "주말에는 집에서 [푹] 쉬었어요.", "exampleVi": "Cuối tuần tôi đã nghỉ ngơi thoải mái ở nhà."},
+  {"ko": "효과", "vi": "hiệu quả, tác dụng", "roman": "hyogwa", "note": "Cũng đọc [효꽈]. Hán Việt: hiệu quả.", "example": "이 운동은 [효과]가 좋아요.", "exampleVi": "Bài tập này có hiệu quả tốt."}
  ],
  "grammar": [
   {"pattern": "V-는 게 좋다", "meaning": "nên …, tốt hơn là …", "explanation": "Dùng để khuyên nhẹ nhàng rằng nên làm việc gì. 게 là dạng rút gọn của 것이, nên dạng đầy đủ là -는 것이 좋다. Lời khuyên này mềm hơn -아/어야 하다 (bắt buộc) và chắc chắn hơn -는 게 어때요? (gợi ý, hỏi ý). Khuyên không nên làm thì dùng -지 않는 게 좋다. Chỉ gắn với động từ và 있다 (ở lại).", "rules": [
@@ -28,9 +28,9 @@
    "❌ 창문을 열는 게 좋아요. → ✅ 창문을 여는 게 좋아요. (ㄹ rụng trước ㄴ)",
    "❌ 어제 병원에 가는 게 좋아요. → ✅ 오늘 병원에 가는 게 좋아요. (lời khuyên nói về việc sắp làm)"
   ], "examples": [
-   {"ko": "감기에 걸렸을 때는 푹 쉬는 게 좋아요.", "vi": "Khi bị cảm thì nên nghỉ ngơi cho khỏe."},
-   {"ko": "낮잠은 너무 오래 자지 않는 게 좋아요.", "vi": "Không nên ngủ trưa quá lâu."},
-   {"ko": "건강 검진을 받아 보는 게 좋겠어요.", "vi": "Có lẽ bạn nên đi khám sức khỏe."}
+   {"ko": "감기에 걸렸을 때는 푹 쉬[는 게 좋아요].", "vi": "Khi bị cảm thì nên nghỉ ngơi cho khỏe."},
+   {"ko": "낮잠은 너무 오래 자[지 않는 게 좋아요].", "vi": "Không nên ngủ trưa quá lâu."},
+   {"ko": "건강 검진을 받아 보[는 게 좋겠어요].", "vi": "Có lẽ bạn nên đi khám sức khỏe."}
   ]},
   {"pattern": "A-아/어 보이다", "meaning": "trông (có vẻ) …", "explanation": "Nêu nhận xét dựa trên vẻ ngoài mà mình nhìn thấy: trông mệt, trông khỏe, trông ngon. Chỉ gắn với tính từ. Thì chia ở 보이다: 보여요 (hiện tại), 보였어요 (quá khứ). Với người cần tôn trọng thì nói 보이세요. Khác với câu tả thẳng 피곤해요 (mệt), 피곤해 보여요 chỉ là điều người nói nhìn thấy, sự thật có thể khác.", "rules": [
    {"condition": "Nguyên âm cuối ㅏ, ㅗ", "form": "A + 아 보이다", "sample": "좋다 → 좋아 보여요, 비싸다 → 비싸 보여요"},
@@ -42,9 +42,9 @@
    "❌ 아파요 보여요. → ✅ 아파 보여요. (bỏ 요 ở giữa)",
    "❌ 밖에 비가 와 보여요. → ✅ 밖에 비가 오는 것 같아요. (không dùng với động từ)"
   ], "examples": [
-   {"ko": "오늘 많이 피곤해 보여요. 좀 쉬세요.", "vi": "Hôm nay trông bạn mệt lắm. Bạn nghỉ một chút đi."},
-   {"ko": "할머니가 아주 건강해 보이세요.", "vi": "Bà trông rất khỏe mạnh."},
-   {"ko": "이 비빔밥은 영양도 많고 맛있어 보여요.", "vi": "Món cơm trộn này trông vừa nhiều dinh dưỡng vừa ngon."}
+   {"ko": "오늘 많이 피곤[해 보여요]. 좀 쉬세요.", "vi": "Hôm nay trông bạn mệt lắm. Bạn nghỉ một chút đi."},
+   {"ko": "할머니가 아주 건강[해 보이세요].", "vi": "Bà trông rất khỏe mạnh."},
+   {"ko": "이 비빔밥은 영양도 많고 맛있[어 보여요].", "vi": "Món cơm trộn này trông vừa nhiều dinh dưỡng vừa ngon."}
   ]},
   {"pattern": "V-는 것 같다, V/A-(으)ㄴ 것 같다", "meaning": "hình như …, có vẻ …", "explanation": "Dùng để đoán, hoặc nói ý kiến một cách mềm mỏng: thay vì khẳng định 비싸요 (đắt), nói 비싼 것 같아요 (tôi thấy hơi đắt) nghe lịch sự hơn. Ở Sơ cấp 2 bạn đã học -(으)ㄹ 것 같다 để đoán việc sắp xảy ra; bài này là việc đang diễn ra (-는), việc đã xảy ra (động từ + -(으)ㄴ) và trạng thái hiện tại (tính từ + -(으)ㄴ). So với -아/어 보이다, vốn chỉ dựa vào điều mắt thấy và chỉ đi với tính từ, -것 같다 dùng được với mọi căn cứ và cả động từ.", "rules": [
    {"condition": "Động từ, việc đang diễn ra; 있다/없다", "form": "V + 는 것 같다", "sample": "오다 → 오는 것 같아요, 재미있다 → 재미있는 것 같아요"},
@@ -56,9 +56,9 @@
    "❌ 이 운동이 힘드는 것 같아요. → ✅ 이 운동이 힘든 것 같아요. (tính từ hiện tại dùng -(으)ㄴ)",
    "❌ 내일 비가 온 것 같아요. → ✅ 내일 비가 올 것 같아요. (việc ngày mai dùng -(으)ㄹ)"
   ], "examples": [
-   {"ko": "요즘 체중이 좀 는 것 같아요.", "vi": "Dạo này hình như tôi hơi tăng cân."},
-   {"ko": "동생이 방에서 자는 것 같아요.", "vi": "Hình như em tôi đang ngủ trong phòng."},
-   {"ko": "이 운동은 효과가 좋은 것 같아요.", "vi": "Tôi thấy bài tập này có hiệu quả tốt."}
+   {"ko": "요즘 체중이 좀 [는 것 같아요].", "vi": "Dạo này hình như tôi hơi tăng cân."},
+   {"ko": "동생이 방에서 자[는 것 같아요].", "vi": "Hình như em tôi đang ngủ trong phòng."},
+   {"ko": "이 운동은 효과가 좋[은 것 같아요].", "vi": "Tôi thấy bài tập này có hiệu quả tốt."}
   ]}
  ],
  "dialogue": {
@@ -66,7 +66,7 @@
   "context": "Giờ nghỉ trưa, Mai thấy đồng nghiệp Do-yun trông rất mệt nên hỏi thăm.",
   "speakers": {"A": {"name": "Mai", "nameKo": "마이", "gender": "female"}, "B": {"name": "Do-yun", "nameKo": "도윤", "gender": "male"}},
   "lines": [
-   {"speaker": "A", "ko": "도윤 씨, 얼굴이 피곤해 보여요. 어디 아파요?", "vi": "Anh Do-yun trông mệt thế. Anh ốm ở đâu à?"},
+   {"speaker": "A", "ko": "도윤 씨, 얼굴이 피곤해 보여요. 어디 아파요?", "vi": "Anh Do-yun trông mệt thế. Anh bị ốm à?"},
    {"speaker": "B", "ko": "아픈 건 아닌데 요즘 스트레스를 많이 받아서 잠을 잘 못 자요.", "vi": "Không phải ốm, nhưng dạo này tôi căng thẳng nhiều nên ngủ không ngon."},
    {"speaker": "A", "ko": "커피를 자주 마시지요? 커피는 좀 줄이는 게 좋아요.", "vi": "Anh hay uống cà phê đúng không? Anh nên giảm cà phê đi."},
    {"speaker": "B", "ko": "저도 알아요. 그런데 아침에는 너무 피곤해서 꼭 마시게 돼요.", "vi": "Tôi cũng biết. Nhưng buổi sáng mệt quá nên thế nào tôi cũng uống."},

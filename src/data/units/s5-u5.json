@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"언론","vi":"báo chí, truyền thông","roman":"eollon","note":"Hán Việt: ngôn luận. Đọc là [얼론]. 언론사: cơ quan báo chí; 언론의 자유: tự do ngôn luận, báo chí.","example":"언론은 사회의 문제를 알리는 역할을 한다.","exampleVi":"Báo chí giữ vai trò phản ánh các vấn đề của xã hội."},
-  {"ko":"보도하다","vi":"đưa tin, loan tin","roman":"bodohada","note":"Hán Việt: báo đạo. 보도에 따르면: theo tin đưa.","example":"모든 방송이 그 사건을 크게 보도했다.","exampleVi":"Tất cả các đài đều đưa tin lớn về vụ việc đó."},
-  {"ko":"취재하다","vi":"lấy tin, tác nghiệp báo chí","roman":"chwijaehada","note":"Hán Việt: thủ tài (lấy tư liệu).","example":"기자는 사고 현장을 직접 취재했다.","exampleVi":"Phóng viên trực tiếp lấy tin tại hiện trường tai nạn."},
-  {"ko":"속보","vi":"tin nhanh, tin nóng","roman":"sokbo","note":"Hán Việt: tốc báo. Đọc là [속뽀].","example":"방금 지진 속보가 떴다.","exampleVi":"Vừa có tin nhanh về động đất."},
-  {"ko":"특종","vi":"tin độc quyền, tin sốt dẻo","roman":"teukjong","note":"Hán Việt: đặc chủng. Đọc là [특쫑].","example":"그 기자는 특종을 잡아 유명해졌다.","exampleVi":"Phóng viên ấy nổi tiếng nhờ săn được tin độc quyền."},
-  {"ko":"오보","vi":"tin sai, đưa tin nhầm","roman":"obo","note":"Hán Việt: ngộ báo.","example":"신문사는 오보를 인정하고 사과했다.","exampleVi":"Tòa báo đã thừa nhận đưa tin sai và xin lỗi."},
-  {"ko":"가짜 뉴스","vi":"tin giả","roman":"gajja nyuseu","example":"가짜 뉴스는 진짜보다 더 빨리 퍼지기도 한다.","exampleVi":"Tin giả có khi lan nhanh hơn tin thật."},
-  {"ko":"사설","vi":"bài xã luận","roman":"saseol","note":"Hán Việt: xã thuyết. Bài nêu quan điểm chính thức của tờ báo.","example":"오늘 사설은 교육 정책을 다루었다.","exampleVi":"Bài xã luận hôm nay bàn về chính sách giáo dục."},
-  {"ko":"시사","vi":"thời sự","roman":"sisa","note":"Hán Việt: thời sự. 시사 프로그램: chương trình thời sự.","example":"아버지는 시사 프로그램을 즐겨 보신다.","exampleVi":"Bố tôi thích xem chương trình thời sự."},
-  {"ko":"독자","vi":"độc giả","roman":"dokja","note":"Hán Việt: độc giả. Đọc là [독짜].","example":"독자들의 의견이 신문사에 쏟아졌다.","exampleVi":"Ý kiến độc giả dồn dập gửi về tòa báo."},
-  {"ko":"구독하다","vi":"đặt mua dài hạn, đăng ký theo dõi","roman":"gudokada","note":"독 là “đọc” (độc). Đọc là [구도카다]. Dùng cho báo, tạp chí và cả kênh trên mạng.","example":"나는 경제 신문을 구독하고 있다.","exampleVi":"Tôi đang đặt mua dài hạn một tờ báo kinh tế."},
-  {"ko":"여론","vi":"dư luận","roman":"yeoron","note":"Hán Việt: dư luận. 여론 조사: thăm dò dư luận.","example":"정부는 여론을 듣고 계획을 바꾸었다.","exampleVi":"Chính phủ đã lắng nghe dư luận và thay đổi kế hoạch."},
-  {"ko":"공정성","vi":"tính công bằng, công tâm","roman":"gongjeongseong","note":"Hán Việt: công chính tính. Đọc là [공정썽].","example":"언론은 공정성을 지켜야 한다.","exampleVi":"Báo chí phải giữ sự công tâm."},
-  {"ko":"객관적","vi":"(mang tính) khách quan","roman":"gaekgwanjeok","note":"Hán Việt: khách quan đích. Đọc là [객꽌적]. Trái nghĩa: 주관적 (chủ quan).","example":"기사는 객관적인 사실을 바탕으로 써야 한다.","exampleVi":"Bài báo phải viết dựa trên sự thật khách quan."},
-  {"ko":"왜곡하다","vi":"bóp méo, xuyên tạc","roman":"waegokada","note":"Hán Việt: oa khúc. Đọc là [왜고카다].","example":"그 기사는 인터뷰 내용을 왜곡했다.","exampleVi":"Bài báo đó đã bóp méo nội dung phỏng vấn."},
-  {"ko":"출처","vi":"nguồn (tin, trích dẫn)","roman":"chulcheo","note":"Hán Việt: xuất xứ. 출처를 밝히다: nêu rõ nguồn.","example":"출처가 분명하지 않은 글은 믿기 어렵다.","exampleVi":"Bài viết không rõ nguồn thì khó tin."},
-  {"ko":"검증하다","vi":"kiểm chứng","roman":"geomjeunghada","note":"Hán Việt: kiểm chứng.","example":"기자들은 자료를 하나하나 검증했다.","exampleVi":"Các phóng viên kiểm chứng từng tài liệu một."},
-  {"ko":"제보하다","vi":"cung cấp tin, báo tin cho báo đài","roman":"jebohada","note":"Hán Việt: đề báo. 제보자: người cung cấp tin.","example":"한 시민이 사고 영상을 방송국에 제보했다.","exampleVi":"Một người dân đã gửi đoạn phim vụ tai nạn cho đài truyền hình."},
-  {"ko":"퍼뜨리다","vi":"tung ra, lan truyền (tin, bệnh)","roman":"peotteurida","note":"Dạng tự động: 퍼지다 (lan ra).","example":"확인되지 않은 소문을 퍼뜨리지 마세요.","exampleVi":"Đừng lan truyền tin đồn chưa được xác minh."},
-  {"ko":"논란이 되다","vi":"gây tranh cãi","roman":"nollani doeda","note":"논란: luận nạn. Đọc là [놀라니].","example":"그 배우의 발언이 논란이 되고 있다.","exampleVi":"Phát ngôn của diễn viên đó đang gây tranh cãi."}
+  {"ko":"언론","vi":"báo chí, truyền thông","roman":"eollon","note":"Hán Việt: ngôn luận. Đọc là [얼론]. 언론사: cơ quan báo chí; 언론의 자유: tự do ngôn luận, báo chí.","example":"[언론]은 사회의 문제를 알리는 역할을 한다.","exampleVi":"Báo chí giữ vai trò phản ánh các vấn đề của xã hội."},
+  {"ko":"보도하다","vi":"đưa tin, loan tin","roman":"bodohada","note":"Hán Việt: báo đạo. 보도에 따르면: theo tin đưa.","example":"모든 방송이 그 사건을 크게 [보도했다].","exampleVi":"Tất cả các đài đều đưa tin lớn về vụ việc đó."},
+  {"ko":"취재하다","vi":"lấy tin, tác nghiệp báo chí","roman":"chwijaehada","note":"Hán Việt: thủ tài (lấy tư liệu).","example":"기자는 사고 현장을 직접 [취재했다].","exampleVi":"Phóng viên trực tiếp lấy tin tại hiện trường tai nạn."},
+  {"ko":"속보","vi":"tin nhanh, tin nóng","roman":"sokbo","note":"Hán Việt: tốc báo. Đọc là [속뽀].","example":"방금 지진 [속보]가 떴다.","exampleVi":"Vừa có tin nhanh về động đất."},
+  {"ko":"특종","vi":"tin độc quyền, tin sốt dẻo","roman":"teukjong","note":"Hán Việt: đặc chủng. Đọc là [특쫑].","example":"그 기자는 [특종]을 잡아 유명해졌다.","exampleVi":"Phóng viên ấy nổi tiếng nhờ săn được tin độc quyền."},
+  {"ko":"오보","vi":"tin sai, đưa tin nhầm","roman":"obo","note":"Hán Việt: ngộ báo.","example":"신문사는 [오보]를 인정하고 사과했다.","exampleVi":"Tòa báo đã thừa nhận đưa tin sai và xin lỗi."},
+  {"ko":"가짜 뉴스","vi":"tin giả","roman":"gajja nyuseu","example":"[가짜 뉴스]는 진짜보다 더 빨리 퍼지기도 한다.","exampleVi":"Tin giả có khi lan nhanh hơn tin thật."},
+  {"ko":"사설","vi":"bài xã luận","roman":"saseol","note":"Hán Việt: xã thuyết. Bài nêu quan điểm chính thức của tờ báo.","example":"오늘 [사설]은 교육 정책을 다루었다.","exampleVi":"Bài xã luận hôm nay bàn về chính sách giáo dục."},
+  {"ko":"시사","vi":"thời sự","roman":"sisa","note":"Hán Việt: thời sự. 시사 프로그램: chương trình thời sự.","example":"아버지는 [시사] 프로그램을 즐겨 보신다.","exampleVi":"Bố tôi thích xem chương trình thời sự."},
+  {"ko":"독자","vi":"độc giả","roman":"dokja","note":"Hán Việt: độc giả. Đọc là [독짜].","example":"[독자]들의 의견이 신문사에 쏟아졌다.","exampleVi":"Ý kiến độc giả dồn dập gửi về tòa báo."},
+  {"ko":"구독하다","vi":"đặt mua dài hạn, đăng ký theo dõi","roman":"gudokada","note":"독 là “đọc” (độc). Đọc là [구도카다]. Dùng cho báo, tạp chí và cả kênh trên mạng.","example":"나는 경제 신문을 [구독하고] 있다.","exampleVi":"Tôi đang đặt mua dài hạn một tờ báo kinh tế."},
+  {"ko":"여론","vi":"dư luận","roman":"yeoron","note":"Hán Việt: dư luận. 여론 조사: thăm dò dư luận.","example":"정부는 [여론]을 듣고 계획을 바꾸었다.","exampleVi":"Chính phủ đã lắng nghe dư luận và thay đổi kế hoạch."},
+  {"ko":"공정성","vi":"tính công bằng, công tâm","roman":"gongjeongseong","note":"Hán Việt: công chính tính. Đọc là [공정썽].","example":"언론은 [공정성]을 지켜야 한다.","exampleVi":"Báo chí phải giữ sự công tâm."},
+  {"ko":"객관적","vi":"(mang tính) khách quan","roman":"gaekgwanjeok","note":"Hán Việt: khách quan đích. Đọc là [객꽌적]. Trái nghĩa: 주관적 (chủ quan).","example":"기사는 [객관적]인 사실을 바탕으로 써야 한다.","exampleVi":"Bài báo phải viết dựa trên sự thật khách quan."},
+  {"ko":"왜곡하다","vi":"bóp méo, xuyên tạc","roman":"waegokada","note":"Hán Việt: oa khúc. Đọc là [왜고카다].","example":"그 기사는 인터뷰 내용을 [왜곡했다].","exampleVi":"Bài báo đó đã bóp méo nội dung phỏng vấn."},
+  {"ko":"출처","vi":"nguồn (tin, trích dẫn)","roman":"chulcheo","note":"Hán Việt: xuất xứ. 출처를 밝히다: nêu rõ nguồn.","example":"[출처]가 분명하지 않은 글은 믿기 어렵다.","exampleVi":"Bài viết không rõ nguồn thì khó tin."},
+  {"ko":"검증하다","vi":"kiểm chứng","roman":"geomjeunghada","note":"Hán Việt: kiểm chứng.","example":"기자들은 자료를 하나하나 [검증했다].","exampleVi":"Các phóng viên kiểm chứng từng tài liệu một."},
+  {"ko":"제보하다","vi":"cung cấp tin, báo tin cho báo đài","roman":"jebohada","note":"Hán Việt: đề báo. 제보자: người cung cấp tin.","example":"한 시민이 사고 영상을 방송국에 [제보했다].","exampleVi":"Một người dân đã gửi đoạn phim vụ tai nạn cho đài truyền hình."},
+  {"ko":"퍼뜨리다","vi":"tung ra, lan truyền (tin, bệnh)","roman":"peotteurida","note":"Dạng tự động: 퍼지다 (lan ra).","example":"확인되지 않은 소문을 [퍼뜨리지] 마세요.","exampleVi":"Đừng lan truyền tin đồn chưa được xác minh."},
+  {"ko":"논란이 되다","vi":"gây tranh cãi","roman":"nollani doeda","note":"논란: luận nạn. Đọc là [놀라니].","example":"그 배우의 발언이 [논란이 되고] 있다.","exampleVi":"Phát ngôn của diễn viên đó đang gây tranh cãi."}
  ],
  "grammar": [
   {"pattern":"V-고 말다","meaning":"(1) Rốt cuộc đã... mất rồi (2) Nhất định sẽ...","explanation":"Nghĩa thứ nhất: một việc ngoài ý muốn cuối cùng vẫn xảy ra, người nói thấy tiếc hoặc bất lực. Khi đó hầu như luôn ở quá khứ -고 말았다 và hay đi với 결국, 그만, 끝내. Nghĩa thứ hai: quyết tâm mạnh mẽ của người nói, dùng dạng -고 말겠다 hoặc -고야 말겠다, chủ ngữ là ngôi thứ nhất. Chỉ kết hợp với động từ, không dùng với tính từ. Không thêm -았/었- vào trước -고. Với nghĩa tiếc nuối, không dùng câu mệnh lệnh hay đề nghị, và không dùng cho kết quả vui được mong đợi từ trước.","rules":[
@@ -30,9 +30,9 @@
    "Dùng với tính từ: ❌ 일이 어렵고 말았다. → ✅ 일이 어려워지고 말았다.",
    "Dùng cho tin vui: ❌ 드디어 우리 팀이 우승하고 말았다! → ✅ 드디어 우리 팀이 우승했다!"
   ],"examples":[
-   {"ko":"확인도 하지 않고 서두르다가 오보를 내고 말았다.","vi":"Vội vàng chẳng kiểm tra gì, rốt cuộc tôi đã đưa tin sai mất rồi."},
-   {"ko":"100년 된 신문사가 결국 문을 닫고 말았다.","vi":"Tòa báo trăm năm tuổi rốt cuộc đã phải đóng cửa."},
-   {"ko":"이 사건의 진실을 꼭 밝히고 말겠습니다.","vi":"Tôi nhất định sẽ làm sáng tỏ sự thật của vụ việc này."}
+   {"ko":"확인도 하지 않고 서두르다가 오보를 내[고 말았다].","vi":"Vội vàng chẳng kiểm tra gì, rốt cuộc tôi đã đưa tin sai mất rồi."},
+   {"ko":"100년 된 신문사가 결국 문을 닫[고 말았다].","vi":"Tòa báo trăm năm tuổi rốt cuộc đã phải đóng cửa."},
+   {"ko":"이 사건의 진실을 꼭 밝히[고 말겠습니다].","vi":"Tôi nhất định sẽ làm sáng tỏ sự thật của vụ việc này."}
   ]},
   {"pattern":"V/A-(ㄴ/는)다지요?","meaning":"Nghe nói... phải không?","explanation":"Dùng để hỏi xác nhận nhẹ nhàng một điều người nói đã nghe hay đọc được, khi nghĩ rằng người nghe cũng biết. Đây là dạng kết hợp của lời dẫn gián tiếp -다고 하다 và -지요?, dùng trong khẩu ngữ; nói nhanh thành -다죠?. Câu không tỏ ngạc nhiên nhiều như -다면서요? (đã học), mà giống mở chuyện, tìm sự đồng tình. Không dùng cho điều chính mình vừa trực tiếp thấy; khi đó dùng -네요 hoặc -지요?. Nói với bạn bè thì dùng -다지?. Với danh từ dùng (이)라지요?, với tương lai dùng -(으)ㄹ 거라지요?.","rules":[
    {"condition":"Động từ hiện tại","form":"V + ㄴ/는다지요?","sample":"오르다 → 오른다지요?, 읽다 → 읽는다지요?, 만들다 → 만든다지요?"},
@@ -44,9 +44,9 @@
    "Dùng -다지요 với danh từ: ❌ 저분이 앵커다지요? → ✅ 저분이 앵커라지요?",
    "Dùng cho điều mình đang thấy: ❌ (nhìn ra cửa sổ) 밖에 눈이 온다지요? → ✅ 밖에 눈이 오네요."
   ],"examples":[
-   {"ko":"요즘 젊은 사람들은 종이 신문을 거의 안 읽는다지요?","vi":"Nghe nói giới trẻ dạo này hầu như không đọc báo giấy phải không?"},
-   {"ko":"그 보도가 오보였다지요?","vi":"Nghe nói bản tin đó là tin sai phải không?"},
-   {"ko":"올겨울은 작년보다 춥다지요?","vi":"Nghe nói mùa đông năm nay lạnh hơn năm ngoái phải không?"}
+   {"ko":"요즘 젊은 사람들은 종이 신문을 거의 안 읽[는다지요]?","vi":"Nghe nói giới trẻ dạo này hầu như không đọc báo giấy phải không?"},
+   {"ko":"그 보도가 오보[였다지요]?","vi":"Nghe nói bản tin đó là tin sai phải không?"},
+   {"ko":"올겨울은 작년보다 춥[다지요]?","vi":"Nghe nói mùa đông năm nay lạnh hơn năm ngoái phải không?"}
   ]},
   {"pattern":"V-는 한","meaning":"Chừng nào còn..., miễn là...","explanation":"Nêu điều kiện kéo dài: trong suốt thời gian điều kiện ở vế trước còn được giữ thì điều ở vế sau còn đúng. 한 có gốc Hán 限 (hạn, giới hạn). Vế trước là trạng thái hay hành động kéo dài, không phải việc xảy ra trong chốc lát; không thêm -았/었- vào trước. Vế sau ở hiện tại hoặc tương lai, thường là lời khẳng định, hứa hẹn hay cảnh báo. Dạng phủ định -지 않는 한 rất hay gặp, nghĩa là “trừ phi, chừng nào chưa”. Mạnh và trang trọng hơn -(으)면, vốn chỉ nêu giả định đơn thuần. Cụm cố định: 가능한 한 (trong chừng mực có thể).","rules":[
    {"condition":"Động từ, 있다/없다","form":"V + 는 한","sample":"살다 → 사는 한, 있다 → 있는 한, 지키다 → 지키는 한"},
@@ -57,9 +57,9 @@
    "Vế sau là việc đã qua: ❌ 독자가 있는 한 신문을 만들었다. → ✅ 독자가 있는 한 신문을 만들 것이다.",
    "Thiếu 한 thứ hai trong cụm cố định: ❌ 가능한 빨리 → ✅ 가능한 한 빨리."
   ],"examples":[
-   {"ko":"독자가 있는 한 종이 신문은 사라지지 않을 것이다.","vi":"Chừng nào còn độc giả thì báo giấy sẽ không biến mất."},
-   {"ko":"출처를 밝히지 않는 한 그 글을 믿을 수 없다.","vi":"Chừng nào chưa nêu rõ nguồn thì không thể tin bài viết đó."},
-   {"ko":"제가 이 일을 맡고 있는 한 사실만 보도하겠습니다.","vi":"Chừng nào tôi còn phụ trách việc này, tôi sẽ chỉ đưa tin đúng sự thật."}
+   {"ko":"독자가 있[는 한] 종이 신문은 사라지지 않을 것이다.","vi":"Chừng nào còn độc giả thì báo giấy sẽ không biến mất."},
+   {"ko":"출처를 밝히[지 않는 한] 그 글을 믿을 수 없다.","vi":"Chừng nào chưa nêu rõ nguồn thì không thể tin bài viết đó."},
+   {"ko":"제가 이 일을 맡고 있[는 한] 사실만 보도하겠습니다.","vi":"Chừng nào tôi còn phụ trách việc này, tôi sẽ chỉ đưa tin đúng sự thật."}
   ]}
  ],
  "dialogue": {"title":"Trong phòng biên tập","context":"Buổi tối ở tòa soạn, phóng viên Lan báo cáo với tổng biên tập Dohyun về một tin đang lan trên mạng.","speakers":{"A":{"name":"Lan","nameKo":"란","gender":"female"},"B":{"name":"Dohyun","nameKo":"도현","gender":"male"}},"lines":[

@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"수도권","vi":"vùng thủ đô","roman":"sudogwon","note":"Hán Việt: thủ đô quyển. Gồm Seoul, Incheon và tỉnh Gyeonggi. Đọc là [수도꿘].","example":"많은 젊은이가 일자리를 찾아 수도권으로 온다.","exampleVi":"Nhiều người trẻ đến vùng thủ đô tìm việc làm."},
-  {"ko":"도심","vi":"khu trung tâm thành phố","roman":"dosim","note":"Hán Việt: đô tâm.","example":"주말에는 도심의 일부 도로에 차가 다닐 수 없다.","exampleVi":"Cuối tuần, xe cộ không được đi vào một số tuyến đường ở trung tâm."},
-  {"ko":"번화가","vi":"khu phố sầm uất","roman":"beonhwaga","note":"Hán Việt: phồn hoa nhai.","example":"명동은 외국인이 많이 찾는 번화가이다.","exampleVi":"Myeongdong là khu phố sầm uất có nhiều người nước ngoài tìm đến."},
-  {"ko":"중심지","vi":"nơi trung tâm, đầu não","roman":"jungsimji","note":"Hán Việt: trung tâm địa.","example":"여의도는 금융의 중심지로 알려져 있다.","exampleVi":"Yeouido được biết đến là trung tâm tài chính."},
-  {"ko":"도읍","vi":"kinh đô (thời xưa)","roman":"doeup","note":"Hán Việt: đô ấp. Từ dùng trong lịch sử; thủ đô ngày nay là 수도.","example":"조선은 한양을 도읍으로 정했다.","exampleVi":"Triều Joseon chọn Hanyang làm kinh đô."},
-  {"ko":"성곽","vi":"thành quách, tường thành","roman":"seonggwak","note":"Hán Việt: thành quách.","example":"성곽을 따라 걸으면 서울 시내가 한눈에 보인다.","exampleVi":"Đi dọc tường thành, ta thấy toàn cảnh nội thành Seoul."},
-  {"ko":"고층 건물","vi":"tòa nhà cao tầng","roman":"gocheung geonmul","note":"고층: cao tầng; 건물: kiến vật.","example":"강남에는 고층 건물이 줄지어 서 있다.","exampleVi":"Ở Gangnam, các tòa nhà cao tầng đứng san sát thành dãy."},
-  {"ko":"골목길","vi":"ngõ hẻm","roman":"golmokgil","note":"Đọc là [골목낄].","example":"오래된 골목길에 작은 책방이 하나둘 생겼다.","exampleVi":"Trong con ngõ cũ, các hiệu sách nhỏ lần lượt mọc lên."},
-  {"ko":"명소","vi":"địa điểm nổi tiếng","roman":"myeongso","note":"Hán Việt: danh sở. 관광 명소: điểm du lịch nổi tiếng.","example":"이 다리는 사진을 찍기 좋은 명소로 유명하다.","exampleVi":"Cây cầu này nổi tiếng là địa điểm đẹp để chụp ảnh."},
-  {"ko":"녹지","vi":"mảng xanh, không gian xanh (đô thị)","roman":"nokji","note":"Hán Việt: lục địa (綠地, đất trồng cây xanh), khác với 육지 là “lục địa” (đất liền). Đọc là [녹찌].","example":"도심에 녹지가 많으면 여름에 덜 덥다.","exampleVi":"Khu trung tâm có nhiều mảng xanh thì mùa hè bớt nóng."},
-  {"ko":"상권","vi":"khu vực buôn bán, địa bàn kinh doanh","roman":"sanggwon","note":"Hán Việt: thương quyển. Đọc là [상꿘].","example":"지하철역이 생기면서 주변 상권이 커졌다.","exampleVi":"Khi có ga tàu điện ngầm, khu buôn bán xung quanh lớn lên."},
-  {"ko":"밀집하다","vi":"tập trung dày đặc","roman":"miljipada","note":"Hán Việt: mật tập. Đọc là [밀찌파다]. Hay dùng: 밀집한 지역, 밀집해 있다.","example":"이 지역에는 출판사가 밀집해 있다.","exampleVi":"Các nhà xuất bản tập trung dày đặc ở khu vực này."},
-  {"ko":"어우러지다","vi":"hòa quyện, hài hòa với nhau","roman":"eoureojida","note":"Đi với N와/과 hoặc 한데 어우러지다.","example":"한옥과 현대식 건물이 자연스럽게 어우러져 있다.","exampleVi":"Nhà hanok và công trình hiện đại hòa quyện với nhau một cách tự nhiên."},
-  {"ko":"공존하다","vi":"cùng tồn tại","roman":"gongjonhada","note":"Hán Việt: cộng tồn.","example":"서울은 과거와 현재가 공존하는 도시이다.","exampleVi":"Seoul là thành phố nơi quá khứ và hiện tại cùng tồn tại."},
-  {"ko":"변모하다","vi":"thay đổi diện mạo","roman":"byeonmohada","note":"Hán Việt: biến mạo. Thường dùng: N(으)로 변모하다.","example":"공장 지대가 예술 거리로 변모했다.","exampleVi":"Khu nhà máy đã thay đổi diện mạo, trở thành con phố nghệ thuật."},
-  {"ko":"조성하다","vi":"xây dựng, tạo lập (công viên, khu vực)","roman":"joseonghada","note":"Hán Việt: tạo thành. Hay đi với 공원, 숲, 단지, 분위기.","example":"시는 강가에 넓은 공원을 조성했다.","exampleVi":"Thành phố đã xây dựng một công viên rộng ven sông."},
-  {"ko":"재개발","vi":"tái phát triển, cải tạo đô thị","roman":"jaegaebal","note":"Hán Việt: tái khai phát.","example":"재개발로 동네의 모습이 완전히 달라졌다.","exampleVi":"Việc cải tạo đô thị làm bộ mặt khu phố thay đổi hoàn toàn."},
-  {"ko":"간직하다","vi":"gìn giữ, lưu giữ","roman":"ganjikada","note":"Đọc là [간지카다].","example":"북촌은 옛 서울의 모습을 잘 간직하고 있다.","exampleVi":"Bukchon lưu giữ rất tốt dáng vẻ Seoul xưa."},
-  {"ko":"활기가 넘치다","vi":"tràn đầy sức sống, nhộn nhịp","roman":"hwalgiga neomchida","note":"활기: hoạt khí.","example":"새벽 시장은 언제나 활기가 넘친다.","exampleVi":"Chợ sớm lúc nào cũng tràn đầy sức sống."},
-  {"ko":"상징하다","vi":"tượng trưng cho","roman":"sangjinghada","note":"Hán Việt: tượng trưng. Danh từ: 상징.","example":"한강은 서울의 발전을 상징한다.","exampleVi":"Sông Hàn tượng trưng cho sự phát triển của Seoul."}
+  {"ko":"수도권","vi":"vùng thủ đô","roman":"sudogwon","note":"Hán Việt: thủ đô quyển. Gồm Seoul, Incheon và tỉnh Gyeonggi. Đọc là [수도꿘].","example":"많은 젊은이가 일자리를 찾아 [수도권]으로 온다.","exampleVi":"Nhiều người trẻ đến vùng thủ đô tìm việc làm."},
+  {"ko":"도심","vi":"khu trung tâm thành phố","roman":"dosim","note":"Hán Việt: đô tâm.","example":"주말에는 [도심]의 일부 도로에 차가 다닐 수 없다.","exampleVi":"Cuối tuần, xe cộ không được đi vào một số tuyến đường ở trung tâm."},
+  {"ko":"번화가","vi":"khu phố sầm uất","roman":"beonhwaga","note":"Hán Việt: phồn hoa nhai.","example":"명동은 외국인이 많이 찾는 [번화가]이다.","exampleVi":"Myeongdong là khu phố sầm uất có nhiều người nước ngoài tìm đến."},
+  {"ko":"중심지","vi":"nơi trung tâm, đầu não","roman":"jungsimji","note":"Hán Việt: trung tâm địa.","example":"여의도는 금융의 [중심지]로 알려져 있다.","exampleVi":"Yeouido được biết đến là trung tâm tài chính."},
+  {"ko":"도읍","vi":"kinh đô (thời xưa)","roman":"doeup","note":"Hán Việt: đô ấp. Từ dùng trong lịch sử; thủ đô ngày nay là 수도.","example":"조선은 한양을 [도읍]으로 정했다.","exampleVi":"Triều Joseon chọn Hanyang làm kinh đô."},
+  {"ko":"성곽","vi":"thành quách, tường thành","roman":"seonggwak","note":"Hán Việt: thành quách.","example":"[성곽]을 따라 걸으면 서울 시내가 한눈에 보인다.","exampleVi":"Đi dọc tường thành, ta thấy toàn cảnh nội thành Seoul."},
+  {"ko":"고층 건물","vi":"tòa nhà cao tầng","roman":"gocheung geonmul","note":"고층: cao tầng; 건물: kiến vật.","example":"강남에는 [고층 건물]이 줄지어 서 있다.","exampleVi":"Ở Gangnam, các tòa nhà cao tầng đứng san sát thành dãy."},
+  {"ko":"골목길","vi":"ngõ hẻm","roman":"golmokgil","note":"Đọc là [골목낄].","example":"오래된 [골목길]에 작은 책방이 하나둘 생겼다.","exampleVi":"Trong con ngõ cũ, các hiệu sách nhỏ lần lượt mọc lên."},
+  {"ko":"명소","vi":"địa điểm nổi tiếng","roman":"myeongso","note":"Hán Việt: danh sở. 관광 명소: điểm du lịch nổi tiếng.","example":"이 다리는 사진을 찍기 좋은 [명소]로 유명하다.","exampleVi":"Cây cầu này nổi tiếng là địa điểm đẹp để chụp ảnh."},
+  {"ko":"녹지","vi":"mảng xanh, không gian xanh (đô thị)","roman":"nokji","note":"Hán Việt: lục địa (綠地, đất trồng cây xanh), khác với 육지 là “lục địa” (đất liền). Đọc là [녹찌].","example":"도심에 [녹지]가 많으면 여름에 덜 덥다.","exampleVi":"Khu trung tâm có nhiều mảng xanh thì mùa hè bớt nóng."},
+  {"ko":"상권","vi":"khu vực buôn bán, địa bàn kinh doanh","roman":"sanggwon","note":"Hán Việt: thương quyển. Đọc là [상꿘].","example":"지하철역이 생기면서 주변 [상권]이 커졌다.","exampleVi":"Khi có ga tàu điện ngầm, khu buôn bán xung quanh lớn lên."},
+  {"ko":"밀집하다","vi":"tập trung dày đặc","roman":"miljipada","note":"Hán Việt: mật tập. Đọc là [밀찌파다]. Hay dùng: 밀집한 지역, 밀집해 있다.","example":"이 지역에는 출판사가 [밀집해] 있다.","exampleVi":"Các nhà xuất bản tập trung dày đặc ở khu vực này."},
+  {"ko":"어우러지다","vi":"hòa quyện, hài hòa với nhau","roman":"eoureojida","note":"Đi với N와/과 hoặc 한데 어우러지다.","example":"한옥과 현대식 건물이 자연스럽게 [어우러져] 있다.","exampleVi":"Nhà hanok và công trình hiện đại hòa quyện với nhau một cách tự nhiên."},
+  {"ko":"공존하다","vi":"cùng tồn tại","roman":"gongjonhada","note":"Hán Việt: cộng tồn.","example":"서울은 과거와 현재가 [공존하는] 도시이다.","exampleVi":"Seoul là thành phố nơi quá khứ và hiện tại cùng tồn tại."},
+  {"ko":"변모하다","vi":"thay đổi diện mạo","roman":"byeonmohada","note":"Hán Việt: biến mạo. Thường dùng: N(으)로 변모하다.","example":"공장 지대가 예술 거리로 [변모했다].","exampleVi":"Khu nhà máy đã thay đổi diện mạo, trở thành con phố nghệ thuật."},
+  {"ko":"조성하다","vi":"xây dựng, tạo lập (công viên, khu vực)","roman":"joseonghada","note":"Hán Việt: tạo thành. Hay đi với 공원, 숲, 단지, 분위기.","example":"시는 강가에 넓은 공원을 [조성했다].","exampleVi":"Thành phố đã xây dựng một công viên rộng ven sông."},
+  {"ko":"재개발","vi":"tái phát triển, cải tạo đô thị","roman":"jaegaebal","note":"Hán Việt: tái khai phát.","example":"[재개발]로 동네의 모습이 완전히 달라졌다.","exampleVi":"Việc cải tạo đô thị làm bộ mặt khu phố thay đổi hoàn toàn."},
+  {"ko":"간직하다","vi":"gìn giữ, lưu giữ","roman":"ganjikada","note":"Đọc là [간지카다].","example":"북촌은 옛 서울의 모습을 잘 [간직하고] 있다.","exampleVi":"Bukchon lưu giữ rất tốt dáng vẻ Seoul xưa."},
+  {"ko":"활기가 넘치다","vi":"tràn đầy sức sống, nhộn nhịp","roman":"hwalgiga neomchida","note":"활기: hoạt khí.","example":"새벽 시장은 언제나 [활기가 넘친다].","exampleVi":"Chợ sớm lúc nào cũng tràn đầy sức sống."},
+  {"ko":"상징하다","vi":"tượng trưng cho","roman":"sangjinghada","note":"Hán Việt: tượng trưng. Danh từ: 상징.","example":"한강은 서울의 발전을 [상징한다].","exampleVi":"Sông Hàn tượng trưng cho sự phát triển của Seoul."}
  ],
  "grammar": [
   {"pattern":"V/A-(으)ㄴ/는 만큼","meaning":"(1) Bằng, tương xứng với mức... (2) Vì... nên (tương xứng)","explanation":"Mẫu này có hai nghĩa. Nghĩa thứ nhất là mức độ: việc ở vế sau bằng hoặc tương ứng với mức ở vế trước (노력한 만큼: bao nhiêu công sức thì bấy nhiêu). Nghĩa thứ hai là căn cứ: vì có thực tế ở vế trước nên kết quả, yêu cầu hay kỳ vọng ở vế sau là hợp lý; với nghĩa này vế sau dùng được câu đề nghị, mệnh lệnh hay -아/어야 하다. Cách nói hơi trang trọng, hay gặp trong bài báo, bài phát biểu. Khác -아/어서 chỉ nêu nguyên nhân đơn thuần, 만큼 nhấn rằng hai vế tương xứng. Khi đứng sau danh từ để so sánh thì viết liền (서울만큼), đứng sau định ngữ thì viết cách (넓은 만큼).","rules":[
@@ -32,9 +32,9 @@
    "Thiếu 인 khi nêu căn cứ: ❌ 수도만큼 인구가 많다 (khi muốn nói “vì là thủ đô”) → ✅ 수도인 만큼 인구가 많다.",
    "Viết liền sau định ngữ: ❌ 노력한만큼 → ✅ 노력한 만큼."
   ],"examples":[
-   {"ko":"도시는 아는 만큼 보인다.","vi":"Ta hiểu đến đâu thì nhìn thấy thành phố đến đó."},
-   {"ko":"서울은 한국의 수도인 만큼 교통이 편리하다.","vi":"Seoul là thủ đô của Hàn Quốc nên giao thông thuận tiện."},
-   {"ko":"많은 사람이 이용하는 만큼 안전에 신경을 써야 합니다.","vi":"Vì có nhiều người sử dụng nên phải chú ý đến an toàn."}
+   {"ko":"도시는 아[는 만큼] 보인다.","vi":"Ta hiểu đến đâu thì nhìn thấy thành phố đến đó."},
+   {"ko":"서울은 한국의 수도[인 만큼] 교통이 편리하다.","vi":"Seoul là thủ đô của Hàn Quốc nên giao thông thuận tiện."},
+   {"ko":"많은 사람이 이용하[는 만큼] 안전에 신경을 써야 합니다.","vi":"Vì có nhiều người sử dụng nên phải chú ý đến an toàn."}
   ]},
   {"pattern":"V/A-(으)ㄹ 뿐이다","meaning":"Chỉ... mà thôi","explanation":"Giới hạn rằng ngoài điều được nói ra thì không còn gì khác, thường để hạ thấp mức độ, khiêm tốn hoặc phủ nhận sự hiểu lầm. Dùng với động từ, tính từ và danh từ (N일 뿐이다, N뿐이다). Trước -(으)ㄹ 뿐이다 có thể thêm -았/었- cho việc đã xảy ra. Vế đứng trước hay là câu phủ định hoặc câu nêu điều bị bác bỏ: “không phải..., chỉ là...”. Không dùng trong câu mệnh lệnh, đề nghị. Đừng nhầm với -(으)ㄹ 뿐만 아니라 “không những... mà còn”, có nghĩa ngược lại: thêm vào chứ không giới hạn.","rules":[
    {"condition":"Thân từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V/A + ㄹ 뿐이다","sample":"하다 → 할 뿐이다, 다르다 → 다를 뿐이다, 만들다 → 만들 뿐이다"},
@@ -46,9 +46,9 @@
    "Dùng định ngữ hiện tại -는: ❌ 저는 사실을 말하는 뿐이다. → ✅ 저는 사실을 말할 뿐이다.",
    "Dùng trong mệnh lệnh: ❌ 조용히 들을 뿐이세요. → ✅ 조용히 듣기만 하세요."
   ],"examples":[
-   {"ko":"건물은 바뀌었지만 골목길은 이름이 달라졌을 뿐이다.","vi":"Các tòa nhà đã thay đổi, còn con ngõ thì chỉ khác tên mà thôi."},
-   {"ko":"저는 안내를 조금 도왔을 뿐입니다.","vi":"Tôi chỉ giúp hướng dẫn một chút thôi ạ."},
-   {"ko":"그 이야기는 소문일 뿐이니까 믿지 마세요.","vi":"Chuyện đó chỉ là tin đồn thôi, đừng tin."}
+   {"ko":"건물은 바뀌었지만 골목길은 이름이 달라[졌을 뿐이다].","vi":"Các tòa nhà đã thay đổi, còn con ngõ thì chỉ khác tên mà thôi."},
+   {"ko":"저는 안내를 조금 도[왔을 뿐입니다].","vi":"Tôi chỉ giúp hướng dẫn một chút thôi ạ."},
+   {"ko":"그 이야기는 소문[일 뿐이니까] 믿지 마세요.","vi":"Chuyện đó chỉ là tin đồn thôi, đừng tin."}
   ]},
   {"pattern":"N(으)로서","meaning":"Với tư cách là, với vai trò là","explanation":"Gắn vào danh từ chỉ thân phận, nghề nghiệp, tư cách hay vai trò để nói rằng hành động, đánh giá ở vế sau được thực hiện từ vị trí đó. N và chủ ngữ phải là một: trong 수도로서 서울은..., Seoul chính là thủ đô. Vế sau thường nêu trách nhiệm, cảm nghĩ, chức năng. Văn viết và phát biểu trang trọng dùng nhiều. Phải phân biệt với N(으)로써 (đã học ở Trung cấp 4), chỉ phương tiện, cách thức, nguyên liệu: 대화로써 문제를 풀다. Trước danh từ dùng N(으)로서의: 수도로서의 역할.","rules":[
    {"condition":"Danh từ không có patchim hoặc có patchim ㄹ","form":"N + 로서","sample":"전문가 → 전문가로서, 수도 → 수도로서"},
@@ -58,9 +58,9 @@
    "Lẫn với -(으)로써: ❌ 시민으로써 책임을 느낀다. → ✅ 시민으로서 책임을 느낀다. (công dân là tư cách, không phải phương tiện)",
    "Dùng cho công cụ: ❌ 지하철로서 출근한다. → ✅ 지하철로 출근한다."
   ],"examples":[
-   {"ko":"서울은 수도로서 정치와 경제의 중심 역할을 한다.","vi":"Với tư cách là thủ đô, Seoul giữ vai trò trung tâm chính trị và kinh tế."},
-   {"ko":"저는 이 동네 주민으로서 재개발에 관심이 많습니다.","vi":"Với tư cách là cư dân khu này, tôi rất quan tâm đến việc cải tạo đô thị."},
-   {"ko":"그곳은 관광지로서의 매력이 충분하다.","vi":"Nơi đó có đủ sức hấp dẫn của một điểm du lịch."}
+   {"ko":"서울은 수도[로서] 정치와 경제의 중심 역할을 한다.","vi":"Với tư cách là thủ đô, Seoul giữ vai trò trung tâm chính trị và kinh tế."},
+   {"ko":"저는 이 동네 주민[으로서] 재개발에 관심이 많습니다.","vi":"Với tư cách là cư dân khu này, tôi rất quan tâm đến việc cải tạo đô thị."},
+   {"ko":"그곳은 관광지[로서의] 매력이 충분하다.","vi":"Nơi đó có đủ sức hấp dẫn của một điểm du lịch."}
   ]}
  ],
  "dialogue": {"title":"Dạo bước trên tường thành Seoul","context":"Phóng viên Seoyun phỏng vấn anh Minh, nghiên cứu viên người Việt chuyên về đô thị, khi hai người đi dọc tường thành Hanyang.","speakers":{"A":{"name":"Seoyun","nameKo":"서윤","gender":"female"},"B":{"name":"Minh","nameKo":"민","gender":"male"}},"lines":[

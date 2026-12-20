@@ -5,7 +5,7 @@
    "vi": "tiền công theo giờ",
    "roman": "sigeup",
    "note": "時給 = thời cấp.",
-   "example": "이 가게는 시급이 높아요.",
+   "example": "이 가게는 [시급]이 높아요.",
    "exampleVi": "Cửa hàng này trả công theo giờ cao."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "sơ yếu lý lịch, hồ sơ xin việc",
    "roman": "iryeokseo",
    "note": "[이력써]. 履歷書 = lý lịch thư.",
-   "example": "이메일로 이력서를 보냈어요.",
+   "example": "이메일로 [이력서]를 보냈어요.",
    "exampleVi": "Tôi đã gửi sơ yếu lý lịch qua email."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "phỏng vấn (xin việc)",
    "roman": "myeonjeop",
    "note": "面接. 면접을 보다 = đi phỏng vấn.",
-   "example": "내일 카페에서 면접을 봐요.",
+   "example": "내일 카페에서 [면접]을 봐요.",
    "exampleVi": "Ngày mai tôi phỏng vấn ở quán cà phê."
   },
   {
@@ -29,7 +29,7 @@
    "vi": "ông chủ, bà chủ, giám đốc",
    "roman": "sajangnim",
    "note": "社長 = xã trưởng, thêm 님 để kính trọng.",
-   "example": "우리 사장님은 친절하세요.",
+   "example": "우리 [사장님]은 친절하세요.",
    "exampleVi": "Ông chủ của chúng tôi thân thiện."
   },
   {
@@ -37,7 +37,7 @@
    "vi": "nhân viên",
    "roman": "jigwon",
    "note": "[지권]. 職員 = chức viên.",
-   "example": "이 식당에는 직원이 세 명 있어요.",
+   "example": "이 식당에는 [직원]이 세 명 있어요.",
    "exampleVi": "Quán ăn này có ba nhân viên."
   },
   {
@@ -45,7 +45,7 @@
    "vi": "kinh nghiệm, trải nghiệm",
    "roman": "gyeongheom",
    "note": "經驗 = kinh nghiệm.",
-   "example": "저는 아르바이트 경험이 없어요.",
+   "example": "저는 아르바이트 [경험]이 없어요.",
    "exampleVi": "Tôi chưa có kinh nghiệm làm thêm."
   },
   {
@@ -53,7 +53,7 @@
    "vi": "tuyển, chiêu mộ",
    "roman": "mojipada",
    "note": "[모지파다]. 募集 = mộ tập.",
-   "example": "편의점에서 직원을 모집하고 있어요.",
+   "example": "편의점에서 직원을 [모집하고] 있어요.",
    "exampleVi": "Cửa hàng tiện lợi đang tuyển nhân viên."
   },
   {
@@ -61,7 +61,7 @@
    "vi": "ứng tuyển, đăng ký xin vào",
    "roman": "jiwonhada",
    "note": "志願 = chí nguyện. N에 지원하다.",
-   "example": "저는 서점 아르바이트에 지원했어요.",
+   "example": "저는 서점 아르바이트에 [지원했어요].",
    "exampleVi": "Tôi đã ứng tuyển việc làm thêm ở hiệu sách."
   },
   {
@@ -69,7 +69,7 @@
    "vi": "giờ làm việc",
    "roman": "geunmu sigan",
    "note": "勤務 = cần vụ, 時間 = thời gian.",
-   "example": "근무 시간이 어떻게 돼요?",
+   "example": "[근무 시간]이 어떻게 돼요?",
    "exampleVi": "Giờ làm việc thế nào ạ?"
   },
   {
@@ -77,7 +77,7 @@
    "vi": "đi làm, đến chỗ làm",
    "roman": "chulgeunhada",
    "note": "出勤 = xuất cần.",
-   "example": "저는 아홉 시까지 출근해야 해요.",
+   "example": "저는 아홉 시까지 [출근해야] 해요.",
    "exampleVi": "Tôi phải có mặt ở chỗ làm trước 9 giờ."
   },
   {
@@ -85,14 +85,14 @@
    "vi": "tan làm",
    "roman": "toegeunhada",
    "note": "退勤. Trái nghĩa: 출근하다.",
-   "example": "어제는 일이 많아서 열 시에 퇴근했어요.",
+   "example": "어제는 일이 많아서 열 시에 [퇴근했어요].",
    "exampleVi": "Hôm qua nhiều việc nên 10 giờ tôi mới tan làm."
   },
   {
    "ko": "그만두다",
    "vi": "nghỉ việc, thôi không làm nữa",
    "roman": "geumanduda",
-   "example": "지난달에 아르바이트를 그만뒀어요.",
+   "example": "지난달에 아르바이트를 [그만뒀어요].",
    "exampleVi": "Tháng trước tôi đã nghỉ việc làm thêm."
   },
   {
@@ -100,7 +100,7 @@
    "vi": "kiếm tiền",
    "roman": "doneul beolda",
    "note": "벌다 → 벌어요, 버는 (rụng ㄹ).",
-   "example": "방학 때 일해서 돈을 벌었어요.",
+   "example": "방학 때 일해서 [돈을 벌었어요].",
    "exampleVi": "Kỳ nghỉ tôi đã đi làm và kiếm được tiền."
   },
   {
@@ -108,14 +108,14 @@
    "vi": "giao hàng",
    "roman": "baedalhada",
    "note": "配達.",
-   "example": "저녁에 음식을 배달하는 일을 해요.",
+   "example": "저녁에 음식을 [배달하는] 일을 해요.",
    "exampleVi": "Buổi tối tôi làm việc giao đồ ăn."
   },
   {
    "ko": "설거지하다",
    "vi": "rửa bát",
    "roman": "seolgeojihada",
-   "example": "손님이 많아서 설거지할 그릇이 많아요.",
+   "example": "손님이 많아서 [설거지할] 그릇이 많아요.",
    "exampleVi": "Đông khách nên có nhiều bát phải rửa."
   },
   {
@@ -123,7 +123,7 @@
    "vi": "chăm chỉ, có trách nhiệm",
    "roman": "seongsilhada",
    "note": "誠實 = thành thật.",
-   "example": "마이 씨는 성실한 학생이에요.",
+   "example": "마이 씨는 [성실한] 학생이에요.",
    "exampleVi": "Mai là một sinh viên chăm chỉ."
   }
  ],
@@ -156,15 +156,15 @@
    ],
    "examples": [
     {
-     "ko": "이 카페에 지원하는 게 어때요?",
+     "ko": "이 카페에 지원하[는 게 어때요]?",
      "vi": "Hay là bạn ứng tuyển vào quán cà phê này đi?"
     },
     {
-     "ko": "피곤하면 좀 쉬는 게 어때요?",
+     "ko": "피곤하면 좀 쉬[는 게 어때요]?",
      "vi": "Nếu mệt thì bạn nghỉ một chút đi?"
     },
     {
-     "ko": "우리 같이 이력서를 쓰는 게 어때요?",
+     "ko": "우리 같이 이력서를 쓰[는 게 어때요]?",
      "vi": "Hay mình cùng viết sơ yếu lý lịch nhé?"
     }
    ]
@@ -196,15 +196,15 @@
    ],
    "examples": [
     {
-     "ko": "언제까지 이 일을 할지 모르겠어요.",
+     "ko": "언제까지 이 일을 [할지 모르겠어요].",
      "vi": "Tôi không biết sẽ làm việc này đến bao giờ."
     },
     {
-     "ko": "제가 잘할 수 있을지 모르겠어요.",
+     "ko": "제가 잘할 수 있[을지 모르겠어요].",
      "vi": "Không biết tôi có làm tốt được không."
     },
     {
-     "ko": "사장님이 제 이력서를 보실지 모르겠어요.",
+     "ko": "사장님이 제 이력서를 보[실지 모르겠어요].",
      "vi": "Không biết ông chủ có xem sơ yếu lý lịch của tôi không."
     }
    ]
@@ -241,15 +241,15 @@
    ],
    "examples": [
     {
-     "ko": "제가 설거지할 테니까 먼저 퇴근하세요.",
+     "ko": "제가 설거지[할 테니까] 먼저 퇴근하세요.",
      "vi": "Tôi sẽ rửa bát, nên bạn cứ tan làm trước đi."
     },
     {
-     "ko": "주말에는 손님이 많을 테니까 일찍 출근합시다.",
+     "ko": "주말에는 손님이 많[을 테니까] 일찍 출근합시다.",
      "vi": "Cuối tuần chắc sẽ đông khách nên chúng ta hãy đi làm sớm."
     },
     {
-     "ko": "밖은 추울 테니까 따뜻한 옷을 입으세요.",
+     "ko": "밖은 추[울 테니까] 따뜻한 옷을 입으세요.",
      "vi": "Bên ngoài chắc sẽ lạnh nên hãy mặc áo ấm."
     }
    ]

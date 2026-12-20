@@ -3,7 +3,9 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { AudioService } from '../../services/audio';
 import type { SavedWord } from '../../services/collections';
 import { SaveButton } from '../collections/SaveButton';
+import { Marked } from '../ui/Marked';
 import { SpeakButton } from '../ui/SpeakButton';
+import { plainText } from '../../lib/marks';
 
 export function Flashcards({ words, within }: { words: SavedWord[]; within?: string }) {
   const [at, setIdx] = useState(0);
@@ -57,9 +59,11 @@ export function Flashcards({ words, within }: { words: SavedWord[]; within?: str
             <div className="text-3xl font-extrabold">{card.vi}</div>
             {card.note && <div className="mt-2 text-[15px] text-ink-mute">{card.note}</div>}
             <div className="mt-7 w-full border-t border-line pt-6">
-              <p className="font-ko text-xl font-medium">{card.example}</p>
+              <p className="font-ko text-xl font-medium">
+                <Marked text={card.example} />
+              </p>
               <p className="mt-1 text-[15px] text-ink-mute">{card.exampleVi}</p>
-              <div className="mt-2">{flipped && <SpeakButton text={card.example} id={`fce:${card.ko}`} />}</div>
+              <div className="mt-2">{flipped && <SpeakButton text={plainText(card.example)} id={`fce:${card.ko}`} />}</div>
             </div>
           </div>
         </div>

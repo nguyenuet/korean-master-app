@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"여론","vi":"dư luận","roman":"yeoron","note":"여론 = dư luận.","example":"정책을 정할 때는 여론을 살펴야 한다.","exampleVi":"Khi quyết định chính sách cần xem xét dư luận."},
-  {"ko":"여론 조사","vi":"thăm dò dư luận","roman":"yeoron josa","note":"조사 = điều tra.","example":"신문사가 교육 제도에 대한 여론 조사를 실시했다.","exampleVi":"Tòa báo đã tiến hành thăm dò dư luận về chế độ giáo dục."},
-  {"ko":"설문 조사","vi":"khảo sát bằng bảng hỏi","roman":"seolmun josa","note":"Cụm: 설문 조사를 하다/실시하다, 설문 조사에 응하다.","example":"학생들을 대상으로 설문 조사를 했다.","exampleVi":"Chúng tôi đã khảo sát bằng bảng hỏi với đối tượng là học sinh."},
-  {"ko":"응답자","vi":"người trả lời (khảo sát)","roman":"eungdapja","note":"응답 = ứng đáp; phát âm [응답짜].","example":"응답자의 절반이 만족한다고 대답했다.","exampleVi":"Một nửa số người trả lời nói rằng họ hài lòng."},
-  {"ko":"조사 대상","vi":"đối tượng khảo sát","roman":"josa daesang","note":"대상 = đối tượng. N을/를 대상으로 = với đối tượng là N.","example":"이번 조사 대상은 서울에 사는 직장인이다.","exampleVi":"Đối tượng khảo sát lần này là người đi làm sống ở Seoul."},
-  {"ko":"표본","vi":"mẫu (thống kê)","roman":"pyobon","note":"표본 = tiêu bản.","example":"표본이 작으면 결과를 믿기 어렵다.","exampleVi":"Nếu mẫu nhỏ thì khó tin vào kết quả."},
-  {"ko":"통계","vi":"thống kê, số liệu thống kê","roman":"tonggye","note":"통계 = thống kê.","example":"이 통계는 해마다 새로 발표된다.","exampleVi":"Số liệu thống kê này được công bố mới hằng năm."},
-  {"ko":"수치","vi":"con số, trị số","roman":"suchi","note":"수 = số, 치 = trị.","example":"보고서에는 정확한 수치를 써야 한다.","exampleVi":"Trong báo cáo phải ghi con số chính xác."},
-  {"ko":"연령대","vi":"nhóm tuổi, độ tuổi","roman":"yeollyeongdae","note":"연령 = niên linh (tuổi); phát âm [열령대]. 연령대별 = theo từng nhóm tuổi.","example":"연령대에 따라 좋아하는 방송이 다르다.","exampleVi":"Chương trình yêu thích khác nhau tùy độ tuổi."},
-  {"ko":"과반수","vi":"quá bán, hơn một nửa","roman":"gwabansu","note":"과반수 = quá bán số; đã có nghĩa “quá” nên không cần thêm 이상.","example":"회원의 과반수가 찬성했다.","exampleVi":"Quá bán số hội viên đã tán thành."},
-  {"ko":"격차","vi":"khoảng cách, độ chênh lệch","roman":"gyeokcha","note":"Cụm: 격차가 크다, 격차를 줄이다, 소득 격차.","example":"도시와 농촌의 소득 격차를 줄여야 한다.","exampleVi":"Cần thu hẹp khoảng cách thu nhập giữa thành thị và nông thôn."},
-  {"ko":"추이","vi":"diễn biến, chiều hướng thay đổi","roman":"chui","note":"Cụm: 추이를 지켜보다, 추이를 살펴보다.","example":"당분간 물가의 추이를 지켜보기로 했다.","exampleVi":"Chúng tôi quyết định theo dõi diễn biến giá cả một thời gian."},
-  {"ko":"신뢰도","vi":"độ tin cậy","roman":"silloedo","note":"도 = độ; phát âm [실뢰도].","example":"질문이 애매하면 조사의 신뢰도가 떨어진다.","exampleVi":"Nếu câu hỏi mơ hồ thì độ tin cậy của khảo sát giảm đi."},
-  {"ko":"차지하다","vi":"chiếm, chiếm giữ","roman":"chajihada","note":"Cụm: 절반을 차지하다, 1위를 차지하다.","example":"이십 대가 전체 응답자의 절반을 차지했다.","exampleVi":"Nhóm hai mươi mấy tuổi chiếm một nửa tổng số người trả lời."},
-  {"ko":"상승하다","vi":"tăng lên, đi lên","roman":"sangseunghada","note":"상승 = thượng thăng. Trang trọng hơn 오르다.","example":"기온이 빠르게 상승하고 있다.","exampleVi":"Nhiệt độ đang tăng nhanh."},
-  {"ko":"하락하다","vi":"giảm xuống, sụt","roman":"harakada","note":"하락 = hạ lạc; phát âm [하라카다]. Trái nghĩa: 상승하다.","example":"집값이 조금씩 하락하고 있다.","exampleVi":"Giá nhà đang giảm dần."},
-  {"ko":"급증하다","vi":"tăng vọt","roman":"geupjeunghada","note":"급 = cấp (gấp), 증 = tăng; phát âm [급쯩하다]. Trái nghĩa: 급감하다.","example":"온라인 주문이 급증했다.","exampleVi":"Đơn hàng trực tuyến đã tăng vọt."},
-  {"ko":"웃돌다","vi":"vượt, cao hơn (một mức)","roman":"utdolda","note":"Phát âm [욷똘다]. Trái nghĩa: 밑돌다 (thấp hơn mức).","example":"신청자가 예상을 크게 웃돌았다.","exampleVi":"Số người đăng ký vượt xa dự kiến."},
-  {"ko":"반영하다","vi":"phản ánh","roman":"banyeonghada","note":"반영 = phản ánh.","example":"이 결과는 시민들의 의견을 잘 반영하고 있다.","exampleVi":"Kết quả này phản ánh đúng ý kiến người dân."},
-  {"ko":"분석하다","vi":"phân tích","roman":"bunseokada","note":"분석 = phân tích; phát âm [분서카다].","example":"자료를 분석하는 데 한 달이 걸렸다.","exampleVi":"Mất một tháng để phân tích tài liệu."}
+  {"ko":"여론","vi":"dư luận","roman":"yeoron","note":"여론 = dư luận.","example":"정책을 정할 때는 [여론]을 살펴야 한다.","exampleVi":"Khi quyết định chính sách cần xem xét dư luận."},
+  {"ko":"여론 조사","vi":"thăm dò dư luận","roman":"yeoron josa","note":"조사 = điều tra.","example":"신문사가 교육 제도에 대한 [여론 조사]를 실시했다.","exampleVi":"Tòa báo đã tiến hành thăm dò dư luận về chế độ giáo dục."},
+  {"ko":"설문 조사","vi":"khảo sát bằng bảng hỏi","roman":"seolmun josa","note":"Cụm: 설문 조사를 하다/실시하다, 설문 조사에 응하다.","example":"학생들을 대상으로 [설문 조사]를 했다.","exampleVi":"Chúng tôi đã khảo sát bằng bảng hỏi với đối tượng là học sinh."},
+  {"ko":"응답자","vi":"người trả lời (khảo sát)","roman":"eungdapja","note":"응답 = ứng đáp; phát âm [응답짜].","example":"[응답자]의 절반이 만족한다고 대답했다.","exampleVi":"Một nửa số người trả lời nói rằng họ hài lòng."},
+  {"ko":"조사 대상","vi":"đối tượng khảo sát","roman":"josa daesang","note":"대상 = đối tượng. N을/를 대상으로 = với đối tượng là N.","example":"이번 [조사 대상]은 서울에 사는 직장인이다.","exampleVi":"Đối tượng khảo sát lần này là người đi làm sống ở Seoul."},
+  {"ko":"표본","vi":"mẫu (thống kê)","roman":"pyobon","note":"표본 = tiêu bản.","example":"[표본]이 작으면 결과를 믿기 어렵다.","exampleVi":"Nếu mẫu nhỏ thì khó tin vào kết quả."},
+  {"ko":"통계","vi":"thống kê, số liệu thống kê","roman":"tonggye","note":"통계 = thống kê.","example":"이 [통계]는 해마다 새로 발표된다.","exampleVi":"Số liệu thống kê này được công bố mới hằng năm."},
+  {"ko":"수치","vi":"con số, trị số","roman":"suchi","note":"수 = số, 치 = trị.","example":"보고서에는 정확한 [수치]를 써야 한다.","exampleVi":"Trong báo cáo phải ghi con số chính xác."},
+  {"ko":"연령대","vi":"nhóm tuổi, độ tuổi","roman":"yeollyeongdae","note":"연령 = niên linh (tuổi); phát âm [열령대]. 연령대별 = theo từng nhóm tuổi.","example":"[연령대]에 따라 좋아하는 방송이 다르다.","exampleVi":"Chương trình yêu thích khác nhau tùy độ tuổi."},
+  {"ko":"과반수","vi":"quá bán, hơn một nửa","roman":"gwabansu","note":"과반수 = quá bán số; đã có nghĩa “quá” nên không cần thêm 이상.","example":"회원의 [과반수]가 찬성했다.","exampleVi":"Quá bán số hội viên đã tán thành."},
+  {"ko":"격차","vi":"khoảng cách, độ chênh lệch","roman":"gyeokcha","note":"Cụm: 격차가 크다, 격차를 줄이다, 소득 격차.","example":"도시와 농촌의 소득 [격차]를 줄여야 한다.","exampleVi":"Cần thu hẹp khoảng cách thu nhập giữa thành thị và nông thôn."},
+  {"ko":"추이","vi":"diễn biến, chiều hướng thay đổi","roman":"chui","note":"Cụm: 추이를 지켜보다, 추이를 살펴보다.","example":"당분간 물가의 [추이]를 지켜보기로 했다.","exampleVi":"Chúng tôi quyết định theo dõi diễn biến giá cả một thời gian."},
+  {"ko":"신뢰도","vi":"độ tin cậy","roman":"silloedo","note":"도 = độ; phát âm [실뢰도].","example":"질문이 애매하면 조사의 [신뢰도]가 떨어진다.","exampleVi":"Nếu câu hỏi mơ hồ thì độ tin cậy của khảo sát giảm đi."},
+  {"ko":"차지하다","vi":"chiếm, chiếm giữ","roman":"chajihada","note":"Cụm: 절반을 차지하다, 1위를 차지하다.","example":"이십 대가 전체 응답자의 절반을 [차지했다].","exampleVi":"Nhóm hai mươi mấy tuổi chiếm một nửa tổng số người trả lời."},
+  {"ko":"상승하다","vi":"tăng lên, đi lên","roman":"sangseunghada","note":"상승 = thượng thăng. Trang trọng hơn 오르다.","example":"기온이 빠르게 [상승하고] 있다.","exampleVi":"Nhiệt độ đang tăng nhanh."},
+  {"ko":"하락하다","vi":"giảm xuống, sụt","roman":"harakada","note":"하락 = hạ lạc; phát âm [하라카다]. Trái nghĩa: 상승하다.","example":"집값이 조금씩 [하락하고] 있다.","exampleVi":"Giá nhà đang giảm dần."},
+  {"ko":"급증하다","vi":"tăng vọt","roman":"geupjeunghada","note":"급 = cấp (gấp), 증 = tăng; phát âm [급쯩하다]. Trái nghĩa: 급감하다.","example":"온라인 주문이 [급증했다].","exampleVi":"Đơn hàng trực tuyến đã tăng vọt."},
+  {"ko":"웃돌다","vi":"vượt, cao hơn (một mức)","roman":"utdolda","note":"Phát âm [욷똘다]. Trái nghĩa: 밑돌다 (thấp hơn mức).","example":"신청자가 예상을 크게 [웃돌았다].","exampleVi":"Số người đăng ký vượt xa dự kiến."},
+  {"ko":"반영하다","vi":"phản ánh","roman":"banyeonghada","note":"반영 = phản ánh.","example":"이 결과는 시민들의 의견을 잘 [반영하고] 있다.","exampleVi":"Kết quả này phản ánh đúng ý kiến người dân."},
+  {"ko":"분석하다","vi":"phân tích","roman":"bunseokada","note":"분석 = phân tích; phát âm [분서카다].","example":"자료를 [분석하는] 데 한 달이 걸렸다.","exampleVi":"Mất một tháng để phân tích tài liệu."}
  ],
  "grammar": [
   {"pattern":"V/A-(으)ㄴ/는 한편","meaning":"Một mặt..., mặt khác (đồng thời) cũng...","explanation":"Diễn tả bên cạnh việc này còn có một việc khác diễn ra song song. Thường gặp nhất là một chủ thể (chính phủ, công ty, cơ quan) cùng lúc làm hai việc bổ sung cho nhau. Đây là văn phong trang trọng của báo chí, báo cáo; khi trò chuyện thì dùng -(으)면서. Thì được chia ở vế sau, trước 한편 không gắn -았/었-. Khác với -(으)ㄴ/는 반면(에) và -는 데 반해 nhấn vào sự đối lập, -는 한편 chủ yếu là “thêm vào”. Đứng riêng ở đầu câu, 한편 nghĩa là “mặt khác, trong khi đó”, dùng để chuyển sang ý khác.","rules":[
@@ -30,9 +30,9 @@
     "Dùng để so sánh hai người, hai vật trái ngược: ❌ 형은 키가 큰 한편 동생은 작다. → ✅ 형은 키가 큰 데 반해 동생은 작다.",
     "Dùng cho việc thường ngày khi trò chuyện: ❌ 밥을 먹는 한편 텔레비전을 봐요. → ✅ 밥을 먹으면서 텔레비전을 봐요."
    ],"examples":[
-    {"ko":"정부는 원인을 조사하는 한편 피해자를 돕고 있다.","vi":"Chính phủ một mặt điều tra nguyên nhân, mặt khác đang giúp đỡ người bị hại."},
-    {"ko":"회사는 비용을 줄이는 한편 새로운 시장을 찾고 있다.","vi":"Công ty vừa cắt giảm chi phí, vừa tìm kiếm thị trường mới."},
-    {"ko":"졸업을 하게 되어 기쁜 한편 걱정도 된다.","vi":"Được tốt nghiệp, tôi vui nhưng đồng thời cũng lo."}
+    {"ko":"정부는 원인을 조사하[는 한편] 피해자를 돕고 있다.","vi":"Chính phủ một mặt điều tra nguyên nhân, mặt khác đang giúp đỡ người bị hại."},
+    {"ko":"회사는 비용을 줄이[는 한편] 새로운 시장을 찾고 있다.","vi":"Công ty vừa cắt giảm chi phí, vừa tìm kiếm thị trường mới."},
+    {"ko":"졸업을 하게 되어 기[쁜 한편] 걱정도 된다.","vi":"Được tốt nghiệp, tôi vui nhưng đồng thời cũng lo."}
    ]},
   {"pattern":"V/A-(으)ㄴ/는 것으로 나타나다","meaning":"(Kết quả) cho thấy là...","explanation":"Dùng để nêu kết quả của một cuộc khảo sát, nghiên cứu, thống kê một cách khách quan. Đây là mẫu tiêu biểu của tin tức và bài viết mô tả biểu đồ trong TOPIK; thường mở đầu bằng 조사 결과. Câu hầu như luôn kết thúc ở quá khứ: 나타났다. Thì của nội dung được chia ở định ngữ trước 것. Không dùng cho việc người nói trực tiếp trải qua. Cùng kiểu còn có -는 것으로 조사되다, 밝혀지다; nếu là dự đoán thì đổi thành -(으)ㄹ 것으로 보이다.","rules":[
     {"condition":"Động từ hiện tại; 있다/없다","form":"V + 는 것으로 나타나다","sample":"늘다 → 느는 것으로 나타났다, 없다 → 없는 것으로 나타났다"},
@@ -44,9 +44,9 @@
     "Dùng cho chuyện của bản thân: ❌ 저는 어제 늦게 잔 것으로 나타났어요. → ✅ 저는 어제 늦게 잤어요.",
     "Lấy người khảo sát làm chủ ngữ của 나타나다: ❌ 연구팀은 잠이 부족한 것으로 나타났다고 조사했다. → ✅ 연구팀의 조사 결과 잠이 부족한 것으로 나타났다."
    ],"examples":[
-    {"ko":"조사 결과 직장인의 과반수가 야근을 하는 것으로 나타났다.","vi":"Kết quả khảo sát cho thấy quá bán người đi làm phải làm thêm giờ."},
-    {"ko":"지난해보다 물가가 상승한 것으로 나타났습니다.","vi":"Số liệu cho thấy giá cả đã tăng so với năm ngoái."},
-    {"ko":"연령대가 높을수록 신문을 자주 읽는 것으로 나타났다.","vi":"Kết quả cho thấy tuổi càng cao thì càng hay đọc báo."}
+    {"ko":"조사 결과 직장인의 과반수가 야근을 하[는 것으로 나타났다].","vi":"Kết quả khảo sát cho thấy quá bán người đi làm phải làm thêm giờ."},
+    {"ko":"지난해보다 물가가 상승[한 것으로 나타났습니다].","vi":"Số liệu cho thấy giá cả đã tăng so với năm ngoái."},
+    {"ko":"연령대가 높을수록 신문을 자주 읽[는 것으로 나타났다].","vi":"Kết quả cho thấy tuổi càng cao thì càng hay đọc báo."}
    ]},
   {"pattern":"V/A-(으)므로","meaning":"Vì..., do...","explanation":"Nêu lý do, căn cứ một cách trang trọng, lập luận chặt chẽ. Chủ yếu dùng trong văn viết: luận văn, thông báo, hợp đồng, bài phát biểu; hầu như không dùng khi nói chuyện thân mật. Trước nó có thể gắn -았/었- và -겠-. Trong thông báo chính thức, vế sau có thể là lời yêu cầu như -(으)시기 바랍니다. So với -기에 (cũng là văn viết), -(으)므로 thiên về căn cứ khách quan và cho phép lời yêu cầu ở vế sau. Đừng nhầm với -(으)ㅁ으로(써) nghĩa là “bằng cách”. Từ 그러므로 (do đó) ở đầu câu cũng từ mẫu này.","rules":[
     {"condition":"Không có patchim hoặc có patchim ㄹ (giữ ㄹ)","form":"V/A + 므로","sample":"중요하다 → 중요하므로, 만들다 → 만들므로"},
@@ -58,9 +58,9 @@
     "Nhầm với -(으)ㅁ으로써: ❌ 매일 운동하므로써 건강해졌다. → ✅ 매일 운동함으로써 건강해졌다.",
     "Dùng 므로 sau patchim: ❌ 자료가 많므로 → ✅ 자료가 많으므로."
    ],"examples":[
-    {"ko":"표본이 작으므로 결과를 그대로 믿기는 어렵다.","vi":"Vì mẫu nhỏ nên khó tin hoàn toàn vào kết quả."},
-    {"ko":"내일은 휴일이므로 도서관을 열지 않습니다.","vi":"Do ngày mai là ngày nghỉ nên thư viện không mở cửa."},
-    {"ko":"자리가 많지 않으므로 미리 신청하시기 바랍니다.","vi":"Do chỗ có hạn, kính mong quý vị đăng ký trước."}
+    {"ko":"표본이 작[으므로] 결과를 그대로 믿기는 어렵다.","vi":"Vì mẫu nhỏ nên khó tin hoàn toàn vào kết quả."},
+    {"ko":"내일은 휴일[이므로] 도서관을 열지 않습니다.","vi":"Do ngày mai là ngày nghỉ nên thư viện không mở cửa."},
+    {"ko":"자리가 많지 않[으므로] 미리 신청하시기 바랍니다.","vi":"Do chỗ có hạn, kính mong quý vị đăng ký trước."}
    ]}
  ],
  "dialogue": {"title":"Trước giờ lên báo","context":"Trong tòa soạn, trưởng ban Sang-hun kiểm tra bài viết về kết quả thăm dò dư luận của phóng viên Phương.","speakers":{"A":{"name":"Trưởng ban Sang-hun","nameKo":"상훈","gender":"male"},"B":{"name":"Phóng viên Phương","nameKo":"프엉","gender":"female"}},"lines":[

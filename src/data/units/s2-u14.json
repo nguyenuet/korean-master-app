@@ -5,7 +5,7 @@
    "vi": "kế hoạch",
    "roman": "gyehoek",
    "note": "Thường đọc [게획]. 計劃 = kế hoạch. 계획을 세우다 = lập kế hoạch.",
-   "example": "새해 계획을 세웠어요?",
+   "example": "새해 [계획]을 세웠어요?",
    "exampleVi": "Bạn đã lập kế hoạch năm mới chưa?"
   },
   {
@@ -13,7 +13,7 @@
    "vi": "lập, dựng nên",
    "roman": "seuda",
    "note": "Đi với 계획 (kế hoạch), 목표 (mục tiêu).",
-   "example": "방학 계획을 세우고 있어요.",
+   "example": "방학 계획을 [세우고] 있어요.",
    "exampleVi": "Tôi đang lập kế hoạch cho kỳ nghỉ."
   },
   {
@@ -21,14 +21,14 @@
    "vi": "mục tiêu",
    "roman": "mokpyo",
    "note": "目標 = mục tiêu.",
-   "example": "올해 목표는 한국어를 잘하는 거예요.",
+   "example": "올해 [목표]는 한국어를 잘하는 거예요.",
    "exampleVi": "Mục tiêu năm nay của tôi là giỏi tiếng Hàn."
   },
   {
    "ko": "꿈",
    "vi": "ước mơ, giấc mơ",
    "roman": "kkum",
-   "example": "제 꿈은 의사예요.",
+   "example": "제 [꿈]은 의사예요.",
    "exampleVi": "Ước mơ của tôi là làm bác sĩ."
   },
   {
@@ -36,7 +36,7 @@
    "vi": "đạt được, thực hiện",
    "roman": "iruda",
    "note": "꿈을 이루다 = thực hiện ước mơ.",
-   "example": "드디어 꿈을 이루었어요.",
+   "example": "드디어 꿈을 [이루었어요].",
    "exampleVi": "Cuối cùng tôi đã thực hiện được ước mơ."
   },
   {
@@ -44,7 +44,7 @@
    "vi": "tương lai",
    "roman": "mirae",
    "note": "未來 = vị lai.",
-   "example": "미래를 생각하면서 열심히 공부해요.",
+   "example": "[미래]를 생각하면서 열심히 공부해요.",
    "exampleVi": "Tôi vừa nghĩ đến tương lai vừa học chăm chỉ."
   },
   {
@@ -52,7 +52,7 @@
    "vi": "du học",
    "roman": "yuhak",
    "note": "留學 = lưu học. 유학을 가다 = đi du học.",
-   "example": "내년에 한국으로 유학을 갈 거예요.",
+   "example": "내년에 한국으로 [유학]을 갈 거예요.",
    "exampleVi": "Sang năm tôi sẽ đi du học Hàn Quốc."
   },
   {
@@ -60,7 +60,7 @@
    "vi": "tốt nghiệp",
    "roman": "joreopada",
    "note": "[조러파다]. 대학교를 졸업하다 = tốt nghiệp đại học.",
-   "example": "저는 작년에 대학교를 졸업했어요.",
+   "example": "저는 작년에 대학교를 [졸업했어요].",
    "exampleVi": "Năm ngoái tôi đã tốt nghiệp đại học."
   },
   {
@@ -68,7 +68,7 @@
    "vi": "xin được việc, có việc làm",
    "roman": "chwijikada",
    "note": "[취지카다]. Dùng với 에: 회사에 취직하다.",
-   "example": "누나가 은행에 취직했어요.",
+   "example": "누나가 은행에 [취직했어요].",
    "exampleVi": "Chị tôi đã xin được việc ở ngân hàng."
   },
   {
@@ -76,7 +76,7 @@
    "vi": "đỗ, thi đậu",
    "roman": "hapgyeokada",
    "note": "[합껴카다]. 合格 = hợp cách. Dùng với 에: 시험에 합격하다.",
-   "example": "시험에 합격해서 기뻐요.",
+   "example": "시험에 [합격해서] 기뻐요.",
    "exampleVi": "Tôi vui vì đã thi đỗ."
   },
   {
@@ -84,14 +84,14 @@
    "vi": "chứng chỉ, giấy chứng nhận",
    "roman": "jagyeokjeung",
    "note": "[자격쯩]. 자격증을 따다 = lấy chứng chỉ.",
-   "example": "요리사 자격증을 따고 싶어요.",
+   "example": "요리사 [자격증]을 따고 싶어요.",
    "exampleVi": "Tôi muốn lấy chứng chỉ đầu bếp."
   },
   {
    "ko": "따다",
    "vi": "lấy được (bằng, điểm); hái",
    "roman": "ttada",
-   "example": "동생이 운전면허를 땄어요.",
+   "example": "동생이 운전면허를 [땄어요].",
    "exampleVi": "Em tôi đã lấy được bằng lái xe."
   },
   {
@@ -99,14 +99,14 @@
    "vi": "nỗ lực, cố gắng",
    "roman": "noryeokada",
    "note": "[노려카다]. 努力 = nỗ lực.",
-   "example": "더 노력하면 잘할 수 있어요.",
+   "example": "더 [노력하면] 잘할 수 있어요.",
    "exampleVi": "Nếu cố gắng hơn thì bạn có thể làm tốt."
   },
   {
    "ko": "포기하다",
    "vi": "bỏ cuộc, từ bỏ",
    "roman": "pogihada",
-   "example": "어렵지만 포기하지 마세요.",
+   "example": "어렵지만 [포기하지] 마세요.",
    "exampleVi": "Khó nhưng bạn đừng bỏ cuộc."
   },
   {
@@ -114,7 +114,7 @@
    "vi": "quyết tâm",
    "roman": "gyeolsimhada",
    "note": "[결씸하다]. 決心 = quyết tâm. Hay gặp: -기로 결심하다.",
-   "example": "매일 운동하기로 결심했어요.",
+   "example": "매일 운동하기로 [결심했어요].",
    "exampleVi": "Tôi đã quyết tâm tập thể dục mỗi ngày."
   },
   {
@@ -122,7 +122,7 @@
    "vi": "bỏ thuốc lá",
    "roman": "dambaereul kkeunta",
    "note": "끊다 [끈타]; 끊어요 [끄너요].",
-   "example": "아버지가 담배를 끊으셨어요.",
+   "example": "아버지가 [담배를 끊으셨어요].",
    "exampleVi": "Bố tôi đã bỏ thuốc lá."
   }
  ],
@@ -160,15 +160,15 @@
    ],
    "examples": [
     {
-     "ko": "한국에 온 지 여섯 달 됐어요.",
+     "ko": "한국에 [온 지] 여섯 달 됐어요.",
      "vi": "Tôi đến Hàn Quốc được sáu tháng rồi."
     },
     {
-     "ko": "점심을 먹은 지 한 시간 됐어요.",
+     "ko": "점심을 먹[은 지] 한 시간 됐어요.",
      "vi": "Tôi ăn trưa được một tiếng rồi."
     },
     {
-     "ko": "이 집에 산 지 얼마나 됐어요?",
+     "ko": "이 집에 [산 지] 얼마나 됐어요?",
      "vi": "Bạn sống ở nhà này được bao lâu rồi?"
     }
    ]
@@ -205,15 +205,15 @@
    ],
    "examples": [
     {
-     "ko": "졸업한 후에 한국에서 일하고 싶어요.",
+     "ko": "졸업[한 후에] 한국에서 일하고 싶어요.",
      "vi": "Sau khi tốt nghiệp tôi muốn làm việc ở Hàn Quốc."
     },
     {
-     "ko": "저녁을 먹은 후에 공원에서 산책했어요.",
+     "ko": "저녁을 먹[은 후에] 공원에서 산책했어요.",
      "vi": "Sau khi ăn tối, tôi đã đi dạo ở công viên."
     },
     {
-     "ko": "숙제를 다 한 후에 전화할게요.",
+     "ko": "숙제를 다 [한 후에] 전화할게요.",
      "vi": "Làm xong bài tập tôi sẽ gọi điện."
     }
    ]
@@ -246,15 +246,15 @@
    ],
    "examples": [
     {
-     "ko": "토요일에 친구하고 등산하기로 했어요.",
+     "ko": "토요일에 친구하고 등산하[기로 했어요].",
      "vi": "Tôi đã hẹn đi leo núi với bạn vào thứ bảy."
     },
     {
-     "ko": "다음 달부터 한국어를 배우기로 했어요.",
+     "ko": "다음 달부터 한국어를 배우[기로 했어요].",
      "vi": "Tôi đã quyết định học tiếng Hàn từ tháng sau."
     },
     {
-     "ko": "우리는 오늘 회식에 안 가기로 했어요.",
+     "ko": "우리는 오늘 회식에 안 가[기로 했어요].",
      "vi": "Chúng tôi đã quyết định không đi liên hoan hôm nay."
     }
    ]

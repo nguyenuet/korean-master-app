@@ -1,21 +1,21 @@
 {
  "vocab": [
-  {"ko": "오늘", "vi": "hôm nay", "roman": "oneul", "note": "Không gắn 에: nói 오늘, không nói 오늘에.", "example": "오늘은 월요일입니다.", "exampleVi": "Hôm nay là thứ Hai."},
-  {"ko": "내일", "vi": "ngày mai", "roman": "naeil", "note": "Không gắn 에.", "example": "내일 친구를 만납니다.", "exampleVi": "Ngày mai tôi gặp bạn."},
-  {"ko": "언제", "vi": "khi nào, bao giờ", "roman": "eonje", "note": "Không gắn 에.", "example": "시험이 언제입니까?", "exampleVi": "Khi nào thi?"},
-  {"ko": "며칠", "vi": "ngày mấy, ngày bao nhiêu", "roman": "myeochil", "note": "Luôn viết 며칠, không viết 몇 일.", "example": "오늘은 몇 월 며칠입니까?", "exampleVi": "Hôm nay là ngày mấy tháng mấy?"},
-  {"ko": "요일", "vi": "thứ (trong tuần)", "roman": "yoil", "note": "무슨 요일 = thứ mấy, đọc là [무슨 뇨일].", "example": "오늘은 무슨 요일입니까?", "exampleVi": "Hôm nay là thứ mấy?"},
-  {"ko": "월요일", "vi": "thứ Hai", "roman": "woryoil", "note": "[워료일] – 월 = nguyệt (mặt trăng).", "example": "월요일에 학교에서 공부합니다.", "exampleVi": "Thứ Hai tôi học ở trường."},
-  {"ko": "화요일", "vi": "thứ Ba", "roman": "hwayoil", "note": "화 = hỏa (lửa).", "example": "내일은 화요일입니다.", "exampleVi": "Ngày mai là thứ Ba."},
-  {"ko": "수요일", "vi": "thứ Tư", "roman": "suyoil", "note": "수 = thủy (nước).", "example": "수요일에 시험이 있습니다.", "exampleVi": "Thứ Tư có bài thi."},
-  {"ko": "목요일", "vi": "thứ Năm", "roman": "mogyoil", "note": "[모교일] – 목 = mộc (cây).", "example": "목요일에 친구를 만납니다.", "exampleVi": "Thứ Năm tôi gặp bạn."},
-  {"ko": "금요일", "vi": "thứ Sáu", "roman": "geumyoil", "note": "[그묘일] – 금 = kim (vàng, kim loại).", "example": "금요일에 수업이 없습니다.", "exampleVi": "Thứ Sáu không có giờ học."},
-  {"ko": "토요일", "vi": "thứ Bảy", "roman": "toyoil", "note": "토 = thổ (đất).", "example": "토요일에 영화를 봅니다.", "exampleVi": "Thứ Bảy tôi xem phim."},
-  {"ko": "일요일", "vi": "Chủ nhật", "roman": "iryoil", "note": "[이료일] – 일 = nhật (mặt trời).", "example": "일요일에 집에서 책을 읽습니다.", "exampleVi": "Chủ nhật tôi đọc sách ở nhà."},
-  {"ko": "생일", "vi": "sinh nhật", "roman": "saengil", "note": "Gốc Hán: 生日 (sinh nhật).", "example": "오늘은 제 생일입니다.", "exampleVi": "Hôm nay là sinh nhật tôi."},
-  {"ko": "수업", "vi": "giờ học, tiết học", "roman": "sueop", "note": "수업이 đọc nối âm thành [수어비].", "example": "내일 한국어 수업이 있습니다.", "exampleVi": "Ngày mai có giờ học tiếng Hàn."},
-  {"ko": "시험", "vi": "kỳ thi, bài thi", "roman": "siheom", "note": "Gốc Hán: 試驗 (thí nghiệm). 시험을 보다 = thi.", "example": "금요일에 시험을 봅니다.", "exampleVi": "Thứ Sáu tôi thi."},
-  {"ko": "방학", "vi": "kỳ nghỉ (của trường học)", "roman": "banghak", "note": "Chỉ dùng cho trường học, không dùng cho công ty.", "example": "칠월에 방학이 있습니다.", "exampleVi": "Tháng 7 có kỳ nghỉ."}
+  {"ko": "오늘", "vi": "hôm nay", "roman": "oneul", "note": "Không gắn 에: nói 오늘, không nói 오늘에.", "example": "[오늘]은 월요일입니다.", "exampleVi": "Hôm nay là thứ Hai."},
+  {"ko": "내일", "vi": "ngày mai", "roman": "naeil", "note": "Không gắn 에.", "example": "[내일] 친구를 만납니다.", "exampleVi": "Ngày mai tôi gặp bạn."},
+  {"ko": "언제", "vi": "khi nào, bao giờ", "roman": "eonje", "note": "Không gắn 에.", "example": "시험이 [언제]입니까?", "exampleVi": "Khi nào thi?"},
+  {"ko": "며칠", "vi": "ngày mấy, ngày bao nhiêu", "roman": "myeochil", "note": "Luôn viết 며칠, không viết 몇 일.", "example": "오늘은 몇 월 [며칠]입니까?", "exampleVi": "Hôm nay là ngày mấy tháng mấy?"},
+  {"ko": "요일", "vi": "thứ (trong tuần)", "roman": "yoil", "note": "무슨 요일 = thứ mấy, đọc là [무슨 뇨일].", "example": "오늘은 무슨 [요일]입니까?", "exampleVi": "Hôm nay là thứ mấy?"},
+  {"ko": "월요일", "vi": "thứ Hai", "roman": "woryoil", "note": "[워료일] – 월 = nguyệt (mặt trăng).", "example": "[월요일]에 학교에서 공부합니다.", "exampleVi": "Thứ Hai tôi học ở trường."},
+  {"ko": "화요일", "vi": "thứ Ba", "roman": "hwayoil", "note": "화 = hỏa (lửa).", "example": "내일은 [화요일]입니다.", "exampleVi": "Ngày mai là thứ Ba."},
+  {"ko": "수요일", "vi": "thứ Tư", "roman": "suyoil", "note": "수 = thủy (nước).", "example": "[수요일]에 시험이 있습니다.", "exampleVi": "Thứ Tư có bài thi."},
+  {"ko": "목요일", "vi": "thứ Năm", "roman": "mogyoil", "note": "[모교일] – 목 = mộc (cây).", "example": "[목요일]에 친구를 만납니다.", "exampleVi": "Thứ Năm tôi gặp bạn."},
+  {"ko": "금요일", "vi": "thứ Sáu", "roman": "geumyoil", "note": "[그묘일] – 금 = kim (vàng, kim loại).", "example": "[금요일]에 수업이 없습니다.", "exampleVi": "Thứ Sáu không có giờ học."},
+  {"ko": "토요일", "vi": "thứ Bảy", "roman": "toyoil", "note": "토 = thổ (đất).", "example": "[토요일]에 영화를 봅니다.", "exampleVi": "Thứ Bảy tôi xem phim."},
+  {"ko": "일요일", "vi": "Chủ nhật", "roman": "iryoil", "note": "[이료일] – 일 = nhật (mặt trời).", "example": "[일요일]에 집에서 책을 읽습니다.", "exampleVi": "Chủ nhật tôi đọc sách ở nhà."},
+  {"ko": "생일", "vi": "sinh nhật", "roman": "saengil", "note": "Gốc Hán: 生日 (sinh nhật).", "example": "오늘은 제 [생일]입니다.", "exampleVi": "Hôm nay là sinh nhật tôi."},
+  {"ko": "수업", "vi": "giờ học, tiết học", "roman": "sueop", "note": "수업이 đọc nối âm thành [수어비].", "example": "내일 한국어 [수업]이 있습니다.", "exampleVi": "Ngày mai có giờ học tiếng Hàn."},
+  {"ko": "시험", "vi": "kỳ thi, bài thi", "roman": "siheom", "note": "Gốc Hán: 試驗 (thí nghiệm). 시험을 보다 = thi.", "example": "금요일에 [시험]을 봅니다.", "exampleVi": "Thứ Sáu tôi thi."},
+  {"ko": "방학", "vi": "kỳ nghỉ (của trường học)", "roman": "banghak", "note": "Chỉ dùng cho trường học, không dùng cho công ty.", "example": "칠월에 [방학]이 있습니다.", "exampleVi": "Tháng 7 có kỳ nghỉ."}
  ],
  "grammar": [
   {
@@ -30,9 +30,9 @@
    ],
    "mistakes": ["❌ 오 일 삼월 → ✅ 삼월 오 일 (tháng đứng trước ngày).", "❌ 육월, 십월 → ✅ 유월, 시월 (tháng 6 và tháng 10 bỏ patchim).", "❌ 몇 일입니까? → ✅ 며칠입니까? (lỗi chính tả rất hay gặp)."],
    "examples": [
-    {"ko": "오늘은 시월 구 일입니다.", "vi": "Hôm nay là ngày 9 tháng 10."},
-    {"ko": "생일이 몇 월 며칠입니까?", "vi": "Sinh nhật bạn là ngày mấy tháng mấy?"},
-    {"ko": "제 생일은 팔월 이십 일입니다.", "vi": "Sinh nhật tôi là ngày 20 tháng 8."}
+    {"ko": "오늘은 [시월 구 일]입니다.", "vi": "Hôm nay là ngày 9 tháng 10."},
+    {"ko": "생일이 [몇 월 며칠]입니까?", "vi": "Sinh nhật bạn là ngày mấy tháng mấy?"},
+    {"ko": "제 생일은 [팔월 이십 일]입니다.", "vi": "Sinh nhật tôi là ngày 20 tháng 8."}
    ]
   },
   {
@@ -45,9 +45,9 @@
    ],
    "mistakes": ["❌ 책와 공책 → ✅ 책과 공책 (책 có patchim ㄱ).", "❌ 친구과 → ✅ 친구와 (친구 không có patchim).", "❌ 밥을 먹습니다와 커피를 마십니다 → ✅ 밥을 먹습니다. 커피를 마십니다. (와/과 không nối hai câu)."],
    "examples": [
-    {"ko": "월요일과 수요일에 수업이 있습니다.", "vi": "Thứ Hai và thứ Tư có giờ học."},
-    {"ko": "가방에 연필과 볼펜이 있습니다.", "vi": "Trong cặp có bút chì và bút bi."},
-    {"ko": "친구와 영화를 봅니다.", "vi": "Tôi xem phim với bạn."}
+    {"ko": "월요일[과] 수요일에 수업이 있습니다.", "vi": "Thứ Hai và thứ Tư có giờ học."},
+    {"ko": "가방에 연필[과] 볼펜이 있습니다.", "vi": "Trong cặp có bút chì và bút bi."},
+    {"ko": "친구[와] 영화를 봅니다.", "vi": "Tôi xem phim với bạn."}
    ]
   },
   {
@@ -61,9 +61,9 @@
    ],
    "mistakes": ["❌ 내일에 친구를 만납니다 → ✅ 내일 친구를 만납니다 (내일 không gắn 에).", "❌ 삼월에 오 일에 → ✅ 삼월 오 일에 (chỉ gắn 에 một lần ở cuối).", "❌ 토요일에서 영화를 봅니다 → ✅ 토요일에 영화를 봅니다 (에서 dùng cho nơi chốn, không dùng cho thời gian)."],
    "examples": [
-    {"ko": "토요일에 친구를 만납니다.", "vi": "Thứ Bảy tôi gặp bạn."},
-    {"ko": "유월 십 일에 시험을 봅니다.", "vi": "Ngày 10 tháng 6 tôi thi."},
-    {"ko": "언제 한국어를 공부합니까?", "vi": "Khi nào bạn học tiếng Hàn?"}
+    {"ko": "토요일[에] 친구를 만납니다.", "vi": "Thứ Bảy tôi gặp bạn."},
+    {"ko": "유월 십 일[에] 시험을 봅니다.", "vi": "Ngày 10 tháng 6 tôi thi."},
+    {"ko": "[언제] 한국어를 공부합니까?", "vi": "Khi nào bạn học tiếng Hàn?"}
    ]
   }
  ],

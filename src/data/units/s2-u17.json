@@ -5,7 +5,7 @@
    "vi": "sổ tài khoản ngân hàng",
    "roman": "tongjang",
    "note": "通帳. 통장을 만들다 = mở tài khoản.",
-   "example": "은행에서 통장을 만들었어요.",
+   "example": "은행에서 [통장]을 만들었어요.",
    "exampleVi": "Tôi đã mở tài khoản ở ngân hàng."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "giấy tờ tùy thân",
    "roman": "sinbunjeung",
    "note": "[신분쯩]. 身分證 = thân phận chứng.",
-   "example": "통장을 만들 때 신분증이 필요해요.",
+   "example": "통장을 만들 때 [신분증]이 필요해요.",
    "exampleVi": "Khi mở tài khoản cần có giấy tờ tùy thân."
   },
   {
@@ -21,14 +21,14 @@
    "vi": "mật khẩu, mã số bí mật",
    "roman": "bimilbeonho",
    "note": "비밀 = bí mật, 번호 = phiên hiệu (số).",
-   "example": "비밀번호 네 자리를 눌러 주세요.",
+   "example": "[비밀번호] 네 자리를 눌러 주세요.",
    "exampleVi": "Xin bấm bốn số mật khẩu."
   },
   {
    "ko": "번호표",
    "vi": "phiếu số thứ tự",
    "roman": "beonhopyo",
-   "example": "먼저 번호표를 뽑으세요.",
+   "example": "먼저 [번호표]를 뽑으세요.",
    "exampleVi": "Trước tiên hãy lấy phiếu số thứ tự."
   },
   {
@@ -36,7 +36,7 @@
    "vi": "rút tiền",
    "roman": "doneul chatda",
    "note": "찾다 [찯따] vốn nghĩa là “tìm”; với tiền ở ngân hàng thì là “rút”.",
-   "example": "은행에서 돈을 찾았어요.",
+   "example": "은행에서 [돈을 찾았어요].",
    "exampleVi": "Tôi đã rút tiền ở ngân hàng."
   },
   {
@@ -44,7 +44,7 @@
    "vi": "nộp tiền vào tài khoản",
    "roman": "ipgeumhada",
    "note": "[입끔하다]. 入金 = nhập kim.",
-   "example": "월급을 통장에 입금했어요.",
+   "example": "월급을 통장에 [입금했어요].",
    "exampleVi": "Tôi đã nộp tiền lương vào tài khoản."
   },
   {
@@ -52,7 +52,7 @@
    "vi": "chuyển tiền",
    "roman": "songgeumhada",
    "note": "送金 = tống kim.",
-   "example": "매달 고향에 송금해요.",
+   "example": "매달 고향에 [송금해요].",
    "exampleVi": "Tháng nào tôi cũng chuyển tiền về quê."
   },
   {
@@ -60,7 +60,7 @@
    "vi": "đổi ngoại tệ",
    "roman": "hwanjeonhada",
    "note": "換錢 = hoán tiền.",
-   "example": "여행을 가기 전에 환전하세요.",
+   "example": "여행을 가기 전에 [환전하세요].",
    "exampleVi": "Hãy đổi tiền trước khi đi du lịch."
   },
   {
@@ -68,7 +68,7 @@
    "vi": "tỷ giá",
    "roman": "hwanyul",
    "note": "[화뉼].",
-   "example": "오늘 환율이 어떻게 돼요?",
+   "example": "오늘 [환율]이 어떻게 돼요?",
    "exampleVi": "Tỷ giá hôm nay thế nào?"
   },
   {
@@ -76,7 +76,7 @@
    "vi": "phí dịch vụ, lệ phí",
    "roman": "susuryo",
    "note": "手數料 = thủ số liệu.",
-   "example": "수수료는 천 원입니다.",
+   "example": "[수수료]는 천 원입니다.",
    "exampleVi": "Phí dịch vụ là 1.000 won."
   },
   {
@@ -84,7 +84,7 @@
    "vi": "tiền mặt",
    "roman": "hyeongeum",
    "note": "現金 = hiện kim.",
-   "example": "저는 현금이 없어서 카드로 계산했어요.",
+   "example": "저는 [현금]이 없어서 카드로 계산했어요.",
    "exampleVi": "Tôi không có tiền mặt nên đã trả bằng thẻ."
   },
   {
@@ -92,7 +92,7 @@
    "vi": "tiền xu",
    "roman": "dongjeon",
    "note": "銅錢 = đồng tiền.",
-   "example": "주머니에 동전이 많아요.",
+   "example": "주머니에 [동전]이 많아요.",
    "exampleVi": "Trong túi có nhiều tiền xu."
   },
   {
@@ -100,7 +100,7 @@
    "vi": "tiền giấy",
    "roman": "jipye",
    "note": "Thường đọc [지폐] hoặc [지페].",
-   "example": "만 원짜리 지폐 두 장이 있어요.",
+   "example": "만 원짜리 [지폐] 두 장이 있어요.",
    "exampleVi": "Tôi có hai tờ 10.000 won."
   },
   {
@@ -108,7 +108,7 @@
    "vi": "quầy giao dịch",
    "roman": "changgu",
    "note": "窓口. Dùng cho ngân hàng, bưu điện, quầy vé.",
-   "example": "3번 창구로 가세요.",
+   "example": "3번 [창구]로 가세요.",
    "exampleVi": "Mời anh/chị đến quầy số 3."
   },
   {
@@ -116,7 +116,7 @@
    "vi": "chuyển phát tận nhà",
    "roman": "taekbae",
    "note": "[택빼].",
-   "example": "휴대폰으로 택배를 신청했어요.",
+   "example": "휴대폰으로 [택배]를 신청했어요.",
    "exampleVi": "Tôi đã đăng ký gửi chuyển phát bằng điện thoại."
   },
   {
@@ -124,7 +124,7 @@
    "vi": "tiền lương tháng",
    "roman": "wolgeup",
    "note": "月給 = nguyệt cấp.",
-   "example": "월급을 받으면 선물을 살 거예요.",
+   "example": "[월급]을 받으면 선물을 살 거예요.",
    "exampleVi": "Nhận lương tháng xong tôi sẽ mua quà."
   }
  ],
@@ -161,15 +161,15 @@
    ],
    "examples": [
     {
-     "ko": "월급을 벌써 다 써 버렸어요.",
+     "ko": "월급을 벌써 다 [써 버렸어요].",
      "vi": "Tôi đã tiêu hết sạch tiền lương mất rồi."
     },
     {
-     "ko": "제가 늦어서 친구가 가 버렸어요.",
+     "ko": "제가 늦어서 친구가 [가 버렸어요].",
      "vi": "Vì tôi đến muộn nên bạn tôi bỏ đi mất."
     },
     {
-     "ko": "카드 비밀번호를 잊어버렸어요.",
+     "ko": "카드 비밀번호를 잊[어버렸어요].",
      "vi": "Tôi quên mất mật khẩu thẻ rồi."
     }
    ]
@@ -201,15 +201,15 @@
    ],
    "examples": [
     {
-     "ko": "달러를 원으로 바꿔 주세요.",
+     "ko": "달러[를] 원[으로 바꿔] 주세요.",
      "vi": "Đổi đô la sang won giúp tôi."
     },
     {
-     "ko": "이 지폐를 동전으로 바꿀 수 있어요?",
+     "ko": "이 지폐[를] 동전[으로 바꿀] 수 있어요?",
      "vi": "Tôi đổi tờ tiền này sang tiền xu được không?"
     },
     {
-     "ko": "비밀번호를 새 번호로 바꿨어요.",
+     "ko": "비밀번호[를] 새 번호[로 바꿨어요].",
      "vi": "Tôi đã đổi mật khẩu sang số mới."
     }
    ]
@@ -241,15 +241,15 @@
    ],
    "examples": [
     {
-     "ko": "이 카드는 쓰기가 아주 편해요.",
+     "ko": "이 카드는 쓰[기가] 아주 [편해요].",
      "vi": "Thẻ này dùng rất tiện."
     },
     {
-     "ko": "상자가 무거워서 들기 힘들어요.",
+     "ko": "상자가 무거워서 들[기 힘들어요].",
      "vi": "Cái hộp nặng nên khó xách."
     },
     {
-     "ko": "우리 동네는 은행이 가까워서 살기 좋아요.",
+     "ko": "우리 동네는 은행이 가까워서 살[기 좋아요].",
      "vi": "Khu tôi gần ngân hàng nên sống rất tiện."
     }
    ]

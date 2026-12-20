@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"교류","vi":"sự giao lưu, trao đổi","roman":"gyoryu","note":"Hán Việt: giao lưu. 교류하다, 교류를 넓히다 (mở rộng giao lưu).","example":"두 대학은 해마다 학생 교류 행사를 연다.","exampleVi":"Hai trường đại học tổ chức sự kiện giao lưu sinh viên hằng năm."},
-  {"ko":"인맥","vi":"mạng lưới quan hệ","roman":"inmaek","note":"Hán Việt: nhân mạch. 인맥을 넓히다, 인맥을 쌓다.","example":"그는 봉사 활동을 하면서 인맥을 넓혔다.","exampleVi":"Anh ấy đã mở rộng mạng lưới quan hệ nhờ hoạt động tình nguyện."},
-  {"ko":"친분을 쌓다","vi":"gây dựng mối thân tình","roman":"chinbuneul ssata","note":"친분: thân phận (sự thân quen). 쌓다 đọc là [싸타].","example":"세미나에서 만난 연구자들과 친분을 쌓았다.","exampleVi":"Tôi đã gây dựng mối thân tình với các nhà nghiên cứu gặp ở hội thảo."},
-  {"ko":"유대감","vi":"cảm giác gắn kết","roman":"yudaegam","note":"Hán Việt: nữu đới cảm (감 = cảm).","example":"함께 어려움을 겪으면서 팀원들 사이에 유대감이 생겼다.","exampleVi":"Cùng trải qua khó khăn, giữa các thành viên trong nhóm nảy sinh sự gắn kết."},
-  {"ko":"소속감","vi":"cảm giác thuộc về một tập thể","roman":"sosokgam","note":"Hán Việt: sở thuộc cảm. Đọc là [소속깜].","example":"동문회에 나가면 소속감을 느낄 수 있다.","exampleVi":"Đến hội cựu sinh viên, ta có thể cảm nhận mình thuộc về một tập thể."},
-  {"ko":"공감대를 형성하다","vi":"tạo nên tiếng nói chung","roman":"gonggamdaereul hyeongseonghada","note":"공감: cộng cảm (đồng cảm); 형성: hình thành.","example":"경험이 비슷하면 공감대를 형성하기 쉽다.","exampleVi":"Nếu có trải nghiệm giống nhau thì dễ tạo nên tiếng nói chung."},
-  {"ko":"낯가림","vi":"tính nhút nhát trước người lạ","roman":"natgarim","note":"Đọc là [낟까림]. 낯가림이 심하다: rất ngại người lạ; động từ 낯을 가리다.","example":"저는 낯가림이 심해서 처음 만난 사람과 말을 잘 못 해요.","exampleVi":"Tôi rất ngại người lạ nên không nói chuyện được nhiều với người mới gặp."},
-  {"ko":"호감","vi":"thiện cảm, ấn tượng tốt","roman":"hogam","note":"Hán Việt: hảo cảm. 호감을 주다 (gây thiện cảm), 호감을 느끼다.","example":"밝은 인사는 상대방에게 호감을 준다.","exampleVi":"Lời chào tươi tắn gây thiện cảm với đối phương."},
-  {"ko":"인연을 맺다","vi":"kết duyên, bắt đầu một mối quan hệ","roman":"inyeoneul maetda","note":"인연: nhân duyên. Dùng cho cả bạn bè, thầy trò, tổ chức, không riêng tình yêu.","example":"두 도시는 십 년 전에 처음 인연을 맺었다.","exampleVi":"Hai thành phố kết mối quan hệ lần đầu cách đây mười năm."},
-  {"ko":"서먹하다","vi":"gượng gạo, ngượng ngập vì chưa thân","roman":"seomeokada","note":"Đọc là [서머카다].","example":"처음에는 서먹했지만 금방 친해졌다.","exampleVi":"Lúc đầu còn gượng gạo nhưng chúng tôi nhanh chóng thân nhau."},
-  {"ko":"격의 없다","vi":"cởi mở, không khách sáo","roman":"gyeogui eopda","note":"격의: cách ý (điều ngăn cách trong lòng). Hay dùng ở dạng 격의 없이 (một cách cởi mở).","example":"사장은 직원들과 격의 없이 대화를 나눈다.","exampleVi":"Giám đốc trò chuyện cởi mở với nhân viên."},
-  {"ko":"호의적이다","vi":"có thiện chí, có thiện cảm","roman":"houijeogida","note":"호의: hảo ý. Trước danh từ: 호의적인.","example":"주민들은 외국인 유학생에게 호의적이었다.","exampleVi":"Cư dân có thiện cảm với du học sinh nước ngoài."},
-  {"ko":"뜻이 맞다","vi":"hợp ý, cùng chí hướng","roman":"tteusi matda","example":"뜻이 맞는 친구들과 작은 모임을 만들었다.","exampleVi":"Tôi đã lập một nhóm nhỏ cùng những người bạn chung chí hướng."},
-  {"ko":"돈독하다","vi":"sâu đậm, khăng khít (tình cảm)","roman":"dondokada","note":"Đọc là [돈도카다]. Hán Việt: đôn đốc (敦篤), nghĩa là thắm thiết, không phải “thúc giục”.","example":"두 집안은 예전부터 사이가 돈독하다.","exampleVi":"Hai gia đình từ xưa đã có quan hệ khăng khít."},
-  {"ko":"친목을 도모하다","vi":"vun đắp tình thân trong tập thể","roman":"chinmogeul domohada","note":"친목: thân mục; 도모: đồ mưu (tìm cách thực hiện). Cụm trang trọng, hay gặp trong thông báo.","example":"회원들의 친목을 도모하고자 체육 대회를 열었다.","exampleVi":"Chúng tôi đã tổ chức hội thao nhằm vun đắp tình thân giữa các hội viên."},
-  {"ko":"초면","vi":"lần gặp đầu tiên, chưa quen biết","roman":"chomyeon","note":"Hán Việt: sơ diện. Trái nghĩa: 구면 (cựu diện, đã từng gặp).","example":"초면에 나이를 묻는 것은 실례가 될 수 있다.","exampleVi":"Hỏi tuổi ngay lần đầu gặp có thể là bất lịch sự."},
-  {"ko":"안면이 있다","vi":"có quen mặt, có biết sơ","roman":"anmyeoni itda","note":"안면: nhan diện.","example":"그 교수님과는 안면이 있는 정도이다.","exampleVi":"Với vị giáo sư ấy, tôi chỉ ở mức quen mặt."},
-  {"ko":"폭넓다","vi":"rộng, đa dạng (phạm vi)","roman":"pongneolda","note":"Đọc là [퐁널따]. Dạng trạng từ: 폭넓게.","example":"다양한 나라의 청년들이 폭넓은 주제로 이야기를 나누었다.","exampleVi":"Thanh niên nhiều nước đã trò chuyện về những chủ đề đa dạng."},
-  {"ko":"고립되다","vi":"bị cô lập","roman":"goripdoeda","note":"Hán Việt: cô lập. Đọc là [고립뙤다].","example":"대화가 없으면 도시에서도 고립되기 쉽다.","exampleVi":"Nếu không trò chuyện, ở thành phố ta cũng dễ bị cô lập."},
-  {"ko":"비대면","vi":"không gặp trực tiếp, từ xa","roman":"bidaemyeon","note":"Hán Việt: phi đối diện. Trái nghĩa: 대면 (gặp trực tiếp).","example":"이번 회의는 비대면으로 진행됩니다.","exampleVi":"Cuộc họp lần này được tiến hành từ xa."}
+  {"ko":"교류","vi":"sự giao lưu, trao đổi","roman":"gyoryu","note":"Hán Việt: giao lưu. 교류하다, 교류를 넓히다 (mở rộng giao lưu).","example":"두 대학은 해마다 학생 [교류] 행사를 연다.","exampleVi":"Hai trường đại học tổ chức sự kiện giao lưu sinh viên hằng năm."},
+  {"ko":"인맥","vi":"mạng lưới quan hệ","roman":"inmaek","note":"Hán Việt: nhân mạch. 인맥을 넓히다, 인맥을 쌓다.","example":"그는 봉사 활동을 하면서 [인맥]을 넓혔다.","exampleVi":"Anh ấy đã mở rộng mạng lưới quan hệ nhờ hoạt động tình nguyện."},
+  {"ko":"친분을 쌓다","vi":"gây dựng mối thân tình","roman":"chinbuneul ssata","note":"친분: thân phận (sự thân quen). 쌓다 đọc là [싸타].","example":"세미나에서 만난 연구자들과 [친분을 쌓았다].","exampleVi":"Tôi đã gây dựng mối thân tình với các nhà nghiên cứu gặp ở hội thảo."},
+  {"ko":"유대감","vi":"cảm giác gắn kết","roman":"yudaegam","note":"Hán Việt: nữu đới cảm (감 = cảm).","example":"함께 어려움을 겪으면서 팀원들 사이에 [유대감]이 생겼다.","exampleVi":"Cùng trải qua khó khăn, giữa các thành viên trong nhóm nảy sinh sự gắn kết."},
+  {"ko":"소속감","vi":"cảm giác thuộc về một tập thể","roman":"sosokgam","note":"Hán Việt: sở thuộc cảm. Đọc là [소속깜].","example":"동문회에 나가면 [소속감]을 느낄 수 있다.","exampleVi":"Đến hội cựu sinh viên, ta có thể cảm nhận mình thuộc về một tập thể."},
+  {"ko":"공감대를 형성하다","vi":"tạo nên tiếng nói chung","roman":"gonggamdaereul hyeongseonghada","note":"공감: cộng cảm (đồng cảm); 형성: hình thành.","example":"경험이 비슷하면 [공감대를 형성하기] 쉽다.","exampleVi":"Nếu có trải nghiệm giống nhau thì dễ tạo nên tiếng nói chung."},
+  {"ko":"낯가림","vi":"tính nhút nhát trước người lạ","roman":"natgarim","note":"Đọc là [낟까림]. 낯가림이 심하다: rất ngại người lạ; động từ 낯을 가리다.","example":"저는 [낯가림]이 심해서 처음 만난 사람과 말을 잘 못 해요.","exampleVi":"Tôi rất ngại người lạ nên không nói chuyện được nhiều với người mới gặp."},
+  {"ko":"호감","vi":"thiện cảm, ấn tượng tốt","roman":"hogam","note":"Hán Việt: hảo cảm. 호감을 주다 (gây thiện cảm), 호감을 느끼다.","example":"밝은 인사는 상대방에게 [호감]을 준다.","exampleVi":"Lời chào tươi tắn gây thiện cảm với đối phương."},
+  {"ko":"인연을 맺다","vi":"kết duyên, bắt đầu một mối quan hệ","roman":"inyeoneul maetda","note":"인연: nhân duyên. Dùng cho cả bạn bè, thầy trò, tổ chức, không riêng tình yêu.","example":"두 도시는 십 년 전에 처음 [인연을 맺었다].","exampleVi":"Hai thành phố kết mối quan hệ lần đầu cách đây mười năm."},
+  {"ko":"서먹하다","vi":"gượng gạo, ngượng ngập vì chưa thân","roman":"seomeokada","note":"Đọc là [서머카다].","example":"처음에는 [서먹했지만] 금방 친해졌다.","exampleVi":"Lúc đầu còn gượng gạo nhưng chúng tôi nhanh chóng thân nhau."},
+  {"ko":"격의 없다","vi":"cởi mở, không khách sáo","roman":"gyeogui eopda","note":"격의: cách ý (điều ngăn cách trong lòng). Hay dùng ở dạng 격의 없이 (một cách cởi mở).","example":"사장은 직원들과 [격의 없이] 대화를 나눈다.","exampleVi":"Giám đốc trò chuyện cởi mở với nhân viên."},
+  {"ko":"호의적이다","vi":"có thiện chí, có thiện cảm","roman":"houijeogida","note":"호의: hảo ý. Trước danh từ: 호의적인.","example":"주민들은 외국인 유학생에게 [호의적이었다].","exampleVi":"Cư dân có thiện cảm với du học sinh nước ngoài."},
+  {"ko":"뜻이 맞다","vi":"hợp ý, cùng chí hướng","roman":"tteusi matda","example":"[뜻이 맞는] 친구들과 작은 모임을 만들었다.","exampleVi":"Tôi đã lập một nhóm nhỏ cùng những người bạn chung chí hướng."},
+  {"ko":"돈독하다","vi":"sâu đậm, khăng khít (tình cảm)","roman":"dondokada","note":"Đọc là [돈도카다]. Hán Việt: đôn đốc (敦篤), nghĩa là thắm thiết, không phải “thúc giục”.","example":"두 집안은 예전부터 사이가 [돈독하다].","exampleVi":"Hai gia đình từ xưa đã có quan hệ khăng khít."},
+  {"ko":"친목을 도모하다","vi":"vun đắp tình thân trong tập thể","roman":"chinmogeul domohada","note":"친목: thân mục; 도모: đồ mưu (tìm cách thực hiện). Cụm trang trọng, hay gặp trong thông báo.","example":"회원들의 [친목을 도모하고자] 체육 대회를 열었다.","exampleVi":"Chúng tôi đã tổ chức hội thao nhằm vun đắp tình thân giữa các hội viên."},
+  {"ko":"초면","vi":"lần gặp đầu tiên, chưa quen biết","roman":"chomyeon","note":"Hán Việt: sơ diện. Trái nghĩa: 구면 (cựu diện, đã từng gặp).","example":"[초면]에 나이를 묻는 것은 실례가 될 수 있다.","exampleVi":"Hỏi tuổi ngay lần đầu gặp có thể là bất lịch sự."},
+  {"ko":"안면이 있다","vi":"có quen mặt, có biết sơ","roman":"anmyeoni itda","note":"안면: nhan diện.","example":"그 교수님과는 [안면이 있는] 정도이다.","exampleVi":"Với vị giáo sư ấy, tôi chỉ ở mức quen mặt."},
+  {"ko":"폭넓다","vi":"rộng, đa dạng (phạm vi)","roman":"pongneolda","note":"Đọc là [퐁널따]. Dạng trạng từ: 폭넓게.","example":"다양한 나라의 청년들이 [폭넓은] 주제로 이야기를 나누었다.","exampleVi":"Thanh niên nhiều nước đã trò chuyện về những chủ đề đa dạng."},
+  {"ko":"고립되다","vi":"bị cô lập","roman":"goripdoeda","note":"Hán Việt: cô lập. Đọc là [고립뙤다].","example":"대화가 없으면 도시에서도 [고립되기] 쉽다.","exampleVi":"Nếu không trò chuyện, ở thành phố ta cũng dễ bị cô lập."},
+  {"ko":"비대면","vi":"không gặp trực tiếp, từ xa","roman":"bidaemyeon","note":"Hán Việt: phi đối diện. Trái nghĩa: 대면 (gặp trực tiếp).","example":"이번 회의는 [비대면]으로 진행됩니다.","exampleVi":"Cuộc họp lần này được tiến hành từ xa."}
  ],
  "grammar": [
   {"pattern":"V-게 (liên kết: để, sao cho)","meaning":"Để..., sao cho...","explanation":"Vế trước nêu kết quả hay trạng thái mong muốn, vế sau nêu việc làm để đạt được điều đó. Chủ ngữ hai vế có thể khác nhau; đây là điểm khác với -(으)려고, vốn cần cùng một chủ ngữ. Vế sau dùng được câu mệnh lệnh, đề nghị (-(으)세요, -(으)ㅂ시다). Không thêm -았/었- hay -겠- trước -게. Rất hay đi sau -(으)ㄹ 수 있다, phủ định -지 않다, hoặc các động từ chỉ kết quả như 보이다, 들리다, 알아듣다. So với -도록 (đã học), nghĩa gần như nhau, nhưng -게 thiên về khẩu ngữ, còn -도록 trang trọng hơn và còn có nghĩa “đến mức, đến tận lúc”.","rules":[
@@ -30,9 +30,9 @@
    "Chia quá khứ trước -게: ❌ 모두 들었게 크게 말했다. → ✅ 모두 들리게 크게 말했다. (thì chỉ chia ở vế sau)",
    "Dùng -(으)려고 khi hai chủ ngữ khác nhau: ❌ 학생들이 쉽게 이해하려고 선생님이 천천히 설명했다. → ✅ 학생들이 쉽게 이해할 수 있게 선생님이 천천히 설명했다."
   ],"examples":[
-   {"ko":"뒤에 계신 분들도 잘 들리게 마이크를 사용해 주세요.","vi":"Xin hãy dùng micro để những người ngồi sau cũng nghe rõ."},
-   {"ko":"새 회원이 고립되지 않게 먼저 말을 걸었다.","vi":"Tôi bắt chuyện trước để hội viên mới không bị cô lập."},
-   {"ko":"누구나 편하게 참여할 수 있게 모임을 주말로 옮깁시다.","vi":"Hãy chuyển buổi gặp sang cuối tuần để ai cũng có thể thoải mái tham gia."}
+   {"ko":"뒤에 계신 분들도 잘 들리[게] 마이크를 사용해 주세요.","vi":"Xin hãy dùng micro để những người ngồi sau cũng nghe rõ."},
+   {"ko":"새 회원이 고립되[지 않게] 먼저 말을 걸었다.","vi":"Tôi bắt chuyện trước để hội viên mới không bị cô lập."},
+   {"ko":"누구나 편하게 참여[할 수 있게] 모임을 주말로 옮깁시다.","vi":"Hãy chuyển buổi gặp sang cuối tuần để ai cũng có thể thoải mái tham gia."}
   ]},
   {"pattern":"V/A-(으)ㄹ걸 (tiếc nuối)","meaning":"Biết thế đã..., giá mà đã...","explanation":"Đứng cuối câu, bày tỏ sự hối tiếc về việc chính người nói đã không làm (hoặc đã làm, với dạng -지 말걸). Bạn đã học dạng đầy đủ -(으)ㄹ걸 그랬다; ở đây phần 그랬다 được lược bỏ, câu nghe như lời tự nhủ, giọng hạ xuống ở cuối. Đây là khẩu ngữ thân mật: khi nói với người cần lịch sự, dùng -(으)ㄹ걸 그랬어요. Chủ ngữ là ngôi thứ nhất; hầu như chỉ đi với động từ và 있다, vì tính chất không phải điều ta chọn được. Chuyện hối tiếc là chuyện đã qua nhưng trước -(으)ㄹ걸 vẫn không thêm -았/었-. Viết liền -ㄹ걸, đọc là [ㄹ껄].","rules":[
    {"condition":"Thân động từ không có patchim hoặc có patchim ㄹ (bỏ ㄹ)","form":"V + ㄹ걸","sample":"가다 → 갈걸, 만들다 → 만들걸"},
@@ -43,9 +43,9 @@
    "Phủ định bằng -지 않다: ❌ 그런 말은 하지 않을걸. → ✅ 그런 말은 하지 말걸. (tiếc vì đã lỡ nói)",
    "Dùng cho người khác: ❌ 네가 일찍 올걸. → ✅ 네가 일찍 왔으면 좋았을 텐데. (-(으)ㄹ걸 chỉ nói sự hối tiếc của chính mình)"
   ],"examples":[
-   {"ko":"먼저 인사할걸. 말도 못 걸고 그냥 왔네.","vi":"Biết thế mình chào trước. Chẳng bắt chuyện được mà cứ thế về."},
-   {"ko":"초면에 그런 질문은 하지 말걸.","vi":"Biết thế mình đừng hỏi câu đó trong lần gặp đầu."},
-   {"ko":"대학 때 친구들하고 좀 더 자주 어울릴걸.","vi":"Giá mà hồi đại học mình chơi với bạn bè nhiều hơn."}
+   {"ko":"먼저 인사[할걸]. 말도 못 걸고 그냥 왔네.","vi":"Biết thế mình chào trước. Chẳng bắt chuyện được mà cứ thế về."},
+   {"ko":"초면에 그런 질문은 하[지 말걸].","vi":"Biết thế mình đừng hỏi câu đó trong lần gặp đầu."},
+   {"ko":"대학 때 친구들하고 좀 더 자주 어울[릴걸].","vi":"Giá mà hồi đại học mình chơi với bạn bè nhiều hơn."}
   ]},
   {"pattern":"N(으)로 인해","meaning":"Do, bởi (nguyên nhân, văn viết)","explanation":"Bạn đã gặp mẫu này ở Trung cấp 4 trong tin tức về sự cố; bài này đi sâu vào sắc thái. 인하다 có gốc Hán 因 (nhân, nguyên nhân). Đây là cách nói trang trọng, dùng trong văn viết, báo chí, thông báo, và thường dẫn tới kết quả không mong muốn hoặc một sự thay đổi được kể khách quan. Danh từ đứng trước là sự việc, hiện tượng, không phải người. Kết quả tốt nhờ ai, nhờ cái gì thì dùng 덕분에. Vế sau không dùng câu mệnh lệnh hay đề nghị. Muốn bổ nghĩa cho danh từ thì dùng N(으)로 인한 N: 폭우로 인한 피해.","rules":[
    {"condition":"Danh từ không có patchim hoặc có patchim ㄹ","form":"N + 로 인해(서)","sample":"오해 → 오해로 인해, 폭설 → 폭설로 인해"},
@@ -56,9 +56,9 @@
    "Vế sau là mệnh lệnh: ❌ 폭설로 인해 집에 계세요. → ✅ 폭설이 내리니까 집에 계세요.",
    "Quên đổi sang -(으)로 인한 trước danh từ: ❌ 오해로 인해 갈등이 많다 (khi muốn nói “mâu thuẫn do hiểu lầm”) → ✅ 오해로 인한 갈등이 많다."
   ],"examples":[
-   {"ko":"작은 오해로 인해 두 사람의 사이가 멀어졌다.","vi":"Do một hiểu lầm nhỏ, quan hệ của hai người trở nên xa cách."},
-   {"ko":"태풍으로 인해 교류 행사가 다음 달로 연기되었습니다.","vi":"Do bão, sự kiện giao lưu đã được dời sang tháng sau."},
-   {"ko":"문화 차이로 인한 갈등은 대화로 풀 수 있다.","vi":"Mâu thuẫn do khác biệt văn hóa có thể giải quyết bằng đối thoại."}
+   {"ko":"작은 오해[로 인해] 두 사람의 사이가 멀어졌다.","vi":"Do một hiểu lầm nhỏ, quan hệ của hai người trở nên xa cách."},
+   {"ko":"태풍[으로 인해] 교류 행사가 다음 달로 연기되었습니다.","vi":"Do bão, sự kiện giao lưu đã được dời sang tháng sau."},
+   {"ko":"문화 차이[로 인한] 갈등은 대화로 풀 수 있다.","vi":"Mâu thuẫn do khác biệt văn hóa có thể giải quyết bằng đối thoại."}
   ]}
  ],
  "dialogue": {"title":"Đêm giao lưu thanh niên","context":"Tại một buổi giao lưu thanh niên Hàn - Việt ở Seoul, Ngọc (trong ban tổ chức) bắt chuyện với Junho, người đang đứng một mình ở góc phòng.","speakers":{"A":{"name":"Ngọc","nameKo":"응옥","gender":"female"},"B":{"name":"Junho","nameKo":"준호","gender":"male"}},"lines":[

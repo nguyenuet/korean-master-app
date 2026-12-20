@@ -1,23 +1,23 @@
 {
  "vocab": [
-  {"ko": "고장 나다", "vi": "bị hỏng (máy móc)", "roman": "gojang nada", "note": "Dùng cho máy móc, thiết bị; đồ ăn bị hỏng thì dùng 상하다. Định ngữ: 고장 난 컴퓨터.", "example": "냉장고가 고장 나서 음식이 다 상했어요.", "exampleVi": "Tủ lạnh bị hỏng nên đồ ăn ôi thiu hết."},
-  {"ko": "수리하다", "vi": "sửa chữa", "roman": "surihada", "note": "수리 là từ Hán Hàn (tu lý). Từ thuần Hàn cùng nghĩa: 고치다.", "example": "자전거를 수리해서 다시 타고 있어요.", "exampleVi": "Tôi đã sửa xe đạp và giờ lại đi xe đó."},
-  {"ko": "수리 기사", "vi": "thợ sửa chữa, kỹ thuật viên", "roman": "suri gisa", "note": "Khi gọi thì thêm 님: 기사님.", "example": "수리 기사가 세탁기를 보러 왔어요.", "exampleVi": "Thợ sửa chữa đã đến xem máy giặt."},
-  {"ko": "서비스 센터", "vi": "trung tâm bảo hành, trung tâm dịch vụ", "roman": "seobiseu senteo", "example": "휴대폰을 서비스 센터에 가져갔어요.", "exampleVi": "Tôi đã mang điện thoại đến trung tâm bảo hành."},
-  {"ko": "보증 기간", "vi": "thời hạn bảo hành", "roman": "bojeung gigan", "note": "Hanja 保證期間 = bảo chứng kỳ gian.", "example": "보증 기간이 끝나서 돈을 내야 해요.", "exampleVi": "Hết hạn bảo hành rồi nên phải trả tiền."},
-  {"ko": "부품", "vi": "linh kiện, phụ tùng", "roman": "bupum", "example": "오래된 부품을 새것으로 바꿨어요.", "exampleVi": "Đã thay linh kiện cũ bằng cái mới."},
-  {"ko": "전원", "vi": "nguồn điện", "roman": "jeonwon", "note": "전원을 켜다/끄다 = bật/tắt nguồn.", "example": "먼저 전원을 끄고 다시 켜 보세요.", "exampleVi": "Trước hết hãy thử tắt nguồn rồi bật lại."},
-  {"ko": "플러그", "vi": "phích cắm điện", "roman": "peulleogeu", "note": "플러그를 꽂다 = cắm phích; 플러그를 뽑다 = rút phích.", "example": "사용하지 않을 때는 플러그를 뽑아 놓으세요.", "exampleVi": "Khi không dùng thì hãy rút phích cắm ra."},
-  {"ko": "액정", "vi": "màn hình (điện thoại, máy tính bảng)", "roman": "aekjeong", "note": "[액쩡]. Hanja 液晶 = tinh thể lỏng.", "example": "휴대폰 액정을 새로 바꿨어요.", "exampleVi": "Tôi đã thay màn hình điện thoại mới."},
-  {"ko": "작동하다", "vi": "hoạt động, vận hành (máy)", "roman": "jakdonghada", "note": "[작똥하다]. Dùng cho máy móc, thiết bị.", "example": "에어컨이 잘 작동하지 않아요.", "exampleVi": "Máy điều hòa không hoạt động tốt."},
-  {"ko": "켜지다", "vi": "bật lên, sáng lên", "roman": "kyeojida", "note": "Bị động của 켜다 (bật).", "example": "버튼을 눌러도 컴퓨터가 안 켜져요.", "exampleVi": "Nhấn nút mà máy tính vẫn không lên."},
-  {"ko": "꺼지다", "vi": "bị tắt", "roman": "kkeojida", "note": "Bị động của 끄다 (tắt).", "example": "갑자기 텔레비전이 꺼졌어요.", "exampleVi": "Đột nhiên tivi bị tắt."},
-  {"ko": "끊기다", "vi": "bị ngắt, bị đứt", "roman": "kkeunkida", "note": "[끈키다]. Bị động của 끊다: 전화가 끊기다, 인터넷이 끊기다.", "example": "비가 많이 와서 인터넷이 끊겼어요.", "exampleVi": "Mưa to nên mạng bị ngắt."},
-  {"ko": "잠기다", "vi": "bị khóa", "roman": "jamgida", "note": "Bị động của 잠그다 (khóa).", "example": "문이 잠겨서 못 들어갔어요.", "exampleVi": "Cửa bị khóa nên tôi không vào được."},
-  {"ko": "새다", "vi": "rò rỉ, dột", "roman": "saeda", "note": "물이 새다 = rò nước; 가스가 새다 = rò khí ga.", "example": "부엌에서 물이 새요.", "exampleVi": "Trong bếp bị rò nước."},
-  {"ko": "떨어뜨리다", "vi": "làm rơi, đánh rơi", "roman": "tteoreotteurida", "note": "[떠러뜨리다]. 떨어지다 là tự rơi, 떨어뜨리다 là làm rơi.", "example": "휴대폰을 물에 떨어뜨렸어요.", "exampleVi": "Tôi đã làm rơi điện thoại xuống nước."},
-  {"ko": "맡기다", "vi": "gửi, giao cho (ai lo)", "roman": "matgida", "note": "[맏끼다]. 수리를 맡기다 = đem đi sửa.", "example": "고장 난 시계를 가게에 맡겼어요.", "exampleVi": "Tôi đã gửi đồng hồ hỏng ở cửa hàng để sửa."},
-  {"ko": "방문하다", "vi": "đến thăm, đến tận nơi", "roman": "bangmunhada", "note": "Hanja 訪問 = phỏng vấn (nghĩa tiếng Hàn là thăm viếng, đến nơi). N을/를 방문하다.", "example": "내일 오전에 기사님이 방문하실 거예요.", "exampleVi": "Sáng mai thợ sẽ đến tận nơi."}
+  {"ko": "고장 나다", "vi": "bị hỏng (máy móc)", "roman": "gojang nada", "note": "Dùng cho máy móc, thiết bị; đồ ăn bị hỏng thì dùng 상하다. Định ngữ: 고장 난 컴퓨터.", "example": "냉장고가 [고장 나서] 음식이 다 상했어요.", "exampleVi": "Tủ lạnh bị hỏng nên đồ ăn ôi thiu hết."},
+  {"ko": "수리하다", "vi": "sửa chữa", "roman": "surihada", "note": "수리 là từ Hán Hàn (tu lý). Từ thuần Hàn cùng nghĩa: 고치다.", "example": "자전거를 [수리해서] 다시 타고 있어요.", "exampleVi": "Tôi đã sửa xe đạp và giờ lại đi xe đó."},
+  {"ko": "수리 기사", "vi": "thợ sửa chữa, kỹ thuật viên", "roman": "suri gisa", "note": "Khi gọi thì thêm 님: 기사님.", "example": "[수리 기사]가 세탁기를 보러 왔어요.", "exampleVi": "Thợ sửa chữa đã đến xem máy giặt."},
+  {"ko": "서비스 센터", "vi": "trung tâm bảo hành, trung tâm dịch vụ", "roman": "seobiseu senteo", "example": "휴대폰을 [서비스 센터]에 가져갔어요.", "exampleVi": "Tôi đã mang điện thoại đến trung tâm bảo hành."},
+  {"ko": "보증 기간", "vi": "thời hạn bảo hành", "roman": "bojeung gigan", "note": "Hanja 保證期間 = bảo chứng kỳ gian.", "example": "[보증 기간]이 끝나서 돈을 내야 해요.", "exampleVi": "Hết hạn bảo hành rồi nên phải trả tiền."},
+  {"ko": "부품", "vi": "linh kiện, phụ tùng", "roman": "bupum", "example": "오래된 [부품]을 새것으로 바꿨어요.", "exampleVi": "Đã thay linh kiện cũ bằng cái mới."},
+  {"ko": "전원", "vi": "nguồn điện", "roman": "jeonwon", "note": "전원을 켜다/끄다 = bật/tắt nguồn.", "example": "먼저 [전원]을 끄고 다시 켜 보세요.", "exampleVi": "Trước hết hãy thử tắt nguồn rồi bật lại."},
+  {"ko": "플러그", "vi": "phích cắm điện", "roman": "peulleogeu", "note": "플러그를 꽂다 = cắm phích; 플러그를 뽑다 = rút phích.", "example": "사용하지 않을 때는 [플러그]를 뽑아 놓으세요.", "exampleVi": "Khi không dùng thì hãy rút phích cắm ra."},
+  {"ko": "액정", "vi": "màn hình (điện thoại, máy tính bảng)", "roman": "aekjeong", "note": "[액쩡]. Hanja 液晶 = tinh thể lỏng.", "example": "휴대폰 [액정]을 새로 바꿨어요.", "exampleVi": "Tôi đã thay màn hình điện thoại mới."},
+  {"ko": "작동하다", "vi": "hoạt động, vận hành (máy)", "roman": "jakdonghada", "note": "[작똥하다]. Dùng cho máy móc, thiết bị.", "example": "에어컨이 잘 [작동하지] 않아요.", "exampleVi": "Máy điều hòa không hoạt động tốt."},
+  {"ko": "켜지다", "vi": "bật lên, sáng lên", "roman": "kyeojida", "note": "Bị động của 켜다 (bật).", "example": "버튼을 눌러도 컴퓨터가 안 [켜져요].", "exampleVi": "Nhấn nút mà máy tính vẫn không lên."},
+  {"ko": "꺼지다", "vi": "bị tắt", "roman": "kkeojida", "note": "Bị động của 끄다 (tắt).", "example": "갑자기 텔레비전이 [꺼졌어요].", "exampleVi": "Đột nhiên tivi bị tắt."},
+  {"ko": "끊기다", "vi": "bị ngắt, bị đứt", "roman": "kkeunkida", "note": "[끈키다]. Bị động của 끊다: 전화가 끊기다, 인터넷이 끊기다.", "example": "비가 많이 와서 인터넷이 [끊겼어요].", "exampleVi": "Mưa to nên mạng bị ngắt."},
+  {"ko": "잠기다", "vi": "bị khóa", "roman": "jamgida", "note": "Bị động của 잠그다 (khóa).", "example": "문이 [잠겨서] 못 들어갔어요.", "exampleVi": "Cửa bị khóa nên tôi không vào được."},
+  {"ko": "새다", "vi": "rò rỉ, dột", "roman": "saeda", "note": "물이 새다 = rò nước; 가스가 새다 = rò khí ga.", "example": "부엌에서 물이 [새요].", "exampleVi": "Trong bếp bị rò nước."},
+  {"ko": "떨어뜨리다", "vi": "làm rơi, đánh rơi", "roman": "tteoreotteurida", "note": "[떠러뜨리다]. 떨어지다 là tự rơi, 떨어뜨리다 là làm rơi.", "example": "휴대폰을 물에 [떨어뜨렸어요].", "exampleVi": "Tôi đã làm rơi điện thoại xuống nước."},
+  {"ko": "맡기다", "vi": "gửi, giao cho (ai lo)", "roman": "matgida", "note": "[맏끼다]. 수리를 맡기다 = đem đi sửa.", "example": "고장 난 시계를 가게에 [맡겼어요].", "exampleVi": "Tôi đã gửi đồng hồ hỏng ở cửa hàng để sửa."},
+  {"ko": "방문하다", "vi": "đến thăm, đến tận nơi", "roman": "bangmunhada", "note": "Hanja 訪問 = phỏng vấn (nghĩa tiếng Hàn là thăm viếng, đến nơi). N을/를 방문하다.", "example": "내일 오전에 기사님이 [방문하실] 거예요.", "exampleVi": "Sáng mai thợ sẽ đến tận nơi."}
  ],
  "grammar": [
   {
@@ -36,9 +36,9 @@
     "❌ 음악 소리가 들어요. → ✅ 음악 소리가 들려요. (“Nghe thấy tiếng ...” = 소리가 들리다; 듣다 cần tân ngữ 을/를.)"
    ],
    "examples": [
-    {"ko": "바람 때문에 문이 닫혔어요.", "vi": "Vì gió nên cửa bị đóng lại."},
-    {"ko": "옆방에서 이상한 소리가 들려요.", "vi": "Từ phòng bên nghe thấy tiếng lạ."},
-    {"ko": "안경을 안 쓰면 글씨가 잘 안 보여요.", "vi": "Không đeo kính thì tôi không nhìn rõ chữ."}
+    {"ko": "바람 때문에 문이 [닫혔어요].", "vi": "Vì gió nên cửa bị đóng lại."},
+    {"ko": "옆방에서 이상한 소리가 [들려요].", "vi": "Từ phòng bên nghe thấy tiếng lạ."},
+    {"ko": "안경을 안 쓰면 글씨가 잘 안 [보여요].", "vi": "Không đeo kính thì tôi không nhìn rõ chữ."}
    ]
   },
   {
@@ -57,9 +57,9 @@
     "❌ 갑자기 불이 껐어요. → ✅ 갑자기 불이 꺼졌어요. (불 là chủ ngữ nên dùng dạng bị động.)"
    ],
    "examples": [
-    {"ko": "휴대폰이 떨어져서 액정이 깨졌어요.", "vi": "Điện thoại rơi nên màn hình bị vỡ."},
-    {"ko": "이 펜은 글씨가 잘 안 써져요.", "vi": "Cái bút này viết không ra chữ."},
-    {"ko": "이 부품은 독일에서 만들어졌어요.", "vi": "Linh kiện này được làm ở Đức."}
+    {"ko": "휴대폰이 떨어져서 액정이 [깨졌어요].", "vi": "Điện thoại rơi nên màn hình bị vỡ."},
+    {"ko": "이 펜은 글씨가 잘 안 [써져요].", "vi": "Cái bút này viết không ra chữ."},
+    {"ko": "이 부품은 독일에서 만들[어졌어요].", "vi": "Linh kiện này được làm ở Đức."}
    ]
   },
   {
@@ -78,9 +78,9 @@
     "❌ 다음에 시간이 있었을 때 전화하세요. → ✅ 다음에 시간이 있을 때 전화하세요. (Việc tương lai không dùng -았/었을 때.)"
    ],
    "examples": [
-    {"ko": "집에 도착했을 때 갑자기 불이 꺼졌어요.", "vi": "Lúc tôi về đến nhà thì đèn đột nhiên bị tắt."},
-    {"ko": "어렸을 때 이 동네에서 살았어요.", "vi": "Hồi nhỏ tôi sống ở khu này."},
-    {"ko": "컴퓨터가 고장 났을 때 형이 고쳐 줬어요.", "vi": "Khi máy tính bị hỏng, anh trai đã sửa giúp tôi."}
+    {"ko": "집에 도착[했을 때] 갑자기 불이 꺼졌어요.", "vi": "Lúc tôi về đến nhà thì đèn đột nhiên bị tắt."},
+    {"ko": "어[렸을 때] 이 동네에서 살았어요.", "vi": "Hồi nhỏ tôi sống ở khu này."},
+    {"ko": "컴퓨터가 고장 [났을 때] 형이 고쳐 줬어요.", "vi": "Khi máy tính bị hỏng, anh trai đã sửa giúp tôi."}
    ]
   }
  ],

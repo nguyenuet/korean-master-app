@@ -5,7 +5,7 @@
    "vi": "ngày nghỉ",
    "roman": "hyuil",
    "note": "Gốc Hán: 휴일 = hưu nhật. 공휴일 = ngày nghỉ lễ chung.",
-   "example": "내일은 휴일이에요.",
+   "example": "내일은 [휴일]이에요.",
    "exampleVi": "Ngày mai là ngày nghỉ."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "kỳ nghỉ dài (nhiều ngày liền)",
    "roman": "yeonhyu",
    "note": "Gốc Hán: 연휴 = liên hưu (nghỉ liền nhau).",
-   "example": "이번 연휴는 4일이에요.",
+   "example": "이번 [연휴]는 4일이에요.",
    "exampleVi": "Kỳ nghỉ lần này kéo dài 4 ngày."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "kỳ nghỉ phép",
    "roman": "hyuga",
    "note": "Dùng cho người đi làm; học sinh nghỉ hè, nghỉ đông là 방학.",
-   "example": "저는 8월에 휴가를 가요.",
+   "example": "저는 8월에 [휴가]를 가요.",
    "exampleVi": "Tôi đi nghỉ phép vào tháng 8."
   },
   {
@@ -29,14 +29,14 @@
    "vi": "dã ngoại, picnic",
    "roman": "sopung",
    "note": "소풍을 가다 = đi dã ngoại.",
-   "example": "공원으로 소풍을 갔어요.",
+   "example": "공원으로 [소풍]을 갔어요.",
    "exampleVi": "Chúng tôi đã đi dã ngoại ở công viên."
   },
   {
    "ko": "캠핑",
    "vi": "cắm trại",
    "roman": "kaemping",
-   "example": "여름에 친구들하고 캠핑을 했어요.",
+   "example": "여름에 친구들하고 [캠핑]을 했어요.",
    "exampleVi": "Mùa hè tôi đã đi cắm trại với các bạn."
   },
   {
@@ -44,7 +44,7 @@
    "vi": "câu cá",
    "roman": "naksi",
    "note": "[낙씨].",
-   "example": "아버지는 낚시를 좋아하세요.",
+   "example": "아버지는 [낚시]를 좋아하세요.",
    "exampleVi": "Bố tôi thích câu cá."
   },
   {
@@ -52,7 +52,7 @@
    "vi": "công viên giải trí",
    "roman": "norigongwon",
    "note": "[노리공원].",
-   "example": "동생하고 놀이공원에 갔어요.",
+   "example": "동생하고 [놀이공원]에 갔어요.",
    "exampleVi": "Tôi đã đi công viên giải trí với em."
   },
   {
@@ -60,7 +60,7 @@
    "vi": "phòng xông hơi kiểu Hàn Quốc",
    "roman": "jjimjilbang",
    "note": "Nơi xông hơi, tắm và nghỉ ngơi quen thuộc của người Hàn.",
-   "example": "휴일에 가족들과 찜질방에 갔어요.",
+   "example": "휴일에 가족들과 [찜질방]에 갔어요.",
    "exampleVi": "Ngày nghỉ tôi đã đi xông hơi với gia đình."
   },
   {
@@ -68,7 +68,7 @@
    "vi": "triển lãm",
    "roman": "jeonsihoe",
    "note": "Gốc Hán: 전시회 = triển thị hội.",
-   "example": "친구하고 사진 전시회에 갔어요.",
+   "example": "친구하고 사진 [전시회]에 갔어요.",
    "exampleVi": "Tôi đã đi xem triển lãm ảnh với bạn."
   },
   {
@@ -76,7 +76,7 @@
    "vi": "bờ biển",
    "roman": "badatga",
    "note": "[바다까] hoặc [바닫까].",
-   "example": "바닷가에서 사진을 찍었어요.",
+   "example": "[바닷가]에서 사진을 찍었어요.",
    "exampleVi": "Tôi đã chụp ảnh ở bờ biển."
   },
   {
@@ -84,7 +84,7 @@
    "vi": "giấc ngủ nướng",
    "roman": "neutjam",
    "note": "[늗짬]. 늦잠을 자다 = ngủ nướng.",
-   "example": "일요일에는 늦잠을 자요.",
+   "example": "일요일에는 [늦잠]을 자요.",
    "exampleVi": "Chủ nhật tôi ngủ nướng."
   },
   {
@@ -92,7 +92,7 @@
    "vi": "tổng vệ sinh",
    "roman": "daecheongso",
    "note": "대 (to, lớn) + 청소 (dọn dẹp).",
-   "example": "주말에 집 대청소를 했어요.",
+   "example": "주말에 집 [대청소]를 했어요.",
    "exampleVi": "Cuối tuần tôi đã tổng vệ sinh nhà cửa."
   },
   {
@@ -100,7 +100,7 @@
    "vi": "ăn ngoài, ăn hàng",
    "roman": "oesikada",
    "note": "[외시카다]. Gốc Hán: 외식 = ngoại thực.",
-   "example": "주말에는 보통 가족과 외식해요.",
+   "example": "주말에는 보통 가족과 [외식해요].",
    "exampleVi": "Cuối tuần tôi thường đi ăn ngoài với gia đình."
   },
   {
@@ -108,7 +108,7 @@
    "vi": "buồn chán (vì không có gì làm)",
    "roman": "simsimhada",
    "note": "Người thấy chán vì rảnh; phim hay bài giảng chán thì nói 지루하다.",
-   "example": "혼자 집에 있어서 심심해요.",
+   "example": "혼자 집에 있어서 [심심해요].",
    "exampleVi": "Ở nhà một mình nên tôi thấy chán."
   },
   {
@@ -116,7 +116,7 @@
    "vi": "đặc biệt",
    "roman": "teukbyeolhada",
    "note": "[특뼐하다]. Gốc Hán: 특별 = đặc biệt.",
-   "example": "이번 휴일에는 특별한 일이 있어요.",
+   "example": "이번 휴일에는 [특별한] 일이 있어요.",
    "exampleVi": "Ngày nghỉ lần này tôi có việc đặc biệt."
   },
   {
@@ -124,7 +124,7 @@
    "vi": "dành thời gian, trải qua thời gian",
    "roman": "siganeul bonaeda",
    "note": "보내다 gốc là “gửi”; đi với 시간 là “dành, trải qua”.",
-   "example": "가족과 같이 시간을 보냈어요.",
+   "example": "가족과 같이 [시간을 보냈어요].",
    "exampleVi": "Tôi đã dành thời gian bên gia đình."
   }
  ],
@@ -157,15 +157,15 @@
    ],
    "examples": [
     {
-     "ko": "휴일에는 공원이나 바닷가에 가요.",
+     "ko": "휴일에는 공원[이나] 바닷가에 가요.",
      "vi": "Ngày nghỉ tôi đi công viên hoặc bờ biển."
     },
     {
-     "ko": "아침에는 빵이나 과일을 먹어요.",
+     "ko": "아침에는 빵[이나] 과일을 먹어요.",
      "vi": "Buổi sáng tôi ăn bánh mì hoặc hoa quả."
     },
     {
-     "ko": "토요일이나 일요일에 만납시다.",
+     "ko": "토요일[이나] 일요일에 만납시다.",
      "vi": "Gặp nhau thứ Bảy hoặc Chủ nhật nhé."
     }
    ]
@@ -203,15 +203,15 @@
    ],
    "examples": [
     {
-     "ko": "내일은 비가 안 오면 좋겠어요.",
+     "ko": "내일은 비가 안 오[면 좋겠어요].",
      "vi": "Mong là ngày mai trời không mưa."
     },
     {
-     "ko": "연휴가 길면 좋겠어요.",
+     "ko": "연휴가 길[면 좋겠어요].",
      "vi": "Ước gì kỳ nghỉ được dài."
     },
     {
-     "ko": "이번 휴가에는 가족하고 여행을 가면 좋겠어요.",
+     "ko": "이번 휴가에는 가족하고 여행을 가[면 좋겠어요].",
      "vi": "Kỳ nghỉ phép này được đi du lịch với gia đình thì tốt quá."
     }
    ]
@@ -244,15 +244,15 @@
    ],
    "examples": [
     {
-     "ko": "캠핑을 가기 위해서 텐트를 샀어요.",
+     "ko": "캠핑을 가[기 위해서] 텐트를 샀어요.",
      "vi": "Tôi đã mua lều để đi cắm trại."
     },
     {
-     "ko": "한국에서 공부하기 위해서 한국어를 배워요.",
+     "ko": "한국에서 공부하[기 위해서] 한국어를 배워요.",
      "vi": "Tôi học tiếng Hàn để học tập ở Hàn Quốc."
     },
     {
-     "ko": "어머니를 위해서 저녁을 만들었어요.",
+     "ko": "어머니[를 위해서] 저녁을 만들었어요.",
      "vi": "Tôi đã nấu bữa tối cho mẹ."
     }
    ]

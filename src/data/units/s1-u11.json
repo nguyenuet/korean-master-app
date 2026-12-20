@@ -1,21 +1,21 @@
 {
  "vocab": [
-  {"ko":"날씨","vi":"thời tiết","roman":"nalssi","note":"Hỏi thời tiết: 날씨가 어때요? (Thời tiết thế nào?)","example":"오늘 날씨가 좋아요.","exampleVi":"Hôm nay thời tiết đẹp."},
-  {"ko":"계절","vi":"mùa","roman":"gyejeol","note":"Gốc Hán: 季節 (quý tiết). 사계절 = bốn mùa.","example":"한국에는 사계절이 있어요.","exampleVi":"Hàn Quốc có bốn mùa."},
-  {"ko":"봄","vi":"mùa xuân","roman":"bom","example":"봄에 공원에서 산책해요.","exampleVi":"Mùa xuân tôi đi dạo ở công viên."},
-  {"ko":"여름","vi":"mùa hè","roman":"yeoreum","example":"여름에 냉면을 많이 먹어요.","exampleVi":"Mùa hè tôi ăn nhiều mì lạnh."},
-  {"ko":"가을","vi":"mùa thu","roman":"gaeul","example":"저는 가을을 좋아해요.","exampleVi":"Tôi thích mùa thu."},
-  {"ko":"겨울","vi":"mùa đông","roman":"gyeoul","example":"한국은 겨울에 눈이 와요.","exampleVi":"Hàn Quốc có tuyết rơi vào mùa đông."},
-  {"ko":"비","vi":"mưa","roman":"bi","note":"Trời mưa: 비가 오다.","example":"지금 비가 와요.","exampleVi":"Bây giờ trời đang mưa."},
-  {"ko":"눈","vi":"tuyết","roman":"nun","note":"Tuyết rơi: 눈이 오다. 눈 còn có nghĩa là “mắt”.","example":"어제 눈이 왔어요.","exampleVi":"Hôm qua tuyết đã rơi."},
-  {"ko":"바람","vi":"gió","roman":"baram","example":"오늘은 바람이 많이 불어요.","exampleVi":"Hôm nay gió thổi nhiều."},
-  {"ko":"불다","vi":"thổi (gió)","roman":"bulda","note":"Dạng 어요: 불어요 [부러요]. Có gió: 바람이 불다.","example":"밤에 바람이 불었어요.","exampleVi":"Ban đêm gió đã thổi."},
-  {"ko":"덥다","vi":"nóng (thời tiết)","roman":"deopda","note":"[덥따]. Bất quy tắc ㅂ: 더워요.","example":"여름은 아주 더워요.","exampleVi":"Mùa hè rất nóng."},
-  {"ko":"춥다","vi":"lạnh (thời tiết)","roman":"chupda","note":"[춥따]. Bất quy tắc ㅂ: 추워요.","example":"오늘은 추워요.","exampleVi":"Hôm nay trời lạnh."},
-  {"ko":"따뜻하다","vi":"ấm áp","roman":"ttatteutada","note":"[따뜨타다] – ㅅ (đọc ㄷ) + ㅎ bật hơi thành ㅌ.","example":"봄은 따뜻해요.","exampleVi":"Mùa xuân ấm áp."},
-  {"ko":"시원하다","vi":"mát mẻ","roman":"siwonhada","example":"바람이 시원해요.","exampleVi":"Gió mát."},
-  {"ko":"맑다","vi":"trong xanh, quang đãng","roman":"makda","note":"[막따]. Dạng 아요: 맑아요 [말가요]; 맑고 đọc là [말꼬].","example":"오늘은 날씨가 맑아요.","exampleVi":"Hôm nay trời quang đãng."},
-  {"ko":"흐리다","vi":"âm u, nhiều mây","roman":"heurida","note":"Dạng 어요: 흐려요.","example":"오전에 흐렸어요.","exampleVi":"Buổi sáng trời đã âm u."}
+  {"ko":"날씨","vi":"thời tiết","roman":"nalssi","note":"Hỏi thời tiết: 날씨가 어때요? (Thời tiết thế nào?)","example":"오늘 [날씨]가 좋아요.","exampleVi":"Hôm nay thời tiết đẹp."},
+  {"ko":"계절","vi":"mùa","roman":"gyejeol","note":"Gốc Hán: 季節 (quý tiết). 사계절 = bốn mùa.","example":"한국에는 사[계절]이 있어요.","exampleVi":"Hàn Quốc có bốn mùa."},
+  {"ko":"봄","vi":"mùa xuân","roman":"bom","example":"[봄]에 공원에서 산책해요.","exampleVi":"Mùa xuân tôi đi dạo ở công viên."},
+  {"ko":"여름","vi":"mùa hè","roman":"yeoreum","example":"[여름]에 냉면을 많이 먹어요.","exampleVi":"Mùa hè tôi ăn nhiều mì lạnh."},
+  {"ko":"가을","vi":"mùa thu","roman":"gaeul","example":"저는 [가을]을 좋아해요.","exampleVi":"Tôi thích mùa thu."},
+  {"ko":"겨울","vi":"mùa đông","roman":"gyeoul","example":"한국은 [겨울]에 눈이 와요.","exampleVi":"Hàn Quốc có tuyết rơi vào mùa đông."},
+  {"ko":"비","vi":"mưa","roman":"bi","note":"Trời mưa: 비가 오다.","example":"지금 [비]가 와요.","exampleVi":"Bây giờ trời đang mưa."},
+  {"ko":"눈","vi":"tuyết","roman":"nun","note":"Tuyết rơi: 눈이 오다. 눈 còn có nghĩa là “mắt”.","example":"어제 [눈]이 왔어요.","exampleVi":"Hôm qua tuyết đã rơi."},
+  {"ko":"바람","vi":"gió","roman":"baram","example":"오늘은 [바람]이 많이 불어요.","exampleVi":"Hôm nay gió thổi nhiều."},
+  {"ko":"불다","vi":"thổi (gió)","roman":"bulda","note":"Dạng 어요: 불어요 [부러요]. Có gió: 바람이 불다.","example":"밤에 바람이 [불었어요].","exampleVi":"Ban đêm gió đã thổi."},
+  {"ko":"덥다","vi":"nóng (thời tiết)","roman":"deopda","note":"[덥따]. Bất quy tắc ㅂ: 더워요.","example":"여름은 아주 [더워요].","exampleVi":"Mùa hè rất nóng."},
+  {"ko":"춥다","vi":"lạnh (thời tiết)","roman":"chupda","note":"[춥따]. Bất quy tắc ㅂ: 추워요.","example":"오늘은 [추워요].","exampleVi":"Hôm nay trời lạnh."},
+  {"ko":"따뜻하다","vi":"ấm áp","roman":"ttatteutada","note":"[따뜨타다] – ㅅ (đọc ㄷ) + ㅎ bật hơi thành ㅌ.","example":"봄은 [따뜻해요].","exampleVi":"Mùa xuân ấm áp."},
+  {"ko":"시원하다","vi":"mát mẻ","roman":"siwonhada","example":"바람이 [시원해요].","exampleVi":"Gió mát."},
+  {"ko":"맑다","vi":"trong xanh, quang đãng","roman":"makda","note":"[막따]. Dạng 아요: 맑아요 [말가요]; 맑고 đọc là [말꼬].","example":"오늘은 날씨가 [맑아요].","exampleVi":"Hôm nay trời quang đãng."},
+  {"ko":"흐리다","vi":"âm u, nhiều mây","roman":"heurida","note":"Dạng 어요: 흐려요.","example":"오전에 [흐렸어요].","exampleVi":"Buổi sáng trời đã âm u."}
  ],
  "grammar": [
   {
@@ -33,9 +33,9 @@
     "Dùng -고 để nối hai danh từ: ❌ 빵고 우유 → ✅ 빵하고 우유."
    ],
    "examples":[
-    {"ko":"가을은 맑고 시원해요.","vi":"Mùa thu quang đãng và mát mẻ."},
-    {"ko":"어제는 비가 오고 바람이 불었어요.","vi":"Hôm qua trời mưa và có gió."},
-    {"ko":"저는 저녁을 먹고 산책해요.","vi":"Tôi ăn tối rồi đi dạo."}
+    {"ko":"가을은 맑[고] 시원해요.","vi":"Mùa thu quang đãng và mát mẻ."},
+    {"ko":"어제는 비가 오[고] 바람이 불었어요.","vi":"Hôm qua trời mưa và có gió."},
+    {"ko":"저는 저녁을 먹[고] 산책해요.","vi":"Tôi ăn tối rồi đi dạo."}
    ]
   },
   {
@@ -53,9 +53,9 @@
     "Viết cách tiểu từ: ❌ 두 시 부터 → ✅ 두 시부터 (부터, 까지 viết liền với danh từ)."
    ],
    "examples":[
-    {"ko":"한국은 유월부터 팔월까지 여름이에요.","vi":"Ở Hàn Quốc, từ tháng 6 đến tháng 8 là mùa hè."},
-    {"ko":"아홉 시부터 열두 시까지 수업이 있어요.","vi":"Tôi có giờ học từ 9 giờ đến 12 giờ."},
-    {"ko":"어제는 아침부터 밤까지 비가 왔어요.","vi":"Hôm qua trời mưa từ sáng đến đêm."}
+    {"ko":"한국은 유월[부터] 팔월[까지] 여름이에요.","vi":"Ở Hàn Quốc, từ tháng 6 đến tháng 8 là mùa hè."},
+    {"ko":"아홉 시[부터] 열두 시[까지] 수업이 있어요.","vi":"Tôi có giờ học từ 9 giờ đến 12 giờ."},
+    {"ko":"어제는 아침[부터] 밤[까지] 비가 왔어요.","vi":"Hôm qua trời mưa từ sáng đến đêm."}
    ]
   },
   {
@@ -73,9 +73,9 @@
     "Dùng cho việc đã xảy ra: ❌ 어제 친구를 만날 거예요 → ✅ 어제 친구를 만났어요."
    ],
    "examples":[
-    {"ko":"주말에 뭐 할 거예요?","vi":"Cuối tuần bạn sẽ làm gì?"},
-    {"ko":"저는 내일 친구를 만날 거예요.","vi":"Ngày mai tôi sẽ gặp bạn."},
-    {"ko":"토요일에는 비가 올 거예요.","vi":"Thứ Bảy trời sẽ mưa."}
+    {"ko":"주말에 뭐 [할 거예요]?","vi":"Cuối tuần bạn sẽ làm gì?"},
+    {"ko":"저는 내일 친구를 만[날 거예요].","vi":"Ngày mai tôi sẽ gặp bạn."},
+    {"ko":"토요일에는 비가 [올 거예요].","vi":"Thứ Bảy trời sẽ mưa."}
    ]
   },
   {
@@ -94,9 +94,9 @@
     "Áp dụng cho từ có quy tắc: ❌ 방이 조워요 → ✅ 방이 좁아요 (phòng chật)."
    ],
    "examples":[
-    {"ko":"오늘은 안 추워요.","vi":"Hôm nay trời không lạnh."},
-    {"ko":"김치찌개가 매워요.","vi":"Canh kim chi cay."},
-    {"ko":"시험이 어려웠어요.","vi":"Bài thi đã khó."}
+    {"ko":"오늘은 안 [추워요].","vi":"Hôm nay trời không lạnh."},
+    {"ko":"김치찌개가 [매워요].","vi":"Canh kim chi cay."},
+    {"ko":"시험이 [어려웠어요].","vi":"Bài thi đã khó."}
    ]
   }
  ],

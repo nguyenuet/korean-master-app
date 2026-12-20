@@ -1,25 +1,25 @@
 {
  "vocab": [
-  {"ko":"개요","vi":"dàn ý, khái quát","roman":"gaeyo","note":"개요 = khái yếu. Cụm: 개요를 짜다 (lập dàn ý).","example":"글을 쓰기 전에 먼저 개요를 짜세요.","exampleVi":"Trước khi viết hãy lập dàn ý trước."},
-  {"ko":"서론","vi":"phần mở bài, phần mở đầu","roman":"seoron","note":"론 = luận.","example":"서론이 너무 길면 읽는 사람이 지루해한다.","exampleVi":"Mở bài quá dài thì người đọc sẽ chán."},
-  {"ko":"본론","vi":"phần thân bài, phần nội dung chính","roman":"bollon","note":"본론 = bản luận; phát âm [볼론].","example":"시간이 없으니 본론부터 말씀드리겠습니다.","exampleVi":"Vì không có thời gian nên tôi xin nói ngay vào nội dung chính."},
-  {"ko":"핵심","vi":"cốt lõi, trọng tâm","roman":"haeksim","note":"핵심 = hạch tâm; phát âm [핵씸].","example":"긴 글에서 핵심을 찾는 연습이 필요하다.","exampleVi":"Cần luyện tìm ý cốt lõi trong bài viết dài."},
-  {"ko":"문어체","vi":"văn phong viết","roman":"muneoche","note":"문어체 = văn ngữ thể.","example":"신문 기사는 문어체로 쓴다.","exampleVi":"Bài báo được viết theo văn phong viết."},
-  {"ko":"구어체","vi":"văn phong nói, khẩu ngữ","roman":"gueoche","note":"구어체 = khẩu ngữ thể.","example":"보고서에 구어체를 쓰면 어색하다.","exampleVi":"Dùng khẩu ngữ trong báo cáo thì gượng."},
-  {"ko":"유의어","vi":"từ gần nghĩa","roman":"yuuieo","note":"의 = nghĩa, 어 = ngữ.","example":"유의어를 함께 외우면 어휘가 빨리 는다.","exampleVi":"Học các từ gần nghĩa cùng nhau thì vốn từ tăng nhanh."},
-  {"ko":"반의어","vi":"từ trái nghĩa","roman":"banuieo","note":"반의어 = phản nghĩa ngữ.","example":"“상승”의 반의어는 “하락”이다.","exampleVi":"Từ trái nghĩa của “상승” là “하락”."},
-  {"ko":"어법","vi":"quy tắc dùng từ đặt câu","roman":"eobeop","note":"어법 = ngữ pháp; phát âm [어뻡].","example":"이 문장은 어법에 맞지 않는다.","exampleVi":"Câu này không đúng quy tắc ngữ pháp."},
-  {"ko":"띄어쓰기","vi":"cách viết cách giữa các từ","roman":"ttuieosseugi","note":"Phát âm [띠어쓰기]. Động từ: 띄어 쓰다.","example":"한국 사람도 띄어쓰기를 자주 틀린다.","exampleVi":"Người Hàn cũng hay viết sai chỗ cách từ."},
-  {"ko":"분량","vi":"dung lượng, độ dài (bài viết)","roman":"bullyang","note":"분량 = phân lượng; phát âm [불량].","example":"정해진 분량보다 짧게 쓰면 점수가 깎인다.","exampleVi":"Viết ngắn hơn độ dài quy định thì bị trừ điểm."},
-  {"ko":"난이도","vi":"độ khó","roman":"nanido","note":"난이도 = nan dị độ (khó, dễ); phát âm [나니도].","example":"올해는 시험의 난이도가 조금 낮아졌다.","exampleVi":"Năm nay độ khó của đề thi giảm đi một chút."},
-  {"ko":"논리적이다","vi":"có tính logic, hợp lý","roman":"nollijeogida","note":"논리 = luận lý; phát âm [놀리저기다].","example":"그의 설명은 언제나 논리적이다.","exampleVi":"Lời giải thích của anh ấy lúc nào cũng logic."},
-  {"ko":"객관적이다","vi":"khách quan","roman":"gaekgwanjeogida","note":"객관 = khách quan; phát âm [객꽌저기다]. Trái nghĩa: 주관적이다.","example":"기사는 객관적이어야 한다.","exampleVi":"Bài báo phải khách quan."},
-  {"ko":"인용하다","vi":"trích dẫn","roman":"inyonghada","note":"인용 = dẫn dụng.","example":"발표에서 전문가의 말을 인용했다.","exampleVi":"Tôi đã trích dẫn lời chuyên gia trong bài thuyết trình."},
-  {"ko":"유추하다","vi":"suy ra, loại suy","roman":"yuchuhada","note":"유추 = loại suy.","example":"모르는 단어의 뜻을 문맥에서 유추해 보세요.","exampleVi":"Hãy thử suy ra nghĩa của từ chưa biết từ ngữ cảnh."},
-  {"ko":"취약하다","vi":"yếu, dễ bị tổn thương","roman":"chwiyakada","note":"Phát âm [취야카다]. Dùng: N에 취약하다.","example":"저는 듣기에 특히 취약한 편입니다.","exampleVi":"Tôi đặc biệt yếu về kỹ năng nghe."},
-  {"ko":"보완하다","vi":"bổ sung, khắc phục chỗ thiếu","roman":"bowanhada","note":"보완 = bổ hoàn. Hay đi với 단점, 약점, 부족한 점.","example":"부족한 부분을 보완해서 다시 제출했다.","exampleVi":"Tôi bổ sung phần còn thiếu rồi nộp lại."},
-  {"ko":"점검하다","vi":"kiểm tra, rà soát","roman":"jeomgeomhada","note":"점 = điểm, 검 = kiểm.","example":"시험 전날에는 준비물을 점검해야 한다.","exampleVi":"Hôm trước ngày thi phải rà lại đồ cần mang."},
-  {"ko":"숙지하다","vi":"nắm vững, biết kỹ","roman":"sukjihada","note":"숙지 = thục tri; phát âm [숙찌하다]. Văn phong thông báo.","example":"응시자는 주의 사항을 숙지하시기 바랍니다.","exampleVi":"Đề nghị thí sinh nắm vững các điều cần lưu ý."}
+  {"ko":"개요","vi":"dàn ý, khái quát","roman":"gaeyo","note":"개요 = khái yếu. Cụm: 개요를 짜다 (lập dàn ý).","example":"글을 쓰기 전에 먼저 [개요]를 짜세요.","exampleVi":"Trước khi viết hãy lập dàn ý trước."},
+  {"ko":"서론","vi":"phần mở bài, phần mở đầu","roman":"seoron","note":"론 = luận.","example":"[서론]이 너무 길면 읽는 사람이 지루해한다.","exampleVi":"Mở bài quá dài thì người đọc sẽ chán."},
+  {"ko":"본론","vi":"phần thân bài, phần nội dung chính","roman":"bollon","note":"본론 = bản luận; phát âm [볼론].","example":"시간이 없으니 [본론]부터 말씀드리겠습니다.","exampleVi":"Vì không có thời gian nên tôi xin nói ngay vào nội dung chính."},
+  {"ko":"핵심","vi":"cốt lõi, trọng tâm","roman":"haeksim","note":"핵심 = hạch tâm; phát âm [핵씸].","example":"긴 글에서 [핵심]을 찾는 연습이 필요하다.","exampleVi":"Cần luyện tìm ý cốt lõi trong bài viết dài."},
+  {"ko":"문어체","vi":"văn phong viết","roman":"muneoche","note":"문어체 = văn ngữ thể.","example":"신문 기사는 [문어체]로 쓴다.","exampleVi":"Bài báo được viết theo văn phong viết."},
+  {"ko":"구어체","vi":"văn phong nói, khẩu ngữ","roman":"gueoche","note":"구어체 = khẩu ngữ thể.","example":"보고서에 [구어체]를 쓰면 어색하다.","exampleVi":"Dùng khẩu ngữ trong báo cáo thì gượng."},
+  {"ko":"유의어","vi":"từ gần nghĩa","roman":"yuuieo","note":"의 = nghĩa, 어 = ngữ.","example":"[유의어]를 함께 외우면 어휘가 빨리 는다.","exampleVi":"Học các từ gần nghĩa cùng nhau thì vốn từ tăng nhanh."},
+  {"ko":"반의어","vi":"từ trái nghĩa","roman":"banuieo","note":"반의어 = phản nghĩa ngữ.","example":"“상승”의 [반의어]는 “하락”이다.","exampleVi":"Từ trái nghĩa của “상승” là “하락”."},
+  {"ko":"어법","vi":"quy tắc dùng từ đặt câu","roman":"eobeop","note":"어법 = ngữ pháp; phát âm [어뻡].","example":"이 문장은 [어법]에 맞지 않는다.","exampleVi":"Câu này không đúng quy tắc ngữ pháp."},
+  {"ko":"띄어쓰기","vi":"cách viết cách giữa các từ","roman":"ttuieosseugi","note":"Phát âm [띠어쓰기]. Động từ: 띄어 쓰다.","example":"한국 사람도 [띄어쓰기]를 자주 틀린다.","exampleVi":"Người Hàn cũng hay viết sai chỗ cách từ."},
+  {"ko":"분량","vi":"dung lượng, độ dài (bài viết)","roman":"bullyang","note":"분량 = phân lượng; phát âm [불량].","example":"정해진 [분량]보다 짧게 쓰면 점수가 깎인다.","exampleVi":"Viết ngắn hơn độ dài quy định thì bị trừ điểm."},
+  {"ko":"난이도","vi":"độ khó","roman":"nanido","note":"난이도 = nan dị độ (khó, dễ); phát âm [나니도].","example":"올해는 시험의 [난이도]가 조금 낮아졌다.","exampleVi":"Năm nay độ khó của đề thi giảm đi một chút."},
+  {"ko":"논리적이다","vi":"có tính logic, hợp lý","roman":"nollijeogida","note":"논리 = luận lý; phát âm [놀리저기다].","example":"그의 설명은 언제나 [논리적이다].","exampleVi":"Lời giải thích của anh ấy lúc nào cũng logic."},
+  {"ko":"객관적이다","vi":"khách quan","roman":"gaekgwanjeogida","note":"객관 = khách quan; phát âm [객꽌저기다]. Trái nghĩa: 주관적이다.","example":"기사는 [객관적이어야] 한다.","exampleVi":"Bài báo phải khách quan."},
+  {"ko":"인용하다","vi":"trích dẫn","roman":"inyonghada","note":"인용 = dẫn dụng.","example":"발표에서 전문가의 말을 [인용했다].","exampleVi":"Tôi đã trích dẫn lời chuyên gia trong bài thuyết trình."},
+  {"ko":"유추하다","vi":"suy ra, loại suy","roman":"yuchuhada","note":"유추 = loại suy.","example":"모르는 단어의 뜻을 문맥에서 [유추해] 보세요.","exampleVi":"Hãy thử suy ra nghĩa của từ chưa biết từ ngữ cảnh."},
+  {"ko":"취약하다","vi":"yếu, dễ bị tổn thương","roman":"chwiyakada","note":"Phát âm [취야카다]. Dùng: N에 취약하다.","example":"저는 듣기에 특히 [취약한] 편입니다.","exampleVi":"Tôi đặc biệt yếu về kỹ năng nghe."},
+  {"ko":"보완하다","vi":"bổ sung, khắc phục chỗ thiếu","roman":"bowanhada","note":"보완 = bổ hoàn. Hay đi với 단점, 약점, 부족한 점.","example":"부족한 부분을 [보완해서] 다시 제출했다.","exampleVi":"Tôi bổ sung phần còn thiếu rồi nộp lại."},
+  {"ko":"점검하다","vi":"kiểm tra, rà soát","roman":"jeomgeomhada","note":"점 = điểm, 검 = kiểm.","example":"시험 전날에는 준비물을 [점검해야] 한다.","exampleVi":"Hôm trước ngày thi phải rà lại đồ cần mang."},
+  {"ko":"숙지하다","vi":"nắm vững, biết kỹ","roman":"sukjihada","note":"숙지 = thục tri; phát âm [숙찌하다]. Văn phong thông báo.","example":"응시자는 주의 사항을 [숙지하시기] 바랍니다.","exampleVi":"Đề nghị thí sinh nắm vững các điều cần lưu ý."}
  ],
  "grammar": [
   {"pattern":"Ôn nguyên nhân: -는 통에, -기에, (으)로 인해","meaning":"Vì (ồn ào, lộn xộn)..., vì..., do...","explanation":"Cả ba đều nêu nguyên nhân nhưng khác văn phong và sắc thái. V-는 통에: hoàn cảnh ồn ào, rối ren gây ra kết quả xấu ngoài ý muốn; chỉ đi với động từ, thiên về khẩu ngữ. V/A-기에: nêu căn cứ khiến có vế sau; là văn viết, có thể gắn -았/었- trước 기에. N(으)로 인해: chỉ đi với danh từ, trang trọng, hay gặp trong tin tức về sự cố, thiên tai, thay đổi xã hội. Sau cả ba đều không dùng mệnh lệnh hay rủ rê; khi đó dùng -(으)니까, hoặc -(으)므로 trong thông báo.","rules":[
@@ -31,9 +31,9 @@
     "Dùng mệnh lệnh sau -기에: ❌ 비가 오기에 우산을 가져가세요. → ✅ 비가 오니까 우산을 가져가세요.",
     "Gắn (으)로 인해 vào động từ: ❌ 길이 막히로 인해 → ✅ 교통 체증으로 인해."
    ],"examples":[
-    {"ko":"옆에서 떠드는 통에 설명을 하나도 못 들었다.","vi":"Vì bên cạnh làm ồn nên tôi chẳng nghe được gì lời giải thích."},
-    {"ko":"문제가 어렵기에 선생님께 여쭤보았다.","vi":"Vì bài khó nên tôi đã hỏi thầy."},
-    {"ko":"태풍으로 인해 시험이 일주일 연기되었다.","vi":"Do bão, kỳ thi bị hoãn một tuần."}
+    {"ko":"옆에서 떠드[는 통에] 설명을 하나도 못 들었다.","vi":"Vì bên cạnh làm ồn nên tôi chẳng nghe được gì lời giải thích."},
+    {"ko":"문제가 어렵[기에] 선생님께 여쭤보았다.","vi":"Vì bài khó nên tôi đã hỏi thầy."},
+    {"ko":"태풍[으로 인해] 시험이 일주일 연기되었다.","vi":"Do bão, kỳ thi bị hoãn một tuần."}
    ]},
   {"pattern":"Ôn điều kiện, giả định: -았/었더라면, -는 한, -거든, -자면","meaning":"Giá mà đã..., chừng nào còn..., nếu... thì hãy..., nếu muốn...","explanation":"Bốn mẫu đều là “nếu” nhưng dùng vào việc khác nhau. -았/었더라면: giả định ngược với sự thật trong quá khứ, tỏ ý tiếc hoặc may mắn; vế sau thường là -았/었을 텐데, -았/었을 것이다. V-는 한: chừng nào điều kiện còn đó thì kết quả chắc chắn giữ nguyên; trang trọng, thường chỉ dùng hiện tại. -거든: nếu thực sự xảy ra thì hãy làm...; vế sau là mệnh lệnh, nhờ vả, rủ rê hoặc ý định. V-자면: nếu định, nếu muốn làm việc đó; vế sau nêu điều cần phải có, thường là -아/어야 하다, 필요하다.","rules":[
     {"condition":"Ngược với sự thật đã qua","form":"V/A + 았/었더라면 ... -았/었을 텐데","sample":"출발하다 → 출발했더라면, 알다 → 알았더라면"},
@@ -45,9 +45,9 @@
     "Dùng câu trần thuật sau -거든: ❌ 봄이 오거든 꽃이 핀다. → ✅ 봄이 오면 꽃이 핀다.",
     "Thiếu -는 trước 한: ❌ 포기하지 않은 한 기회는 있다. → ✅ 포기하지 않는 한 기회는 있다."
    ],"examples":[
-    {"ko":"개요를 먼저 짰더라면 시간이 모자라지 않았을 텐데.","vi":"Giá mà lập dàn ý trước thì đã không thiếu thời gian."},
-    {"ko":"꾸준히 노력하는 한 실력은 늘 것이다.","vi":"Chừng nào còn cố gắng đều đặn thì năng lực sẽ tiến bộ."},
-    {"ko":"모르는 것이 있거든 언제든지 물어보세요.","vi":"Nếu có gì không biết thì cứ hỏi bất cứ lúc nào nhé."}
+    {"ko":"개요를 먼저 [짰더라면] 시간이 모자라지 않았을 텐데.","vi":"Giá mà lập dàn ý trước thì đã không thiếu thời gian."},
+    {"ko":"꾸준히 노력하[는 한] 실력은 늘 것이다.","vi":"Chừng nào còn cố gắng đều đặn thì năng lực sẽ tiến bộ."},
+    {"ko":"모르는 것이 있[거든] 언제든지 물어보세요.","vi":"Nếu có gì không biết thì cứ hỏi bất cứ lúc nào nhé."}
    ]},
   {"pattern":"Ôn đối lập, nhượng bộ: -(으)면서도, -(으)ㄴ/는데도, -(으)ㄴ/는가 하면","meaning":"Vừa... mà lại..., mặc dù..., có cái... thì cũng có cái...","explanation":"-(으)면서도: hai điều trái nhau cùng tồn tại ở một chủ ngữ; hai vế phải cùng chủ ngữ. -(으)ㄴ/는데도: kết quả trái với điều đáng lẽ xảy ra; hai vế có thể khác chủ ngữ, gắn được -았/었-, vế sau không dùng mệnh lệnh hay rủ rê. -(으)ㄴ/는가 하면: nêu hai mặt, hai loại khác nhau cùng tồn tại, không có ý “mặc dù”; hay đi thành khung N이/가 있는가 하면 N도 있다, dùng nhiều trong văn viết.","rules":[
     {"condition":"Cùng chủ ngữ, hai điều trái nhau","form":"V/A + (으)면서도; N + (이)면서도","sample":"알다 → 알면서도, 작다 → 작으면서도"},
@@ -58,9 +58,9 @@
     "Vế sau của -는데도 là mệnh lệnh: ❌ 피곤한데도 숙제를 하세요. → ✅ 피곤하더라도 숙제를 하세요.",
     "Chia tính từ như động từ: ❌ 비싸는데도 잘 팔린다. → ✅ 비싼데도 잘 팔린다."
    ],"examples":[
-    {"ko":"그는 답을 알면서도 손을 들지 않았다.","vi":"Cậu ấy biết câu trả lời mà vẫn không giơ tay."},
-    {"ko":"여러 번 읽었는데도 핵심을 모르겠다.","vi":"Đã đọc nhiều lần mà tôi vẫn không nắm được ý cốt lõi."},
-    {"ko":"아침에 공부가 잘되는 사람이 있는가 하면 밤에 잘되는 사람도 있다.","vi":"Có người học vào buổi sáng thì tốt, cũng có người học ban đêm mới vào."}
+    {"ko":"그는 답을 알[면서도] 손을 들지 않았다.","vi":"Cậu ấy biết câu trả lời mà vẫn không giơ tay."},
+    {"ko":"여러 번 읽[었는데도] 핵심을 모르겠다.","vi":"Đã đọc nhiều lần mà tôi vẫn không nắm được ý cốt lõi."},
+    {"ko":"아침에 공부가 잘되는 사람이 있[는가 하면] 밤에 잘되는 사람도 있다.","vi":"Có người học vào buổi sáng thì tốt, cũng có người học ban đêm mới vào."}
    ]}
  ],
  "dialogue": {"title":"Trước kỳ thi TOPIK","context":"Trong phòng tự học của trường, Yu-jin thấy Quang ủ rũ vì kết quả thi thử.","speakers":{"A":{"name":"Yu-jin","nameKo":"유진","gender":"female"},"B":{"name":"Quang","nameKo":"꽝","gender":"male"}},"lines":[

@@ -5,7 +5,7 @@
    "vi": "tiệc tân gia",
    "roman": "jipdeuri",
    "note": "[집뜨리]. Tiệc mời bạn bè, người thân đến nhà mới.",
-   "example": "이번 주말에 집들이를 할 거예요.",
+   "example": "이번 주말에 [집들이]를 할 거예요.",
    "exampleVi": "Cuối tuần này tôi sẽ làm tiệc tân gia."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "thiệp mời",
    "roman": "chodaejang",
    "note": "[초대짱]. 招待狀.",
-   "example": "친구에게 초대장을 보냈어요.",
+   "example": "친구에게 [초대장]을 보냈어요.",
    "exampleVi": "Tôi đã gửi thiệp mời cho bạn."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "được mời",
    "roman": "chodaebatda",
    "note": "[초대받따]. Mời ai = 초대하다, được mời = 초대받다.",
-   "example": "친구의 생일 파티에 초대받았어요.",
+   "example": "친구의 생일 파티에 [초대받았어요].",
    "exampleVi": "Tôi được mời đến tiệc sinh nhật của bạn."
   },
   {
@@ -29,7 +29,7 @@
    "vi": "tham dự",
    "roman": "chamseokada",
    "note": "[참서카다]. N에 참석하다 = tham dự N. 參席.",
-   "example": "바빠서 모임에 참석하지 못했어요.",
+   "example": "바빠서 모임에 [참석하지] 못했어요.",
    "exampleVi": "Vì bận nên tôi không tham dự buổi gặp mặt được."
   },
   {
@@ -37,7 +37,7 @@
    "vi": "lễ cưới",
    "roman": "gyeolhonsik",
    "note": "結婚式 = kết hôn thức.",
-   "example": "내일 선배 결혼식에 가요.",
+   "example": "내일 선배 [결혼식]에 가요.",
    "exampleVi": "Ngày mai tôi đi dự lễ cưới của đàn anh."
   },
   {
@@ -45,7 +45,7 @@
    "vi": "tiệc thôi nôi",
    "roman": "doljanchi",
    "note": "돌 = tròn một tuổi, 잔치 = tiệc.",
-   "example": "어제 조카의 돌잔치에 갔어요.",
+   "example": "어제 조카의 [돌잔치]에 갔어요.",
    "exampleVi": "Hôm qua tôi đã đi dự tiệc thôi nôi của cháu."
   },
   {
@@ -53,7 +53,7 @@
    "vi": "giấy vệ sinh, khăn giấy",
    "roman": "hyuji",
    "note": "Quà tân gia quen thuộc: cuộn giấy dễ tháo ra, ngụ ý mọi việc suôn sẻ.",
-   "example": "마트에서 휴지를 샀어요.",
+   "example": "마트에서 [휴지]를 샀어요.",
    "exampleVi": "Tôi đã mua giấy vệ sinh ở siêu thị."
   },
   {
@@ -61,7 +61,7 @@
    "vi": "bột giặt, nước giặt, nước rửa",
    "roman": "seje",
    "note": "洗劑 = tẩy tễ. Quà tân gia quen thuộc: bọt nhiều, ngụ ý làm ăn phát đạt.",
-   "example": "세제가 없어서 빨래를 못 했어요.",
+   "example": "[세제]가 없어서 빨래를 못 했어요.",
    "exampleVi": "Hết bột giặt nên tôi không giặt đồ được."
   },
   {
@@ -69,7 +69,7 @@
    "vi": "bó hoa",
    "roman": "kkotdabal",
    "note": "[꼳따발].",
-   "example": "졸업식에서 꽃다발을 받았어요.",
+   "example": "졸업식에서 [꽃다발]을 받았어요.",
    "exampleVi": "Tôi được tặng bó hoa ở lễ tốt nghiệp."
   },
   {
@@ -77,7 +77,7 @@
    "vi": "mỹ phẩm",
    "roman": "hwajangpum",
    "note": "化粧品 = hóa trang phẩm.",
-   "example": "어머니께 화장품을 선물했어요.",
+   "example": "어머니께 [화장품]을 선물했어요.",
    "exampleVi": "Tôi đã tặng mẹ mỹ phẩm."
   },
   {
@@ -85,7 +85,7 @@
    "vi": "phiếu quà tặng",
    "roman": "sangpumgwon",
    "note": "[상품꿘]. 商品券 = thương phẩm khoán.",
-   "example": "생일에 백화점 상품권을 받았어요.",
+   "example": "생일에 백화점 [상품권]을 받았어요.",
    "exampleVi": "Sinh nhật tôi được tặng phiếu mua hàng của trung tâm thương mại."
   },
   {
@@ -93,7 +93,7 @@
    "vi": "giấy gói quà",
    "roman": "pojangji",
    "note": "包裝紙. 포장하다 = đóng gói, gói quà.",
-   "example": "포장지 색깔이 정말 예뻐요.",
+   "example": "[포장지] 색깔이 정말 예뻐요.",
    "exampleVi": "Màu giấy gói quà đẹp thật."
   },
   {
@@ -101,7 +101,7 @@
    "vi": "băn khoăn, đắn đo",
    "roman": "gominhada",
    "note": "Đắn đo chuyện gì: N을/를 고민하다.",
-   "example": "생일 선물을 오래 고민했어요.",
+   "example": "생일 선물을 오래 [고민했어요].",
    "exampleVi": "Tôi đã đắn đo rất lâu về món quà sinh nhật."
   },
   {
@@ -109,7 +109,7 @@
    "vi": "mang đến, đem đến (đồ vật)",
    "roman": "gajyeooda",
    "note": "[가저오다]. Viết liền.",
-   "example": "내일 사진을 가져올게요.",
+   "example": "내일 사진을 [가져올게요].",
    "exampleVi": "Ngày mai tôi sẽ mang ảnh đến."
   },
   {
@@ -117,7 +117,7 @@
    "vi": "mang đi, đem đi (đồ vật)",
    "roman": "gajyeogada",
    "note": "[가저가다]. Viết liền.",
-   "example": "비가 오니까 우산을 가져가세요.",
+   "example": "비가 오니까 우산을 [가져가세요].",
    "exampleVi": "Trời đang mưa nên hãy mang ô đi."
   },
   {
@@ -125,7 +125,7 @@
    "vi": "dẫn đến, đưa đến (người)",
    "roman": "deryeooda",
    "note": "Chỉ dùng với người hoặc con vật; người trên thì nói 모셔 오다.",
-   "example": "파티에 동생을 데려와도 돼요.",
+   "example": "파티에 동생을 [데려와도] 돼요.",
    "exampleVi": "Bạn đưa em đến bữa tiệc cũng được."
   }
  ],
@@ -162,15 +162,15 @@
    ],
    "examples": [
     {
-     "ko": "친구가 케이크를 만들어 왔어요.",
+     "ko": "친구가 케이크를 만들[어 왔어요].",
      "vi": "Bạn tôi đã làm bánh kem mang đến."
     },
     {
-     "ko": "할머니 댁에 갈 때 과일을 사 갔어요.",
+     "ko": "할머니 댁에 갈 때 과일을 [사 갔어요].",
      "vi": "Khi đến nhà bà, tôi đã mua hoa quả mang đi."
     },
     {
-     "ko": "집들이에 휴지를 가져갈 거예요.",
+     "ko": "집들이에 휴지를 [가져갈 거예요].",
      "vi": "Tôi sẽ mang giấy vệ sinh đến tiệc tân gia."
     }
    ]
@@ -202,15 +202,15 @@
    ],
    "examples": [
     {
-     "ko": "베트남 음식 중에서 쌀국수를 제일 좋아해요.",
+     "ko": "베트남 음식 [중에서] 쌀국수를 [제일] 좋아해요.",
      "vi": "Trong các món ăn Việt Nam, tôi thích phở nhất."
     },
     {
-     "ko": "받은 선물 중에서 이 시계가 가장 마음에 들어요.",
+     "ko": "받은 선물 [중에서] 이 시계가 [가장] 마음에 들어요.",
      "vi": "Trong những món quà đã nhận, tôi ưng chiếc đồng hồ này nhất."
     },
     {
-     "ko": "롯데월드타워는 한국에서 제일 높은 건물이에요.",
+     "ko": "롯데월드타워는 한국[에서 제일] 높은 건물이에요.",
      "vi": "Lotte World Tower là tòa nhà cao nhất Hàn Quốc."
     }
    ]
@@ -243,15 +243,15 @@
    ],
    "examples": [
     {
-     "ko": "주말이라서 사람이 많아요.",
+     "ko": "주말[이라서] 사람이 많아요.",
      "vi": "Vì là cuối tuần nên đông người."
     },
     {
-     "ko": "제 친구는 요리사라서 요리를 잘해요.",
+     "ko": "제 친구는 요리사[라서] 요리를 잘해요.",
      "vi": "Bạn tôi là đầu bếp nên nấu ăn giỏi."
     },
     {
-     "ko": "학생이 아니라서 할인을 못 받았어요.",
+     "ko": "학생이 아니[라서] 할인을 못 받았어요.",
      "vi": "Vì không phải là học sinh nên tôi không được giảm giá."
     }
    ]

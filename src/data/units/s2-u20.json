@@ -5,7 +5,7 @@
    "vi": "ôn tập",
    "roman": "bokseupada",
    "note": "[복쓰파다]. 復習 = phục tập. Trái nghĩa: 예습하다 (chuẩn bị bài trước).",
-   "example": "집에 가서 오늘 배운 것을 복습하세요.",
+   "example": "집에 가서 오늘 배운 것을 [복습하세요].",
    "exampleVi": "Về nhà hãy ôn lại những gì đã học hôm nay."
   },
   {
@@ -13,7 +13,7 @@
    "vi": "nhớ, ghi nhớ",
    "roman": "gieokada",
    "note": "[기어카다]. 記憶 = ký ức.",
-   "example": "저는 사람 이름을 잘 기억해요.",
+   "example": "저는 사람 이름을 잘 [기억해요].",
    "exampleVi": "Tôi nhớ tên người rất tốt."
   },
   {
@@ -21,7 +21,7 @@
    "vi": "cách diễn đạt",
    "roman": "pyohyeon",
    "note": "表現 = biểu hiện.",
-   "example": "오늘 새 표현을 다섯 개 배웠어요.",
+   "example": "오늘 새 [표현]을 다섯 개 배웠어요.",
    "exampleVi": "Hôm nay tôi đã học năm cách diễn đạt mới."
   },
   {
@@ -29,7 +29,7 @@
    "vi": "sơ cấp",
    "roman": "chogeup",
    "note": "初級 = sơ cấp.",
-   "example": "이 책은 초급 학생에게 좋아요.",
+   "example": "이 책은 [초급] 학생에게 좋아요.",
    "exampleVi": "Quyển sách này tốt cho học viên sơ cấp."
   },
   {
@@ -37,7 +37,7 @@
    "vi": "trung cấp",
    "roman": "junggeup",
    "note": "中級 = trung cấp.",
-   "example": "다음 달부터 중급 반에서 공부해요.",
+   "example": "다음 달부터 [중급] 반에서 공부해요.",
    "exampleVi": "Từ tháng sau tôi học lớp trung cấp."
   },
   {
@@ -45,7 +45,7 @@
    "vi": "giải thích",
    "roman": "seolmyeonghada",
    "note": "說明 = thuyết minh.",
-   "example": "선생님이 문법을 잘 설명해 주셨어요.",
+   "example": "선생님이 문법을 잘 [설명해] 주셨어요.",
    "exampleVi": "Thầy giáo đã giải thích kỹ ngữ pháp cho chúng tôi."
   },
   {
@@ -53,7 +53,7 @@
    "vi": "hiểu",
    "roman": "ihaehada",
    "note": "理解 = lý giải.",
-   "example": "이 문장을 이해할 수 없어요.",
+   "example": "이 문장을 [이해할] 수 없어요.",
    "exampleVi": "Tôi không hiểu được câu này."
   },
   {
@@ -61,7 +61,7 @@
    "vi": "tập trung",
    "roman": "jipjunghada",
    "note": "[집쭝하다]. 集中 = tập trung.",
-   "example": "수업 시간에 집중하세요.",
+   "example": "수업 시간에 [집중하세요].",
    "exampleVi": "Hãy tập trung trong giờ học."
   },
   {
@@ -69,7 +69,7 @@
    "vi": "giải bài, làm bài",
    "roman": "munjereul pulda",
    "note": "풀다 → 풀어요, 푸는 (rụng ㄹ).",
-   "example": "마지막 문제를 못 풀었어요.",
+   "example": "마지막 [문제를 못 풀었어요].",
    "exampleVi": "Tôi đã không làm được câu cuối cùng."
   },
   {
@@ -77,7 +77,7 @@
    "vi": "câu trả lời, đáp án",
    "roman": "dap",
    "note": "答 = đáp.",
-   "example": "답을 여기에 쓰세요.",
+   "example": "[답]을 여기에 쓰세요.",
    "exampleVi": "Hãy viết câu trả lời vào đây."
   },
   {
@@ -85,7 +85,7 @@
    "vi": "lặp lại",
    "roman": "banbokada",
    "note": "[반보카다]. 反復 = phản phục.",
-   "example": "단어를 반복해서 읽었어요.",
+   "example": "단어를 [반복해서] 읽었어요.",
    "exampleVi": "Tôi đã đọc đi đọc lại các từ."
   },
   {
@@ -93,7 +93,7 @@
    "vi": "lẫn lộn, dễ nhầm",
    "roman": "hetgallida",
    "note": "[헫깔리다].",
-   "example": "이 두 단어는 자주 헷갈려요.",
+   "example": "이 두 단어는 자주 [헷갈려요].",
    "exampleVi": "Tôi hay nhầm lẫn hai từ này."
   },
   {
@@ -101,7 +101,7 @@
    "vi": "nhầm lẫn, mắc lỗi",
    "roman": "silsuhada",
    "note": "[실쑤하다]. 失手 = thất thủ.",
-   "example": "시험을 볼 때 실수했어요.",
+   "example": "시험을 볼 때 [실수했어요].",
    "exampleVi": "Tôi đã mắc lỗi khi làm bài thi."
   },
   {
@@ -109,7 +109,7 @@
    "vi": "điểm số",
    "roman": "jeomsu",
    "note": "[점쑤]. 點數 = điểm số.",
-   "example": "이번에는 점수가 좋아요.",
+   "example": "이번에는 [점수]가 좋아요.",
    "exampleVi": "Lần này điểm tốt."
   },
   {
@@ -117,7 +117,7 @@
    "vi": "thực lực, trình độ",
    "roman": "sillyeok",
    "note": "實力 = thực lực.",
-   "example": "한국어 실력이 좋아졌어요.",
+   "example": "한국어 [실력]이 좋아졌어요.",
    "exampleVi": "Trình độ tiếng Hàn của tôi đã khá lên."
   },
   {
@@ -125,7 +125,7 @@
    "vi": "tăng lên, tiến bộ",
    "roman": "neulda",
    "note": "실력이 늘다 = tiến bộ.",
-   "example": "매일 연습해서 실력이 늘었어요.",
+   "example": "매일 연습해서 실력이 [늘었어요].",
    "exampleVi": "Tôi luyện tập mỗi ngày nên đã tiến bộ."
   }
  ],
@@ -163,15 +163,15 @@
    ],
    "examples": [
     {
-     "ko": "지금 푸는 문제가 제일 어려워요.",
+     "ko": "지금 푸[는] 문제가 제일 어려워요.",
      "vi": "Câu tôi đang làm bây giờ là khó nhất."
     },
     {
-     "ko": "어제 외운 단어를 벌써 잊어버렸어요.",
+     "ko": "어제 외[운] 단어를 벌써 잊어버렸어요.",
      "vi": "Từ học thuộc hôm qua tôi đã quên mất rồi."
     },
     {
-     "ko": "다음 주에 배울 문법을 미리 읽었어요.",
+     "ko": "다음 주에 배[울] 문법을 미리 읽었어요.",
      "vi": "Tôi đã đọc trước ngữ pháp sẽ học tuần sau."
     }
    ]
@@ -209,15 +209,15 @@
    ],
    "examples": [
     {
-     "ko": "도와주셔서 감사합니다.",
+     "ko": "도와주[셔서] 감사합니다.",
      "vi": "Cảm ơn anh/chị đã giúp đỡ."
     },
     {
-     "ko": "내일 시험이 있으니까 같이 복습합시다.",
+     "ko": "내일 시험이 있[으니까] 같이 복습합시다.",
      "vi": "Ngày mai có bài thi nên chúng ta cùng ôn tập đi."
     },
     {
-     "ko": "매일 연습했기 때문에 실력이 많이 늘었어요.",
+     "ko": "매일 연습했[기 때문에] 실력이 많이 늘었어요.",
      "vi": "Vì luyện tập mỗi ngày nên tôi đã tiến bộ nhiều."
     }
    ]
@@ -255,15 +255,15 @@
    ],
    "examples": [
     {
-     "ko": "단어를 외우려고 카드를 만들었어요.",
+     "ko": "단어를 외우[려고] 카드를 만들었어요.",
      "vi": "Tôi đã làm thẻ để học thuộc từ."
     },
     {
-     "ko": "한국 회사에 취직하기 위해서 한국어를 배워요.",
+     "ko": "한국 회사에 취직하[기 위해서] 한국어를 배워요.",
      "vi": "Tôi học tiếng Hàn để xin việc vào công ty Hàn Quốc."
     },
     {
-     "ko": "친구하고 매일 단어를 외우기로 했어요.",
+     "ko": "친구하고 매일 단어를 외우[기로 했어요].",
      "vi": "Tôi và bạn đã quyết định mỗi ngày học thuộc từ vựng."
     }
    ]

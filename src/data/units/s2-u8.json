@@ -4,7 +4,7 @@
    "ko": "배우",
    "vi": "diễn viên",
    "roman": "baeu",
-   "example": "저는 그 배우를 좋아해요.",
+   "example": "저는 그 [배우]를 좋아해요.",
    "exampleVi": "Tôi thích diễn viên đó."
   },
   {
@@ -12,7 +12,7 @@
    "vi": "đạo diễn",
    "roman": "gamdok",
    "note": "Trong thể thao, 감독 là huấn luyện viên.",
-   "example": "이 영화를 만든 감독이 누구예요?",
+   "example": "이 영화를 만든 [감독]이 누구예요?",
    "exampleVi": "Đạo diễn làm bộ phim này là ai?"
   },
   {
@@ -20,21 +20,21 @@
    "vi": "nhân vật chính",
    "roman": "juingong",
    "note": "Gốc Hán: 주인공 = chủ nhân công.",
-   "example": "이 영화의 주인공은 의사예요.",
+   "example": "이 영화의 [주인공]은 의사예요.",
    "exampleVi": "Nhân vật chính của phim này là bác sĩ."
   },
   {
    "ko": "장면",
    "vi": "cảnh (phim)",
    "roman": "jangmyeon",
-   "example": "이 영화에는 무서운 장면이 많아요.",
+   "example": "이 영화에는 무서운 [장면]이 많아요.",
    "exampleVi": "Phim này có nhiều cảnh đáng sợ."
   },
   {
    "ko": "줄거리",
    "vi": "cốt truyện, nội dung chính",
    "roman": "julgeori",
-   "example": "영화 줄거리를 말해 주세요.",
+   "example": "영화 [줄거리]를 말해 주세요.",
    "exampleVi": "Hãy kể cho tôi cốt truyện phim."
   },
   {
@@ -42,14 +42,14 @@
    "vi": "tên, nhan đề",
    "roman": "jemok",
    "note": "Gốc Hán: 제목 = đề mục.",
-   "example": "이 영화 제목이 뭐예요?",
+   "example": "이 영화 [제목]이 뭐예요?",
    "exampleVi": "Phim này tên là gì?"
   },
   {
    "ko": "자막",
    "vi": "phụ đề",
    "roman": "jamak",
-   "example": "베트남어 자막이 있어요?",
+   "example": "베트남어 [자막]이 있어요?",
    "exampleVi": "Có phụ đề tiếng Việt không?"
   },
   {
@@ -57,14 +57,14 @@
    "vi": "phim kinh dị",
    "roman": "gongpo yeonghwa",
    "note": "공포 = khủng bố, nghĩa là sợ hãi.",
-   "example": "저는 공포 영화를 안 봐요.",
+   "example": "저는 [공포 영화]를 안 봐요.",
    "exampleVi": "Tôi không xem phim kinh dị."
   },
   {
    "ko": "코미디",
    "vi": "hài, phim hài",
    "roman": "komidi",
-   "example": "저는 코미디 영화를 자주 봐요.",
+   "example": "저는 [코미디] 영화를 자주 봐요.",
    "exampleVi": "Tôi hay xem phim hài."
   },
   {
@@ -72,7 +72,7 @@
    "vi": "mua vé trước, đặt vé",
    "roman": "yemaehada",
    "note": "Dùng cho vé. Đặt chỗ nhà hàng, khách sạn thì nói 예약하다.",
-   "example": "인터넷으로 영화표를 예매했어요.",
+   "example": "인터넷으로 영화표를 [예매했어요].",
    "exampleVi": "Tôi đã đặt vé xem phim qua mạng."
   },
   {
@@ -80,14 +80,14 @@
    "vi": "quầy bán vé",
    "roman": "maepyoso",
    "note": "Gốc Hán: 매표소 = mại phiếu sở.",
-   "example": "매표소 앞에서 기다릴게요.",
+   "example": "[매표소] 앞에서 기다릴게요.",
    "exampleVi": "Tôi sẽ chờ trước quầy vé."
   },
   {
    "ko": "개봉하다",
    "vi": "khởi chiếu, ra rạp",
    "roman": "gaebonghada",
-   "example": "그 영화는 다음 주에 개봉해요.",
+   "example": "그 영화는 다음 주에 [개봉해요].",
    "exampleVi": "Phim đó tuần sau khởi chiếu."
   },
   {
@@ -95,14 +95,14 @@
    "vi": "cảm động",
    "roman": "gamdongjeogida",
    "note": "[감동저기다]. Trước danh từ: 감동적인 영화.",
-   "example": "이 영화는 정말 감동적이에요.",
+   "example": "이 영화는 정말 [감동적이에요].",
    "exampleVi": "Phim này thật cảm động."
   },
   {
    "ko": "지루하다",
    "vi": "chán, buồn tẻ",
    "roman": "jiruhada",
-   "example": "영화가 길고 지루했어요.",
+   "example": "영화가 길고 [지루했어요].",
    "exampleVi": "Phim dài và chán."
   },
   {
@@ -110,7 +110,7 @@
    "vi": "đáng sợ; sợ",
    "roman": "museopda",
    "note": "[무섭따]. Bất quy tắc ㅂ: 무서워요, 무서운.",
-   "example": "밤에 혼자 있으면 무서워요.",
+   "example": "밤에 혼자 있으면 [무서워요].",
    "exampleVi": "Ban đêm ở một mình tôi thấy sợ."
   },
   {
@@ -118,7 +118,7 @@
    "vi": "được yêu thích, nổi tiếng",
    "roman": "ingiga manta",
    "note": "인기 đọc [인끼], 많다 đọc [만타].",
-   "example": "이 가수는 한국에서 인기가 많아요.",
+   "example": "이 가수는 한국에서 [인기가 많아요].",
    "exampleVi": "Ca sĩ này rất được yêu thích ở Hàn Quốc."
   }
  ],
@@ -146,15 +146,15 @@
    ],
    "examples": [
     {
-     "ko": "와, 이 영화 정말 재미있겠어요!",
+     "ko": "와, 이 영화 정말 재미있[겠어요]!",
      "vi": "Ôi, phim này chắc hay lắm!"
     },
     {
-     "ko": "하늘이 흐려요. 비가 오겠어요.",
+     "ko": "하늘이 흐려요. 비가 오[겠어요].",
      "vi": "Trời nhiều mây. Chắc sắp mưa."
     },
     {
-     "ko": "혼자 공포 영화를 봤어요? 무서웠겠어요.",
+     "ko": "혼자 공포 영화를 봤어요? 무서[웠겠어요].",
      "vi": "Bạn xem phim kinh dị một mình à? Chắc sợ lắm nhỉ."
     }
    ]
@@ -192,15 +192,15 @@
    ],
    "examples": [
     {
-     "ko": "밖에 눈이 오네요!",
+     "ko": "밖에 눈이 오[네요]!",
      "vi": "Ngoài trời có tuyết rơi kìa!"
     },
     {
-     "ko": "한국어를 정말 잘하시네요.",
+     "ko": "한국어를 정말 잘하시[네요].",
      "vi": "Anh nói tiếng Hàn giỏi quá."
     },
     {
-     "ko": "벌써 12시가 됐네요.",
+     "ko": "벌써 12시가 [됐네요].",
      "vi": "Đã 12 giờ rồi cơ đấy."
     }
    ]
@@ -237,15 +237,15 @@
    ],
    "examples": [
     {
-     "ko": "이 음식을 한번 먹어 보세요.",
+     "ko": "이 음식을 한번 먹[어 보세요].",
      "vi": "Bạn ăn thử món này xem."
     },
     {
-     "ko": "한복을 입어 봤어요?",
+     "ko": "한복을 입[어 봤어요]?",
      "vi": "Bạn đã mặc thử hanbok bao giờ chưa?"
     },
     {
-     "ko": "저는 한국 영화관에 가 보고 싶어요.",
+     "ko": "저는 한국 영화관에 [가 보고] 싶어요.",
      "vi": "Tôi muốn đến rạp phim Hàn Quốc thử một lần."
     }
    ]
