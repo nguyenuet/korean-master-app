@@ -25,8 +25,8 @@ export function DialogueTab({ dialogue, unitId }: { dialogue: Dialogue; unitId: 
       <p className="mt-1.5 max-w-[68ch] text-base leading-relaxed text-ink-soft">{dialogue.context}</p>
 
       {/* Player: stays in reach while the conversation scrolls */}
-      <div className="sticky top-[7.5rem] z-[5] -mx-4 mt-4 bg-white px-4 py-2 sm:mx-0 sm:px-0">
-        <div className="flex items-center gap-3 rounded-full border border-line bg-white p-1.5 pr-5 shadow-lift sm:gap-5">
+      <div className="sticky top-[7.5rem] z-[5] -mx-4 mt-4 bg-surface px-4 py-2 sm:mx-0 sm:px-0">
+        <div className="flex items-center gap-3 rounded-full border border-line bg-surface p-1.5 pr-5 shadow-lift sm:gap-5">
         <button onClick={playAll} className="btn-primary">
           {playing ? <Square className="h-4 w-4 fill-current" /> : <Play className="h-4 w-4 fill-current" />}
           {playing ? 'Dừng' : 'Nghe cả bài'}
@@ -52,7 +52,7 @@ export function DialogueTab({ dialogue, unitId }: { dialogue: Dialogue; unitId: 
               <span
                 aria-hidden="true"
                 className={`mt-7 grid h-11 w-11 shrink-0 place-items-center rounded-full font-ko text-lg font-bold ${
-                  isA ? 'bg-ink text-white' : 'bg-accent-soft text-accent-text'
+                  isA ? 'bg-ink text-surface' : 'bg-accent-soft text-accent-text'
                 }`}
               >
                 {sp.nameKo[0]}

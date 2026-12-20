@@ -142,7 +142,7 @@ function Flashcards({ words, within }: { words: SavedWord[]; within?: string }) 
             <div className="mb-7 mt-4 text-lg text-ink-soft">{card.roman}</div>
             <SpeakButton text={card.ko} id={`fc:${card.ko}`} size="lg" />
           </div>
-          <div className={`${face} border border-line bg-white shadow-lift ${flipped ? '' : 'pointer-events-none'}`} aria-hidden={!flipped}>
+          <div className={`${face} border border-line bg-surface shadow-lift ${flipped ? '' : 'pointer-events-none'}`} aria-hidden={!flipped}>
             <div className="text-3xl font-extrabold">{card.vi}</div>
             {card.note && <div className="mt-2 text-[15px] text-ink-mute">{card.note}</div>}
             <div className="mt-7 w-full border-t border-line pt-6">

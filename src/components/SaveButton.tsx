@@ -2,8 +2,7 @@ import { Bookmark, BookmarkCheck } from 'lucide-react';
 import { collections, isWord, keysOf, saveUi, useCollections } from '../services/collections';
 
 /**
- * One tap saves to the collection used last; the first save, or a tap on something
- * already saved, opens the dialog. Inside a collection (`within`) it takes the item out.
+ * Opens the list of collections to save to. Inside a collection (`within`) it takes the item out.
  */
 export function SaveButton({ itemKey, within, label }: { itemKey: string; within?: string; label?: boolean }) {
   const list = useCollections();
@@ -23,10 +22,7 @@ export function SaveButton({ itemKey, within, label }: { itemKey: string; within
       });
       return;
     }
-    const last = collections.lastUsed();
-    if (saved || !last) return saveUi.pick([itemKey]);
-    collections.setItems(last.id, [itemKey], true);
-    saveUi.toast(`Đã lưu vào “${last.name}”`, { label: 'Đổi bộ', run: () => saveUi.pick([itemKey]) });
+    saveUi.pick([itemKey]);
   };
 
   const name = within ? `Bỏ ${what} khỏi bộ sưu tập` : saved ? `Đã lưu, đổi bộ sưu tập cho ${what}` : `Lưu ${what} vào bộ sưu tập`;

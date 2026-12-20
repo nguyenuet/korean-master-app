@@ -6,13 +6,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Korean Master – Ứng dụng luyện tiếng Hàn cho người Việt." />
     <meta name="theme-color" content="#ffffff" />
+    <script>
+      // Before the first paint, so a dark page never flashes white
+      (function () {
+        var m = null;
+        try { m = localStorage.getItem('km_color_mode'); } catch (e) {}
+        if (m ? m === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.classList.add('dark');
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#141519');
+        }
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet" />
     <title>Korean Master – Học tiếng Hàn cho người Việt</title>
   </head>
-  <body class="bg-white text-ink antialiased">
+  <body class="bg-surface text-ink antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

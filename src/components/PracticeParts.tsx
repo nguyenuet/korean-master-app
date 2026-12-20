@@ -26,12 +26,12 @@ export function OptionGrid({
     <div className="grid gap-2.5 sm:grid-cols-2">
       {options.map((opt, i) => {
         const selected = choice === i;
-        let style = 'border-line bg-white hover:border-ink/30';
+        let style = 'border-line bg-surface hover:border-ink/30';
         if (!submitted && selected) style = 'border-accent bg-accent-soft';
         else if (submitted) {
           if (i === answer) style = 'border-good bg-good-soft';
           else if (selected) style = 'border-bad bg-bad-soft';
-          else style = 'border-line bg-white text-ink-mute';
+          else style = 'border-line bg-surface text-ink-mute';
         }
         return (
           <button
@@ -134,11 +134,11 @@ export function MatchBoard({
                     ? 'border-accent bg-accent text-white'
                     : paired
                       ? 'border-accent/30 bg-accent-soft'
-                      : 'border-line bg-white hover:border-ink/30'
+                      : 'border-line bg-surface hover:border-ink/30'
                 }`}
               >
                 <span
-                  className={`${badge} ${active ? 'bg-white/20' : paired ? 'bg-accent text-white' : 'bg-ink/5 text-ink-mute'}`}
+                  className={`${badge} ${active ? 'bg-[#fff]/20' : paired ? 'bg-accent text-white' : 'bg-ink/5 text-ink-mute'}`}
                 >
                   {i + 1}
                 </span>
@@ -156,7 +156,7 @@ export function MatchBoard({
                 disabled={selected === null}
                 onClick={() => selected !== null && onPick(selected, r.orig)}
                 className={`${item} text-sm font-medium sm:text-base ${
-                  k !== null ? 'border-accent/30 bg-accent-soft' : 'border-line bg-white'
+                  k !== null ? 'border-accent/30 bg-accent-soft' : 'border-line bg-surface'
                 } ${selected !== null ? 'hover:border-accent' : ''}`}
               >
                 {k !== null && <span className={`${badge} bg-accent text-white`}>{k + 1}</span>}

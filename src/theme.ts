@@ -22,8 +22,17 @@ const THEMES: Record<number, LevelTheme> = {
 
 export const themeOf = (level: number) => THEMES[level] ?? THEMES[5];
 
+const mix = (rgb: string, other: number[], share: number) =>
+  rgb
+    .split(' ')
+    .map((c, i) => Math.round(Number(c) * share + other[i] * (1 - share)))
+    .join(' ');
+
 /** CSS variables that colour everything inside an element with the level's accent */
-export const accentOf = (level: number): CSSProperties => {
+export const accentOf = (level: number, dark: boolean): CSSProperties => {
   const t = themeOf(level);
-  return { '--accent': t.accent, '--accent-soft': t.soft, '--accent-text': t.text } as CSSProperties;
+  const v = dark
+    ? { accent: mix(t.accent, [255, 255, 255], 0.88), soft: mix(t.accent, [20, 21, 25], 0.22), text: mix(t.accent, [255, 255, 255], 0.5) }
+    : t;
+  return { '--accent': v.accent, '--accent-soft': v.soft, '--accent-text': v.text } as CSSProperties;
 };

@@ -46,7 +46,7 @@ export function SpeakButton({ text, id, voice = 'female', label, size = 'md' }: 
       aria-label={label ? undefined : active ? 'Dừng' : 'Nghe'}
       className={`inline-flex shrink-0 select-none items-center justify-center rounded-full transition-colors ${box} ${
         label
-          ? 'bg-ink text-white hover:bg-ink/85'
+          ? 'bg-ink text-surface hover:bg-ink/85'
           : active
             ? 'bg-accent text-white'
             : size === 'sm'

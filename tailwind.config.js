@@ -10,13 +10,17 @@ export default {
         ko: ['"Pretendard Variable"', 'Manrope', 'system-ui', 'sans-serif'],
       },
       colors: {
-        ink: { DEFAULT: '#16171d', soft: '#4a4d59', mute: '#70737f' },
-        canvas: '#f7f7f8',
-        line: '#e7e7ea',
+        // Values for light and dark live in index.css
+        ink: { DEFAULT: v('ink'), soft: v('ink-soft'), mute: v('ink-mute') },
+        night: '#16171d',
+        surface: v('surface'),
+        raised: v('raised'),
+        canvas: v('canvas'),
+        line: v('line'),
         // The colour of the level on screen, set by <Accent>
         accent: { DEFAULT: v('accent'), soft: v('accent-soft'), text: v('accent-text') },
-        good: { DEFAULT: '#12865a', soft: '#e7f6ef' },
-        bad: { DEFAULT: '#d0344c', soft: '#fdeef0' },
+        good: { DEFAULT: v('good'), soft: v('good-soft') },
+        bad: { DEFAULT: v('bad'), soft: v('bad-soft') },
         flame: '#f4623a',
       },
       boxShadow: {

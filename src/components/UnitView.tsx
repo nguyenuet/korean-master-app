@@ -57,7 +57,7 @@ export function UnitView({ unit, onGo }: { unit: Unit; onGo: (to: string) => voi
       </div>
 
       <div ref={top} className="h-6" />
-      <div className="sticky top-16 z-10 -mx-4 border-b border-line bg-white px-4 sm:mx-0 sm:px-0">
+      <div className="sticky top-16 z-10 -mx-4 border-b border-line bg-surface px-4 sm:mx-0 sm:px-0">
         <div className="grid grid-cols-4 sm:flex sm:gap-8" role="tablist" aria-label="Nội dung bài học">
           {TABS.map(({ id, label, icon: Icon }) => (
             <button

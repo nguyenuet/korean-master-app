@@ -11,6 +11,7 @@ import { Sidebar, TopBar } from './components/Shell';
 import { SyncModal } from './components/SyncModal';
 import { UnitView } from './components/UnitView';
 import { AudioService } from './services/audio';
+import { useColorMode } from './services/colorMode';
 import { useCollections } from './services/collections';
 import { accentOf } from './theme';
 import type { Unit } from './types';
@@ -24,6 +25,7 @@ const pageFromHash = () => {
 };
 
 export function App() {
+  const dark = useColorMode() === 'dark';
   const [page, setPage] = useState(pageFromHash);
   const [lastUnit, setLastUnit] = useState<string | null>(() => localStorage.getItem(LAST_UNIT));
   const [showSync, setShowSync] = useState(false);
@@ -83,7 +85,7 @@ export function App() {
   }, [unitId]);
 
   return (
-    <div className="min-h-screen lg:pl-64" style={level ? accentOf(level) : undefined}>
+    <div className="min-h-screen lg:pl-64" style={level ? accentOf(level, dark) : undefined}>
       <Sidebar page={page} level={level} onGo={go} onOpenSync={() => setShowSync(true)} />
       <TopBar page={page} onGo={go} onOpenSearch={() => setShowSearch(true)} onOpenSync={() => setShowSync(true)} />
 

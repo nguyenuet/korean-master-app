@@ -359,7 +359,7 @@ export function PracticeTab({
                       disabled={used}
                       onClick={() => setAns({ order: [...order, sIdx] })}
                       className={`min-h-[44px] rounded-2xl border-2 px-4 font-ko text-lg font-medium transition-colors ${
-                        used ? 'border-line bg-canvas text-transparent' : 'border-line bg-white hover:border-ink/30'
+                        used ? 'border-line bg-canvas text-transparent' : 'border-line bg-surface hover:border-ink/30'
                       }`}
                     >
                       {item.w}
@@ -431,7 +431,7 @@ export function PracticeTab({
         </div>
       )}
 
-      <div className="sticky bottom-0 mt-8 flex items-center justify-between gap-3 border-t border-line bg-white py-3">
+      <div className="sticky bottom-0 mt-8 flex items-center justify-between gap-3 border-t border-line bg-surface py-3">
         <button disabled={idx === 0} onClick={() => goTo(idx - 1)} className="btn-quiet">
           <ArrowLeft className="h-4 w-4" /> Câu trước
         </button>

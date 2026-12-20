@@ -8,6 +8,7 @@
   2. **Ngữ pháp (Grammar):** Giải thích tiếng Việt dễ hiểu, công thức chia theo Patchim / nguyên âm `ㅏ/ㅗ`, lỗi thường gặp và ví dụ thực tế.
   3. **Hội thoại mẫu (Dialogue):** Hội thoại Nam – Nữ, nghe từng câu hoặc nghe toàn bộ hội thoại, bật/tắt dịch tiếng Việt.
   4. **Luyện tập (Practice – Nghe & Đọc):** Điền từ, nối cặp, đọc hiểu đoạn văn, nghe chọn đáp án, nghe sắp xếp câu – làm hết rồi nộp bài, sau đó xem đúng/sai và giải thích từng câu.
+- **Giao diện sáng/tối:** theo cài đặt của máy cho tới khi người học tự chọn bằng nút trên thanh đầu trang.
 - **Kiểm tra cuối cấp:** mỗi lần một đề 30 câu khác nhau, lấy từ cả 20 bài của cấp và đủ 5 dạng bài tập; đúng trên 80% (từ 25 câu) là đạt. Tải lại trang vẫn làm tiếp được.
 - **Bộ sưu tập:** lưu từ vựng và câu bài tập vào các bộ tự đặt tên, ôn bằng danh sách, thẻ lật hoặc làm bài; đồng bộ cùng tài khoản.
 - **Hệ thống âm thanh thời gian thực (Không lưu file `.mp3` tĩnh):**

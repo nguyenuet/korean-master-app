@@ -24,7 +24,7 @@ export function LevelPage({ level, onGo }: { level: Level; onGo: (to: string) =>
       >
         <span className="min-w-0 flex-1 p-6 sm:p-9">
           {examPassed(progress.units[examId(level.id)]?.best_score) && (
-            <span className="mb-2 inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-[13px] font-semibold text-good">
+            <span className="mb-2 inline-flex items-center gap-1 rounded-full bg-[#fff] px-2.5 py-0.5 text-[13px] font-semibold text-[#12865a]">
               <Check className="h-3.5 w-3.5" strokeWidth={3.5} /> Đã đạt
             </span>
           )}
@@ -32,7 +32,7 @@ export function LevelPage({ level, onGo }: { level: Level; onGo: (to: string) =>
           <span className="mt-1 block text-[15px] font-medium sm:text-base">
             {EXAM_SIZE} câu
           </span>
-          <span className="mt-5 inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white px-5 text-[15px] font-semibold text-ink">
+          <span className="mt-5 inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#fff] px-5 text-[15px] font-semibold text-night">
             Vào thi <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </span>
         </span>
@@ -58,7 +58,7 @@ function Lessons({ units, onGo }: { units: UnitOutline[]; onGo: (to: string) => 
                   className="aspect-[3/2] w-full transition-transform duration-500 group-hover:scale-105"
                 />
                 {ok && (
-                  <span className="absolute right-2 top-2 grid h-7 w-7 place-items-center rounded-full bg-white text-good shadow-lift">
+                  <span className="absolute right-2 top-2 grid h-7 w-7 place-items-center rounded-full bg-[#fff] text-[#12865a] shadow-lift">
                     <Check className="h-4 w-4" strokeWidth={3.5} aria-label="Đã hoàn thành" />
                   </span>
                 )}

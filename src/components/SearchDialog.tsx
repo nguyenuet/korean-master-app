@@ -38,12 +38,12 @@ export function SearchDialog({ onClose, onGo }: { onClose: () => void; onGo: (to
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-ink/40 sm:p-6 sm:pt-[12vh]" onClick={onClose}>
+    <div className="fixed inset-0 z-50 bg-black/50 sm:p-6 sm:pt-[12vh]" onClick={onClose}>
       <div
         role="dialog"
         aria-modal="true"
         aria-label="Tìm bài học"
-        className="mx-auto flex h-full w-full max-w-xl animate-pop flex-col overflow-hidden bg-white shadow-pop sm:h-auto sm:max-h-[60vh] sm:rounded-3xl"
+        className="mx-auto flex h-full w-full max-w-xl animate-pop flex-col overflow-hidden bg-raised shadow-pop sm:h-auto sm:max-h-[60vh] sm:rounded-3xl"
         onClick={(e) => e.stopPropagation()}
         onKeyDown={onKey}
       >

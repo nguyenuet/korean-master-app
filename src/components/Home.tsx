@@ -37,7 +37,7 @@ export function Home({
           </p>
           <h1 className="mt-2 text-4xl font-extrabold leading-[1.15] tracking-tight sm:text-5xl">{next.title}</h1>
           <p className="mt-2 font-ko text-xl font-semibold">{next.titleKo}</p>
-          <button onClick={() => onGo(next.id)} className="btn mt-8 min-h-[52px] bg-white px-7 text-base text-ink hover:bg-white/85">
+          <button onClick={() => onGo(next.id)} className="btn mt-8 min-h-[52px] bg-[#fff] px-7 text-base text-night hover:bg-[#fff]/85">
             {started ? 'Học tiếp' : 'Bắt đầu học'} <ArrowRight className="h-5 w-5" />
           </button>
         </div>

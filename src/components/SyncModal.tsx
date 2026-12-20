@@ -3,7 +3,7 @@ import { LogOut, RefreshCw, X } from 'lucide-react';
 import { progressStore, useProgress } from '../services/progress';
 
 const FIELD =
-  'mt-1.5 h-12 w-full rounded-2xl border border-line bg-white px-4 text-base outline-none transition-colors focus:border-ink';
+  'mt-1.5 h-12 w-full rounded-2xl border border-line bg-surface px-4 text-base outline-none transition-colors focus:border-ink';
 
 export function SyncModal({ onClose }: { onClose: () => void }) {
   const { progress, sync } = useProgress();
@@ -29,12 +29,12 @@ export function SyncModal({ onClose }: { onClose: () => void }) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/40 sm:items-center sm:p-4" onClick={onClose}>
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/50 sm:items-center sm:p-4" onClick={onClose}>
       <div
         role="dialog"
         aria-modal="true"
         aria-labelledby="sync-title"
-        className="max-h-full w-full animate-pop overflow-y-auto rounded-t-[28px] bg-white p-6 shadow-pop sm:max-w-md sm:rounded-[28px] sm:p-8"
+        className="max-h-full w-full animate-pop overflow-y-auto rounded-t-[28px] bg-raised p-6 shadow-pop sm:max-w-md sm:rounded-[28px] sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3">
@@ -67,7 +67,7 @@ export function SyncModal({ onClose }: { onClose: () => void }) {
                 onClick={() => void progressStore.syncNow()}
                 title="Đồng bộ ngay"
                 aria-label="Đồng bộ ngay"
-                className="grid h-11 w-11 place-items-center rounded-full text-ink-soft hover:bg-white"
+                className="grid h-11 w-11 place-items-center rounded-full text-ink-soft hover:bg-raised"
               >
                 <RefreshCw className={`h-5 w-5 ${sync.status === 'syncing' ? 'animate-spin' : ''}`} />
               </button>
@@ -76,7 +76,7 @@ export function SyncModal({ onClose }: { onClose: () => void }) {
                 onClick={() => progressStore.logout()}
                 title="Thoát tài khoản trên máy này"
                 aria-label="Thoát tài khoản trên máy này"
-                className="grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-white hover:text-bad"
+                className="grid h-11 w-11 place-items-center rounded-full text-ink-mute hover:bg-raised hover:text-bad"
               >
                 <LogOut className="h-5 w-5" />
               </button>
