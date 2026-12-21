@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import { hangulQuiz } from '../src/data/hangul';
-import { answerReview, dueKeys, enroll, NEW_PER_DAY, restoreReview } from '../src/services/reviews';
+import { answerReview, dueKeys, enroll, NEW_PER_DAY, newSeenToday, restoreReview } from '../src/services/reviews';
 import { cleanReviews, mergeReviews, type Review } from '../src/shared/reviews';
 
 const today = '2026-12-20';
@@ -51,6 +51,21 @@ test('only twenty new words a day, words already seen are all due', () => {
   expect(dueKeys(all, today, -3)).toHaveLength(2);
 });
 
+test('new words answered on any device count for the day', () => {
+  const fresh: Review = [0, today, 0];
+  const phone = { 'v:s1-u1:저': answerReview(fresh, true, today, 10) };
+  const laptop = { 'v:s1-u1:제': answerReview(fresh, false, today, 20) };
+  expect(phone['v:s1-u1:저']).toEqual([1, '2026-12-21', 10, today]);
+  expect(answerReview(phone['v:s1-u1:저'], true, '2026-12-21', 30)).toEqual([2, '2026-12-24', 30]);
+  const both = cleanReviews(mergeReviews(phone, laptop));
+  expect(newSeenToday(both, today)).toBe(2);
+  expect(newSeenToday(both, '2026-12-21')).toBe(0);
+  // Taken back: still counted, due today again
+  const back = restoreReview(fresh, phone['v:s1-u1:저'], 40);
+  expect(back).toEqual([0, today, 40, today]);
+  expect(dueKeys({ a: back }, today, 0)).toEqual(['a']);
+});
+
 test('the latest answer wins whichever copy comes first', () => {
   const a = { k: [3, '2027-01-03', 20] as Review };
   const b = { k: [0, '2026-12-21', 30] as Review, other: [0, today, 0] as Review };
@@ -72,9 +87,17 @@ test('a word already in the review does not join twice', () => {
 test('malformed reviews are dropped', () => {
   expect(cleanReviews([1])).toEqual({});
   expect(
-    cleanReviews({ 'v:s1-u1:저': [1, today, 5], 'v:s1-u2:저': [99, today, 5], 'e:s1u1-e1': [1, today, 5], 'v:s1-u3:저': [1, 'soon', 5] }),
+    cleanReviews({
+      'v:s1-u1:저': [1, today, 5],
+      'v:s1-u2:저': [99, today, 5],
+      'e:s1u1-e1': [1, today, 5],
+      'v:s1-u3:저': [1, 'soon', 5],
+      'v:s1-u4:저': [1, today, 5, today],
+      'v:s1-u5:저': [1, today, 5, 7],
+    }),
   ).toEqual({
     'v:s1-u1:저': [1, today, 5],
+    'v:s1-u4:저': [1, today, 5, today],
   });
 });
 

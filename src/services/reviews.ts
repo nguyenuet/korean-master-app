@@ -16,29 +16,13 @@ export const NEW_PER_DAY = 20;
 /** Steps a forgotten word falls back on the ladder */
 const FALL = 2;
 
-// How many new words this device has brought in today. Kept per device: it only paces the queue.
-const NEW_TODAY = 'km_new_today';
 const isNew = (r: Review) => r[2] === 0;
 
-export function newSeenToday(today = dayOf()): number {
-  try {
-    const [day, count] = JSON.parse(localStorage.getItem(NEW_TODAY) ?? '[]') as [string, number];
-    return day === today && Number.isInteger(count) ? count : 0;
-  } catch {
-    return 0;
-  }
-}
-
-function countNew(today = dayOf()) {
-  try {
-    localStorage.setItem(NEW_TODAY, JSON.stringify([today, newSeenToday(today) + 1]));
-  } catch {
-    // private mode: no pacing
-  }
-}
+/** New words first answered today, on any device: the day of the first answer is synced with the review */
+export const newSeenToday = (reviews: Reviews, today = dayOf()) => Object.values(reviews).filter((r) => r[3] === today).length;
 
 /** Words to review today: every word that is due, but only as many new words as are left for the day, in the order they joined */
-export function dueKeys(reviews: Reviews, today = dayOf(), newLeft = NEW_PER_DAY - newSeenToday(today)) {
+export function dueKeys(reviews: Reviews, today = dayOf(), newLeft = NEW_PER_DAY - newSeenToday(reviews, today)) {
   const seen: string[] = [];
   const fresh: string[] = [];
   for (const key of Object.keys(reviews)) if (reviews[key][1] <= today) (isNew(reviews[key]) ? fresh : seen).push(key);
@@ -51,28 +35,28 @@ export const nextSession = (reviews: Reviews) =>
     .sort((a, b) => (reviews[a][1] < reviews[b][1] ? -1 : reviews[a][1] > reviews[b][1] ? 1 : 0))
     .slice(0, SESSION);
 
-/** Remembered: wait longer. Forgotten: two steps back, again tomorrow. */
-export function answerReview([step, , at]: Review, remembered: boolean, today = dayOf(), now = Date.now()): Review {
+/** Remembered: wait longer. Forgotten: two steps back, again tomorrow. The first answer of a new word notes its day. */
+export function answerReview(r: Review, remembered: boolean, today = dayOf(), now = Date.now()): Review {
+  const [step, , at] = r;
   const time = Math.max(now, at + 1);
-  return remembered
-    ? [Math.min(step + 1, GAPS.length), addDays(today, GAPS[Math.min(step, GAPS.length - 1)]), time]
-    : [Math.max(0, step - FALL), addDays(today, 1), time];
+  const [nextStep, due] = remembered
+    ? [Math.min(step + 1, GAPS.length), addDays(today, GAPS[Math.min(step, GAPS.length - 1)])]
+    : [Math.max(0, step - FALL), addDays(today, 1)];
+  return isNew(r) ? [nextStep, due, time, today] : [nextStep, due, time];
 }
 
-export function saveAnswer(key: string, remembered: boolean) {
-  const r = progressStore.get().progress.reviews[key];
-  if (!r) return;
-  if (isNew(r)) countNew();
+export const saveAnswer = (key: string, remembered: boolean) =>
   progressStore.updateReviews((all) => (all[key] ? { ...all, [key]: answerReview(all[key], remembered) } : all));
-}
 
-/** Take an answer back: as it was before, but newer than the answer so other devices follow */
-export const restoreReview = ([step, due]: Review, [, , at]: Review, now = Date.now()): Review => [step, due, Math.max(now, at + 1)];
+/**
+ * Take an answer back: as it was before, but newer than the answer so other devices follow.
+ * A new word keeps its first day, so it still counts for today and comes back as a word due today.
+ */
+export const restoreReview = ([step, due]: Review, [, , at, first]: Review, now = Date.now()): Review =>
+  first ? [step, due, Math.max(now, at + 1), first] : [step, due, Math.max(now, at + 1)];
 
-/** A new word taken back stays counted for today: it comes back as an answered word, still due today */
-export function undoAnswer(key: string, before: Review) {
+export const undoAnswer = (key: string, before: Review) =>
   progressStore.updateReviews((all) => (all[key] ? { ...all, [key]: restoreReview(before, all[key]) } : all));
-}
 
 /** Words of every lesson and word set whose exercises were handed in join the review. Runs once, in App. */
 export function useEnrollWords() {
