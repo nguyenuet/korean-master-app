@@ -1,22 +1,17 @@
 /**
  * Cloudflare Pages Function: /api/progress
  *
- * Quick account sync using Username + 4-digit PIN (stored as SHA-256 hash).
- *  - GET  /api/progress            → health check (is D1 bound?)
- *  - POST /api/progress            → { username, pin, data? }
- *        Creates the account if it does not exist, otherwise verifies the PIN,
- *        merges the client's local progress with the cloud copy (never loses data)
- *        and returns the merged state.
- * A PIN has only 10,000 values, so wrong PINs lock the account for a while (see `lockFor`).
+ *  - GET  /api/progress → health check (is D1 bound?)
+ *  - POST /api/progress → { token, data? } after Google sign-in, or { username, pin, data? }
+ *        A new username creates the account. Merges the client's local progress with the
+ *        cloud copy (never loses data) and returns the merged state.
+ * How the token and the PIN are checked: ../_lib/auth.ts
  */
 
 import { cleanCollections, mergeCollections } from '../../src/shared/collections';
 import { RESULT_ID } from '../../src/shared/ids';
 import { cleanReviews, mergeReviews } from '../../src/shared/reviews';
-
-interface Env {
-  DB: D1Database;
-}
+import { checkPin, getUser, json, sessionUser, type Env, type UserRow } from '../_lib/auth';
 
 interface UnitRow {
   unit_id: string;
@@ -33,29 +28,10 @@ interface ClientData {
   reviews?: unknown;
 }
 
-interface UserRow {
-  username: string;
-  pin: string;
-  streak: number;
-  last_active_date: string | null;
-  activity: string;
-}
-
-const json = (data: unknown, status = 200) =>
-  new Response(JSON.stringify(data), {
-    status,
-    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
-  });
-
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 const MAX_DOC = 600_000;
 class TooLarge extends Error {}
-
-/** Every 5th wrong PIN in a row locks the account: 15 minutes, then twice as long each time, at most a day */
-const LOCK_EVERY = 5;
-const lockFor = (fails: number) => (fails % LOCK_EVERY ? 0 : Math.min(86_400_000, 15 * 60_000 * 2 ** (fails / LOCK_EVERY - 1)));
-const minutesLeft = (until: number) => Math.ceil((until - Date.now()) / 60_000);
 
 /** A stored document that no longer parses is treated as empty rather than blocking every sync */
 function parseStored(text: string | undefined): unknown {
@@ -64,11 +40,6 @@ function parseStored(text: string | undefined): unknown {
   } catch {
     return null;
   }
-}
-
-async function sha256(s: string) {
-  const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
-  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
 function cleanDates(arr: unknown): string[] {
@@ -98,41 +69,27 @@ export const onRequestGet: PagesFunction<Env> = async ({ env }) => {
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (!env.DB) return json({ error: 'Cơ sở dữ liệu chưa được cấu hình (thiếu binding DB).' }, 503);
 
-  let body: { username?: string; pin?: string; data?: ClientData };
+  let body: { token?: unknown; username?: unknown; pin?: unknown; data?: ClientData };
   try {
     body = await request.json();
   } catch {
     return json({ error: 'Dữ liệu gửi lên không hợp lệ.' }, 400);
   }
-
-  const username = (body.username || '').trim().toLowerCase();
-  const pin = (body.pin || '').trim();
-  if (!/^[\p{L}\p{N}_.-]{2,30}$/u.test(username)) return json({ error: 'Tên học viên phải dài 2–30 ký tự, không chứa khoảng trắng.' }, 400);
-  if (!/^\d{4}$/.test(pin)) return json({ error: 'Mã PIN phải gồm đúng 4 chữ số.' }, 400);
-
-  const pinHash = await sha256(`korean-master:${username}:${pin}`);
   const data: ClientData = body.data || {};
 
-  const [existing, failed] = await Promise.all([
-    env.DB.prepare('SELECT * FROM users WHERE username = ?').bind(username).first<UserRow>(),
-    env.DB.prepare('SELECT fails, locked_until FROM login_failures WHERE username = ?')
-      .bind(username)
-      .first<{ fails: number; locked_until: number }>(),
-  ]);
-
-  const locked = (until: number) => json({ error: `Nhập sai mã PIN nhiều lần. Thử lại sau ${minutesLeft(until)} phút.` }, 429);
-  if (failed && failed.locked_until > Date.now()) return locked(failed.locked_until);
-
-  if (existing && existing.pin !== pinHash) {
-    const fails = (failed?.fails ?? 0) + 1;
-    const until = lockFor(fails) ? Date.now() + lockFor(fails) : 0;
-    await env.DB.prepare(
-      `INSERT INTO login_failures (username, fails, locked_until) VALUES (?, ?, ?)
-       ON CONFLICT(username) DO UPDATE SET fails = excluded.fails, locked_until = excluded.locked_until`,
-    )
-      .bind(username, fails, until)
-      .run();
-    return until ? locked(until) : json({ error: 'Sai mã PIN cho tên học viên này.' }, 401);
+  let username: string;
+  let existing: UserRow | null;
+  let pinHash = '';
+  if (body.token !== undefined) {
+    const name = await sessionUser(env.DB, body.token);
+    existing = name ? await getUser(env.DB, name) : null;
+    // signedOut: the device drops the session and asks to sign in again; its progress stays
+    if (!name || !existing) return json({ error: 'Phiên đăng nhập đã hết. Đăng nhập lại để đồng bộ.', signedOut: true }, 401);
+    username = name;
+  } else {
+    const pin = await checkPin(env.DB, body.username, body.pin);
+    if (pin.error) return pin.error;
+    ({ username, existing, pinHash } = pin);
   }
 
   // ---- Merge user-level stats ----
@@ -164,7 +121,6 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   streak = Math.max(streak, streakEndingAt(activity, lastActive));
 
   const stmts: D1PreparedStatement[] = [];
-  if (failed) stmts.push(env.DB.prepare('DELETE FROM login_failures WHERE username = ?').bind(username));
   if (existing) {
     stmts.push(
       env.DB.prepare(

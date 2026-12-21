@@ -1,13 +1,15 @@
 import { BookA, Bookmark, Brain, Cloud, CloudOff, Headphones, House } from 'lucide-react';
 import { LEVELS } from '../../data/curriculum';
 import { paths, type Route } from '../../routes';
-import { useProgress } from '../../services/progress';
+import { accountName, useProgress } from '../../services/progress';
 import { dueKeys } from '../../services/reviews';
 import { themeOf } from '../../theme';
 import { Logo } from './Logo';
 
 export function Sidebar({ route, onGo, onOpenSync }: { route: Route; onGo: (to: string) => void; onOpenSync: () => void }) {
-  const { progress, sync } = useProgress();
+  const store = useProgress();
+  const { progress, sync } = store;
+  const name = accountName(store);
   const home = route.name === 'home';
   const inCollections = route.name === 'collections' || route.name === 'collection';
   const due = dueKeys(progress.reviews).length;
@@ -89,7 +91,7 @@ export function Sidebar({ route, onGo, onOpenSync }: { route: Route; onGo: (to: 
           {progress.username ? <Cloud className={`h-5 w-5 ${sync.status === 'syncing' ? 'animate-pulse' : ''}`} /> : <CloudOff className="h-5 w-5" />}
         </span>
         <span className="min-w-0">
-          <span className="block truncate text-sm font-bold">{progress.username ?? 'Đồng bộ tiến độ'}</span>
+          <span className="block truncate text-sm font-bold">{name ?? 'Đồng bộ tiến độ'}</span>
           <span className="block truncate text-[13px] text-ink-mute">{progress.username ? 'Tài khoản' : 'Học tiếp trên máy khác'}</span>
         </span>
       </button>

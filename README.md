@@ -14,7 +14,7 @@ Bản đang chạy: https://korean-master-app.pages.dev
 - **Kiểm tra cuối cấp:** mỗi lần một đề 30 câu, bài nào trong cấp cũng có câu hỏi. Đúng trên 80% là đạt. Làm dở thì lần sau làm tiếp.
 - **Bộ sưu tập:** lưu từ và câu bài tập vào các bộ tự đặt tên để ôn riêng.
 - **Chuỗi ngày học** xem theo từng năm, **giao diện sáng/tối**, tốc độ đọc 1.0x và 0.75x.
-- **Đồng bộ** giữa các máy bằng tên và mã PIN 4 số. Không có tài khoản thì mọi thứ vẫn lưu trên máy.
+- **Đồng bộ** giữa các máy bằng tài khoản Google, hoặc tên và mã PIN 4 số (tài khoản cũ, có thể liên kết Google để khỏi lo quên PIN). Không có tài khoản thì mọi thứ vẫn lưu trên máy.
 
 ## Chạy ở máy
 
@@ -45,7 +45,9 @@ npm run dev:api
 ```
 functions/api/        Máy chủ (Cloudflare Pages Functions)
   progress.ts           đồng bộ tiến độ và bộ sưu tập với D1
+  auth.ts               đăng nhập Google, liên kết tài khoản PIN, thoát
   tts.ts                đọc tiếng Hàn
+functions/_lib/auth.ts  dùng chung cho máy chủ: kiểm tra PIN, phiên đăng nhập, khóa của Google (không phải địa chỉ)
 schema.sql            Các bảng của D1
 scripts/              Kiểm tra file bài học
 tests/                Test cho phần logic
@@ -120,7 +122,9 @@ Không đổi mã bài tập (`s1u3-e5`) và chữ Hàn của từ vựng nếu 
 - Lịch ôn từ lưu theo từng từ (`src/shared/reviews.ts`), câu trả lời sau cùng thắng khi gộp. Từ mới trả lời lần đầu thì ghi kèm ngày đó, nên số từ mới trong ngày đếm chung cho mọi máy.
 - Máy chủ chỉ nhận kết quả có mã đúng dạng `RESULT_ID` (`src/shared/ids.ts`). Thêm loại bài mới có kết quả riêng thì sửa mẫu này, nếu không kết quả sẽ không lên máy chủ.
 - Nhập sai PIN 5 lần liên tiếp thì tài khoản bị khóa 15 phút, mỗi lần khóa sau gấp đôi, tối đa một ngày (bảng `login_failures`). Đúng PIN thì xóa đếm.
-- `/api/tts` từ chối yêu cầu đến từ trang web khác.
+- `/api/tts` và `/api/auth` từ chối yêu cầu đến từ trang web khác.
+- **Đăng nhập Google**: nút của Google trả về một mã đã ký; máy chủ kiểm chữ ký bằng khóa công khai của Google (`src/shared/googleToken.ts`) rồi trao một mã phiên, máy lưu ở `km_session_v1` và gửi kèm mỗi lần đồng bộ. Mã phiên dùng được một năm kể từ lần dùng sau cùng; máy chủ chỉ giữ bản băm (bảng `sessions`). Tài khoản tạo bằng Google tên là `g:<mã Google>` (bảng `google_accounts`), không đăng nhập bằng PIN được.
+- Máy đang đăng nhập bằng PIN bấm nút Google thì tài khoản đó được liên kết: từ đó Google và PIN cùng dẫn vào một tài khoản. Mỗi tài khoản chỉ liên kết được một tài khoản Google.
 - Thêm bảng mới vào `schema.sql` thì chạy `npm run db:init` **trước** khi deploy.
 - Kết quả kiểm tra cuối cấp lưu cùng chỗ với bài học, mã `s1-exam`.
 
@@ -134,6 +138,17 @@ Muốn có giọng nam và nữ thật: tạo Azure Speech (có gói miễn phí
 npx wrangler pages secret put AZURE_SPEECH_KEY --project-name=korean-master-app
 npx wrangler pages secret put AZURE_SPEECH_REGION --project-name=korean-master-app
 ```
+
+## Đăng nhập Google
+
+Cần mã ứng dụng (client ID) của Google, miễn phí:
+
+1. Vào https://console.cloud.google.com, tạo một project.
+2. **APIs & Services → OAuth consent screen**: chọn External, điền tên app và email, lưu. Mục Audience bấm **Publish app** để ai cũng đăng nhập được.
+3. **APIs & Services → Credentials → Create credentials → OAuth client ID**, loại **Web application**. Ở **Authorized JavaScript origins** thêm `https://korean-master-app.pages.dev` và `http://localhost:8788`.
+4. Chép client ID (đuôi `.apps.googleusercontent.com`) vào `GOOGLE_CLIENT_ID` trong `wrangler.toml`, rồi `npm run deploy`.
+
+Mã này công khai nên để trong code được. Không có mã thì nút Google tự ẩn, chỉ còn tên và PIN. Đổi sang tên miền khác thì thêm tên miền đó vào bước 3.
 
 ## Đưa lên web
 

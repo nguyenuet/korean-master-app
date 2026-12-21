@@ -8,11 +8,13 @@ import type { ProgressState, UnitProgress } from '../types';
  * Dual storage:
  *  - localStorage: every change is written instantly (0 ms perceived latency)
  *  - Cloudflare D1 via /api/progress: debounced background sync when the learner
- *    has linked an account (Username + 4-digit PIN).
+ *    has signed in, either with Google (a session token) or with a username + 4-digit PIN.
  */
 
 const LS_KEY = 'km_progress_v1';
 const LS_PIN = 'km_pin_v1';
+/** Google sign-in: the session token from /api/auth and the email to show */
+const LS_SESSION = 'km_session_v1';
 const MAX_ACTIVITY = 4000; // ~10 years of daily history
 
 const defaultState: ProgressState = {
@@ -28,9 +30,36 @@ const defaultState: ProgressState = {
 
 export type SyncStatus = 'idle' | 'syncing' | 'ok' | 'error' | 'offline';
 
+interface Session {
+  token: string;
+  email: string;
+}
+
 interface Store {
   progress: ProgressState;
   sync: { status: SyncStatus; message: string };
+  /** Set when signed in with Google */
+  session: Session | null;
+}
+
+function loadSession(): Session | null {
+  try {
+    const s = JSON.parse(localStorage.getItem(LS_SESSION) || 'null');
+    return s && typeof s.token === 'string' ? { token: s.token, email: typeof s.email === 'string' ? s.email : '' } : null;
+  } catch {
+    return null;
+  }
+}
+
+function setSession(session: Session | null) {
+  try {
+    if (session) localStorage.setItem(LS_SESSION, JSON.stringify(session));
+    else localStorage.removeItem(LS_SESSION);
+  } catch {
+    /* storage blocked: the session lasts until the page closes */
+  }
+  store = { ...store, session };
+  emit();
 }
 
 function load(): ProgressState {
@@ -53,7 +82,7 @@ function load(): ProgressState {
   }
 }
 
-let store: Store = { progress: normalize(load()), sync: { status: 'idle', message: '' } };
+let store: Store = { progress: normalize(load()), sync: { status: 'idle', message: '' }, session: loadSession() };
 const listeners = new Set<() => void>();
 let syncTimer: ReturnType<typeof setTimeout> | null = null;
 
@@ -147,11 +176,12 @@ export const progressStore = {
     setProgress((p) => ({ ...p, reviews: fn(p.reviews) }));
   },
 
-  /** Link (or create) a cloud account and merge progress */
+  /** Sign in with a username + PIN (a new username creates the account) and merge progress */
   async login(username: string, pin: string): Promise<{ ok: boolean; message: string; created?: boolean }> {
-    const r = await callApi(username, pin);
+    const r = await callApi({ username, pin });
     if (r.ok) {
       localStorage.setItem(LS_PIN, pin);
+      setSession(null);
       return {
         ok: true,
         created: r.created,
@@ -161,23 +191,68 @@ export const progressStore = {
     return { ok: false, message: r.message };
   },
 
-  logout() {
+  /**
+   * Sign in with the token Google gave the sign-in button. A device signed in with a PIN links
+   * that account to Google, so a forgotten PIN no longer locks the learner out.
+   */
+  async loginGoogle(credential: string): Promise<{ ok: boolean; message: string }> {
+    const pin = localStorage.getItem(LS_PIN);
+    const linking = store.progress.username && pin ? { username: store.progress.username, pin } : {};
+    let body: { token?: string; email?: string; error?: string };
+    try {
+      const res = await fetch('/api/auth', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ credential, ...linking }),
+      });
+      body = await res.json().catch(() => ({}));
+      if (!res.ok || !body.token) return { ok: false, message: body.error || `Lỗi máy chủ (${res.status})` };
+    } catch {
+      return { ok: false, message: 'Không kết nối được máy chủ.' };
+    }
     localStorage.removeItem(LS_PIN);
-    setProgress((p) => ({ ...p, username: null, lastSyncedAt: null }), false);
-    setSync('idle');
+    setSession({ token: body.token, email: body.email || '' });
+    const r = await callApi({ token: body.token });
+    return r.ok ? { ok: true, message: 'Đã đăng nhập và đồng bộ.' } : r;
+  },
+
+  /** Sign out on this device only: progress stays here, the account stays in the cloud */
+  logout() {
+    const token = store.session?.token;
+    if (token) {
+      void fetch('/api/auth', {
+        method: 'DELETE',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token }),
+        keepalive: true,
+      }).catch(() => {});
+    }
+    signOutHere();
   },
 
   syncNow: () => syncNow(),
 };
 
-async function syncNow() {
-  const p = store.progress;
-  const pin = localStorage.getItem(LS_PIN);
-  if (!p.username || !pin) return;
-  await callApi(p.username, pin);
+function signOutHere() {
+  localStorage.removeItem(LS_PIN);
+  setSession(null);
+  setProgress((p) => ({ ...p, username: null, lastSyncedAt: null }), false);
+  setSync('idle');
 }
 
-async function callApi(username: string, pin: string): Promise<{ ok: boolean; message: string; created?: boolean }> {
+/** The name to show for the signed-in account */
+export const accountName = (s: Store) => (s.progress.username ? s.session?.email || s.progress.username : null);
+
+async function syncNow() {
+  const token = store.session?.token;
+  const pin = localStorage.getItem(LS_PIN);
+  if (token) await callApi({ token });
+  else if (store.progress.username && pin) await callApi({ username: store.progress.username, pin });
+}
+
+type Credentials = { token: string } | { username: string; pin: string };
+
+async function callApi(credentials: Credentials): Promise<{ ok: boolean; message: string; created?: boolean }> {
   if (!navigator.onLine) {
     setSync('offline', 'Đang ngoại tuyến – dữ liệu vẫn được lưu trên máy.');
     return { ok: false, message: 'Bạn đang ngoại tuyến.' };
@@ -189,8 +264,7 @@ async function callApi(username: string, pin: string): Promise<{ ok: boolean; me
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        username,
-        pin,
+        ...credentials,
         data: {
           streak: p.streak,
           last_active_date: p.last_active_date,
@@ -204,6 +278,7 @@ async function callApi(username: string, pin: string): Promise<{ ok: boolean; me
     const body = await res.json().catch(() => ({}));
     if (!res.ok) {
       const msg = body.error || `Lỗi máy chủ (${res.status})`;
+      if (body.signedOut) signOutHere();
       setSync('error', msg);
       return { ok: false, message: msg };
     }

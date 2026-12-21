@@ -47,3 +47,23 @@ CREATE TABLE IF NOT EXISTS login_failures (
   fails        INTEGER NOT NULL DEFAULT 0,
   locked_until INTEGER NOT NULL DEFAULT 0
 );
+
+-- Google sign-in: which account each Google account leads into (sub = Google's stable id).
+-- An account made by Google sign-in is named "g:<sub>"; a PIN account can be linked as well.
+CREATE TABLE IF NOT EXISTS google_accounts (
+  sub        TEXT PRIMARY KEY,
+  username   TEXT NOT NULL UNIQUE,
+  email      TEXT NOT NULL DEFAULT '',
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (username) REFERENCES users(username) ON DELETE CASCADE
+);
+
+-- Signed-in devices; only a SHA-256 hash of each session token is kept
+CREATE TABLE IF NOT EXISTS sessions (
+  token_hash TEXT PRIMARY KEY,
+  username   TEXT NOT NULL,
+  expires_at INTEGER NOT NULL,              -- ms since 1970
+  FOREIGN KEY (username) REFERENCES users(username) ON DELETE CASCADE
+);
+
+CREATE INDEX IF NOT EXISTS idx_sessions_username ON sessions(username);
