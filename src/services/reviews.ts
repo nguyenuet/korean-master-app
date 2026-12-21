@@ -11,7 +11,39 @@ import { loadSource, type Source } from './useUnits';
 /** Words in one go */
 export const SESSION = 20;
 
-export const dueKeys = (reviews: Reviews, today = dayOf()) => Object.keys(reviews).filter((key) => reviews[key][1] <= today);
+/** New words (never answered) brought in a day; the rest wait for the next days */
+export const NEW_PER_DAY = 20;
+/** Steps a forgotten word falls back on the ladder */
+const FALL = 2;
+
+// How many new words this device has brought in today. Kept per device: it only paces the queue.
+const NEW_TODAY = 'km_new_today';
+const isNew = (r: Review) => r[2] === 0;
+
+export function newSeenToday(today = dayOf()): number {
+  try {
+    const [day, count] = JSON.parse(localStorage.getItem(NEW_TODAY) ?? '[]') as [string, number];
+    return day === today && Number.isInteger(count) ? count : 0;
+  } catch {
+    return 0;
+  }
+}
+
+function countNew(today = dayOf()) {
+  try {
+    localStorage.setItem(NEW_TODAY, JSON.stringify([today, newSeenToday(today) + 1]));
+  } catch {
+    // private mode: no pacing
+  }
+}
+
+/** Words to review today: every word that is due, but only as many new words as are left for the day, in the order they joined */
+export function dueKeys(reviews: Reviews, today = dayOf(), newLeft = NEW_PER_DAY - newSeenToday(today)) {
+  const seen: string[] = [];
+  const fresh: string[] = [];
+  for (const key of Object.keys(reviews)) if (reviews[key][1] <= today) (isNew(reviews[key]) ? fresh : seen).push(key);
+  return [...seen, ...fresh.slice(0, Math.max(0, newLeft))];
+}
 
 /** The longest overdue first, mixed within a day */
 export const nextSession = (reviews: Reviews) =>
@@ -19,20 +51,28 @@ export const nextSession = (reviews: Reviews) =>
     .sort((a, b) => (reviews[a][1] < reviews[b][1] ? -1 : reviews[a][1] > reviews[b][1] ? 1 : 0))
     .slice(0, SESSION);
 
-/** Remembered: wait longer. Forgotten: start over tomorrow. */
+/** Remembered: wait longer. Forgotten: two steps back, again tomorrow. */
 export function answerReview([step, , at]: Review, remembered: boolean, today = dayOf(), now = Date.now()): Review {
   const time = Math.max(now, at + 1);
-  return remembered ? [Math.min(step + 1, GAPS.length), addDays(today, GAPS[Math.min(step, GAPS.length - 1)]), time] : [0, addDays(today, 1), time];
+  return remembered
+    ? [Math.min(step + 1, GAPS.length), addDays(today, GAPS[Math.min(step, GAPS.length - 1)]), time]
+    : [Math.max(0, step - FALL), addDays(today, 1), time];
 }
 
-export const saveAnswer = (key: string, remembered: boolean) =>
+export function saveAnswer(key: string, remembered: boolean) {
+  const r = progressStore.get().progress.reviews[key];
+  if (!r) return;
+  if (isNew(r)) countNew();
   progressStore.updateReviews((all) => (all[key] ? { ...all, [key]: answerReview(all[key], remembered) } : all));
+}
 
 /** Take an answer back: as it was before, but newer than the answer so other devices follow */
 export const restoreReview = ([step, due]: Review, [, , at]: Review, now = Date.now()): Review => [step, due, Math.max(now, at + 1)];
 
-export const undoAnswer = (key: string, before: Review) =>
+/** A new word taken back stays counted for today: it comes back as an answered word, still due today */
+export function undoAnswer(key: string, before: Review) {
   progressStore.updateReviews((all) => (all[key] ? { ...all, [key]: restoreReview(before, all[key]) } : all));
+}
 
 /** Words of every lesson and word set whose exercises were handed in join the review. Runs once, in App. */
 export function useEnrollWords() {

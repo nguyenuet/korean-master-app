@@ -7,6 +7,7 @@ import { SwipeCard } from '../components/ui/SwipeCard';
 import { paths } from '../routes';
 import { findWords, sourceOfWord, unitIdOf, type SavedWord } from '../services/collections';
 import { progressStore, useProgress } from '../services/progress';
+import { addDays, dayOf } from '../lib/dates';
 import { dueKeys, nextSession, saveAnswer, undoAnswer } from '../services/reviews';
 import type { Review } from '../shared/reviews';
 import { useSources } from '../services/useUnits';
@@ -24,8 +25,10 @@ export function ReviewPage({ onGo }: { onGo: (to: string) => void }) {
   }, [due]);
 
   if (!keys.length) {
+    // New words held back for today come tomorrow
+    const today = dayOf();
     const upcoming = Object.values(progress.reviews)
-      .map((r) => r[1])
+      .map((r) => (r[1] <= today ? addDays(today, 1) : r[1]))
       .sort()[0];
     return (
       <div className="mx-auto max-w-2xl">

@@ -1,11 +1,11 @@
 import { expect, test } from 'vitest';
 import { hangulQuiz } from '../src/data/hangul';
-import { answerReview, dueKeys, enroll, restoreReview } from '../src/services/reviews';
+import { answerReview, dueKeys, enroll, NEW_PER_DAY, restoreReview } from '../src/services/reviews';
 import { cleanReviews, mergeReviews, type Review } from '../src/shared/reviews';
 
 const today = '2026-12-20';
 
-test('each time a word is remembered the gap grows, forgetting starts over', () => {
+test('each time a word is remembered the gap grows, forgetting falls two steps back', () => {
   let r: Review = [0, today, 0];
   const days: string[] = [];
   for (let i = 0; i < 9; i++) {
@@ -23,7 +23,8 @@ test('each time a word is remembered the gap grows, forgetting starts over', () 
     '2027-04-19',
     '2027-04-19',
   ]);
-  expect(answerReview(r, false, today, 5000)).toEqual([0, '2026-12-21', 5000]);
+  expect(answerReview(r, false, today, 5000)).toEqual([5, '2026-12-21', 5000]);
+  expect(answerReview([1, today, 9], false, today, 5000)).toEqual([0, '2026-12-21', 5000]);
 });
 
 test('an answer taken back wins over that answer on every device', () => {
@@ -36,6 +37,18 @@ test('an answer taken back wins over that answer on every device', () => {
 
 test('a word is due from its day on', () => {
   expect(dueKeys({ 'v:s1-u1:저': [0, '2026-12-19', 1], 'v:s1-u1:제': [1, today, 1], 'v:s1-u1:씨': [1, '2026-12-21', 1] }, today)).toHaveLength(2);
+});
+
+test('only twenty new words a day, words already seen are all due', () => {
+  const all: Record<string, Review> = { 'v:s1-u1:저': [2, '2026-12-01', 5] };
+  for (let i = 0; i < 30; i++) all[`v:s1-u2:단어${i}`] = [0, '2026-12-01', 0];
+  all['v:s1-u1:제'] = [0, today, 7]; // forgotten yesterday, not new
+  const due = dueKeys(all, today, NEW_PER_DAY);
+  expect(due).toHaveLength(22);
+  expect(due.slice(0, 2)).toEqual(['v:s1-u1:저', 'v:s1-u1:제']);
+  expect(due[2]).toBe('v:s1-u2:단어0');
+  expect(dueKeys(all, today, 5)).toHaveLength(7);
+  expect(dueKeys(all, today, -3)).toHaveLength(2);
 });
 
 test('the latest answer wins whichever copy comes first', () => {
