@@ -76,6 +76,17 @@ src/
 
 `lib` không phụ thuộc React hay trình duyệt; `services` giữ dữ liệu; `pages` và `components` chỉ hiển thị.
 
+### Đọc code từ đâu
+
+1. `src/routes.ts` và `src/App.tsx`: có những trang nào, địa chỉ nào mở trang nào.
+2. `src/types.ts`: hình dạng của bài học, bài tập, tiến độ.
+3. Trang cần sửa trong `src/pages/`, rồi lần theo các phần nó dùng trong `components/`.
+4. Dữ liệu được lưu, tải, đồng bộ thế nào thì xem `src/services/`; cách chấm điểm ở `src/lib/grading.ts`.
+
+## Thêm bài mới
+
+Xem [docs/NOI-DUNG.md](docs/NOI-DUNG.md): mẫu JSON của bài học, hội thoại nghe chép, bài từ vựng theo chủ đề, những mã không được đổi, và câu mẫu để nhờ AI soạn thêm.
+
 ## Muốn sửa gì thì vào đâu
 
 | Việc | Chỗ sửa |
