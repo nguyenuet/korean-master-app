@@ -100,7 +100,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
 
 /** What the device sent, with anything malformed left out */
 function readSent(data: ClientData) {
-  const units = Array.isArray(data.units) ? data.units.slice(0, 500) : [];
+  const units = Array.isArray(data.units) ? data.units.slice(0, 1000) : [];
   return {
     lastActive: data.last_active_date && DATE_RE.test(data.last_active_date) ? data.last_active_date : null,
     streak: Math.max(0, Math.floor(Number(data.streak) || 0)),

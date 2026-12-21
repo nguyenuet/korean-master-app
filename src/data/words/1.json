@@ -400,6 +400,22 @@
     ]
   },
   {
+    "topic": "travel",
+    "title": "Tìm đường trong phố",
+    "words": [
+      {"ko": "입구", "vi": "lối vào", "example": "공원 [입구]에서 만나요.", "exampleVi": "Mình gặp nhau ở lối vào công viên nhé."},
+      {"ko": "출구", "vi": "lối ra", "example": "지하철역 삼 번 [출구]로 나오세요.", "exampleVi": "Bạn hãy ra bằng cửa số 3 của ga tàu điện ngầm."},
+      {"ko": "도로", "vi": "đường xe chạy", "example": "이 [도로]는 아주 넓어요.", "exampleVi": "Con đường này rất rộng."},
+      {"ko": "골목", "vi": "ngõ, hẻm", "example": "식당은 이 [골목] 안에 있어요.", "exampleVi": "Quán ăn nằm trong con hẻm này."},
+      {"ko": "사거리", "vi": "ngã tư", "example": "[사거리]에서 왼쪽으로 가세요.", "exampleVi": "Đến ngã tư thì bạn rẽ trái."},
+      {"ko": "고속버스", "vi": "xe khách đường dài", "example": "부산까지 [고속버스]로 갔어요.", "exampleVi": "Tôi đã đi xe khách đến Busan."},
+      {"ko": "터미널", "vi": "bến xe", "example": "[터미널]에서 버스표를 샀어요.", "exampleVi": "Tôi mua vé xe ở bến xe."},
+      {"ko": "교통카드", "vi": "thẻ đi xe", "example": "버스를 탈 때 [교통카드]를 써요.", "exampleVi": "Khi đi xe buýt tôi dùng thẻ đi xe."},
+      {"ko": "세우다", "vi": "dừng (xe)", "example": "저 은행 앞에 [세워] 주세요.", "exampleVi": "Cho tôi dừng trước ngân hàng kia."},
+      {"ko": "돌아가다", "vi": "quay về", "example": "내일 고향으로 [돌아가요].", "exampleVi": "Ngày mai tôi quay về quê."}
+    ]
+  },
+  {
     "topic": "food",
     "title": "Vị và đồ uống",
     "words": [
@@ -413,6 +429,22 @@
       {"ko": "시다", "vi": "chua", "example": "레몬은 [시어요].", "exampleVi": "Chanh vàng thì chua."},
       {"ko": "마시다", "vi": "uống", "example": "저는 물을 많이 [마셔요].", "exampleVi": "Tôi uống nhiều nước."},
       {"ko": "배부르다", "vi": "no bụng", "example": "많이 먹어서 [배불러요].", "exampleVi": "Tôi ăn nhiều nên no rồi."}
+    ]
+  },
+  {
+    "topic": "food",
+    "title": "Trái cây và đồ ngọt",
+    "words": [
+      {"ko": "사과", "vi": "táo", "example": "아침마다 [사과]를 먹어요.", "exampleVi": "Sáng nào tôi cũng ăn táo."},
+      {"ko": "바나나", "vi": "chuối", "example": "원숭이가 [바나나]를 좋아해요.", "exampleVi": "Khỉ thích chuối."},
+      {"ko": "포도", "vi": "nho", "example": "이 [포도]는 아주 달아요.", "exampleVi": "Nho này rất ngọt."},
+      {"ko": "수박", "vi": "dưa hấu", "example": "여름에는 시원한 [수박]을 먹어요.", "exampleVi": "Mùa hè tôi ăn dưa hấu mát lạnh."},
+      {"ko": "딸기", "vi": "dâu tây", "example": "[딸기] 케이크 하나 주세요.", "exampleVi": "Cho tôi một cái bánh kem dâu tây."},
+      {"ko": "귤", "vi": "quýt", "example": "겨울에는 [귤]이 맛있어요.", "exampleVi": "Mùa đông quýt rất ngon."},
+      {"ko": "떡", "vi": "bánh gạo", "example": "설날에 [떡]을 먹어요.", "exampleVi": "Ngày Tết chúng tôi ăn bánh gạo."},
+      {"ko": "과자", "vi": "bánh kẹo ăn vặt", "example": "동생은 [과자]를 자주 먹어요.", "exampleVi": "Em tôi hay ăn bánh kẹo vặt."},
+      {"ko": "사탕", "vi": "kẹo", "example": "아이에게 [사탕]을 줬어요.", "exampleVi": "Tôi đã cho đứa bé kẹo."},
+      {"ko": "아이스크림", "vi": "kem", "example": "날씨가 더워서 [아이스크림]을 샀어요.", "exampleVi": "Trời nóng nên tôi mua kem."}
     ]
   },
   {
@@ -432,6 +464,22 @@
     ]
   },
   {
+    "topic": "shopping",
+    "title": "Đồ dùng cá nhân",
+    "words": [
+      {"ko": "비누", "vi": "xà phòng", "example": "[비누]로 손을 씻어요.", "exampleVi": "Tôi rửa tay bằng xà phòng."},
+      {"ko": "수건", "vi": "khăn mặt, khăn tắm", "example": "호텔에 [수건]이 있어요.", "exampleVi": "Ở khách sạn có khăn tắm."},
+      {"ko": "휴지", "vi": "giấy vệ sinh", "example": "슈퍼에서 [휴지]를 샀어요.", "exampleVi": "Tôi mua giấy vệ sinh ở siêu thị."},
+      {"ko": "칫솔", "vi": "bàn chải đánh răng", "example": "여행 가방에 [칫솔]을 넣었어요.", "exampleVi": "Tôi cho bàn chải đánh răng vào va li."},
+      {"ko": "치약", "vi": "kem đánh răng", "example": "[치약]이 없어요. 하나 사야 돼요.", "exampleVi": "Hết kem đánh răng rồi. Phải mua một tuýp."},
+      {"ko": "화장품", "vi": "mỹ phẩm", "example": "이 가게는 [화장품]이 싸요.", "exampleVi": "Cửa hàng này bán mỹ phẩm rẻ."},
+      {"ko": "선글라스", "vi": "kính râm", "example": "바다에 갈 때 [선글라스]를 써요.", "exampleVi": "Khi đi biển tôi đeo kính râm."},
+      {"ko": "반지", "vi": "nhẫn", "example": "남자 친구가 [반지]를 선물했어요.", "exampleVi": "Bạn trai tặng tôi chiếc nhẫn."},
+      {"ko": "목걸이", "vi": "vòng cổ", "example": "그 [목걸이]가 참 예뻐요.", "exampleVi": "Chiếc vòng cổ đó đẹp thật."},
+      {"ko": "귀걸이", "vi": "khuyên tai", "example": "언니는 [귀걸이]를 자주 해요.", "exampleVi": "Chị tôi hay đeo khuyên tai."}
+    ]
+  },
+  {
     "topic": "health",
     "title": "Giữ gìn sức khỏe",
     "words": [
@@ -445,6 +493,22 @@
       {"ko": "자다", "vi": "ngủ", "example": "보통 열한 시에 [자요].", "exampleVi": "Tôi thường ngủ lúc 11 giờ."},
       {"ko": "다치다", "vi": "bị thương", "example": "축구할 때 다리를 [다쳤어요].", "exampleVi": "Tôi bị thương ở chân khi đá bóng."},
       {"ko": "넘어지다", "vi": "ngã", "example": "아이가 길에서 [넘어졌어요].", "exampleVi": "Đứa trẻ bị ngã trên đường."}
+    ]
+  },
+  {
+    "topic": "health",
+    "title": "Từ đầu đến chân",
+    "words": [
+      {"ko": "이마", "vi": "trán", "example": "아이의 [이마]가 뜨거워요.", "exampleVi": "Trán đứa bé nóng."},
+      {"ko": "입술", "vi": "môi", "example": "겨울에는 [입술]이 아파요.", "exampleVi": "Mùa đông môi tôi bị đau."},
+      {"ko": "가슴", "vi": "ngực", "example": "뛰면 [가슴]이 아파요.", "exampleVi": "Hễ chạy là tôi đau ngực."},
+      {"ko": "등", "vi": "lưng trên", "example": "[등]이 아파서 누웠어요.", "exampleVi": "Tôi đau lưng nên đã nằm xuống."},
+      {"ko": "손가락", "vi": "ngón tay", "example": "칼에 [손가락]을 다쳤어요.", "exampleVi": "Tôi bị dao cắt vào ngón tay."},
+      {"ko": "발가락", "vi": "ngón chân", "example": "신발이 작아서 [발가락]이 아파요.", "exampleVi": "Giày chật nên ngón chân tôi đau."},
+      {"ko": "뼈", "vi": "xương", "example": "우유는 [뼈]에 좋아요.", "exampleVi": "Sữa tốt cho xương."},
+      {"ko": "피", "vi": "máu", "example": "손에서 [피]가 나요.", "exampleVi": "Tay tôi chảy máu."},
+      {"ko": "땀", "vi": "mồ hôi", "example": "운동을 해서 [땀]이 많이 나요.", "exampleVi": "Tôi vừa tập thể thao nên ra nhiều mồ hôi."},
+      {"ko": "씻다", "vi": "rửa", "example": "밥 먹기 전에 손을 [씻어요].", "exampleVi": "Tôi rửa tay trước khi ăn cơm."}
     ]
   },
   {
@@ -512,6 +576,22 @@
     ]
   },
   {
+    "topic": "people",
+    "title": "Hôm nay bạn thấy sao?",
+    "words": [
+      {"ko": "행복하다", "vi": "hạnh phúc", "example": "가족이 있어서 [행복해요].", "exampleVi": "Có gia đình nên tôi thấy hạnh phúc."},
+      {"ko": "즐겁다", "vi": "vui vẻ, thoải mái", "example": "친구들과 노는 시간이 [즐거워요].", "exampleVi": "Thời gian đi chơi với bạn bè thật vui vẻ."},
+      {"ko": "고맙다", "vi": "cảm ơn, biết ơn", "example": "도와줘서 정말 [고마워요].", "exampleVi": "Cảm ơn bạn nhiều vì đã giúp mình."},
+      {"ko": "반갑다", "vi": "vui vì được gặp", "example": "만나서 [반가워요].", "exampleVi": "Rất vui được gặp bạn."},
+      {"ko": "화나다", "vi": "tức giận", "example": "친구가 거짓말을 해서 [화났어요].", "exampleVi": "Bạn nói dối nên tôi tức giận."},
+      {"ko": "무섭다", "vi": "sợ, đáng sợ", "example": "밤에 혼자 걸으면 [무서워요].", "exampleVi": "Đi bộ một mình ban đêm thì tôi sợ."},
+      {"ko": "놀라다", "vi": "giật mình", "example": "큰 소리에 [놀랐어요].", "exampleVi": "Tôi giật mình vì tiếng động lớn."},
+      {"ko": "걱정하다", "vi": "lo lắng", "example": "어머니가 저를 많이 [걱정하세요].", "exampleVi": "Mẹ lo lắng cho tôi nhiều lắm."},
+      {"ko": "심심하다", "vi": "chán vì không có gì làm", "example": "주말에 집에만 있으면 [심심해요].", "exampleVi": "Cuối tuần chỉ ở nhà thì chán."},
+      {"ko": "부끄럽다", "vi": "ngượng, xấu hổ", "example": "노래를 못해서 [부끄러워요].", "exampleVi": "Tôi hát dở nên thấy ngượng."}
+    ]
+  },
+  {
     "topic": "leisure",
     "title": "Ra ngoài giải trí",
     "words": [
@@ -528,6 +608,22 @@
     ]
   },
   {
+    "topic": "leisure",
+    "title": "Đi chơi cùng bạn bè",
+    "words": [
+      {"ko": "노래방", "vi": "quán karaoke", "example": "친구들과 [노래방]에서 노래했어요.", "exampleVi": "Tôi hát ở quán karaoke với bạn bè."},
+      {"ko": "놀이공원", "vi": "công viên trò chơi", "example": "아이들은 [놀이공원]을 좋아해요.", "exampleVi": "Trẻ con thích công viên trò chơi."},
+      {"ko": "콘서트", "vi": "buổi hòa nhạc", "example": "토요일에 [콘서트]를 보러 가요.", "exampleVi": "Thứ bảy tôi đi xem hòa nhạc."},
+      {"ko": "파티", "vi": "bữa tiệc", "example": "우리 집에서 생일 [파티]를 해요.", "exampleVi": "Chúng tôi tổ chức tiệc sinh nhật ở nhà tôi."},
+      {"ko": "만화", "vi": "truyện tranh", "example": "동생은 [만화]를 많이 읽어요.", "exampleVi": "Em tôi đọc nhiều truyện tranh."},
+      {"ko": "인형", "vi": "búp bê, thú bông", "example": "아이가 [인형]을 안고 자요.", "exampleVi": "Đứa bé ôm thú bông ngủ."},
+      {"ko": "기타", "vi": "đàn ghi ta", "example": "저는 [기타]를 칠 수 있어요.", "exampleVi": "Tôi biết chơi đàn ghi ta."},
+      {"ko": "탁구", "vi": "bóng bàn", "example": "점심시간에 동료와 [탁구]를 쳐요.", "exampleVi": "Giờ nghỉ trưa tôi chơi bóng bàn với đồng nghiệp."},
+      {"ko": "배드민턴", "vi": "cầu lông", "example": "공원에서 [배드민턴]을 쳤어요.", "exampleVi": "Chúng tôi chơi cầu lông ở công viên."},
+      {"ko": "달리기", "vi": "chạy bộ", "example": "아침마다 [달리기]를 해요.", "exampleVi": "Sáng nào tôi cũng chạy bộ."}
+    ]
+  },
+  {
     "topic": "nature",
     "title": "Bầu trời và phong cảnh",
     "words": [
@@ -541,6 +637,22 @@
       {"ko": "맑다", "vi": "quang đãng, nắng ráo", "example": "내일은 [맑을 거예요].", "exampleVi": "Ngày mai trời sẽ nắng ráo."},
       {"ko": "시원하다", "vi": "mát mẻ", "example": "저녁에는 바람이 [시원해요].", "exampleVi": "Buổi tối gió mát."},
       {"ko": "따뜻하다", "vi": "ấm áp", "example": "봄에는 날씨가 [따뜻해요].", "exampleVi": "Mùa xuân thời tiết ấm áp."}
+    ]
+  },
+  {
+    "topic": "nature",
+    "title": "Con vật ở trại và sở thú",
+    "words": [
+      {"ko": "소", "vi": "con bò", "example": "할아버지 집에 [소]가 두 마리 있어요.", "exampleVi": "Nhà ông tôi có hai con bò."},
+      {"ko": "돼지", "vi": "con lợn", "example": "[돼지]가 밥을 많이 먹어요.", "exampleVi": "Con lợn ăn nhiều."},
+      {"ko": "닭", "vi": "con gà", "example": "아침에 [닭]이 울어요.", "exampleVi": "Buổi sáng gà gáy."},
+      {"ko": "오리", "vi": "con vịt", "example": "호수에 [오리]가 있어요.", "exampleVi": "Trên hồ có vịt."},
+      {"ko": "말", "vi": "con ngựa", "example": "제주도에서 [말]을 탔어요.", "exampleVi": "Tôi đã cưỡi ngựa ở đảo Jeju."},
+      {"ko": "호랑이", "vi": "con hổ", "example": "동물원에서 [호랑이]를 봤어요.", "exampleVi": "Tôi thấy con hổ ở sở thú."},
+      {"ko": "사자", "vi": "sư tử", "example": "[사자]가 나무 아래에서 자요.", "exampleVi": "Sư tử ngủ dưới gốc cây."},
+      {"ko": "곰", "vi": "con gấu", "example": "[곰]은 겨울에 잠을 자요.", "exampleVi": "Gấu ngủ vào mùa đông."},
+      {"ko": "코끼리", "vi": "con voi", "example": "[코끼리]는 코가 길어요.", "exampleVi": "Con voi có cái vòi dài."},
+      {"ko": "원숭이", "vi": "con khỉ", "example": "[원숭이]가 나무 위에 있어요.", "exampleVi": "Con khỉ ở trên cây."}
     ]
   },
   {
@@ -592,6 +704,22 @@
     ]
   },
   {
+    "topic": "study",
+    "title": "Cặp sách và môn học",
+    "words": [
+      {"ko": "종이", "vi": "giấy", "example": "[종이]에 이름을 쓰세요.", "exampleVi": "Bạn hãy viết tên lên giấy."},
+      {"ko": "가위", "vi": "cái kéo", "example": "[가위]로 종이를 잘라요.", "exampleVi": "Tôi cắt giấy bằng kéo."},
+      {"ko": "필통", "vi": "hộp bút", "example": "[필통]에 연필이 세 개 있어요.", "exampleVi": "Trong hộp bút có ba cây bút chì."},
+      {"ko": "교과서", "vi": "sách giáo khoa", "example": "[교과서]를 집에 두고 왔어요.", "exampleVi": "Tôi để quên sách giáo khoa ở nhà."},
+      {"ko": "칠판", "vi": "cái bảng", "example": "선생님이 [칠판]에 글씨를 써요.", "exampleVi": "Cô giáo viết chữ lên bảng."},
+      {"ko": "영어", "vi": "tiếng Anh", "example": "저는 [영어]를 조금 해요.", "exampleVi": "Tôi biết một chút tiếng Anh."},
+      {"ko": "수학", "vi": "môn toán", "example": "[수학] 문제가 어려워요.", "exampleVi": "Bài toán khó."},
+      {"ko": "역사", "vi": "lịch sử", "example": "한국 [역사]를 배우고 싶어요.", "exampleVi": "Tôi muốn học lịch sử Hàn Quốc."},
+      {"ko": "과학", "vi": "khoa học", "example": "[과학] 시간이 제일 재미있어요.", "exampleVi": "Giờ khoa học thú vị nhất."},
+      {"ko": "쉬는 시간", "vi": "giờ giải lao", "example": "[쉬는 시간]에 물을 마셔요.", "exampleVi": "Giờ giải lao tôi uống nước."}
+    ]
+  },
+  {
     "topic": "tech",
     "title": "Máy móc trong tay",
     "words": [
@@ -608,6 +736,22 @@
     ]
   },
   {
+    "topic": "tech",
+    "title": "Trên bàn làm việc",
+    "words": [
+      {"ko": "노트북", "vi": "máy tính xách tay", "example": "카페에서 [노트북]으로 일해요.", "exampleVi": "Tôi làm việc bằng máy tính xách tay ở quán cà phê."},
+      {"ko": "마우스", "vi": "chuột máy tính", "example": "[마우스]가 고장 났어요.", "exampleVi": "Con chuột máy tính bị hỏng."},
+      {"ko": "키보드", "vi": "bàn phím", "example": "이 [키보드]는 소리가 작아요.", "exampleVi": "Bàn phím này gõ rất êm."},
+      {"ko": "프린터", "vi": "máy in", "example": "[프린터]에 종이가 없어요.", "exampleVi": "Máy in hết giấy rồi."},
+      {"ko": "라디오", "vi": "đài, ra-đi-ô", "example": "아버지는 차에서 [라디오]를 들어요.", "exampleVi": "Bố tôi nghe đài trên xe."},
+      {"ko": "리모컨", "vi": "điều khiển từ xa", "example": "텔레비전 [리모컨]이 어디에 있어요?", "exampleVi": "Điều khiển ti vi ở đâu nhỉ?"},
+      {"ko": "엘리베이터", "vi": "thang máy", "example": "[엘리베이터]를 타고 오 층으로 가세요.", "exampleVi": "Bạn đi thang máy lên tầng 5 nhé."},
+      {"ko": "홈페이지", "vi": "trang web", "example": "학교 [홈페이지]에서 시간표를 봤어요.", "exampleVi": "Tôi xem thời khóa biểu trên trang web của trường."},
+      {"ko": "찍다", "vi": "chụp (ảnh)", "example": "휴대폰으로 사진을 [찍어요].", "exampleVi": "Tôi chụp ảnh bằng điện thoại."},
+      {"ko": "클릭하다", "vi": "bấm chuột", "example": "여기를 두 번 [클릭하세요].", "exampleVi": "Bạn hãy bấm chuột hai lần vào đây."}
+    ]
+  },
+  {
     "topic": "society",
     "title": "Cuộc sống quanh ta",
     "words": [
@@ -621,6 +765,22 @@
       {"ko": "편지", "vi": "bức thư", "example": "부모님께 [편지]를 썼어요.", "exampleVi": "Tôi đã viết thư cho bố mẹ."},
       {"ko": "줄", "vi": "hàng người xếp", "example": "사람들이 [줄]을 서요.", "exampleVi": "Mọi người xếp hàng."},
       {"ko": "어른", "vi": "người lớn", "example": "[어른]은 오천 원, 아이는 삼천 원이에요.", "exampleVi": "Người lớn 5.000 won, trẻ em 3.000 won."}
+    ]
+  },
+  {
+    "topic": "society",
+    "title": "Trong khu phố",
+    "words": [
+      {"ko": "동네", "vi": "khu mình ở, xóm", "example": "우리 [동네]는 조용해요.", "exampleVi": "Khu tôi ở yên tĩnh."},
+      {"ko": "아파트", "vi": "chung cư", "example": "우리 가족은 [아파트]에 살아요.", "exampleVi": "Gia đình tôi sống ở chung cư."},
+      {"ko": "서점", "vi": "hiệu sách", "example": "[서점]에서 한국어 책을 샀어요.", "exampleVi": "Tôi mua sách tiếng Hàn ở hiệu sách."},
+      {"ko": "빵집", "vi": "tiệm bánh", "example": "[빵집]에서 좋은 냄새가 나요.", "exampleVi": "Từ tiệm bánh bay ra mùi thơm."},
+      {"ko": "꽃집", "vi": "hàng hoa", "example": "[꽃집]에서 장미를 샀어요.", "exampleVi": "Tôi mua hoa hồng ở hàng hoa."},
+      {"ko": "주유소", "vi": "cây xăng", "example": "이 근처에 [주유소]가 있어요?", "exampleVi": "Gần đây có cây xăng không?"},
+      {"ko": "유치원", "vi": "trường mẫu giáo", "example": "딸이 [유치원]에 다녀요.", "exampleVi": "Con gái tôi đi học mẫu giáo."},
+      {"ko": "놀이터", "vi": "sân chơi trẻ em", "example": "아이들이 [놀이터]에서 놀아요.", "exampleVi": "Bọn trẻ chơi ở sân chơi."},
+      {"ko": "소방서", "vi": "trạm cứu hỏa", "example": "[소방서] 앞에 빨간 차가 있어요.", "exampleVi": "Trước trạm cứu hỏa có chiếc xe màu đỏ."},
+      {"ko": "시청", "vi": "tòa thị chính", "example": "[시청]은 지하철역 옆에 있어요.", "exampleVi": "Tòa thị chính nằm cạnh ga tàu điện ngầm."}
     ]
   }
 ]
