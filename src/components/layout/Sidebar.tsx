@@ -83,21 +83,16 @@ export function Sidebar({ route, onGo }: { route: Route; onGo: (to: string) => v
         ))}
       </nav>
 
-      <button
-        onClick={() => onGo(paths.settings)}
-        aria-current={route.name === 'settings' ? 'page' : undefined}
-        className={`flex items-center gap-3 rounded-2xl border bg-surface p-3 text-left transition-colors hover:border-ink/25 ${
-          route.name === 'settings' ? 'border-ink/25' : 'border-line'
-        }`}
-      >
-        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-ink/[0.06] text-ink-soft">
-          <Settings className="h-5 w-5" />
-        </span>
-        <span className="min-w-0">
-          <span className="block truncate text-sm font-bold">Cài đặt</span>
-          <span className="block truncate text-[13px] text-ink-mute">{name ?? 'Chưa đăng nhập'}</span>
-        </span>
-      </button>
+      <div className="mt-3 border-t border-line pt-3">
+        <button
+          onClick={() => onGo(paths.settings)}
+          aria-current={route.name === 'settings' ? 'page' : undefined}
+          className={`${item} ${tone(route.name === 'settings')}`}
+        >
+          <Settings className="h-5 w-5 shrink-0" /> <span className="shrink-0">Cài đặt</span>
+          {name && <span className="ml-auto truncate text-[13px] font-medium text-ink-mute">{name}</span>}
+        </button>
+      </div>
     </aside>
   );
 }
