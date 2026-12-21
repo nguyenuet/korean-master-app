@@ -15,7 +15,7 @@ Bản đang chạy: https://korean-master-app.pages.dev
 - **Bộ sưu tập:** lưu từ và câu bài tập vào các bộ tự đặt tên để ôn riêng.
 - **Chuỗi ngày học** xem theo từng năm, **giao diện sáng/tối**, tốc độ đọc 1.0x và 0.75x.
 - **Đồng bộ** giữa các máy bằng ID và mật khẩu, hoặc tài khoản Google. Không có tài khoản thì mọi thứ vẫn lưu trên máy.
-- **Cài đặt**: đổi mật khẩu, liên kết Google, đăng xuất các máy khác, xóa tài khoản, màu giao diện, tải dữ liệu về.
+- **Cài đặt**: đổi mật khẩu, liên kết Google, đăng xuất (hỏi giữ hay xóa tiến độ trên máy; chỉ xóa khi đã gửi hết lên tài khoản), đăng xuất các máy khác, xóa tài khoản, màu giao diện, tải dữ liệu về.
 
 ## Chạy ở máy
 

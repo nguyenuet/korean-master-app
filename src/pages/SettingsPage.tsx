@@ -1,7 +1,8 @@
 import { useCallback, useState, type ReactNode } from 'react';
 import { Download, LogOut, Monitor, Moon, RefreshCw, Sun } from 'lucide-react';
-import { forgetGoogleChoice, GoogleButton } from '../components/account/GoogleButton';
+import { GoogleButton } from '../components/account/GoogleButton';
 import { PasswordField } from '../components/account/PasswordField';
+import { SignOutDialog } from '../components/account/SignOutDialog';
 import { ConfirmDialog } from '../components/ui/ConfirmDialog';
 import { setColorChoice, useColorChoice, type ColorChoice } from '../services/colorMode';
 import { accountName, downloadProgress, eraseDevice, hasId, progressStore, useProgress } from '../services/progress';
@@ -74,7 +75,7 @@ export function SettingsPage({ onSignIn }: { onSignIn: () => void }) {
   );
 }
 
-type Asking = 'others' | 'unlink' | 'delete' | null;
+type Asking = 'here' | 'others' | 'unlink' | 'delete' | null;
 
 function Account({ name }: { name: string }) {
   const store = useProgress();
@@ -144,14 +145,7 @@ function Account({ name }: { name: string }) {
         </Row>
       )}
       <Row label="Máy này">
-        <button
-          type="button"
-          onClick={() => {
-            progressStore.logout();
-            forgetGoogleChoice();
-          }}
-          className="btn-quiet"
-        >
+        <button type="button" onClick={() => setAsking('here')} className="btn-quiet">
           <LogOut className="h-4 w-4" /> Đăng xuất
         </button>
       </Row>
@@ -161,6 +155,7 @@ function Account({ name }: { name: string }) {
         </Row>
       )}
 
+      {asking === 'here' && <SignOutDialog onClose={close} />}
       {asking === 'others' && (
         <ConfirmDialog
           title="Đăng xuất các máy khác?"

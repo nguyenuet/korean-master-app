@@ -207,6 +207,19 @@ export const progressStore = {
     signOutHere();
   },
 
+  /** Sign out and empty this device, but only once the account holds everything on it */
+  async logoutAndErase(): Promise<Result> {
+    if (!store.session) await syncNow(); // still on an old PIN: trade it for a session first
+    // A sync already under way may have left before the latest change
+    while (running) await running;
+    const token = store.session?.token;
+    const r = token ? await callApi(token) : { ok: false, message: store.sync.message };
+    if (!r.ok) return { ok: false, message: `Chưa xóa vì chưa gửi được tiến độ lên tài khoản. ${r.message}`.trim() };
+    progressStore.logout();
+    eraseDevice();
+    return r;
+  },
+
   signOutOthers: () => endSessions('others'),
 
   async unlinkGoogle(): Promise<Result> {
@@ -408,6 +421,12 @@ const STALE_MS = 20_000;
 
 if (typeof window !== 'undefined') {
   window.addEventListener('online', () => void syncNow());
+  // Erased in another tab: start afresh here too, or this tab would write its copy back
+  window.addEventListener('storage', (e) => {
+    if (e.key !== LS_KEY || e.newValue !== null) return;
+    erased = true;
+    window.location.reload();
+  });
   setTimeout(() => void syncNow(), 800);
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') {
