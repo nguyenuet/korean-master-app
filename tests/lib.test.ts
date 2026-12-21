@@ -41,6 +41,7 @@ test('addresses', () => {
   expect(parseRoute('tu-vung-1-nothing')).toEqual({ name: 'home' });
   expect(parseRoute('nghe-chep-4')).toEqual({ name: 'home' });
   expect(parseRoute(paths.collections)).toEqual({ name: 'collections' });
+  expect(parseRoute(paths.settings)).toEqual({ name: 'settings' });
   expect(parseRoute(paths.collection('mabc123xyz'))).toEqual({ name: 'collection', id: 'mabc123xyz' });
   expect(parentOf(parseRoute('s4-u12')).path).toBe('level-4');
 });

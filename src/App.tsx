@@ -3,11 +3,12 @@ import { SaveLayer } from './components/collections/SaveDialog';
 import { SearchDialog } from './components/layout/SearchDialog';
 import { BottomNav, hasBottomNav } from './components/layout/BottomNav';
 import { Sidebar } from './components/layout/Sidebar';
-import { SyncDialog } from './components/layout/SyncDialog';
+import { SignInDialog } from './components/account/SignIn';
 import { TopBar } from './components/layout/TopBar';
 import { Loading } from './components/ui/Loading';
 import { LEVELS } from './data/curriculum';
 import { stageOf } from './data/topics';
+import { SettingsPage } from './pages/SettingsPage';
 import { CollectionPage } from './pages/CollectionPage';
 import { CollectionsPage } from './pages/CollectionsPage';
 import { DictationPage } from './pages/DictationPage';
@@ -18,9 +19,10 @@ import { LevelPage } from './pages/LevelPage';
 import { ReviewPage } from './pages/ReviewPage';
 import { UnitPage } from './pages/UnitPage';
 import { WordsPage } from './pages/WordsPage';
-import { parseRoute, type Route } from './routes';
+import { parseRoute, paths, type Route } from './routes';
 import { AudioService } from './services/audio';
 import { useCollections } from './services/collections';
+import { accountName, progressStore } from './services/progress';
 import { useColorMode } from './services/colorMode';
 import { useEnrollWords } from './services/reviews';
 import { useUnits } from './services/useUnits';
@@ -32,7 +34,7 @@ const currentPath = () => window.location.hash.slice(1);
 export function App() {
   const dark = useColorMode() === 'dark';
   const [path, setPath] = useState(currentPath);
-  const [showSync, setShowSync] = useState(false);
+  const [showSignIn, setShowSignIn] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
   const route = parseRoute(path);
   const colors = 'level' in route ? route.level : 'stage' in route ? stageOf(route.stage).theme : null;
@@ -68,28 +70,38 @@ export function App() {
     setPath(to);
     window.scrollTo({ top: 0 });
   };
+  const openAccount = () => (accountName(progressStore.get()) ? go(paths.settings) : setShowSignIn(true));
 
   return (
     <div
       className={`min-h-screen lg:pl-64 ${nav ? 'max-lg:[--nav:calc(4rem+env(safe-area-inset-bottom))]' : ''}`}
       style={colors ? accentOf(colors, dark) : undefined}
     >
-      <Sidebar route={route} onGo={go} onOpenSync={() => setShowSync(true)} />
-      <TopBar route={route} onGo={go} onOpenSearch={() => setShowSearch(true)} onOpenSync={() => setShowSync(true)} />
+      <Sidebar route={route} onGo={go} onOpenAccount={openAccount} />
+      <TopBar route={route} onGo={go} onOpenSearch={() => setShowSearch(true)} />
 
       <main className="mx-auto w-full max-w-6xl px-4 pb-[calc(5rem+var(--nav,0px))] pt-5 sm:px-8 sm:pt-8">
-        <Page key={path} route={route} onGo={go} onOpenSync={() => setShowSync(true)} />
+        <Page key={path} route={route} onGo={go} onOpenAccount={openAccount} />
       </main>
 
       {nav && <BottomNav route={route} onGo={go} />}
       {showSearch && <SearchDialog onClose={() => setShowSearch(false)} onGo={go} />}
       <SaveLayer />
-      {showSync && <SyncDialog onClose={() => setShowSync(false)} />}
+      {showSignIn && (
+        <SignInDialog
+          onClose={() => setShowSignIn(false)}
+          onDone={() => {
+            setShowSignIn(false);
+            // An account from before passwords is asked for one there
+            if (progressStore.get().session?.weak) go(paths.settings);
+          }}
+        />
+      )}
     </div>
   );
 }
 
-function Page({ route, onGo, onOpenSync }: { route: Route; onGo: (to: string) => void; onOpenSync: () => void }) {
+function Page({ route, onGo, onOpenAccount }: { route: Route; onGo: (to: string) => void; onOpenAccount: () => void }) {
   const collections = useCollections();
   switch (route.name) {
     case 'unit':
@@ -110,10 +122,12 @@ function Page({ route, onGo, onOpenSync }: { route: Route; onGo: (to: string) =>
       return <DictationPage {...route} onGo={onGo} />;
     case 'words':
       return <WordsPage {...route} onGo={onGo} />;
+    case 'settings':
+      return <SettingsPage onSignIn={onOpenAccount} />;
     case 'collections':
       return <CollectionsPage onGo={onGo} />;
     case 'home':
-      return <HomePage lastUnit={localStorage.getItem(LAST_UNIT)} onGo={onGo} onOpenSync={onOpenSync} />;
+      return <HomePage lastUnit={localStorage.getItem(LAST_UNIT)} onGo={onGo} onOpenAccount={onOpenAccount} />;
   }
 }
 

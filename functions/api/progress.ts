@@ -1,17 +1,14 @@
 /**
  * Cloudflare Pages Function: /api/progress
- *
- *  - GET  /api/progress → health check (is D1 bound?)
- *  - POST /api/progress → { token, data? } after Google sign-in, or { username, pin, data? }
- *        A new username creates the account. Merges the client's local progress with the
- *        cloud copy (never loses data) and returns the merged state.
- * How the token and the PIN are checked: ../_lib/auth.ts
+ *  - GET  → health check (is D1 bound?)
+ *  - POST { token, data? } → merges the device's progress with the cloud copy (never loses data)
+ *         and returns the merged state. The token comes from /api/auth.
  */
 
 import { cleanCollections, mergeCollections } from '../../src/shared/collections';
 import { RESULT_ID } from '../../src/shared/ids';
 import { cleanReviews, mergeReviews } from '../../src/shared/reviews';
-import { checkPin, getUser, json, sessionUser, type Env, type UserRow } from '../_lib/auth';
+import { getUser, json, sessionUser, type Env } from '../_lib/auth';
 
 interface UnitRow {
   unit_id: string;
@@ -69,7 +66,7 @@ export const onRequestGet: PagesFunction<Env> = async ({ env }) => {
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (!env.DB) return json({ error: 'Cơ sở dữ liệu chưa được cấu hình (thiếu binding DB).' }, 503);
 
-  let body: { token?: unknown; username?: unknown; pin?: unknown; data?: ClientData };
+  let body: { token?: unknown; data?: ClientData };
   try {
     body = await request.json();
   } catch {
@@ -77,20 +74,12 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   }
   const data: ClientData = body.data || {};
 
-  let username: string;
-  let existing: UserRow | null;
-  let pinHash = '';
-  if (body.token !== undefined) {
-    const name = await sessionUser(env.DB, body.token);
-    existing = name ? await getUser(env.DB, name) : null;
-    // signedOut: the device drops the session and asks to sign in again; its progress stays
-    if (!name || !existing) return json({ error: 'Phiên đăng nhập đã hết. Đăng nhập lại để đồng bộ.', signedOut: true }, 401);
-    username = name;
-  } else {
-    const pin = await checkPin(env.DB, body.username, body.pin);
-    if (pin.error) return pin.error;
-    ({ username, existing, pinHash } = pin);
-  }
+  // A page opened before passwords existed still sends a PIN: it must reload, and must not forget that PIN
+  if (body.token === undefined) return json({ error: 'Tải lại trang để tiếp tục đồng bộ.' }, 401);
+  const username = await sessionUser(env.DB, body.token);
+  const existing = username ? await getUser(env.DB, username) : null;
+  // signedOut: the device drops the session and asks to sign in again; its progress stays
+  if (!username || !existing) return json({ error: 'Phiên đăng nhập đã hết. Đăng nhập lại để đồng bộ.', signedOut: true }, 401);
 
   // ---- Merge user-level stats ----
   const localDate = data.last_active_date && DATE_RE.test(data.last_active_date) ? data.last_active_date : null;
@@ -100,45 +89,24 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   let lastActive = localDate;
   let activity = cleanDates(data.activity);
 
-  if (existing) {
-    const srvDate = existing.last_active_date;
-    if (!localDate || (srvDate && srvDate > localDate)) {
-      streak = existing.streak;
-      lastActive = srvDate;
-    } else if (srvDate === localDate) {
-      streak = Math.max(existing.streak, localStreak);
-    }
-    let srvActivity: string[] = [];
-    try {
-      srvActivity = cleanDates(JSON.parse(existing.activity || '[]'));
-    } catch {
-      /* ignore */
-    }
-    activity = [...new Set([...srvActivity, ...activity])];
+  const srvDate = existing.last_active_date;
+  if (!localDate || (srvDate && srvDate > localDate)) {
+    streak = existing.streak;
+    lastActive = srvDate;
+  } else if (srvDate === localDate) {
+    streak = Math.max(existing.streak, localStreak);
   }
+  activity = [...new Set([...cleanDates(parseStored(existing.activity)), ...activity])];
   activity = activity.sort().slice(-4000); // full multi-year history (~10 years)
   // The merged history can join days studied on different devices into one longer streak
   streak = Math.max(streak, streakEndingAt(activity, lastActive));
 
-  const stmts: D1PreparedStatement[] = [];
-  if (existing) {
-    stmts.push(
-      env.DB.prepare(
-        `UPDATE users SET streak = ?, last_active_date = ?, activity = ?, updated_at = datetime('now')
-         WHERE username = ?`,
-      ).bind(streak, lastActive, JSON.stringify(activity), username),
-    );
-  } else {
-    stmts.push(
-      env.DB.prepare(`INSERT INTO users (username, pin, streak, last_active_date, activity) VALUES (?, ?, ?, ?, ?)`).bind(
-        username,
-        pinHash,
-        streak,
-        lastActive,
-        JSON.stringify(activity),
-      ),
-    );
-  }
+  const stmts: D1PreparedStatement[] = [
+    env.DB.prepare(
+      `UPDATE users SET streak = ?, last_active_date = ?, activity = ?, updated_at = datetime('now')
+       WHERE username = ?`,
+    ).bind(streak, lastActive, JSON.stringify(activity), username),
+  ];
 
   // ---- Merge unit progress (completed = OR, best_score = MAX) ----
   const units = Array.isArray(data.units) ? data.units.slice(0, 500) : [];
@@ -185,7 +153,6 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
 
     return json({
       ok: true,
-      created: !existing,
       user: { username, streak, last_active_date: lastActive, activity },
       units: (results || []).map((r) => ({
         unit_id: r.unit_id,
@@ -198,8 +165,6 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     });
   } catch (e) {
     if (e instanceof TooLarge) return json({ error: 'Dữ liệu quá lớn để đồng bộ. Hãy xóa bớt bộ sưu tập.' }, 413);
-    // Two devices creating the same account at once: the second one simply tries again
-    if (!existing && /UNIQUE/i.test((e as Error).message)) return json({ error: 'Đang tạo tài khoản, thử lại sau giây lát.' }, 409);
     console.error('progress sync', e);
     return json({ error: 'Lỗi máy chủ, dữ liệu vẫn an toàn trên máy. Thử lại sau.' }, 500);
   }

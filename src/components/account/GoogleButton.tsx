@@ -46,8 +46,8 @@ function loadGsi(): Promise<Gsi | null> {
 /** Forget the automatic choice of account after signing out */
 export const forgetGoogleChoice = () => window.google?.accounts.id.disableAutoSelect();
 
-/** Google's own sign-in button; renders nothing while Google sign-in is not set up (then `onOff` is called) */
-export function GoogleButton({ onCredential, onOff }: { onCredential: (credential: string) => void; onOff?: () => void }) {
+/** Google's own sign-in button; renders nothing while Google sign-in is not set up */
+export function GoogleButton({ onCredential }: { onCredential: (credential: string) => void }) {
   const box = useRef<HTMLDivElement>(null);
   const dark = useColorMode() === 'dark';
   const [state, setState] = useState<'loading' | 'shown' | 'off' | 'failed'>('loading');
@@ -81,10 +81,6 @@ export function GoogleButton({ onCredential, onOff }: { onCredential: (credentia
       alive = false;
     };
   }, [dark]);
-
-  useEffect(() => {
-    if (state === 'off' || state === 'failed') onOff?.();
-  }, [state, onOff]);
 
   if (state === 'off') return null;
   // Google's frame is a light page: in a dark colour scheme the browser would paint white behind it

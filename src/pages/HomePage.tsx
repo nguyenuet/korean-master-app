@@ -7,7 +7,7 @@ import { useProgress } from '../services/progress';
 import { dueKeys } from '../services/reviews';
 import { themeOf } from '../theme';
 
-export function HomePage({ lastUnit, onGo, onOpenSync }: { lastUnit: string | null; onGo: (to: string) => void; onOpenSync: () => void }) {
+export function HomePage({ lastUnit, onGo, onOpenAccount }: { lastUnit: string | null; onGo: (to: string) => void; onOpenAccount: () => void }) {
   const { progress } = useProgress();
   const done = (id: string) => !!progress.units[id]?.completed;
 
@@ -94,7 +94,7 @@ export function HomePage({ lastUnit, onGo, onOpenSync }: { lastUnit: string | nu
       {!progress.username && (
         <p className="text-center text-sm text-ink-mute">
           Tiến độ đang lưu trên máy này.{' '}
-          <button onClick={onOpenSync} className="font-semibold text-ink underline underline-offset-4">
+          <button onClick={onOpenAccount} className="font-semibold text-ink underline underline-offset-4">
             Đồng bộ sang máy khác
           </button>
         </p>

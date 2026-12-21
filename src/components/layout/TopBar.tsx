@@ -1,20 +1,10 @@
-import { ChevronLeft, Cloud, Flame, Moon, Search, Sun } from 'lucide-react';
+import { ChevronLeft, Settings, Flame, Moon, Search, Sun } from 'lucide-react';
 import { parentOf, paths, type Route } from '../../routes';
 import { toggleColorMode, useColorMode } from '../../services/colorMode';
 import { useProgress } from '../../services/progress';
 import { Logo } from './Logo';
 
-export function TopBar({
-  route,
-  onGo,
-  onOpenSearch,
-  onOpenSync,
-}: {
-  route: Route;
-  onGo: (to: string) => void;
-  onOpenSearch: () => void;
-  onOpenSync: () => void;
-}) {
+export function TopBar({ route, onGo, onOpenSearch }: { route: Route; onGo: (to: string) => void; onOpenSearch: () => void }) {
   const { progress } = useProgress();
   const dark = useColorMode() === 'dark';
   const parent = parentOf(route);
@@ -68,8 +58,8 @@ export function TopBar({
           >
             {dark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </button>
-          <button onClick={onOpenSync} className="icon-btn w-10 sm:w-11 lg:hidden" aria-label="Đồng bộ tiến độ">
-            <Cloud className={`h-5 w-5 ${progress.username ? 'text-good' : ''}`} />
+          <button onClick={() => onGo(paths.settings)} className="icon-btn w-10 sm:w-11" aria-label="Cài đặt" title="Cài đặt">
+            <Settings className="h-5 w-5" />
           </button>
         </div>
       </div>

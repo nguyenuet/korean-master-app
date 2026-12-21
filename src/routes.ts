@@ -10,6 +10,7 @@ export type Route =
   | { name: 'review' }
   | { name: 'hangul' }
   | { name: 'dictation' | 'words'; stage: number; topic?: string; number?: number }
+  | { name: 'settings' }
   | { name: 'collections' }
   | { name: 'collection'; id: string };
 
@@ -27,6 +28,7 @@ export const paths = {
   hangul: 'hangul',
   dictation: topicPath('nghe-chep'),
   words: topicPath('tu-vung'),
+  settings: 'cai-dat',
   collections: 'bo-suu-tap',
   collection: (id: string) => `bo-${id}`,
 };
@@ -37,6 +39,7 @@ export function parseRoute(path: string): Route {
   if (unit) return { name: 'unit', level: unit.level, id: unit.id };
   if (path === paths.review) return { name: 'review' };
   if (path === paths.hangul) return { name: 'hangul' };
+  if (path === paths.settings) return { name: 'settings' };
   if (path === paths.collections) return { name: 'collections' };
   const [, section, stage, topic, number] = path.match(/^(nghe-chep|tu-vung)-(\d)(?:-([a-z]+)(?:-(\d{1,3}))?)?$/) ?? [];
   if (section && stageOf(+stage) && (!topic || isTopic(topic))) {

@@ -60,6 +60,10 @@
   .btn-quiet {
     @apply btn border border-line bg-surface text-ink hover:border-ink/25 hover:bg-canvas;
   }
+  /* Edge adds an eye of its own next to ours */
+  .field::-ms-reveal {
+    display: none;
+  }
   .field {
     @apply h-12 rounded-2xl border border-line bg-canvas px-4 text-base outline-none transition-colors focus:border-accent;
   }
