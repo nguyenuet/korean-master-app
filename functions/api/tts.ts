@@ -67,6 +67,8 @@ async function googleTts(text: string, rate: number) {
 }
 
 export const onRequestGet: PagesFunction<Env> = async ({ request, env, waitUntil }) => {
+  // Other sites may not use this as a free speech service (browsers tell where a request comes from)
+  if (request.headers.get('Sec-Fetch-Site') === 'cross-site') return json({ error: 'Forbidden' }, 403);
   const reqUrl = new URL(request.url);
   const { AZURE_SPEECH_KEY: key, AZURE_SPEECH_REGION: region } = env;
   const preferred = key && region ? 'azure' : 'google';

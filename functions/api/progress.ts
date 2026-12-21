@@ -7,9 +7,11 @@
  *        Creates the account if it does not exist, otherwise verifies the PIN,
  *        merges the client's local progress with the cloud copy (never loses data)
  *        and returns the merged state.
+ * A PIN has only 10,000 values, so wrong PINs lock the account for a while (see `lockFor`).
  */
 
 import { cleanCollections, mergeCollections } from '../../src/shared/collections';
+import { RESULT_ID } from '../../src/shared/ids';
 import { cleanReviews, mergeReviews } from '../../src/shared/reviews';
 
 interface Env {
@@ -50,6 +52,20 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const MAX_DOC = 600_000;
 class TooLarge extends Error {}
 
+/** Every 5th wrong PIN in a row locks the account: 15 minutes, then twice as long each time, at most a day */
+const LOCK_EVERY = 5;
+const lockFor = (fails: number) => (fails % LOCK_EVERY ? 0 : Math.min(86_400_000, 15 * 60_000 * 2 ** (fails / LOCK_EVERY - 1)));
+const minutesLeft = (until: number) => Math.ceil((until - Date.now()) / 60_000);
+
+/** A stored document that no longer parses is treated as empty rather than blocking every sync */
+function parseStored(text: string | undefined): unknown {
+  try {
+    return text ? JSON.parse(text) : null;
+  } catch {
+    return null;
+  }
+}
+
 async function sha256(s: string) {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
   return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('');
@@ -71,10 +87,11 @@ function streakEndingAt(activity: string[], last: string | null): number {
 export const onRequestGet: PagesFunction<Env> = async ({ env }) => {
   if (!env.DB) return json({ ok: false, error: 'D1 binding "DB" not configured' }, 503);
   try {
-    const r = await env.DB.prepare('SELECT COUNT(*) AS n FROM users').first<{ n: number }>();
-    return json({ ok: true, users: r?.n ?? 0 });
+    await env.DB.prepare('SELECT 1 FROM users LIMIT 1').first();
+    return json({ ok: true });
   } catch (e) {
-    return json({ ok: false, error: (e as Error).message }, 500);
+    console.error('health check', e);
+    return json({ ok: false }, 500);
   }
 };
 
@@ -96,10 +113,26 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const pinHash = await sha256(`korean-master:${username}:${pin}`);
   const data: ClientData = body.data || {};
 
-  const existing = await env.DB.prepare('SELECT * FROM users WHERE username = ?').bind(username).first<UserRow>();
+  const [existing, failed] = await Promise.all([
+    env.DB.prepare('SELECT * FROM users WHERE username = ?').bind(username).first<UserRow>(),
+    env.DB.prepare('SELECT fails, locked_until FROM login_failures WHERE username = ?')
+      .bind(username)
+      .first<{ fails: number; locked_until: number }>(),
+  ]);
+
+  const locked = (until: number) => json({ error: `Nhập sai mã PIN nhiều lần. Thử lại sau ${minutesLeft(until)} phút.` }, 429);
+  if (failed && failed.locked_until > Date.now()) return locked(failed.locked_until);
 
   if (existing && existing.pin !== pinHash) {
-    return json({ error: 'Sai mã PIN cho tên học viên này.' }, 401);
+    const fails = (failed?.fails ?? 0) + 1;
+    const until = lockFor(fails) ? Date.now() + lockFor(fails) : 0;
+    await env.DB.prepare(
+      `INSERT INTO login_failures (username, fails, locked_until) VALUES (?, ?, ?)
+       ON CONFLICT(username) DO UPDATE SET fails = excluded.fails, locked_until = excluded.locked_until`,
+    )
+      .bind(username, fails, until)
+      .run();
+    return until ? locked(until) : json({ error: 'Sai mã PIN cho tên học viên này.' }, 401);
   }
 
   // ---- Merge user-level stats ----
@@ -131,6 +164,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   streak = Math.max(streak, streakEndingAt(activity, lastActive));
 
   const stmts: D1PreparedStatement[] = [];
+  if (failed) stmts.push(env.DB.prepare('DELETE FROM login_failures WHERE username = ?').bind(username));
   if (existing) {
     stmts.push(
       env.DB.prepare(
@@ -153,7 +187,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   // ---- Merge unit progress (completed = OR, best_score = MAX) ----
   const units = Array.isArray(data.units) ? data.units.slice(0, 500) : [];
   for (const u of units) {
-    if (!u || typeof u.unit_id !== 'string' || u.unit_id.length > 40) continue;
+    if (!u || typeof u.unit_id !== 'string' || !RESULT_ID.test(u.unit_id)) continue;
     const completed = u.completed ? 1 : 0;
     const score = Math.min(100, Math.max(0, Math.round(Number(u.best_score) || 0)));
     stmts.push(
@@ -171,7 +205,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     // ---- Merge the JSON documents: collections and spaced review (the latest change of each item wins) ----
     const saveDoc = async <T>(table: 'collections' | 'reviews', clean: (input: unknown) => T, merge: (a: T, b: T) => T, sent: unknown) => {
       const row = await env.DB.prepare(`SELECT data FROM ${table} WHERE username = ?`).bind(username).first<{ data: string }>();
-      const stored = clean(row ? JSON.parse(row.data) : null);
+      const stored = clean(parseStored(row?.data));
       const merged = merge(stored, clean(sent));
       const text = JSON.stringify(merged);
       if (text.length > MAX_DOC) throw new TooLarge();
@@ -208,6 +242,9 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     });
   } catch (e) {
     if (e instanceof TooLarge) return json({ error: 'Dữ liệu quá lớn để đồng bộ. Hãy xóa bớt bộ sưu tập.' }, 413);
-    return json({ error: 'Lỗi cơ sở dữ liệu: ' + (e as Error).message }, 500);
+    // Two devices creating the same account at once: the second one simply tries again
+    if (!existing && /UNIQUE/i.test((e as Error).message)) return json({ error: 'Đang tạo tài khoản, thử lại sau giây lát.' }, 409);
+    console.error('progress sync', e);
+    return json({ error: 'Lỗi máy chủ, dữ liệu vẫn an toàn trên máy. Thử lại sau.' }, 500);
   }
 };

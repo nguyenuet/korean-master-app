@@ -118,6 +118,9 @@ Không đổi mã bài tập (`s1u3-e5`) và chữ Hàn của từ vựng nếu 
 - Lưu ngay trong `localStorage` (các khóa bắt đầu bằng `km_`). Có tài khoản thì gửi lên `/api/progress` sau 1,5 giây.
 - Máy chủ **gộp** chứ không ghi đè: giữ điểm cao nhất, hợp các ngày học; với bộ sưu tập thì thay đổi sau cùng của từng mục thắng và bộ đã xóa thì không sống lại (`src/shared/collections.ts`).
 - Lịch ôn từ lưu theo từng từ (`src/shared/reviews.ts`), câu trả lời sau cùng thắng khi gộp. Từ mới trả lời lần đầu thì ghi kèm ngày đó, nên số từ mới trong ngày đếm chung cho mọi máy.
+- Máy chủ chỉ nhận kết quả có mã đúng dạng `RESULT_ID` (`src/shared/ids.ts`). Thêm loại bài mới có kết quả riêng thì sửa mẫu này, nếu không kết quả sẽ không lên máy chủ.
+- Nhập sai PIN 5 lần liên tiếp thì tài khoản bị khóa 15 phút, mỗi lần khóa sau gấp đôi, tối đa một ngày (bảng `login_failures`). Đúng PIN thì xóa đếm.
+- `/api/tts` từ chối yêu cầu đến từ trang web khác.
 - Thêm bảng mới vào `schema.sql` thì chạy `npm run db:init` **trước** khi deploy.
 - Kết quả kiểm tra cuối cấp lưu cùng chỗ với bài học, mã `s1-exam`.
 

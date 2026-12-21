@@ -74,7 +74,12 @@ function emit() {
 function setProgress(updater: (p: ProgressState) => ProgressState, autoSync = true) {
   const next = normalize(updater(store.progress));
   store = { ...store, progress: next };
-  localStorage.setItem(LS_KEY, JSON.stringify(next));
+  try {
+    localStorage.setItem(LS_KEY, JSON.stringify(next));
+  } catch {
+    // Storage full or blocked: keep going in memory, the account copy still syncs
+    setSync('error', 'Bộ nhớ trình duyệt đã đầy, tiến độ mới chưa lưu được trên máy.');
+  }
   emit();
   if (autoSync && next.username) scheduleSync();
 }

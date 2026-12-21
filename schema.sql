@@ -40,3 +40,10 @@ CREATE TABLE IF NOT EXISTS collections (
   updated_at TEXT NOT NULL DEFAULT (datetime('now')),
   FOREIGN KEY (username) REFERENCES users(username) ON DELETE CASCADE
 );
+
+-- Wrong PINs in a row; the account is locked until locked_until (ms since 1970) after every 5th
+CREATE TABLE IF NOT EXISTS login_failures (
+  username     TEXT PRIMARY KEY,
+  fails        INTEGER NOT NULL DEFAULT 0,
+  locked_until INTEGER NOT NULL DEFAULT 0
+);
