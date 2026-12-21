@@ -77,7 +77,7 @@ export function App() {
       className={`min-h-screen lg:pl-64 ${nav ? 'max-lg:[--nav:calc(4rem+env(safe-area-inset-bottom))]' : ''}`}
       style={colors ? accentOf(colors, dark) : undefined}
     >
-      <Sidebar route={route} onGo={go} onOpenAccount={openAccount} />
+      <Sidebar route={route} onGo={go} />
       <TopBar route={route} onGo={go} onOpenSearch={() => setShowSearch(true)} />
 
       <main className="mx-auto w-full max-w-6xl px-4 pb-[calc(5rem+var(--nav,0px))] pt-5 sm:px-8 sm:pt-8">

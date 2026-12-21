@@ -1,4 +1,4 @@
-import { BookA, Bookmark, Brain, Cloud, CloudOff, Headphones, House } from 'lucide-react';
+import { BookA, Bookmark, Brain, Headphones, House, Settings } from 'lucide-react';
 import { LEVELS } from '../../data/curriculum';
 import { paths, type Route } from '../../routes';
 import { accountName, useProgress } from '../../services/progress';
@@ -6,9 +6,9 @@ import { dueKeys } from '../../services/reviews';
 import { themeOf } from '../../theme';
 import { Logo } from './Logo';
 
-export function Sidebar({ route, onGo, onOpenAccount }: { route: Route; onGo: (to: string) => void; onOpenAccount: () => void }) {
+export function Sidebar({ route, onGo }: { route: Route; onGo: (to: string) => void }) {
   const store = useProgress();
-  const { progress, sync } = store;
+  const { progress } = store;
   const name = accountName(store);
   const home = route.name === 'home';
   const inCollections = route.name === 'collections' || route.name === 'collection';
@@ -84,15 +84,18 @@ export function Sidebar({ route, onGo, onOpenAccount }: { route: Route; onGo: (t
       </nav>
 
       <button
-        onClick={onOpenAccount}
-        className="flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 text-left transition-colors hover:border-ink/25"
+        onClick={() => onGo(paths.settings)}
+        aria-current={route.name === 'settings' ? 'page' : undefined}
+        className={`flex items-center gap-3 rounded-2xl border bg-surface p-3 text-left transition-colors hover:border-ink/25 ${
+          route.name === 'settings' ? 'border-ink/25' : 'border-line'
+        }`}
       >
         <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-ink/[0.06] text-ink-soft">
-          {progress.username ? <Cloud className={`h-5 w-5 ${sync.status === 'syncing' ? 'animate-pulse' : ''}`} /> : <CloudOff className="h-5 w-5" />}
+          <Settings className="h-5 w-5" />
         </span>
         <span className="min-w-0">
-          <span className="block truncate text-sm font-bold">{name ?? 'Đăng nhập'}</span>
-          <span className="block truncate text-[13px] text-ink-mute">{progress.username ? 'Tài khoản' : 'Học tiếp trên máy khác'}</span>
+          <span className="block truncate text-sm font-bold">Cài đặt</span>
+          <span className="block truncate text-[13px] text-ink-mute">{name ?? 'Chưa đăng nhập'}</span>
         </span>
       </button>
     </aside>

@@ -58,7 +58,7 @@ export function TopBar({ route, onGo, onOpenSearch }: { route: Route; onGo: (to:
           >
             {dark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </button>
-          <button onClick={() => onGo(paths.settings)} className="icon-btn w-10 sm:w-11" aria-label="Cài đặt" title="Cài đặt">
+          <button onClick={() => onGo(paths.settings)} className="icon-btn w-10 sm:w-11 lg:hidden" aria-label="Cài đặt" title="Cài đặt">
             <Settings className="h-5 w-5" />
           </button>
         </div>
