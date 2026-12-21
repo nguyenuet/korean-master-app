@@ -87,9 +87,13 @@ export function GoogleButton({ onCredential, onOff }: { onCredential: (credentia
   }, [state, onOff]);
 
   if (state === 'off') return null;
+  // Google's frame is a light page: in a dark colour scheme the browser would paint white behind it
   return (
     <div>
-      <div ref={box} className={`flex min-h-[44px] w-full justify-center ${state === 'loading' ? 'animate-pulse rounded-full bg-canvas' : ''}`} />
+      <div
+        ref={box}
+        className={`flex min-h-[44px] w-full justify-center [color-scheme:light] ${state === 'loading' ? 'animate-pulse rounded-full bg-canvas' : ''}`}
+      />
       {state === 'failed' && <p className="mt-2 text-center text-sm text-bad">Không tải được nút đăng nhập Google.</p>}
     </div>
   );
