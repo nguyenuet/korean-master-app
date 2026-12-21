@@ -128,6 +128,7 @@ function setSync(status: SyncStatus, message = '') {
 function scheduleSync() {
   if (syncTimer) clearTimeout(syncTimer);
   syncTimer = setTimeout(() => {
+    syncTimer = null;
     void syncNow();
   }, 1500);
 }
@@ -313,30 +314,56 @@ async function syncNow() {
   setSync('error', r.refused ? 'Mật khẩu đã đổi. Đăng nhập lại để đồng bộ.' : r.message);
 }
 
-async function callApi(token: string): Promise<Result> {
+let running: Promise<Result> | null = null;
+let again = false;
+
+/** One sync at a time; a change made meanwhile starts one more afterwards */
+function callApi(token: string): Promise<Result> {
+  if (running) {
+    again = true;
+    return running;
+  }
+  running = sendProgress(token).finally(() => {
+    running = null;
+    if (!again) return;
+    again = false;
+    void syncNow();
+  });
+  return running;
+}
+
+/** Browsers send at most 64 KB once the page is closing */
+const KEEPALIVE_MAX = 60_000;
+
+async function sendProgress(token: string): Promise<Result> {
   if (!navigator.onLine) {
     setSync('offline', 'Đang ngoại tuyến – dữ liệu vẫn được lưu trên máy.');
     return { ok: false, message: 'Bạn đang ngoại tuyến.' };
   }
   setSync('syncing', 'Đang đồng bộ…');
   const p = store.progress;
+  // Signed out or into another account while this was under way: the answer is about somebody else
+  const stale = () => store.session?.token !== token;
+  const text = JSON.stringify({
+    token,
+    data: {
+      streak: p.streak,
+      last_active_date: p.last_active_date,
+      activity: p.activity,
+      units: Object.values(p.units),
+      collections: p.collections,
+      reviews: p.reviews,
+    },
+  });
   try {
     const res = await fetch('/api/progress', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        token,
-        data: {
-          streak: p.streak,
-          last_active_date: p.last_active_date,
-          activity: p.activity,
-          units: Object.values(p.units),
-          collections: p.collections,
-          reviews: p.reviews,
-        },
-      }),
+      body: text,
+      keepalive: new Blob([text]).size < KEEPALIVE_MAX,
     });
     const body = await res.json().catch(() => ({}));
+    if (stale()) return { ok: false, message: '' };
     if (!res.ok) {
       const msg = body.error || `Lỗi máy chủ (${res.status})`;
       if (body.signedOut) signOutHere();
@@ -370,15 +397,29 @@ async function callApi(token: string): Promise<Result> {
     setSync('ok', 'Đã đồng bộ');
     return { ok: true, message: 'OK' };
   } catch {
+    if (stale()) return { ok: false, message: '' };
     setSync('error', 'Không kết nối được máy chủ – dữ liệu vẫn an toàn trên máy.');
     return { ok: false, message: 'Không kết nối được máy chủ.' };
   }
 }
 
-// Sync once at startup & whenever we come back online
+/** Coming back to a page left open this long fetches what other devices did meanwhile */
+const STALE_MS = 20_000;
+
 if (typeof window !== 'undefined') {
   window.addEventListener('online', () => void syncNow());
   setTimeout(() => void syncNow(), 800);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      const last = store.progress.lastSyncedAt;
+      if (!last || store.sync.status !== 'ok' || Date.now() - Date.parse(last) > STALE_MS) void syncNow();
+    } else if (syncTimer) {
+      // Leaving, perhaps for good: send the latest change now instead of in a moment
+      clearTimeout(syncTimer);
+      syncTimer = null;
+      void syncNow();
+    }
+  });
 }
 
 export function useProgress() {

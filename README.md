@@ -120,6 +120,8 @@ Không đổi mã bài tập (`s1u3-e5`) và chữ Hàn của từ vựng nếu 
 ## Dữ liệu người học
 
 - Lưu ngay trong `localStorage` (các khóa bắt đầu bằng `km_`). Có tài khoản thì gửi lên `/api/progress` sau 1,5 giây.
+- Đồng bộ chạy khi mở app, 1,5 giây sau mỗi thay đổi, khi có mạng lại, khi quay lại tab để lâu hơn 20 giây, và ngay lúc rời trang nếu còn thay đổi chưa gửi.
+- Hai máy ghi cùng lúc: mỗi lệnh ghi của máy chủ phải khớp với bản nó vừa đọc, không khớp thì đọc và gộp lại từ đầu (`mergeOnce` trong `functions/api/progress.ts`).
 - Máy chủ **gộp** chứ không ghi đè: giữ điểm cao nhất, hợp các ngày học; với bộ sưu tập thì thay đổi sau cùng của từng mục thắng và bộ đã xóa thì không sống lại (`src/shared/collections.ts`).
 - Lịch ôn từ lưu theo từng từ (`src/shared/reviews.ts`), câu trả lời sau cùng thắng khi gộp. Từ mới trả lời lần đầu thì ghi kèm ngày đó, nên số từ mới trong ngày đếm chung cho mọi máy.
 - Máy chủ chỉ nhận kết quả có mã đúng dạng `RESULT_ID` (`src/shared/ids.ts`). Thêm loại bài mới có kết quả riêng thì sửa mẫu này, nếu không kết quả sẽ không lên máy chủ.
