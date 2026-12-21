@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { SaveLayer } from './components/collections/SaveDialog';
 import { SearchDialog } from './components/layout/SearchDialog';
+import { BottomNav, hasBottomNav } from './components/layout/BottomNav';
 import { Sidebar } from './components/layout/Sidebar';
 import { SyncDialog } from './components/layout/SyncDialog';
 import { TopBar } from './components/layout/TopBar';
@@ -58,6 +59,7 @@ export function App() {
     };
   }, []);
 
+  const nav = hasBottomNav(route);
   const go = (to: string) => {
     AudioService.stop();
     setShowSearch(false);
@@ -68,14 +70,18 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen lg:pl-64" style={colors ? accentOf(colors, dark) : undefined}>
+    <div
+      className={`min-h-screen lg:pl-64 ${nav ? 'max-lg:[--nav:calc(4rem+env(safe-area-inset-bottom))]' : ''}`}
+      style={colors ? accentOf(colors, dark) : undefined}
+    >
       <Sidebar route={route} onGo={go} onOpenSync={() => setShowSync(true)} />
       <TopBar route={route} onGo={go} onOpenSearch={() => setShowSearch(true)} onOpenSync={() => setShowSync(true)} />
 
-      <main className="mx-auto w-full max-w-6xl px-4 pb-20 pt-5 sm:px-8 sm:pt-8">
+      <main className="mx-auto w-full max-w-6xl px-4 pb-[calc(5rem+var(--nav,0px))] pt-5 sm:px-8 sm:pt-8">
         <Page key={path} route={route} onGo={go} onOpenSync={() => setShowSync(true)} />
       </main>
 
+      {nav && <BottomNav route={route} onGo={go} />}
       {showSearch && <SearchDialog onClose={() => setShowSearch(false)} onGo={go} />}
       <SaveLayer />
       {showSync && <SyncDialog onClose={() => setShowSync(false)} />}

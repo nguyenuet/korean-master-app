@@ -1,4 +1,4 @@
-import { Bookmark, ChevronLeft, Cloud, Flame, Moon, Search, Sun } from 'lucide-react';
+import { ChevronLeft, Cloud, Flame, Moon, Search, Sun } from 'lucide-react';
 import { parentOf, paths, type Route } from '../../routes';
 import { toggleColorMode, useColorMode } from '../../services/colorMode';
 import { useProgress } from '../../services/progress';
@@ -67,9 +67,6 @@ export function TopBar({
             title={dark ? 'Giao diện sáng' : 'Giao diện tối'}
           >
             {dark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
-          </button>
-          <button onClick={() => onGo(paths.collections)} className="icon-btn w-10 sm:w-11 lg:hidden" aria-label="Bộ sưu tập">
-            <Bookmark className="h-5 w-5" />
           </button>
           <button onClick={onOpenSync} className="icon-btn w-10 sm:w-11 lg:hidden" aria-label="Đồng bộ tiến độ">
             <Cloud className={`h-5 w-5 ${progress.username ? 'text-good' : ''}`} />

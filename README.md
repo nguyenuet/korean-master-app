@@ -64,7 +64,7 @@ src/
     units/s1-u1.json      nội dung từng bài, chỉ tải khi mở bài
   pages/                mỗi trang một file
   components/
-    layout/               thanh bên, thanh đầu, tìm kiếm, đồng bộ
+    layout/               thanh bên (máy tính), thanh dưới (điện thoại), thanh đầu, tìm kiếm, đồng bộ
     lesson/               Từ vựng, Thẻ lật, Ngữ pháp, Hội thoại, Đóng vai
     practice/             làm bài và chấm, dùng chung cho bài học, kiểm tra, bộ sưu tập
     collections/          nút lưu và bảng chọn bộ

@@ -181,7 +181,7 @@ export function Practice({
         </div>
       )}
 
-      <div className="sticky bottom-0 mt-8 flex items-center justify-between gap-3 border-t border-line bg-surface py-3">
+      <div className="sticky bottom-[var(--nav,0px)] mt-8 flex items-center justify-between gap-3 border-t border-line bg-surface py-3">
         <button disabled={idx === 0} onClick={() => goTo(idx - 1)} className="btn-quiet">
           <ArrowLeft className="h-4 w-4" /> Câu trước
         </button>

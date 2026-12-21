@@ -37,27 +37,28 @@ export function HomePage({ lastUnit, onGo, onOpenSync }: { lastUnit: string | nu
         <Cover text={next.titleKo} level={next.level} cols={4} rows={3} className="order-1 h-44 w-full md:order-2 md:h-full md:min-h-[340px]" />
       </section>
 
-      <div className="grid gap-3 sm:auto-cols-fr sm:grid-flow-col">
-        {(due > 0 || !started) && (
+      <div className="grid gap-3 sm:grid-cols-3">
+        {due > 0 && (
           <button
-            onClick={() => onGo(due ? paths.review : paths.hangul)}
-            className="group flex w-full items-center gap-4 rounded-3xl bg-canvas p-5 text-left transition-colors hover:bg-ink/[0.06] sm:px-7"
+            onClick={() => onGo(paths.review)}
+            className="group flex w-full items-center gap-4 rounded-3xl bg-canvas p-5 text-left transition-colors hover:bg-ink/[0.06] sm:px-7 sm:col-span-3"
           >
-            {due ? <Brain className="h-7 w-7 shrink-0" /> : <span className="font-ko text-2xl font-extrabold">가</span>}
-            <span className="flex-1 text-lg font-bold sm:text-xl">{due ? `Ôn ${due} từ hôm nay` : 'Bảng chữ Hangul'}</span>
+            <Brain className="h-7 w-7 shrink-0" />
+            <span className="flex-1 text-lg font-bold sm:text-xl">Ôn {due} từ hôm nay</span>
             <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute transition-transform group-hover:translate-x-1" />
           </button>
         )}
         {[
-          { to: paths.dictation(), name: 'Nghe chép', Icon: Headphones },
-          { to: paths.words(), name: 'Từ vựng', Icon: BookA },
-        ].map(({ to, name, Icon }) => (
+          { to: paths.dictation(), name: 'Nghe chép', icon: <Headphones className="h-7 w-7 shrink-0" /> },
+          { to: paths.words(), name: 'Từ vựng', icon: <BookA className="h-7 w-7 shrink-0" /> },
+          { to: paths.hangul, name: 'Bảng chữ', icon: <span className="w-7 shrink-0 text-center font-ko text-2xl font-extrabold">가</span> },
+        ].map(({ to, name, icon }) => (
           <button
             key={to}
             onClick={() => onGo(to)}
             className="group flex w-full items-center gap-4 rounded-3xl bg-canvas p-5 text-left transition-colors hover:bg-ink/[0.06] sm:px-7"
           >
-            <Icon className="h-7 w-7 shrink-0" />
+            {icon}
             <span className="flex-1 text-lg font-bold sm:text-xl">{name}</span>
             <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute transition-transform group-hover:translate-x-1" />
           </button>
