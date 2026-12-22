@@ -52,7 +52,7 @@ export function RolePlay({ dialogue, unitId, role, onSwitch }: { dialogue: Dialo
         })}
       </ol>
 
-      <div className="sticky bottom-0 mt-6 flex justify-center gap-2.5 bg-surface py-3">
+      <div className="sticky bottom-[var(--nav,0px)] mt-6 flex justify-center gap-2.5 bg-surface pb-[calc(0.75rem+var(--safe,0px))] pt-3">
         {done ? (
           <>
             <button onClick={() => go(0)} className="btn-quiet min-h-[52px] px-6 text-base">

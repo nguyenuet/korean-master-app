@@ -21,7 +21,7 @@ export function GrammarTab({ grammar, unitId }: { grammar: GrammarPoint[]; unitI
       </nav>
 
       {grammar.map((g, gi) => (
-        <article key={gi} id={anchor(gi)} className={gi ? 'mt-12 border-t border-line pt-12' : 'mt-10'}>
+        <article key={gi} id={anchor(gi)} className={`scroll-mt-36 ${gi ? 'mt-12 border-t border-line pt-12' : 'mt-10'}`}>
           <h2 className="font-ko text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">{g.pattern}</h2>
           <p className="mt-2 text-lg font-semibold text-accent-text">{g.meaning}</p>
           <p className="mt-4 max-w-[68ch] whitespace-pre-line text-base leading-[1.75] text-ink-soft">{g.explanation}</p>

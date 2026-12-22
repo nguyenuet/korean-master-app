@@ -86,9 +86,7 @@ export function SearchDialog({ onClose, onGo }: { onClose: () => void; onGo: (to
             ))}
           </ul>
         ) : (
-          <p className="px-5 py-10 text-center text-sm text-ink-mute">
-            {q.trim() ? 'Không có bài nào khớp. Thử từ ngắn hơn nhé.' : 'Gõ không dấu cũng được.'}
-          </p>
+          q.trim() && <p className="px-5 py-10 text-center text-sm text-ink-mute">Không có bài nào khớp. Thử từ ngắn hơn nhé.</p>
         )}
       </div>
     </div>

@@ -67,9 +67,11 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
             <h2 className="text-xl font-extrabold tracking-tight sm:text-2xl">
               {streak > 0 ? `${streak} ngày liên tiếp` : 'Bắt đầu chuỗi ngày học'}
             </h2>
-            <p className="text-sm text-ink-mute">
-              {best > 0 ? `Dài nhất ${best} ngày. Năm ${year} đã học ${daysInYearActive} ngày.` : 'Nộp một bài luyện tập là tính một ngày.'}
-            </p>
+            {best > 0 && (
+              <p className="text-sm text-ink-mute">
+                Dài nhất {best} ngày. Năm {year} đã học {daysInYearActive} ngày.
+              </p>
+            )}
           </div>
         </div>
 

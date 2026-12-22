@@ -16,7 +16,7 @@ export function Dialog({ title, note, onClose, children }: { title: string; note
         role="dialog"
         aria-modal="true"
         aria-labelledby={id}
-        className="flex max-h-[85vh] w-full max-w-md animate-pop flex-col overflow-hidden rounded-t-[28px] bg-raised shadow-pop sm:rounded-[28px]"
+        className="flex max-h-[85vh] w-full max-w-md animate-pop flex-col overflow-hidden rounded-t-[28px] bg-raised pb-[env(safe-area-inset-bottom)] shadow-pop sm:rounded-[28px] sm:pb-0"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3 px-6 pb-3 pt-6">

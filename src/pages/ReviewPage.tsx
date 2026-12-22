@@ -98,6 +98,8 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.ctrlKey || e.metaKey || e.altKey || (e.target as HTMLElement).closest('input, [role=dialog]')) return;
+      // A card thrown away is still answering
+      if (document.querySelector('[data-leaving]')) return;
       if (e.key === 'Backspace') undo();
       else if (!current || (e.target as HTMLElement).closest('[data-undo]')) return;
       else if (e.key === ' ' || e.key === 'Enter') {

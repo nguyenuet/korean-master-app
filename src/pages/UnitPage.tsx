@@ -11,9 +11,29 @@ import { paths } from '../routes';
 import { AudioService } from '../services/audio';
 import { vocabKey } from '../services/collections';
 import { progressStore, useProgress } from '../services/progress';
+import type { Answer } from '../lib/grading';
 import type { Unit } from '../types';
 
 type Tab = 'vocab' | 'grammar' | 'dialogue' | 'practice';
+
+/** Answers given so far survive a look at another tab or a reload */
+const draftKey = (id: string) => `km_practice_${id}`;
+function readDraft(id: string): Record<number, Answer> {
+  try {
+    const draft = JSON.parse(sessionStorage.getItem(draftKey(id)) ?? '{}');
+    return draft && typeof draft === 'object' && !Array.isArray(draft) ? draft : {};
+  } catch {
+    return {};
+  }
+}
+function saveDraft(id: string, answers: Record<number, Answer>) {
+  try {
+    if (Object.keys(answers).length) sessionStorage.setItem(draftKey(id), JSON.stringify(answers));
+    else sessionStorage.removeItem(draftKey(id));
+  } catch {
+    /* storage blocked: the answers last until the tab changes */
+  }
+}
 
 const TABS: { id: Tab; label: string; icon: typeof BookOpen }[] = [
   { id: 'vocab', label: 'Từ vựng', icon: Languages },
@@ -85,7 +105,12 @@ export function UnitPage({ unit, onGo }: { unit: Unit; onGo: (to: string) => voi
         {tab === 'practice' && (
           <Practice
             exercises={unit.exercises}
-            onSubmit={(score, passed) => progressStore.completeUnit(unit.id, score, passed)}
+            initialAnswers={readDraft(unit.id)}
+            onAnswers={(answers) => saveDraft(unit.id, answers)}
+            onSubmit={(score, passed) => {
+              saveDraft(unit.id, {});
+              progressStore.completeUnit(unit.id, score, passed);
+            }}
             texts={{ pass: 'Hoàn thành bài học', fail: 'Chưa đạt, làm lại nhé', need: 'Đúng từ 6 câu là hoàn thành bài.' }}
             back={{ label: 'Về lộ trình', run: () => onGo(paths.level(unit.level)) }}
             next={

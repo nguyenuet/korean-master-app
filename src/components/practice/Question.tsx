@@ -83,9 +83,7 @@ export function Question({
           </div>
 
           <div className="flex min-h-[60px] flex-wrap items-center gap-2 border-b-2 border-ink/15 pb-3">
-            {order.length === 0 && (
-              <span className="text-sm text-ink-mute">{submitted ? 'Bạn chưa xếp câu này.' : 'Bấm các từ bên dưới theo thứ tự nghe được.'}</span>
-            )}
+            {order.length === 0 && <span className="text-sm text-ink-mute">{submitted && 'Bạn chưa xếp câu này.'}</span>}
             {order.map((sIdx, pos) => (
               <button
                 key={pos}

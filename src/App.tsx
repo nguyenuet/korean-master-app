@@ -74,7 +74,7 @@ export function App() {
 
   return (
     <div
-      className={`min-h-screen lg:pl-64 ${nav ? 'max-lg:[--nav:calc(4rem+env(safe-area-inset-bottom))]' : ''}`}
+      className={`min-h-screen lg:pl-64 ${nav ? 'max-lg:[--nav:calc(4rem+env(safe-area-inset-bottom))]' : '[--safe:env(safe-area-inset-bottom)]'}`}
       style={colors ? accentOf(colors, dark) : undefined}
     >
       <Sidebar route={route} onGo={go} />

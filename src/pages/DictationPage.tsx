@@ -158,7 +158,8 @@ function Exercise({ item, id, onNext, onList }: { item: Dictation; id: string; o
               onMouseDown={(e) => e.preventDefault()}
               onClick={() => {
                 setKeyboard((k) => !k);
-                focus(focused.current);
+                // After the field has switched keyboards, or the phone's own keyboard flashes up
+                setTimeout(() => focus(focused.current));
               }}
               aria-pressed={keyboard}
               aria-label="Bàn phím tiếng Hàn"

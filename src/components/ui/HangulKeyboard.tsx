@@ -21,7 +21,7 @@ export function HangulKeyboard({ onLetter, onErase, onSpace, onNext }: Props) {
       role="group"
       aria-label="Bàn phím tiếng Hàn"
       onMouseDown={(e) => e.preventDefault()}
-      className="fixed inset-x-0 bottom-0 z-20 touch-manipulation border-t border-line bg-canvas p-2 pb-3 lg:left-64"
+      className="fixed inset-x-0 bottom-0 z-20 touch-manipulation border-t border-line bg-canvas p-2 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:left-64"
     >
       <div className="mx-auto max-w-2xl space-y-1.5">
         {KEYS.map((row, r) => (

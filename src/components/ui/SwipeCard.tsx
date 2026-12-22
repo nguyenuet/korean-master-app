@@ -50,6 +50,7 @@ export function SwipeCard({
   const side: Side = x < 0 ? 'left' : 'right';
   return (
     <div
+      data-leaving={gone.current || undefined}
       onPointerDown={(e) => {
         if (gone.current || e.button !== 0) return;
         from.current = e.clientX;

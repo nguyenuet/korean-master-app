@@ -80,9 +80,6 @@ export function Flashcards({ words, within }: { words: SavedWord[]; within?: str
           <ArrowRight className="h-5 w-5" />
         </button>
       </div>
-      <p className="mt-4 hidden text-center text-sm text-ink-mute lg:block">
-        <kbd>←</kbd> <kbd>→</kbd> đổi thẻ, <kbd>↑</kbd> lật thẻ
-      </p>
     </div>
   );
 }
