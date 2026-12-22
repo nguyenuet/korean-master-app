@@ -20,7 +20,7 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
   const years = Array.from({ length: currentYear - firstYear + 1 }, (_, i) => currentYear - i);
   const [year, setYear] = useState(currentYear);
 
-  const { weeks, monthCols, daysInYearActive } = useMemo(() => {
+  const { weeks, monthCols } = useMemo(() => {
     const jan1 = new Date(year, 0, 1);
     const offset = (jan1.getDay() + 6) % 7; // Monday = 0
     const start = new Date(year, 0, 1 - offset);
@@ -29,22 +29,20 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
     const monthColsArr: { col: number; label: string }[] = [];
     let cursor = new Date(start);
     let col = 0;
-    let count = 0;
     while (cursor <= dec31) {
       const week: { date: string; inYear: boolean }[] = [];
       for (let r = 0; r < 7; r++) {
         const inYear = cursor.getFullYear() === year;
         const ds = dayOf(cursor);
         if (inYear && cursor.getDate() === 1) monthColsArr.push({ col, label: MONTHS[cursor.getMonth()] });
-        if (inYear && activeSet.has(ds)) count++;
         week.push({ date: ds, inYear });
         cursor = new Date(cursor.getFullYear(), cursor.getMonth(), cursor.getDate() + 1);
       }
       weeksArr.push(week);
       col++;
     }
-    return { weeks: weeksArr, monthCols: monthColsArr, daysInYearActive: count };
-  }, [year, activeSet]);
+    return { weeks: weeksArr, monthCols: monthColsArr };
+  }, [year]);
 
   const best = useMemo(() => longestStreak(activity), [activity]);
   const yearIdx = years.indexOf(year);
@@ -67,11 +65,7 @@ export function StreakCalendar({ activity, streak }: { activity: string[]; strea
             <h2 className="text-xl font-extrabold tracking-tight sm:text-2xl">
               {streak > 0 ? `${streak} ngày liên tiếp` : 'Bắt đầu chuỗi ngày học'}
             </h2>
-            {best > 0 && (
-              <p className="text-sm text-ink-mute">
-                Dài nhất {best} ngày. Năm {year} đã học {daysInYearActive} ngày.
-              </p>
-            )}
+            {best > 0 && <p className="text-sm text-ink-mute">Dài nhất {best} ngày</p>}
           </div>
         </div>
 

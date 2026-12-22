@@ -51,7 +51,6 @@ export function TopicGrid({ title, stage, lessons, onStage, onTopic }: Props) {
                     </span>
                     <span>
                       <span className="block text-balance text-[17px] font-bold leading-snug">{t.name}</span>
-                      <span className="mt-0.5 block text-[15px] tabular-nums text-ink-mute">{done ? `${done}/${all.length}` : all.length} bài</span>
                     </span>
                   </button>
                 </li>
