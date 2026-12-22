@@ -117,7 +117,17 @@ export interface ListenOrderExercise extends ExerciseBase {
   translation: string;
 }
 
-export type Exercise = FillBlankExercise | MatchExercise | ReadingExercise | ListenChoiceExercise | ListenOrderExercise;
+/** Writing: see the meaning, type the Korean word (made for word quizzes, not written in lesson files) */
+export interface WriteExercise extends ExerciseBase {
+  type: 'write';
+  prompt: string;
+  /** What is shown: the Vietnamese meaning */
+  question: string;
+  /** The Korean to type; spaces and punctuation do not count */
+  answer: string;
+}
+
+export type Exercise = FillBlankExercise | MatchExercise | ReadingExercise | ListenChoiceExercise | ListenOrderExercise | WriteExercise;
 
 /** Titles and place of a lesson, known without downloading it (data/curriculum.ts) */
 export interface UnitOutline {

@@ -5,16 +5,16 @@ Bản đang chạy: https://korean-master-app.pages.dev
 
 ## Tính năng
 
-- **Bài học** gồm 4 phần: Từ vựng (danh sách, che nghĩa, thẻ lật), Ngữ pháp, Hội thoại nam/nữ, Luyện tập (10 câu: điền từ, nối cặp, đọc hiểu, nghe chọn đáp án, nghe xếp câu). Chấm một lần khi nộp, đúng từ 60% là hoàn thành. Nộp rồi có thể làm lại riêng các câu sai (không tính điểm); mỗi lần làm lại, đáp án được xếp lại thứ tự. Đang làm mà sang tab khác hay tải lại trang thì câu đã chọn vẫn còn.
+- **Bài học** gồm 4 phần: Từ vựng (danh sách, che nghĩa, thẻ lật), Ngữ pháp, Hội thoại nam/nữ, Luyện tập (10 câu: điền từ, nối cặp, đọc hiểu, nghe chọn đáp án, nghe xếp câu). Chấm một lần khi nộp, đúng từ 80% (8/10 câu) là hoàn thành. Nộp rồi có thể làm lại riêng các câu sai (không tính điểm); mỗi lần làm lại, đáp án được xếp lại thứ tự. Đang làm mà sang tab khác hay tải lại trang thì câu đã chọn vẫn còn.
 - **Bảng chữ Hangul:** chữ cái có âm thanh, cách ghép âm tiết, phụ âm cuối và bài luyện đọc.
-- **Ôn từ:** từ của các bài đã nộp luyện tập tự vào lịch ôn. Nhớ thì lần sau cách xa hơn (1, 3, 7, 14, 30, 60, 120 ngày), quên thì lùi 2 bậc và mai ôn lại. Mỗi ngày đưa vào tối đa 20 từ mới, từ mới còn lại chờ sang các ngày sau. Từ đã thuộc được hỏi ngược từ tiếng Việt. Quẹt phải là nhớ, quẹt trái là chưa nhớ; có nút quay lại từ trước (hoàn tác cả lịch ôn).
+- **Ôn từ:** từ của các bài đã nộp luyện tập tự vào lịch ôn. Nhớ thì lần sau cách xa hơn (1, 3, 7, 14, 30, 60, 120 ngày), quên thì lùi 2 bậc và mai ôn lại. Mỗi ngày đưa vào tối đa 20 từ mới, từ mới còn lại chờ sang các ngày sau. Từ đã thuộc được hỏi ngược từ tiếng Việt, có ô để gõ tiếng Hàn: gõ đúng thì thẻ mở ra, Enter là nhớ; gõ sai thì tính là chưa nhớ. Quẹt phải là nhớ, quẹt trái là chưa nhớ; có nút quay lại từ trước (hoàn tác cả lịch ôn).
 - **Nghe chép:** chọn cấp (sơ, trung, cao), chọn chủ đề, nghe hội thoại rồi điền chỗ trống, chấm khi nộp, không tính dấu cách. Có bàn phím tiếng Hàn trên màn hình.
-- **Từ vựng theo chủ đề:** cùng ba cấp và 12 chủ đề với phần nghe chép, mỗi bài 10 từ có danh sách, thẻ lật và luyện tập. Nộp bài thì từ vào lịch ôn.
+- **Từ vựng theo chủ đề:** cùng ba cấp và 12 chủ đề với phần nghe chép, mỗi bài 10 từ có danh sách, thẻ lật và luyện tập (chọn nghĩa, nghe, chọn từ, gõ tiếng Hàn). Nộp bài thì từ vào lịch ôn. Ô gõ có bàn phím tiếng Hàn trên màn hình (`KoreanInput`), bật một lần là nhớ.
 - **Đóng vai hội thoại:** web đọc lời một người, người học nói lời người kia rồi mở tiếng Hàn ra so.
 - **Kiểm tra cuối cấp:** mỗi lần một đề 30 câu, bài nào trong cấp cũng có câu hỏi. Đúng trên 80% là đạt. Làm dở thì lần sau làm tiếp.
 - **Bộ sưu tập:** lưu từ và câu bài tập vào các bộ tự đặt tên để ôn riêng.
 - **Tìm kiếm** (Ctrl K): tên bài, ngữ pháp, từ vựng của mọi bài và mọi chủ đề, gõ tiếng Việt không dấu hay tiếng Hàn đều được. Mục lục từ được dựng lúc build (`searchIndex` trong `vite.config.ts`) và chỉ tải khi mở ô tìm.
-- **Chuỗi ngày học** xem theo từng năm, **giao diện sáng/tối**, tốc độ đọc 1.0x và 0.75x.
+- **Chuỗi ngày học:** một ngày được tính khi đạt một bài luyện tập, nghe chép, bài từ vựng, bảng chữ hay đề thi (từ 80%), hoặc ôn xong một lượt từ. Xem theo từng năm, **giao diện sáng/tối**, tốc độ đọc 1.0x và 0.75x.
 - **Đồng bộ** giữa các máy bằng ID và mật khẩu, hoặc tài khoản Google. Không có tài khoản thì mọi thứ vẫn lưu trên máy.
 - **Cài đặt**: đổi mật khẩu, liên kết Google, đăng xuất (hỏi giữ hay xóa tiến độ trên máy; chỉ xóa khi đã gửi hết lên tài khoản), đăng xuất các máy khác, xóa tài khoản, màu giao diện, tải dữ liệu về.
 

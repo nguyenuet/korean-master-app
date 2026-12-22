@@ -30,7 +30,7 @@ export function HangulPage({ onGo }: { onGo: (to: string) => void }) {
           key={quiz.no}
           exercises={quiz.exercises}
           savable={false}
-          onSubmit={() => progressStore.markStudied()}
+          onSubmit={(_, passed) => passed && progressStore.markStudied()}
           texts={{ pass: 'Đọc tốt rồi', fail: 'Xem lại bảng chữ nhé' }}
           restart={{ label: 'Làm lượt mới', run: start }}
           back={{ label: 'Về bảng chữ', run: () => setQuiz(null) }}

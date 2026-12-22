@@ -15,8 +15,8 @@ const match: Exercise = {
 };
 const order: Exercise = { ...base, type: 'listen-order', audio: '저는 학교에 가요.', words: ['저는', '학교에', '가요.'], translation: '' };
 
-test('pass marks: a lesson from 60%, an exam above 80%', () => {
-  expect([59, 60].map(lessonPassed)).toEqual([false, true]);
+test('pass marks: a lesson from 80%, an exam above 80%', () => {
+  expect([79, 80].map(lessonPassed)).toEqual([false, true]);
   expect([24, 25].map((right) => examPassed(percent(right, 30)))).toEqual([false, true]);
   expect(examPassed(undefined)).toBe(false);
 });

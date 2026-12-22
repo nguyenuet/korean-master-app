@@ -158,11 +158,11 @@ export const progressStore = {
     setProgress((p) => markActive(p));
   },
 
-  /** Keep the best result of a lesson or an exam (score in percent) */
+  /** Keep the best result of a lesson or an exam (score in percent); only a pass counts as a study day */
   completeUnit(unitId: string, score: number, passed: boolean) {
     setProgress((p) => {
       const prev: UnitProgress = p.units[unitId] || { unit_id: unitId, completed: false, best_score: 0 };
-      return markActive({
+      const next: ProgressState = {
         ...p,
         units: {
           ...p.units,
@@ -172,7 +172,8 @@ export const progressStore = {
             best_score: Math.max(prev.best_score, score),
           },
         },
-      });
+      };
+      return passed ? markActive(next) : next;
     });
   },
 

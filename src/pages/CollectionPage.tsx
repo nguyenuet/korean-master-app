@@ -23,6 +23,7 @@ const KIND: Record<Exercise['type'], string> = {
   reading: 'Đọc hiểu',
   'listen-choice': 'Nghe chọn đáp án',
   'listen-order': 'Nghe xếp câu',
+  write: 'Gõ từ',
 };
 
 /** What the question is about, without giving its answer away */
@@ -31,6 +32,7 @@ function preview(e: Exercise): string {
   if (e.type === 'match') return e.pairs.map((p) => p.ko).join(', ');
   if (e.type === 'reading') return e.passage;
   if (e.type === 'listen-order') return e.translation;
+  if (e.type === 'write') return e.question;
   return e.prompt;
 }
 
@@ -63,7 +65,7 @@ export function CollectionPage({ collection, onGo }: { collection: Collection; o
         <Practice
           key={round.no}
           exercises={round.exercises}
-          onSubmit={() => progressStore.markStudied()}
+          onSubmit={(_, passed) => passed && progressStore.markStudied()}
           texts={{ pass: 'Xong lượt ôn', fail: 'Xong lượt ôn' }}
           showSource
           restart={{ label: 'Ôn lượt nữa', run: start }}

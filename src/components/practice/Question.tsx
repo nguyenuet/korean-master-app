@@ -1,6 +1,7 @@
 import { Undo2 } from 'lucide-react';
 import { isCorrect, wordChips, type Answer } from '../../lib/grading';
 import type { Exercise } from '../../types';
+import { KoreanInput } from '../ui/KoreanInput';
 import { SpeakButton } from '../ui/SpeakButton';
 import { MatchBoard } from './MatchBoard';
 import { OptionGrid } from './OptionGrid';
@@ -130,6 +131,20 @@ export function Question({
               Đáp án: <span className="font-ko font-semibold text-good">{ex.words.join(' ')}</span>
             </p>
           )}
+        </>
+      )}
+
+      {ex.type === 'write' && (
+        <>
+          <p className="text-2xl font-extrabold sm:text-[28px]">{ex.question}</p>
+          <KoreanInput
+            key={ex.id}
+            value={ans.text ?? ''}
+            onChange={(text) => onChange({ text })}
+            disabled={submitted}
+            state={submitted ? (isCorrect(ex, ans) ? 'right' : 'wrong') : undefined}
+            label="Từ tiếng Hàn"
+          />
         </>
       )}
 

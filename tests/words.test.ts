@@ -1,6 +1,7 @@
 import { expect, test } from 'vitest';
 import { STAGES, TOPIC_GROUPS } from '../src/data/topics';
 import { loadWordSet, loadWordSets, SET_ID, wordQuiz } from '../src/data/words';
+import { isCorrect } from '../src/lib/grading';
 
 const topics = TOPIC_GROUPS.flatMap((g) => g.topics.map((t) => t.id));
 
@@ -35,7 +36,14 @@ test('the quiz asks for each word once and can be answered', async () => {
     sets.flatMap((s) => s.vocab),
   );
   expect(new Set(quiz.map((q) => q.id.split('-')[2]))).toEqual(new Set(sets[0].vocab.map((v) => v.ko)));
+  expect(quiz.filter((q) => q.type === 'write').length).toBeGreaterThanOrEqual(2);
   for (const q of quiz) {
+    if (q.type === 'write') {
+      expect(isCorrect(q, { text: ` ${q.answer} ` })).toBe(true);
+      expect(isCorrect(q, { text: q.answer.slice(1) })).toBe(false);
+      expect(q.explanation).toContain(q.answer);
+      continue;
+    }
     if (!('options' in q)) throw new Error('needs options');
     expect(new Set(q.options).size).toBe(4);
     expect(q.explanation).toContain(q.options[q.answer]);

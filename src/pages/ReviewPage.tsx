@@ -1,6 +1,7 @@
 import { Marked } from '../components/ui/Marked';
 import { useEffect, useState } from 'react';
 import { ArrowRight, Undo2 } from 'lucide-react';
+import { KoreanInput } from '../components/ui/KoreanInput';
 import { Loading } from '../components/ui/Loading';
 import { AudioSpeed, SpeakButton } from '../components/ui/SpeakButton';
 import { SwipeCard } from '../components/ui/SwipeCard';
@@ -11,6 +12,7 @@ import { addDays, dayOf } from '../lib/dates';
 import { dueKeys, nextSession, saveAnswer, undoAnswer } from '../services/reviews';
 import type { Review } from '../shared/reviews';
 import { useSources } from '../services/useUnits';
+import { sameByEar } from '../lib/sameByEar';
 
 /** Recall a word before turning it over; forgotten words come back until each was remembered once */
 export function ReviewPage({ onGo }: { onGo: (to: string) => void }) {
@@ -63,12 +65,15 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
   const [phase, setPhase] = useState<'ask' | 'open' | 'learn'>('ask');
   const [turn, setTurn] = useState(0);
   const [history, setHistory] = useState<Before[]>([]);
+  /** Asked from Vietnamese, the word can be typed; `ok` once it has been checked */
+  const [typed, setTyped] = useState<{ text: string; ok?: boolean }>({ text: '' });
   const current = queue[0];
 
   const next = (remembered: boolean) => {
     const rest = queue.slice(1);
     setQueue(remembered ? rest : [...rest, current]);
     setPhase('ask');
+    setTyped({ text: '' });
     setTurn((t) => t + 1);
     if (remembered && !rest.length) progressStore.markStudied();
   };
@@ -92,7 +97,17 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
     setMissed(before.missed);
     setHistory((h) => h.slice(0, -1));
     setPhase('ask');
+    setTyped({ text: '' });
     setTurn((t) => t + 1);
+  };
+
+  /** A typed word answers by itself: right opens the card, wrong counts as forgotten */
+  const check = () => {
+    if (!typed.text.trim()) return setPhase('open');
+    const ok = sameByEar(typed.text, current.vocab.ko);
+    setTyped((t) => ({ ...t, ok }));
+    if (ok) setPhase('open');
+    else answer(false);
   };
 
   useEffect(() => {
@@ -105,6 +120,7 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
       else if (e.key === ' ' || e.key === 'Enter') {
         if (phase === 'ask') setPhase('open');
         else if (phase === 'learn') next(false);
+        else if (typed.ok) answer(true);
       } else if (e.key === 'ArrowLeft' || e.key === '1') answer(false);
       else if (e.key === 'ArrowRight' || e.key === '2') answer(true);
       else return;
@@ -176,6 +192,9 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
             </div>
           </>
         )}
+        {open && typed.ok !== undefined && (
+          <p className={`mt-4 font-ko text-lg font-semibold ${typed.ok ? 'text-good' : 'text-bad line-through'}`}>{typed.text}</p>
+        )}
         {open && (
           <div className="mt-6 w-full animate-pop border-t border-ink/10 pt-6">
             <p className="text-2xl font-extrabold">{v.vi}</p>
@@ -189,6 +208,12 @@ function Session({ words, left, onMore, onHome }: { words: SavedWord[]; left: nu
         )}
         {!open && <button className="mt-8 min-h-[44px] px-4 text-[15px] font-semibold text-accent-text">Xem đáp án</button>}
       </SwipeCard>
+
+      {fromVi && phase === 'ask' && (
+        <div className="mt-4">
+          <KoreanInput key={turn} value={typed.text} onChange={(text) => setTyped({ text })} onEnter={check} label="Gõ từ tiếng Hàn" />
+        </div>
+      )}
 
       <div className="mt-4 flex justify-center py-2">
         <button

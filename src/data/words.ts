@@ -34,14 +34,15 @@ export async function loadWordSet(id: string): Promise<WordSet> {
   return set;
 }
 
-/** One question for each word: what it means, how it sounds, how to say it. Wrong options come from the whole topic. */
+/** One question for each word: what it means, how it sounds, how to say it, how to write it. Wrong options come from the whole topic. */
 export function wordQuiz(words: Vocab[], topicWords: Vocab[]): Exercise[] {
   return shuffleRandom(words).map((word, i): Exercise => {
     const others = shuffleRandom(topicWords.filter((w) => w.ko !== word.ko)).slice(0, 3);
     const options = shuffleRandom([word, ...others]);
     const common = { id: `word-${i}-${word.ko}`, answer: options.indexOf(word), explanation: `${word.ko}: ${word.vi}.` };
-    if (i % 3 === 0) return { ...common, type: 'fill', prompt: 'Từ này nghĩa là gì?', sentence: word.ko, options: options.map((o) => o.vi) };
-    if (i % 3 === 1)
+    if (i % 4 === 3) return { ...common, type: 'write', prompt: 'Gõ từ tiếng Hàn.', question: word.vi, answer: word.ko };
+    if (i % 4 === 0) return { ...common, type: 'fill', prompt: 'Từ này nghĩa là gì?', sentence: word.ko, options: options.map((o) => o.vi) };
+    if (i % 4 === 1)
       return { ...common, type: 'listen-choice', prompt: 'Nghe và chọn nghĩa đúng.', audio: word.ko, options: options.map((o) => o.vi) };
     return { ...common, type: 'fill', prompt: 'Chọn từ tiếng Hàn.', sentence: word.vi, options: options.map((o) => o.ko) };
   });

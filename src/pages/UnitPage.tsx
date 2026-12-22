@@ -112,7 +112,7 @@ export function UnitPage({ unit, onGo }: { unit: Unit; onGo: (to: string) => voi
               saveDraft(unit.id, {});
               progressStore.completeUnit(unit.id, score, passed);
             }}
-            texts={{ pass: 'Hoàn thành bài học', fail: 'Chưa đạt, làm lại nhé', need: 'Đúng từ 6 câu là hoàn thành bài.' }}
+            texts={{ pass: 'Hoàn thành bài học', fail: 'Chưa đạt, làm lại nhé', need: 'Đúng từ 8 câu là hoàn thành bài.' }}
             back={{ label: 'Về lộ trình', run: () => onGo(paths.level(unit.level)) }}
             next={
               nextUnit?.level === unit.level

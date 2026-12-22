@@ -6,7 +6,7 @@ export const EXAM_SIZE = 30;
 /** Results are stored next to the lessons, under this id */
 export const examId = (level: number) => `s${level}-exam`;
 /** Same mix as a lesson's own exercises, times three */
-const MIX: Record<Exercise['type'], number> = { fill: 9, match: 3, reading: 6, 'listen-choice': 6, 'listen-order': 6 };
+const MIX: Record<Exercise['type'], number> = { fill: 9, match: 3, reading: 6, 'listen-choice': 6, 'listen-order': 6, write: 0 };
 
 /** A new paper: every lesson of the level appears once, ten of them twice with another kind of question */
 export function buildExam(units: Unit[]): Exercise[] {
