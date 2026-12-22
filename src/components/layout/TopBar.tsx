@@ -36,10 +36,10 @@ export function TopBar({ route, onGo, onOpenSearch }: { route: Route; onGo: (to:
             onClick={onOpenSearch}
             className="hidden h-10 w-64 items-center gap-2.5 rounded-full bg-ink/[0.05] px-4 text-sm text-ink-mute transition-colors hover:bg-ink/[0.08] md:flex"
           >
-            <Search className="h-[18px] w-[18px]" /> Tìm bài, ngữ pháp
+            <Search className="h-[18px] w-[18px]" /> Tìm bài, từ, ngữ pháp
             <kbd className="ml-auto">Ctrl K</kbd>
           </button>
-          <button onClick={onOpenSearch} className="icon-btn w-10 sm:w-11 md:hidden" aria-label="Tìm bài, ngữ pháp">
+          <button onClick={onOpenSearch} className="icon-btn w-10 sm:w-11 md:hidden" aria-label="Tìm bài, từ, ngữ pháp">
             <Search className="h-5 w-5" />
           </button>
           <span

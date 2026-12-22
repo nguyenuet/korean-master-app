@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { layoutSeed } from '../../lib/grading';
 import { shuffleSeeded } from '../../lib/shuffle';
 import type { MatchExercise } from '../../types';
 import { Mark } from './Mark';
@@ -7,7 +8,7 @@ type Match = Record<number, number>;
 
 /** Tap a Korean word, then its meaning. Tapping a joined word again frees it. */
 export function MatchBoard({
-  exercise: { id, pairs },
+  exercise,
   match,
   submitted,
   onChange,
@@ -18,10 +19,11 @@ export function MatchBoard({
   submitted: boolean;
   onChange: (match: Match) => void;
 }) {
+  const { pairs } = exercise;
   const [selected, setSelected] = useState<number | null>(null);
   const meanings = shuffleSeeded(
     pairs.map((p, i) => ({ vi: p.vi, orig: i })),
-    id,
+    layoutSeed(exercise),
   );
 
   /** The match without this word and without whoever held this meaning */

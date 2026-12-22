@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import { isAnswered, isCorrect, lessonPassed, percent, type Answer } from '../../lib/grading';
+import { isAnswered, isCorrect, lessonPassed, percent, relaid, type Answer } from '../../lib/grading';
 import { AudioService } from '../../services/audio';
 import { exerciseKey, sourceOf } from '../../services/collections';
 import type { Exercise } from '../../types';
@@ -21,7 +21,7 @@ const celebrate = () =>
 
 /** A set of questions answered freely and marked only when handed in: a lesson, a level exam or a collection */
 export function Practice({
-  exercises,
+  exercises: all,
   initialAnswers = {},
   onAnswers,
   onSubmit,
@@ -54,15 +54,22 @@ export function Practice({
   const [submitted, setSubmitted] = useState(false);
   const [view, setView] = useState<'quiz' | 'summary'>('quiz');
   const [confirming, setConfirming] = useState(false);
+  /** Every retry lays the options out anew; `only` keeps the questions answered wrongly last time */
+  const [round, setRound] = useState<{ no: number; only: number[] | null }>({ no: 0, only: null });
+  const exercises = useMemo(() => {
+    const list = round.only ? round.only.map((i) => all[i]) : all;
+    return round.no ? list.map((e) => relaid(e, round.no)) : list;
+  }, [all, round]);
 
+  // A round of wrong answers is extra practice: no draft, no score kept
   useEffect(() => {
-    if (!submitted) onAnswers?.(answers);
+    if (!submitted && !round.only) onAnswers?.(answers);
   }, [answers]);
 
   const results = useMemo(() => exercises.map((e, i) => isCorrect(e, answers[i])), [exercises, answers]);
   const answeredCount = exercises.filter((e, i) => isAnswered(e, answers[i])).length;
   const score = percent(results.filter(Boolean).length, exercises.length);
-  const passed = isPass(score);
+  const passed = round.only ? results.every(Boolean) : isPass(score);
 
   const ex = exercises[idx];
   const correctHere = results[idx];
@@ -85,17 +92,21 @@ export function Practice({
     AudioService.stop();
     setSubmitted(true);
     setView('summary');
-    onSubmit(score, passed);
+    if (!round.only) onSubmit(score, passed);
     if (passed) celebrate();
   };
 
-  const startOver = () => {
+  const play = (only: number[] | null) => {
     AudioService.stop();
+    setRound((r) => ({ no: r.no + 1, only }));
     setAnswers({});
     setSubmitted(false);
     setView('quiz');
     setIdx(0);
   };
+  const startOver = () => play(null);
+  // Positions in the whole set, also when this round held only some of it
+  const wrong = results.flatMap((ok, i) => (ok ? [] : [round.only ? round.only[i] : i]));
 
   // Keyboard: arrows move between questions, 1-4 pick an option
   useEffect(() => {
@@ -113,8 +124,10 @@ export function Practice({
   if (submitted && view === 'summary') {
     return (
       <Result
-        {...{ exercises, answers, results, passed, texts, showSource, savable, back, next }}
-        restart={newRound ?? { label: 'Làm lại', run: startOver }}
+        {...{ exercises, answers, results, passed, showSource, savable, back, next }}
+        texts={round.only ? { pass: 'Đúng hết rồi', fail: 'Vẫn còn câu sai' } : texts}
+        restart={round.only ? { label: 'Làm lại cả bài', run: startOver } : (newRound ?? { label: 'Làm lại', run: startOver })}
+        retryWrong={wrong.length ? { label: `Làm lại ${wrong.length} câu sai`, run: () => play(wrong) } : undefined}
         onOpen={goTo}
       />
     );

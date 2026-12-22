@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest';
-import { examPassed, isAnswered, isCorrect, lessonPassed, percent, wordChips } from '../src/lib/grading';
+import { examPassed, isAnswered, isCorrect, lessonPassed, percent, relaid, wordChips } from '../src/lib/grading';
+import { loadUnit } from '../src/data/curriculum';
 import type { Exercise } from '../src/types';
 
 const base = { id: 's1u1-e1', prompt: '', explanation: '' };
@@ -40,4 +41,21 @@ test('arranging words', () => {
   expect(isCorrect(order, { order: right })).toBe(true);
   expect(isCorrect(order, { order: [...right].reverse() })).toBe(false);
   expect(isAnswered(order, { order: right.slice(1) })).toBe(false);
+});
+
+test('a retry lays the options out anew and keeps the right answer', async () => {
+  const unit = await loadUnit('s2-u5');
+  let moved = 0;
+  for (const e of unit.exercises) {
+    for (const n of [1, 2, 3]) {
+      const r = relaid(e, n);
+      expect(r.id).toBe(e.id);
+      if (!('options' in e) || !('options' in r)) continue;
+      expect([...r.options].sort()).toEqual([...e.options].sort());
+      expect(r.options[r.answer]).toBe(e.options[e.answer]);
+      expect(isCorrect(r, { choice: r.answer })).toBe(true);
+      if (r.options.join() !== e.options.join()) moved++;
+    }
+  }
+  expect(moved).toBeGreaterThan(10);
 });

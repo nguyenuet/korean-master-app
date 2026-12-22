@@ -17,8 +17,18 @@ export const examPassed = (score = 0) => score > 80;
 
 export const percent = (right: number, total: number) => Math.round((right / total) * 100);
 
+/** Seed of the order things are shown in: fixed for a question, new on every retry */
+export const layoutSeed = (e: Exercise) => (e.layout ? `${e.id}:${e.layout}` : e.id);
+
 /** The words of a listen-and-arrange question, in the order shown */
-export const wordChips = (e: Extract<Exercise, { type: 'listen-order' }>) => shuffleSeeded(e.words, e.id);
+export const wordChips = (e: Extract<Exercise, { type: 'listen-order' }>) => shuffleSeeded(e.words, layoutSeed(e));
+
+/** The same question for retry number `n`, its options in another order */
+export function relaid(e: Exercise, n: number): Exercise {
+  if (!('options' in e)) return { ...e, layout: n };
+  const order = shuffleSeeded([...e.options.keys()], `${e.id}:${n}`);
+  return { ...e, layout: n, options: order.map((i) => e.options[i]), answer: order.indexOf(e.answer) };
+}
 
 export function isAnswered(e: Exercise, a?: Answer): boolean {
   if (!a) return false;

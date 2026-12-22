@@ -27,6 +27,7 @@ export function Result({
   showSource,
   savable,
   restart,
+  retryWrong,
   back,
   next,
   onOpen,
@@ -39,6 +40,8 @@ export function Result({
   showSource?: boolean;
   savable: boolean;
   restart: Action;
+  /** Only the questions answered wrongly, laid out anew */
+  retryWrong?: Action;
   back: Action;
   next?: Action;
   onOpen: (index: number) => void;
@@ -53,8 +56,13 @@ export function Result({
         <h2 className="mt-3 text-2xl font-extrabold">{passed ? texts.pass : texts.fail}</h2>
         {!passed && texts.need && <p className="mt-1 text-sm text-ink-mute">{texts.need}</p>}
         <div className="mt-6 flex flex-wrap justify-center gap-2.5">
-          <button onClick={restart.run} className={passed ? 'btn-quiet' : 'btn-primary'}>
-            <RotateCcw className="h-4 w-4" /> {restart.label}
+          {retryWrong && (
+            <button onClick={retryWrong.run} className={passed ? 'btn-quiet' : 'btn-primary'}>
+              <RotateCcw className="h-4 w-4" /> {retryWrong.label}
+            </button>
+          )}
+          <button onClick={restart.run} className={passed || retryWrong ? 'btn-quiet' : 'btn-primary'}>
+            {!retryWrong && <RotateCcw className="h-4 w-4" />} {restart.label}
           </button>
           {passed && next ? (
             <button onClick={next.run} className="btn-primary">

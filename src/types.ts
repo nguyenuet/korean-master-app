@@ -64,6 +64,8 @@ interface ExerciseBase {
   id: string;
   /** Vietnamese explanation shown after answering */
   explanation: string;
+  /** Set on a retry: options, chips and meanings are laid out anew for it */
+  layout?: number;
 }
 
 /** Reading: choose word/particle/ending to fill the blank (use "___" in sentence) */

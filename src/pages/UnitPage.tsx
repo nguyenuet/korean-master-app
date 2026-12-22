@@ -72,7 +72,8 @@ export function UnitPage({ unit, onGo }: { unit: Unit; onGo: (to: string) => voi
           <h1 className="mt-1.5 text-3xl font-extrabold leading-tight tracking-tight sm:text-[44px]">{unit.title}</h1>
           <p className="mt-1.5 font-ko text-xl font-medium text-ink-mute">{unit.titleKo}</p>
         </div>
-        <Cover text={unit.titleKo} level={unit.level} className="hidden h-40 w-60 shrink-0 rounded-3xl sm:block" />
+        {/* While practising, the questions and their options come first */}
+        {tab !== 'practice' && <Cover text={unit.titleKo} level={unit.level} className="hidden h-40 w-60 shrink-0 rounded-3xl sm:block" />}
       </div>
 
       <div ref={top} className="h-6" />

@@ -5,7 +5,7 @@ Bản đang chạy: https://korean-master-app.pages.dev
 
 ## Tính năng
 
-- **Bài học** gồm 4 phần: Từ vựng (danh sách, che nghĩa, thẻ lật), Ngữ pháp, Hội thoại nam/nữ, Luyện tập (10 câu: điền từ, nối cặp, đọc hiểu, nghe chọn đáp án, nghe xếp câu). Chấm một lần khi nộp, đúng từ 60% là hoàn thành.
+- **Bài học** gồm 4 phần: Từ vựng (danh sách, che nghĩa, thẻ lật), Ngữ pháp, Hội thoại nam/nữ, Luyện tập (10 câu: điền từ, nối cặp, đọc hiểu, nghe chọn đáp án, nghe xếp câu). Chấm một lần khi nộp, đúng từ 60% là hoàn thành. Nộp rồi có thể làm lại riêng các câu sai (không tính điểm); mỗi lần làm lại, đáp án được xếp lại thứ tự. Đang làm mà sang tab khác hay tải lại trang thì câu đã chọn vẫn còn.
 - **Bảng chữ Hangul:** chữ cái có âm thanh, cách ghép âm tiết, phụ âm cuối và bài luyện đọc.
 - **Ôn từ:** từ của các bài đã nộp luyện tập tự vào lịch ôn. Nhớ thì lần sau cách xa hơn (1, 3, 7, 14, 30, 60, 120 ngày), quên thì lùi 2 bậc và mai ôn lại. Mỗi ngày đưa vào tối đa 20 từ mới, từ mới còn lại chờ sang các ngày sau. Từ đã thuộc được hỏi ngược từ tiếng Việt. Quẹt phải là nhớ, quẹt trái là chưa nhớ; có nút quay lại từ trước (hoàn tác cả lịch ôn).
 - **Nghe chép:** chọn cấp (sơ, trung, cao), chọn chủ đề, nghe hội thoại rồi điền chỗ trống, chấm khi nộp, không tính dấu cách. Có bàn phím tiếng Hàn trên màn hình.
@@ -13,6 +13,7 @@ Bản đang chạy: https://korean-master-app.pages.dev
 - **Đóng vai hội thoại:** web đọc lời một người, người học nói lời người kia rồi mở tiếng Hàn ra so.
 - **Kiểm tra cuối cấp:** mỗi lần một đề 30 câu, bài nào trong cấp cũng có câu hỏi. Đúng trên 80% là đạt. Làm dở thì lần sau làm tiếp.
 - **Bộ sưu tập:** lưu từ và câu bài tập vào các bộ tự đặt tên để ôn riêng.
+- **Tìm kiếm** (Ctrl K): tên bài, ngữ pháp, từ vựng của mọi bài và mọi chủ đề, gõ tiếng Việt không dấu hay tiếng Hàn đều được. Mục lục từ được dựng lúc build (`searchIndex` trong `vite.config.ts`) và chỉ tải khi mở ô tìm.
 - **Chuỗi ngày học** xem theo từng năm, **giao diện sáng/tối**, tốc độ đọc 1.0x và 0.75x.
 - **Đồng bộ** giữa các máy bằng ID và mật khẩu, hoặc tài khoản Google. Không có tài khoản thì mọi thứ vẫn lưu trên máy.
 - **Cài đặt**: đổi mật khẩu, liên kết Google, đăng xuất (hỏi giữ hay xóa tiến độ trên máy; chỉ xóa khi đã gửi hết lên tài khoản), đăng xuất các máy khác, xóa tài khoản, màu giao diện, tải dữ liệu về.
@@ -105,6 +106,7 @@ Xem [docs/NOI-DUNG.md](docs/NOI-DUNG.md): mẫu JSON của bài học, hội tho
 | Đổi lịch ôn từ, số từ mỗi lượt | `GAPS` trong `src/shared/reviews.ts`; `SESSION` (số từ mỗi lượt), `NEW_PER_DAY` (từ mới mỗi ngày), `FALL` (số bậc lùi khi quên) trong `src/services/reviews.ts` |
 | Đổi số câu, tỉ lệ dạng bài của đề thi | `EXAM_SIZE`, `MIX` trong `src/services/exam.ts` (tổng của `MIX` phải bằng `EXAM_SIZE`) |
 | Thêm một dạng bài tập | `types.ts` → `lib/grading.ts` (cách chấm) → `practice/Question.tsx` (cách hiện) → `KIND`, `preview` trong `pages/CollectionPage.tsx` → `scripts/check-units.mjs`. Muốn có trong đề thi thì thêm vào `MIX` |
+| Đổi những gì tìm được | `SearchDialog.tsx` (cách xếp, số kết quả) và `searchIndex` trong `vite.config.ts` (dữ liệu đưa vào) |
 | Thêm một trang | `routes.ts` → file mới trong `pages/` → `Page` trong `App.tsx` |
 | Đổi màu chung, màu bản tối | các biến ở đầu `src/index.css` |
 | Đổi màu một cấp độ | `src/theme.ts` |
