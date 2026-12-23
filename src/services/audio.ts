@@ -108,7 +108,8 @@ class AudioServiceImpl {
 
   /** Edge offers Microsoft's natural voices (SunHi, InJoon) to web pages; they beat the server's single voice */
   private naturalVoice(voice: Voice) {
-    const name = voice === 'male' ? /injoon|hyunsu/i : /sunhi/i;
+    // Edge spells the names in Hangul or in Latin letters, depending on its version
+    const name = voice === 'male' ? /injoon|인준/i : /sunhi|선히/i;
     return this.koVoices.find((v) => /natural/i.test(v.name) && name.test(v.name));
   }
 
@@ -169,7 +170,7 @@ class AudioServiceImpl {
   private anyVoice(voice: Voice): SpeechSynthesisVoice | undefined {
     const voices = this.koVoices;
     return (
-      voices.find((v) => (voice === 'male' ? /injoon|male|남/i.test(v.name) : /sunhi|female|yuna|heami|여/i.test(v.name))) ||
+      voices.find((v) => (voice === 'male' ? /injoon|인준|\bmale|남/i.test(v.name) : /sunhi|선히|female|yuna|heami|여/i.test(v.name))) ||
       voices.find((v) => /google/i.test(v.name)) ||
       voices[0]
     );
