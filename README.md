@@ -140,7 +140,7 @@ Không đổi mã bài tập (`s1u3-e5`) và chữ Hàn của từ vựng nếu 
 
 ## Âm thanh
 
-`/api/tts` dùng Google Translate TTS (một giọng nữ cho mọi câu; không chỉnh tông trên trình duyệt vì nghe méo). Không gọi được thì dùng giọng có sẵn của trình duyệt.
+Mở bằng Edge thì app dùng giọng Microsoft SunHi (nữ) và InJoon (nam) có sẵn trong trình duyệt. Trình duyệt khác thì `/api/tts` dùng Google Translate TTS (một giọng nữ cho mọi câu; không chỉnh tông trên trình duyệt vì nghe méo). Không gọi được thì dùng giọng có sẵn của trình duyệt.
 
 Muốn có giọng nam và nữ thật: tạo Azure Speech (có gói miễn phí F0) rồi đặt hai secret, không cần sửa code:
 

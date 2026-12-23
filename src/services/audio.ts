@@ -4,10 +4,10 @@ import type { Voice } from '../types';
  * AudioService – real-time Korean pronunciation, no static mp3 files.
  *
  * Engine order:
- *  1. Cloudflare Pages Function `/api/tts` (Azure neural voices if configured, else Google)
+ *  1. Microsoft's natural voices, when the browser itself offers them (Edge).
+ *  2. Cloudflare Pages Function `/api/tts` (Azure neural voices if configured, else Google)
  *     streamed as audio/mpeg into an HTML5 Audio() element.
- *  2. Browser Web Speech API (window.speechSynthesis, lang ko-KR) – used automatically when
- *     the network API fails.
+ *  3. Any other Korean voice of the browser, when the network API fails.
  */
 
 export type Speed = 1 | 0.75;
@@ -32,6 +32,7 @@ class AudioServiceImpl {
   private audio: HTMLAudioElement | null = null;
   private token = 0;
   private apiDownUntil = 0;
+  private naturalDownUntil = 0;
   private koVoices: SpeechSynthesisVoice[] = [];
 
   constructor() {
@@ -105,7 +106,19 @@ class AudioServiceImpl {
     if (this.token === myToken) this.set({ playingId: null, loading: false });
   }
 
+  /** Edge offers Microsoft's natural voices (SunHi, InJoon) to web pages; they beat the server's single voice */
+  private naturalVoice(voice: Voice) {
+    const name = voice === 'male' ? /injoon|hyunsu/i : /sunhi/i;
+    return this.koVoices.find((v) => /natural/i.test(v.name) && name.test(v.name));
+  }
+
   private async speak(text: string, voice: Voice, speed: Speed, myToken: number) {
+    const natural = this.naturalVoice(voice);
+    if (natural && Date.now() > this.naturalDownUntil) {
+      const ok = await this.playBrowser(text, natural, speed, myToken);
+      if (ok || this.token !== myToken) return;
+      this.naturalDownUntil = Date.now() + 60_000;
+    }
     if (Date.now() > this.apiDownUntil) {
       try {
         await this.playApi(text, voice, speed, myToken);
@@ -116,7 +129,7 @@ class AudioServiceImpl {
         this.apiDownUntil = Date.now() + 60_000;
       }
     }
-    await this.playBrowser(text, voice, speed, myToken);
+    await this.playBrowser(text, this.anyVoice(voice), speed, myToken);
   }
 
   private playApi(text: string, voice: Voice, speed: Speed, myToken: number): Promise<void> {
@@ -153,23 +166,37 @@ class AudioServiceImpl {
     });
   }
 
-  private playBrowser(text: string, voice: Voice, speed: Speed, myToken: number): Promise<void> {
+  private anyVoice(voice: Voice): SpeechSynthesisVoice | undefined {
+    const voices = this.koVoices;
+    return (
+      voices.find((v) => (voice === 'male' ? /injoon|male|남/i.test(v.name) : /sunhi|female|yuna|heami|여/i.test(v.name))) ||
+      voices.find((v) => /google/i.test(v.name)) ||
+      voices[0]
+    );
+  }
+
+  /** Resolves true once the text was read to the end, false when the voice failed or never started */
+  private playBrowser(text: string, voice: SpeechSynthesisVoice | undefined, speed: Speed, myToken: number): Promise<boolean> {
     return new Promise((resolve) => {
-      if (!('speechSynthesis' in window) || this.token !== myToken) return resolve();
+      if (!('speechSynthesis' in window) || this.token !== myToken) return resolve(false);
       const u = new SpeechSynthesisUtterance(text);
       u.lang = 'ko-KR';
       u.rate = speed;
-      const voices = this.koVoices;
-      if (voices.length) {
-        const preferred =
-          voices.find((v) => (voice === 'male' ? /injoon|male|남/i.test(v.name) : /sunhi|female|yuna|heami|여/i.test(v.name))) ||
-          voices.find((v) => /google/i.test(v.name)) ||
-          voices[0];
-        u.voice = preferred;
-      }
-      u.onstart = () => this.token === myToken && this.set({ loading: false });
-      u.onend = () => resolve();
-      u.onerror = () => resolve();
+      if (voice) u.voice = voice;
+      const timeout = setTimeout(() => {
+        if (this.token === myToken) window.speechSynthesis.cancel();
+        resolve(false);
+      }, 5000);
+      u.onstart = () => {
+        clearTimeout(timeout);
+        if (this.token === myToken) this.set({ loading: false });
+      };
+      const done = (ok: boolean) => () => {
+        clearTimeout(timeout);
+        resolve(ok);
+      };
+      u.onend = done(true);
+      u.onerror = done(false);
       window.speechSynthesis.speak(u);
     });
   }
