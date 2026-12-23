@@ -1,5 +1,6 @@
 """Sends jobs.json and make.py to one Kaggle CPU session, waits, brings the recordings home.
-    python scripts/voices/kaggle.py <folder for the results> [limit] [part/parts, e.g. 0/2]
+    python scripts/voices/kaggle.py <folder for the results> [limit] [part/parts, e.g. 0/2] [recheck]
+With "recheck" it runs recheck.py on what km-voices-<part + 1> made.
 Uses the shared slot counter of C:/vd-b/studio, so it never takes a machine from another agent."""
 import json, os, re, shutil, subprocess, sys, tempfile, time
 
@@ -9,7 +10,9 @@ import kaggle_slots as slots
 
 to, limit = os.path.abspath(sys.argv[1]), sys.argv[2] if len(sys.argv) > 2 else "0"
 part, parts = map(int, (sys.argv[3] if len(sys.argv) > 3 else "0/1").split("/"))
-slug = "km-voices" + ("-try" if limit != "0" else f"-{part + 1}")
+recheck = "recheck" in sys.argv
+script = "recheck.py" if recheck else "make.py"
+slug = "km-voices" + ("-recheck" if recheck else "") + ("-try" if limit != "0" else f"-{part + 1}")
 
 def k(*a, check=True):
     r = subprocess.run([sys.executable, "-m", "kaggle", *a], capture_output=True, text=True, encoding="utf8", errors="replace", env={**os.environ, "PYTHONUTF8": "1"})
@@ -21,16 +24,16 @@ if "running" in k("kernels", "status", f"{user}/{slug}", check=False).lower(): s
 tmp = tempfile.mkdtemp(); data, code = os.path.join(tmp, "data"), os.path.join(tmp, "code"); os.mkdir(data); os.mkdir(code)
 shutil.copy(os.path.join(HERE, "jobs.json"), data)
 json.dump({"title": "km-voices-data", "id": f"{user}/km-voices-data", "licenses": [{"name": "other"}]}, open(os.path.join(data, "dataset-metadata.json"), "w"))
-if part == 0:  # the other parts read the same list, start them once part 0 has been pushed
+if part == 0 and not recheck:  # the other parts read the same list, start them once part 0 has been pushed
     if "km-voices-data" in k("datasets", "list", "--mine", "-s", "km-voices-data"): k("datasets", "version", "-p", data, "-m", "jobs")
     else: k("datasets", "create", "-p", data)
     for _ in range(30):
         time.sleep(10)
         if "ready" in k("datasets", "status", f"{user}/km-voices-data", check=False).lower(): break
-src = open(os.path.join(HERE, "make.py"), encoding="utf8").read()
-open(os.path.join(code, "make.py"), "w", encoding="utf8").write(src.replace("LIMIT, PART, PARTS = 0, 0, 1", f"LIMIT, PART, PARTS = {limit}, {part}, {parts}"))
-json.dump({"id": f"{user}/{slug}", "title": slug, "code_file": "make.py", "language": "python", "kernel_type": "script", "is_private": "true", "enable_gpu": "false",
-           "enable_internet": "true", "dataset_sources": [f"{user}/km-voices-data"], "competition_sources": [], "kernel_sources": []}, open(os.path.join(code, "kernel-metadata.json"), "w"))
+src = open(os.path.join(HERE, script), encoding="utf8").read()
+open(os.path.join(code, script), "w", encoding="utf8").write(src.replace("LIMIT, PART, PARTS = 0, 0, 1", f"LIMIT, PART, PARTS = {limit}, {part}, {parts}"))
+json.dump({"id": f"{user}/{slug}", "title": slug, "code_file": script, "language": "python", "kernel_type": "script", "is_private": "true", "enable_gpu": "false",
+           "enable_internet": "true", "dataset_sources": [f"{user}/km-voices-data"], "competition_sources": [], "kernel_sources": [f"{user}/km-voices-{part + 1}"] if recheck else []}, open(os.path.join(code, "kernel-metadata.json"), "w"))
 while True:
     if slots.may_push():
         out = k("kernels", "push", "-p", code, check=False); slots.pushed(out)
