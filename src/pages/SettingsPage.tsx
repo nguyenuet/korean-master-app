@@ -44,6 +44,9 @@ export function SettingsPage({ onSignIn }: { onSignIn: () => void }) {
             ))}
           </div>
         </Row>
+        <Row label="Giọng đọc">
+          <Value>Máy tạo</Value>
+        </Row>
       </Section>
 
       <Section title="Dữ liệu">

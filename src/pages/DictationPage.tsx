@@ -13,6 +13,7 @@ import { plainText } from '../lib/marks';
 import { lessonPassed, percent } from '../lib/grading';
 import { eraseLetter, letterOfKey, typeLetter } from '../lib/hangulInput';
 import { paths } from '../routes';
+import { castDialogue } from '../shared/voices';
 import { AudioService } from '../services/audio';
 import { progressStore } from '../services/progress';
 import { useLoaded } from '../services/useUnits';
@@ -212,7 +213,7 @@ function Exercise({ item, id, onNext, onList }: { item: Dictation; id: string; o
               </p>
               {done && <p className="mt-1 text-[15px] leading-relaxed text-ink-mute">{line.vi}</p>}
             </div>
-            <SpeakButton text={plainText(line.ko)} id={ids[i]} voice={item.speakers[line.speaker].gender} size="sm" />
+            <SpeakButton text={plainText(line.ko)} id={ids[i]} voice={castDialogue(item.speakers)[line.speaker]} size="sm" />
           </DialogueBubble>
         ))}
       </ol>

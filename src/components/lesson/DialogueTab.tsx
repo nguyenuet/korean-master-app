@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { AudioService } from '../../services/audio';
+import { castDialogue } from '../../shared/voices';
 import type { Dialogue } from '../../types';
 import { SpeakButton, useAudioState } from '../ui/SpeakButton';
 import { DialogueBubble } from './DialogueBubble';
@@ -11,6 +12,7 @@ export function DialogueTab({ dialogue, unitId }: { dialogue: Dialogue; unitId: 
   const [role, setRole] = useState<'A' | 'B' | null>(null);
   const audio = useAudioState();
 
+  const cast = castDialogue(dialogue.speakers);
   const ids = dialogue.lines.map((_, i) => `dlg:${unitId}:${i}`);
 
   const choose = (next: 'A' | 'B' | null) => {
@@ -59,7 +61,7 @@ export function DialogueTab({ dialogue, unitId }: { dialogue: Dialogue; unitId: 
                   <p className="font-ko text-lg font-medium leading-snug">{line.ko}</p>
                   {showVi && <p className="mt-1 text-[15px] leading-relaxed text-ink-mute">{line.vi}</p>}
                 </div>
-                <SpeakButton text={line.ko} id={ids[i]} voice={dialogue.speakers[line.speaker].gender} size="sm" />
+                <SpeakButton text={line.ko} id={ids[i]} voice={cast[line.speaker]} size="sm" />
               </DialogueBubble>
             ))}
           </ol>

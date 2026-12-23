@@ -1,5 +1,6 @@
 import { Undo2 } from 'lucide-react';
 import { isCorrect, wordChips, type Answer } from '../../lib/grading';
+import { castExercise } from '../../shared/voices';
 import type { Exercise } from '../../types';
 import { KoreanInput } from '../ui/KoreanInput';
 import { SpeakButton } from '../ui/SpeakButton';
@@ -69,7 +70,7 @@ export function Question({
       {ex.type === 'listen-choice' && (
         <>
           <div className="flex flex-col items-center gap-3 rounded-3xl bg-canvas px-4 py-12 text-center">
-            <SpeakButton text={ex.audio} id={`lc:${ex.id}`} voice={ex.voice} label="Nghe" />
+            <SpeakButton text={ex.audio} id={`lc:${ex.id}`} voice={castExercise(ex.id, ex.voice)} label="Nghe" />
             {submitted && <p className="font-ko text-lg font-semibold">{ex.audio}</p>}
           </div>
           <OptionGrid {...options(ex)} />
@@ -79,7 +80,7 @@ export function Question({
       {ex.type === 'listen-order' && (
         <>
           <div className="flex flex-col items-center gap-3 rounded-3xl bg-canvas px-4 py-8 text-center">
-            <SpeakButton text={ex.audio} id={`lo:${ex.id}`} voice={ex.voice} label="Nghe" />
+            <SpeakButton text={ex.audio} id={`lo:${ex.id}`} voice={castExercise(ex.id, ex.voice)} label="Nghe" />
             <p className="text-base text-ink-soft">{ex.translation}</p>
           </div>
 

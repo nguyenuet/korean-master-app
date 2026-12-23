@@ -51,7 +51,7 @@ functions/api/        Máy chủ (Cloudflare Pages Functions)
   tts.ts                đọc tiếng Hàn
 functions/_lib/auth.ts  dùng chung cho máy chủ: mật khẩu, phiên đăng nhập, khóa của Google (không phải địa chỉ)
 schema.sql            Các bảng của D1
-scripts/              Kiểm tra file bài học
+scripts/              Kiểm tra file bài học; voices/ làm các bản đọc
 tests/                Test cho phần logic
 src/
   App.tsx               khung trang, chọn trang theo địa chỉ
@@ -140,9 +140,20 @@ Không đổi mã bài tập (`s1u3-e5`) và chữ Hàn của từ vựng nếu 
 
 ## Âm thanh
 
-Mở bằng Edge thì app dùng giọng Microsoft SunHi (nữ) và InJoon (nam) có sẵn trong trình duyệt. Trình duyệt khác thì `/api/tts` dùng Google Translate TTS (một giọng nữ cho mọi câu; không chỉnh tông trên trình duyệt vì nghe méo). Không gọi được thì dùng giọng có sẵn của trình duyệt.
+App phát các bản đọc làm sẵn bằng Supertonic 2 (10 giọng, giấy phép OpenRAIL-M: phải ghi rõ là giọng máy, xem Cài đặt), để ở project Cloudflare Pages riêng `korean-master-voice`. `src/shared/voices.ts` quyết định ai đọc câu nào và tên file; mỗi nhân vật giữ một giọng, mỗi bài một giọng cho từ vựng và ví dụ.
 
-Muốn có giọng nam và nữ thật: tạo Azure Speech (có gói miễn phí F0) rồi đặt hai secret, không cần sửa code:
+Thêm hay sửa chữ tiếng Hàn thì phải đọc lại phần đó (chưa đọc thì app tự dùng giọng dự phòng):
+
+```
+node scripts/voices/list.mjs <thư mục các mp3 đã có>      # lập danh sách câu còn thiếu
+python scripts/voices/kaggle.py <thư mục nhận>            # đọc trên Kaggle CPU, khoảng 3 giây mỗi câu
+node scripts/voices/collect.mjs <thư mục nhận> <thư mục các mp3 đã có>
+npx wrangler pages deploy <thư mục các mp3 đã có> --project-name=korean-master-voice
+```
+
+Dự phòng, theo thứ tự: giọng Microsoft SunHi (nữ) và InJoon (nam) nếu mở bằng Edge, rồi `/api/tts` dùng Google Translate TTS (một giọng nữ), rồi giọng có sẵn của trình duyệt.
+
+Muốn giọng dự phòng có nam và nữ: tạo Azure Speech (có gói miễn phí F0) rồi đặt hai secret, không cần sửa code:
 
 ```bash
 npx wrangler pages secret put AZURE_SPEECH_KEY --project-name=korean-master-app

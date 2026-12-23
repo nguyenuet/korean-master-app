@@ -1,4 +1,4 @@
-import { shuffleRandom } from '../lib/shuffle';
+import { shuffleRandom } from '../lib/shuffle.ts';
 import type { Exercise } from '../types';
 
 export interface Letter {

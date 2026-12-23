@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, Eye, RotateCcw } from 'lucide-react';
 import { AudioService } from '../../services/audio';
+import { castDialogue } from '../../shared/voices';
 import type { Dialogue } from '../../types';
 import { SpeakButton, useAudioState } from '../ui/SpeakButton';
 import { DialogueBubble } from './DialogueBubble';
@@ -8,6 +9,7 @@ import { DialogueBubble } from './DialogueBubble';
 /** The app reads the other person's lines aloud; the learner says their own from the Vietnamese, then checks */
 export function RolePlay({ dialogue, unitId, role, onSwitch }: { dialogue: Dialogue; unitId: string; role: 'A' | 'B'; onSwitch: () => void }) {
   const { lines, speakers } = dialogue;
+  const cast = castDialogue(speakers);
   const [at, setAt] = useState(0);
   const [seen, setSeen] = useState(false);
   const end = useRef<HTMLDivElement>(null);
@@ -17,7 +19,7 @@ export function RolePlay({ dialogue, unitId, role, onSwitch }: { dialogue: Dialo
   const mine = !done && lines[at].speaker === role;
 
   useEffect(() => {
-    if (!done && !mine) void AudioService.play(lines[at].ko, { id: idOf(at), voice: speakers[lines[at].speaker].gender });
+    if (!done && !mine) void AudioService.play(lines[at].ko, { id: idOf(at), voice: cast[lines[at].speaker] });
     if (at > 0) end.current?.scrollIntoView({ block: 'end', behavior: 'smooth' });
   }, [at]);
 
@@ -46,7 +48,7 @@ export function RolePlay({ dialogue, unitId, role, onSwitch }: { dialogue: Dialo
                   </button>
                 )}
               </div>
-              {!hidden && <SpeakButton text={line.ko} id={idOf(i)} voice={speakers[line.speaker].gender} size="sm" />}
+              {!hidden && <SpeakButton text={line.ko} id={idOf(i)} voice={cast[line.speaker]} size="sm" />}
             </DialogueBubble>
           );
         })}

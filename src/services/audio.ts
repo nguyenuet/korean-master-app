@@ -1,13 +1,15 @@
+import { recordingName, type VoiceId } from '../shared/voices';
 import type { Voice } from '../types';
 
 /**
- * AudioService – real-time Korean pronunciation, no static mp3 files.
+ * AudioService – Korean pronunciation.
  *
  * Engine order:
- *  1. Microsoft's natural voices, when the browser itself offers them (Edge).
- *  2. Cloudflare Pages Function `/api/tts` (Azure neural voices if configured, else Google)
+ *  1. The app's own recordings (ten voices, see shared/voices.ts and scripts/voices/).
+ *  2. Microsoft's natural voices, when the browser itself offers them (Edge).
+ *  3. Cloudflare Pages Function `/api/tts` (Azure neural voices if configured, else Google)
  *     streamed as audio/mpeg into an HTML5 Audio() element.
- *  3. Any other Korean voice of the browser, when the network API fails.
+ *  4. Any other Korean voice of the browser, when the network API fails.
  */
 
 export type Speed = 1 | 0.75;
@@ -17,6 +19,13 @@ interface State {
   speed: Speed;
   loading: boolean;
 }
+
+/** A voice of the recordings, or none for a word or an example, which has just one recording */
+type Reader = VoiceId | undefined;
+
+const genderOf = (reader: Reader): Voice => (reader?.startsWith('M') ? 'male' : 'female');
+
+const RECORDINGS = 'https://korean-master-voice.pages.dev/';
 
 type Listener = (s: State) => void;
 
@@ -80,20 +89,20 @@ class AudioServiceImpl {
   }
 
   /** Play a single text. Resolves when playback ends (or is stopped). */
-  async play(text: string, opts: { id?: string; voice?: Voice; speed?: Speed } = {}): Promise<void> {
+  async play(text: string, opts: { id?: string; voice?: VoiceId; speed?: Speed } = {}): Promise<void> {
     this.stop();
     const myToken = this.token;
     const id = opts.id ?? text;
     this.set({ playingId: id, loading: true });
     try {
-      await this.speak(text, opts.voice ?? 'female', opts.speed ?? this.state.speed, myToken);
+      await this.speak(text, opts.voice, opts.speed ?? this.state.speed, myToken);
     } finally {
       if (this.token === myToken) this.set({ playingId: null, loading: false });
     }
   }
 
   /** Play several lines sequentially (e.g. a whole dialogue). */
-  async playSequence(items: { text: string; voice: Voice; id: string }[], gapMs = 450): Promise<void> {
+  async playSequence(items: { text: string; voice: VoiceId; id: string }[], gapMs = 450): Promise<void> {
     this.stop();
     const myToken = this.token;
     for (const it of items) {
@@ -113,7 +122,13 @@ class AudioServiceImpl {
     return this.koVoices.find((v) => /natural/i.test(v.name) && name.test(v.name));
   }
 
-  private async speak(text: string, voice: Voice, speed: Speed, myToken: number) {
+  private async speak(text: string, reader: Reader, speed: Speed, myToken: number) {
+    try {
+      return await this.playUrl(`${RECORDINGS}${recordingName(text, reader)}.mp3`, speed, myToken);
+    } catch {
+      if (this.token !== myToken) return;
+    }
+    const voice = genderOf(reader);
     const natural = this.naturalVoice(voice);
     if (natural && Date.now() > this.naturalDownUntil) {
       const ok = await this.playBrowser(text, natural, speed, myToken);
@@ -122,7 +137,7 @@ class AudioServiceImpl {
     }
     if (Date.now() > this.apiDownUntil) {
       try {
-        await this.playApi(text, voice, speed, myToken);
+        await this.playUrl(`/api/tts?text=${encodeURIComponent(text)}&voice=${voice}&rate=${speed === 1 ? '1.0' : '0.75'}`, 1, myToken);
         return;
       } catch (e) {
         if (this.token !== myToken) return;
@@ -133,11 +148,12 @@ class AudioServiceImpl {
     await this.playBrowser(text, this.anyVoice(voice), speed, myToken);
   }
 
-  private playApi(text: string, voice: Voice, speed: Speed, myToken: number): Promise<void> {
+  private playUrl(url: string, rate: number, myToken: number): Promise<void> {
     return new Promise((resolve, reject) => {
-      const url = `/api/tts?text=${encodeURIComponent(text)}&voice=${voice}&rate=${speed === 1 ? '1.0' : '0.75'}`;
       const a = new Audio();
       a.preload = 'auto';
+      // slower, not lower: browsers keep the pitch
+      a.defaultPlaybackRate = a.playbackRate = rate;
       this.audio = a;
       let started = false;
       const timeout = setTimeout(() => {

@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react';
 import { Volume2 } from 'lucide-react';
 import { AudioService, type Speed } from '../../services/audio';
-import type { Voice } from '../../types';
+import type { VoiceId } from '../../shared/voices';
 
 export function useAudioState() {
   return useSyncExternalStore(
@@ -24,14 +24,14 @@ function SoundWave() {
 interface Props {
   text: string;
   id?: string;
-  voice?: Voice;
+  voice?: VoiceId;
   label?: string;
   size?: 'sm' | 'md' | 'lg';
 }
 
-export function SpeakButton({ text, id, voice = 'female', label, size = 'md' }: Props) {
+export function SpeakButton({ text, id, voice, label, size = 'md' }: Props) {
   const state = useAudioState();
-  const playId = id ?? `${voice}:${text}`;
+  const playId = id ?? `${voice ?? ''}:${text}`;
   const active = state.playingId === playId;
   const box = label ? 'h-14 gap-2.5 px-8 text-base font-semibold' : { sm: 'h-9 w-9', md: 'h-11 w-11', lg: 'h-14 w-14' }[size];
 
