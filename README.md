@@ -140,7 +140,7 @@ Không đổi mã bài tập (`s1u3-e5`) và chữ Hàn của từ vựng nếu 
 
 ## Âm thanh
 
-`/api/tts` dùng Google Translate TTS (một giọng nữ; câu của nhân vật nam được hạ tông trên trình duyệt). Không gọi được thì dùng giọng có sẵn của trình duyệt.
+`/api/tts` dùng Google Translate TTS (một giọng nữ cho mọi câu; không chỉnh tông trên trình duyệt vì nghe méo). Không gọi được thì dùng giọng có sẵn của trình duyệt.
 
 Muốn có giọng nam và nữ thật: tạo Azure Speech (có gói miễn phí F0) rồi đặt hai secret, không cần sửa code:
 

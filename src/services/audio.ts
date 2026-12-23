@@ -33,14 +33,8 @@ class AudioServiceImpl {
   private token = 0;
   private apiDownUntil = 0;
   private koVoices: SpeechSynthesisVoice[] = [];
-  /** Google has a single female voice, so male lines are pitched down on the client */
-  private singleVoice = true;
 
   constructor() {
-    fetch('/api/tts?info=1')
-      .then((r) => r.json())
-      .then((d) => (this.singleVoice = d.engine !== 'azure'))
-      .catch(() => {});
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       const load = () => {
         this.koVoices = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith('ko'));
@@ -130,10 +124,6 @@ class AudioServiceImpl {
       const url = `/api/tts?text=${encodeURIComponent(text)}&voice=${voice}&rate=${speed === 1 ? '1.0' : '0.75'}`;
       const a = new Audio();
       a.preload = 'auto';
-      if (voice === 'male' && this.singleVoice) {
-        a.preservesPitch = false;
-        a.defaultPlaybackRate = a.playbackRate = 0.84;
-      }
       this.audio = a;
       let started = false;
       const timeout = setTimeout(() => {
@@ -168,7 +158,7 @@ class AudioServiceImpl {
       if (!('speechSynthesis' in window) || this.token !== myToken) return resolve();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = 'ko-KR';
-      u.rate = speed === 1 ? 0.95 : 0.7;
+      u.rate = speed;
       const voices = this.koVoices;
       if (voices.length) {
         const preferred =
@@ -177,7 +167,6 @@ class AudioServiceImpl {
           voices[0];
         u.voice = preferred;
       }
-      if (voice === 'male' && !(u.voice && /injoon|male|남/i.test(u.voice.name))) u.pitch = 0.8;
       u.onstart = () => this.token === myToken && this.set({ loading: false });
       u.onend = () => resolve();
       u.onerror = () => resolve();

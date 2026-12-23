@@ -5,7 +5,6 @@
  *  1) Azure Speech (official Microsoft neural voices) when AZURE_SPEECH_KEY and
  *     AZURE_SPEECH_REGION are set: ko-KR-SunHiNeural = female, ko-KR-InJoonNeural = male.
  *  2) Google Translate TTS (no key, one female voice) otherwise, or if Azure fails.
- * GET /api/tts?info=1 tells the client which engine is configured.
  * The browser additionally falls back to window.speechSynthesis if this endpoint fails.
  */
 
@@ -72,7 +71,6 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env, waitUntil
   const reqUrl = new URL(request.url);
   const { AZURE_SPEECH_KEY: key, AZURE_SPEECH_REGION: region } = env;
   const preferred = key && region ? 'azure' : 'google';
-  if (reqUrl.searchParams.has('info')) return json({ engine: preferred });
 
   const text = (reqUrl.searchParams.get('text') || '').trim();
   const voice = reqUrl.searchParams.get('voice') === 'male' ? 'male' : 'female';
