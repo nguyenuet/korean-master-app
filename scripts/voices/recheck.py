@@ -16,6 +16,10 @@ if SHARD is None:
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "supertonic", "faster-whisper"], check=True)
     fetch = f"from supertonic import TTS; TTS(model='supertonic-2'); from faster_whisper import WhisperModel; WhisperModel('{MODEL}', device='cpu', compute_type='int8')"
     subprocess.run([sys.executable, "-c", fetch], check=True)
+    # Whisper wants CUDA 12, Kaggle's own libraries are CUDA 13: a separate folder keeps both working
+    if os.path.exists("/dev/nvidia0"):
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--no-deps", "--target", "/tmp/cu12", "nvidia-cublas-cu12", "nvidia-cudnn-cu12==9.*", "nvidia-cuda-runtime-cu12"], check=True)
+        os.environ["LD_LIBRARY_PATH"] = ":".join(glob.glob("/tmp/cu12/nvidia/*/lib") + [os.environ.get("LD_LIBRARY_PATH", "")])
     src = f"{OUT}/recheck.py"
     if os.path.abspath(__file__) != src: open(src, "w", encoding="utf8").write(open(__file__, encoding="utf8").read())
     env = lambda i: {**os.environ, "SHARD": str(i), "OMP_NUM_THREADS": "1", "SUPERTONIC_INTRA_OP_THREADS": "1", "SUPERTONIC_INTER_OP_THREADS": "1"}
@@ -99,7 +103,17 @@ from faster_whisper import WhisperModel
 from supertonic import TTS
 tts = TTS(model="supertonic-2")
 RATE, styles = tts.sample_rate, {g + str(i): tts.get_voice_style(voice_name=g + str(i)) for g in "FM" for i in range(1, 6)}
-whisper = WhisperModel(MODEL, device="cpu", compute_type="int8", cpu_threads=1)
+def large_whisper():
+    """on the graphics card when there is one that works, else on one core"""
+    try:
+        import ctranslate2
+        cards = ctranslate2.get_cuda_device_count()
+        if cards:
+            w = WhisperModel(MODEL, device="cuda", device_index=SHARD % cards, compute_type="float16")
+            w.detect_language(np.zeros(16000, np.float32)); log("Whisper on card", SHARD % cards, "of", cards); return w
+    except Exception as e: log("no GPU:", str(e)[:200])
+    return WhisperModel(MODEL, device="cpu", compute_type="int8", cpu_threads=1)
+whisper = large_whisper()
 MP3 = f"/tmp/mp3-{SHARD}"; os.makedirs(MP3, exist_ok=True)
 
 def hear(file):

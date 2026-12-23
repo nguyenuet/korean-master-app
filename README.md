@@ -147,6 +147,8 @@ Thêm hay sửa chữ tiếng Hàn thì phải đọc lại phần đó (chưa �
 ```
 node scripts/voices/list.mjs <thư mục các mp3 đã có>      # lập danh sách câu còn thiếu
 python scripts/voices/kaggle.py <thư mục nhận>            # đọc trên Kaggle CPU, khoảng 3 giây mỗi câu
+python scripts/voices/kaggle.py <thư mục nhận> 0 0/1 recheck  # nghe lại câu bị nghi, đọc lại câu sai (giọng này hay nuốt chữ)
+python scripts/voices/kaggle.py <thư mục nhận> 0 0/1 listen   # nghe lại các câu không bị nghi
 node scripts/voices/collect.mjs <thư mục nhận> <thư mục các mp3 đã có>
 npx wrangler pages deploy <thư mục các mp3 đã có> --project-name=korean-master-voice
 ```
