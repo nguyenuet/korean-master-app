@@ -7,3 +7,4 @@ dist
 .env
 .env.*
 scripts/voices/jobs.json
+scripts/voices/flagged.json

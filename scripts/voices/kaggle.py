@@ -24,8 +24,10 @@ user = next(l.split(":")[1].strip() for l in k("config", "view").splitlines() if
 if "running" in k("kernels", "status", f"{user}/{slug}", check=False).lower(): sys.exit(f"{slug} is already running")
 tmp = tempfile.mkdtemp(); data, code = os.path.join(tmp, "data"), os.path.join(tmp, "code"); os.mkdir(data); os.mkdir(code)
 shutil.copy(os.path.join(HERE, "jobs.json"), data)
+LIST = os.path.join(HERE, "flagged.json"); listed = recheck and os.path.exists(LIST)
+if listed: shutil.copy(LIST, data)
 json.dump({"title": "km-voices-data", "id": f"{user}/km-voices-data", "licenses": [{"name": "other"}]}, open(os.path.join(data, "dataset-metadata.json"), "w"))
-if part == 0 and not recheck and not listen:  # the other parts read the same list, start them once part 0 has been pushed
+if part == 0 and (listed or not recheck) and not listen:  # the other parts read the same list, start them once part 0 has been pushed
     if "km-voices-data" in k("datasets", "list", "--mine", "-s", "km-voices-data"): k("datasets", "version", "-p", data, "-m", "jobs")
     else: k("datasets", "create", "-p", data)
     for _ in range(30):
@@ -37,7 +39,7 @@ if listen:  # the sound comparison lives in recheck.py
     src = src.replace("#SOUND", both[both.index("# --- Comparing"): both.index('if os.environ.get("SELFTEST")')] + "#")
 open(os.path.join(code, script), "w", encoding="utf8").write(src.replace("LIMIT, PART, PARTS = 0, 0, 1", f"LIMIT, PART, PARTS = {limit}, {part}, {parts}"))
 json.dump({"id": f"{user}/{slug}", "title": slug, "code_file": script, "language": "python", "kernel_type": "script", "is_private": "true", "enable_gpu": str(gpu).lower(),
-           "enable_internet": "true", "dataset_sources": [f"{user}/km-voices-data"], "competition_sources": [], "kernel_sources": [f"{user}/km-voices-{part + 1}"] if recheck else [f"{user}/km-voices-1", f"{user}/km-voices-2"] if listen else []}, open(os.path.join(code, "kernel-metadata.json"), "w"))
+           "enable_internet": "true", "dataset_sources": [f"{user}/km-voices-data"], "competition_sources": [], "kernel_sources": [f"{user}/km-voices-{part + 1}"] if recheck and not listed else [f"{user}/km-voices-1", f"{user}/km-voices-2"] if listen or listed else []}, open(os.path.join(code, "kernel-metadata.json"), "w"))
 while True:
     # GPU machines are not among the CPU slots, only the pause after a 429 counts for both
     if time.time() > slots._load().get("hold_until", 0) if gpu else slots.may_push():

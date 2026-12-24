@@ -2,7 +2,8 @@
 and a line that really is wrong is recorded anew, up to TRIES times, keeping the best one.
 
     python scripts/voices/kaggle.py <folder for the results> 0 <part/parts> recheck
-Reads voices-*.zip and report-*.json from the output of km-voices-<part + 1>.
+Reads voices-*.zip and report-*.json from the output of km-voices-<part + 1>;
+with a flagged.json (file names) next to jobs.json it hears those lines instead, shared among the parts.
 Out: voices-fix-<shard>.zip (only recordings that replace the old ones), recheck-<shard>.json (every line, old and new)
 """
 import glob, json, os, re, subprocess, sys, time, unicodedata, zipfile
@@ -26,6 +27,8 @@ if SHARD is None:
     codes = [p.wait() for p in [subprocess.Popen([sys.executable, src], env=env(i)) for i in range(SHARDS)]]
     sys.exit(max(codes))
 SHARD = int(SHARD)
+LISTED = glob.glob("/kaggle/input/**/flagged.json", recursive=True)  # a list of names to hear instead of the reports
+TAG = f"{PART + 5 if LISTED else PART}{SHARD}"
 
 # --- Comparing by sound: spelling differences that are read the same must not count ---
 LEAD, TAIL = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ", ["", *"ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ"]
@@ -94,8 +97,8 @@ def error(want, heard):
 if os.environ.get("SELFTEST"): sys.exit()
 
 def log(*a):
-    line = time.strftime("%H:%M:%S ") + f"[{PART}{SHARD}] " + " ".join(map(str, a))
-    with open(f"{OUT}/recheck-log-{PART}{SHARD}.txt", "a", encoding="utf8") as f: f.write(line + "\n")
+    line = time.strftime("%H:%M:%S ") + f"[{TAG}] " + " ".join(map(str, a))
+    with open(f"{OUT}/recheck-log-{TAG}.txt", "a", encoding="utf8") as f: f.write(line + "\n")
     print(line, flush=True)
 
 import numpy as np
@@ -142,18 +145,19 @@ def record(job, seed, file, other=0):
 
 find = lambda p: sorted(glob.glob(f"/kaggle/input/**/{p}", recursive=True))
 jobs = {j["file"]: j for j in json.load(open(find("jobs.json")[0], encoding="utf8"))}
-flagged = [r["file"] for f in find(f"report-{PART}[0-9].json") for r in json.load(open(f, encoding="utf8"))]
+ALL = "[01]" if LISTED else PART
+flagged = json.load(open(LISTED[0]))[PART::PARTS] if LISTED else [r["file"] for f in find(f"report-{PART}[0-9].json") for r in json.load(open(f, encoding="utf8"))]
 if LIMIT: flagged = flagged[:: max(1, len(flagged) // LIMIT)][:LIMIT]
 flagged = flagged[SHARD::SHARDS]
-where = {n[:-4]: z for z in find(f"voices-{PART}[0-9]-*.zip") for n in zipfile.ZipFile(z).namelist()}
+where = {n[:-4]: z for z in find(f"voices-{ALL}[0-9]-*.zip") for n in zipfile.ZipFile(z).namelist()}
 # Kaggle may have unpacked the zips
 loose = {os.path.basename(p)[:-4]: p for p in find("*.mp3")}
 log(f"{len(flagged)} to hear again, {len(where)} zipped, {len(loose)} loose")
 
 results, replaced, t0 = [], [], time.time()
 def write():
-    json.dump(results, open(f"{OUT}/recheck-{PART}{SHARD}.json", "w", encoding="utf8"), ensure_ascii=False, indent=0)
-    with zipfile.ZipFile(f"{OUT}/voices-fix-{PART}{SHARD}.zip", "w", zipfile.ZIP_STORED) as z:
+    json.dump(results, open(f"{OUT}/recheck-{TAG}.json", "w", encoding="utf8"), ensure_ascii=False, indent=0)
+    with zipfile.ZipFile(f"{OUT}/voices-fix-{TAG}.zip", "w", zipfile.ZIP_STORED) as z:
         for name in replaced: z.write(f"{MP3}/{name}.mp3", f"{name}.mp3")
 
 for k, name in enumerate(flagged):
